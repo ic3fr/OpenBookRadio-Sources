@@ -51,6 +51,8 @@ def story():
         Note("Pour aller plus loin.", "Ajouter d'autres modes (SelCall fiche 28, DTMF, SSTV, AIS, ATIS), afficher le niveau, la durée et le débit mesuré, tester sur des références connues (NAVTEX 518 kHz, balises). Cette fiche donne le principe, pas le code : les valeurs de N, les seuils et les touches sont à adapter à ta version.")]
 
     # ------------------------------------------------------------- FICHE 36
+    import cdata2
+    s += cdata2.radars()
     s += Fiche("36", 6, "36", "Sig Finder", "Radiogoniométrie sur UV-K1 / UV-K5 V3 (édition Labs)", V)
     s += [Note("En bref.",
                "Sig Finder est une application de l'édition Labs qui aide à trouver la direction d'une porteuse : balise d'une chasse au renard, brouilleur, ou radioralliement à 121,5 / 243 MHz d'une balise de détresse. Son indication principale n'est pas le niveau absolu mais le nombre de dB sous le niveau le plus fort récent. "

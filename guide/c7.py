@@ -40,6 +40,9 @@ def story():
         "Fréquences de toutes les bandes radioamateur, et repères FT8, FT4, JS8, PSK31, WSPR et QRP de 160 m à 2 m : fiche 9 (d'après qrpedia.com, WSJT-X et JS8Call). En 2 m, le FT8 est sur 144,174 MHz. Émettre en radioamateur exige un indicatif.",
     ])
 
+    import cdata2
+    s += cdata2.wspr()
+
     # ------------------------------------------------------------- FICHE 27
     s += Fiche("27", 6, "27", "RTTY", "Radiotélétype : fiche d'écoute et de décodage", V)
     s += [Note("C'est quoi ?",
@@ -335,6 +338,7 @@ def story():
     ], [2.4, 5.6])]
 
     # ------------------------------------------------------------- FICHE 33
+    s += cdata2.horaires()
     s += Fiche("33", 6, "33", "Images dans le waterfall", "Dessiner une image dans le spectre : principe, calculs, réception", V)
     s += [Note("Principe.",
                "On construit un son dont le spectrogramme dessine une image. Chaque ligne de l'image est un morceau de son de durée T ; chaque colonne est une fréquence audio ; la luminosité du pixel devient l'amplitude de la sinusoïde correspondante. Dans un waterfall (SDR, WSJT-X, fldigi), l'image apparaît. "
