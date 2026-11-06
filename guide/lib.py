@@ -375,7 +375,25 @@ def Fiche(key, ch, num, title, sub, badge):
         if _grew(key):
             BUILD["fill_prev"] = True
         out += [Banner(key), Spacer(1, 2.5 * mm)]
+    if key in WFIMG and os.path.exists(IMG + WFIMG[key][0]):  # vignette « à quoi ça ressemble » tirée de la fiche 5 bis
+        out += [Img(WFIMG[key][0], width=FW, max_h=30 * mm, caption=WFIMG[key][1] + " (simulation, fiche 5 bis)."), Spacer(1, 1 * mm)]
     return out
+
+
+# vignettes waterfall des fiches DATA (chapitre 7), reprises de la fiche 5 bis (gen/gen_modulations.py)
+WFIMG = {
+    "26": ("mod_ft8.jpg", "FT8 sur le waterfall : des bandes de 50 Hz qui durent 12,6 s et reviennent toutes les 15 s"),
+    "27": ("mod_rtty.jpg", "RTTY sur le waterfall : deux traits parallèles à 170 Hz d'écart"),
+    "28": ("mod_selcall.jpg", "Selcall CCIR sur le waterfall : cinq tonalités en escalier, 100 ms chacune"),
+    "29": ("mod_afsk.jpg", "APRS (AFSK 1200 bauds) dans le son du récepteur FM : une bande de 1200 à 2200 Hz, en salves"),
+    "30": ("mod_afsk.jpg", "Ce que le TNC reçoit : l'AFSK 1200 bauds, deux tonalités à 1200 et 2200 Hz"),
+    "31": ("mod_sstv.jpg", "SSTV sur le waterfall : tops de synchro à 1200 Hz et image entre 1500 et 2300 Hz"),
+    "32": ("mod_fax.jpg", "Fax météo sur le waterfall : 1500 Hz pour le noir, 2300 Hz pour le blanc"),
+    "33": ("mod_texte.jpg", "Un texte dessiné dans le waterfall : chaque ligne de l'image devient un groupe de tonalités"),
+    "36": ("mod_elt.jpg", "Une cible typique de Sig Finder, la sirène ELT sur 121,5 MHz : porteuse et bandes latérales qui glissent"),
+    "37": ("mod_pocsag.jpg", "POCSAG sur le waterfall : deux traits pendant le préambule, puis une bande pleine"),
+    "38": ("mod_4fsk.jpg", "Voix numérique en 4FSK (DMR, C4FM, NXDN) : un bloc plein, souvent en salves"),
+}
 
 
 # Bandeaux seulement dans le livre plein poids (OBR_BANNERS=1) ; jamais dans la Lite, l'EssentialPrint, l'EPUB ni les livrets.

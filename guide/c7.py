@@ -40,6 +40,7 @@ def story():
         "Fréquences de toutes les bandes radioamateur, et repères FT8, FT4, JS8, PSK31, WSPR et QRP de 160 m à 2 m : fiche 9 (d'après qrpedia.com, WSJT-X et JS8Call). En 2 m, le FT8 est sur 144,174 MHz. Émettre en radioamateur exige un indicatif.",
     ])
 
+    s += [FillNotes()]  # remplit la page laissée à moitié vide par la vignette waterfall
     import cdata2
     s += cdata2.wspr()
 
@@ -168,6 +169,7 @@ def story():
         "La radio ne décode pas l'APRS : audio vers Direwolf, APRSdroid ou Xastir par câble ou micro (liaison TNC : fiche 30). Pour voir les stations reçues par d'autres : aprs.fi.",
     ])
 
+    s += [FillNotes()]
     # ------------------------------------------------------------- FICHE 30
     s += Fiche("30", 6, "30", "KISS TNC", "Protocole KISS entre un TNC et un logiciel : trame, commandes, branchement, APRS", "de mémoire, à vérifier")
     s += [Note("En bref.",

@@ -93,7 +93,7 @@ def f38():
     s += [Note("La loi.", "Écouter les relais radioamateur est libre. Les communications professionnelles et de sécurité relèvent du secret des correspondances : "
                          "ne cherche pas à les décoder, et ne note ni ne diffuse rien de ce que tu entendrais par hasard. Casser un chiffrement est interdit.")]
     s += [Sp(2), P("Le livre ne détaille pas le décodage des réseaux professionnels. Sources : spécifications ETSI (DMR, dPMR, TETRA), documentations de DSD-FME, SDRTrunk et du projet M17.", st_cap)]
-    s += [Sp(3)] + NotesBox(4)
+    s += [Sp(3), FillNotes()]  # zone de notes seulement s'il reste de la place (vignette waterfall au début)
     return s
 
 
