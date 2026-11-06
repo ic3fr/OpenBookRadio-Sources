@@ -235,6 +235,8 @@ def story():
         Note("Légalité.", "La simple réception de ces signaux est en général tolérée, mais la divulgation du contenu des messages peut être encadrée (secret des correspondances). Les règles varient selon les pays : renseigne-toi sur la législation locale avant de publier ou de partager ce que tu décodes.")]
 
     # ------------------------------------------------------------------ FICHE 15
+    import cdata3
+    s += cdata3.hfdl()
     s += Fiche("15", 2, "15", "ILS et VOR", "Radionavigation en VHF : atterrissage ILS (localizer, glide, DDM, marqueurs) et radiophare VOR", "vérifié en ligne")
     s += [Note("En bref.",
                "L'ILS est un système d'atterrissage aux instruments : il guide l'avion avec précision, latéralement (localizer) et verticalement (glide), jusqu'à la piste, même sans visibilité. "

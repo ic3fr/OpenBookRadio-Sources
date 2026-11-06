@@ -62,6 +62,14 @@ def wspr():
         "<b>Reverse Beacon Network</b> : à l'inverse, des récepteurs automatiques (« skimmers ») décodent le Morse des stations et publient ce qu'ils entendent. Il faut Internet pour le consulter.",
         "<b>Sondeurs ionosphériques</b> : ils balaient toute la bande HF pour mesurer l'ionosphère (fiche 35 bis).",
     ])
+    s += [CondPageBreak(55 * mm), H("QRSS : le Morse qu'on lit à l'écran")]
+    s += [Img("mod_qrss.jpg", width=FW, max_h=28 * mm, caption="QRSS en double fréquence (DFCW) sur dix minutes (simulation, fiche 5 bis) : les points et les traits sont sur deux fréquences voisines, à quelques Hz.")]
+    s += Bul([
+        "Des balises de quelques <b>milliwatts</b> émettent du Morse <b>très lent</b> : un point dure 3 s (QRSS3) ou 10 s (QRSS10). Trop lent pour l'oreille, on le lit sur un waterfall réglé sur quelques Hz et plusieurs minutes.",
+        "Variante <b>DFCW</b> : le point et le trait sont sur deux fréquences voisines, pour lire plus vite. D'autres dessinent leur indicatif en petite écriture (Hell lent).",
+        "Où : sur 30 m, la fenêtre QRSS est juste sous les balises WSPR, vers 10,140 000 - 10,140 100 MHz ; d'autres fenêtres existent sur 40 et 20 m.",
+        "Logiciels : Argo ou Spectrum Lab (Windows), ou n'importe quel waterfall réglable (fldigi, SDR++). Des « grabbers » publient sur Internet leurs captures toutes les dix minutes.",
+    ])
     s += [Sp(2), P("Sources : wsprnet.org et WSJT-X (mode WSPR, fréquences par défaut) ; ncdxf.org (« Beacon schedule », projet IBP NCDXF / IARU), consultés le 6 novembre 2026.", st_cap)]
     s += [Sp(3)] + NotesBox(4, "Notes personnelles (bandes ouvertes, heures, balises entendues)")
     return s
@@ -123,6 +131,8 @@ def radars():
          "Mesure la hauteur et la densité de l'ionosphère ; les ionogrammes publiés aident à prévoir la propagation"],
         ["Intrus divers", "Traits ou blocs dans une bande radioamateur", "Morse lent, données, radio étrangère",
          "Balises de filets de pêche, liaisons militaires, radiodiffusion hors bande : l'IARU les recense"],
+        ["Stations de nombres", "Porteuse AM ou BLU, ou Morse, à heure fixe", "Une voix qui lit des groupes de chiffres, parfois une petite musique avant",
+         "Messages chiffrés à des agents, connus depuis la guerre froide ; on peut les écouter, mais pas les déchiffrer. Le site Priyom en tient la liste"],
     ], [1.6, 2.1, 1.7, 2.6])]
     s += [P("Les radioamateurs signalent ces intrus au système de surveillance de l'IARU (<b>IARUMS</b>), qui publie un bulletin mensuel ; en France, la demande passe par le REF. Ne jamais tenter de « répondre » à un radar : il n'écoute pas.", st_cap)]
     s += [CondPageBreak(70 * mm), H("Les parasites de la maison")]

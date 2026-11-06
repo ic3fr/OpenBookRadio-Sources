@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fiche 5 bis « Visualiser un signal » : la méthode, puis 35 modulations et signaux en courbes et en waterfall (signaux simulés, gen/gen_modulations.py)."""
+"""Fiche 5 bis « Visualiser un signal » : la méthode, puis 39 modulations et signaux en courbes et en waterfall (signaux simulés, gen/gen_modulations.py)."""
 from lib import *
 from reportlab.platypus import CondPageBreak, KeepTogether
 
@@ -34,6 +34,9 @@ MODES = [
     ("4FSK : DMR, C4FM (Fusion), NXDN, dPMR", "mod_4fsk.jpg",
      "Quatre niveaux de fréquence : chaque symbole porte deux bits.",
      "Un bloc rectangulaire de 6 à 12,5 kHz, plein comme du bruit, souvent en salves (le DMR partage le canal en deux créneaux). Un « frrr » rauque à l'oreille (fiche 38)."),
+    ("MT63 : messages d'urgence (NBEMS)", "mod_mt63.jpg",
+     "64 tonalités à la fois, chacune modulée lentement, avec beaucoup de redondance.",
+     "Un bloc plat de 1 ou 2 kHz centré sur 1500 Hz, avec des bords nets ; un souffle régulier. Passe même par un micro collé à un haut-parleur (fiche 26 ter)."),
     ("LoRa : rampes de fréquence (chirps)", "mod_lora.jpg",
      "La fréquence balaie toute la largeur, puis repart du bas : la position du saut porte les données.",
      "Des diagonales parallèles, faciles à reconnaître : Meshtastic et MeshCore sur 869,525 MHz ou 433 MHz, capteurs LoRaWAN (fiches 11, 20 et 21)."),
@@ -63,6 +66,9 @@ MODES = [
     ("NAVTEX et ASN en ondes moyennes et courtes : FSK 170 Hz", "mod_navtex.jpg",
      "Comme le RTTY : deux fréquences à 170 Hz d'écart, mais à 100 bauds.",
      "Deux traits parallèles en continu pendant le bulletin, sur 518 et 490 kHz (NAVTEX) ou 2187,5 kHz (appel sélectif numérique) (fiche 17)."),
+    ("HFDL : les avions en ondes courtes", "mod_hfdl.jpg",
+     "Une PSK à 1800 bauds sur une sous-porteuse de 1440 Hz.",
+     "Des salves d'environ 2,4 kHz entre 2,9 et 22 MHz ; un chuintement de modem qui part et revient (fiche 14 bis)."),
     ("Appel, sous-tons et messagerie", None, None, None),
     ("CTCSS : sous-ton sous la voix", "mod_ctcss.jpg",
      "Une tonalité grave et continue (67 à 254 Hz, ici 88,5 Hz) ajoutée à la voix.",
@@ -76,6 +82,9 @@ MODES = [
     ("POCSAG et FLEX : bipeurs", "mod_pocsag.jpg",
      "Une FSK à ±4,5 kHz ; un préambule 1010… puis les données (échelle réduite).",
      "Deux traits nets pendant le préambule, puis une bande pleine ; un « brrrrt » strident. 466,075 MHz, DAPNET 439,9875 MHz (fiche 37)."),
+    ("ALE : l'appel automatique en ondes courtes", "mod_ale.jpg",
+     "Huit tonalités de 750 à 2500 Hz, 125 bauds, en rafales.",
+     "Un bloc d'environ 2 kHz fait de petits points, une à deux secondes, parfois sur plusieurs fréquences voisines ; un gazouillis aigu (fiche 28 bis)."),
     ("Radiosondes, capteurs et objets connectés", None, None, None),
     ("Radiosonde RS41 : GFSK en continu", "mod_rs41.jpg",
      "Une FSK adoucie à 4800 bauds, sans arrêt ; la fréquence dérive lentement quand la sonde monte et se refroidit.",
@@ -90,6 +99,9 @@ MODES = [
     ("WSPR : balises de propagation", "mod_wspr.jpg",
      "Quatre tonalités espacées de 1,46 Hz, 0,68 s par symbole, pendant 110,6 s.",
      "Un trait très fin d'environ 6 Hz qui dure presque deux minutes, toutes les deux minutes paires : il faut zoomer très fort (fiche 26)."),
+    ("QRSS : Morse très lent", "mod_qrss.jpg",
+     "Une porteuse allumée et éteinte, avec des points de 3 à 10 s, souvent sur deux fréquences voisines (DFCW).",
+     "Des traits de quelques Hz de large qu'on lit sur un écran de dix minutes ; inaudible à l'oreille (fiche 26 bis)."),
     ("Texte dans le waterfall", "mod_texte.jpg",
      "Chaque ligne d'une image devient un groupe de tonalités : le son ressemble à du bruit.",
      "Le texte ou le dessin apparaît directement sur l'écran du SDR (fiche 33)."),
@@ -125,7 +137,7 @@ MODES = [
 def story():
     s = []
     s += Fiche("5bis", 0, "5 bis", "Visualiser un signal",
-               "Reconnaître un signal à sa forme sur le waterfall d'un SDR : la méthode, puis 35 exemples", "signaux simulés, allures à valider")
+               "Reconnaître un signal à sa forme sur le waterfall d'un SDR : la méthode, puis 39 exemples", "signaux simulés, allures à valider")
     s += [Note("En bref.",
                "Le <b>waterfall</b> (cascade) d'un SDR ou d'un logiciel de décodage montre la fréquence en travers, le temps qui descend et la force en couleur "
                "(ici bleu nuit = rien, orange = fort). Chaque modulation y laisse une forme reconnaissable. La fiche 5 reconnaît un signal à l'oreille ; "
@@ -164,5 +176,4 @@ def story():
         st = ParagraphStyle("mh", fontName="DV-B", fontSize=9.6, leading=12, textColor=cc(), spaceBefore=1.5 * mm, spaceAfter=0.6 * mm)
         s += [KeepTogether([Paragraph(fix(name), st), Img(img, width=FW, max_h=42 * mm),
                             P("<b>Courbe.</b> " + curve + " <b>Waterfall.</b> " + wf)])]
-    s += [Sp(2), P("Images calculées pour ce guide (gen/gen_modulations.py) à partir de signaux simulés : bruit, vitesses et largeurs réalistes, échelles simplifiées.", st_cap)]
     return s

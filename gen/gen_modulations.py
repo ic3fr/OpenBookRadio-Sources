@@ -337,4 +337,39 @@ x = noise(N, 0.08); f0d = 450 + 15 * np.sin(2 * np.pi * 0.2 * t)
 for h in range(1, 14):
     x += (0.6 / h ** 0.3) * np.cos(2 * np.pi * h * np.cumsum(f0d) / fs)
 plot("Parasites", x, fs, (np.linspace(0, 0.02, 2000), np.sign(np.sin(2 * np.pi * 450 * np.linspace(0, 0.02, 2000))) * 0.7 + 0.05 * rng.standard_normal(2000)), "wave", (0, 6000), 1024, 160, "mod_parasites.png")
+
+# 36. MT63 (NBEMS) : 64 tonalités sur 2 kHz (MT63-2000), chacune modulée lentement ; un bloc plat centré sur 1500 Hz
+x = noise(N, 0.02); K = 64
+for k in range(K):
+    fk = 500 + k * 31.25; x += np.cos(2 * np.pi * fk * t + np.pi * (2 * bits(int(dur * 20) + 2) - 1)[(t * 20).astype(int)] / 2 + rng.uniform(0, 6.28)) / K * 3
+x *= ((t > 0.3) & (t < 3.7))
+plot("MT63", x, fs, (tc, np.convolve(rng.standard_normal(3000), np.ones(5) / 5, "same")), "wave", (0, 3000), 1024, 128, "mod_mt63.png",
+     mark=[(500, "500"), (1500, "1500"), (2500, "2500")])
+
+# 37. ALE 2G (MIL-STD-188-141A) : 8 tonalités de 750 à 2500 Hz (pas de 250 Hz), 125 bauds, en rafales d'une à deux secondes
+x = noise(N, 0.02); tones = 750 + 250 * np.arange(8)
+for a0, a1 in ((0.2, 1.6), (2.2, 3.0), (3.3, 3.9)):
+    a, b = int(a0 * fs), int(a1 * fs); n_ = b - a; sy = rng.integers(0, 8, n_ // 96 + 2)
+    x[a:b] += fm_from_freq(tones[sy[np.arange(n_) // 96]], fs) * ramp(n_, fs)
+plot("ALE", x, fs, (np.arange(31), tones[np.append(rng.integers(0, 8, 30), 0)]), "freq", (500, 2800), 512, 64, "mod_ale.png", step=True,
+     mark=[(750, "750"), (2500, "2500")])
+
+# 38. HFDL (aviation HF) : PSK à 1800 bauds sur une sous-porteuse de 1440 Hz, 2,4 kHz de large, en salves
+x = noise(N, 0.02)
+for a0, a1 in ((0.15, 1.9), (2.4, 3.8)):
+    a, b = int(a0 * fs), int(a1 * fs); n_ = b - a; tt_ = np.arange(n_) / fs
+    sy = (2 * bits(int(n_ / fs * 1800) + 4) - 1)[(tt_ * 1800).astype(int)]
+    sy = np.convolve(sy, np.hanning(9) / np.hanning(9).sum(), "same")
+    x[a:b] += sy * np.cos(2 * np.pi * 1440 * tt_) * ramp(n_, fs)
+plot("HFDL", x, fs, (tc, np.convolve(2 * np.repeat(bits(60), 50) - 1, np.hanning(15) / np.hanning(15).sum(), "same") * np.cos(2 * np.pi * 60 * tc)), "wave", (0, 3200), 512, 96, "mod_hfdl.png",
+     mark=[(1440, "1440")])
+
+# 39. QRSS : du Morse très lent (points de 3 à 10 s) en deux fréquences (DFCW), lu sur un écran de dix minutes ; quelques Hz de large
+fq = 50; Dq = 600; Nq = fq * Dq; tq = np.arange(Nq) / fq; x = noise(Nq, 0.3)
+code = ".-. -.-. --...   .-. -.-. --..."; fi = np.zeros(Nq); on = np.zeros(Nq); i = int(15 * fq); dot = int(5 * fq)
+for ch in code:
+    if ch == " ": i += 2 * dot; continue
+    L = dot * (3 if ch == "-" else 1); fi[i:i + L] = 20 + (2 if ch == "-" else 0); on[i:i + L] = 1; i += L + dot
+x += 0.8 * on * np.cos(2 * np.pi * np.cumsum(np.where(on > 0, fi, 20)) / fq)
+plot("QRSS", x, fq, (tq[::50], on[::50] * np.where(fi[::50] > 21, 1.0, 0.6)), "env", (16, 26), 1024, 64, "mod_qrss.png", pad=2)
 print("ok", OUT)

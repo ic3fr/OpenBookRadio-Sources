@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""EssentialPrint : page de garde + 22 pages tirées du livre Lite (fiche 1 page 1, fiche 5 bis entière, fiches 9, 10 région 1, 24, 25, 39).
+"""EssentialPrint : page de garde + 23 pages tirées du livre Lite (fiche 1 page 1, fiche 5 bis entière, fiches 9, 10 région 1, 24, 25, 39).
 Usage : python3 essential_print.py LIVRE_LITE.pdf SORTIE.pdf VERSION"""
 import sys, io, pypdf
 from reportlab.pdfgen import canvas
@@ -31,7 +31,7 @@ def span(prefix, first_only=False):
 
 
 SEL = [("Fiche 1 ", True, "Ondes, propagation et antennes (première page : le spectre et la carte)"),
-       ("Fiche 5 bis", False, "Visualiser un signal : la méthode et les 35 signaux"),
+       ("Fiche 5 bis", False, "Visualiser un signal : la méthode et les 39 signaux"),
        ("Fiche 9 ", False, "Bandes radioamateur"),
        ("Fiche 10 · Bandes broadcast", False, "Bandes broadcast, région 1 (Europe, Afrique)"),
        ("Fiche 24 ", False, "Fréquences d'urgence"),

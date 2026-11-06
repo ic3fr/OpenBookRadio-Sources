@@ -98,4 +98,5 @@ def f38():
 
 
 def story():
-    return f37() + f38()
+    import cdata3
+    return f37() + f38() + cdata3.decodeurs()

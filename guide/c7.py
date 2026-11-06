@@ -43,6 +43,8 @@ def story():
     s += [FillNotes()]  # remplit la page laissée à moitié vide par la vignette waterfall
     import cdata2
     s += cdata2.wspr()
+    import cdata3
+    s += cdata3.nbems()
 
     # ------------------------------------------------------------- FICHE 27
     s += Fiche("27", 6, "27", "RTTY", "Radiotélétype : fiche d'écoute et de décodage", V)
@@ -121,6 +123,7 @@ def story():
     ])
 
     # ------------------------------------------------------------- FICHE 29
+    s += cdata3.ale()
     s += Fiche("29", 6, "29", "APRS", "Automatic Packet Reporting System : fiche d'écoute et de décodage", V)
     s += [Note("C'est quoi ?",
                "Réseau radioamateur de positions, messages, météo et télémétrie, créé par Bob Bruninga (WB4APR). Les stations émettent de courts paquets, relayés par des digipeaters et des iGates vers Internet (APRS-IS, visible sur aprs.fi). "
@@ -232,6 +235,12 @@ def story():
         ["OpenTracker, TNC-Pi", "Cartes et boîtiers, avec ou sans GPS"],
         ["Linux ax25", "Piles AX.25 du noyau : paquet connecté, BBS, applications réseau"],
     ], [2, 6])]
+    s += [H("Au-delà de l'APRS : le packet radio")]
+    s += Bul([
+        "Le même AX.25 à 1200 bauds (ou 9600) sert aussi à des <b>messageries</b> : BBS radioamateur (on y lit et dépose des messages), nœuds qui relaient d'une station à l'autre (NET/ROM), et passerelles <b>Winlink</b> en VHF pour envoyer des courriels sans Internet local (fiche 26).",
+        "Côté logiciel : Direwolf joue le TNC (KISS sur le réseau ou le port série), LinBPQ fait BBS et nœud, Winlink Express ou Pat envoient le courrier.",
+        "Pour <b>écouter</b> seulement, Direwolf affiche toutes les trames reçues, APRS ou non ; sans licence, on reste en réception.",
+    ])
     s += [H("Avec l'UV-K1 / UV-K5 V3")]
     s += Bul([
         "La radio n'a pas de TNC intégré (hors applications Labs). Pour l'APRS, branche sa sortie audio sur un TNC : un boîtier, ou Direwolf sur un ordinateur (fiche 3).",
