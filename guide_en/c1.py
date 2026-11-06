@@ -20,7 +20,7 @@ def story():
     s += [H("From sound to light: where radio waves fit"),
           Img("spectre_frise.png", caption="Wave timeline, on a logarithmic scale (each mark multiplies the frequency by 10). Sound is a vibration of matter: the ear hears from 20 Hz to 20 kHz. Radio waves, light and X-rays are all electromagnetic waves: only a small window is visible. The higher the frequency, the shorter the wave (λ = 300 / f, in meters and MHz).")]
     s += [H("Reference stations around the world"),
-          Img("antennes_monde_v2.png", caption="Main stations you can listen to, with their frequencies: time signals (circle: range of about 1500 km for longwave stations), VOLMET, radiofax, geostationary weather satellites and radiosonde launch sites. "
+          Img("antennes_monde_v2.png", caption="Main stations you can listen to, with their frequencies: time signals (circle: range of about 1500 km for longwave stations), VOLMET, radiofax, geostationary weather satellites, radiosonde launch sites and the 18 NCDXF / IARU beacons (sheet 26 bis; approximate positions). "
               "Positions and frequencies from memory: check before use (CHU, BPC, RWM, VOLMET and radiofax not confirmed online). Broadcast stations are not shown: their frequencies change with the season.", max_h=96 * mm)]
     s += [PageBreak()]
     s += [H("Radio waves in short")]

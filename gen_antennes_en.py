@@ -10,7 +10,7 @@ from matplotlib.patches import Polygon
 from matplotlib.lines import Line2D
 
 W, H = 15.0, 15.0 * 142 / 360
-SH = 1.35
+SH = 1.75
 fig = plt.figure(figsize=(W, H + SH), dpi=150)
 ax = fig.add_axes([0, SH / (H + SH), 1, H / (H + SH)])
 ax.set_xlim(-180, 180); ax.set_ylim(-58, 84); ax.set_aspect("equal", adjustable="box")
@@ -70,7 +70,7 @@ ax.scatter([p[1] for p in SON], [p[2] for p in SON], s=40, c=TEAL, ec="white", l
 for n,lo,la,tx,ty,ha in SON: note(n, lo, la, tx, ty, ha, TEAL, fs=8.5)
 # signaux horaires LF
 note("MSF\n60 kHz", -3.3, 54.9, -25, 70, "right", RED)
-note("ALS162\n162 kHz", 2.2, 47.2, -8, 30, "right", RED)
+note("ALS162\n162 kHz", 2.2, 47.2, -2, 22, "right", RED)
 note("DCF77\n77.5 kHz", 9.0, 50.0, 30, 66, "left", RED)
 note("WWVB\n60 kHz", -105.0, 40.7, -125, 66, "right", RED)
 note("JJY\n40 / 60 kHz", 140.85, 37.4, 178, 62, "right", RED)
@@ -100,6 +100,17 @@ note("Meteosat 0°\nL band 1.69 GHz", 0.0, 0, -12, -26, "right", GRN)
 note("Meteosat 45.5°E\nL band 1.69 GHz", 45.5, 0, 62, -20, "left", GRN)
 note("Himawari 140.7°E\nL band 1.69 GHz", 140.7, 0, 178, -14, "right", GRN)
 
+# balises NCDXF / IARU (projet IBP, fiche 26 bis) : 18 balises, positions approximatives
+IBP = [("4U1UN", -73.97, 40.75), ("VE8AT", -85.9, 79.99), ("W6WX", -121.9, 37.16), ("KH6RS", -156.25, 20.75), ("ZL6B", 175.6, -41.06),
+       ("VK6RBP", 116.05, -32.1), ("JA2IGY", 136.8, 34.46), ("RR9O", 82.9, 54.98), ("VR2B", 114.15, 22.27), ("4S7B", 79.87, 6.9),
+       ("ZS6DN", 28.27, -25.9), ("5Z4B", 36.8, -1.3), ("4X6TU", 34.8, 32.06), ("OH2B", 24.8, 60.3), ("CS3B", -16.9, 32.8),
+       ("LU4AA", -58.4, -34.6), ("OA4B", -77.0, -12.1), ("YV5B", -66.85, 10.4)]
+OFF = {"VR2B", "YV5B"}
+LOFF = {"CS3B": (-30, 4), "ZL6B": (-34, -10), "W6WX": (-34, 3)}
+for cs, lo, la in IBP:
+    ax.scatter(lo, la, s=62, marker="s", fc=(PUR if cs not in OFF else "white"), ec=PUR, lw=1.3, zorder=9)
+    ax.annotate(cs, (lo, la), xytext=LOFF.get(cs, (4, -9)), textcoords="offset points", fontsize=7.2, color=PUR, fontweight="bold", zorder=10, path_effects=halo)
+
 leg = [
     Line2D([], [], marker="o", color="w", mfc=RED, mec="white", ms=11, label="LF time signals (circle: range of about 1500 km)"),
     Line2D([], [], marker="D", color="w", mfc=ORG, mec="white", ms=10, label="HF time signals"),
@@ -107,6 +118,7 @@ leg = [
     Line2D([], [], marker="*", color="w", mfc=GRN, mec="white", ms=15, label="Weather radiofax (first 3 frequencies)"),
     Line2D([], [], marker="o", color="w", mfc=TEAL, mec="white", ms=8, label="Radiosonde launch sites (400-406 MHz)"),
     Line2D([], [], marker="o", color="w", mfc="white", mec=GRN, mew=2, ms=10, label="Geostationary weather satellites"),
+    Line2D([], [], marker="s", color="w", mfc=PUR, mec=PUR, ms=9, label="NCDXF / IARU beacons: 14.100 · 18.110 · 21.150 · 24.930 · 28.200 MHz (white: off the air)"),
 ]
 lg = fig.legend(handles=leg, loc="lower center", ncol=2, bbox_to_anchor=(0.5, 0.01), fontsize=12, frameon=False, labelspacing=0.6, columnspacing=2.5, handletextpad=0.6)
 fig.savefig("imgs_en_new/antennes_monde_v2.png", dpi=150, facecolor="white")
