@@ -58,7 +58,8 @@ def plot(name, x, fs, curve, curve_kind, span, nfft, hop, file, mark=None, step=
     for s in ax1.spines.values(): s.set_color(GRID)
     ax1.axhline(0, color=GRID, lw=0.6, zorder=0) if curve_kind != "freq" else None
     # waterfall
-    w = np.hanning(nfft); rows = []
+    k_ = np.arange(nfft) / (nfft - 1)  # fenêtre de Blackman-Harris : lobes secondaires à -92 dB, pas de traînées sur les salves
+    w = 0.35875 - 0.48829 * np.cos(2 * np.pi * k_) + 0.14128 * np.cos(4 * np.pi * k_) - 0.01168 * np.cos(6 * np.pi * k_); rows = []
     for i in range(0, len(x) - nfft, hop):
         S = np.abs(np.fft.rfft(x[i:i + nfft] * w, n=nfft * pad)) ** 2; rows.append(10 * np.log10(S + 1e-12))
     Z = np.array(rows); f = np.fft.rfftfreq(nfft * pad, 1 / fs)
@@ -71,10 +72,15 @@ def plot(name, x, fs, curve, curve_kind, span, nfft, hop, file, mark=None, step=
     if mark:
         for fx, lab in mark:
             ax2.annotate(lab, (fx, 0), xytext=(0, 3), textcoords="offset points", ha="center", va="bottom", fontsize=6, color=INK, annotation_clip=False)
-    fig.savefig(os.path.join(OUT, file), facecolor="white"); plt.close(fig)
+    file = file.replace(".png", ".jpg")  # JPEG : le bruit du waterfall se compresse mal en PNG
+    fig.savefig(os.path.join(OUT, file), facecolor="white", pil_kwargs={"quality": 86}); plt.close(fig)
 
 
 def bits(n): return rng.integers(0, 2, n)
+
+
+def ramp(L, fs, r=0.005):
+    k = np.arange(L); return np.minimum(1, np.minimum(k, k[::-1]) / (r * fs))
 
 
 fs = 12000; dur = 4.0; N = int(fs * dur); t = np.arange(N) / fs
@@ -181,4 +187,154 @@ plot("OFDM", x, fs, (tc, np.convolve(rng.standard_normal(3000), np.ones(4) / 4, 
 chips = 2 * np.repeat(bits(N // 6 + 1), 6)[:N] - 1
 x = 0.5 * chips * np.cos(2 * np.pi * FC * t) + noise(N, 0.35)
 plot("DSSS", x, fs, (tc, np.convolve(rng.standard_normal(3000), np.ones(6) / 6, "same")), "wave", (0, 6000), 1024, 160, "mod_dsss.png")
+
+# ======================= signaux de service et curiosités =======================
+# 15. Sirène ELT / PLB sur 121,5 MHz : AM, tonalité qui balaie vers le bas (1600 -> 300 Hz) 2 à 4 fois par seconde
+sw = 3.0; ft = 1600 - 1300 * ((t * sw) % 1); x = (1 + 0.9 * np.cos(2 * np.pi * np.cumsum(ft) / fs)) * np.cos(2 * np.pi * FC * t) + noise(N, 0.05)
+plot("ELT", x, fs, (np.linspace(0, 1, 600), 1600 - 1300 * ((np.linspace(0, 1, 600) * 3) % 1)), "freq", (1000, 5000), 1024, 128, "mod_elt.png",
+     mark=[(FC, "porteuse" if LANG == "fr" else "carrier")])
+
+# 16. Balise 406 MHz : salve de 0,52 s (porteuse pure 160 ms, puis BPSK ±1,1 rad à 400 bit/s), toutes les 50 s
+x = noise(N, 0.05); b0, b1 = int(fs * 1.2), int(fs * 1.72); nb = b1 - b0; tb = np.arange(nb) / fs
+bb = np.repeat(2 * bits(int(0.36 * 400) + 4) - 1, int(fs / 400)); ph = np.zeros(nb); ph[int(fs * 0.16):] = 1.1 * bb[:nb - int(fs * 0.16)]
+x[b0:b1] += np.cos(2 * np.pi * FC * tb + ph)
+plot("406", x, fs, (np.linspace(0, 0.52, 1300), np.cos(2 * np.pi * 40 * np.linspace(0, 1, 1300) + np.where(np.linspace(0, 0.52, 1300) > 0.16, 1.1 * np.repeat(2 * bits(28) - 1, 50)[:1300], 0))),
+     "wave", (2000, 4000), 512, 64, "mod_406.png")
+
+# 17. ADS-B / mode S (1090 MHz) : impulsions de 0,5 µs (PPM), des centaines de messages par seconde (échelle changée)
+x = noise(N, 0.05)
+for k in range(140):
+    i = rng.integers(0, N - 400); L = rng.integers(60, 240); x[i:i + L] += rng.uniform(0.5, 2) * rng.standard_normal(L)
+pp = np.zeros(1200); [pp.__setitem__(slice(j, j + 8), 1) for j in (40, 70, 160, 190) + tuple(240 + 20 * k for k in range(45) if rng.random() > 0.5)]
+plot("ADS-B", x, fs, (np.linspace(0, 1, 1200), pp), "env", (0, 6000), 256, 64, "mod_adsb.png")
+
+# 18. ACARS (131,725 MHz…) : AM, données MSK 2400 bit/s (tonalités 1200 et 2400 Hz), en salves d'une demi-seconde
+x = noise(N, 0.03)
+for s0 in (0.3, 1.9, 3.1):
+    a, b = int(s0 * fs), int((s0 + 0.55) * fs); tt_ = np.arange(b - a) / fs; bb = np.repeat(bits(int(0.55 * 2400) + 4), 5)[:b - a]
+    au = np.cos(2 * np.pi * np.cumsum(np.where(bb > 0, 2400, 1200)) / fs); x[a:b] += (1 + 0.8 * au) * np.cos(2 * np.pi * FC * tt_)
+plot("ACARS", x, fs, (tc, (1 + 0.8 * np.cos(2 * np.pi * np.cumsum(np.where(np.repeat(bits(10), 300) > 0, 24, 12)) / 3000)) * np.sin(2 * np.pi * 90 * tc)), "wave", (0, 6000), 512, 96, "mod_acars.png")
+
+# 19. AIS (161,975 et 162,025 MHz) : GMSK 9600 bauds, salves de 26 ms en alternance sur deux canaux (échelle réduite)
+x = noise(N, 0.03)
+for k in range(18):
+    c = (1800, 4200)[k % 2]; a = int((0.1 + k * 0.21 + rng.uniform(0, 0.05)) * fs); L = int(fs * 0.06); bb = np.repeat(bits(L // 20 + 2), 20)[:L]
+    f_ = c + 500 * np.convolve(2 * bb - 1, np.hanning(24) / np.hanning(24).sum(), "same"); x[a:a + L] += 1.5 * fm_from_freq(f_, fs) * ramp(L, fs)
+plot("AIS", x, fs, (np.arange(60), np.convolve(2 * bits(60) - 1, np.ones(3) / 3, "same")), "freq", (0, 6000), 256, 64, "mod_ais.png", step=False,
+     mark=[(1800, "AIS 1"), (4200, "AIS 2")])
+
+# 20. NAVTEX et ASN HF (518 kHz, 490 kHz, 2187,5 kHz…) : FSK 170 Hz à 100 bauds, en continu
+bd = 100; sb = bits(int(dur * bd) + 2); fi = FC + 85 * (2 * sb[(t * bd).astype(int)] - 1); x = fm_from_freq(fi, fs) + noise(N, 0.05)
+plot("NAVTEX", x, fs, (np.arange(41), 85 * (2 * np.append(bits(40), 0) - 1)), "freq", (2700, 3300), 1024, 128, "mod_navtex.png", step=True,
+     mark=[(FC - 85, "-85"), (FC + 85, "+85")])
+
+# 21. POCSAG (466,075 MHz, DAPNET 439,9875 MHz…) : FSK ±4,5 kHz, préambule 1010… puis données (échelle réduite)
+bd = 1200; n1 = int(fs * 1.2); sb = np.concatenate([np.tile([1, 0], int(1.2 * bd / 2)), bits(int((dur - 1.2) * bd) + 4)])
+fi = (FC + 1800 * (2 * sb[(t * bd).astype(int)] - 1)).astype(float); fi[(t < 0.3) | (t > 3.7)] = np.nan
+x = np.where(np.isnan(fi), 0, fm_from_freq(np.nan_to_num(fi, nan=FC), fs)) + noise(N, 0.03)
+plot("POCSAG", x, fs, (np.arange(41), np.append(np.tile([1, -1], 10), 2 * bits(21) - 1)), "freq", (0, 6000), 512, 96, "mod_pocsag.png", step=True)
+
+# 22. Radiosonde RS41 (400 - 406 MHz) : GFSK 4800 bauds en continu, la fréquence dérive lentement avec la température
+bd = 4800; sb = bits(int(dur * bd) + 4); fi = FC - 900 + 1800 * t / dur + 450 * np.convolve(2 * sb[(t * bd).astype(int)] - 1, np.ones(3) / 3, "same")
+x = fm_from_freq(fi, fs) + noise(N, 0.05)
+plot("RS41", x, fs, (np.arange(80), np.convolve(2 * bits(80) - 1, np.ones(3) / 3, "same")), "freq", (0, 6000), 512, 96, "mod_rs41.png")
+
+# 23. Capteurs 433 MHz (rtl_433) : OOK, rafales d'impulsions courtes, le même message répété 3 fois
+x = noise(N, 0.04)
+for s0 in (0.4, 2.2):
+    for r in range(3):
+        a = int((s0 + r * 0.12) * fs); bb = bits(36)
+        for k, b in enumerate(bb):
+            i = a + k * int(fs * 0.0025); L = int(fs * (0.0016 if b else 0.0008)); x[i:i + L] += np.cos(2 * np.pi * (FC + 600) * np.arange(L) / fs)
+pk = np.zeros(1500)
+for k, b in enumerate(bits(40)): pk[k * 36:k * 36 + (22 if b else 11)] = 1
+plot("OOK", x, fs, (np.linspace(0, 1, 1500), pk), "env", (2000, 5000), 256, 48, "mod_ook.png")
+
+# 24. Bluetooth (2,4 GHz) : sauts de fréquence (FHSS), 1600 sauts par seconde sur 79 canaux (échelle réduite)
+x = noise(N, 0.03); hop = int(fs * 0.09)
+for k in range(N // hop):
+    if rng.random() < 0.8:
+        c = rng.uniform(300, 5700); a = k * hop; L = int(hop * 0.6); bb = bits(L // 60 + 2)
+        x[a:a + L] += fm_from_freq(c + 120 * np.convolve(2 * np.repeat(bb, 60)[:L] - 1, np.hanning(40) / np.hanning(40).sum(), "same"), fs) * ramp(L, fs)
+plot("FHSS", x, fs, (np.arange(31), rng.uniform(0, 79, 31)), "freq", (0, 6000), 256, 64, "mod_fhss.png", step=True)
+
+# 25. CTCSS : un sous-ton fixe (ici 88,5 Hz) sous la voix, dans le son du récepteur FM
+fa = 12000; x = 0.6 * voice(N, fa) + 0.15 * np.sin(2 * np.pi * 88.5 * t) + noise(N, 0.005)
+plot("CTCSS", x, fa, (np.linspace(0, 0.2, 2000), np.sin(2 * np.pi * 88.5 * np.linspace(0, 0.2, 2000))), "wave", (0, 3200), 4096, 256, "mod_ctcss.png",
+     mark=[(88.5, "88,5" if LANG == "fr" else "88.5"), (1500, "voix" if LANG == "fr" else "voice")])
+
+# 26. DTMF : deux tonalités à la fois, une grave (697 - 941 Hz) et une aiguë (1209 - 1633 Hz), 100 ms par touche
+lowf = [697, 770, 852, 941]; highf = [1209, 1336, 1477, 1633]; x = noise(N, 0.005); seq = "0612345678*#"
+KEY = {"1": (0, 0), "2": (0, 1), "3": (0, 2), "4": (1, 0), "5": (1, 1), "6": (1, 2), "7": (2, 0), "8": (2, 1), "9": (2, 2), "*": (3, 0), "0": (3, 1), "#": (3, 2)}
+for k, ch in enumerate(seq):
+    a = int((0.2 + k * 0.3) * fs); L = int(0.1 * fs); r, c = KEY[ch]; tt_ = np.arange(L) / fs
+    x[a:a + L] += 0.5 * (np.sin(2 * np.pi * lowf[r] * tt_) + np.sin(2 * np.pi * highf[c] * tt_))
+plot("DTMF", x, fs, (np.linspace(0, 0.02, 800), np.sin(2 * np.pi * 697 * np.linspace(0, 0.02, 800)) + np.sin(2 * np.pi * 1209 * np.linspace(0, 0.02, 800))), "wave", (500, 1800), 1024, 96, "mod_dtmf.png",
+     mark=[(697, "697"), (941, "941"), (1209, "1209"), (1633, "1633")])
+
+# 27. Selcall CCIR : cinq tonalités successives de 100 ms (ici 1 2 3 4 5)
+CCIR = [1981, 1124, 1197, 1275, 1358, 1446, 1540, 1640, 1747, 1860]; x = noise(N, 0.005)
+for rep_ in range(3):
+    for k, d in enumerate([1, 2, 3, 4, 5]):
+        a = int((0.3 + rep_ * 1.2 + k * 0.1) * fs); L = int(0.1 * fs); x[a:a + L] += np.sin(2 * np.pi * CCIR[d] * np.arange(L) / fs)
+plot("Selcall", x, fs, (np.arange(6), [CCIR[d] for d in (1, 2, 3, 4, 5, 5)]), "freq", (1000, 2100), 1024, 64, "mod_selcall.png", step=True)
+
+# 28. WSPR : quatre tonalités espacées de 1,46 Hz, 0,68 s par symbole, 110,6 s d'émission : un trait de 6 Hz de large
+fw = 200; Dw = 140; Nw = fw * Dw; tw = np.arange(Nw) / fw; bdw = 1.4648; syw = rng.integers(0, 4, int(Dw * bdw) + 2)
+fiw = 60 + 1.4648 * syw[(tw * bdw).astype(int)]; xw = fm_from_freq(fiw, fw) * ((tw > 10) & (tw < 120.6)) + noise(Nw, 0.3)
+xw += 0.6 * fm_from_freq(52 + 1.4648 * rng.integers(0, 4, int(Dw * bdw) + 2)[(tw * bdw).astype(int)], fw) * ((tw > 12) & (tw < 122.6))
+plot("WSPR", xw, fw, (np.arange(31), 1.4648 * np.append(syw[:30], syw[29])), "freq", (45, 70), 512, 64, "mod_wspr.png", step=True, pad=4)
+
+# 29. Texte dans le waterfall : chaque ligne d'une image devient un groupe de tonalités (« spectrum painting », fiche 33)
+from PIL import Image, ImageDraw, ImageFont
+img = Image.new("L", (120, 28), 0); ImageDraw.Draw(img).text((6, 4), "OBR 73", fill=255, font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 20))
+bm = np.array(img)[::-1].T  # colonnes = fréquences, lignes = temps (le haut du texte s'émet en premier)
+bm = np.array(img); rows_ = bm.shape[0]; x = noise(N, 0.02); Lr = N // rows_
+fr_ = np.linspace(1500, 4500, bm.shape[1])
+for r in range(rows_):
+    on = np.where(bm[r] > 100)[0]
+    if len(on): x[r * Lr:(r + 1) * Lr] += sum(np.cos(2 * np.pi * fr_[c] * t[r * Lr:(r + 1) * Lr] + c) for c in on) / 6
+plot("Texte", x, fs, (tc, np.convolve(rng.standard_normal(3000), np.ones(3) / 3, "same")), "wave", (1200, 4800), 512, 96, "mod_texte.png")
+
+# 30. Données HF modernes (VARA, Pactor, ARDOP) : salves OFDM ou PSK de 2,4 kHz, puis réponses courtes de l'autre station
+x = noise(N, 0.03); K = 40
+for a0, a1, w in ((0.1, 1.6, 2400), (1.75, 1.95, 500), (2.1, 3.6, 2400), (3.75, 3.95, 500)):
+    a, b = int(a0 * fs), int(a1 * fs); tt_ = t[a:b]
+    for k in range(K):
+        fk = FC - w / 2 + k * w / K; x[a:b] += np.cos(2 * np.pi * fk * tt_ + rng.uniform(0, 6.28) + np.pi * np.repeat(bits(int((a1 - a0) * 40) + 2), int(fs / 40))[:b - a]) / K * 3
+plot("VARA", x, fs, (tc, np.convolve(rng.standard_normal(3000), np.ones(4) / 4, "same") * ((tc % 0.5) < 0.38)), "wave", (0, 6000), 1024, 128, "mod_vara.png")
+
+# 31. Radio FM stéréo et RDS : le son démodulé contient L+R (0 - 15 kHz), le pilote 19 kHz, L-R (23 - 53 kHz) et le RDS (57 kHz)
+fb = 128000; Db = 1.5; Nb = int(fb * Db); tb_ = np.arange(Nb) / fb
+mono = np.convolve(rng.standard_normal(Nb), np.ones(9) / 9, "same") * (0.6 + 0.4 * np.sin(2 * np.pi * 1.3 * tb_))
+diff = np.convolve(rng.standard_normal(Nb), np.ones(9) / 9, "same") * 0.5
+rds = (2 * bits(int(Db * 1187.5) + 4) - 1)[(tb_ * 1187.5).astype(int)]; rds = np.convolve(rds, np.ones(40) / 40, "same")
+x = mono + 0.1 * np.sin(2 * np.pi * 19000 * tb_) + diff * np.sin(2 * np.pi * 38000 * tb_) + 0.05 * rds * np.sin(2 * np.pi * 57000 * tb_) + noise(Nb, 0.002)
+plot("MPX", x, fb, (np.linspace(0, 1, 2000), mono[:2000] + 0.1 * np.sin(2 * np.pi * 19000 * tb_[:2000])), "wave", (0, 62000), 2048, 512, "mod_mpx.png",
+     mark=[(7500, "L+R"), (19000, "19 kHz"), (38000, "L-R"), (57000, "RDS")])
+
+# 32. Signal horaire DCF77 (77,5 kHz) : la porteuse tombe à 15 % pendant 0,1 s (bit 0) ou 0,2 s (bit 1), une fois par seconde
+env = np.ones(N)
+for s_ in range(4):
+    a = int(s_ * fs); env[a:a + int(fs * (0.2 if rng.random() > 0.5 else 0.1))] = 0.15
+x = env * np.cos(2 * np.pi * FC * t) + noise(N, 0.01)
+plot("DCF77", x, fs, (t[::40], env[::40]), "env", (2800, 3200), 1024, 64, "mod_dcf77.png", pad=4)
+
+# 33. Sondeur ionosphérique (chirp sounder) : une rampe qui traverse toute la bande HF ; les échos font des traits décalés
+x = noise(N, 0.03); fi = 200 + 1400 * t
+for dl, a_ in ((0, 1.0), (0.12, 0.5), (0.3, 0.3)):
+    m_ = (t > dl) & (t < dl + 4); x += a_ * m_ * np.cos(2 * np.pi * np.cumsum(np.where(m_, 200 + 1400 * (t - dl), 0)) / fs)
+plot("Chirp", x, fs, (t[::40], 200 + 1400 * t[::40]), "freq", (0, 6000), 512, 96, "mod_chirp.png")
+
+# 34. Radar transhorizon (« woodpecker ») : impulsions répétées 10 à 50 fois par seconde, sur une large bande
+x = noise(N, 0.03)
+for k in range(int(dur * 20)):
+    a = int(k * fs / 20); L = int(fs * 0.012); tt_ = np.arange(L) / fs; x[a:a + L] += np.cos(2 * np.pi * (1000 * tt_ + 4000 * tt_ ** 2 / 0.024 * 0.5 + 1500 * tt_) + 0)
+plot("OTH", x, fs, (np.linspace(0, 0.25, 3000), np.cos(2 * np.pi * 60 * np.linspace(0, 1, 3000)) * ((np.linspace(0, 0.25, 3000) % 0.05) < 0.012)), "wave", (0, 6000), 256, 32, "mod_oth.png")
+
+# 35. Parasites d'une alimentation à découpage : un peigne de raies régulières (ici tous les 450 Hz) qui dérive, sur un fond de bruit
+x = noise(N, 0.08); f0d = 450 + 15 * np.sin(2 * np.pi * 0.2 * t)
+for h in range(1, 14):
+    x += (0.6 / h ** 0.3) * np.cos(2 * np.pi * h * np.cumsum(f0d) / fs)
+plot("Parasites", x, fs, (np.linspace(0, 0.02, 2000), np.sign(np.sin(2 * np.pi * 450 * np.linspace(0, 0.02, 2000))) * 0.7 + 0.05 * rng.standard_normal(2000)), "wave", (0, 6000), 1024, 160, "mod_parasites.png")
 print("ok", OUT)
