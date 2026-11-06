@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fiche 7 : UV Studio (d'après le manuel F4HWN et UV Studio 2.5.0)."""
+"""Fiche 7 : UV Studio (d'après le manuel F4HWN et UV Studio 2.6.0)."""
 from lib import *
 
 
@@ -9,7 +9,7 @@ def story():
     s += [Note("En bref.",
                "<b>UV Studio</b> est l'application web de F4HWN pour l'UV-K1 et l'UV-K5 V3 : <b>armel.github.io/uvstudio</b>. Elle parle directement à la radio par le câble USB "
                "(fonction Web Serial du navigateur) : rien à installer, pas de compte, les données restent sur ton ordinateur. Elle complète CHIRP (fiche 6) : "
-               "CHIRP gère les canaux, UV Studio gère le programme de la radio, sa calibration et ses applications. Version décrite : <b>2.5.0</b>.")]
+               "CHIRP gère les canaux, UV Studio gère le programme de la radio, sa calibration et ses applications. Version décrite : <b>2.6.0</b>.")]
     s += [Sp(2), H("Ce qu'il faut")]
     s += Bul([
         "Une radio <b>UV-K1 ou UV-K5 V3</b> (microcontrôleur PY32F071).",
@@ -21,7 +21,7 @@ def story():
         ["Outil", "Radio dans quel état", "Ce qu'il fait"],
         ["Live Viewer", "Allumée normalement", "Affiche l'écran de la radio (128 × 64) sur l'ordinateur, avec un clavier virtuel UV-K1 ou UV-K5 V3 ; capture d'écran. Il ne peut pas faire émettre la radio."],
         ["Journal RF", "Allumée normalement", "Sessions de réception et d'émission en direct (fréquence, durée, niveau, batterie) ; export des 512 dernières activités en CSV."],
-        ["Flash Firmware", "Mode DFU", "Installe un firmware du catalogue (éditions stables, version de développement, firmware d'origine) ou un fichier .bin ; propose le pilote CHIRP de la version."],
+        ["Flash Firmware", "Mode DFU", "Installe un firmware du catalogue (éditions stables F4HWN ; plus de version de développement ni de firmware d'origine depuis la 2.6.0) ou un fichier .bin ; propose le pilote CHIRP de la version."],
         ["Firmware Slots", "Allumée normalement", "Gère les emplacements multiboot 1 à 4 : écrire un firmware, le nommer (15 caractères), effacer le firmware ou sa configuration (fiche K02)."],
         ["Calibration", "Allumée normalement", "Sauvegarde et restauration de la calibration. À n'utiliser qu'avec la même radio."],
         ["Logo de démarrage", "Allumée normalement", "Lire, convertir et écrire l'image affichée à l'allumage."],
@@ -39,8 +39,9 @@ def story():
         ["Image CHIRP", "Canaux et réglages", "Avant chaque mise à jour ; ne remplace pas la calibration"],
         ["External Flash (UV Studio)", "Toute la flash externe : configurations, emplacements, applications, journaux, logo", "Avant des essais de multiboot ou d'applications"],
     ], [2.0, 3.4, 2.6])]
-    s += [H("Nouveautés des versions 2.4.0 et 2.5.0")]
+    s += [H("Nouveautés des versions 2.4.0 à 2.6.0")]
     s += Bul([
+        "<b>2.6.0</b> : le catalogue de Flash Firmware ne propose plus que les éditions stables F4HWN. La version de développement et le firmware Quansheng d'origine en sont retirés : pour revenir au firmware d'usine, passe par <b>Factory reset</b> (Labs).",
         "<b>2.5.0</b> : après un flash, UV Studio attend que la radio redémarre et la retrouve tout seul. Si le navigateur demande « Sélectionner la radio », choisis son port USB (absente de la liste : débranche et rebranche le câble). Si elle ne répond pas, éteins-la puis rallume-la normalement, sans PTT.",
         "Un firmware <b>v7</b> ne peut s'installer dans un emplacement multiboot que si le firmware principal est déjà en 7.0 ou plus : UV Studio le bloque et le signale.",
         "Les pavés d'applications affichent un lien vers le manuel de l'application.",
@@ -57,7 +58,7 @@ def story():
         ["Après un flash, « Sélectionner la radio »", "Clique et choisis le port USB de la radio ; si elle ne répond pas, éteins-la et rallume-la normalement (sans PTT)"],
         ["Une application refuse de s'installer", "Choisis le catalogue de la version du firmware installé ; réinstalle les applications après une mise à jour"],
     ], [2.4, 5.6])]
-    s += [P("Source : manuel F4HWN (armel.github.io/manual, page UV Studio) et UV Studio 2.5.0, vérifiés le 6 novembre 2026. Les outils évoluent avec chaque version : le panneau Help de l'application donne les raccourcis à jour.", st_cap)]
+    s += [P("Source : manuel F4HWN (armel.github.io/manual, page UV Studio) et UV Studio 2.6.0, vérifiés le 6 novembre 2026. Les outils évoluent avec chaque version : le panneau Help de l'application donne les raccourcis à jour.", st_cap)]
     import ckit as _ckit
     s += _ckit.story()
     return s

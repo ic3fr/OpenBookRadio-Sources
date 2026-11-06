@@ -1,0 +1,63 @@
+# -*- coding: utf-8 -*-
+"""Fiche 7 : UV Studio (d'après le manuel F4HWN et UV Studio 2.5.0)."""
+from lib import *
+
+
+def story():
+    s = []
+    s += Fiche("7", 0, "7", "UV Studio", "L'atelier de la radio dans le navigateur : flasher, sauvegarder, voir l'écran, installer les applications", "vérifié en ligne")
+    s += [Note("En bref.",
+               "<b>UV Studio</b> est l'application web de F4HWN pour l'UV-K1 et l'UV-K5 V3 : <b>armel.github.io/uvstudio</b>. Elle parle directement à la radio par le câble USB "
+               "(fonction Web Serial du navigateur) : rien à installer, pas de compte, les données restent sur ton ordinateur. Elle complète CHIRP (fiche 6) : "
+               "CHIRP gère les canaux, UV Studio gère le programme de la radio, sa calibration et ses applications. Version décrite : <b>2.5.0</b>.")]
+    s += [Sp(2), H("Ce qu'il faut")]
+    s += Bul([
+        "Une radio <b>UV-K1 ou UV-K5 V3</b> (microcontrôleur PY32F071).",
+        "Un <b>câble USB-C de données</b> (pas un simple câble de charge), ou un câble USB-série de type Baofeng / Kenwood.",
+        "Un <b>navigateur d'ordinateur</b> qui gère Web Serial : Chrome, Edge, Brave, Opera, ou Firefox 151 et plus. Pas Safari, ni un téléphone.",
+    ])
+    s += [H("Les outils")]
+    s += [Tab([
+        ["Outil", "Radio dans quel état", "Ce qu'il fait"],
+        ["Live Viewer", "Allumée normalement", "Affiche l'écran de la radio (128 × 64) sur l'ordinateur, avec un clavier virtuel UV-K1 ou UV-K5 V3 ; capture d'écran. Il ne peut pas faire émettre la radio."],
+        ["Journal RF", "Allumée normalement", "Sessions de réception et d'émission en direct (fréquence, durée, niveau, batterie) ; export des 512 dernières activités en CSV."],
+        ["Flash Firmware", "Mode DFU", "Installe un firmware du catalogue (éditions stables, version de développement, firmware d'origine) ou un fichier .bin ; propose le pilote CHIRP de la version."],
+        ["Firmware Slots", "Allumée normalement", "Gère les emplacements multiboot 1 à 4 : écrire un firmware, le nommer (15 caractères), effacer le firmware ou sa configuration (fiche K02)."],
+        ["Calibration", "Allumée normalement", "Sauvegarde et restauration de la calibration. À n'utiliser qu'avec la même radio."],
+        ["Logo de démarrage", "Allumée normalement", "Lire, convertir et écrire l'image affichée à l'allumage."],
+        ["Apps", "Labs, allumée", "Installe et retire les applications overlay : catalogue officiel de la version, onglet Community (fiche K21b) ou fichier .app ; lien vers le manuel de chaque application."],
+        ["External Flash", "Labs 6.1.0 ou plus", "Sauvegarde complète de la mémoire flash externe (2 Mio) et restauration ; la calibration de la radio est toujours préservée."],
+        ["Factory reset", "Labs, puis DFU", "Retour guidé au firmware Quansheng d'origine pour l'UV-K1 ou l'UV-K5 V3."],
+    ], [1.4, 1.5, 5.1])]
+    s += [H("Entrer en mode DFU (pour flasher)")]
+    s += [P("Radio éteinte, <b>maintiens PTT</b> et allume-la sans relâcher ; relâche PTT, puis branche (ou rebranche) le câble. L'écran reste noir : c'est normal. "
+            "Ouvre Flash Firmware, choisis le firmware, clique sur Flash et sélectionne le port série. Ne débranche rien avant la fin et le redémarrage (récupération après un échec : fiche K03).")]
+    s += [H("Quelle sauvegarde pour quoi ?")]
+    s += [Tab([
+        ["Sauvegarde", "Contenu", "Quand"],
+        ["Calibration (UV Studio)", "Réglages d'usine de ta radio", "Tout de suite, avant le premier flash ; à garder précieusement"],
+        ["Image CHIRP", "Canaux et réglages", "Avant chaque mise à jour ; ne remplace pas la calibration"],
+        ["External Flash (UV Studio)", "Toute la flash externe : configurations, emplacements, applications, journaux, logo", "Avant des essais de multiboot ou d'applications"],
+    ], [2.0, 3.4, 2.6])]
+    s += [H("Nouveautés des versions 2.4.0 et 2.5.0")]
+    s += Bul([
+        "<b>2.5.0</b> : après un flash, UV Studio attend que la radio redémarre et la retrouve tout seul. Si le navigateur demande « Sélectionner la radio », choisis son port USB (absente de la liste : débranche et rebranche le câble). Si elle ne répond pas, éteins-la puis rallume-la normalement, sans PTT.",
+        "Un firmware <b>v7</b> ne peut s'installer dans un emplacement multiboot que si le firmware principal est déjà en 7.0 ou plus : UV Studio le bloque et le signale.",
+        "Les pavés d'applications affichent un lien vers le manuel de l'application.",
+        "Flash Map (application) montre aussi les registres de sécurité de la flash.",
+        "UV Studio est déjà prêt pour la V7 : il gère <b>64 emplacements d'applications</b> avec un firmware 7.0 ou plus (48 avant), installe la zone de données du firmware (polices, textes des menus) avec l'image, "
+        "et contrôle le <b>niveau d'API</b> de chaque application (niveau 4 pour la V7 : fiche K11). Une application trop récente pour le firmware est refusée avec un message.",
+    ])
+    s += [H("Si ça ne marche pas")]
+    s += [Tab([
+        ["Symptôme", "Que faire"],
+        ["Aucun port proposé", "Câble de données, autre port USB, navigateur compatible ; sous Linux, droits sur le port série (groupe dialout)"],
+        ["Le flash ne démarre pas", "La radio doit être en mode DFU (écran noir), pas allumée normalement"],
+        ["Les autres outils ne répondent pas", "Ils demandent la radio allumée normalement, pas en DFU"],
+        ["Après un flash, « Sélectionner la radio »", "Clique et choisis le port USB de la radio ; si elle ne répond pas, éteins-la et rallume-la normalement (sans PTT)"],
+        ["Une application refuse de s'installer", "Choisis le catalogue de la version du firmware installé ; réinstalle les applications après une mise à jour"],
+    ], [2.4, 5.6])]
+    s += [P("Source : manuel F4HWN (armel.github.io/manual, page UV Studio) et UV Studio 2.5.0, vérifiés le 6 novembre 2026. Les outils évoluent avec chaque version : le panneau Help de l'application donne les raccourcis à jour.", st_cap)]
+    import ckit as _ckit
+    s += _ckit.story()
+    return s

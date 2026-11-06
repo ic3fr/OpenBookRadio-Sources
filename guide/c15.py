@@ -35,7 +35,7 @@ EXTRA = [
     ("cwmemedit", "CW Mem Edit", "Modifie l'indicatif et les messages utilisés par CW Mem"),
     ("cwqsoauto", "CW QSO Auto (émission)", "Envoie et répète automatiquement 16 messages Morse personnalisables pour les contacts CW"),
     ("cwtrainer", "CW Trainer", "Apprend et fait pratiquer le Morse : manipulation libre avec décodage en direct, exercices de copie et d'écoute-répétition"),
-    ("scan406", "Scan 406", "Balaie les onze canaux Cospas-Sarsat 406 MHz et passe les salves de balises de première génération à EPIRB 406 (fiche 25). Version 1.5 (branche v7) : une balise proche, qui déborde sur tous les canaux, est rattachée à son vrai canal ; une porteuse continue est traitée comme un brouillage"),
+    ("scan406", "Scan 406", "Balaie les onze canaux Cospas-Sarsat 406 MHz et passe les salves de balises de première génération à EPIRB 406 (fiche 25). Version 1.8 (branche v7) : une balise proche, qui déborde sur tous les canaux, est rattachée à son vrai canal ; une porteuse continue est traitée comme un brouillage ; la touche 1 ajoute la veille de la sirène des balises ELT ou PLB sur 121,500 et 121,375 MHz (exercices), avec passage à Sig Finder. Un filtre coupe-bande FM (88-108 MHz) entre l'antenne et la radio aide beaucoup sur 121 MHz"),
     ("sondemrz", "Sonde MRZ", "Décode les radiosondes MRZ-N1 / MP3-H1 : identifiant, position, altitude, température, humidité, vitesse et cap (fiche 18)"),
 ]
 
@@ -98,10 +98,12 @@ COMMUNITY = [
     ("bandscan", "BandScan", "atakusi", "1.0", "Scanner UHF « large bande » avec AM.", NOKEYS, False),
     ("flexrx", "FLEX RX", "Bob Strijk", "0.1", "Reçoit les messages P2000 néerlandais (bipeurs des secours, protocole FLEX, proche du POCSAG : fiche 37).", NOKEYS, False),
     ("horusrx", "Horus RX", "Alex", "0.3", "Reçoit la télémétrie Horus Binary (4FSK) des ballons stratosphériques amateurs : position, altitude, synchro et CRC (fiche 18).", NOKEYS, False),
+    ("cwtxrx", "CW Tx Rx (émission)", "BernieMad", "1.2", "Émission et réception du Morse dans une seule application : texte tapé envoyé en CW, vitesse en mots par minute.", "PTT : émettre · MENU : mode · F : réception · * : effacer", True),
     ("cbskaner", "CBSkaner", "SP6HAX", "1.0", "Scanner CB pour l'UV-K1.", NOKEYS, False),
     ("invaudio", "InvAudio", "DO7OO", "1.2.1", "Inverseur audio, de 2 kHz à 5 kHz.", NOKEYS, None),
     ("messenger", "MESSENGER", "Claudiu Panga", "1.6", "Envoie et reçoit de courts messages par modem FSK. Annoncée pour un firmware « ReFleX v6.3.0 » (non identifié).", "MENU : écrire / envoyer · 0 : espace · * : ABC / abc / 123 · F : effacer · EXIT : quitter", True),
     ("noisefind", "NOISE FIND", "Claudiu Panga", "1.7", "Chasse aux parasites : le bip s'accélère et monte en approchant de la source ; surveille 8 fréquences fixes, sans accord. Annoncée pour « ReFleX v6.3.0 ».", NOKEYS, False),
+    ("rttyrx", "RTTY RX", "Alex", "0.1", "Décode le RTTY (ASCII ou Baudot, 45 à 300 bauds, shift automatique), avec la télémétrie UKHAS des ballons et le passage de la position à QR Map (fiche 18).", NOKEYS, False),
     ("temp433", "Temp 433", "Maciekbac", "0.4", "Lit les capteurs sans fil de température et d'humidité sur 433 MHz (Nexus, inFactory, Rubicson, Bresser, Auriol et autres).", NOKEYS, False),
     ("wrcx212cb40", "WRCX212 CB-40", "WRCX212", "0.3", "Récepteur CB expérimental de 40 canaux en AM, FM et BLU, avec balayage et squelch ; émission bloquée.", "M : mode · 5 : scan · * : écoute (MON)", False),
 ]

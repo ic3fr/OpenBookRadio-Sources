@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Sheet 7: UV Studio (based on the F4HWN manual and UV Studio 2.5.0)."""
+"""Sheet 7: UV Studio (based on the F4HWN manual and UV Studio 2.6.0)."""
 from lib import *
 
 
@@ -9,7 +9,7 @@ def story():
     s += [Note("In short.",
                "<b>UV Studio</b> is F4HWN's web app for the UV-K1 and UV-K5 V3: <b>armel.github.io/uvstudio</b>. It talks directly to the radio over the USB cable "
                "(the browser's Web Serial feature): nothing to install, no account, the data stays on your computer. It complements CHIRP (sheet 6): "
-               "CHIRP handles the channels, UV Studio handles the radio's program, its calibration and its apps. Version described: <b>2.5.0</b>.")]
+               "CHIRP handles the channels, UV Studio handles the radio's program, its calibration and its apps. Version described: <b>2.6.0</b>.")]
     s += [Sp(2), H("What you need")]
     s += Bul([
         "A <b>UV-K1 or UV-K5 V3</b> radio (PY32F071 microcontroller).",
@@ -21,7 +21,7 @@ def story():
         ["Tool", "Radio state", "What it does"],
         ["Live Viewer", "Switched on normally", "Shows the radio's screen (128 × 64) on the computer, with a virtual UV-K1 or UV-K5 V3 keypad; screenshot. It cannot make the radio transmit."],
         ["RF log", "Switched on normally", "Live receive and transmit sessions (frequency, duration, level, battery); export of the last 512 activities as CSV."],
-        ["Flash Firmware", "DFU mode", "Installs a firmware from the catalog (stable editions, development version, original firmware) or a .bin file; offers the CHIRP driver for the version."],
+        ["Flash Firmware", "DFU mode", "Installs a firmware from the catalog (stable F4HWN editions; no development version or original firmware since 2.6.0) or a .bin file; offers the CHIRP driver for the version."],
         ["Firmware Slots", "Switched on normally", "Manages multiboot slots 1 to 4: write a firmware, name it (15 characters), erase the firmware or its configuration (sheet K02)."],
         ["Calibration", "Switched on normally", "Backup and restore of the calibration. Only use it with the same radio."],
         ["Boot logo", "Switched on normally", "Read, convert and write the image shown at power-on."],
@@ -39,8 +39,9 @@ def story():
         ["CHIRP image", "Channels and settings", "Before each update; does not replace the calibration"],
         ["External Flash (UV Studio)", "The whole external flash: configurations, slots, apps, logs, logo", "Before trying multiboot or apps"],
     ], [2.0, 3.4, 2.6])]
-    s += [H("What is new in versions 2.4.0 and 2.5.0")]
+    s += [H("What is new in versions 2.4.0 to 2.6.0")]
     s += Bul([
+        "<b>2.6.0</b>: the Flash Firmware catalog now offers only the stable F4HWN editions. The development version and the original Quansheng firmware are removed: to go back to the factory firmware, use <b>Factory reset</b> (Labs).",
         "<b>2.5.0</b>: after a flash, UV Studio waits for the radio to restart and finds it by itself. If the browser asks you to “Select the radio”, choose its USB port (not in the list: unplug and replug the cable). If it does not answer, switch it off, then on again normally, without PTT.",
         "A <b>v7</b> firmware can only be installed in a multiboot slot if the main firmware is already 7.0 or later: UV Studio blocks it and says so.",
         "App tiles show a link to the app's manual.",
@@ -57,7 +58,7 @@ def story():
         ["After a flash, “Select the radio”", "Click and choose the radio's USB port; if it does not answer, switch it off and on again normally (without PTT)"],
         ["An app refuses to install", "Choose the catalog for the installed firmware version; reinstall apps after an update"],
     ], [2.4, 5.6])]
-    s += [P("Source: F4HWN manual (armel.github.io/manual, UV Studio page) and UV Studio 2.5.0, checked on 6 November 2026. The tools change with each version: the app's Help panel gives the current shortcuts.", st_cap)]
+    s += [P("Source: F4HWN manual (armel.github.io/manual, UV Studio page) and UV Studio 2.6.0, checked on 6 November 2026. The tools change with each version: the app's Help panel gives the current shortcuts.", st_cap)]
     import ckit as _ckit
     s += _ckit.story()
     return s

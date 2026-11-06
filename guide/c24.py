@@ -48,7 +48,7 @@ def story():
     ], [1.3, 2.4, 4, 0.8])]
     s += [H("Flasher et sauvegarder")]
     s += Bul([
-        "<b>UV Studio</b> (armel.github.io/uvstudio, version 2.5.0, fiche 7), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
+        "<b>UV Studio</b> (armel.github.io/uvstudio, version 2.6.0, fiche 7), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
         "<b>Sauvegarde de la calibration tout de suite après le premier flash.</b> Elle est propre à ta radio et se restaure avant de revenir au firmware d'origine.",
         "<b>CHIRP</b> (fiche 6) : utilise le pilote livré avec la version flashée (pilote GOGUFW pour GOGUFW). Un pilote d'une autre version lit mal les réglages.",
         "<b>quansheng_toolkit</b> (libre, Apache 2.0) : lecture et écriture des canaux, calibration et flash DFU avec liste de firmwares compatibles.",

@@ -29,7 +29,7 @@ def story():
         ["POCSAG RX", "NAV : défile, puis page suivante · * : vue compacte · 1 : audio brut · 2 : efface · 3 : détails ou statistiques · 4 : conserve les pages à tonalité seule (FM large, 10 pages)"],
     ])
     s += T("Radiosondes", [
-        ["Sonde M10, M20, RS41", "1 : haut-parleur · 2 (F puis 2) : +5 / -5 kHz, ±50 kHz · 3 (F puis 3) : atténuation suivante / précédente · 4 : retour à la fréquence du VFO · 5 : bip de décodage · EXIT : restaure le VFO. M10 : trames standard 0x9F seulement ; RS41 : ni température, ni humidité, ni pression, et signal propre nécessaire (pas de correction d'erreurs)"],
+        ["Sonde M10, M20, RS41", "1 : haut-parleur · 2 (F puis 2) : +5 / -5 kHz, ±50 kHz · 3 (F puis 3) : atténuation suivante / précédente · 4 : retour à la fréquence du VFO · 5 : bip de décodage · 7 : position en QR code (QR Map, version 0.8 de la branche v7) · EXIT : restaure le VFO. M10 : trames standard 0x9F seulement ; RS41 : ni température, ni humidité, ni pression, et signal propre nécessaire (pas de correction d'erreurs) ; la version 0.8 décode aussi les RS41 à carte RSM415 (firmware 20701), lancées par exemple à Sofia depuis avril 2026"],
         ["GeoNav", "M dans une application de sonde (M10, M20 ou RS41) ouvre GeoNav ; EXIT revient à la sonde. Position « maison » prise dans APRS Edit. La réception est en pause pendant GeoNav"],
     ])
     s += T("APRS et KISS", [
