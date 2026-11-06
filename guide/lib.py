@@ -427,9 +427,11 @@ BANNERS = {"2": ("ia_02_reglages.jpg", .64), "5": ("ia_05_signal.jpg", .60), "10
            "diy01": ("ia_diy01_atelier.jpg", .59), "diy16": ("ia_diy16_solaire.jpg", .66)}
 # présentation : 1 = pleine largeur 40 mm, légende sur l'image ; 2 = pleine largeur 32 mm avec fondu vers le blanc ;
 # 3 = pleine largeur 45 mm, filet couleur du chapitre dessous et légende sous l'image
-# 4 (choix de l'auteur, 6/11) = version 2 collée sous l'en-tête bleu, filet couleur du chapitre, sans frise ni numéro sur cette page
+# 4 (choix de l'auteur, 6/11) = modèle 1 collé sous l'en-tête bleu, filet couleur du chapitre, sans frise ni numéro sur cette page
 BANNER_STYLE = int(os.environ.get("OBR_BANNER_STYLE", "4"))
-BANNER_H = {1: 40, 2: 32, 3: 45, 4: 32}
+# 4 = modèle 1 (40 mm, sans fondu, légende blanche sur l'image) collé sous l'en-tête, filet de 1,2 mm + 1 point
+BANNER_H = {1: 40, 2: 32, 3: 45, 4: 40}
+BANNER_LINE = 1.2 * mm + 1
 
 
 def _banner_file(key, ratio):
@@ -450,7 +452,7 @@ class Banner(Flowable):
 
     def wrap(self, aw, ah):
         if self.st == 4:  # l'image est dessinée par draw_page ; ici on réserve la place sous l'en-tête (25 + 1,2 + 32 mm, cadre à 34 mm)
-            return aw, (25 + 1.2 + self.ih / mm - 34 + 3) * mm
+            return aw, 25 * mm + BANNER_LINE + self.ih - 34 * mm + 3 * mm
         return aw, self.ih + self.capg
 
     def draw(self):
@@ -528,14 +530,10 @@ def draw_page(c, doc):
         col = colors.HexColor("#F9A825")
     _bk = STATE.get("banner_pg", {}).get(c.getPageNumber()) if BANNER_STYLE == 4 else None
     if _bk:  # page avec bandeau collé à l'en-tête : un filet de la couleur du chapitre, puis l'image (pas de frise ni de numéro)
-        y0 = PH - band_h; lh = 1.2 * mm; ih = BANNER_H[4] * mm; yi = y0 - lh - ih
+        y0 = PH - band_h; lh = BANNER_LINE; ih = BANNER_H[4] * mm; yi = y0 - lh - ih
         c.setFillColor(col); c.rect(0, y0 - lh, W, lh, stroke=0, fill=1)
         c.drawImage(_banner_file(_bk, W / ih), 0, yi, W, ih)
-        n_ = 28
-        for k in range(n_):
-            a_ = (1 - k / n_) ** 1.6
-            c.setFillColor(colors.Color(1, 1, 1, alpha=a_)); c.rect(0, yi + k * ih * 0.45 / n_, W, ih * 0.45 / n_ + 0.2, stroke=0, fill=1)
-        c.setFont("DV", 5.6); c.setFillColor(GREY); c.drawRightString(W - 12 * mm, yi + 1 * mm, BANNER_CAP)
+        c.setFont("DV", 5.6); c.setFillColor(colors.Color(1, 1, 1, alpha=0.85)); c.drawRightString(W - 12 * mm, yi + 2 * mm, BANNER_CAP)
         _ord = []
     else:
         _ord = cur_order()
