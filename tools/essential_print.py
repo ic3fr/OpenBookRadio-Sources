@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""EssentialPrint : page de garde + 12 pages tirées du livre Lite (fiche 1 page 1, fiches 9, 10 région 1, 24, 25, 39).
+"""EssentialPrint : page de garde + 13 pages tirées du livre Lite (fiche 1 page 1, fiche 5 bis page 1, fiches 9, 10 région 1, 24, 25, 39).
 Usage : python3 essential_print.py LIVRE_LITE.pdf SORTIE.pdf VERSION"""
 import sys, io, pypdf
 from reportlab.pdfgen import canvas
@@ -31,6 +31,7 @@ def span(prefix, first_only=False):
 
 
 SEL = [("Fiche 1 ", True, "Ondes, propagation et antennes (première page : le spectre et la carte)"),
+       ("Fiche 5 bis", True, "Visualiser un signal (page 1 : la méthode et le tableau)"),
        ("Fiche 9 ", False, "Bandes radioamateur"),
        ("Fiche 10 · Bandes broadcast", False, "Bandes broadcast, région 1 (Europe, Afrique)"),
        ("Fiche 24 ", False, "Fréquences d'urgence"),
@@ -38,7 +39,7 @@ SEL = [("Fiche 1 ", True, "Ondes, propagation et antennes (première page : le s
        ("Fiche 39 ", False, "Morse, alphabet, codes Q et CB, préfixes")]
 pages, rows = [], []
 for pre, fo, lab in SEL:
-    k, pp = span(pre, fo); n = pre.split()[1]
+    k, pp = span(pre, fo); n = pre[6:].split(" ·")[0].strip()
     rows.append((n, lab, len(pp))); pages += pp
 NAVY = colors.HexColor("#0B2A4A")
 b = io.BytesIO(); c = canvas.Canvas(b, pagesize=A4); W, H = A4
@@ -50,9 +51,9 @@ c.drawString(20 * mm, H - 49 * mm, f"{len(pages)} pages à afficher au-dessus du
 c.setFillColor(NAVY); c.setFont("DV-B", 12); y = H - 78 * mm
 c.drawString(20 * mm, y, "Ce qu'il y a dedans, et d'où ça vient"); y -= 10 * mm
 for n, lab, k in rows:
-    c.setFillColor(colors.HexColor("#FF8A3D")); c.roundRect(20 * mm, y - 2.2 * mm, 16 * mm, 7 * mm, 1.5 * mm, stroke=0, fill=1)
-    c.setFillColor(colors.white); c.setFont("DV-B", 9.5); c.drawCentredString(28 * mm, y, "Fiche " + n)
-    c.setFillColor(NAVY); c.setFont("DV", 10.5); c.drawString(41 * mm, y, lab)
+    c.setFillColor(colors.HexColor("#FF8A3D")); c.roundRect(20 * mm, y - 2.2 * mm, 21 * mm, 7 * mm, 1.5 * mm, stroke=0, fill=1)
+    c.setFillColor(colors.white); c.setFont("DV-B", 9.5); c.drawCentredString(30.5 * mm, y, "Fiche " + n)
+    c.setFillColor(NAVY); c.setFont("DV", 10.5); c.drawString(45 * mm, y, lab)
     c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 9); c.drawRightString(W - 20 * mm, y, f"{k} page{'s' if k > 1 else ''}")
     y -= 11 * mm
 c.setFillColor(colors.HexColor("#2A213F")); c.setFont("DV", 9.5); y -= 4 * mm
