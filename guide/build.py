@@ -1,3 +1,4 @@
+import os
 # -*- coding: utf-8 -*-
 import sys, importlib
 sys.path.insert(0, "/tmp/claude-0/-home-claude/c286c674-8a19-5d80-a5e6-63610786f621/scratchpad")
@@ -89,3 +90,6 @@ n = build()
 STATE["total"] = n
 n2 = build()
 print("pages:", n2, STATE["pages"])
+if os.environ.get("OBR_PAGES_OUT"):
+    import json
+    json.dump(STATE["pages"], open(os.environ["OBR_PAGES_OUT"], "w"))

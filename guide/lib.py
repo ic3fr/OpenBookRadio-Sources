@@ -366,8 +366,110 @@ class Marker(Flowable):
 
 def Fiche(key, ch, num, title, sub, badge):
     """Début de fiche : saut de page + marqueur ; fixe la couleur de chapitre pour la suite."""
+    out = []
+    if BUILD.pop("fill_prev", None):  # la fiche précédente a été allongée par son bandeau : on remplit le vide de sa dernière page
+        out.append(FillNotes())
     BUILD["ch"] = ch
-    return [PageBreak(), Marker(key, ch, num, title, sub, badge)]
+    out += [PageBreak(), Marker(key, ch, num, title, sub, badge)]
+    if BANNER_ON and key in BANNERS and DOC != "booklet" and os.path.exists(IMG + "ia/src/" + BANNERS[key][0]):
+        if _grew(key):
+            BUILD["fill_prev"] = True
+        out += [Banner(key), Spacer(1, 2.5 * mm)]
+    return out
+
+
+# Bandeaux seulement dans le livre plein poids (OBR_BANNERS=1) ; jamais dans la Lite, l'EssentialPrint, l'EPUB ni les livrets.
+BANNER_ON = os.environ.get("OBR_BANNERS", "0") == "1"
+# Pages de départ des fiches relevées par la construction sans bandeaux (OBR_PAGES_OUT), pour savoir quelles fiches s'allongent.
+import json as _json
+try:
+    PAGES_REF = _json.load(open(os.environ["OBR_PAGES_REF"])) if os.environ.get("OBR_PAGES_REF") else {}
+except Exception:
+    PAGES_REF = {}
+
+
+def _len(key, pages):
+    if key not in pages:
+        return None
+    p = pages[key]; nxt = [v for v in pages.values() if v > p]
+    return (min(nxt) - p) if nxt else None
+
+
+def _grew(key):
+    a, b = _len(key, PAGES_REF), _len(key, STATE.get("pages", {}))
+    return a is not None and b is not None and b > a
+
+
+class FillNotes(Flowable):
+    """Zone « Notes personnelles » qui remplit le bas de la dernière page d'une fiche (rien si la place manque)."""
+    def wrap(self, aw, ah):
+        self.w = aw; self.h = ah - 1 * mm if ah > 32 * mm else 0
+        return aw, self.h
+
+    def draw(self):
+        if not self.h:
+            return
+        c = self.canv; top = self.h - 6 * mm
+        c.setFont("DV-B", 11); c.setFillColor(cc()); c.drawString(0, top, "Notes personnelles")
+        c.setStrokeColor(RULE); c.setLineWidth(0.4); y = top - 8 * mm
+        while y > 2 * mm:
+            c.line(0, y, self.w, y); y -= 7.5 * mm
+
+
+# Bandeaux d'illustration en haut de fiche (images IA de l'auteur, 6/11/2026, recadrées en 3,4:1 ; 7 bis en 3:2)
+BANNER_CAP = "Illustration générée par IA"
+# fichier, centre vertical du recadrage (fraction de la hauteur de l'image d'origine)
+BANNERS = {"2": ("ia_02_reglages.jpg", .64), "5": ("ia_05_signal.jpg", .60), "10": ("ia_10_broadcast.jpg", .74),
+           "11": ("ia_11_radio_libre.jpg", .63), "12": ("ia_12_aviation.jpg", .55), "17": ("ia_17_marine.jpg", .55),
+           "24": ("ia_24_urgence.jpg", .54), "25": ("ia_25_balise.jpg", .74), "29": ("ia_29_aprs.jpg", .64),
+           "31": ("ia_31_sstv.jpg", .37), "32": ("ia_32_fax_meteo.jpg", .66), "34": ("ia_34_satcom.jpg", .60),
+           "39": ("ia_39_morse.jpg", .66), "7bis": ("ia_07bis_kit.jpg", .28), "r02": ("ia_r02_pace.jpg", .61),
+           "diy01": ("ia_diy01_atelier.jpg", .59), "diy16": ("ia_diy16_solaire.jpg", .66)}
+# présentation : 1 = pleine largeur 40 mm, légende sur l'image ; 2 = pleine largeur 32 mm avec fondu vers le blanc ;
+# 3 = pleine largeur 45 mm, filet couleur du chapitre dessous et légende sous l'image
+# 4 (choix de l'auteur, 6/11) = version 2 collée sous l'en-tête bleu, filet couleur du chapitre, sans frise ni numéro sur cette page
+BANNER_STYLE = int(os.environ.get("OBR_BANNER_STYLE", "4"))
+BANNER_H = {1: 40, 2: 32, 3: 45, 4: 32}
+
+
+def _banner_file(key, ratio):
+    f, cy = BANNERS[key]
+    out = IMG + "ia/c/%s_%d.jpg" % (f[:-4], round(ratio * 100))
+    if not os.path.exists(out):
+        im = PILImage.open(IMG + "ia/src/" + f).convert("RGB"); w, h = im.size
+        ch = min(h, int(w / ratio)); y0 = max(0, min(h - ch, int(cy * h - ch / 2)))
+        im.crop((0, y0, w, y0 + ch)).save(out, quality=86)
+    return out
+
+
+class Banner(Flowable):
+    """Bandeau d'image sur toute la largeur de la page, juste sous l'en-tête de fiche."""
+    def __init__(self, key):
+        Flowable.__init__(self); self.key = key; self.st = BANNER_STYLE; self.ih = BANNER_H[self.st] * mm
+        self.capg = 4 * mm if self.st == 3 else 0
+
+    def wrap(self, aw, ah):
+        if self.st == 4:  # l'image est dessinée par draw_page ; ici on réserve la place sous l'en-tête (25 + 1,2 + 32 mm, cadre à 34 mm)
+            return aw, (25 + 1.2 + self.ih / mm - 34 + 3) * mm
+        return aw, self.ih + self.capg
+
+    def draw(self):
+        c = self.canv; x0 = -MX; y = self.capg
+        if self.st == 4:
+            STATE.setdefault("banner_pg", {})[c.getPageNumber()] = self.key
+            return
+        c.drawImage(_banner_file(self.key, W / self.ih), x0, y, W, self.ih)
+        if self.st == 2:  # fondu vers le blanc en bas
+            n = 28
+            for k in range(n):
+                a = (1 - k / n) ** 1.6
+                c.setFillColor(colors.Color(1, 1, 1, alpha=a)); c.rect(x0, y + k * self.ih * 0.45 / n, W, self.ih * 0.45 / n + 0.2, stroke=0, fill=1)
+        if self.st in (1, 2):
+            c.setFont("DV", 5.6); c.setFillColor(colors.Color(1, 1, 1, alpha=0.85) if self.st == 1 else GREY)
+            c.drawRightString(x0 + W - 12 * mm, y + (2 * mm if self.st == 1 else 1 * mm), BANNER_CAP)
+        if self.st == 3:
+            c.setFillColor(cc()); c.rect(x0, y - 0.9 * mm, W, 0.9 * mm, stroke=0, fill=1)
+            c.setFont("DV", 6); c.setFillColor(GREY); c.drawRightString(FW, 0.6 * mm, BANNER_CAP)
 
 
 def draw_page(c, doc):
@@ -424,9 +526,21 @@ def draw_page(c, doc):
         c.drawString(MX, PH - 14 * mm, "Guide d'écoute radio")
         foot = "Guide d'écoute radio"
         col = colors.HexColor("#F9A825")
+    _bk = STATE.get("banner_pg", {}).get(c.getPageNumber()) if BANNER_STYLE == 4 else None
+    if _bk:  # page avec bandeau collé à l'en-tête : un filet de la couleur du chapitre, puis l'image (pas de frise ni de numéro)
+        y0 = PH - band_h; lh = 1.2 * mm; ih = BANNER_H[4] * mm; yi = y0 - lh - ih
+        c.setFillColor(col); c.rect(0, y0 - lh, W, lh, stroke=0, fill=1)
+        c.drawImage(_banner_file(_bk, W / ih), 0, yi, W, ih)
+        n_ = 28
+        for k in range(n_):
+            a_ = (1 - k / n_) ** 1.6
+            c.setFillColor(colors.Color(1, 1, 1, alpha=a_)); c.rect(0, yi + k * ih * 0.45 / n_, W, ih * 0.45 / n_ + 0.2, stroke=0, fill=1)
+        c.setFont("DV", 5.6); c.setFillColor(GREY); c.drawRightString(W - 12 * mm, yi + 1 * mm, BANNER_CAP)
+        _ord = []
+    else:
+        _ord = cur_order()
     # frise : une couleur par chapitre, le chapitre courant en plus grand
-    _ord = cur_order()
-    n = len(_ord)
+    n = len(_ord) or 1
     gap = 1.1 * mm
     seg = (FW - gap * (n - 1)) / n
     y0 = PH - band_h

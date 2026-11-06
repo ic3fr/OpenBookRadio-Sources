@@ -19,8 +19,12 @@ Ce dépôt ne contient **ni les PDF, ni les EPUB, ni les ZIP générés, ni les 
 ## Construire le livre (français)
 ```
 cd guide
-OBR_DOC=all python3 build.py OUT.pdf c1 c2 c3 c4 c5 c17 c19 c21 c6 c7 c8 cnum c9 celec c16 c20 c23 c26 cpaddle cpont ccable c22 @uvk c24 cspectre c14 c15 ck1view @man cman
-python3 ../reduce_pdf.py OUT.pdf OUT-Lite.pdf
+M="c1 c2 c3 c4 c5 c17 c19 c21 c6 c7 c8 cnum c9 celec c16 c20 c23 c26 cpaddle cpont ccable c22 @uvk c24 cspectre c14 c15 ck1view @man cman"
+# 1) sans bandeaux d'images (source de la Lite et de l'EssentialPrint), relève les pages des fiches
+OBR_DOC=all OBR_PAGES_OUT=ref.json python3 build.py Lite-brut.pdf $M
+python3 ../reduce_pdf.py Lite-brut.pdf OpenBookRadioLite.pdf
+# 2) livre plein poids, avec les bandeaux d'images IA et les zones de notes des fiches allongées
+OBR_DOC=all OBR_BANNERS=1 OBR_PAGES_REF=ref.json python3 build.py OpenBookRadio.pdf $M
 ```
 Même commande dans `guide_en/` pour l'anglais. Ajouter `@pro c28` quand l'annexe UV-K10 Pro reviendra.
 

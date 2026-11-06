@@ -91,3 +91,6 @@ n = build()
 STATE["total"] = n
 n2 = build()
 print("pages:", n2, STATE["pages"])
+if os.environ.get("OBR_PAGES_OUT"):
+    import json
+    json.dump(STATE["pages"], open(os.environ["OBR_PAGES_OUT"], "w"))
