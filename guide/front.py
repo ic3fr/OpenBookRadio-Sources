@@ -7,7 +7,7 @@ from reportlab.lib.units import mm
 
 FICHES = [
     (8, [('r01', 'R01', 'Émettre : licences, bandes libres et procédures'), ('r02', 'R02', 'Plan de communication de crise : la méthode PACE')]),
-    (0, [('1', '1', 'Ondes, propagation et antennes'), ('2', '2', "Réglages d'écoute"), ('3', '3', 'Matériel'), ('4', '4', 'Firmware'), ('5', '5', "Reconnaître un signal à l'oreille"), ('6', '6', 'CHIRP : programmer les canaux de la radio'), ('7', '7', 'UV Studio'), ('7bis', '7 bis', 'Le kit hors ligne'), ('8', '8', 'CTCSS, DCS et DTMF : sous-tons et appel sélectif')]),
+    (0, [('1', '1', 'Ondes, propagation et antennes'), ('2', '2', "Réglages d'écoute"), ('3', '3', 'Matériel'), ('4', '4', 'Firmware'), ('5', '5', "Reconnaître un signal à l'oreille"), ('5bis', '5 bis', 'Visualiser un signal'), ('6', '6', 'CHIRP : programmer les canaux de la radio'), ('7', '7', 'UV Studio'), ('7bis', '7 bis', 'Le kit hors ligne'), ('8', '8', 'CTCSS, DCS et DTMF : sous-tons et appel sélectif')]),
     (1, [('9', '9', 'Bandes radioamateur'), ('10', '10', 'Bandes broadcast : radio et télévision'), ('10b', '10', 'Régions 2 et 3 : bandes radioamateur et broadcast (suite)'), ('11', '11', 'Radio libre : PMR446, CB, LPD433, LoRa')]),
     (2, [('12', '12', 'Aviation et météo aéronautique'), ('13', '13', 'ADS-B'), ('14', '14', 'ACARS'), ('15', '15', 'ILS et VOR')]),
     (3, [('16', '16', 'AIS et ATIS'), ('17', '17', 'DSC, MMSI et NAVTEX')]),
@@ -193,7 +193,7 @@ def _index(only_local, part="book"):
         ('Yagi portative, QFH, discône', ['DIY01']), ('ADRASEC', ['R01']), ('CRR, VHF marine, MMSI', ['R01', '17']),
         ('RRF, ANTARES, INPT', ['24']), ('Balises de deuxième génération (SGB)', ['25']),
         ('BeiDou, EGNOS, SBAS', ['23']), ('SFI, indice K, ligne grise', ['1']),
-        ('Paddle, manipulateur CW à fabriquer, interface prise micro', ['DIY18']), ('Pont de mesure du ROS (return-loss bridge)', ['DIY19']), ('Câble de programmation (USB-C, double jack type Kenwood, module USB-série)', ['DIY20']), ('Kit hors ligne, UV Studio sans Internet', ['7 bis']), ('LM317, régulateur réglable', ['46']), ('Préampli HF à JFET (J310), filtre de bande', ['DIY12']), ('Fréquences QRP', ['9', '39']), ('UV-K10 Pro', ['P01']), ('UV-K5 V3 (avec UV-K1)', ['3', '4', 'K03', 'K09']),
+        ('Paddle, manipulateur CW à fabriquer, interface prise micro', ['DIY18']), ('Pont de mesure du ROS (return-loss bridge)', ['DIY19']), ('Câble de programmation (USB-C, double jack type Kenwood, module USB-série)', ['DIY20']), ('Kit hors ligne, UV Studio sans Internet', ['7 bis']), ('Waterfall : reconnaître un signal à l\'œil', ['5 bis']), ('Modulations (AM, BLU, FM, FSK, PSK, OFDM…) en images', ['5 bis']), ('LM317, régulateur réglable', ['46']), ('Préampli HF à JFET (J310), filtre de bande', ['DIY12']), ('Fréquences QRP', ['9', '39']), ('UV-K10 Pro', ['P01']), ('UV-K5 V3 (avec UV-K1)', ['3', '4', 'K03', 'K09']),
     ]
     if part == "uvk" or (DOC == "all" and not only_local):
         import c15 as _c15

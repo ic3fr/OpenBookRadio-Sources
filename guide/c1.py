@@ -243,10 +243,10 @@ def story():
     ], [3.2, 2.6, 2.6, 0.6])]
     s += [Sp(4), Note("Les fréquences repères et les fréquences d'urgence",
                       "sont regroupées une seule fois : détresse et urgences dans la fiche 24, bandes radioamateur dans la fiche 9. Pour classer automatiquement un signal à tons, l'application SigID (fiche 35) ; "
-                      "pour relever la direction d'un émetteur, Sig Finder (fiche 36). Pour un signal inconnu, enregistre quelques secondes d'audio et regarde-les dans un spectrogramme : la forme dessinée aide à trancher."),
+                      "pour relever la direction d'un émetteur, Sig Finder (fiche 36). Pour un signal inconnu, enregistre quelques secondes d'audio et regarde-les dans un spectrogramme : la forme dessinée aide à trancher (fiche 5 bis)."),
           Sp(3), P("Ce tableau donne des indices, pas des certitudes : plusieurs services utilisent des sons voisins, et les fréquences varient selon les pays.", st_cap)]
-    import c25, cuvs, c27
-    for _m in (c25, cuvs, c27):
+    import cmodul, c25, cuvs, c27
+    for _m in (cmodul, c25, cuvs, c27):
         importlib.reload(_m)
         s += _m.story()
     return s

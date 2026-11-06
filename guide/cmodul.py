@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fiche d'essai S01 (annexe) : atlas des signaux, 35 modulations en courbes et en waterfall (signaux simulés, gen/gen_modulations.py)."""
+"""Fiche 5 bis « Visualiser un signal » : la méthode, puis 35 modulations et signaux en courbes et en waterfall (signaux simulés, gen/gen_modulations.py)."""
 from lib import *
 from reportlab.platypus import CondPageBreak, KeepTogether
 
@@ -124,13 +124,39 @@ MODES = [
 
 def story():
     s = []
-    s += Fiche("s01", 6, "S01", "Atlas des signaux : courbes et waterfall",
-               "35 modulations et signaux : la forme du signal à gauche, son allure sur l'écran d'un SDR à droite", "essai · signaux simulés")
+    s += Fiche("5bis", 0, "5 bis", "Visualiser un signal",
+               "Reconnaître un signal à sa forme sur le waterfall d'un SDR : la méthode, puis 35 exemples", "signaux simulés, allures à valider")
     s += [Note("En bref.",
-               "Pour chaque type de modulation : à gauche, ce que fait le signal (la porteuse est ralentie pour qu'on voie ses oscillations, "
-               "ou bien on trace sa <b>fréquence instantanée</b>) ; à droite, son <b>waterfall</b> : la fréquence en travers, le temps qui descend, "
-               "la couleur pour la force (bleu nuit = rien, orange = fort). Signaux <b>simulés</b> pour ce guide, pas des captures : l'allure est juste, "
-               "les échelles sont simplifiées. Pour l'écoute, voir aussi la fiche 5. Quand l'échelle a dû être changée (ADS-B, AIS, POCSAG, Bluetooth), la légende le dit.")]
+               "Le <b>waterfall</b> (cascade) d'un SDR ou d'un logiciel de décodage montre la fréquence en travers, le temps qui descend et la force en couleur "
+               "(ici bleu nuit = rien, orange = fort). Chaque modulation y laisse une forme reconnaissable. La fiche 5 reconnaît un signal à l'oreille ; "
+               "celle-ci le reconnaît à l'œil. Les deux se complètent.")]
+    s += [H("La méthode : cinq regards sur le waterfall")]
+    s += Bul([
+        "<b>1. Quelle largeur ?</b> Mesure-la avec le curseur du logiciel. Moins de 100 Hz : CW, PSK31, FT8, WSPR. 2 à 3 kHz : BLU, RTTY, SSTV, fax, données HF. "
+        "6 à 12,5 kHz : AM, FM étroite, DMR et voix numérique, POCSAG. Plus de 100 kHz : radio FM, DAB+, Wi-Fi, Bluetooth.",
+        "<b>2. Comment ça vit dans le temps ?</b> En continu (porteuse, radio, radiosonde, OFDM), au rythme de la voix (BLU, FM), en salves brèves (APRS, AIS, ACARS, DMR), "
+        "ou en cycles réguliers : 15 s pour le FT8, 2 minutes pour le WSPR, 50 s pour une balise 406 MHz.",
+        "<b>3. Quels traits ?</b> Un seul trait fin (CW, porteuse), deux traits parallèles (FSK : RTTY, NAVTEX, POCSAG), plusieurs traits fixes (DTMF, Selcall, MFSK), "
+        "un bloc plat aux bords nets (OFDM, 4FSK), une diagonale (LoRa, sondeur), des points éparpillés (Bluetooth, capteurs 433 MHz, ADS-B).",
+        "<b>4. Que se passe-t-il au centre ?</b> Une porteuse fixe avec deux côtés symétriques : AM, ACARS, sirène ELT. Rien au centre et un seul côté : BLU. "
+        "Un signal qui danse autour de sa fréquence : FM.",
+        "<b>5. Où, et qu'est-ce qu'on entend ?</b> La bande donne déjà le service (fiches 9 et 10), le son confirme (fiche 5). Pour trancher : SigID (fiche 35) ou le décodeur du mode, "
+        "et compare avec les exemples ci-dessous.",
+    ])
+    s += [Tab([
+        ["Ce que tu vois", "Pense d'abord à", "Exemples ci-dessous"],
+        ["Trait fin, allumé et éteint", "Morse", "CW"],
+        ["Porteuse au centre, deux côtés pareils", "AM", "AM, ACARS, ELT"],
+        ["Un seul côté, sans porteuse", "BLU", "BLU"],
+        ["Deux traits parallèles", "FSK", "RTTY, NAVTEX, POCSAG"],
+        ["Bandes de 50 Hz, toutes les 15 s", "FT8", "FT8"],
+        ["Rectangle plein, bords nets", "OFDM ou 4FSK", "OFDM, 4FSK, VARA"],
+        ["Diagonales", "Chirp", "LoRa, sondeur"],
+        ["Petits points partout", "Sauts ou impulsions", "Bluetooth, OOK, ADS-B"],
+    ], [2.9, 2.0, 3.1])]
+    s += [Sp(2), P("<b>Lire les exemples.</b> À gauche, ce que fait le signal : la porteuse est ralentie pour qu'on voie ses oscillations, ou bien on trace sa <b>fréquence instantanée</b>. "
+            "À droite, son waterfall. Signaux <b>simulés</b> pour ce guide, pas des captures : l'allure est juste, les échelles sont simplifiées ; "
+            "quand l'échelle a dû être changée (ADS-B, AIS, POCSAG, Bluetooth), le texte le dit.")]
     for name, img, curve, wf in MODES:
         if img is None:
             s += [CondPageBreak(70 * mm), H(name)]
