@@ -1,0 +1,114 @@
+# -*- coding: utf-8 -*-
+"""Livret à part : les firmwares pour UV-K1 / UV-K5 V3, avec leurs compatibilités (multiboot, applications Fusion).
+Sources : pack de firmwares de Dim0s (github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack, relevé le 4 novembre 2026),
+dépôts et notices des projets cités. IJV est volontairement absent (ni libre, ni gratuit)."""
+from lib import *
+from reportlab.platypus import CondPageBreak
+
+CH = 14
+OUI, NON, NSP = "oui", "non", "?"
+
+
+def l01():
+    s = Fiche("l01", CH, "L01", "Quel firmware pour quoi ? Les compatibilités",
+              "Tous les firmwares connus pour UV-K1 et UV-K5 V3, ce qu'ils font, et s'ils vont avec le multiboot et les applications de Fusion",
+              "relevé le 4 novembre 2026")
+    s += [Note("Pourquoi ce livret.",
+               "Le livre principal ne détaille que les firmwares de la famille <b>F4HWN</b> et ceux qui s'installent dans son <b>multiboot</b>. Il en existe beaucoup d'autres. "
+               "Ce livret les recense pour <b>éviter les bêtises</b> : flasher un firmware qui efface ton multiboot, perdre tes applications, ou mettre sur ta radio un firmware fait pour une autre version de carte. "
+               "Les informations viennent surtout du pack de firmwares de Dim0s et des dépôts des auteurs : un « ? » veut dire « non vérifié ». Avant de flasher, relis toujours la page du projet.")]
+    s += [Sp(2), H("Les deux questions à se poser")]
+    s += Bul([
+        "<b>Multiboot</b> : le firmware peut-il s'installer dans un emplacement du multiboot de F4HWN (MENU maintenu à l'allumage, fiche K02 du livre), à côté de Fusion ? Si c'est « non », il <b>remplace</b> tout le firmware de la radio, multiboot compris.",
+        "<b>Applications Fusion</b> : peut-il lancer les applications overlay installées avec UV Studio (fiche K11 du livre) ? Si c'est « non », elles restent dans la mémoire mais ne servent pas tant que ce firmware tourne.",
+    ])
+    s += [CondPageBreak(60 * mm), H("Dans le livre principal")]
+    s += [Tab([
+        ["Firmware", "Ce qu'il fait", "Multiboot", "Applications Fusion"],
+        ["Fusion, FieldOps, Transfer (F4HWN)", "la référence : spectre, Full Watch, APRS… (fiche K09)", "oui (c'est lui qui le fournit)", "Labs : oui ; Fusion : selon l'édition"],
+        ["Labs (F4HWN)", "édition des applications overlay (fiche K11)", "oui", "oui"],
+        ["GOGUFW (Gogu-Qs)", "Messenger, HEARD, Range Check (fiche K14)", "oui", "oui (API 3 officielle + extension GOGU)"],
+        ["Apex (NR7Y)", "CW complète, manipulateur iambique, paddle (fiche K15)", NSP, NSP],
+        ["F4HWN Si4732 (IOTCU)", "récepteur Si4732 de la carte IOTCU (fiche K16)", "oui (version MB)", NSP],
+        ["Sonic (Robby69400)", "spectre, Ultra Watch, 4000 canaux (fiche K13)", "oui", "non (pas d'applications overlay)"],
+        ["Falcon 4K", "Sentinel, Full Watch, journal (fiche K12)", "oui", "oui (jusqu'à 64 applications)"],
+    ], [2.3, 2.9, 1.3, 1.5])]
+    s += [CondPageBreak(70 * mm), H("Les firmwares alternatifs")]
+    s += [Tab([
+        ["Firmware", "Base", "Ce qu'il fait", "Multiboot", "Applications Fusion"],
+        ["N7SIX", "F4HWN", "spectre avec waterfall, décodage Morse sur la radio, encodage d'un texte tapé en Morse", "oui", NSP],
+        ["F4HWN 8K (busybin)", "F4HWN 6.3.0", "fenêtre d'application de 8 Ko au lieu de 4 Ko, pour de plus grosses applications ; outil de flashage à lui", "oui", "en partie : celles de niveau d'API 3 ou moins ; ses applications 8K ne marchent pas ailleurs"],
+        ["BD1AHN", "F4HWN", "trois VFO", NSP, NSP],
+        ["Delta", "F4HWN", "mot de passe à l'allumage, canaux enregistrés chiffrés, décodage Morse de l'envoi", NSP, NSP],
+        ["E25WOP", "F4HWN", "décodage Morse sur la radio, manipulateur iambique par USB-C", NSP, NSP],
+        ["Karina v3 (autumn1rain)", "mod de fagci v1.2.1", "le spectre le plus rapide (plages ou plusieurs bandes) ; module CHIRP à lui ; UV-K5 V3, UV-K1 et UV-K1(8) ; version 2026.11.02 ; manuel et guide d'installation en anglais et en russe ; Apache 2.0", "non", "non"],
+        ["KA50 · KA52", "?", "spectre rapide sur plages, canaux et plusieurs bandes", "non", "non"],
+        ["KA52M", "?", "comme KA52, plus Morse (décodage par application externe, envoi d'un texte ou au PTT) ; version à 2 × 3 VFO ; ses 12 applications « OURO » (jeux, calculatrice, minuteur) ne sont plus dans le pack depuis le 6 novembre 2026", "non", "non"],
+        ["PrepperRadio", "?", "messagerie FSK (600, 1200, 2400 bauds, FFSK) avec accusé de réception, carnet de contacts, envoi depuis un clavier d'ordinateur ; chiffrement annoncé", "non", "non"],
+        ["Calypso · HAWK · Matoz", "?", "pas de description dans le pack", "non", "non"],
+    ], [1.6, 1.0, 3.2, 1.0, 1.2])]
+    s += [P("« non » pour le multiboot veut dire que le pack ne les range pas parmi les firmwares compatibles ; vérifie sur la page de chaque projet. IJV n'est pas listé : il n'est ni libre ni gratuit.", st_cap)]
+    s += [CondPageBreak(60 * mm), H("Karina en détail")]
+    s += [P("D'après le manuel anglais du projet (version 2026.11.02). Karina remplace tout le firmware : pas de multiboot, pas d'applications Fusion.")]
+    s += Bul([
+        "<b>Spectre</b> très rapide sur une plage, des canaux ou plusieurs bandes, avec une « vue détaillée » qui se cale sur la fréquence active et une liste <b>Loot</b> des fréquences trouvées (4 long), avec liste noire jusqu'à l'arrêt.",
+        "<b>Capture en arrière-plan</b> (1 long, symbole x) : la radio repère une fréquence active pendant que tu écoutes autre chose.",
+        "<b>Double veille</b> (menu DW) : l'autre bande peut aussi balayer la liste de balayage.",
+        "<b>Balayage</b> : trois listes (la troisième prend toute la mémoire), deux canaux prioritaires par liste (F + 9).",
+        "<b>Réception</b> FM, AM et BLU (menu Modulat), CAG pour l'AM (menu AM_fix), volume dynamique (9 long).",
+        "<b>Sous-tons</b> : le CTCSS ou DCS reçu s'affiche, et F + 0 très long reprend celui de la dernière réception.",
+        "<b>Émission</b> : correction de fréquence par AFC pour le décalage Doppler (satellites), tonalité 1750 Hz, VOX, durée maximale (TxTime), blocage sur canal occupé (BusyCL).",
+        "<b>Fonctions à ne pas utiliser</b> : brouilleur analogique, balises automatiques et « randomiseur » de fréquence : voir L02, point 4.",
+    ])
+    s += [CondPageBreak(40 * mm), H("Historique du suivi")]
+    s += [Tab([
+        ["Date", "Changement"],
+        ["5 novembre 2026", "Karina v3 (version 2026.11.02) ajouté ; Falcon a son dépôt GitHub (P-E-lab, Apache 2.0, version 3.1.1)"],
+        ["6 novembre 2026", "KA52M : les 12 applications OURO sont retirées du pack de Dim0s ; Temp 433 passe en 0.4 dans le pack"],
+    ], [2.0, 6.0])]
+    return s
+
+
+def l02():
+    s = Fiche("l02", CH, "L02", "Avant de flasher : les règles pour ne rien casser",
+              "Calibration, version de la carte, outils, et ce que dit la loi sur les fonctions de ces firmwares",
+              "conseils")
+    s += [H("1. Sauvegarder la calibration")]
+    s += [P("La calibration est propre à chaque radio : si elle est perdue, la puissance, le S-mètre et la batterie sont faux, et elle ne se récupère pas. Sauvegarde-la avant le premier flashage, avec UV Studio (fiche 7 du livre) ou l'outil du projet, et range le fichier sous le numéro de série de la radio. "
+            "Certains firmwares (Karina) demandent d'écrire leur propre calibration après le flashage : garde quand même la tienne.")]
+    s += [H("2. Vérifier la version de la radio")]
+    s += Bul([
+        "Ces firmwares visent les radios à <b>bootloader 7</b> : UV-K1, UV-K1(8) « Mini Kong » et UV-K5 V3 (microcontrôleur PY32F071).",
+        "Un firmware fait pour une version de carte peut <b>bloquer</b> une autre version. Les UV-K5 d'avant (V1) ont leurs propres firmwares, à ne pas confondre (le livre n'en parle pas).",
+        "Le premier chiffre du bootloader, affiché en mode de flashage par certains outils, indique la version de la radio.",
+    ])
+    s += [H("3. Choisir le bon chemin")]
+    s += [Tab([
+        ["Si le firmware est…", "Alors"],
+        ["compatible multiboot", "installe-le dans un emplacement libre depuis la page Firmware Slots d'UV Studio : Fusion et tes applications restent en place ; MENU maintenu à l'allumage pour choisir"],
+        ["non compatible", "il remplace tout : flashe en mode DFU (PTT maintenu à l'allumage). Pour revenir à Fusion, il faudra reflasher F4HWN, puis réinstaller le multiboot et les applications"],
+        ["à fichier « .packed.bin »", "c'est le format de l'outil officiel de Quansheng ; les fichiers « .bin » simples vont avec UV Studio, k5prog ou les outils web"],
+    ], [2.4, 5.6])]
+    s += [H("4. La loi")]
+    s += Bul([
+        "<b>Chiffrement</b> : chiffrer des messages est <b>interdit sur les bandes radioamateur</b>, en France comme presque partout. Les messageries chiffrées (PrepperRadio, certaines applications) ne doivent donc pas servir à émettre sur ces bandes. "
+        "Chiffrer les canaux <i>enregistrés</i> dans la radio (Delta) ne pose pas ce problème : rien n'est émis.",
+        "<b>Émission</b> : un firmware « déverrouillé » ne donne aucun droit. N'émets que sur les fréquences, puissances et modes de ta licence, ou en PMR446 avec une radio conforme.",
+        "<b>Karina</b> : trois fonctions sont à laisser éteintes. Le <b>brouilleur analogique</b> (menu Scrambl, symbole SCR) rend la parole incompréhensible : c'est un codage, interdit sur les bandes radioamateur. Les <b>balises automatiques</b> (F + 1, 2 ou 3 très long, symbole RXTX) émettent seules quand un appel arrive : une station qui émet sans opérateur demande une autorisation particulière. Le <b>randomiseur</b> (F + 8 très long, symbole r) émet sur des fréquences et à des puissances tirées au hasard, micro coupé : c'est du brouillage, interdit partout.",
+        "<b>Écoute</b> : les règles du livre principal (« Respecter la loi ») valent aussi ici.",
+    ])
+    s += [H("5. Où trouver ces firmwares")]
+    s += [Tab([
+        ["Source", "Adresse"],
+        ["Pack de firmwares de Dim0s (la plupart des alternatifs)", "github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack"],
+        ["Karina v3", "github.com/autumn1rain/karina-v3-k1 (site autumn1rain.github.io/karina-v3-k1 ; la version pour UV-K5 V1 est un autre dépôt, karina-v1 : à ne pas flasher sur une V3)"],
+        ["F4HWN 8K", "github.com/busybin/uv-k1-k5v3-firmware-f4hwn-8k et son outil busybin.github.io/uvstudio-8k-flasher"],
+        ["Discussion d'origine (en russe)", "forum 4PDA, sujet 1071343"],
+    ], [3.2, 4.8])]
+    s += [Sp(2), P("Relevé du 6 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
+    s += [Sp(3)] + NotesBox(5)
+    return s
+
+
+def story():
+    return l01() + l02()

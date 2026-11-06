@@ -1,0 +1,7 @@
+*.pdf
+*.PDF
+*.epub
+*.zip
+*.bak*
+__pycache__/
+*.pyc

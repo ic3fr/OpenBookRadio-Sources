@@ -1,0 +1,18 @@
+    s += [H("Falcon : installer et écouter"), Tab([
+        ["Version", "Contenu"],
+        ["v1.3.0-SE (standard)", "Tout en un, sans applications overlay F4HWN ; pilote CHIRP propre ; mémoire flash occupée à 99,25 %"],
+        ["v2.3.0-OA (overlay)", "Compatible avec les applications overlay F4HWN 6.2.0 / 6.3.0 installées avec UV Studio ; 10 modules d'application à téléverser après le flash (menu, radio FM, éditeurs, scan) ; flash à 94,18 %. Trois applications Falcon incluses : infos système, lampe LED et tonalité Morse, Snake"],
+    ], [1.8, 6.2]), Sp(2),
+        P("<b>Installer la v2.3.0-OA</b> (le .bin Falcon et les modules doivent venir de la même archive) : 1) supprimer les anciens modules des emplacements 39 à 48 avec UV Studio ; 2) démarrer sur F4HWN et supprimer l'ancien emplacement multiboot Falcon ; 3) installer Falcon sur un emplacement libre ; 4) démarrer sur Falcon ; 5) téléverser les modules dans les emplacements 39 à 48 ; 6) éteindre puis rallumer. N'utilise pas ces emplacements pour des applications F4HWN 6.2.0, sinon les modules Falcon sont effacés. Falcon n'est testé qu'avec la structure mémoire de F4HWN 6.3.0."),
+        Sp(3), Tab([
+        ["Pour écouter", "Touches (VFO)"],
+        ["Spectre LIST / BAND / RANGE", "F + 7 / F + 8 / F + 9 ; Sentinel : F + 6"],
+        ["Scanner la liste du canal / toutes les mémoires (rapide)", "Appui long sur * / F + *"],
+        ["Scanner entre deux fréquences libres (VFO A et B)", "Appui long sur * quand A et B sont libres"],
+        ["Surveiller une fréquence", "F + 4 (jusqu'à 50 fréquences)"],
+        ["Veille triple, quad ou multiliste", "Menu RxMode = FULL ; canaux prioritaires PRICH1 et PRICH2"],
+        ["Seuil de squelch en dBm", "Menus SQLSCN et SQLHYS, ou F + gauche / droite"],
+        ["Radio FM broadcast", "F + 0 ; neuf favoris, appui long 1 à 9 pour enregistrer"],
+        ["Mode Falcon (discret, rétroéclairage éteint)", "Appui long sur 7 en SINGLE ou DUAL"],
+    ], [4.2, 3.8]), Sp(2),
+        P("Dans le spectre et Sentinel, 9 ouvre l'historique, SK1 verrouille ou ouvre l'audio, SK2 met la fréquence en liste noire. Source : guide utilisateur Falcon v2.3.0 fourni.", st_cap)]

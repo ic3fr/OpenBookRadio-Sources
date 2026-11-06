@@ -1,0 +1,485 @@
+# -*- coding: utf-8 -*-
+import re, os
+MAN = os.environ.get("OBR_MAN") == "1" or os.environ.get("OBR_DOC", "all") == "all"  # édition avec la rubrique M (manuels des firmwares)
+DOC = os.environ.get("OBR_DOC", "all")  # book : livre principal ; uvk : annexe UV-K1 / UV-K5 V3 ; pro : annexe UV-K10 Pro
+from reportlab.lib.pagesizes import A4
+from reportlab.lib import colors
+from reportlab.lib.units import mm
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.lib.fonts import addMapping
+from reportlab.platypus import (Paragraph, Spacer, Table, TableStyle, PageBreak, Flowable,
+                                KeepTogether, Image as RLImage)
+from PIL import Image as PILImage
+
+IMG = "/tmp/claude-0/-home-claude/c286c674-8a19-5d80-a5e6-63610786f621/scratchpad/imgs_en_all/"
+D = "/usr/share/fonts/truetype/dejavu/"
+pdfmetrics.registerFont(TTFont("DV", D + "DejaVuSans.ttf"))
+pdfmetrics.registerFont(TTFont("DV-B", D + "DejaVuSans-Bold.ttf"))
+pdfmetrics.registerFont(TTFont("DV-I", D + "DejaVuSans-Oblique.ttf"))
+pdfmetrics.registerFont(TTFont("DV-BI", D + "DejaVuSans-BoldOblique.ttf"))
+pdfmetrics.registerFont(TTFont("DVM", D + "DejaVuSansMono.ttf"))
+pdfmetrics.registerFont(TTFont("DVM-B", D + "DejaVuSansMono-Bold.ttf"))
+addMapping("DV", 0, 0, "DV"); addMapping("DV", 1, 0, "DV-B")
+addMapping("DV", 0, 1, "DV-I"); addMapping("DV", 1, 1, "DV-BI")
+addMapping("DVM", 0, 0, "DVM"); addMapping("DVM", 1, 0, "DVM-B")
+addMapping("DVM", 0, 1, "DVM"); addMapping("DVM", 1, 1, "DVM-B")
+
+W, PH = A4
+MX = 12 * mm
+FW = W - 2 * MX
+NAVY = colors.HexColor("#0B2A4A")
+INK = colors.HexColor("#1B1F23")
+GREY = colors.HexColor("#5F6B76")
+RULE = colors.HexColor("#D5DAE0")
+
+# (numéro, nom court, nom long, couleur, couleur du texte)
+# Créateurs originaux, affichés en pied de page, à droite, en gris clair (par numéro de fiche)
+_F = "F4HWN (Armel)"
+CREDITS = {
+    "6": "CHIRP: Dan Smith (KK7DS)",
+    "14": "acarsdec: Thierry Leconte (F4ICR)",
+    "18": "auto_rx, SondeHub: Mark Jessop (VK5QI)",
+    "19": "rtl_433: Benjamin Larsson and contributors",
+    "20": "Meshtastic: Kevin Hester and the community",
+    "26": "FT8, WSPR: Joe Taylor (K1JT), Steve Franke (K9AN)",
+    "29": "APRS: Bob Bruninga (WB4APR)",
+    "30": "KISS: Mike Chepponis (K3MC), Phil Karn (KA9Q)",
+    "31": "SSTV: Copthorne Macdonald",
+    "K02": "Multiboot: " + _F, "K03": "Fusion, Labs, UV Studio: " + _F,
+    "K09": "Fusion: " + _F + " and muzkr", "K11": "Labs: " + _F,
+    "K13": "Sonic: Robby69400", "K14": "GOGUFW: Gogu-Qs", "K15": "Apex: NR7Y",
+    "K17": "Labs apps: " + _F + " and contributors", "K18": "Labs apps: " + _F + " and contributors",
+    "K19": "Labs apps: " + _F + " and contributors", "K20": "Labs apps: " + _F + " and contributors",
+    "K21": "Labs apps: " + _F + " and contributors",
+    "M01": "Sonic manual: Robby69400 (Apache 2.0)", "M02": "GOGUFW manual: Gogu-Qs (Apache 2.0)",
+    "M03": "Apex manual: NR7Y and contributors (CC BY-NC-SA 4.0)", "M04": "Falcon 4K v3.0.0 manual",
+}
+PART_VER = {"book": "Book V6.5", "uvk": "UV-K1 / UV-K5 V3 Annex V6.5", "man": "Manuals Annex V6.5", "pro": "UV-K10 Pro Annex V1.0"}  # une version par partie
+VERSION = (PART_VER.get(DOC, "Version V6.5") if DOC != "all" else PART_VER["book"]) + (" · edition with manuals" if MAN and DOC != "all" else "") + " · November 2026"
+PARTS = {"book", "uvk", "man", "pro"}  # parties présentes dans le fichier construit (build.py le règle d'après les « @partie »)
+PART_NAME = {"book": "Book", "uvk": "UV-K1 / UV-K5 V3 Annex", "man": "Manuals Annex", "pro": "UV-K10 Pro Annex"}
+
+CHAPS = [
+    ("1", "Getting started", "Getting started", "#7ED08A", "#12361A"),
+    ("2", "Bands", "Where to listen: the bands", "#111111", "#FFFFFF"),
+    ("3", "Aviation", "Aviation", "#0E9AA7", "#FFFFFF"),
+    ("4", "Sea", "Sea and inland waterways", "#3A4FB5", "#FFFFFF"),
+    ("5", "Radiosondes", "Radiosondes and other frequencies", "#E0338F", "#FFFFFF"),
+    ("6", "Emergencies", "Emergencies and safety", "#C62828", "#FFFFFF"),
+    ("7", "DATA modes", "DATA modes and images", "#7B3FA0", "#FFFFFF"),
+    ("8", "Language", "Radio language: codes and conventions", "#546E7A", "#FFFFFF"),
+    ("R", "Regulations", "Regulations and transmitting (by country)", "#6D4C41", "#FFFFFF"),
+    ("K", "UV-K1 / K5 V3", "UV-K1 / UV-K5 V3 and overlay apps", "#EF6C00", "#FFFFFF"),
+    ("10", "DIY", "DIY: antennas, radios, power", "#827717", "#FFFFFF"),
+    ("9", "Going further", "Going further", "#F9A825", "#3B2F00"),
+    ("P", "UV-K10 Pro", "UV-K10 Pro", "#B39DDB", "#1F1147"),
+    ("M", "Manuals", "Firmware manuals", "#00695C", "#FFFFFF"),
+    ("L", "Booklet", "Alternative firmwares", "#5D4037", "#FFFFFF"),
+]
+# ordre d'affichage (frise, couverture, sommaire) selon la partie
+PART_ORDER = {"book": [0, 1, 2, 3, 4, 5, 6, 7, 11, 10, 8],  # chapitres 1 à 10, puis la rubrique R (réglementation)
+              "uvk": [9] if DOC == "all" else ([9, 13] if MAN else [9]),  # annexe UV-K1 / UV-K5 V3 (avec M dans l'ancien mode uvk)
+              "man": [13],  # annexe Manuels (partie 3 du livre intégré, depuis le 5/11/2026)
+              "pro": [12]}
+ORDER = PART_ORDER["book" if DOC == "all" else DOC]
+
+
+def part_of(key):
+    """Partie d'une fiche d'après sa clé : k… et m… annexe UV-K ; p… annexe Pro ; le reste, livre."""
+    k = str(key).lower()
+    if k[:1] == "m":
+        return "man" if DOC == "all" else "uvk"
+    return "uvk" if k[:1] == "k" else "pro" if k[:1] == "p" else "book"
+
+
+def cur_part():
+    return STATE.get("part") or ("book" if DOC == "all" else DOC)
+
+
+def cur_order():
+    return PART_ORDER.get(cur_part(), ORDER)
+
+
+def rel_page(absp, part=None):
+    """Numéro de page dans la partie (la numérotation repart à 1 au début de chaque partie)."""
+    part = part or cur_part()
+    st = STATE.get("part_start", {}).get(part, 1)
+    return absp - st + 1
+
+
+def part_len(part):
+    ps = STATE.get("part_start", {})
+    tot = STATE.get("total") or 0
+    if not ps or not tot:
+        return None
+    seq = sorted(ps.items(), key=lambda x: x[1])
+    for i, (p, st) in enumerate(seq):
+        if p == part:
+            end = seq[i + 1][1] - 2 if i + 1 < len(seq) else tot - 1  # la 4e de couverture de la partie ne compte pas
+            return end - st + 1
+    return None
+
+
+def chap_kind(i):
+    c = CHAPS[i][0]
+    return "Booklet" if c == "L" else "Section" if c in ("M", "R") else "Annex" if c in ("K", "P") else "Chapter"
+
+
+def chlab(i):
+    k = chap_kind(i)
+    if k in ("Booklet", "Annex"):
+        return k.upper() + " · " + CHAPS[i][2].upper()
+    return k.upper() + " " + CHAPS[i][0] + " · " + CHAPS[i][2].upper()
+
+
+def chap_color(i):
+    return colors.HexColor(CHAPS[i][3])
+
+
+def tint(c, a=0.12):
+    return colors.Color(c.red, c.green, c.blue, alpha=a)
+
+
+# état global : chapitre en cours de construction (histoire) et de dessin (pages)
+BUILD = {"ch": 0}
+STATE = {"ch": None, "num": "", "title": "", "sub": "", "badge": "", "pages": {}, "total": 0}
+
+
+_NUM = r"(?:DIY\d{2}|[KkMmRrPp]\d{2}b?|\d+(?:\s?(?:bis|ter|quater))?)"
+_LINK_COL = "#1A5FB4"
+_REF = re.compile(r"(?i)\b(fiches?|sheets?)(\s+)(" + _NUM + r")((?:\s*(?:,|et|à|and|to)\s*" + _NUM + r")*)")
+
+
+def _key(n):
+    return re.sub(r"\s", "", n.lower())
+
+
+def is_local(n):
+    """La fiche n est-elle dans ce document ? Sinon, le renvoi reste écrit mais n'est pas cliquable."""
+    k = _key(n)
+    if DOC == "all":
+        return part_of(n) in PARTS
+    if DOC == "uvk":
+        return k[:1] in ("k", "m")
+    if DOC == "pro":
+        return k[:1] == "p"
+    return k[:1] not in ("k", "m", "p")
+
+
+def link(n, text=None):
+    """Lien interne cliquable vers la fiche n (clé : 14bis, 2bis, 28...) ; renvoi vers un autre fichier : texte en italique gris."""
+    if not is_local(n):
+        return f'<font color="#5F6B76"><i>{text or n}</i></font>'
+    return f'<a href="#{_key(n)}" color="{_LINK_COL}"><u>{text or n}</u></a>'
+
+
+def linknums(t):
+    """Transforme chaque numéro de fiche d'une cellule en lien."""
+    return re.sub(r"\b(" + _NUM + r")\b", lambda m: link(m.group(1)), t)
+
+
+def linkrefs(t):
+    def rep(m):
+        word, sp, n1, rest = m.groups()
+        out = link(n1, f"{word}{sp}{n1}")
+        out += re.sub(r"(" + _NUM + r")", lambda x: link(x.group(1)), rest)
+        return out
+    return _REF.sub(rep, t)
+
+
+def fix(t):
+    return linkrefs(re.sub(r"&(?!amp;|lt;|gt;|#)", "&amp;", t))
+
+
+def S(name, **kw):
+    base = dict(fontName="DV", fontSize=8.4, leading=11.4, textColor=INK)
+    base.update(kw)
+    return ParagraphStyle(name, **base)
+
+
+st_p = S("p")
+st_b = S("b", leftIndent=10, bulletIndent=1, spaceAfter=1.4)
+st_cell = S("cell", fontSize=7.4, leading=9.6)
+st_cellb = S("cellb", fontSize=7.4, leading=9.6, fontName="DV-B")
+st_head = S("head", fontSize=7.4, leading=9.6, fontName="DV-B", textColor=colors.white)
+st_note = S("note", fontSize=8, leading=10.8)
+st_cap = S("cap", fontSize=7, leading=9, textColor=GREY, fontName="DV-I")
+st_code = S("code", fontName="DVM", fontSize=7.2, leading=9.4)
+
+
+def cc():
+    c = chap_color(BUILD["ch"])
+    if 0.299 * c.red + 0.587 * c.green + 0.114 * c.blue > 0.6:
+        c = colors.Color(c.red * 0.55, c.green * 0.55, c.blue * 0.55)
+    return c
+
+
+def P(t, s=st_p):
+    return Paragraph(fix(t), s)
+
+
+def Cap(t):
+    return Paragraph(fix(t), st_cap)
+
+
+def H(t):
+    st = S("h", fontName="DV-B", fontSize=11, leading=14, textColor=cc(), spaceBefore=8, spaceAfter=3, keepWithNext=1)
+    return Paragraph(fix(t), st)
+
+
+def Bul(items):
+    return [Paragraph(fix(t), st_b, bulletText="•") for t in items]
+
+
+def Sp(h=4):
+    return Spacer(1, h)
+
+
+def Tab(rows, fr, head=True, bold_first=True, zebra=True, hl_rows=(), spans=()):
+    tot = float(sum(fr))
+    widths = [FW * f / tot for f in fr]
+    data = []
+    fcols = [i for i, c in enumerate(rows[0]) if head and str(c).strip().lower() in ("fiche", "fiches", "sheet", "sheets")]
+    for ri, row in enumerate(rows):
+        r = []
+        for ci, cell in enumerate(row):
+            if ri > 0 and ci in fcols:
+                cell = linknums(cell)
+            if head and ri == 0:
+                r.append(Paragraph(fix(cell), st_head))
+            else:
+                r.append(Paragraph(fix(cell), st_cellb if (bold_first and ci == 0) else st_cell))
+        data.append(r)
+    t = Table(data, colWidths=widths, repeatRows=1 if head else 0)
+    style = [
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 3.5), ("RIGHTPADDING", (0, 0), (-1, -1), 3.5),
+        ("TOPPADDING", (0, 0), (-1, -1), 2.4), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.4),
+        ("LINEBELOW", (0, 0), (-1, -1), 0.3, RULE),
+    ]
+    if head:
+        style.append(("BACKGROUND", (0, 0), (-1, 0), NAVY))
+    if zebra:
+        for i in range(1 if head else 0, len(rows)):
+            if (i % 2 == 0):
+                style.append(("BACKGROUND", (0, i), (-1, i), tint(cc(), 0.10)))
+    for i in hl_rows:
+        style.append(("BACKGROUND", (0, i), (-1, i), tint(cc(), 0.25)))
+    for i in spans:
+        style.append(("SPAN", (0, i), (-1, i)))
+    t.setStyle(TableStyle(style))
+    return t
+
+
+def Sec(title, rows, fr):
+    """tableau avec bandeau de section (ligne de titre pleine largeur)"""
+    return Tab([[title] + [""] * (len(rows[0]) - 1)] + rows, fr)
+
+
+def NotesBox(n=7, title="Personal notes"):
+    """Zone à lignes vides pour ajouter des informations à la main ou plus tard."""
+    t = Table([[""] for _ in range(n)], colWidths=[FW], rowHeights=[7.5 * mm] * n)
+    t.setStyle(TableStyle([("LINEBELOW", (0, 0), (-1, -1), 0.4, RULE)]))
+    return [H(title), t]
+
+
+def Note(title, text):
+    t = Table([[Paragraph(fix(f"<b>{title}</b> {text}"), st_note)]], colWidths=[FW])
+    t.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, -1), tint(cc(), 0.13)),
+        ("LINEBEFORE", (0, 0), (0, -1), 2.4, cc()),
+        ("LEFTPADDING", (0, 0), (-1, -1), 8), ("RIGHTPADDING", (0, 0), (-1, -1), 8),
+        ("TOPPADDING", (0, 0), (-1, -1), 4.5), ("BOTTOMPADDING", (0, 0), (-1, -1), 4.5),
+    ]))
+    return t
+
+
+def Code(text):
+    lines = "<br/>".join(fix(l).replace(" ", "&nbsp;") for l in text.strip("\n").split("\n"))
+    t = Table([[Paragraph(lines, st_code)]], colWidths=[FW])
+    t.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#EEF1F5")),
+        ("LEFTPADDING", (0, 0), (-1, -1), 7), ("RIGHTPADDING", (0, 0), (-1, -1), 7),
+        ("TOPPADDING", (0, 0), (-1, -1), 4), ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
+    ]))
+    return t
+
+
+def Kpi(items):
+    """bandeau de chiffres clés : liste de (valeur, légende)"""
+    n = len(items)
+    st_v = S("kv", fontName="DV-B", fontSize=12, leading=14, textColor=cc(), alignment=1)
+    st_l = S("kl", fontSize=6.8, leading=8.6, textColor=GREY, alignment=1)
+    row = [[Paragraph(fix(v), st_v) for v, _ in items], [Paragraph(fix(l), st_l) for _, l in items]]
+    t = Table(row, colWidths=[FW / n] * n)
+    t.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, -1), tint(cc(), 0.09)),
+        ("LINEAFTER", (0, 0), (-2, -1), 0.4, colors.white),
+        ("TOPPADDING", (0, 0), (-1, 0), 5), ("BOTTOMPADDING", (0, 0), (-1, 0), 0),
+        ("TOPPADDING", (0, 1), (-1, 1), 1), ("BOTTOMPADDING", (0, 1), (-1, 1), 5),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+    ]))
+    return t
+
+
+def Img(name, width=None, caption=None, max_h=None):
+    path = IMG + name
+    iw, ih = PILImage.open(path).size
+    w = width or FW
+    h = w * ih / iw
+    if max_h and h > max_h:
+        w = w * max_h / h
+        h = max_h
+    im = RLImage(path, width=w, height=h)
+    im.hAlign = "CENTER"
+    if not caption:
+        return im
+    out = [im]
+    if caption:
+        out.append(Cap(caption))
+    return KeepTogether(out)
+
+
+class Marker(Flowable):
+    """Pose le contexte (chapitre, titre) de la page où il tombe et note sa page de départ."""
+
+    def __init__(self, key, ch, num, title, sub, badge):
+        Flowable.__init__(self)
+        self.key, self.ch, self.num, self.title, self.sub, self.badge = key, ch, num, title, sub, badge
+        self.width = self.height = 0
+
+    def wrap(self, aw, ah):
+        return 0, 0
+
+    def draw(self):
+        STATE.update(ch=self.ch, num=self.num, title=self.title, sub=self.sub, badge=self.badge)
+        STATE["pages"][self.key] = self.canv.getPageNumber()
+        c = self.canv
+        c.bookmarkPage(self.key)
+        if STATE.get("_outch") != self.ch:
+            STATE["_outch"] = self.ch
+            c.addOutlineEntry((f"{chap_kind(self.ch)} · {CHAPS[self.ch][2]}" if chap_kind(self.ch) in ("Annex", "Booklet") else f"{chap_kind(self.ch)} {CHAPS[self.ch][0]} · {CHAPS[self.ch][2]}"), self.key, level=0)
+        c.addOutlineEntry(f"Sheet {self.num} · {self.title}", self.key, level=1)
+
+
+def Fiche(key, ch, num, title, sub, badge):
+    """Début de fiche : saut de page + marqueur ; fixe la couleur de chapitre pour la suite."""
+    BUILD["ch"] = ch
+    return [PageBreak(), Marker(key, ch, num, title, sub, badge)]
+
+
+def draw_page(c, doc):
+    """En-tête (bandeau marine + frise colorée) et pied de page, dessinés en fin de page."""
+    c.saveState()
+    ch = STATE["ch"]
+    band_h = 25 * mm
+    c.setFillColor(NAVY)
+    c.rect(0, PH - band_h, W, band_h, stroke=0, fill=1)
+    if ch is not None:
+        col = chap_color(ch)
+        c.setFillColor(colors.white)
+        fs = 17
+        _lab = chlab(ch)
+        _maxw = FW - pdfmetrics.stringWidth(_lab, "DV-B", 7) - 12
+        while pdfmetrics.stringWidth(STATE["title"], "DV-B", fs) > min(FW * 0.62, _maxw) and fs > 11:
+            fs -= 0.5
+        c.setFont("DV-B", fs)
+        c.drawString(MX, PH - 12.5 * mm, STATE["title"])
+        # niveau de la fiche (pastilles), en haut à droite sous le numéro
+        import levels as _lv
+        _lvl = _lv.level(STATE.get("num"))
+        _lvw = 0
+        if _lvl:
+            _txt = "Level " + _lv.NAMES[_lvl]
+            c.setFont("DV", 6.6)
+            _tw = pdfmetrics.stringWidth(_txt, "DV", 6.6)
+            _x = W - MX - _tw
+            c.setFillColor(colors.HexColor("#C9D6E4"))
+            c.drawString(_x, PH - 18.0 * mm, _txt)
+            for _i in range(3):
+                _cx = _x - 2.6 * mm - (2 - _i) * 3.3 * mm
+                if _i < _lvl:
+                    c.setFillColor(colors.HexColor(_lv.COLORS[_lvl])); c.circle(_cx, PH - 17.25 * mm, 1.25 * mm, stroke=0, fill=1)
+                else:
+                    c.setStrokeColor(colors.HexColor("#C9D6E4")); c.setLineWidth(0.5); c.circle(_cx, PH - 17.25 * mm, 1.25 * mm, stroke=1, fill=0)
+            _lvw = _tw + 13 * mm
+        _sfs = 8.2
+        while _lvw and pdfmetrics.stringWidth(STATE["sub"], "DV", _sfs) > FW - _lvw - 3 * mm and _sfs > 6.4:
+            _sfs -= 0.2
+        c.setFont("DV", _sfs)
+        c.setFillColor(colors.HexColor("#C9D6E4"))
+        c.drawString(MX, PH - 18.3 * mm, STATE["sub"])
+        c.setFont("DV-B", 7)
+        c.setFillColor(colors.white)
+        c.drawRightString(W - MX, PH - 9.5 * mm, chlab(ch))
+        c.setFont("DV", 7)
+        c.setFillColor(colors.HexColor("#C9D6E4"))
+        c.drawRightString(W - MX, PH - 13.6 * mm, f"Sheet {STATE['num']} · {STATE['badge']}")
+        foot = f"Radio Listening Guide · Sheet {STATE['num']}: {STATE['title']}"
+    else:
+        c.setFillColor(colors.white)
+        c.setFont("DV-B", 13)
+        c.drawString(MX, PH - 14 * mm, "Radio Listening Guide")
+        foot = "Radio Listening Guide"
+        col = colors.HexColor("#F9A825")
+    # frise : une couleur par chapitre, le chapitre courant en plus grand
+    _ord = cur_order()
+    n = len(_ord)
+    gap = 1.1 * mm
+    seg = (FW - gap * (n - 1)) / n
+    y0 = PH - band_h
+    for k, i in enumerate(_ord):
+        num, nom, long_, bg, fg = CHAPS[i]
+        x = MX + k * (seg + gap)
+        act = (i == ch)
+        h = 6.4 * mm if act else 1.5
+        c.setFillColor(colors.HexColor(bg) if (act or ch is None) else colors.Color(
+            colors.HexColor(bg).red, colors.HexColor(bg).green, colors.HexColor(bg).blue, alpha=0.65))
+        c.rect(x, y0 - h, seg, h, stroke=0, fill=1)
+        if act:
+            c.setFillColor(colors.HexColor(fg))
+            c.setFont("DV-B", 9)
+            c.drawCentredString(x + seg / 2, y0 - h + 2.1 * mm, num)
+    # pied
+    c.setStrokeColor(RULE)
+    c.setLineWidth(0.5)
+    c.line(MX, 14 * mm, W - MX, 14 * mm)
+    c.setFillColor(GREY)
+    c.setFont("DV", 7)
+    c.drawString(MX, 9.5 * mm, foot)
+    _pt = cur_part()
+    if DOC == "all":
+        tot = part_len(_pt)
+        pno = rel_page(doc.page, _pt)
+        _pre = "" if _pt == "book" else PART_NAME[_pt] + " · "
+    else:
+        tot, pno, _pre = STATE["total"], doc.page, ""
+    c.setFont("DV-B", 7)
+    c.drawRightString(W - MX, 9.5 * mm, _pre + f"Page {pno}" + (f" / {tot}" if tot else ""))
+    c.setFont("DV", 6.2)
+    c.setFillColor(GREY)
+    _ver = (PART_VER[_pt] + " · November 2026") if DOC == "all" else VERSION
+    c.drawCentredString(W / 2, 5.2 * mm, _ver)
+    cred = CREDITS.get(str(STATE.get("num")))
+    if cred and ch is not None:
+        fs = 6.2
+        room = (W - MX) - (W / 2 + pdfmetrics.stringWidth(_ver, "DV", 6.2) / 2) - 5 * mm
+        while pdfmetrics.stringWidth(cred, "DV", fs) > room and fs > 4.8:
+            fs -= 0.2
+        c.setFont("DV", fs)
+        c.drawRightString(W - MX, 5.2 * mm, cred)
+    if ch is not None:
+        # liseré de couleur sur le bord droit (3 mm) et triangle avec le numéro de fiche (repérage à l'impression)
+        c.setFillColor(chap_color(ch))
+        c.rect(W - 3 * mm, 0, 3 * mm, PH, stroke=0, fill=1)
+        T = 15 * mm
+        p = c.beginPath()
+        p.moveTo(W, 0); p.lineTo(W - T, 0); p.lineTo(W, T); p.close()
+        c.drawPath(p, stroke=0, fill=1)
+        num = str(STATE["num"]).upper()
+        c.setFillColor(colors.HexColor(CHAPS[ch][4]))
+        c.setFont("DV-B", 9.5 if len(num) <= 3 else 8 if len(num) == 4 else 7)
+        c.drawRightString(W - 2.2 * mm, 2.6 * mm, num)
+    c.restoreState()
