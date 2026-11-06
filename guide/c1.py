@@ -20,7 +20,7 @@ def story():
     s += [H("Du son à la lumière : la place des ondes radio"),
           Img("spectre_frise.png", caption="Frise des ondes, en échelle logarithmique (chaque graduation multiplie la fréquence par 10). Le son est une vibration de la matière : l'oreille entend de 20 Hz à 20 kHz. Les ondes radio, la lumière et les rayons X sont toutes des ondes électromagnétiques : seule une petite fenêtre est visible. Plus la fréquence monte, plus l'onde est courte (λ = 300 / f, en mètres et MHz).")]
     s += [H("Stations de référence dans le monde"),
-          Img("antennes_monde_v2.png", caption="Principales stations qu'on peut écouter, avec leurs fréquences : signaux horaires (cercle : portée d'environ 1500 km pour les stations en ondes longues), VOLMET, radiofax, satellites météo géostationnaires, sites de lancement de radiosondes et les 18 balises NCDXF / IARU (fiche 26 bis ; positions approximatives). "
+          Img("antennes_monde_v2.png", caption="Principales stations qu'on peut écouter, avec leurs fréquences : signaux horaires (cercle : portée d'environ 1500 km pour les stations en ondes longues), VOLMET, radiofax, satellites météo géostationnaires, sites de lancement de radiosondes et les 18 balises du projet IBP, l'International Beacon Project de la NCDXF et de l'IARU (fiche 26 bis ; positions approximatives). "
               "Positions et fréquences de mémoire : à vérifier avant usage (CHU, BPC, RWM, VOLMET et radiofax non confirmés en ligne). Les stations de radiodiffusion ne sont pas représentées : leurs fréquences changent selon la saison.", max_h=96 * mm)]
     s += [PageBreak()]
     s += [H("Les ondes radio en bref")]

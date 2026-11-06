@@ -118,7 +118,7 @@ leg = [
     Line2D([], [], marker="*", color="w", mfc=GRN, mec="white", ms=15, label="Weather radiofax (first 3 frequencies)"),
     Line2D([], [], marker="o", color="w", mfc=TEAL, mec="white", ms=8, label="Radiosonde launch sites (400-406 MHz)"),
     Line2D([], [], marker="o", color="w", mfc="white", mec=GRN, mew=2, ms=10, label="Geostationary weather satellites"),
-    Line2D([], [], marker="s", color="w", mfc=PUR, mec=PUR, ms=9, label="NCDXF / IARU beacons: 14.100 · 18.110 · 21.150 · 24.930 · 28.200 MHz (white: off the air)"),
+    Line2D([], [], marker="s", color="w", mfc=PUR, mec=PUR, ms=9, label="IBP beacons (NCDXF / IARU): 14.100 · 18.110 · 21.150 · 24.930 · 28.200 MHz (white: off the air)"),
 ]
 lg = fig.legend(handles=leg, loc="lower center", ncol=2, bbox_to_anchor=(0.5, 0.01), fontsize=12, frameon=False, labelspacing=0.6, columnspacing=2.5, handletextpad=0.6)
 fig.savefig("imgs_en_new/antennes_monde_v2.png", dpi=150, facecolor="white")
