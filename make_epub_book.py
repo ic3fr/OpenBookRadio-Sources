@@ -148,9 +148,32 @@ def flow(f):
     if cls in ("PartMark", "FuturMark"):
         out.append(("FUTUR", f) if cls == "FuturMark" else ("", None))
         return out
+    if cls == "FillNotes":   # zone de notes qui remplit la page : inutile sur liseuse
+        return out
+    png = _raster(f)          # autre dessin (SymGrid, schémas faits par le code…) : rendu en image
+    if png:
+        out.append(f'<div class="fig"><img src="{image(png)}" alt=""/></div>')
+        return out
     UNKNOWN.add(cls)
     return out
 UNKNOWN = set()
+_RAST = [0]
+
+def _raster(f):
+    """Dessine un Flowable inconnu sur une page à sa taille, puis le convertit en PNG (150 dpi)."""
+    import tempfile, subprocess
+    from reportlab.pdfgen import canvas as _cv
+    try:
+        w, h = f.wrap(FW, 2000)
+        if w <= 0 or h <= 0: return None
+        d = tempfile.mkdtemp(); _RAST[0] += 1
+        pdf = os.path.join(d, "f.pdf"); c = _cv.Canvas(pdf, pagesize=(w, h))
+        f.drawOn(c, 0, 0); c.showPage(); c.save()
+        base = os.path.join(d, f"flow{_RAST[0]}")
+        subprocess.run(["pdftoppm", "-r", "150", "-png", "-singlefile", pdf, base], check=True)
+        return base + ".png"
+    except Exception as e:
+        return None
 
 def _wrapli(h):
     return re.sub(r"((?:<li>.*?</li>)+)", r"<ul>\1</ul>", h, flags=re.S)

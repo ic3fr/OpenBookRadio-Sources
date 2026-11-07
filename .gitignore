@@ -5,3 +5,4 @@
 *.bak*
 __pycache__/
 *.pyc
+tr/book/_fr_seq.json
