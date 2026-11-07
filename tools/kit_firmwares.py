@@ -1,0 +1,125 @@
+# -*- coding: utf-8 -*-
+"""Ajoute au dossier Kit/ du ZIP les firmwares, applications overlay, modules CHIRP et outils Python libres,
+pour flasher l'UV-K1 et l'UV-K5 V3 sans Internet (fiche 7 bis).
+Usage : python3 tools/kit_firmwares.py DOSSIER_SORTIE [fr|en]   (après tools/kit_build.py, même DOSSIER_SORTIE)
+
+Règles (à garder) :
+  - seulement des projets sous licence libre qui permet de redistribuer (ici Apache 2.0), avec leurs LICENSE et NOTICE ;
+  - jamais les firmwares ni le logo d'usine de Quansheng (protégés), jamais de firmware pour l'UV-K5 V1 / K6 (hors du livre) ;
+  - pas de version « development » ; pas les jeux du catalogue (choix du livre) ;
+  - les fichiers sont copiés tels que publiés ; SHA256SUMS.txt les liste avec leur empreinte.
+Les firmwares publiés seulement en « Releases » GitHub (GOGUFW, Apex NR7Y, Karina) ne sont pas récupérables par git :
+  leurs modules CHIRP sont copiés quand ils sont dans le dépôt, et le LISEZMOI dit où prendre le .bin."""
+import os, sys, shutil, subprocess, tempfile, hashlib, fnmatch
+
+OUT = sys.argv[1]; LG = sys.argv[2] if len(sys.argv) > 2 else "fr"
+KIT = os.path.join(OUT, "Kit"); os.makedirs(KIT, exist_ok=True)
+JEUX = ["Breakout", "HellMaze", "Minesweeper", "RapidRoll", "Snake", "Sokoban", "SpaceImpact", "Tetris", "FSnake"]
+
+
+def fetch(repo, pats):
+    tmp = tempfile.mkdtemp()
+    subprocess.run(["git", "-c", "advice.detachedHead=false", "clone", "-q", "--depth", "1", "--filter=blob:none", "--sparse",
+                    "https://github.com/" + repo, tmp], check=True)
+    subprocess.run(["git", "-C", tmp, "sparse-checkout", "set", "--no-cone"] + pats, check=True)
+    rev = subprocess.run(["git", "-C", tmp, "log", "-1", "--format=%h %cs"], capture_output=True, text=True).stdout.strip()
+    return tmp, rev
+
+
+def copy(src, dst, keep=lambda p: True):
+    n = 0
+    for root, _, files in os.walk(src):
+        for f in files:
+            p = os.path.join(root, f); rel = os.path.relpath(p, src)
+            if ".git" in rel.split(os.sep) or not keep(rel):
+                continue
+            os.makedirs(os.path.join(dst, os.path.dirname(rel)), exist_ok=True); shutil.copy2(p, os.path.join(dst, rel)); n += 1
+    return n
+
+
+def lic(tmp, dst):
+    for f in ("LICENSE", "NOTICE", "LICENSE.txt"):
+        if os.path.exists(os.path.join(tmp, f)):
+            os.makedirs(dst, exist_ok=True); shutil.copy2(os.path.join(tmp, f), os.path.join(dst, f))
+
+
+def no_game(rel):
+    return not any(os.path.basename(rel).startswith(j + ".") or os.path.basename(rel).startswith(j + "-") for j in JEUX)
+
+
+SRC = []   # (dossier du kit, dépôt, révision, nombre de fichiers)
+FW = os.path.join(KIT, "Firmwares"); AP = os.path.join(KIT, "Apps"); CH = os.path.join(KIT, "CHIRP"); OU = os.path.join(KIT, "Outils")
+
+# 1. F4HWN : Fusion, Labs, FieldOps, Transfer, SA818, toutes versions publiées ; applications de chaque version
+tmp, rev = fetch("armel/uv-k1-k5v3-firmware-custom", ["/LICENSE", "/NOTICE", "/archive/*.bin", "/archive/*.png", "/archive/apps/"])
+d = os.path.join(FW, "F4HWN"); lic(tmp, d)
+n = copy(os.path.join(tmp, "archive"), d, lambda r: r.endswith((".bin", ".png")) and not r.startswith("apps") and "quansheng" not in r and "development" not in r)
+SRC.append(("Firmwares/F4HWN", "armel/uv-k1-k5v3-firmware-custom (dossier archive)", rev, n))
+d = os.path.join(AP, "F4HWN"); lic(tmp, d)
+n = copy(os.path.join(tmp, "archive", "apps"), d, lambda r: r.endswith(".app") and no_game(r))
+SRC.append(("Apps/F4HWN", "armel/uv-k1-k5v3-firmware-custom (archive/apps, par version, sans les jeux)", rev, n)); shutil.rmtree(tmp)
+
+# 2. Sonic (Robby69400) : version actuelle, modules CHIRP, versions précédentes
+tmp, rev = fetch("Robby69400/Sonic", ["/LICENSE", "/NOTICE", "/.DOWNLOAD_HERE/", "/flash.py"])
+d = os.path.join(FW, "Sonic"); lic(tmp, d)
+n = copy(os.path.join(tmp, ".DOWNLOAD_HERE"), d, lambda r: r.endswith(".bin"))
+SRC.append(("Firmwares/Sonic", "Robby69400/Sonic (.DOWNLOAD_HERE et Previous)", rev, n))
+d = os.path.join(CH, "Sonic"); lic(tmp, d); n = copy(os.path.join(tmp, ".DOWNLOAD_HERE"), d, lambda r: r.endswith(".py"))
+SRC.append(("CHIRP/Sonic", "Robby69400/Sonic", rev, n))
+d = os.path.join(OU, "Sonic-flash"); lic(tmp, d); n = copy(tmp, d, lambda r: r == "flash.py"); SRC.append(("Outils/Sonic-flash", "Robby69400/Sonic (flash.py)", rev, n)); shutil.rmtree(tmp)
+
+# 3. Falcon (P-E-lab) : firmwares, modules CHIRP, applications Falcon et traductions
+tmp, rev = fetch("P-E-lab/Falcon-firmware-UV-K1-K5v3", ["/LICENSE", "/NOTICE", "/firmware/", "/chirp/", "/Apps/Falcon apps/"])
+d = os.path.join(FW, "Falcon"); lic(tmp, d); n = copy(os.path.join(tmp, "firmware"), d, lambda r: r.endswith(".bin")); SRC.append(("Firmwares/Falcon", "P-E-lab/Falcon-firmware-UV-K1-K5v3 (firmware)", rev, n))
+d = os.path.join(CH, "Falcon"); lic(tmp, d); n = copy(os.path.join(tmp, "chirp"), d, lambda r: r.endswith(".py")); SRC.append(("CHIRP/Falcon", "P-E-lab/Falcon-firmware-UV-K1-K5v3 (chirp)", rev, n))
+d = os.path.join(AP, "Falcon"); lic(tmp, d); n = copy(os.path.join(tmp, "Apps", "Falcon apps"), d, lambda r: r.endswith(".app") and no_game(r)); SRC.append(("Apps/Falcon", "P-E-lab/Falcon-firmware-UV-K1-K5v3 (Apps/Falcon apps, sans FSnake)", rev, n)); shutil.rmtree(tmp)
+
+# 4. GOGUFW (Gogu-Qs) : modules CHIRP du dépôt (le .bin est dans les Releases)
+tmp, rev = fetch("Gogu-Qs/GOGUFW-UV-K1-Messenger", ["/LICENSE", "/NOTICE", "/Gogufw_*_chirp_module.py"])
+d = os.path.join(CH, "GOGUFW"); lic(tmp, d); n = copy(tmp, d, lambda r: fnmatch.fnmatch(r, "Gogufw_*_chirp_module.py")); SRC.append(("CHIRP/GOGUFW", "Gogu-Qs/GOGUFW-UV-K1-Messenger", rev, n)); shutil.rmtree(tmp)
+
+# 5. Apex / NR7Y (briand) : module CHIRP du dépôt (le .bin est dans les Releases)
+tmp, rev = fetch("briand/uv-k1-k5v3-firmware-custom", ["/LICENSE", "/NOTICE", "/chirp/brass.k1-k5v3.chirp.py"])
+d = os.path.join(CH, "Apex-NR7Y"); lic(tmp, d); n = copy(os.path.join(tmp, "chirp"), d, lambda r: r.endswith(".py")); SRC.append(("CHIRP/Apex-NR7Y", "briand/uv-k1-k5v3-firmware-custom (chirp)", rev, n)); shutil.rmtree(tmp)
+
+# 6. quansheng_toolkit (knoinok) : l'outil Python (canaux, calibration, flash DFU), sans son dossier de firmwares
+#    (il contient des firmwares Quansheng protégés et des firmwares UV-K5 V1 / K6, hors du livre)
+tmp, rev = fetch("knoinok/quansheng_toolkit", ["/*", "!/firmwares/*.bin", "!/tests/", "!/.github/"])
+d = os.path.join(OU, "quansheng_toolkit")
+n = copy(tmp, d, lambda r: not r.startswith(("firmwares" + os.sep, "tests" + os.sep, ".github" + os.sep)) or r == os.path.join("firmwares", "README.md"))
+SRC.append(("Outils/quansheng_toolkit", "knoinok/quansheng_toolkit (sans le dossier firmwares ni les tests)", rev, n)); shutil.rmtree(tmp)
+
+# empreintes
+lines = []
+for root, _, files in os.walk(KIT):
+    for f in sorted(files):
+        p = os.path.join(root, f); rel = os.path.relpath(p, KIT)
+        if rel.startswith(("Firmwares", "Apps", "CHIRP", "Outils")):
+            lines.append(hashlib.sha256(open(p, "rb").read()).hexdigest() + "  " + rel.replace(os.sep, "/"))
+open(os.path.join(KIT, "SHA256SUMS.txt"), "w", encoding="utf-8").write("\n".join(sorted(lines, key=lambda l: l[66:])) + "\n")
+
+FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Internet (fiches 7, 7 bis, K03 et K09 à K21 du livre).",
+      "Copiés tels que publiés par leurs auteurs, sous licence Apache 2.0 (fichiers LICENSE et NOTICE dans chaque dossier).",
+      "Empreintes SHA-256 : SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt sous Linux).",
+      "Non inclus : firmwares et logo d'usine de Quansheng (protégés), firmwares UV-K5 V1 / K6, versions de développement, jeux.",
+      "Publiés seulement dans les Releases GitHub, à télécharger quand Internet marche et à ranger ici :",
+      "  GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Apex NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",
+      "  Karina (github.com/autumn1rain/karina-v3-k1). Leurs modules CHIRP présents dans les dépôts sont dans CHIRP/.",
+      "Applications des contributeurs (fusion-community) : pas de licence, donc pas redistribuées ; elles s'installent en ligne depuis UV Studio.",
+      "Avant de flasher : sauvegarde la calibration (UV Studio, Calibration) et lis la fiche du firmware.", "", "Origine des fichiers :"]
+EN = ["Firmwares, applications, CHIRP modules and tools to flash without Internet (sheets 7, 7 bis, K03 and K09 to K21 of the book).",
+      "Copied as published by their authors, under the Apache 2.0 license (LICENSE and NOTICE files in each folder).",
+      "SHA-256 checksums: SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt on Linux).",
+      "Not included: Quansheng factory firmwares and logo (protected), UV-K5 V1 / K6 firmwares, development builds, games.",
+      "Published only in GitHub Releases, to download while Internet works and to store here:",
+      "  GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Apex NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",
+      "  Karina (github.com/autumn1rain/karina-v3-k1). Their CHIRP modules found in the repositories are in CHIRP/.",
+      "Contributor apps (fusion-community): no license, so not redistributed; install them online from UV Studio.",
+      "Before flashing: back up the calibration (UV Studio, Calibration) and read the firmware's sheet.", "", "Origin of the files:"]
+txt = FR if LG == "fr" else EN
+for dossier, repo, rv, n in SRC:
+    txt.append(f"  {dossier} : github.com/{repo}, révision {rv}, {n} fichiers" if LG == "fr" else f"  {dossier}: github.com/{repo}, revision {rv}, {n} files")
+name = "LISEZMOI-firmwares.txt" if LG == "fr" else "README-firmwares.txt"
+open(os.path.join(KIT, name), "w", encoding="utf-8").write("\n".join(txt) + "\n")
+tot = sum(os.path.getsize(os.path.join(r, f)) for r, _, fs in os.walk(KIT) for f in fs)
+print("ok", KIT, len(lines), "fichiers ajoutés,", round(tot / 1e6, 1), "Mo pour tout le Kit")
