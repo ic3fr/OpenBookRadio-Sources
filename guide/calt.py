@@ -65,6 +65,7 @@ def l01():
         ["Date", "Changement"],
         ["5 novembre 2026", "Karina v3 (version 2026.11.02) ajouté ; Falcon a son dépôt GitHub (P-E-lab, Apache 2.0, version 3.1.1)"],
         ["6 novembre 2026", "KA52M : les 12 applications OURO sont retirées du pack de Dim0s ; Temp 433 passe en 0.4 dans le pack"],
+        ["7 novembre 2026", "Aucune nouvelle version publiée (Fusion 6.3.0, Sonic V75, GOGUFW 3.6.0, Falcon 3.1.1, Karina 2026.11.02). Falcon retire de son dépôt une ancienne version anglaise de ce guide. Pack de Dim0s : nouveaux fichiers IJV seulement"],
     ], [2.0, 6.0])]
     return s
 
@@ -105,7 +106,7 @@ def l02():
         ["F4HWN 8K", "github.com/busybin/uv-k1-k5v3-firmware-f4hwn-8k et son outil busybin.github.io/uvstudio-8k-flasher"],
         ["Discussion d'origine (en russe)", "forum 4PDA, sujet 1071343"],
     ], [3.2, 4.8])]
-    s += [Sp(2), P("Relevé du 6 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
+    s += [Sp(2), P("Relevé du 7 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
     s += [Sp(3)] + NotesBox(5)
     return s
 

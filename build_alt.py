@@ -14,7 +14,7 @@ S=ParagraphStyle("s",fontName="DV",fontSize=12,leading=17,textColor=colors.HexCo
 def cover():
     return [Spacer(1,60*mm),Paragraph("OpenBookRadio",S),Spacer(1,4*mm),Paragraph("Livret : les firmwares alternatifs",T),Spacer(1,6*mm),
             Paragraph("UV-K1 · UV-K1(8) · UV-K5 V3 — ce que fait chaque firmware, et s'il va avec le multiboot et les applications de Fusion.",S),Spacer(1,8*mm),
-            Paragraph("Complément du « Guide d'écoute radio » (OpenBookRadio). Gratuit, non commercial, ne pas vendre · licence Creative Commons BY-NC-SA 4.0. Relevé du 6 novembre 2026.",S),PageBreak()]
+            Paragraph("Complément du « Guide d'écoute radio » (OpenBookRadio). Gratuit, non commercial, ne pas vendre · licence Creative Commons BY-NC-SA 4.0. Relevé du 7 novembre 2026.",S),PageBreak()]
 def build(out):
     STATE.update(ch=None,num="",title="",sub="",badge="",_outch=None)
     doc=BaseDocTemplate(out,pagesize=A4,title="OpenBookRadio - Livret firmwares alternatifs",author="ic3ric4 (ic3fr)",leftMargin=MX,rightMargin=MX,topMargin=34*mm,bottomMargin=17*mm)

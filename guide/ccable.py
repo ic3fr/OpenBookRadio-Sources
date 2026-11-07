@@ -55,6 +55,7 @@ def story():
                "<b>Ne relie jamais VCC ni 3V3</b> à la radio : elle a sa batterie. "
                "Le manchon du jack 3,5 mm sert aussi au <b>PTT</b> sur ces prises : si la radio passe en émission quand tu branches le câble, débranche tout et vérifie le câblage (fil TXD relié à la masse par erreur, ou module non alimenté). "
                "Fais tes essais avec une charge fictive (fiche 47) ou l'antenne d'origine et une fréquence permise.")]
+    s += [P("Le même câble double jack, avec un module CH340, CP210x, PL2303, FT232 ou CDC-ACM, relie aussi la radio à une tablette M5Stack Tab5 qui l'affiche et la pilote avec K1Viewer, à 38 400 bauds (fiche K22, branche v7 de Fusion).", st_cap)]
     s += [H("Sans module : une carte Arduino Uno")]
     s += [P("Une Arduino Uno peut servir de pont USB-série : relie sa broche RESET à GND (le microcontrôleur s'arrête, seule la puce USB travaille). "
             "Les noms des broches sont alors <b>inversés</b> : la broche 0 (RX) envoie vers la radio, la broche 1 (TX) reçoit de la radio. "
