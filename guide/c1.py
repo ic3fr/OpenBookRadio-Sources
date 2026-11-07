@@ -22,6 +22,10 @@ def story():
     s += [H("Stations de référence dans le monde"),
           Img("antennes_monde_v2.png", caption="Principales stations qu'on peut écouter, avec leurs fréquences : signaux horaires (cercle : portée d'environ 1500 km pour les stations en ondes longues), VOLMET, radiofax, satellites météo géostationnaires, sites de lancement de radiosondes et les 18 balises du projet IBP, l'International Beacon Project de la NCDXF et de l'IARU (fiche 26 bis ; positions approximatives). "
               "Positions et fréquences de mémoire : à vérifier avant usage (CHU, BPC, RWM, VOLMET et radiofax non confirmés en ligne). Les stations de radiodiffusion ne sont pas représentées : leurs fréquences changent selon la saison.", max_h=96 * mm)]
+    s += [CondPageBreak(130 * mm), H("Bandes radioamateur HF : les fréquences reconnues"),
+          Img("frise_hf.png", max_h=118 * mm, caption="Seules les fréquences reconnues : centres d'activité du plan de bandes HF de l'IARU région 1 (2020) pour la CW QRP, la BLU QRP, la SSTV et l'urgence (14 300 et 21 360 kHz : centres mondiaux) ; fréquences par défaut de WSJT-X, les mêmes dans le monde entier, pour FT8, FT4 et WSPR ; balises du projet IBP (ncdxf.org). Fréquences du dial en USB : des centres d'activité, pas des canaux réservés (fiches 9, 26 et 26 bis)."),
+          H("Radiodiffusion et radioamateur : début et fin des bandes"),
+          Img("frise_oc.png", max_h=70 * mm, caption="De 100 kHz à 30 MHz, en échelle logarithmique : bandes de radiodiffusion selon le Règlement des radiocommunications de l'UIT, bandes radioamateur selon l'IARU région 1 (fiches 9 et 10). Elles changent selon la région : vérifie le plan de ton pays.")]
     s += [PageBreak()]
     s += [H("Les ondes radio en bref")]
     s += Bul([
