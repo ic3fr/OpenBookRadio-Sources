@@ -340,7 +340,10 @@ def story():
     importlib.reload(csymb)
     for f in (f38, f39):
         s += f()
+    import clogique
+    importlib.reload(clogique)
     s += csymb.story()  # fiche 41 bis, symboles électroniques
+    s += clogique.story()  # fiche 41 ter, logique et numération
     for f in (f40, f41):
         s += f()
     s += c_tores.story()
