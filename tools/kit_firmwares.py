@@ -7,6 +7,7 @@ Règles (à garder) :
   - seulement des projets sous licence libre qui permet de redistribuer (ici Apache 2.0), avec leurs LICENSE et NOTICE ;
   - jamais les firmwares ni le logo d'usine de Quansheng (protégés), jamais de firmware pour l'UV-K5 V1 / K6 (hors du livre) ;
   - pas de version « development » ; pas les jeux du catalogue (choix du livre) ;
+  - SEULEMENT la dernière version publiée au jour de la génération, celle que décrit le livre (pas les anciennes versions) ;
   - les fichiers sont copiés tels que publiés ; SHA256SUMS.txt les liste avec leur empreinte.
 Les firmwares publiés seulement en « Releases » GitHub (GOGUFW, Apex NR7Y, Karina) ne sont pas récupérables par git :
   leurs modules CHIRP sont copiés quand ils sont dans le dépôt, et le LISEZMOI dit où prendre le .bin."""
@@ -43,6 +44,22 @@ def lic(tmp, dst):
             os.makedirs(dst, exist_ok=True); shutil.copy2(os.path.join(tmp, f), os.path.join(dst, f))
 
 
+import re
+def vkey(s):
+    return tuple(int(x) for x in re.findall(r"\d+", s))
+
+
+def latest_only(names, pattern):
+    """Garde, parmi les noms qui suivent pattern (groupe 'fam' = famille, groupe 'v' = version), la plus haute version de chaque famille."""
+    best = {}
+    for n in names:
+        m = re.match(pattern, os.path.basename(n))
+        if not m: continue
+        k = m.group("fam")
+        if k not in best or vkey(m.group("v")) > vkey(best[k][1]): best[k] = (n, m.group("v"))
+    return {v[0] for v in best.values()}
+
+
 def no_game(rel):
     return not any(os.path.basename(rel).startswith(j + ".") or os.path.basename(rel).startswith(j + "-") for j in JEUX)
 
@@ -53,30 +70,39 @@ FW = os.path.join(KIT, "Firmwares"); AP = os.path.join(KIT, "Apps"); CH = os.pat
 # 1. F4HWN : Fusion, Labs, FieldOps, Transfer, SA818, toutes versions publiées ; applications de chaque version
 tmp, rev = fetch("armel/uv-k1-k5v3-firmware-custom", ["/LICENSE", "/NOTICE", "/archive/*.bin", "/archive/*.png", "/archive/apps/"])
 d = os.path.join(FW, "F4HWN"); lic(tmp, d)
-n = copy(os.path.join(tmp, "archive"), d, lambda r: r.endswith((".bin", ".png")) and not r.startswith("apps") and "quansheng" not in r and "development" not in r)
-SRC.append(("Firmwares/F4HWN", "armel/uv-k1-k5v3-firmware-custom (dossier archive)", rev, n))
+arch = [f for f in os.listdir(os.path.join(tmp, "archive")) if f.endswith(".bin") and "quansheng" not in f and "development" not in f]
+vmax = max((re.search(r"v(\d+\.\d+\.\d+)\.bin$", f).group(1) for f in arch if re.search(r"v\d+\.\d+\.\d+\.bin$", f)), key=vkey)
+keep_f = {f for f in arch if f.endswith("v" + vmax + ".bin")}   # Fusion, Labs, FieldOps, Transfer de la dernière version
+n = copy(os.path.join(tmp, "archive"), d, lambda r: r in keep_f)
+SRC.append(("Firmwares/F4HWN", "armel/uv-k1-k5v3-firmware-custom (archive, v" + vmax + ")", rev, n))
 d = os.path.join(AP, "F4HWN"); lic(tmp, d)
-n = copy(os.path.join(tmp, "archive", "apps"), d, lambda r: r.endswith(".app") and no_game(r))
-SRC.append(("Apps/F4HWN", "armel/uv-k1-k5v3-firmware-custom (archive/apps, par version, sans les jeux)", rev, n)); shutil.rmtree(tmp)
+n = copy(os.path.join(tmp, "archive", "apps", "v" + vmax), d, lambda r: r.endswith(".app") and no_game(r))
+SRC.append(("Apps/F4HWN", "armel/uv-k1-k5v3-firmware-custom (archive/apps/v" + vmax + ", sans les jeux)", rev, n)); shutil.rmtree(tmp)
 
 # 2. Sonic (Robby69400) : version actuelle, modules CHIRP, versions précédentes
 tmp, rev = fetch("Robby69400/Sonic", ["/LICENSE", "/NOTICE", "/.DOWNLOAD_HERE/", "/flash.py"])
 d = os.path.join(FW, "Sonic"); lic(tmp, d)
-n = copy(os.path.join(tmp, ".DOWNLOAD_HERE"), d, lambda r: r.endswith(".bin"))
-SRC.append(("Firmwares/Sonic", "Robby69400/Sonic (.DOWNLOAD_HERE et Previous)", rev, n))
-d = os.path.join(CH, "Sonic"); lic(tmp, d); n = copy(os.path.join(tmp, ".DOWNLOAD_HERE"), d, lambda r: r.endswith(".py"))
+n = copy(os.path.join(tmp, ".DOWNLOAD_HERE"), d, lambda r: r.endswith(".bin") and os.sep not in r)   # pas le dossier Previous
+SRC.append(("Firmwares/Sonic", "Robby69400/Sonic (.DOWNLOAD_HERE, version actuelle)", rev, n))
+d = os.path.join(CH, "Sonic"); lic(tmp, d); n = copy(os.path.join(tmp, ".DOWNLOAD_HERE"), d, lambda r: r.endswith(".py") and os.sep not in r)
 SRC.append(("CHIRP/Sonic", "Robby69400/Sonic", rev, n))
 d = os.path.join(OU, "Sonic-flash"); lic(tmp, d); n = copy(tmp, d, lambda r: r == "flash.py"); SRC.append(("Outils/Sonic-flash", "Robby69400/Sonic (flash.py)", rev, n)); shutil.rmtree(tmp)
 
 # 3. Falcon (P-E-lab) : firmwares, modules CHIRP, applications Falcon et traductions
 tmp, rev = fetch("P-E-lab/Falcon-firmware-UV-K1-K5v3", ["/LICENSE", "/NOTICE", "/firmware/", "/chirp/", "/Apps/Falcon apps/"])
-d = os.path.join(FW, "Falcon"); lic(tmp, d); n = copy(os.path.join(tmp, "firmware"), d, lambda r: r.endswith(".bin")); SRC.append(("Firmwares/Falcon", "P-E-lab/Falcon-firmware-UV-K1-K5v3 (firmware)", rev, n))
-d = os.path.join(CH, "Falcon"); lic(tmp, d); n = copy(os.path.join(tmp, "chirp"), d, lambda r: r.endswith(".py")); SRC.append(("CHIRP/Falcon", "P-E-lab/Falcon-firmware-UV-K1-K5v3 (chirp)", rev, n))
+d = os.path.join(FW, "Falcon"); lic(tmp, d)
+keep_f = latest_only(os.listdir(os.path.join(tmp, "firmware")), r"(?P<fam>Falcon\d+K)_v(?P<v>[\d.]+)-.*\.bin$")
+n = copy(os.path.join(tmp, "firmware"), d, lambda r: r in keep_f); SRC.append(("Firmwares/Falcon", "P-E-lab/Falcon-firmware-UV-K1-K5v3 (firmware)", rev, n))
+d = os.path.join(CH, "Falcon"); lic(tmp, d)
+keep_c = latest_only(os.listdir(os.path.join(tmp, "chirp")), r"(?P<fam>falcon\d+k)\.chirp\.v(?P<v>[\d.]+)\.py$")
+n = copy(os.path.join(tmp, "chirp"), d, lambda r: r in keep_c); SRC.append(("CHIRP/Falcon", "P-E-lab/Falcon-firmware-UV-K1-K5v3 (chirp)", rev, n))
 d = os.path.join(AP, "Falcon"); lic(tmp, d); n = copy(os.path.join(tmp, "Apps", "Falcon apps"), d, lambda r: r.endswith(".app") and no_game(r)); SRC.append(("Apps/Falcon", "P-E-lab/Falcon-firmware-UV-K1-K5v3 (Apps/Falcon apps, sans FSnake)", rev, n)); shutil.rmtree(tmp)
 
 # 4. GOGUFW (Gogu-Qs) : modules CHIRP du dépôt (le .bin est dans les Releases)
 tmp, rev = fetch("Gogu-Qs/GOGUFW-UV-K1-Messenger", ["/LICENSE", "/NOTICE", "/Gogufw_*_chirp_module.py"])
-d = os.path.join(CH, "GOGUFW"); lic(tmp, d); n = copy(tmp, d, lambda r: fnmatch.fnmatch(r, "Gogufw_*_chirp_module.py")); SRC.append(("CHIRP/GOGUFW", "Gogu-Qs/GOGUFW-UV-K1-Messenger", rev, n)); shutil.rmtree(tmp)
+d = os.path.join(CH, "GOGUFW"); lic(tmp, d)
+keep_c = latest_only([f for f in os.listdir(tmp) if f.endswith(".py")], r"(?P<fam>Gogufw)_(?P<v>[\d.]+)_chirp_module\.py$")
+n = copy(tmp, d, lambda r: r in keep_c); SRC.append(("CHIRP/GOGUFW", "Gogu-Qs/GOGUFW-UV-K1-Messenger", rev, n)); shutil.rmtree(tmp)
 
 # 5. Apex / NR7Y (briand) : module CHIRP du dépôt (le .bin est dans les Releases)
 tmp, rev = fetch("briand/uv-k1-k5v3-firmware-custom", ["/LICENSE", "/NOTICE", "/chirp/brass.k1-k5v3.chirp.py"])
@@ -99,6 +125,7 @@ for root, _, files in os.walk(KIT):
 open(os.path.join(KIT, "SHA256SUMS.txt"), "w", encoding="utf-8").write("\n".join(sorted(lines, key=lambda l: l[66:])) + "\n")
 
 FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Internet (fiches 7, 7 bis, K03 et K09 à K21 du livre).",
+      "Seulement la version décrite par le livre, la dernière publiée à sa date de génération : les anciennes versions restent sur les dépôts des auteurs.",
       "Copiés tels que publiés par leurs auteurs, sous licence Apache 2.0 (fichiers LICENSE et NOTICE dans chaque dossier).",
       "Empreintes SHA-256 : SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt sous Linux).",
       "Non inclus : firmwares et logo d'usine de Quansheng (protégés), firmwares UV-K5 V1 / K6, versions de développement, jeux.",
@@ -108,6 +135,7 @@ FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Intern
       "Applications des contributeurs (fusion-community) : pas de licence, donc pas redistribuées ; elles s'installent en ligne depuis UV Studio.",
       "Avant de flasher : sauvegarde la calibration (UV Studio, Calibration) et lis la fiche du firmware.", "", "Origine des fichiers :"]
 EN = ["Firmwares, applications, CHIRP modules and tools to flash without Internet (sheets 7, 7 bis, K03 and K09 to K21 of the book).",
+      "Only the version described by the book, the latest one published on its generation date: older versions stay in the authors' repositories.",
       "Copied as published by their authors, under the Apache 2.0 license (LICENSE and NOTICE files in each folder).",
       "SHA-256 checksums: SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt on Linux).",
       "Not included: Quansheng factory firmwares and logo (protected), UV-K5 V1 / K6 firmwares, development builds, games.",
