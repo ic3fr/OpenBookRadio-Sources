@@ -295,6 +295,10 @@
 "9 (dans le scanner)",
 "9 (in the scanner)"
 ],
+"026db829052e": [
+"1836",
+"1836"
+],
 "026df80e02f3": [
 "<b>Attention.</b> Avant de flasher, regarde la <b>révision</b> de ton appareil : un programme fait pour une révision peut ne pas marcher sur une autre (c'est le cas de la Tab5 pour K1Viewer, fiche K22). Garde une copie du programme d'origine si le fabricant la fournit.",
 "<b>Warning.</b> Before flashing, check your device's <b>revision</b>: a program made for one revision may not work on another (this is the case of the Tab5 for K1Viewer, sheet K22). Keep a copy of the original program if the manufacturer provides it."
@@ -2043,6 +2047,10 @@
 "Fil de 75 cm ; ferrite ou long fil",
 "75 cm wire or ferrite"
 ],
+"1064d3081296": [
+"18 086",
+"18,086"
+],
 "10757c3f2646": [
 "Armel / F4HWN",
 "Armel / F4HWN"
@@ -2262,10 +2270,6 @@
 "128ed5447ee8": [
 "Wireless M-Bus modes S, T, C, R, F (104 à 107, 238)",
 "Wireless M-Bus modes S, T, C, R, F (104 to 107, 238)"
-],
-"129629539ae5": [
-"1810",
-"1810"
 ],
 "12a46cad3b52": [
 "toutes",
@@ -7535,10 +7539,6 @@
 "multitrajets forts (FM) : son haché",
 "strong multipath (FM): choppy sound"
 ],
-"3b4ee24bfd18": [
-"<b>Où écouter la CW</b> : bas de chaque bande (fiche 9). Fréquences de rendez-vous QRP (faible puissance) : 1810, 3560, 7030 (ou 7122), 10 106 (ou 10 116), 14 060, 18 096, 21 060, 24 906, 28 060 kHz ; 50,096 et 144,060 MHz (qrpedia.com, d'après QRP ARCI). Ce sont des centres d'activité : écoute de part et d'autre.",
-"<b>Where to listen for CW</b>: bottom of each band (sheet 9). QRP (low power) meeting frequencies: 1810, 3560, 7030 (or 7122), 10,106 (or 10,116), 14,060, 18,096, 21,060, 24,906, 28,060 kHz; 50.096 and 144.060 MHz (qrpedia.com, after QRP ARCI). These are centers of activity: listen on either side."
-],
 "3b4f14403e70": [
 "bon",
 "good"
@@ -7886,6 +7886,10 @@
 "3def71615d72": [
 "Classe 1 : 100 mW ; classe 2 : 2,5 mW ; classe 3 : 1 mW",
 "Class 1: 100 mW; class 2: 2.5 mW; class 3: 1 mW"
+],
+"3df3ac15f654": [
+"<b>En 2 m</b> (à l'écoute avec l'UV-K en USB) : CW QRP 144,060 · BLU QRP 144,285 · FT4 144,170 · FT8 144,174 · JS8 144,178 · WSPR 144,489 MHz. Sources : qrpedia.com, « QRP Frequencies » (2026), plan de bandes IARU région 1 (CW QRP de 160 à 10 m), QRP ARCI et le Flying Pigs QRP Club (6 m, 2 m, BLU), les listes par défaut de WSJT-X (FT8, FT4, WSPR) et de JS8Call (JS8), et la liste IARU publiée par l'ARAC (PSK31).",
+"<b>On 2 m</b> (listening with the UV-K in USB): QRP CW 144.060 · QRP SSB 144.285 · FT4 144.170 · FT8 144.174 · JS8 144.178 · WSPR 144.489 MHz. Sources: qrpedia.com, “QRP Frequencies” (2026), the IARU region 1 band plan (QRP CW from 160 to 10 m), QRP ARCI and the Flying Pigs QRP Club (6 m, 2 m, SSB), the default lists of WSJT-X (FT8, FT4, WSPR) and JS8Call (JS8), and the IARU list published by ARAC (PSK31)."
 ],
 "3df605049637": [
 "RDS",
@@ -11615,10 +11619,6 @@
 "<b>Lecture du tableau.</b> <b>Direct</b> : la phonie s'écoute telle quelle (AM, FM, BLU). <b>Décodage externe</b> : on entend des sons de données à passer à un décodeur (PC, smartphone, SDR). <b>Détection seule</b> : une salve ou une impulsion, sans contenu lisible. <b>Non écoutable</b> : chiffré ou hors de portée d'un récepteur courant.",
 "<b>Reading the table.</b> <b>Direct</b>: voice can be heard as is (AM, FM, SSB). <b>External decoding</b>: you hear data sounds to feed to a decoder (PC, smartphone, SDR). <b>Detection only</b>: a burst or a pulse, with no readable content. <b>Not listenable</b>: encrypted or out of reach of a common receiver."
 ],
-"5965358fc38a": [
-"10 106",
-"10,106"
-],
 "596602e3285d": [
 "Plusieurs km à dizaines de km",
 "Several km to tens of km"
@@ -13162,10 +13162,6 @@
 "6503b75b3904": [
 "Une radio <b>UV-K1 ou UV-K5 V3</b> (microcontrôleur PY32F071).",
 "A <b>UV-K1 or UV-K5 V3</b> radio (PY32F071 microcontroller)."
-],
-"6508eeb0b9af": [
-"18 096",
-"18,096"
 ],
 "650ffacd89c4": [
 "Patch, SDR ; en partie chiffré",
@@ -18607,10 +18603,6 @@
 "Professionnels",
 "VHF and UHF: often encrypted; their content is protected, even when it is not encrypted"
 ],
-"8da710ddd8c6": [
-"<b>En 2 m</b> (à l'écoute avec l'UV-K en USB) : CW QRP 144,060 · BLU QRP 144,285 · FT4 144,170 · FT8 144,174 · JS8 144,178 · WSPR 144,489 MHz. Sources : qrpedia.com, « QRP Frequencies » (2026), d'après QRP ARCI et le Flying Pigs QRP Club (CW, BLU), les listes par défaut de WSJT-X (FT8, FT4, WSPR) et de JS8Call (JS8), et la liste IARU publiée par l'ARAC (PSK31).",
-"<b>On 2 m</b> (listening with the UV-K in USB): QRP CW 144.060 · QRP SSB 144.285 · FT4 144.170 · FT8 144.174 · JS8 144.178 · WSPR 144.489 MHz. Sources: qrpedia.com, “QRP Frequencies” (2026), based on QRP ARCI and the Flying Pigs QRP Club (CW, SSB), the default lists of WSJT-X (FT8, FT4, WSPR) and JS8Call (JS8), and the IARU list published by ARAC (PSK31)."
-],
 "8daeb7ee0e3d": [
 "Essai sans émettre : génère le son sur ton ordinateur et regarde-le dans Spectrum Lab ou Audacity (spectrogramme). Aucune radio nécessaire.",
 "Test without transmitting: generate the sound on your computer and look at it in Spectrum Lab or Audacity (spectrogram). No radio needed."
@@ -19598,6 +19590,10 @@
 "950179fa9d26": [
 "1. Courant de base",
 "1. Base current"
+],
+"9518115540de": [
+"10 116",
+"10,116"
 ],
 "9524614efbfc": [
 "Coupe l'AFC.",
@@ -21174,6 +21170,10 @@
 "a1b2088fb07d": [
 "Temps de charge : 63 % après τ, presque plein après 5 τ",
 "Charge time: 63% after τ, almost full after 5 τ"
+],
+"a1b2b74135eb": [
+"Fréquences du dial en USB : des centres d'activité, pas des canaux réservés ; écoute autour. QRP = faible puissance (environ 5 W). CW QRP : centres d'activité du plan de bandes IARU région 1 (QRP ARCI, surtout en Amérique du Nord : 1810, 10 106 et 18 096 kHz). Hors région 1 : BLU QRP 3985, 7285, 21 385 et 28 385 kHz (région 2), PSK31 vers 7080 kHz (région 2). WSPR : le signal est 1400 à 1600 Hz au-dessus du dial ; FT8 : la plupart des stations entre 200 et 3000 Hz au-dessus.",
+"Dial frequencies in USB: centers of activity, not reserved channels; listen around them. QRP = low power (about 5 W). QRP CW: centers of activity of the IARU region 1 band plan (QRP ARCI, mainly in North America: 1810, 10,106 and 18,096 kHz). Outside region 1: QRP SSB 3985, 7285, 21,385 and 28,385 kHz (region 2), PSK31 around 7080 kHz (region 2). WSPR: the signal is 1400 to 1600 Hz above the dial; FT8: most stations between 200 and 3000 Hz above."
 ],
 "a1bdeb027fb0": [
 "Vitesse / durée",
@@ -28295,10 +28295,6 @@
 "869,525 MHz",
 "869.525 MHz"
 ],
-"d6b2d9eeae7a": [
-"Fréquences du dial en USB : des centres d'activité, pas des canaux réservés ; écoute autour. QRP = faible puissance (environ 5 W). Hors région 1 : BLU QRP 3985, 7285, 21 385 et 28 385 kHz (région 2), PSK31 vers 7080 kHz (région 2). WSPR : le signal est 1400 à 1600 Hz au-dessus du dial ; FT8 : la plupart des stations entre 200 et 3000 Hz au-dessus.",
-"Dial frequencies in USB: centers of activity, not reserved channels; listen around them. QRP = low power (about 5 W). Outside region 1: QRP SSB 3985, 7285, 21,385 and 28,385 kHz (region 2), PSK31 around 7080 kHz (region 2). WSPR: the signal is 1400 to 1600 Hz above the dial; FT8: most stations between 200 and 3000 Hz above."
-],
 "d6ba71b5f6cd": [
 "Réception de 3 à 30 MHz",
 "Reception from 3 to 30 MHz"
@@ -33538,6 +33534,10 @@
 "fe5dbbcea5ce": [
 "8",
 "8"
+],
+"fe5f71824b93": [
+"<b>Où écouter la CW</b> : bas de chaque bande (fiche 9). Fréquences de rendez-vous QRP (faible puissance) : 1836, 3560, 7030, 10 116, 14 060, 18 086, 21 060, 24 906, 28 060 kHz (plan de bandes IARU région 1) ; 50,096 et 144,060 MHz (qrpedia.com, d'après QRP ARCI). Ce sont des centres d'activité : écoute de part et d'autre.",
+"<b>Where to listen for CW</b>: bottom of each band (sheet 9). QRP (low power) meeting frequencies: 1836, 3560, 7030, 10,116, 14,060, 18,086, 21,060, 24,906, 28,060 kHz (IARU region 1 band plan); 50.096 and 144.060 MHz (qrpedia.com, after QRP ARCI). These are centers of activity: listen on either side."
 ],
 "fe636d7e5345": [
 "<b>Programmer soi-même</b> : Arduino IDE ou PlatformIO avec les bibliothèques M5Stack ; ou UIFlow, programmation par blocs, pour débuter.",

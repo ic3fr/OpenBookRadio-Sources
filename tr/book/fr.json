@@ -5087,8 +5087,8 @@
 "t": "QRP CW",
 "s": "9"
 },
-"129629539ae5": {
-"t": "1810",
+"026db829052e": {
+"t": "1836",
 "s": "9"
 },
 "8286e7657ab2": {
@@ -5099,16 +5099,16 @@
 "t": "7030",
 "s": "9"
 },
-"5965358fc38a": {
-"t": "10 106",
+"9518115540de": {
+"t": "10 116",
 "s": "9"
 },
 "a9c42f2a1b77": {
 "t": "14 060",
 "s": "9"
 },
-"6508eeb0b9af": {
-"t": "18 096",
+"1064d3081296": {
+"t": "18 086",
 "s": "9"
 },
 "6fb5bf125a8a": {
@@ -5287,12 +5287,12 @@
 "t": "28 120,15",
 "s": "9"
 },
-"d6b2d9eeae7a": {
-"t": "Fréquences du dial en USB : des centres d'activité, pas des canaux réservés ; écoute autour. QRP = faible puissance (environ 5 W). Hors région 1 : BLU QRP 3985, 7285, 21 385 et 28 385 kHz (région 2), PSK31 vers 7080 kHz (région 2). WSPR : le signal est 1400 à 1600 Hz au-dessus du dial ; FT8 : la plupart des stations entre 200 et 3000 Hz au-dessus.",
+"a1b2b74135eb": {
+"t": "Fréquences du dial en USB : des centres d'activité, pas des canaux réservés ; écoute autour. QRP = faible puissance (environ 5 W). CW QRP : centres d'activité du plan de bandes IARU région 1 (QRP ARCI, surtout en Amérique du Nord : 1810, 10 106 et 18 096 kHz). Hors région 1 : BLU QRP 3985, 7285, 21 385 et 28 385 kHz (région 2), PSK31 vers 7080 kHz (région 2). WSPR : le signal est 1400 à 1600 Hz au-dessus du dial ; FT8 : la plupart des stations entre 200 et 3000 Hz au-dessus.",
 "s": "9"
 },
-"8da710ddd8c6": {
-"t": "<b>En 2 m</b> (à l'écoute avec l'UV-K en USB) : CW QRP 144,060 · BLU QRP 144,285 · FT4 144,170 · FT8 144,174 · JS8 144,178 · WSPR 144,489 MHz. Sources : qrpedia.com, « QRP Frequencies » (2026), d'après QRP ARCI et le Flying Pigs QRP Club (CW, BLU), les listes par défaut de WSJT-X (FT8, FT4, WSPR) et de JS8Call (JS8), et la liste IARU publiée par l'ARAC (PSK31).",
+"3df3ac15f654": {
+"t": "<b>En 2 m</b> (à l'écoute avec l'UV-K en USB) : CW QRP 144,060 · BLU QRP 144,285 · FT4 144,170 · FT8 144,174 · JS8 144,178 · WSPR 144,489 MHz. Sources : qrpedia.com, « QRP Frequencies » (2026), plan de bandes IARU région 1 (CW QRP de 160 à 10 m), QRP ARCI et le Flying Pigs QRP Club (6 m, 2 m, BLU), les listes par défaut de WSJT-X (FT8, FT4, WSPR) et de JS8Call (JS8), et la liste IARU publiée par l'ARAC (PSK31).",
 "s": "9"
 },
 "226d6b24eea6": {
@@ -17679,8 +17679,8 @@
 "t": "Appel type : CQ CQ CQ DE F4ABC F4ABC K ; réponse : F4ABC DE DL1XYZ K.",
 "s": "39"
 },
-"3b4ee24bfd18": {
-"t": "<b>Où écouter la CW</b> : bas de chaque bande (fiche 9). Fréquences de rendez-vous QRP (faible puissance) : 1810, 3560, 7030 (ou 7122), 10 106 (ou 10 116), 14 060, 18 096, 21 060, 24 906, 28 060 kHz ; 50,096 et 144,060 MHz (qrpedia.com, d'après QRP ARCI). Ce sont des centres d'activité : écoute de part et d'autre.",
+"fe5f71824b93": {
+"t": "<b>Où écouter la CW</b> : bas de chaque bande (fiche 9). Fréquences de rendez-vous QRP (faible puissance) : 1836, 3560, 7030, 10 116, 14 060, 18 086, 21 060, 24 906, 28 060 kHz (plan de bandes IARU région 1) ; 50,096 et 144,060 MHz (qrpedia.com, d'après QRP ARCI). Ce sont des centres d'activité : écoute de part et d'autre.",
 "s": "39"
 },
 "7eb3c809565e": {

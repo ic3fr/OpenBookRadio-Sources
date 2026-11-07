@@ -69,15 +69,15 @@ def story():
         ["Mode", "160 m", "80 m", "40 m", "30 m", "20 m", "17 m", "15 m", "12 m", "10 m", "6 m"],
         ["FT8", "1840", "3573", "7074", "10 136", "14 074", "18 100", "21 074", "24 915", "28 074", "50 313"],
         ["FT4", "-", "3575", "7047,5", "10 140", "14 080", "18 104", "21 140", "24 919", "28 180", "50 318"],
-        ["QRP CW", "1810", "3560", "7030", "10 106", "14 060", "18 096", "21 060", "24 906", "28 060", "50 096"],
+        ["QRP CW", "1836", "3560", "7030", "10 116", "14 060", "18 086", "21 060", "24 906", "28 060", "50 096"],
         ["QRP BLU (R1)", "1843", "3690", "7090", "-", "14 285", "18 130", "21 285", "24 950", "28 365", "50 185"],
         ["WSPR", "1836,6", "3568,6", "7038,6", "10 138,7", "14 095,6", "18 104,6", "21 094,6", "24 924,6", "28 124,6", "50 293 (R2, R3)"],
         ["JS8", "1842", "3578", "7078", "10 130", "14 078", "18 104", "21 078", "24 922", "28 078", "50 318"],
         ["PSK31", "1838,15", "3580,15", "7035,15", "10 140,15", "14 070,15", "18 100,15", "21 080,15", "24 920,15", "28 120,15", "-"],
     ], [0.8] + [1] * 10), Sp(3),
-        P("Fréquences du dial en USB : des centres d'activité, pas des canaux réservés ; écoute autour. QRP = faible puissance (environ 5 W). Hors région 1 : BLU QRP 3985, 7285, 21 385 et 28 385 kHz (région 2), PSK31 vers 7080 kHz (région 2). WSPR : le signal est 1400 à 1600 Hz au-dessus du dial ; FT8 : la plupart des stations entre 200 et 3000 Hz au-dessus.", st_cap),
+        P("Fréquences du dial en USB : des centres d'activité, pas des canaux réservés ; écoute autour. QRP = faible puissance (environ 5 W). CW QRP : centres d'activité du plan de bandes IARU région 1 (QRP ARCI, surtout en Amérique du Nord : 1810, 10 106 et 18 096 kHz). Hors région 1 : BLU QRP 3985, 7285, 21 385 et 28 385 kHz (région 2), PSK31 vers 7080 kHz (région 2). WSPR : le signal est 1400 à 1600 Hz au-dessus du dial ; FT8 : la plupart des stations entre 200 et 3000 Hz au-dessus.", st_cap),
         P("<b>En 2 m</b> (à l'écoute avec l'UV-K en USB) : CW QRP 144,060 · BLU QRP 144,285 · FT4 144,170 · FT8 144,174 · JS8 144,178 · WSPR 144,489 MHz. "
-          "Sources : qrpedia.com, « QRP Frequencies » (2026), d'après QRP ARCI et le Flying Pigs QRP Club (CW, BLU), les listes par défaut de WSJT-X (FT8, FT4, WSPR) et de JS8Call (JS8), et la liste IARU publiée par l'ARAC (PSK31).", st_cap)]
+          "Sources : qrpedia.com, « QRP Frequencies » (2026), plan de bandes IARU région 1 (CW QRP de 160 à 10 m), QRP ARCI et le Flying Pigs QRP Club (6 m, 2 m, BLU), les listes par défaut de WSJT-X (FT8, FT4, WSPR) et de JS8Call (JS8), et la liste IARU publiée par l'ARAC (PSK31).", st_cap)]
     s += [H("Usages, appels et conventions")]
     s += Bul([
         "<b>Bande latérale</b> : LSB sous 10 MHz (160, 80, 40 m), USB à partir de 10 MHz. Exception : 60 m en USB.",

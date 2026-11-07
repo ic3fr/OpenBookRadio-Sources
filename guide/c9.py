@@ -38,7 +38,7 @@ def story():
     s += Bul([
         "RST : R = lisibilité (1 à 5), S = force (1 à 9), T = tonalité (1 à 9, CW seulement). 599 = parfait en CW ; 59 en phonie.",
         "Appel type : CQ CQ CQ DE F4ABC F4ABC K ; réponse : F4ABC DE DL1XYZ K.",
-        "<b>Où écouter la CW</b> : bas de chaque bande (fiche 9). Fréquences de rendez-vous QRP (faible puissance) : 1810, 3560, 7030 (ou 7122), 10 106 (ou 10 116), 14 060, 18 096, 21 060, 24 906, 28 060 kHz ; 50,096 et 144,060 MHz (qrpedia.com, d'après QRP ARCI). Ce sont des centres d'activité : écoute de part et d'autre.",
+        "<b>Où écouter la CW</b> : bas de chaque bande (fiche 9). Fréquences de rendez-vous QRP (faible puissance) : 1836, 3560, 7030, 10 116, 14 060, 18 086, 21 060, 24 906, 28 060 kHz (plan de bandes IARU région 1) ; 50,096 et 144,060 MHz (qrpedia.com, d'après QRP ARCI). Ce sont des centres d'activité : écoute de part et d'autre.",
     ])
     s += [Tab([
         ["Abr.", "Sens", "Abr.", "Sens", "Abr.", "Sens"],
