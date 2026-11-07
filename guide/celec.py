@@ -336,7 +336,12 @@ def story():
     import c_tores
     importlib.reload(c_tores)
     s = []
-    for f in (f38, f39, f40, f41):
+    import csymb
+    importlib.reload(csymb)
+    for f in (f38, f39):
+        s += f()
+    s += csymb.story()  # fiche 41 bis, symboles électroniques
+    for f in (f40, f41):
         s += f()
     s += c_tores.story()
     for f in (f43, f44, f45, f46, f47):
