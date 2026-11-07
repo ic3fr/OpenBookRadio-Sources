@@ -16,7 +16,7 @@ def story():
                "Bonne nouvelle : <b>UV Studio marche sans Internet</b>. C'est une application web statique : on garde son dossier et on ouvre le fichier <b>index.html</b> dans le navigateur, sans serveur ni installation (fiche 7).")]
     s += [Sp(2), H("1. UV Studio hors ligne")]
     s += Bul([
-        "<b>Récupérer</b> : le dossier <b>uvstudio</b> du dépôt github.com/armel/armel.github.io (bouton Code, puis Download ZIP, et garder seulement ce dossier). Licence Apache 2.0 : tu peux le copier et le donner.",
+        "<b>Déjà dans le ZIP du livre</b> : dossier <b>Kit/UVStudio</b>, UV Studio 2.6.0 tel que publié par F4HWN, avec sa licence Apache 2.0 (fichiers LICENSE et NOTICE) : tu peux le copier et le donner. Pour une version plus récente : le dossier <b>uvstudio</b> du dépôt github.com/armel/armel.github.io (bouton Code, puis Download ZIP, et garder seulement ce dossier), ou la page armel.github.io/uvstudio.",
         "<b>Ouvrir</b> : double-clic sur <b>index.html</b>, dans Chrome, Edge, Brave, Opera, Chromium ou Firefox 151 et plus (il faut l'API Web Serial). Sous Linux, ajoute ton utilisateur au groupe <b>dialout</b> pour accéder au port série.",
         "<b>Ce qui marche sans réseau</b> : écran en direct, clavier virtuel, journal RF, flashage d'un fichier <b>.bin</b>, emplacements du multiboot (fichiers .bin), installation d'applications à partir d'un fichier <b>.app</b>, sauvegarde et restauration de la calibration (<b>.dat</b>), logo de démarrage.",
         "<b>Ce qui demande Internet</b> : les catalogues (firmwares officiels, applications Labs et onglet Community) et le compteur de flashages. Hors ligne, UV Studio propose simplement de charger un fichier local : d'où l'intérêt de les avoir gardés.",
@@ -24,7 +24,7 @@ def story():
     s += [CondPageBreak(70 * mm), H("2. Ce qu'il faut mettre sur la clé")]
     s += [Tab([
         ["Dossier", "Contenu", "Où le prendre (avant la panne)"],
-        ["1-Radio", "UV Studio (dossier complet) ; firmwares .bin : Fusion, Labs, multiboot, et ceux que tu utilises (fiches K03, K09 à K16) ; applications .app (fiches K17 à K21b)", "Dossier <b>archive</b> du dépôt github.com/armel/uv-k1-k5v3-firmware-custom : tous les firmwares .bin et, dans archive/apps, les applications .app de chaque version (environ 6 Mo) ; dossier apps de github.com/armel/fusion-community ; pages des autres auteurs"],
+        ["1-Radio", "UV Studio (dossier Kit/UVStudio du ZIP du livre) ; firmwares .bin : Fusion, Labs, multiboot, et ceux que tu utilises (fiches K03, K09 à K16) ; applications .app (fiches K17 à K21b)", "Dossier <b>archive</b> du dépôt github.com/armel/uv-k1-k5v3-firmware-custom : tous les firmwares .bin et, dans archive/apps, les applications .app de chaque version (environ 6 Mo) ; dossier apps de github.com/armel/fusion-community ; pages des autres auteurs"],
         ["2-Sauvegardes", "Calibration de chaque radio (.dat, nommée avec le numéro de série) ; fichier de canaux CHIRP (.img et export .csv) ; tes logos", "UV Studio (fiche 7) et CHIRP (fiche 6)"],
         ["3-Logiciels", "Installeurs hors ligne pour ton système : CHIRP, navigateur compatible, SDR++, pilote de clé SDR (Zadig sous Windows), WSJT-X, JS8Call, fldigi, multimon-ng, rtl_433, DSD-FME", "Sites officiels des projets ; prends l'installeur complet, pas un installeur « web »"],
         ["4-Téléphone", "Fichiers APK des applications Android du guide (APRSdroid, FT8CN…) et cartes hors ligne (OsmAnd ou Organic Maps, région à télécharger)", "F-Droid, GitHub ou sites des auteurs"],

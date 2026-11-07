@@ -141,7 +141,7 @@ def story():
         ["Résistances 100 kΩ (2), 4,7 kΩ (2), condensateurs 100 nF (2), 10 nF (2), interrupteur", "-", "Mesure de la batterie, rappels I2C si les modules n'en ont pas, découplage, anti-rebond de l'encodeur (option)"],
     ], [3.4, 0.9, 3.7])]
     s += [CondPageBreak(80 * mm), H("Le programme du kit")]
-    s += [P("Le programme écrit pour ce guide (environ 380 lignes, trop long pour être imprimé ici) est dans le kit : dossier <b>Programmes/DIY13_Radio_Si4732</b> du ZIP du livre, fichier DIY13_Radio_Si4732.ino, sous la même licence que le livre. "
+    s += [P("Le programme écrit pour ce guide (environ 380 lignes, trop long pour être imprimé ici) est dans le kit : dossier <b>Kit/Programmes/DIY13_Radio_Si4732</b> du ZIP du livre, fichier DIY13_Radio_Si4732.ino, sous la même licence que le livre. "
             "Il fait FM avec RDS, GO, PO, ondes courtes (bandes de radiodiffusion, bandes radioamateur et CB) en AM, LSB et USB, avec recherche automatique, filtres, pas, volume, niveau reçu et tension de la batterie ; il garde les réglages en mémoire.")]
     s += Bul([
         "<b>Installer</b> : dans l'Arduino IDE, ajoute les cartes ESP32 (gestionnaire de cartes, « esp32 » d'Espressif), puis les bibliothèques <b>PU2CLR SI4735</b> (Ricardo Caratti, licence MIT, avec le correctif BLU), <b>Adafruit SSD1306</b> et <b>Adafruit GFX</b>. Sans Internet : garde ces fichiers dans le kit hors ligne (fiche 7 bis).",
