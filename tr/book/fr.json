@@ -27467,8 +27467,8 @@
 "t": "Noms de fichiers",
 "s": "r02"
 },
-"01dfe72d3d39": {
-"t": "{Lg}OpenBookRadio-V7.0.PDF (poids normal), {Lg}OpenBookRadioLite-V7.0.PDF et {Lg}OpenBookRadio-V7.0.epub (liseuses), avec les annexes et les manuels dedans ; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 pages à afficher : fiches 1, 5 bis, 9, 10, 24, 25, 39) ; <b>tous les PDF sauf le livre en poids normal sont allégés</b>, sans « Lite » dans le nom (seul le livre allégé garde « Lite ») ; livret Overlay aussi en .epub ; livrets à part {Lg}BookUVK1-K5V3-Overlay-V… et {Lg}BookUVK1-K5V3-AltFw-V… ; fichier texte README-OBRadio.txt en 13 langues (composition du livre, noms de fichiers, découpage) ; à chaque génération, un ZIP {Lg}OpenBookRadio-V7.0.zip (livre, Lite, livrets, liste des modifications, README) et, pour le français seulement, le ZIP des sources FrOpenBookRadio-V7.0-Sources.zip ; {Lg} = Fr, En, Es… (deuxième lettre en minuscule) ; pas de date",
+"18e4ae1d5de4": {
+"t": "{Lg}OpenBookRadioAIO-V7.0.PDF (poids normal ; AIO = all in one, tout en un), {Lg}OpenBookRadioLite-V7.0.PDF et {Lg}OpenBookRadio-V7.0.epub (liseuses), avec les annexes et les manuels dedans ; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 pages à afficher : fiches 1, 5 bis, 9, 10, 24, 25, 39) ; <b>tous les PDF sauf le livre en poids normal sont allégés</b>, sans « Lite » dans le nom (seul le livre allégé garde « Lite ») ; livret Overlay aussi en .epub ; livrets à part {Lg}BookUVK1-K5V3-Overlay-V… et {Lg}BookUVK1-K5V3-AltFw-V… ; fichier texte README-OBRadio.txt en 13 langues (composition du livre, noms de fichiers, découpage) ; à chaque génération, un ZIP {Lg}OpenBookRadio-V7.0.zip (livre, Lite, livrets, liste des modifications, README) et, pour le français seulement, le ZIP des sources FrOpenBookRadio-V7.0-Sources.zip ; {Lg} = Fr, En, Es… (deuxième lettre en minuscule) ; pas de date",
 "s": "r02"
 },
 "0ea2f41f9a44": {

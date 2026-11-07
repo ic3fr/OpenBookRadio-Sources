@@ -16,7 +16,7 @@ OBR_DOC=all OBR_PAGES_OUT="$OUT/ref.json" python3 guide/build.py "$OUT/brut.pdf"
 echo "2/8 Lite"
 python3 reduce_pdf.py "$OUT/brut.pdf" "$OUT/${L}OpenBookRadioLite-$VER.PDF"
 echo "3/8 Livre plein poids (bandeaux IA)"
-OBR_DOC=all OBR_BANNERS=1 OBR_PAGES_REF="$OUT/ref.json" python3 guide/build.py "$OUT/${L}OpenBookRadio-$VER.PDF" $MODS | tail -1 | cut -c1-60
+OBR_DOC=all OBR_BANNERS=1 OBR_PAGES_REF="$OUT/ref.json" python3 guide/build.py "$OUT/${L}OpenBookRadioAIO-$VER.PDF" $MODS | tail -1 | cut -c1-60
 echo "4/8 EssentialPrint"
 python3 tools/essential_print.py "$OUT/${L}OpenBookRadioLite-$VER.PDF" "$OUT/${L}OpenBookRadioEssentialPrint-$VER.PDF" "$VER"
 echo "5/8 EPUB du livre"
@@ -32,6 +32,6 @@ echo "7/8 Liste des modifications et README"
 python3 gen_changes_en.py >/dev/null && mv EN-listofchange-OBRadio.pdf "$OUT/"
 sed "s/-V7\.0\./-$VER./g; s/-V7\.0-/-$VER-/g; s/V7\.0 = the version/$VER = the version/" notes/README-OBRadio.txt > "$OUT/README-OBRadio.txt"
 echo "8/8 Vérification des liens"
-python3 tools/check_links.py "$OUT/${L}OpenBookRadio-$VER.PDF" 2>&1 | tail -2 || true
+python3 tools/check_links.py "$OUT/${L}OpenBookRadioAIO-$VER.PDF" 2>&1 | tail -2 || true
 rm -f "$OUT/brut.pdf" "$OUT/back.pdf" "$OUT/epub_cover.png" "$OUT/epub_back.png" "$OUT/ref.json"
 ls -la "$OUT"

@@ -12,7 +12,7 @@ En - ENGLISH
 What is in the book
 
 The book comes as these files (the PDF is one single file with all the parts):
-- FrOpenBookRadio-V7.0.PDF: standard version (full-quality images, for printing)
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): standard version (full-quality images, for printing)
 - FrOpenBookRadioLite-V7.0.PDF: same content without the illustrations at the top of the sheets, smaller file (screen, phone)
 - FrOpenBookRadio-V7.0.epub: e-book version, for e-readers (text adapts to the screen)
 - FrOpenBookRadioEssentialPrint-V7.0.PDF: “essential” selection of 23 pages to print and pin above your desk (sheets 1, 5 bis, 9, 10, 24, 25, 39: waves, signals on the waterfall, bands, emergencies, beacons, Morse and codes)
@@ -50,7 +50,7 @@ Fr - FRANÇAIS
 Composition du livre
 
 Le livre se présente en ces fichiers (le PDF est un seul fichier avec toutes les parties) :
-- FrOpenBookRadio-V7.0.PDF : version normale (images en pleine qualité, pour imprimer)
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one) : version normale (images en pleine qualité, pour imprimer)
 - FrOpenBookRadioLite-V7.0.PDF : même contenu sans les illustrations en haut des fiches, fichier plus léger (écran, téléphone)
 - FrOpenBookRadio-V7.0.epub : version livre numérique, pour liseuse (le texte s'adapte à l'écran)
 - FrOpenBookRadioEssentialPrint-V7.0.PDF : sélection « essentiel » de 23 pages à imprimer et à afficher au-dessus du bureau (fiches 1, 5 bis, 9, 10, 24, 25, 39 : ondes, signaux sur le waterfall, bandes, urgences, balises, morse et codes)
@@ -88,7 +88,7 @@ Es - ESPAÑOL
 Contenido del libro
 
 El libro se presenta en estos archivos (el PDF es un solo archivo con todas las partes):
-- FrOpenBookRadio-V7.0.PDF: versión normal (imágenes con calidad completa, para imprimir)
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): versión normal (imágenes con calidad completa, para imprimir)
 - FrOpenBookRadioLite-V7.0.PDF: mismo contenido sin las ilustraciones en la parte superior de las fichas, archivo más ligero (pantalla, teléfono)
 - FrOpenBookRadio-V7.0.epub: versión de libro electrónico, para lectores (el texto se adapta a la pantalla)
 - FrOpenBookRadioEssentialPrint-V7.0.PDF: selección «esencial» de 23 páginas para imprimir y colgar sobre la mesa de trabajo (fichas 1, 5 bis, 9, 10, 24, 25, 39: ondas, señales en la cascada, bandas, emergencias, radiobalizas, morse y códigos)
@@ -126,7 +126,7 @@ De - DEUTSCH
 Aufbau des Buches
 
 Das Buch gibt es als folgende Dateien (das PDF ist eine einzige Datei mit allen Teilen):
-- FrOpenBookRadio-V7.0.PDF: normale Ausgabe (Bilder in voller Qualität, zum Drucken)
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): normale Ausgabe (Bilder in voller Qualität, zum Drucken)
 - FrOpenBookRadioLite-V7.0.PDF: gleicher Inhalt ohne die Illustrationen oben auf den Blättern, kleinere Datei (Bildschirm, Handy)
 - FrOpenBookRadio-V7.0.epub: E-Book-Ausgabe für E-Reader (der Text passt sich dem Bildschirm an)
 - FrOpenBookRadioEssentialPrint-V7.0.PDF: Auswahl „Das Wichtigste“, 23 Seiten zum Ausdrucken und Aufhängen über dem Arbeitsplatz (Blätter 1, 5 bis, 9, 10, 24, 25, 39: Wellen, Signale im Wasserfall, Bänder, Notfälle, Notfunkbaken, Morse und Codes)
@@ -164,7 +164,7 @@ Pl - POLSKI
 Zawartość książki
 
 Książka występuje w tych plikach (PDF to jeden plik ze wszystkimi częściami):
-- FrOpenBookRadio-V7.0.PDF: wersja normalna (obrazy w pełnej jakości, do druku)
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): wersja normalna (obrazy w pełnej jakości, do druku)
 - FrOpenBookRadioLite-V7.0.PDF: ta sama treść bez ilustracji u góry kart, mniejszy plik (ekran, telefon)
 - FrOpenBookRadio-V7.0.epub: wersja e-book na czytniki (tekst dopasowuje się do ekranu)
 - FrOpenBookRadioEssentialPrint-V7.0.PDF: wybór „najważniejsze”, 23 stron do wydrukowania i powieszenia nad biurkiem (karty 1, 5 bis, 9, 10, 24, 25, 39: fale, sygnały na wodospadzie, pasma, sytuacje awaryjne, radiolatarnie, Morse i kody)
@@ -202,7 +202,7 @@ It - ITALIANO
 Com'è fatto il libro
 
 Il libro è disponibile in questi file (il PDF è un unico file con tutte le parti):
-- FrOpenBookRadio-V7.0.PDF: versione normale (immagini a piena qualità, per la stampa)
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): versione normale (immagini a piena qualità, per la stampa)
 - FrOpenBookRadioLite-V7.0.PDF: stesso contenuto senza le illustrazioni in cima alle schede, file più leggero (schermo, telefono)
 - FrOpenBookRadio-V7.0.epub: versione e-book, per lettori digitali (il testo si adatta allo schermo)
 - FrOpenBookRadioEssentialPrint-V7.0.PDF: selezione «essenziale» di 23 pagine da stampare e appendere sopra la scrivania (schede 1, 5 bis, 9, 10, 24, 25, 39: onde, segnali sul waterfall, bande, emergenze, radiofari, Morse e codici)
@@ -240,7 +240,7 @@ Pt - PORTUGUÊS
 Composição do livro
 
 O livro apresenta-se nestes ficheiros (o PDF é um único ficheiro com todas as partes):
-- FrOpenBookRadio-V7.0.PDF: versão normal (imagens com qualidade total, para imprimir)
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): versão normal (imagens com qualidade total, para imprimir)
 - FrOpenBookRadioLite-V7.0.PDF: mesmo conteúdo sem as ilustrações no topo das fichas, ficheiro mais leve (ecrã, telemóvel)
 - FrOpenBookRadio-V7.0.epub: versão livro digital, para leitores (o texto adapta-se ao ecrã)
 - FrOpenBookRadioEssentialPrint-V7.0.PDF: seleção «essencial» de 23 páginas para imprimir e afixar por cima da secretária (fichas 1, 5 bis, 9, 10, 24, 25, 39: ondas, sinais na cascata, bandas, emergências, radiobalizas, Morse e códigos)
@@ -278,7 +278,7 @@ Nl - NEDERLANDS
 Opbouw van het boek
 
 Het boek bestaat uit deze bestanden (de pdf is één bestand met alle delen):
-- FrOpenBookRadio-V7.0.PDF: normale versie (afbeeldingen in volle kwaliteit, om te printen)
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): normale versie (afbeeldingen in volle kwaliteit, om te printen)
 - FrOpenBookRadioLite-V7.0.PDF: zelfde inhoud zonder de illustraties boven aan de bladen, kleiner bestand (scherm, telefoon)
 - FrOpenBookRadio-V7.0.epub: e-bookversie voor e-readers (de tekst past zich aan het scherm aan)
 - FrOpenBookRadioEssentialPrint-V7.0.PDF: selectie "het belangrijkste", 23 pagina's om te printen en boven je bureau op te hangen (fiches 1, 5 bis, 9, 10, 24, 25, 39: golven, signalen in de waterval, banden, noodgevallen, noodbakens, morse en codes)
@@ -316,7 +316,7 @@ Cz - ČEŠTINA
 Složení knihy
 
 Kniha je v těchto souborech (PDF je jeden soubor se všemi částmi):
-- FrOpenBookRadio-V7.0.PDF: běžná verze (obrázky v plné kvalitě, pro tisk)
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): běžná verze (obrázky v plné kvalitě, pro tisk)
 - FrOpenBookRadioLite-V7.0.PDF: stejný obsah bez ilustrací v horní části listů, menší soubor (obrazovka, telefon)
 - FrOpenBookRadio-V7.0.epub: verze e-knihy pro čtečky (text se přizpůsobí obrazovce)
 - FrOpenBookRadioEssentialPrint-V7.0.PDF: výběr „to hlavní“, 23 stran k vytištění a pověšení nad stůl (listy 1, 5 bis, 9, 10, 24, 25, 39: vlny, signály ve vodopádu, pásma, nouzové situace, nouzové majáky, morseovka a kódy)
@@ -354,7 +354,7 @@ Ua - УКРАЇНСЬКА
 Склад книги
 
 Книга представлена такими файлами (PDF — це один файл з усіма частинами):
-- FrOpenBookRadio-V7.0.PDF: звичайна версія (зображення в повній якості, для друку)
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): звичайна версія (зображення в повній якості, для друку)
 - FrOpenBookRadioLite-V7.0.PDF: той самий зміст без ілюстрацій угорі аркушів, менший файл (екран, телефон)
 - FrOpenBookRadio-V7.0.epub: версія електронної книги для рідерів (текст підлаштовується під екран)
 - FrOpenBookRadioEssentialPrint-V7.0.PDF: добірка «найважливіше», 23 сторінок, щоб надрукувати й повісити над робочим столом (картки 1, 5 bis, 9, 10, 24, 25, 39: хвилі, сигнали на водоспаді, діапазони, екстрені частоти, аварійні маяки, морзе й коди)
@@ -392,7 +392,7 @@ Ru - РУССКИЙ
 Состав книги
 
 Книга представлена такими файлами (PDF — это один файл со всеми частями):
-- FrOpenBookRadio-V7.0.PDF: обычная версия (изображения в полном качестве, для печати)
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): обычная версия (изображения в полном качестве, для печати)
 - FrOpenBookRadioLite-V7.0.PDF: то же содержание без иллюстраций в верхней части листов, файл меньше (экран, телефон)
 - FrOpenBookRadio-V7.0.epub: версия электронной книги для ридеров (текст подстраивается под экран)
 - FrOpenBookRadioEssentialPrint-V7.0.PDF: подборка «самое важное», 23 страниц, чтобы распечатать и повесить над рабочим столом (карточки 1, 5 bis, 9, 10, 24, 25, 39: волны, сигналы на водопаде, диапазоны, аварийные частоты, аварийные маяки, морзе и коды)
@@ -430,7 +430,7 @@ Cn - 中文（简体）
 本书的组成
 
 本书包括以下文件（PDF 为包含所有部分的单个文件）：
-- FrOpenBookRadio-V7.0.PDF：普通版（图片为完整质量，适合打印）
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one)：普通版（图片为完整质量，适合打印）
 - FrOpenBookRadioLite-V7.0.PDF：内容相同，但不含页首插图，文件更小（适合屏幕、手机）
 - FrOpenBookRadio-V7.0.epub：电子书版本，适合电子阅读器（文字随屏幕调整）
 - FrOpenBookRadioEssentialPrint-V7.0.PDF：“精华”选页，共 23 页，可打印后贴在工作台上方（卡片 1、5 bis、9、10、24、25、39：电波、瀑布图上的信号、频段、应急、遇险信标、摩尔斯电码与代码）
@@ -468,7 +468,7 @@ Jp - 日本語
 本の構成
 
 本は次のファイルで提供されます（PDF はすべての部分を含む 1 つのファイルです）：
-- FrOpenBookRadio-V7.0.PDF：通常版（画像はフル品質、印刷用）
+- FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one)：通常版（画像はフル品質、印刷用）
 - FrOpenBookRadioLite-V7.0.PDF：内容は同じ（シート上部のイラストなし）で、ファイルが軽い版（画面・スマートフォン用）
 - FrOpenBookRadio-V7.0.epub：電子書籍版、電子書籍リーダー用（文字が画面に合わせて調整されます）
 - FrOpenBookRadioEssentialPrint-V7.0.PDF：「基本」23 ページの抜粋。印刷して机の上に貼れます（シート 1、5 bis、9、10、24、25、39：電波、ウォーターフォール上の信号、バンド、緊急、遭難信号ビーコン、モールスと略号）
