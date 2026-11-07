@@ -30,7 +30,7 @@ python3 make_epub_overlay.py "$OUT/${L}BookUVK1-K5V3-Overlay-$VER.epub" "$VER" >
 python3 build_alt.py "$OUT/${L}BookUVK1-K5V3-AltFw-$VER.PDF" "Version $VER" >/dev/null
 echo "7/8 Liste des modifications et README"
 python3 gen_changes_en.py >/dev/null && mv EN-listofchange-OBRadio.pdf "$OUT/"
-sed "s/-V7\.0\./-$VER./g; s/-V7\.0-/-$VER-/g; s/V7\.0 = the version/$VER = the version/" notes/README-OBRadio.txt > "$OUT/README-OBRadio.txt"
+sed "s/-V7\.0\./-$VER./g; s/-V7\.0-/-$VER-/g; s/V7\.0 = the version/$VER = the version/" notes/README-OBRadio-V6.txt > "$OUT/README-OBRadio.txt"
 echo "8/8 Vérification des liens"
 python3 tools/check_links.py "$OUT/${L}OpenBookRadioAIO-$VER.PDF" 2>&1 | tail -2 || true
 rm -f "$OUT/brut.pdf" "$OUT/back.pdf" "$OUT/epub_cover.png" "$OUT/epub_back.png" "$OUT/ref.json"
