@@ -104,3 +104,4 @@
 - Contenu : frise des ondes (fiche 1), zoom HF avec les seules fréquences reconnues (gen/gen_frise_hf.py), carte des stations, bande « radiodiffusion et radioamateur, début et fin » (gen/gen_frise_oc.py, 100 kHz-30 MHz, log), sources.
 - Usage : python3 tools/poster_a3.py SORTIE.pdf fr|en VERSION. Nom proposé : {Lg}OpenBookRadioPosterA3-(version).PDF (à confirmer).
 - En attente : aligner ou non la fiche 9 (QRP CW 10106/18096/1810) sur l'IARU R1 (10116/18086/1836).
+- 7/11 : image de couverture UV-K10 Pro reçue (covers/cover_uvk10.jpg, 1152 × 1712, sans titre). Défaut : touche « BENU » au lieu de MENU sur le clavier, à faire retoucher ou masquer avant usage. Planches d'icônes en réserve dans imgs/ia/icones_planches/.
