@@ -15,6 +15,28 @@ prog = os.path.join(SRC, "kit", "programmes_" + LG)
 if not os.path.isdir(prog):
     prog = os.path.join(SRC, "kit", "programmes")
 shutil.copytree(prog, os.path.join(KIT, "Programmes"))
+# fréquences et bandes du livre, en CSV (format CHIRP pour les canaux)
+fq = os.path.join(KIT, "Frequences" if LG == "fr" else "Frequencies")
+subprocess.run([sys.executable, os.path.join(SRC, "gen", "gen_freq_csv.py"), fq, LG], check=True, stdout=subprocess.DEVNULL)
+open(os.path.join(fq, "LISEZMOI.txt" if LG == "fr" else "README.txt"), "w", encoding="utf-8").write({
+    "fr": "Fréquences et bandes du Guide d'écoute radio, en CSV (fiches 6, 7 bis et suivantes).\n\n"
+          "OBR_Frequences_VHF-UHF_CHIRP.csv : canaux de 18 à 1300 MHz, la plage de l'UV-K1 et de l'UV-K5 V3.\n"
+          "OBR_Frequences_HF_CHIRP.csv : canaux sous 18 MHz, pour un récepteur HF (UV-K1 avec Si4732, ATS Mini, SDR).\n"
+          "OBR_Bandes.csv : bandes avec début et fin (MHz), modulation, pas, usage et fiche du livre.\n\n"
+          "Dans CHIRP : Fichier > Ouvrir le fichier CSV, sélectionne les lignes voulues, copie-les, puis colle-les dans l'image de ta radio\n"
+          "(lue d'abord avec Radio > Télécharger depuis la radio). Ou Fichier > Importer, directement dans l'image ouverte.\n"
+          "Nom : 10 caractères au plus. Tous les canaux sont en Duplex « off » : l'émission est bloquée (guide d'écoute).\n"
+          "Une ligne en USB, LSB ou CW n'est lue que si la radio ou son firmware sait faire ce mode.\n"
+          "Vérifie les règles de ton pays : les bandes et les canaux changent selon la région.\n",
+    "en": "Frequencies and bands of the Radio Listening Guide, as CSV (sheets 6, 7 bis and others).\n\n"
+          "OBR_Frequencies_VHF-UHF_CHIRP.csv: channels from 18 to 1300 MHz, the UV-K1 and UV-K5 V3 range.\n"
+          "OBR_Frequencies_HF_CHIRP.csv: channels below 18 MHz, for an HF receiver (UV-K1 with Si4732, ATS Mini, SDR).\n"
+          "OBR_Bands.csv: bands with start and end (MHz), modulation, step, use and sheet of the book.\n\n"
+          "In CHIRP: File > Open the CSV file, select the rows you want, copy them, then paste them into your radio image\n"
+          "(first read with Radio > Download from radio). Or File > Import, straight into the open image.\n"
+          "Names: 10 characters at most. All channels use Duplex \"off\": transmit is blocked (listening guide).\n"
+          "A USB, LSB or CW row only works if the radio or its firmware supports that mode.\n"
+          "Check your country's rules: bands and channels vary by region.\n"}[LG])
 
 tmp = tempfile.mkdtemp()
 subprocess.run(["git", "-c", "advice.detachedHead=false", "clone", "-q", "--depth", "1", "--branch", TAG, "--filter=blob:none", "--sparse",
