@@ -111,7 +111,7 @@ def story():
     s += [Note("En bref.",
                "Le <b>Si4732</b> est un récepteur radio presque complet dans une puce : FM, ondes longues, moyennes et courtes, avec RDS. Un <b>ESP32</b> (ou un Arduino) le commande par le bus I2C et pilote un écran et un encodeur. "
                "C'est la voie la plus simple pour une radio FM / AM / OC fiable, et c'est la même puce que le module ajouté à l'UV-K1 (fiche K06). Elle ne reçoit pas les signaux VHF aviation ni le numérique : pour cela, voir les fiches 3 et 12.")]
-    s += [Sp(3), H("Câblage"), Img("esp_cablage.png", width=FW * 0.92, max_h=96 * mm, caption="Schéma de câblage redessiné pour ce guide. Les numéros de broches sont des exemples : ils se changent dans le programme.")]
+    s += [Sp(3), H("Câblage"), Img("esp_cablage.png", width=FW, max_h=112 * mm, caption="Schéma dessiné pour ce guide : découplage au plus près du Si4732, rappels I2C, audio par deux condensateurs de 1 µF. Les numéros de broches sont ceux du programme du kit ; ils se changent en tête du programme.")]
     s += [Note("Deux corrections par rapport au schéma d'origine.",
                "L'audio ne passe <b>pas</b> par le convertisseur de l'ESP32 : le Si4732 produit lui-même du son analogique sur ses sorties LOUT et ROUT, qui vont à l'amplificateur par deux condensateurs de 1 µF. "
                "Il faut aussi relier la broche <b>RST</b> du module à un GPIO de l'ESP32 : sans elle, la puce ne démarre pas de façon fiable.")]
@@ -123,8 +123,11 @@ def story():
         ["SCL", "GPIO 22", "Bus I2C, partagé avec l'écran OLED"],
         ["RST", "GPIO 25", "Remise à zéro, à déclarer dans le programme (évite GPIO 12 : broche de démarrage de l'ESP32)"],
         ["LOUT, ROUT", "Ampli (PAM8403) ou prise casque", "Par deux condensateurs de 1 µF"],
-        ["ANT", "Fil de 75 cm ou ferrite", "FM : fil ; AM / ondes courtes : long fil ou barre de ferrite"],
+        ["FM ANT, AM ANT", "Fil de 75 cm ; ferrite ou long fil", "FM : fil ; AM / ondes courtes : long fil ou barre de ferrite"],
+        ["Encodeur A, B, bouton", "GPIO 32, 33, 27", "Rappels internes activés par le programme ; l'autre patte du bouton et le commun de l'encodeur à la masse. Évite GPIO 0, 2, 5, 12 et 15 (broches de démarrage)"],
+        ["Mesure batterie", "GPIO 34", "Par un diviseur 100 kΩ / 100 kΩ (schéma suivant) ; GPIO 34 à 39 sont des entrées seules"],
     ], [1.6, 2.2, 4.2])]
+    s += [CondPageBreak(70 * mm), H("Alimentation sur batterie"), Img("esp_alim.png", width=FW, max_h=62 * mm, caption="Schéma dessiné pour ce guide. Le régulateur à faible chute tire encore 3,3 V d'une LiPo à moitié vide ; l'ampli prend la tension de la batterie directement.")]
     s += [H("Liste des composants"), Tab([
         ["Composant", "Quantité", "Remarque"],
         ["Module Si4732 (avec quartz de 32,768 kHz)", "1", "La plupart des modules l'ont déjà ; vérifie la présence des prises d'antenne FM et AM"],
@@ -133,14 +136,28 @@ def story():
         ["Encodeur rotatif avec bouton", "1", "Réglage de la fréquence, choix du mode"],
         ["Ampli PAM8403 + haut-parleur 8 Ω", "1", "Ou un simple casque sur la sortie du module"],
         ["Condensateurs 1 µF, 100 µF, 10 nF", "2 + 1 + 1", "Liaison audio, découplage, antenne (option)"],
-        ["Pile LiPo 3,7 V + chargeur TP4056, ou USB 5 V", "1", "Le régulateur d'une carte ESP32 courante (AMS1117) chute d'environ 1 V : avec une LiPo, prends un régulateur à faible chute (HT7333, MCP1700) ou un élévateur 5 V, et un module TP4056 protégé (DW01)"],
+        ["Pile LiPo 3,7 V + module de charge TP4056 protégé (DW01)", "1", "Ou USB 5 V seulement, par la prise de l'ESP32 : le schéma d'alimentation n'est alors pas utile"],
+        ["Régulateur HT7333 ou MCP1700-3302 + 2 condensateurs de 10 µF", "1", "Le régulateur d'une carte ESP32 courante (AMS1117) chute d'environ 1 V : sur LiPo, alimente plutôt la broche 3V3 par ce régulateur à faible chute"],
+        ["Résistances 100 kΩ (2), 4,7 kΩ (2), condensateurs 100 nF (2), 10 nF (2), interrupteur", "-", "Mesure de la batterie, rappels I2C si les modules n'en ont pas, découplage, anti-rebond de l'encodeur (option)"],
     ], [3.4, 0.9, 3.7])]
-    s += [H("Programme")] + Bul([
-        "Dans l'Arduino IDE, installe la carte ESP32 puis la bibliothèque <b>SI4735</b> de Ricardo Caratti (PU2CLR), qui gère toute la famille Si473x dont le Si4732.",
-        "Pars de ses exemples avec écran OLED et encodeur : adapte les numéros de broches (RST, encodeur) à ton câblage.",
-        "L'adresse I2C du Si4732 est 0x11 ou 0x63 selon l'état de la broche SEN du module ; la bibliothèque sait la chercher.",
-        "La réception en BLU demande de charger un <b>correctif (patch)</b> dans la puce à chaque démarrage : les exemples de la bibliothèque le font.",
+    s += [CondPageBreak(80 * mm), H("Le programme du kit")]
+    s += [P("Le programme écrit pour ce guide (environ 380 lignes, trop long pour être imprimé ici) est dans le kit : dossier <b>Programmes/DIY13_Radio_Si4732</b> du ZIP du livre, fichier DIY13_Radio_Si4732.ino, sous la même licence que le livre. "
+            "Il fait FM avec RDS, GO, PO, ondes courtes (bandes de radiodiffusion, bandes radioamateur et CB) en AM, LSB et USB, avec recherche automatique, filtres, pas, volume, niveau reçu et tension de la batterie ; il garde les réglages en mémoire.")]
+    s += Bul([
+        "<b>Installer</b> : dans l'Arduino IDE, ajoute les cartes ESP32 (gestionnaire de cartes, « esp32 » d'Espressif), puis les bibliothèques <b>PU2CLR SI4735</b> (Ricardo Caratti, licence MIT, avec le correctif BLU), <b>Adafruit SSD1306</b> et <b>Adafruit GFX</b>. Sans Internet : garde ces fichiers dans le kit hors ligne (fiche 7 bis).",
+        "<b>Téléverser</b> : carte « ESP32 Dev Module », port USB de la carte, puis Téléverser. Interrupteur de la batterie coupé pendant ce temps.",
+        "<b>Adapter</b> : les broches, l'adresse de l'écran et le sens du BFO se changent dans les premières lignes. L'adresse I2C du Si4732 (0x11 ou 0x63 selon la broche SEN du module) est trouvée seule.",
+        "<b>Message « Si4732 absent ! »</b> : vérifie l'alimentation 3,3 V, SDA, SCL et RST, puis les rappels I2C.",
     ])
+    s += [Tab([
+        ["Geste", "Effet"],
+        ["Tourner l'encodeur", "Règle ce qui est affiché après « > » : au départ la fréquence ; en BLU, accord fin par le BFO, au pas choisi (10 Hz à 5 kHz)"],
+        ["Clic court", "Réglage suivant : fréquence, volume, bande, mode (AM, LSB, USB), pas, filtre. Retour seul à la fréquence après 6 s"],
+        ["Appui long", "Recherche de la station suivante (FM et AM)"],
+        ["Bouton enfoncé à la mise sous tension", "Efface les réglages enregistrés (enregistrement seul après 10 s sans geste)"],
+    ], [2.2, 5.8])]
+    s += [P("État du programme : écrit pour la bibliothèque PU2CLR SI4735 (version 2.1.8), pas encore essayé sur un montage réel ; si l'accord en BLU part à l'envers, change BFO_SIGNE en tête du programme. "
+            "Pour aller plus loin, les exemples de la bibliothèque (dossier examples, ESP32 et OLED) et les firmwares de la fiche DIY15 font davantage.", st_cap)]
     s += [H("Réglages utiles et courbes"), Img("si_scan.png", width=FW, max_h=68 * mm, caption="Courbes illustratives d'un balayage : le programme cherche les pics qui dépassent un seuil de niveau reçu.")]
     s += Bul([
         "<b>FM</b> : recherche automatique de station, affichage du nom RDS, pas de 100 kHz en Europe (50 kHz possible selon le programme).",
