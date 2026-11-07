@@ -78,22 +78,9 @@ if __name__=="__main__":
 
 
 def draw_back(c, t=None, lang="fr"):
-    """4e de couverture du livret : celle du livre (français, ou anglaise pour les autres langues) + mention « ANNEXE » en bas à droite."""
-    t = dict(FR, **(t or {}))
-    p = SCR + ("back_img_clean.png" if lang == "fr" else "back_img_clean_en.png")
-    iw, ih = Image.open(p).size; sc = max(W / iw, PH / ih)
-    c.drawImage(p, (W - iw * sc) / 2, (PH - ih * sc) / 2, iw * sc, ih * sc)
-    cx, y = W * 0.76, PH * 0.075
-    w = pdfmetrics.stringWidth(t["ANNEX"], "DV", 13) + 2.5 * (len(t["ANNEX"]) - 1)
-    for col, dx in ((colors.Color(0, 0, 0, alpha=0.5), 0.5 * mm), (colors.white, 0)):
-        c.setFillColor(col); tx = c.beginText(cx - w / 2 + dx, y - dx); tx.setFont("DV", 13); tx.setCharSpace(2.5); tx.textOut(t["ANNEX"]); c.drawText(tx)
-    c.setStrokeColor(colors.Color(1, 1, 1, alpha=0.75)); c.setLineWidth(0.7)
-    c.line(cx - w / 2 - 14 * mm, y + 1.7 * mm, cx - w / 2 - 3 * mm, y + 1.7 * mm)
-    c.line(cx + w / 2 + 3 * mm, y + 1.7 * mm, cx + w / 2 + 14 * mm, y + 1.7 * mm)
-    sub = "OVERLAY APP · UV-K1 · UV-K5 V3"
-    sw = pdfmetrics.stringWidth(sub, "DV", 7.5)
-    c.setFillColor(colors.Color(1, 1, 1, alpha=0.85))
-    tx = c.beginText(cx - sw / 2, y - 6 * mm); tx.setFont("DV", 7.5); tx.setCharSpace(0); tx.textOut(sub); c.drawText(tx)
+    """4e de couverture des livrets (Overlay, AltFw…) : l'image V7 seule, sans texte (règle de l'auteur, 7/11/2026)."""
+    import back_v7
+    back_v7.draw(c, W, PH, lang=lang, text=False)
 
 
 MANFR = {"ANNEX": "ANNEXE", "T1": "MANUELS", "T2": "FIRMWARES", "SUB": "SONIC · GOGUFW · APEX · FALCON",

@@ -115,7 +115,9 @@ def draw_part(c, doc, part):
 
 
 def draw_back(c, doc):
-    _full(c, SCR + "back_img_clean.png")
+    """4e de couverture du livre principal et de la Lite : image V7 sans logos + texte dessiné (guide/back_v7.py)."""
+    import back_v7
+    back_v7.draw(c, PW, PH, lang="fr", text=True)
 
 
 def draw_notice(c, doc):

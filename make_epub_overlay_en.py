@@ -175,7 +175,7 @@ body = ("<h1>Sheet K21b · Overlay: user apps</h1>"
 add("k21b.xhtml", page("Sheet K21b", body), "application/xhtml+xml", sp=True, title="K21b · User apps")
 
 # ---------------------------------------------------------------- 4e de couverture
-add("images/back.jpg", jpg(SCR + "back_img_clean_en.png", maxw=1024, q=82), "image/jpeg")
+add("images/back.jpg", jpg(SCR + "covers/back_v7_sans_logos.jpg", maxw=1024, q=82), "image/jpeg")
 add("back.xhtml", page("Back cover", '<div class="cover"><img src="images/back.jpg" alt="Together, we go further: thank you to all contributors."/></div>'
                        '<p class="small" style="text-align:center">Annex · Overlay App · UV-K1 · UV-K5 V3</p>'),
     "application/xhtml+xml", sp=True, title="Back cover")
