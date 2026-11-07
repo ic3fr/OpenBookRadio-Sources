@@ -1,20 +1,28 @@
 # -*- coding: utf-8 -*-
-"""Construit l'identificateur de modes radio (page HTML autonome, hors ligne) à partir de la liste
-des signaux de la fiche « Visualiser un signal » (guide/cmodul.py, MODES) et du modèle template.html.
-Sortie : kit/programmes/Identificateur_modes_radio/identificateur-modes-radio.html (copiée dans Kit/Programmes du ZIP).
-À relancer après toute modification des textes de guide/cmodul.py ou après la renumérotation V7.
-Usage : python3 tools/identificateur/build.py"""
-import ast, json, os
+"""Construit l'identificateur de modes radio VSISA (page HTML autonome, hors ligne, 13 langues).
+- Textes français des 39 signaux du livre : repris de guide/cmodul.py (MODES), donc toujours à jour avec la fiche.
+- Textes des autres langues et de l'interface : tools/identificateur/i18n/<langue>.json
+  (fr, en, es, de, nl, cs, pt, it, pl, ru, uk, zh, ja). Après une modification d'un texte français
+  de cmodul.py, mettre à jour la même phrase dans les 12 autres fichiers.
+Sortie : kit/programmes/Identificateur_modes_radio/identificateur-modes-radio.html (Kit/Programmes du ZIP).
+La même page est publiée dans le dépôt public ic3fr/VSISA (index.html).
+Usage : python3 tools/identificateur/build.py [SORTIE]"""
+import ast, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
+LANGS = ["fr", "en", "es", "de", "nl", "cs", "pt", "it", "pl", "ru", "uk", "zh", "ja"]
+data = {l: json.load(open(os.path.join(HERE, "i18n", l + ".json"), encoding="utf-8")) for l in LANGS}
 src = open(os.path.join(ROOT, "guide", "cmodul.py"), encoding="utf-8").read()
 i = src.index("MODES = ["); j = src.index("\n]\n", i) + 2
-book, g = {}, None
+n = 0
 for m in ast.literal_eval(src[i + 8:j]):
-    if m[1] is None: g = m[0]; continue
-    book[m[1][4:-4]] = dict(g=g, t=m[0], how=m[2], look=m[3])
+    if m[1] is None: continue
+    k = m[1][4:-4]; fr = data["fr"]["modes"].setdefault(k, {"nm": m[0], "sh": ""})
+    fr.update(t=m[0], h=m[2], l=m[3]); n += 1
+    for l in LANGS[1:]:
+        if k not in data[l]["modes"]: print("à traduire :", l, k)
 tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
-assert "/*BOOK*/{}" in tpl
-out = os.path.join(ROOT, "kit", "programmes", "Identificateur_modes_radio", "identificateur-modes-radio.html")
-os.makedirs(os.path.dirname(out), exist_ok=True)
-open(out, "w", encoding="utf-8").write(tpl.replace("/*BOOK*/{}", json.dumps(book, ensure_ascii=False)))
-print("ok", len(book), "signaux du livre ->", out)
+assert "/*I18N*/{}" in tpl
+out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "kit", "programmes", "Identificateur_modes_radio", "identificateur-modes-radio.html")
+os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
+open(out, "w", encoding="utf-8").write(tpl.replace("/*I18N*/{}", json.dumps(data, ensure_ascii=False, separators=(",", ":"))))
+print("ok", n, "signaux du livre,", len(LANGS), "langues ->", out)

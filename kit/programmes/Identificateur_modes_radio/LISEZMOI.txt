@@ -1,5 +1,5 @@
-Identificateur de modes radio (OpenBookRadio)
-=============================================
+Identificateur de modes radio (VSISA, OpenBookRadio)
+===================================================
 
 Une seule page HTML, sans installation : ouvre identificateur-modes-radio.html dans un navigateur
 (Firefox, Chrome, Safari, Edge), même sans Internet.
@@ -14,9 +14,12 @@ Ce qu'elle fait
   et une fiche (principe, aspect sur l'écran, numéro de fiche du livre).
 - « Son mystère » : un signal au hasard, à reconnaître parmi quatre réponses, avec un score.
 - Réglages : bruit ajouté, volume, lecture en boucle. Le curseur affiche la fréquence.
+- 13 langues (menu en haut) : français, anglais, espagnol, allemand, néerlandais, tchèque,
+  portugais, italien, polonais, russe, ukrainien, chinois, japonais.
+- En ligne : https://ic3fr.github.io/VSISA/ (dépôt public github.com/ic3fr/VSISA).
 
 Les signaux radio (AM, FM, AIS, LoRa…) sont montrés comme sur l'écran d'un SDR, autour d'une fréquence
 intermédiaire simulée ; certains sont à échelle réduite ou accélérée (c'est indiqué en haut de l'écran).
 
 Mise à jour : la page est construite par tools/identificateur/build.py à partir des textes de la fiche
-(guide/cmodul.py). Licence CC BY-NC-SA 4.0, gratuit, ne pas vendre.
+(guide/cmodul.py) et des traductions de tools/identificateur/i18n/. Licence CC BY-NC-SA 4.0, gratuit, ne pas vendre.

@@ -23,6 +23,10 @@ h1{font-family:var(--f-display);font-weight:700;font-size:clamp(1.7rem,4vw,2.4re
 h1 small{display:block;font-family:var(--f-mono);font-weight:400;font-size:.78rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
 .btn{font:500 .9rem var(--f-body);border:1px solid var(--line);background:var(--panel-2);color:var(--fg);border-radius:6px;padding:8px 14px;cursor:pointer;min-height:38px}
 .btn:hover{border-color:var(--muted)}
+.hdr-ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.langlbl{display:flex;align-items:center;gap:8px;font:400 .8rem var(--f-mono);color:var(--muted)}
+select{font:500 .9rem var(--f-body);color:var(--fg);background:var(--panel-2);border:1px solid var(--line);border-radius:6px;padding:7px 10px;min-height:38px;cursor:pointer}
+select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .btn:focus-visible,.mode:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
 .btn.primary:hover{filter:brightness(1.08)}
@@ -77,8 +81,12 @@ footer p{margin:0;max-width:110ch}
 
 <div class="wrap">
   <header>
-    <h1><small>OpenBookRadio · fiche 5 bis « Visualiser un signal »</small>Identificateur de modes radio</h1>
-    <button class="btn" id="mystery" type="button">Son mystère</button>
+    <h1><small>VSISA · Virtual Simulator identification Signal Audio · OpenBookRadio</small><span id="tTitle">Identificateur de modes radio</span></h1>
+    <div class="hdr-ctl">
+      <label class="langlbl" for="lang"><span id="tLang">Langue</span>
+        <select id="lang"></select></label>
+      <button class="btn" id="mystery" type="button">Son mystère</button>
+    </div>
   </header>
 
   <div class="grid">
@@ -93,14 +101,14 @@ footer p{margin:0;max-width:110ch}
         <div class="controls">
           <button class="btn primary" id="play" type="button">▶ Écouter</button>
           <button class="btn" id="stop" type="button">■ Stop</button>
-          <label for="noise">Bruit <input type="range" id="noise" min="0" max="100" value="15"></label>
-          <label for="vol">Volume <input type="range" id="vol" min="0" max="100" value="55"></label>
-          <label for="loop"><input type="checkbox" id="loop" checked> En boucle</label>
+          <label for="noise"><span id="tNoise">Bruit</span> <input type="range" id="noise" min="0" max="100" value="15"></label>
+          <label for="vol"><span id="tVol">Volume</span> <input type="range" id="vol" min="0" max="100" value="55"></label>
+          <label for="loop"><input type="checkbox" id="loop" checked> <span id="tLoop">En boucle</span></label>
         </div>
       </div>
 
       <section class="screen" aria-label="Spectre et waterfall en direct">
-        <div class="screen-head"><b>Spectre + Waterfall</b><span><span id="spanLbl">—</span> · curseur <span class="readout" id="ro1">—</span></span></div>
+        <div class="screen-head"><b id="tSpecwf">Spectre + Waterfall</b><span><span id="spanLbl">—</span> · <span id="tCursor">curseur</span> <span class="readout" id="ro1">—</span></span></div>
         <canvas id="sp" width="600" height="140" style="border-bottom:1px solid var(--line)"></canvas>
         <canvas id="wf" width="600" height="240"></canvas>
         <div class="ruler" id="ruler1"></div>
@@ -108,7 +116,7 @@ footer p{margin:0;max-width:110ch}
 
       <div class="two">
         <section class="screen" aria-label="Empreinte du signal">
-          <div class="screen-head"><b>Empreinte</b><span id="dur">—</span></div>
+          <div class="screen-head"><b id="tFoot">Empreinte</b><span id="dur">—</span></div>
           <canvas id="fp" width="600" height="300"></canvas>
           <div class="ruler" id="ruler2"></div>
         </section>
@@ -118,8 +126,8 @@ footer p{margin:0;max-width:110ch}
   </div>
 
   <footer>
-    <p>Signaux simulés dans la page (12 000 échantillons par seconde), d'après les signaux de la fiche 5 bis du livre OpenBookRadio, plus Olivia, FT4 et Feld Hell (fiche 26). Pour les signaux radio (AM, FM, AIS, LoRa…), on voit la fréquence intermédiaire simulée, comme sur l'écran d'un SDR ; certains sont à échelle réduite ou accélérée, c'est indiqué.</p>
-    <p>Le temps descend dans le waterfall et dans l'empreinte. Licence CC BY-NC-SA 4.0, gratuit, ne pas vendre.</p>
+    <p id="tF1"></p>
+    <p id="tF2"></p>
   </footer>
 </div>
 
@@ -127,7 +135,10 @@ footer p{margin:0;max-width:110ch}
 (function(){
 "use strict";
 const SR = 12000, TAU = 2*Math.PI, FC = 3000;
-const BOOK = /*BOOK*/{};
+const I18N = /*I18N*/{};
+const LANGS=[["fr","Français","fr-FR"],["en","English","en-GB"],["es","Español","es-ES"],["de","Deutsch","de-DE"],["nl","Nederlands","nl-NL"],["cs","Čeština","cs-CZ"],["pt","Português","pt-PT"],["it","Italiano","it-IT"],["pl","Polski","pl-PL"],["ru","Русский","ru-RU"],["uk","Українська","uk-UA"],["zh","中文","zh-CN"],["ja","日本語","ja-JP"]];
+let LG="fr", LOC="fr-FR";
+function t(k){ return (I18N[LG]&&I18N[LG].ui[k])||I18N.fr.ui[k]||k; }
 
 /* ================= outils de synthèse ================= */
 const rnd=Math.random;
@@ -331,53 +342,57 @@ G.dsss=()=>{ const N=4*SR, x=Z(N); let c=1; for(let i=0;i<N;i++){ if(i%6===0) c=
 
 /* ================= catalogue ================= */
 // [clé, nom court, repère, span Hz [a,b], nfft, lignes/s, options]
+// [id, -, -, span Hz [a,b], nfft, lignes/s, {gi: rubrique, scale}]
 const LIST=[
- ["am","AM","voix",[0,6000],1024,36],
- ["ssb","BLU / SSB","USB",[0,6000],1024,36],
- ["fm","FM","voix",[0,6000],1024,36],
- ["cw","CW","Morse",[300,1100],2048,36,{rows:[["Vitesse","20 mots/min, point de 60 ms, à 700 Hz : « CQ CQ CQ DE F4ABC K »"],["À l'oreille","Bips purs, longs et courts, d'une seule note"],["Décodage","À l'oreille, fldigi, CW Skimmer"]]}],
- ["rtty","RTTY 45","170 Hz",[1900,2500],2048,36,{rows:[["Code","Baudot ITA2 : 5 bits + start + 1,5 stop ; mark 2125 Hz, space 2295 Hz"],["Texte","RYRYRYRY CQ CQ DE F4ABC"],["Décodage","fldigi, MMTTY, 2Tone"]]}],
- ["afsk","Packet APRS","AFSK 1200",[0,4000],1024,36,{rows:[["Fréquence","144,800 MHz en Europe (APRS), FM"],["Trame","Drapeaux 0x7E puis données AX.25 en NRZI"],["Décodage","Direwolf, multimon-ng, TNC KISS"]]}],
- ["psk31","PSK31","BPSK",[800,1200],4096,36,{rows:[["Code","Varicode : 0 = inversion de phase, 1 = pas de changement ; au repos, deux traits jumeaux"],["Où l'entendre","14 070 kHz, 3 580 kHz"],["Décodage","fldigi"]]}],
- ["ft8","FT8","8-FSK",[200,2900],4096,24,{rows:[["Trame","79 symboles de 0,16 s, trois motifs Costas (début, milieu, fin) ; ici huit stations"],["Fréquences","14 074, 7 074, 3 573, 10 136, 21 074, 28 074 kHz"],["Décodage","WSJT-X, JTDX (heure du PC exacte)"]]}],
- ["ft4","FT4","4-FSK",[200,2900],2048,30,{book:{g:"Données",t:"FT4 : le FT8 des concours",how:"Quatre tonalités espacées de 20,8 Hz, 20,8 bauds : 105 symboles en 5 s, calés sur des tranches de 7,5 s.",look:"Des bandes d'environ 90 Hz, plus courtes et plus larges que le FT8, qui reviennent toutes les 7,5 s. 14 080, 7 047,5 kHz (fiche 26)."}}],
- ["olivia","Olivia 8/250","MFSK",[1200,1800],2048,36,{book:{g:"Données",t:"Olivia 8/250 : huit tonalités",how:"Huit tonalités espacées de 31,25 Hz, une seule à la fois, qui sautent au hasard ; codage Walsh et entrelacement.",look:"Un bloc de points dispersés sur 250 Hz ; décode très en dessous du bruit. Une petite mélodie aléatoire à l'oreille (fiche 26)."}}],
- ["hell","Feld Hell","OOK",[800,1200],1024,48,{book:{g:"Données",t:"Feld Hell : écrire avec une porteuse",how:"La porteuse est allumée et éteinte point par point : chaque lettre est une colonne de 14 points, balayée de bas en haut (245 points par seconde).",look:"Sur le waterfall, un trait haché ; c'est l'écran du logiciel (fldigi) qui redessine les lettres. Un crépitement doux à l'oreille (fiche 26)."}}],
- ["4fsk","DMR / C4FM","4FSK",[0,6000],512,40],
- ["mt63","MT63","NBEMS",[0,3000],1024,36],
- ["lora","LoRa","chirps",[0,6000],512,48],
- ["sstv","SSTV Martin M1","VIS 44",[900,2600],1024,40,{rows:[["Trame","En-tête VIS, puis lignes : synchro 1200 Hz, vert, bleu, rouge ; ici 20 lignes d'une mire"],["Décodage","QSSTV, MMSSTV, Robot36 sur smartphone"]]}],
- ["fax","Fax météo","120 lpm",[1000,2800],1024,36,{rows:[["Trame","Ton de démarrage 300 Hz, lignes de phasage (impulsion blanche), puis la carte"],["Décodage","fldigi, JWX, HamFax"]]}],
- ["elt","Sirène ELT","121,5 MHz",[1000,5000],1024,40],
- ["406","Balise 406","BPSK",[2000,4000],512,60],
- ["adsb","ADS-B","1090 MHz",[0,6000],256,60,{note:"échelle de temps très ralentie"}],
- ["acars","ACARS","MSK",[0,6000],512,48],
- ["ais","AIS","GMSK",[0,6000],256,60,{note:"échelle réduite"}],
- ["navtex","NAVTEX","518 kHz",[700,1300],1024,40,{rows:[["Code","SITOR-B, CCIR 476 : 7 bits dont quatre « 1 », avec répétition FEC"],["Décodage","fldigi, YaND"]]}],
- ["hfdl","HFDL","PSK 1800",[0,3200],512,40],
- ["ctcss","CTCSS","88,5 Hz",[0,3200],4096,30],
- ["dtmf","DTMF","2 tons",[500,1800],1024,48,{rows:[["Séquence","0 6 1 2 3 4 5 7 8 9 * #"]]}],
- ["selcall","Selcall CCIR","5 tons",[1000,2100],1024,48,{rows:[["Séquence","1 2 3 4 5, deux fois ; décodé aussi par l'app SelCall de l'UV-K1"]]}],
- ["pocsag","POCSAG / FLEX","bipeurs",[0,6000],512,48,{note:"échelle réduite"}],
- ["ale","ALE","8 tons",[500,2800],512,48],
- ["rs41","Radiosonde RS41","GFSK",[0,6000],512,40],
- ["ook","Capteurs 433","OOK",[2000,5000],256,60],
- ["fhss","Bluetooth","FHSS",[0,6000],256,60,{note:"échelle réduite"}],
- ["wspr","WSPR","4-FSK",[1480,1515],16384,6,{note:"extrait de 24 s (une émission dure 110,6 s)"}],
- ["qrss","QRSS","DFCW",[1494,1509],16384,8,{note:"accéléré : point de 0,6 s au lieu de 3 à 10 s"}],
- ["texte","Texte dans le waterfall","image",[1200,4800],512,48,{rows:[["Note","Émis par le bas de l'image : à l'endroit sur le waterfall en direct, à l'envers dans l'empreinte (lue de haut en bas)"]]}],
- ["vara","VARA / Pactor","OFDM",[0,6000],1024,36],
- ["chirp","Sondeur ionosphérique","chirp",[0,6000],512,40],
- ["oth","Radar transhorizon","woodpecker",[0,6000],256,60],
- ["parasites","Parasites","alimentation",[0,6000],1024,36],
- ["mpx","FM stéréo et RDS","MPX",[0,3100],2048,36,{scale:20,note:"échelle ÷ 20 pour l'écoute"}],
- ["dcf77","DCF77","77,5 kHz",[800,1200],1024,40,{rows:[["Note","Ici la porteuse est ramenée à 1000 Hz ; la 6e seconde n'a pas de coupure, comme la 59e seconde de chaque minute"]]}],
- ["ofdm","OFDM","DRM, DAB+",[0,6000],1024,36],
- ["dsss","DSSS","GPS, Wi-Fi",[0,6000],1024,36]
+ ["am",0,0,[0, 6000],1024,36,{"gi": 0}],
+ ["ssb",0,0,[0, 6000],1024,36,{"gi": 0}],
+ ["fm",0,0,[0, 6000],1024,36,{"gi": 0}],
+ ["cw",0,0,[300, 1100],2048,36,{"gi": 1}],
+ ["rtty",0,0,[1900, 2500],2048,36,{"gi": 2}],
+ ["afsk",0,0,[0, 4000],1024,36,{"gi": 2}],
+ ["psk31",0,0,[800, 1200],4096,36,{"gi": 2}],
+ ["ft8",0,0,[200, 2900],4096,24,{"gi": 2}],
+ ["ft4",0,0,[200, 2900],2048,30,{"gi": 2}],
+ ["olivia",0,0,[1200, 1800],2048,36,{"gi": 2}],
+ ["hell",0,0,[800, 1200],1024,48,{"gi": 2}],
+ ["4fsk",0,0,[0, 6000],512,40,{"gi": 2}],
+ ["mt63",0,0,[0, 3000],1024,36,{"gi": 2}],
+ ["lora",0,0,[0, 6000],512,48,{"gi": 2}],
+ ["sstv",0,0,[900, 2600],1024,40,{"gi": 3}],
+ ["fax",0,0,[1000, 2800],1024,36,{"gi": 3}],
+ ["elt",0,0,[1000, 5000],1024,40,{"gi": 4}],
+ ["406",0,0,[2000, 4000],512,60,{"gi": 4}],
+ ["adsb",0,0,[0, 6000],256,60,{"gi": 4}],
+ ["acars",0,0,[0, 6000],512,48,{"gi": 4}],
+ ["ais",0,0,[0, 6000],256,60,{"gi": 4}],
+ ["navtex",0,0,[700, 1300],1024,40,{"gi": 4}],
+ ["hfdl",0,0,[0, 3200],512,40,{"gi": 4}],
+ ["ctcss",0,0,[0, 3200],4096,30,{"gi": 5}],
+ ["dtmf",0,0,[500, 1800],1024,48,{"gi": 5}],
+ ["selcall",0,0,[1000, 2100],1024,48,{"gi": 5}],
+ ["pocsag",0,0,[0, 6000],512,48,{"gi": 5}],
+ ["ale",0,0,[500, 2800],512,48,{"gi": 5}],
+ ["rs41",0,0,[0, 6000],512,40,{"gi": 6}],
+ ["ook",0,0,[2000, 5000],256,60,{"gi": 6}],
+ ["fhss",0,0,[0, 6000],256,60,{"gi": 6}],
+ ["wspr",0,0,[1480, 1515],16384,6,{"gi": 7}],
+ ["qrss",0,0,[1494, 1509],16384,8,{"gi": 7}],
+ ["texte",0,0,[1200, 4800],512,48,{"gi": 7}],
+ ["vara",0,0,[0, 6000],1024,36,{"gi": 7}],
+ ["chirp",0,0,[0, 6000],512,40,{"gi": 7}],
+ ["oth",0,0,[0, 6000],256,60,{"gi": 7}],
+ ["parasites",0,0,[0, 6000],1024,36,{"gi": 7}],
+ ["mpx",0,0,[0, 3100],2048,36,{"gi": 8, "scale": 20}],
+ ["dcf77",0,0,[800, 1200],1024,40,{"gi": 8}],
+ ["ofdm",0,0,[0, 6000],1024,36,{"gi": 9}],
+ ["dsss",0,0,[0, 6000],1024,36,{"gi": 9}]
 ];
-const GROUP_ORDER=["Voix analogique","Télégraphie","Données","Images","Aviation, marine et secours","Appel, sous-tons et messagerie","Radiosondes, capteurs et objets connectés","Modes HF et curiosités","Diffusion et temps","Large bande"];
-const MODES=LIST.map(([id,name,short,span,nfft,rps,o])=>{ o=o||{}; const b=o.book||BOOK[id]||{g:"Données",t:name,how:"",look:""};
-  const mm=[...b.look.matchAll(/fiches? ([^)]*)\)/g)], ref=mm.length?mm[mm.length-1][1]:""; return {id,name,short,span,nfft,rps,scale:o.scale||1,note:o.note||"",rows:o.rows||[],group:b.g,title:b.t,how:b.how,look:b.look,ref}; });
+const MODES=LIST.map(([id,,,span,nfft,rps,o])=>{ o=o||{}; const fr=I18N.fr.modes[id];
+  const mm=[...fr.l.matchAll(/fiches? ([^)]*)\)/g)], ref=mm.length?mm[mm.length-1][1]:"";
+  return {id,span,nfft,rps,scale:o.scale||1,gi:o.gi,ref}; });
+function tx(m){ const fr=I18N.fr.modes[m.id], o=Object.assign({},fr,(I18N[LG]&&I18N[LG].modes[m.id])||{});
+  const g=(I18N[LG]&&I18N[LG].groups)||I18N.fr.groups;
+  return {name:o.nm||fr.nm,short:o.sh||fr.sh,title:o.t,how:o.h,look:o.l,note:o.n||"",rows:o.r||[],group:g[m.gi]}; }
 
 /* ================= analyse ================= */
 const W=600;
@@ -418,7 +433,7 @@ function analyse(){
   const img=fctx.createImageData(W,H), acc=new Float32Array(W);
   rows.forEach((r,y)=>{ const v=norm(r); paintRow(img,y,v); for(let x=0;x<W;x++) acc[x]+=v[x]; });
   for(let x=0;x<W;x++) acc[x]/=H; avgRow=acc; fpImage=img; fctx.putImageData(img,0,0); restSpectrum();
-  const d=signal.length/SR; document.getElementById("dur").textContent=d.toFixed(1).replace(".",",")+" s de haut en bas";
+  const d=signal.length/SR; document.getElementById("dur").textContent=t("dur").replace("{s}",d.toLocaleString(LOC,{minimumFractionDigits:1,maximumFractionDigits:1}));
 }
 function drawSpectrum(row,label){
   const H=sp.height; sctx.fillStyle="#05080c"; sctx.fillRect(0,0,W,H); sctx.font="400 10px 'IBM Plex Mono',monospace"; sctx.textAlign="left"; sctx.lineWidth=1;
@@ -430,7 +445,7 @@ function drawSpectrum(row,label){
   sctx.beginPath(); for(let x=0;x<W;x++){ const y=H-row[x]*H; x?sctx.lineTo(x,y):sctx.moveTo(x,y);} sctx.strokeStyle="#f2b544"; sctx.lineWidth=1.5; sctx.stroke(); sctx.lineWidth=1;
   if(label){ sctx.textAlign="right"; sctx.fillStyle="rgba(225,231,239,.8)"; sctx.fillText(label,W-6,13); }
 }
-function restSpectrum(){ peak=null; if(avgRow) drawSpectrum(avgRow,"moyenne sur tout le signal"); }
+function restSpectrum(){ peak=null; if(avgRow) drawSpectrum(avgRow,t("avg")); }
 function blankWaterfall(msg){
   const img=wctx.createImageData(W,WH); for(let y=0;y<WH;y++){ const r=new Float32Array(W); for(let x=0;x<W;x++) r[x]=0.05+rnd()*0.08; paintRow(img,y,r); }
   wctx.putImageData(img,0,0); wctx.fillStyle="rgba(225,231,239,.85)"; wctx.font="500 15px 'IBM Plex Sans',system-ui,sans-serif"; wctx.textAlign="center"; wctx.fillText(msg,W/2,WH/2+5);
@@ -440,38 +455,41 @@ function blankWaterfall(msg){
 function ticks(m){ if(!m) return []; const [a,b]=m.span, s=m.scale, w=(b-a)*s, raw=w/6, p=Math.pow(10,Math.floor(Math.log10(raw)));
   let step=p; for(const k of [1,2,2.5,5,10]) if(k*p>=raw){ step=k*p; break; }
   const out=[]; for(let v=Math.ceil(a*s/step)*step; v<=b*s+1e-9; v+=step) out.push({v,p:(v/s-a)/(b-a)}); return out; }
-function fmtF(v,m){ const w=(m.span[1]-m.span[0])*m.scale; if(w>=4000) return (v/1000).toLocaleString("fr-FR",{maximumFractionDigits:2})+" k"; return v.toLocaleString("fr-FR",{maximumFractionDigits:1}); }
+function fmtF(v,m){ const w=(m.span[1]-m.span[0])*m.scale; if(w>=4000) return (v/1000).toLocaleString(LOC,{maximumFractionDigits:2})+" k"; return v.toLocaleString(LOC,{maximumFractionDigits:1}); }
 function ruler(id){ const el=document.getElementById(id); el.textContent="";
   for(const t of ticks(current)){ const s=document.createElement("span"); s.style.left=(t.p*100)+"%"; s.textContent=fmtF(t.v,current); if(t.p<0.04) s.className="first"; else if(t.p>0.96) s.className="last"; el.appendChild(s); } }
 
 /* ================= sélection, fiche, quiz ================= */
 function esc(s){ return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 function spanText(m){ const u=(m.span[1]-m.span[0])*m.scale>=4000?"kHz":"Hz", d=u==="kHz"?1000:1;
-  const f=v=>(v*m.scale/d).toLocaleString("fr-FR",{maximumFractionDigits:2}); return f(m.span[0])+" – "+f(m.span[1])+" "+u+(m.note?" · "+m.note:""); }
+  const f=v=>(v*m.scale/d).toLocaleString(LOC,{maximumFractionDigits:2}); const n=tx(m).note; return f(m.span[0])+" – "+f(m.span[1])+" "+u+(n?" · "+n:""); }
 function select(m,hidden){
   stop(); current=m; signal=buildSignal(m);
   document.querySelectorAll(".mode").forEach(b=>b.setAttribute("aria-pressed",String(!hidden&&b.dataset.id===m.id)));
-  document.getElementById("nowName").textContent=hidden?"Mode mystère":m.title;
-  document.getElementById("nowTags").textContent=hidden?"Écoute et regarde, puis choisis la bonne réponse":m.group+(m.ref?" · fiche "+m.ref:"");
+  setNow(m,hidden);
   document.getElementById("spanLbl").textContent=spanText(m);
-  ruler("ruler1"); ruler("ruler2"); analyse(); blankWaterfall("Appuie sur Écouter : le signal défile ici");
+  ruler("ruler1"); ruler("ruler2"); analyse(); blankWaterfall(t("press"));
   hidden?renderQuiz():renderInfo(m);
   try{ if(!hidden) localStorage.setItem("idmr-mode",m.id); }catch(e){}
 }
-function renderInfo(m,prefix){
-  const rows=[["Principe",m.how],["Sur l'écran",m.look]].concat(m.rows).filter(r=>r[1]);
-  document.getElementById("info").innerHTML=(prefix||"")+`<h3>${esc(m.title)}</h3><dl>${rows.map(r=>`<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl>`+
-    (m.ref?`<span class="ref">Livre : fiche ${esc(m.ref)}</span>`:"");
+function setNow(m,hidden){ const x=tx(m);
+  document.getElementById("nowName").textContent=hidden?t("myst"):x.title;
+  document.getElementById("nowTags").textContent=hidden?t("mystTags"):x.group+(m.ref?" · "+t("sheet")+" "+m.ref:""); }
+let lastPrefix="";
+function renderInfo(m,prefix){ lastPrefix=prefix||""; const x=tx(m);
+  const rows=[[t("principle"),x.how],[t("screen"),x.look]].concat(x.rows).filter(r=>r[1]);
+  document.getElementById("info").innerHTML=lastPrefix+`<h3>${esc(x.title)}</h3><dl>${rows.map(r=>`<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl>`+
+    (m.ref?`<span class="ref">${esc(t("book").replace("{r}",m.ref))}</span>`:"");
+  const ag=document.getElementById("again"); if(ag) ag.addEventListener("click",mystery);
 }
 function renderQuiz(){ const el=document.getElementById("info");
-  el.innerHTML=`<div class="quiz"><h3>Quel est ce signal ?</h3><p class="lead">Lance l'écoute, observe le spectre, le waterfall et l'empreinte, puis réponds.</p>
-    <div class="choices">${quiz.choices.map(c=>`<button class="btn" type="button" data-a="${c.id}">${esc(c.name)}</button>`).join("")}</div><p class="score">Score : ${score.ok} / ${score.n}</p></div>`;
+  el.innerHTML=`<div class="quiz"><h3>${esc(t("quizH"))}</h3><p class="lead">${esc(t("quizLead"))}</p>
+    <div class="choices">${quiz.choices.map(c=>`<button class="btn" type="button" data-a="${c.id}">${esc(tx(c).name)}</button>`).join("")}</div><p class="score">${esc(t("score"))} : ${score.ok} / ${score.n}</p></div>`;
   el.querySelectorAll("[data-a]").forEach(b=>b.addEventListener("click",()=>answer(b.dataset.a))); }
 function answer(id){ const good=id===quiz.mode.id; score.n++; if(good) score.ok++; const m=quiz.mode; quiz=null;
-  document.getElementById("nowName").textContent=m.title; document.getElementById("nowTags").textContent=m.group+(m.ref?" · fiche "+m.ref:"");
+  setNow(m,false);
   document.querySelectorAll(".mode").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.id===m.id)));
-  renderInfo(m,`<div class="quiz" style="margin-bottom:14px"><p class="msg ${good?"ok":"bad"}">${good?"Bonne réponse !":"Raté : c'était "+esc(m.name)+"."}</p><p class="score">Score : ${score.ok} / ${score.n}</p><div><button class="btn primary" type="button" id="again">Son mystère suivant</button></div></div>`);
-  document.getElementById("again").addEventListener("click",mystery); }
+  renderInfo(m,`<div class="quiz" style="margin-bottom:14px"><p class="msg ${good?"ok":"bad"}">${good?esc(t("good")):esc(t("bad").replace("{x}",tx(m).name))}</p><p class="score">${esc(t("score"))} : ${score.ok} / ${score.n}</p><div><button class="btn primary" type="button" id="again">${esc(t("next"))}</button></div></div>`); }
 function mystery(){ const m=MODES[ri(MODES.length)]; const others=MODES.filter(x=>x!==m).sort(()=>rnd()-.5).slice(0,3);
   quiz={mode:m,choices:[m,...others].sort(()=>rnd()-.5)}; select(m,true); play(); }
 
@@ -507,27 +525,47 @@ function tick(){
 [sp,wf,fp].forEach(cv=>{
   cv.addEventListener("pointermove",e=>{ if(!current) return; const r=cv.getBoundingClientRect(), u=(e.clientX-r.left)/r.width, m=current;
     const f=(m.span[0]+u*(m.span[1]-m.span[0]))*m.scale, w=(m.span[1]-m.span[0])*m.scale;
-    document.getElementById("ro1").textContent=w>=4000?(f/1000).toLocaleString("fr-FR",{maximumFractionDigits:2})+" kHz":f.toLocaleString("fr-FR",{maximumFractionDigits:w<100?1:0})+" Hz"; });
+    document.getElementById("ro1").textContent=w>=4000?(f/1000).toLocaleString(LOC,{maximumFractionDigits:2})+" kHz":f.toLocaleString(LOC,{maximumFractionDigits:w<100?1:0})+" Hz"; });
   cv.addEventListener("pointerleave",()=>document.getElementById("ro1").textContent="—");
 });
 const aside=document.getElementById("modes");
-const cnt=document.createElement("p"); cnt.className="count"; cnt.textContent=MODES.length+" signaux, dans l'ordre de la fiche 5 bis"; aside.appendChild(cnt);
-GROUP_ORDER.forEach(g=>{ const ms=MODES.filter(m=>m.group===g); if(!ms.length) return;
-  const d=document.createElement("div"); d.className="group"; d.innerHTML=`<h2>${esc(g)}</h2><ul></ul>`;
-  ms.forEach(m=>{ const li=document.createElement("li");
-    li.innerHTML=`<button class="mode" type="button" data-id="${m.id}" aria-pressed="false">${esc(m.name)}<span>${esc(m.short)}</span></button>`;
-    li.firstChild.addEventListener("click",()=>{ quiz=null; select(m); play(); }); d.querySelector("ul").appendChild(li); });
-  aside.appendChild(d); });
+function buildAside(){ aside.textContent=""; aside.setAttribute("aria-label",t("signals"));
+  const cnt=document.createElement("p"); cnt.className="count"; cnt.textContent=t("count").replace("{n}",MODES.length); aside.appendChild(cnt);
+  const groups=(I18N[LG]&&I18N[LG].groups)||I18N.fr.groups;
+  groups.forEach((g,gi)=>{ const ms=MODES.filter(m=>m.gi===gi); if(!ms.length) return;
+    const d=document.createElement("div"); d.className="group"; d.innerHTML=`<h2>${esc(g)}</h2><ul></ul>`;
+    ms.forEach(m=>{ const x=tx(m), li=document.createElement("li");
+      li.innerHTML=`<button class="mode" type="button" data-id="${m.id}" aria-pressed="${String(!quiz&&current===m)}">${esc(x.name)}<span>${esc(x.short)}</span></button>`;
+      li.firstChild.addEventListener("click",()=>{ quiz=null; select(m); play(); }); d.querySelector("ul").appendChild(li); });
+    aside.appendChild(d); }); }
+function setLang(l){ if(!I18N[l]) l="fr"; LG=l; LOC=(LANGS.find(x=>x[0]===l)||LANGS[0])[2]; document.documentElement.lang=l;
+  const sel=document.getElementById("lang"); sel.value=l;
+  const T={tTitle:"title",tLang:"lang",mystery:"mystery",play:"play",stop:"stop",tNoise:"noise",tVol:"volume",tLoop:"loop",tSpecwf:"specwf",tCursor:"cursor",tFoot:"footprint",tF1:"f1",tF2:"f2"};
+  for(const id in T) document.getElementById(id).textContent=t(T[id]);
+  document.title=t("title")+" · VSISA";
+  try{ localStorage.setItem("idmr-lang",l); }catch(e){}
+  if(location.hash.slice(1)!==l){ try{ history.replaceState(null,"","#"+l); }catch(e){} }
+  buildAside();
+  if(current){ setNow(current,!!quiz); document.getElementById("spanLbl").textContent=spanText(current); ruler("ruler1"); ruler("ruler2");
+    if(quiz) renderQuiz(); else renderInfo(current,""); if(!playing){ restSpectrum(); blankWaterfall(t("press")); }
+    const d=signal.length/SR; document.getElementById("dur").textContent=t("dur").replace("{s}",d.toLocaleString(LOC,{minimumFractionDigits:1,maximumFractionDigits:1})); } }
+(function(){ const sel=document.getElementById("lang"); LANGS.forEach(([c,n])=>{ const o=document.createElement("option"); o.value=c; o.textContent=n; sel.appendChild(o); });
+  sel.addEventListener("change",()=>setLang(sel.value)); })();
 document.getElementById("play").addEventListener("click",play);
 document.getElementById("stop").addEventListener("click",stop);
 document.getElementById("mystery").addEventListener("click",mystery);
 document.getElementById("vol").addEventListener("input",e=>{ if(gain) gain.gain.value=e.target.value/100*0.8; });
 document.getElementById("loop").addEventListener("change",e=>{ if(src) src.loop=e.target.checked; });
 document.getElementById("noise").addEventListener("change",()=>{ if(!current) return; const was=playing, hidden=!!quiz; stop();
-  signal=buildSignal(current); analyse(); if(was) play(); else blankWaterfall("Appuie sur Écouter : le signal défile ici"); if(hidden) renderQuiz(); });
+  signal=buildSignal(current); analyse(); if(was) play(); else blankWaterfall(t("press")); if(hidden) renderQuiz(); });
 
+let lg0=location.hash.slice(1);
+if(!I18N[lg0]){ try{ lg0=localStorage.getItem("idmr-lang")||""; }catch(e){ lg0=""; } }
+if(!I18N[lg0]){ const nl=(navigator.language||"fr").slice(0,2).toLowerCase(); lg0=I18N[nl]?nl:"en"; }
+window.addEventListener("hashchange",()=>{ const h=location.hash.slice(1); if(I18N[h]&&h!==LG) setLang(h); });
 let start=MODES.find(m=>m.id==="psk31");
 try{ const s=localStorage.getItem("idmr-mode"); const f=MODES.find(m=>m.id===s); if(f) start=f; }catch(e){}
+setLang(lg0);
 select(start);
 })();
 </script>
