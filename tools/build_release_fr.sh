@@ -23,7 +23,7 @@ echo "5/8 EPUB du livre"
 pdftoppm -f 1 -l 1 -r 110 -png -singlefile "$OUT/brut.pdf" "$OUT/epub_cover"
 python3 guide/back_v7.py "$OUT/back.pdf" fr >/dev/null
 pdftoppm -f 1 -l 1 -r 110 -png -singlefile "$OUT/back.pdf" "$OUT/epub_back"
-python3 make_epub_book.py guide "$OUT/${L}OpenBookRadio-$VER.epub" fr "$VER" "OpenBookRadio" "$OUT/epub_cover.png" "$OUT/epub_back.png" "$MODS"
+python3 make_epub_book.py guide "$OUT/${L}OpenBookRadioAIO-$VER.epub" fr "$VER" "OpenBookRadio" "$OUT/epub_cover.png" "$OUT/epub_back.png" "$MODS"
 echo "6/8 Livrets Overlay et AltFw"
 python3 build_apps.py "$OUT/${L}BookUVK1-K5V3-Overlay-$VER.PDF" "Version $VER" >/dev/null
 python3 make_epub_overlay.py "$OUT/${L}BookUVK1-K5V3-Overlay-$VER.epub" "$VER" >/dev/null

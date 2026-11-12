@@ -360,7 +360,7 @@ for lg in ORDER:
     out += [SEP, f"{lg} - {t['H']}", SEP, "", t["what"], "", t["intro"], "",
             t["aio_t"],
             f"- {F('AIO')}{c}{t['aio_pdf']}",
-            f"- {LG}OpenBookRadio-{VER}.epub{c}{t['aio_epub']}", "",
+            f"- {F('AIO', 'epub')}{c}{t['aio_epub']}", "",
             t["why_t"], t["why"], "",
             t["vol_t"],
             f"- {F('LiteT1')} + .epub{c}{t['t1']}",

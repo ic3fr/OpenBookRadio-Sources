@@ -15,7 +15,7 @@ The same book comes in two forms. Choose the one that suits you:
 
 1. All in one: one file, every link clickable
 - FrOpenBookRadioAIO-V7.0.PDF: the whole book in one file (book, UV-K1 / UV-K5 V3 annex, overlay apps, manuals), full-quality images, for printing or reading on a computer or tablet
-- FrOpenBookRadio-V7.0.epub: the same, all in one, for e-readers
+- FrOpenBookRadioAIO-V7.0.epub: the same, all in one, for e-readers
 
 Why one file with everything?
 Every cross-reference is a link. A tap on “sheet 29” or “K14” takes you straight to the page, even from the book to an annex or a manual, and the back button brings you back. No need to open several files or hunt for a page number. It is the easiest way to read for beginners, on a tablet or phone, and for anyone who finds clicking easier than searching.
@@ -56,7 +56,7 @@ Le même livre existe sous deux formes. Choisis celle qui te convient :
 
 1. Tout en un : un seul fichier, tous les liens cliquables
 - FrOpenBookRadioAIO-V7.0.PDF : le livre entier en un seul fichier (livre, annexe UV-K1 / UV-K5 V3, applications overlay, manuels), images en pleine qualité, pour imprimer ou lire sur ordinateur ou tablette
-- FrOpenBookRadio-V7.0.epub : la même chose, tout en un, pour liseuse
+- FrOpenBookRadioAIO-V7.0.epub : la même chose, tout en un, pour liseuse
 
 Pourquoi un fichier avec tout dedans ?
 Chaque renvoi est un lien. Un appui sur « fiche 29 » ou « K14 » t'amène directement à la page, même du livre vers une annexe ou un manuel, et le bouton retour te ramène. Pas besoin d'ouvrir plusieurs fichiers ni de chercher un numéro de page. C'est la lecture la plus simple pour débuter, sur tablette ou téléphone, et pour tous ceux qui trouvent plus facile de cliquer que de chercher.
@@ -97,7 +97,7 @@ El mismo libro existe en dos formas. Elige la que te convenga:
 
 1. Todo en uno: un solo archivo, todos los enlaces se pueden pulsar
 - FrOpenBookRadioAIO-V7.0.PDF: el libro entero en un solo archivo (libro, anexo UV-K1 / UV-K5 V3, aplicaciones overlay, manuales), imágenes con calidad completa, para imprimir o leer en ordenador o tableta
-- FrOpenBookRadio-V7.0.epub: lo mismo, todo en uno, para lectores electrónicos
+- FrOpenBookRadioAIO-V7.0.epub: lo mismo, todo en uno, para lectores electrónicos
 
 ¿Por qué un archivo con todo dentro?
 Cada referencia es un enlace. Al pulsar «ficha 29» o «K14» vas directamente a la página, incluso del libro a un anexo o a un manual, y el botón atrás te devuelve. No hace falta abrir varios archivos ni buscar un número de página. Es la forma más sencilla de leer para empezar, en tableta o teléfono, y para quien prefiere pulsar antes que buscar.
@@ -138,7 +138,7 @@ Dasselbe Buch gibt es in zwei Formen. Wähle die passende:
 
 1. Alles in einem: eine Datei, alle Verweise anklickbar
 - FrOpenBookRadioAIO-V7.0.PDF: das ganze Buch in einer Datei (Buch, Anhang UV-K1 / UV-K5 V3, Overlay-Apps, Handbücher), Bilder in voller Qualität, zum Drucken oder Lesen am Computer oder Tablet
-- FrOpenBookRadio-V7.0.epub: dasselbe, alles in einem, für E-Reader
+- FrOpenBookRadioAIO-V7.0.epub: dasselbe, alles in einem, für E-Reader
 
 Warum eine Datei mit allem?
 Jeder Verweis ist ein Link. Ein Tippen auf „Blatt 29“ oder „K14“ führt direkt zur Seite, auch vom Buch in einen Anhang oder ein Handbuch, und die Zurück-Taste bringt dich zurück. Man muss keine Dateien wechseln und keine Seitenzahl suchen. So liest es sich am einfachsten: für Einsteiger, auf Tablet oder Telefon und für alle, die lieber klicken als suchen.
@@ -179,7 +179,7 @@ Ta sama książka istnieje w dwóch postaciach. Wybierz tę, która ci odpowiada
 
 1. Wszystko w jednym: jeden plik, wszystkie odnośniki klikalne
 - FrOpenBookRadioAIO-V7.0.PDF: cała książka w jednym pliku (książka, załącznik UV-K1 / UV-K5 V3, aplikacje overlay, instrukcje), obrazy w pełnej jakości, do druku lub czytania na komputerze czy tablecie
-- FrOpenBookRadio-V7.0.epub: to samo, wszystko w jednym, dla czytników e-booków
+- FrOpenBookRadioAIO-V7.0.epub: to samo, wszystko w jednym, dla czytników e-booków
 
 Dlaczego jeden plik ze wszystkim?
 Każdy odnośnik jest linkiem. Dotknięcie „karta 29” lub „K14” przenosi prosto na stronę, także z książki do załącznika lub instrukcji, a przycisk wstecz wraca z powrotem. Nie trzeba otwierać kilku plików ani szukać numeru strony. To najprostszy sposób czytania na początek, na tablecie lub telefonie i dla każdego, komu łatwiej kliknąć niż szukać.
@@ -220,7 +220,7 @@ Lo stesso libro esiste in due forme. Scegli quella che fa per te:
 
 1. Tutto in uno: un solo file, tutti i rimandi cliccabili
 - FrOpenBookRadioAIO-V7.0.PDF: il libro intero in un solo file (libro, appendice UV-K1 / UV-K5 V3, app overlay, manuali), immagini a piena qualità, per la stampa o la lettura su computer o tablet
-- FrOpenBookRadio-V7.0.epub: lo stesso, tutto in uno, per e-reader
+- FrOpenBookRadioAIO-V7.0.epub: lo stesso, tutto in uno, per e-reader
 
 Perché un file con tutto dentro?
 Ogni rimando è un link. Toccando «scheda 29» o «K14» arrivi subito alla pagina, anche dal libro a un'appendice o a un manuale, e il tasto indietro ti riporta. Non serve aprire più file né cercare un numero di pagina. È il modo più semplice di leggere per chi comincia, su tablet o telefono, e per chi trova più facile cliccare che cercare.
@@ -261,7 +261,7 @@ O mesmo livro existe em duas formas. Escolhe a que te convém:
 
 1. Tudo num só: um único ficheiro, todas as ligações clicáveis
 - FrOpenBookRadioAIO-V7.0.PDF: o livro inteiro num único ficheiro (livro, anexo UV-K1 / UV-K5 V3, aplicações overlay, manuais), imagens com qualidade total, para imprimir ou ler no computador ou tablet
-- FrOpenBookRadio-V7.0.epub: o mesmo, tudo num só, para leitores de livros eletrónicos
+- FrOpenBookRadioAIO-V7.0.epub: o mesmo, tudo num só, para leitores de livros eletrónicos
 
 Porquê um ficheiro com tudo lá dentro?
 Cada remissão é uma ligação. Tocar em «ficha 29» ou «K14» leva-te diretamente à página, mesmo do livro para um anexo ou um manual, e o botão voltar traz-te de volta. Não é preciso abrir vários ficheiros nem procurar um número de página. É a leitura mais simples para começar, no tablet ou no telemóvel, e para quem acha mais fácil clicar do que procurar.
@@ -302,7 +302,7 @@ Hetzelfde boek bestaat in twee vormen. Kies wat bij je past:
 
 1. Alles in één: één bestand, alle verwijzingen klikbaar
 - FrOpenBookRadioAIO-V7.0.PDF: het hele boek in één bestand (boek, bijlage UV-K1 / UV-K5 V3, overlay-apps, handleidingen), afbeeldingen in volle kwaliteit, om te printen of te lezen op computer of tablet
-- FrOpenBookRadio-V7.0.epub: hetzelfde, alles in één, voor e-readers
+- FrOpenBookRadioAIO-V7.0.epub: hetzelfde, alles in één, voor e-readers
 
 Waarom één bestand met alles erin?
 Elke verwijzing is een link. Een tik op „fiche 29” of „K14” brengt je meteen naar de pagina, ook van het boek naar een bijlage of een handleiding, en de terugknop brengt je terug. Je hoeft geen bestanden te openen of een paginanummer te zoeken. Zo leest het het makkelijkst: voor beginners, op tablet of telefoon, en voor iedereen die liever klikt dan zoekt.
@@ -343,7 +343,7 @@ Stejná kniha existuje ve dvou podobách. Vyberte si tu, která vám vyhovuje:
 
 1. Vše v jednom: jeden soubor, všechny odkazy klikací
 - FrOpenBookRadioAIO-V7.0.PDF: celá kniha v jednom souboru (kniha, příloha UV-K1 / UV-K5 V3, aplikace overlay, manuály), obrázky v plné kvalitě, k tisku nebo čtení na počítači či tabletu
-- FrOpenBookRadio-V7.0.epub: totéž, vše v jednom, pro čtečky e-knih
+- FrOpenBookRadioAIO-V7.0.epub: totéž, vše v jednom, pro čtečky e-knih
 
 Proč jeden soubor se vším?
 Každý odkaz je klikací. Ťuknutím na „list 29“ nebo „K14“ se dostanete přímo na stránku, i z knihy do přílohy nebo manuálu, a tlačítko zpět vás vrátí. Není třeba otevírat více souborů ani hledat číslo stránky. Je to nejjednodušší způsob čtení pro začátečníky, na tabletu nebo telefonu a pro každého, kdo raději kliká než hledá.
@@ -384,7 +384,7 @@ Ua - УКРАЇНСЬКА
 
 1. Усе в одному: один файл, усі посилання клікабельні
 - FrOpenBookRadioAIO-V7.0.PDF: уся книга в одному файлі (книга, додаток UV-K1 / UV-K5 V3, overlay-застосунки, посібники), зображення в повній якості, для друку або читання на комп'ютері чи планшеті
-- FrOpenBookRadio-V7.0.epub: те саме, усе в одному, для електронних читалок
+- FrOpenBookRadioAIO-V7.0.epub: те саме, усе в одному, для електронних читалок
 
 Навіщо один файл з усім?
 Кожне посилання клікабельне. Дотик до «аркуш 29» або «K14» веде прямо на сторінку, навіть із книги до додатка чи посібника, а кнопка «назад» повертає. Не треба відкривати кілька файлів чи шукати номер сторінки. Це найпростіше читання для початківців, на планшеті чи телефоні, і для всіх, кому легше клікнути, ніж шукати.
@@ -425,7 +425,7 @@ Ru - РУССКИЙ
 
 1. Всё в одном: один файл, все ссылки кликабельны
 - FrOpenBookRadioAIO-V7.0.PDF: вся книга в одном файле (книга, приложение UV-K1 / UV-K5 V3, overlay-приложения, руководства), изображения в полном качестве, для печати или чтения на компьютере или планшете
-- FrOpenBookRadio-V7.0.epub: то же самое, всё в одном, для электронных книг
+- FrOpenBookRadioAIO-V7.0.epub: то же самое, всё в одном, для электронных книг
 
 Зачем один файл со всем?
 Каждая ссылка кликабельна. Нажатие на «лист 29» или «K14» ведёт прямо на страницу, даже из книги в приложение или руководство, а кнопка «назад» возвращает. Не нужно открывать несколько файлов или искать номер страницы. Это самый простой способ чтения для начинающих, на планшете или телефоне, и для всех, кому проще нажать, чем искать.
@@ -466,7 +466,7 @@ Cn - 中文（简体）
 
 1. 合集版：一个文件，所有链接都可点击
 - FrOpenBookRadioAIO-V7.0.PDF：整本书合为一个文件（正文、UV-K1 / UV-K5 V3 附录、overlay 应用、手册），完整画质图片，适合打印或在电脑、平板上阅读
-- FrOpenBookRadio-V7.0.epub：同样的合集，适用于电子阅读器
+- FrOpenBookRadioAIO-V7.0.epub：同样的合集，适用于电子阅读器
 
 为什么要一个包含全部内容的文件？
 每个交叉引用都是链接。点一下“第 29 页”或“K14”就直接跳到该页，即使是从正文跳到附录或手册，返回键又能回来。不用打开多个文件，也不用查页码。对初学者、在平板或手机上阅读，以及觉得点击比查找更方便的人来说，这是最简单的阅读方式。
@@ -507,7 +507,7 @@ Jp - 日本語
 
 1. オールインワン：1 つのファイル、すべてのリンクがクリック可能
 - FrOpenBookRadioAIO-V7.0.PDF：本全体を 1 つのファイルに収録（本編、UV-K1 / UV-K5 V3 付録、overlay アプリ、マニュアル）。画像はフル品質で、印刷やパソコン・タブレットでの閲覧向け
-- FrOpenBookRadio-V7.0.epub：同じ内容をオールインワンで、電子書籍リーダー向けに
+- FrOpenBookRadioAIO-V7.0.epub：同じ内容をオールインワンで、電子書籍リーダー向けに
 
 なぜすべてを 1 つのファイルに？
 すべての参照がリンクになっています。「シート 29」や「K14」をタップすると、本編から付録やマニュアルへでも、そのページへ直接移動し、戻るボタンで元に戻れます。複数のファイルを開いたり、ページ番号を探したりする必要はありません。初心者、タブレットやスマートフォンで読む人、探すよりクリックする方が楽な人にとって、いちばん簡単な読み方です。
