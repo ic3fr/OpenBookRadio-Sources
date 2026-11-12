@@ -42,7 +42,7 @@ def story():
             "longueurs <b>réelles</b> des câbles, déjà multipliées par le coefficient de vélocité indiqué ; avec un autre câble, "
             "refais le calcul avec le sien (fiche 1)."),
           Tab(_cotes(), [1.1, 1.0, 1.0, 1.0, 1.3, 1.3, 1.3, 1.5]), Sp(2),
-          P("Les valeurs de la notice tombent à 1 % près sur ce tableau. Chaque pale mesure environ DV/2 − 17 mm "
+          P("Les valeurs de la notice tombent à 1 % près sur ce tableau. Chaque pale mesure environ DV/2 − 27 mm "
             "(la tête fait le reste) : coupe un peu long et ajuste au ROS.", st_cap), Sp(2),
           Img("sat_tarsat_alim.png", width=FW * 1.0, max_h=60 * mm)]
     s += [H("Matériel"),

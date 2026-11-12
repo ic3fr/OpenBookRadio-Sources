@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """M05 : notice de construction de l'antenne TarSat STE 260/300 (Robin Couton, dit Bolo), traduite du russe en entier,
 avec ses photos et rendus 3D (sauf le logo du clan et la photo d'un produit du commerce).
-Le grand schéma coté de la page 2 (texte russe) est remplacé par les schémas redessinés de la fiche DIY10 ; son tableau est recopié."""
+Les schémas à texte russe (pages 2, 5 et 13) sont traduits sur l'image par gen/tarsat/tr*.py ; logos retirés."""
 from lib import *
-from reportlab.platypus import Table, TableStyle, KeepTogether
+from reportlab.platypus import Table, TableStyle, KeepTogether, CondPageBreak
 
 CH = 13
 TRAD = ("Traduction française intégrale réalisée pour ce guide, fidèle au texte russe d'origine. En cas de doute, "
@@ -35,7 +35,7 @@ def m05():
         ["Antenne", "TarSat STE 260/300 : antenne satellite de campagne, pliable, pour la bande UHF 240 à 315 MHz. Fiche du guide : DIY10 (résumé, cotes recalculées, schémas redessinés)."],
         ["Notice", "« Инструкция по изготовлению походной спутниковой антенны » (Instructions de fabrication d'une antenne satellite de campagne), 15 pages."],
         ["Auteurs", "Conception et construction : Robin Couton [Bolo, Berkout]. Modélisation 3D : sir Don Falcone, Leonid Kvatchev, Ilia Sobolev. Mise en page : Robin Couton. « Antenne développée pour les besoins de communication de terrain du clan Na'vi. »"],
-        ["Images", "Photos et rendus 3D de la notice d'origine. Le schéma coté de la page 2 est redessiné en français ; le logo du clan n'est pas repris."],
+        ["Images", "Photos et rendus 3D de la notice d'origine ; les textes en russe des schémas sont traduits en français sur les images. Les logos (clan Na'vi, tampon de l'équipe BEG) ne sont pas repris."],
         ["Traduction", TRAD]], [1.9, 6.1]), Sp(3),
         Note("Note du guide.", "L'auteur a conçu l'antenne pour émettre et recevoir sur les satellites. Ces satellites sont militaires : "
              "émettre dessus est interdit. Dans ce guide, l'antenne sert uniquement à <b>écouter</b> (fiches 34 et DIY10).")]
@@ -52,18 +52,10 @@ def m05():
             "côté à l'autre de la planète. Sans trous ni zones mortes, à l'exception des régions polaires (aux environs "
             "immédiats des pôles, d'où l'on ne voit pas les satellites).")]
     s += [H("Schéma et dimensions des éléments de l'antenne")]
-    s += [Img("sat_tarsat.png", width=FW, max_h=92 * mm), Sp(2), Img("sat_tarsat_alim.png", width=FW, max_h=58 * mm), Sp(2),
-          P("Schémas redessinés pour ce guide d'après le schéma coté de la notice (page 2). Le tableau ci-dessous est celui de la notice.", st_cap), Sp(2)]
-    s += [Tab([["Fréquence (MHz)", "L1*", "L2*", "L3*", "DV", "DR", "H", "d"],
-               ["250", "240", "200", "400", "600", "631", "201", "470"],
-               ["255", "235", "196", "392", "588", "619", "197", "461"],
-               ["260", "231", "192", "384", "577", "607", "193", "452"],
-               ["290", "207", "172", "345", "517", "544", "173", "405"],
-               ["295", "203", "169", "339", "508", "535", "170", "399"],
-               ["300", "200", "167", "333", "500", "526", "167", "392"],
-               ["305", "197", "164", "328", "491", "517", "165", "385"],
-               ["308", "195", "162", "324", "487", "512", "163", "382"]],
-              [1.6, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9, 0.9]), Sp(2),
+    s += [Img(I(2), width=FW, max_h=150 * mm, caption="Schéma et dimensions des éléments de l'antenne (schéma de la notice, textes traduits)."), Sp(2),
+          Img("sat_tarsat_alim.png", width=FW, max_h=58 * mm), Sp(2),
+          P("Schéma de l'alimentation redessiné pour ce guide. Le tableau du schéma de la notice se lit ainsi :", st_cap), Sp(2)]
+    s += [
           P("Toutes les cotes en mm. L1, L2, L3 : transformateur (L1 : deux câbles de 75 Ω, « transformateur de déphasage et "
             "d'adaptation » ; L2 et L3 : câbles de 50 Ω, L3 enroulé en boucle ; la flèche du schéma d'origine indique le sens de "
             "rotation de la phase). DV : longueur totale d'un dipôle ; DR : longueur totale du réflecteur ; H : distance du "
@@ -75,7 +67,7 @@ def m05():
                "λ/2 × 0,66 pour L3 : ce sont des longueurs réelles pour un câble 75 Ω à mousse et du RG58. Avec d'autres câbles, "
                "recalcule-les (tableau de la fiche DIY10)."),
           P("Cotes des pièces, d'après les dessins de la notice : <b>pale</b> (vibrateur) de 41,5 mm de large et de longueur "
-            "DV/2 − 17 mm, patte de fixation en T de 30 mm de large (partie centrale 15 mm, épaisseurs 4,0 et 7,0 mm), trou "
+            "DV/2 − 27 mm, patte de fixation en T de 30 mm de large (partie centrale 15 mm, épaisseurs 4,0 et 7,0 mm), trou "
             "taraudé M2,5 ; <b>rayon du réflecteur</b> de longueur DR − 40 mm, Ø 2 à 3 mm, filetage M2/M3 sur 20 mm à un bout, "
             "gorge à 1,5 mm de l'autre bout.")]
     s += [P("Le schéma de l'antenne est celui d'une Yagi croisée classique, avec déphasage à droite et des vibrateurs larges bande. "
@@ -138,27 +130,12 @@ def m05():
           P("Et aussi : de la patience, de l'attention, et une montagne de temps :)")]
 
     # ---------------------------------------------------------------- Pièces mécaniques
-    s += [H("Schéma des pièces mécaniques de l'antenne")]
-    s += one(5, "Schéma d'implantation des ensembles et des pièces de l'antenne satellite TarSat STE (repères ci-dessous).", w=0.95, h=110 * mm)
-    s += [Tab([["Repère", "Pièce", "Repère", "Pièce"],
-        ["ГлВ", "<b>Tête</b>", "УЭ", "<b>Ensemble d'élévation</b>"],
-        ["01", "Base de la tête", "13", "Collier"],
-        ["02", "Couvercle de la tête", "14", "Corps de l'ensemble d'élévation"],
-        ["03", "Boutons de verrouillage des vibrateurs", "15", "Molette de blocage (papillon) de l'élévation"],
-        ["04", "Paliers lisses des vibrateurs", "16", "Pied principal du trépied"],
-        ["05", "Vibrateurs (pales)", "17", "Pieds rabattables du trépied"],
-        ["06", "Tube-boom", "УСШ", "<b>Ensemble de pliage du trépied</b>"],
-        ["07", "Connecteur d'alimentation", "18", "Pince à pinces (collet)"],
-        ["УСР", "<b>Ensemble de pliage du réflecteur</b>", "19", "Tige de pression"],
-        ["08", "Rayons du réflecteur", "20", "Embout de pression"],
-        ["09", "Bague-corps du réflecteur", "21", "Rotule de pression"],
-        ["10", "Écrou du réflecteur", "22", "Corps de l'ensemble de pliage"],
-        ["11", "Butée du réflecteur", "23", "Bouchons des pieds du trépied"],
-        ["12", "Supports des rayons", "24", "Manchon de pression"]], [0.8, 3.2, 0.8, 3.2]), Sp(2)]
+    s += [CondPageBreak(160 * mm), H("Schéma des pièces mécaniques de l'antenne")]
+    s += one(5, "Schéma d'implantation des ensembles et des pièces de l'antenne satellite TarSat STE (textes traduits).", w=1.0, h=150 * mm)
     s += [P("Ce schéma n'indique pas les ressorts (de pression des boutons et des pieds du trépied), les écrous, les vis, ni le "
             "manchon limiteur à l'intérieur des tubes de 8 mm des pieds, dans le corps de l'ensemble de pliage. Il figure sur le "
             "dessin ci-dessous, où cet ensemble est représenté transparent.")]
-    s += one(32, "Ensemble de pliage du trépied intégré : corps transparent, pieds et pince à pinces.", w=0.6, h=60 * mm)
+    s += one(36, "Ensemble de pliage du trépied intégré, corps transparent (textes traduits).", w=0.7, h=70 * mm)
 
     # ---------------------------------------------------------------- Étape 1
     s += [H("Fabrication. Étape 1 : « Préparation »")]
