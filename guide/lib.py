@@ -56,7 +56,7 @@ CREDITS = {
     "M01": "Manuel Sonic : Robby69400 (Apache 2.0)", "M02": "Manuel GOGUFW : Gogu-Qs (Apache 2.0)",
     "M03": "Manuel Brass : NR7Y et contributeurs (CC BY-NC-SA 4.0)", "M04": "Guide Falcon 4K v3.2.0 : P-E-lab (Apache 2.0)",
 }
-PART_VER = {"book": "Livre V6.9", "uvk": "Annexe UV-K1 / UV-K5 V3 V6.9", "man": "Annexe Manuels V6.9", "pro": "Annexe UV-K10 Pro V1.0"}  # une version par partie
+PART_VER = {"book": "Livre V6.9.5", "uvk": "Annexe UV-K1 / UV-K5 V3 V6.9.5", "man": "Annexe Manuels V6.9.5", "pro": "Annexe UV-K10 Pro V1.0"}  # une version par partie
 VERSION = (PART_VER.get(DOC, "Version V6.0") if DOC != "all" else PART_VER["book"]) + (" · édition avec manuels" if MAN and DOC != "all" else "") + " · novembre 2026"
 PARTS = {"book", "uvk", "man", "pro"}  # parties présentes dans le fichier construit (build.py le règle d'après les « @partie »)
 PART_NAME = {"book": "Livre", "uvk": "Annexe UV-K1 / UV-K5 V3", "man": "Annexe Manuels", "pro": "Annexe UV-K10 Pro"}
