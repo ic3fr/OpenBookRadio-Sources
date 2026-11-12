@@ -94,6 +94,7 @@ def annex_uvk(c):
 
 def annex_man(c):
     covers_ov.draw_man(c, t={"ANNEX": t["ANNEX"], "T1": t["MAN1"], "T2": t["MAN2"], "TAG": t["MANTAG"],
+                             **({} if lang == "fr" else {"SUB2": "TARSAT STE · IOTCU SI4732"}),
                              "LIC2": f"{t['USE']} · {FOOT}"})
 
 

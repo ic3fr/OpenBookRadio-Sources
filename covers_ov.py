@@ -83,8 +83,9 @@ def draw_back(c, t=None, lang="fr"):
     back_v7.draw(c, W, PH, lang=lang, text=False)
 
 
-MANFR = {"ANNEX": "ANNEXE", "T1": "MANUELS", "T2": "FIRMWARES", "SUB": "SONIC · GOGUFW · APEX · FALCON",
-         "TAG": "Les manuels d'origine, traduits en français",
+MANFR = {"ANNEX": "ANNEXE", "T1": "MANUELS", "T2": "FIRMWARES", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
+         "SUB2": "TUTORIELS : ANTENNE TARSAT · CARTE IOTCU SI4732",
+         "TAG": "Les manuels et tutoriels d'origine, traduits en français",
          "LIC2": "s'utilise avec le livre Guide d'écoute radio · Gratuit, ne pas vendre · CC BY-NC-SA 4.0"}
 
 
@@ -111,6 +112,8 @@ def draw_man(c, t=None):
     ctr(PH * 0.835, t["T1"], "DV-B", 46)
     ctr(PH * 0.762, t["T2"], "DV-B", 38)
     y2 = PH * 0.715; ctr(y2, t["SUB"], "DV", 12, cs=1.4)
+    if t.get("SUB2"):  # les deux tutoriels (TarSat, IOTCU), sous la liste des firmwares
+        y2 -= 6.5 * mm; ctr(y2, t["SUB2"], "DV", 9.5, cs=1.0)
     c.line(cx - 50 * mm, y2 - 3.5 * mm, cx + 50 * mm, y2 - 3.5 * mm)
     ctr(y2 - 10 * mm, t["TAG"], "DV", 10.5)
     import lib as _lib

@@ -254,9 +254,9 @@ def story_annex(part):
     titre = PART_NAME[part]
     n = _nb(lst)
     s = [Spacer(1, 25 * mm), Paragraph(titre, st_t), Spacer(1, 4 * mm),
-         Paragraph((f"{n} manuels de firmwares, traduits en français, pour compléter le <b>Guide d'écoute radio</b> ({BOOKF})." if man else f"{n} fiche{'s' if n > 1 else ''} pour compléter le <b>Guide d'écoute radio</b> ({BOOKF})."), st_s),
+         Paragraph((f"{n - 2} manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> ({BOOKF})." if man else f"{n} fiche{'s' if n > 1 else ''} pour compléter le <b>Guide d'écoute radio</b> ({BOOKF})."), st_s),
          Spacer(1, 3 * mm),
-         Paragraph(("Ces manuels complètent les fiches K12 à K15 de l'annexe UV-K1 / UV-K5 V3 : la fiche résume le firmware, le manuel le détaille." if man else "Cette annexe ne se lit pas seule : elle renvoie au livre pour les bases (ondes, antennes, réglages, loi, bandes, modes) sans les répéter."), st_s),
+         Paragraph(("Ils complètent les fiches K12 à K16 de l'annexe UV-K1 / UV-K5 V3, la fiche K06 (carte IOTCU), la fiche DIY10 du livre (antenne TarSat) et le livret des firmwares alternatifs (Karina) : la fiche résume, le manuel détaille." if man else "Cette annexe ne se lit pas seule : elle renvoie au livre pour les bases (ondes, antennes, réglages, loi, bandes, modes) sans les répéter."), st_s),
          Spacer(1, 10 * mm), _chapband(PART_ORDER[part]), Spacer(1, 10 * mm)]
     s += [H("Comment utiliser cette annexe")]
     s += Bul([
