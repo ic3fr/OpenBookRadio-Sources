@@ -49,7 +49,7 @@ def l01():
     ], [1.6, 1.0, 3.2, 1.0, 1.2])]
     s += [P("« non » pour le multiboot veut dire que le pack ne les range pas parmi les firmwares compatibles ; vérifie sur la page de chaque projet. IJV n'est pas listé : il n'est ni libre ni gratuit.", st_cap)]
     s += [CondPageBreak(60 * mm), H("Karina en détail")]
-    s += [P("D'après le manuel anglais du projet (version 2026.11.02). Karina remplace tout le firmware : pas de multiboot, pas d'applications Fusion.")]
+    s += [P("D'après le manuel anglais du projet (version 2026.11.02). Karina remplace tout le firmware : pas de multiboot, pas d'applications Fusion. Le manuel complet, traduit du russe, est la fiche M07 de l'annexe Manuels du livre.")]
     s += Bul([
         "<b>Spectre</b> très rapide sur une plage, des canaux ou plusieurs bandes, avec une « vue détaillée » qui se cale sur la fréquence active et une liste <b>Loot</b> des fréquences trouvées (4 long), avec liste noire jusqu'à l'arrêt.",
         "<b>Capture en arrière-plan</b> (1 long, symbole x) : la radio repère une fréquence active pendant que tu écoutes autre chose.",
