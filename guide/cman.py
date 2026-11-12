@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Annexe Manuels (partie 3 du livre intégré depuis le 5/11/2026, avec sa page de titre et sa numérotation) : manuels d'origine des firmwares, traduits en français.
-M01 Sonic (manuel V72), M02 GOGUFW (README 3.6.0), M03 Apex / NR7Y CW (documentation v1.4).
+M01 Sonic (manuel V72), M02 GOGUFW (README 3.6.0), M03 Apex / NR7Y CW (documentation v1.4), M04 Falcon,
+M05 notice de l antenne TarSat STE (cman_tarsat.py), M06 tutoriel de la carte IOTCU Si4732 + Bluetooth (cman_iotcu.py).
 Les firmwares de F4HWN (Fusion, Labs) ne sont pas repris : fiches K09 et K11."""
 from lib import *
 from reportlab.platypus import CondPageBreak
@@ -1168,4 +1169,5 @@ def story():
     from reportlab.platypus import NextPageTemplate, PageBreak, Spacer
     head = []
     # depuis le 5/11/2026, les manuels forment la partie 3 (page de titre posée par build.py, « @man »)
-    return head + m01() + m02() + m03() + m04()
+    import cman_tarsat, cman_iotcu
+    return head + m01() + m02() + m03() + m04() + cman_tarsat.m05() + cman_iotcu.m06()

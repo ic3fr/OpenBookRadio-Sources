@@ -93,6 +93,6 @@ def story():
                "La version 300 MHz accepte une rallonge de 5 directeurs repliables (« Iolka ») qui resserre le lobe : plus de "
                "gain, mais il faut viser plus précisément. Pour l'écoute, la version de base suffit."),
           P("D'après la notice « TarSat STE 260/300 » de Robin Couton (Bolo), modélisation 3D de sir Don Falcone, L. Kvatchev "
-            "et I. Sobolev. Texte résumé et traduit pour ce guide ; schémas redessinés et cotes recalculées. Les fichiers STL "
+            "et I. Sobolev. Texte résumé ici ; la notice complète, traduite avec ses photos, est la fiche M05. Les fichiers STL "
             "restent ceux de l'auteur. Plan non construit ni essayé pour ce guide.", st_cap), Sp(2)]
     return s

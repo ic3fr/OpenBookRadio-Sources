@@ -17,7 +17,7 @@ def k06():
     s += [Note("Avant de commencer.",
                "C'est une modification de <b>soudure fine</b> : il faut un fer à souder, idéalement une station à air chaud, des pinces fines, une perceuse et de la patience. Une erreur peut abîmer la radio pour de bon. "
                "Retire la batterie, travaille sur une table propre et bien éclairée, et <b>flashe d'abord le firmware Si4732</b> (sans lui, impossible de tester). "
-               "Les photos de chaque étape sont dans le tutoriel IOTCU (k1.iotcu.cn) : garde-le ouvert à côté de cette fiche.")]
+               "Les photos de chaque étape sont dans le tutoriel IOTCU (k1.iotcu.cn), traduit en entier avec ses photos dans la fiche M06 : garde-le ouvert à côté de cette fiche.")]
 
     s += [Sp(3), H("Quelle version ?")]
     s += [Tab([
