@@ -75,7 +75,7 @@ CHAPS = [
     ("10", "DIY", "DIY : antennes, radios, énergie", "#827717", "#FFFFFF"),
     ("9", "Aller plus loin", "Aller plus loin", "#F9A825", "#3B2F00"),
     ("P", "UV-K10 Pro", "UV-K10 Pro", "#B39DDB", "#1F1147"),
-    ("M", "Manuels", "Manuels des firmwares", "#00695C", "#FFFFFF"),
+    ("M", "Manuels", "Manuels et tutoriels", "#00695C", "#FFFFFF"),
     ("L", "Livret", "Firmwares alternatifs", "#5D4037", "#FFFFFF"),
 ]
 # ordre d'affichage (frise, couverture, sommaire) selon la partie

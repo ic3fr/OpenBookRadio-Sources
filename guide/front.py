@@ -283,7 +283,7 @@ def story_book():
     s = [Spacer(1, 25 * mm), Paragraph("Guide d'écoute radio", st_t), Spacer(1, 4 * mm),
          Paragraph(f"{_nb(FICHES_DOC)} fiches pour comprendre, écouter et identifier les signaux, avec un UV-K1 ou un UV-K5 V3, ses firmwares open source et une clé SDR.", st_s),
          Spacer(1, 3 * mm),
-         Paragraph("Toute radio aux caractéristiques équivalentes peut aussi servir pour l'écoute de base. Deux annexes, à la fin de ce fichier, le complètent : UV-K1 / UV-K5 V3 et Manuels des firmwares.", st_s),
+         Paragraph("Toute radio aux caractéristiques équivalentes peut aussi servir pour l'écoute de base. Deux annexes, à la fin de ce fichier, le complètent : UV-K1 / UV-K5 V3 et Manuels (firmwares et tutoriels).", st_s),
          Spacer(1, 3 * mm),
          Spacer(1, 7 * mm)]
     t = _chapband()
