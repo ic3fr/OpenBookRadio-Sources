@@ -17,7 +17,7 @@ PROJETS = [
     ("APRS", "Bob Bruninga (WB4APR)"),
     ("KISS TNC", "Mike Chepponis (K3MC) et Phil Karn (KA9Q)"),
     ("SSTV", "Copthorne Macdonald"),
-    ("Antennes et montages du chapitre DIY", "EA4CYQ (IOio) ; EA1HBX (SATCOM) ; I6IBE (turnstile)"),
+    ("Antennes et montages du chapitre DIY", "EA4CYQ (IOio) ; EA1HBX (SATCOM) ; I6IBE (turnstile) ; Robin Couton, dit Bolo (TarSat STE)"),
     ("Paddles et manipulateurs (fiche DIY18)", "Iacopo Giangrandi ; Jim Nestor (WK8G/2) ; EA7HVO ; PY2OHH ; PP5VX"),
     ("Documentation du guide (rédigée à l'aide d'une IA)", "Aymeric (ic3ric4)"),
 ]

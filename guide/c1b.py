@@ -16,7 +16,7 @@ def body():
         ["5. CJU (boucle + tige)", "~435 MHz", "Satellites UHF, à la main", "Moyenne"],
         ["6. IOio (EA4CYQ)", "145 et 435 MHz", "Satellites radioamateur FM, à la main", "Difficile"],
         ["7. SATCOM EA1HBX", "240 à 290 MHz", "Satellites UHF militaires (écoute seulement)", "Moyenne"],
-        ["8. Turnstile I6IBE", "255,55 MHz", "Satellites UHF militaires, polarisation circulaire", "Difficile"],
+        ["8. Turnstiles I6IBE et TarSat", "240 à 270 MHz", "Satellites UHF militaires, polarisation circulaire ; TarSat pliable pour le sac", "Difficile"],
     ], [2.6, 2.0, 4.6, 1.5])]
     s += [H("A. Antennes simples")]
     s += [H("1. Dipôle en V"), Img("ant_vdipole.png", width=FW * 1.0)]

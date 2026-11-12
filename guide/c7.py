@@ -386,7 +386,7 @@ def story():
         ["Inmarsat-C (STD-C)", "1537 - 1545 MHz", "BPSK 1200 symboles/s (600 bit/s de données), TDM", "SafetyNET, EGC : avis maritimes, détresse", "Patch 1,5 GHz, SDR, décodeur STD-C"],
         ["Inmarsat AERO", "1545 - 1555 MHz", "BPSK / QPSK 600 à 1200 bit/s", "ACARS par satellite", "Patch, SDR ; en partie chiffré"],
         ["Iridium", "1616 - 1626,5 MHz", "QPSK 25 kbaud, TDMA", "Voix, SMS, ACARS, signalisation", "SDR, gr-iridium, iridium-toolkit"],
-        ["UHF militaire", "243 - 270 MHz", "AM, FM, DAMA 25 kHz, chiffrement", "Voix et données militaires", "SDR + Yagi 250 MHz ; écoute partielle"],
+        ["UHF militaire", "243 - 270 MHz", "AM, FM, DAMA 25 kHz, chiffrement", "Voix et données militaires", "SDR + turnstile à réflecteur (fiches DIY09, DIY10) ; écoute partielle"],
     ], [1.5, 1.7, 1.5, 1.8, 1.5], spans=[1, 8]), Sp(3)]
     s += [H("Lecture et limites")]
     s += Bul([

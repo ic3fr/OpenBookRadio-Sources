@@ -79,7 +79,7 @@ ANT = [
         ["Support isolant en croix", "1", "PVC ou bois, pour tenir les quatre plaques"],
         ["Visserie, étain, gaine thermo", "selon besoin", "cotes reprises du plan, non recalculées : contrôle la phase"],
     ]),
-    ("DIY10", "8. ", "Antenne n° 8 : turnstile I6IBE", "255,55 MHz · difficile", [
+    ("DIY10", "8. ", "Antenne n° 8 : turnstiles I6IBE et TarSat", "240 à 270 MHz · difficile", [
         ["Brins en laiton Ø 2 mm", "2 dipôles de 58,5 cm", "croisés sur un moyeu de circuit imprimé"],
         ["Réflecteurs", "2 × 62 cm, en croix", "à 19,7 cm derrière les dipôles"],
         ["Boom en bois", "1", "porte les dipôles et les réflecteurs"],
@@ -110,9 +110,12 @@ def story():
                 s += [Img(*it[1], **dict(it[2], max_h=88 * mm))]
             elif it[0] == "B":
                 s += Bul(it[1])
-        s += [H("Composants nécessaires"),
+        s += [H("Composants nécessaires" + (" (turnstile I6IBE)" if key == "DIY10" else "")),
               Tab([["Composant", "Quantité / cote", "Remarque"]] + comps, [2.7, 2.3, 3.0]), Sp(2),
               P("Liste établie d'après le plan : vérifie les références et les quantités avant d'acheter.", st_cap), Sp(2)]
+        if key == "DIY10":
+            import ctarsat
+            s += ctarsat.story()
         s += NotesBox(5, "Notes personnelles (matériel utilisé, réglages, mesures de ROS)")
     return s
 
