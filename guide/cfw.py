@@ -35,8 +35,8 @@ def story():
         ["Transfer (F4HWN)", "Clubs, plusieurs radios", "AirCopy, Beam, clonage de canaux", "K03"],
         ["Sonic", "Scanner rapide", "Spectre à environ 300 canaux par seconde, ULTRA WATCH", "K13"],
         ["GOGUFW", "Messages texte entre radios", "Messenger en FSK, HEARD, Range Check", "K14"],
-        ["Apex (NR7Y CW)", "Morse", "Manipulateur iambic, entraînement, RIT / XIT", "K15"],
-        ["Falcon", "Veille et spectre", "Sentinel, Full Watch, veille multiliste, journal, mode discret", "K12"],
+        ["Brass (ex-NR7Y CW)", "Morse", "Manipulateur iambic, entraînement, RIT / XIT", "K15"],
+        ["Falcon", "Veille et spectre", "Sentinel, Full Watch, veille multiliste, messages, mode discret", "K12"],
     ], [1.5, 1.8, 3.9, 0.7])]
     s += [H("Avant de flasher")]
     s += Bul([

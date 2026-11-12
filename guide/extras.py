@@ -107,7 +107,7 @@ def draw_part(c, doc, part):
     c.setFont("DV", 11); c.drawCentredString(PW / 2, y + 36 * mm, "GUIDE D'ÉCOUTE RADIO · PARTIE " + ("3" if part == "pro" else "2"))
     c.setFont("DV-B", 30); c.drawCentredString(PW / 2, y + 21 * mm, "ANNEXE " + ("UV-K10 PRO" if part == "pro" else "UV-K1 / UV-K5 V3"))
     c.setFont("DV", 10.5)
-    c.drawCentredString(PW / 2, y + 11 * mm, "Fiche P01" if part == "pro" else "Fiches K01 à K24 · Manuels M01 à M04")
+    c.drawCentredString(PW / 2, y + 11 * mm, "Fiche P01" if part == "pro" else "Fiches K01 à K24 · Manuels M01 à M07")
     c.drawCentredString(PW / 2, y + 5 * mm, PART_VER[part].replace(" essai", "") + " · s'utilise avec le livre (partie 1)")
     c.setFillColor(colors.white); c.setFont("DV", 8)
     c.drawCentredString(PW / 2, y - 6 * mm, "Gratuit, non commercial, ne pas vendre · Licence CC BY-NC-SA 4.0")

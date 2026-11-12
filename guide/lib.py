@@ -49,12 +49,12 @@ CREDITS = {
     "31": "SSTV : Copthorne Macdonald",
     "K02": "Multiboot : " + _F, "K03": "Fusion, Labs, UV Studio : " + _F,
     "K09": "Fusion : " + _F + " et muzkr", "K11": "Labs : " + _F,
-    "K13": "Sonic : Robby69400", "K14": "GOGUFW : Gogu-Qs", "K15": "Apex : NR7Y",
+    "K13": "Sonic : Robby69400", "K14": "GOGUFW : Gogu-Qs", "K15": "Brass : NR7Y",
     "K17": "Applications Labs : " + _F + " et contributeurs", "K18": "Applications Labs : " + _F + " et contributeurs",
     "K19": "Applications Labs : " + _F + " et contributeurs", "K20": "Applications Labs : " + _F + " et contributeurs",
     "K21": "Applications Labs : " + _F + " et contributeurs",
     "M01": "Manuel Sonic : Robby69400 (Apache 2.0)", "M02": "Manuel GOGUFW : Gogu-Qs (Apache 2.0)",
-    "M03": "Manuel Apex : NR7Y et contributeurs (CC BY-NC-SA 4.0)", "M04": "Manuel Falcon 4K v3.0.0",
+    "M03": "Manuel Brass : NR7Y et contributeurs (CC BY-NC-SA 4.0)", "M04": "Guide Falcon 4K v3.2.0 : P-E-lab (Apache 2.0)",
 }
 PART_VER = {"book": "Livre V6.9", "uvk": "Annexe UV-K1 / UV-K5 V3 V6.9", "man": "Annexe Manuels V6.9", "pro": "Annexe UV-K10 Pro V1.0"}  # une version par partie
 VERSION = (PART_VER.get(DOC, "Version V6.0") if DOC != "all" else PART_VER["book"]) + (" · édition avec manuels" if MAN and DOC != "all" else "") + " · novembre 2026"

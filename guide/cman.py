@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Annexe Manuels (partie 3 du livre intégré depuis le 5/11/2026, avec sa page de titre et sa numérotation) : manuels d'origine des firmwares, traduits en français.
-M01 Sonic (manuel V72), M02 GOGUFW (README 3.6.0), M03 Apex / NR7Y CW (documentation v1.4), M04 Falcon,
+M01 Sonic (manuel V72), M02 GOGUFW (README 3.6.3), M03 Brass, ex-NR7Y CW (documentation v2.0), M04 Falcon (guide FR v3.2.0, cman_falcon.py),
 M05 notice de l antenne TarSat STE (cman_tarsat.py), M06 tutoriel de la carte IOTCU Si4732 + Bluetooth (cman_iotcu.py), M07 manuel Karina (cman_karina.py).
 Les firmwares de F4HWN (Fusion, Labs) ne sont pas repris : fiches K09 et K11."""
 from lib import *
@@ -285,10 +285,10 @@ def m01():
 def m02():
     s = Fiche("m02", CH, "M02", "Manuel GOGUFW (Gogu-Qs)",
               "Manuel d'origine du firmware GOGUFW, traduit : Messenger, HEARD, Range Check, RF Log Lite, CALLTX, FM, multiboot",
-              "README 3.6.0, traduit")
+              "README 3.6.3, traduit")
     s += head([
-        ["Firmware", "GOGUFW 3.6.0, de Gogu-Qs, pour Quansheng UV-K1 / UV-K5 V3, basé sur F4HWN 6.3.0 avec une partie des services et corrections de F4HWN 7.0. Fiche du guide : K14."],
-        ["Manuel", "README du dépôt (version 3.6.0, consulté le 5 novembre 2026) et notes de version du CHANGELOG. Les compteurs du dépôt (vues, téléchargements, étoiles) ne sont pas repris."],
+        ["Firmware", "GOGUFW 3.6.3, de Gogu-Qs, pour Quansheng UV-K1 / UV-K5 V3, basé sur F4HWN 6.3.0 avec une partie des services et corrections de F4HWN 7.0. Fiche du guide : K14."],
+        ["Manuel", "README du dépôt (version 3.6.3 du 9 novembre 2026, consulté le 12 novembre 2026) et notes de version du CHANGELOG. Les compteurs du dépôt (vues, téléchargements, étoiles) ne sont pas repris."],
         ["Dépôt", "github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger · historique complet : CHANGELOG.md"],
         ["Licence", "Apache 2.0 pour le firmware ; les composants tiers gardent leur licence (Arm CMSIS et CherryUSB : Apache 2.0 ; printf de mpaland : MIT)."],
     ])
@@ -296,34 +296,42 @@ def m02():
             "une liste HEARD, un contrôle de portée entre plusieurs radios (Range Check), des mélodies CALLTX, RF Log Lite, des mémoires FM nommées et un environnement multiboot.")]
     s += [H("Le firmware en bref"), Tab([
         ["Point", "État du projet"],
-        ["Version stable", "GOGUFW 3.6.0"],
+        ["Version stable", "GOGUFW 3.6.3"],
         ["Base", "F4HWN 6.3.0 + une partie de F4HWN 7.0"],
         ["Radios", "Quansheng UV-K1 / UV-K5 V3"],
         ["Matériel", "microcontrôleur PY32F071 · puce radio BK4829"],
         ["Préréglage de compilation", "Fusion · Release · ARM GNU Embedded"],
-        ["Image du firmware", "120 028 / 120 832 octets · 99,33 % · 804 octets libres, image de chargement multiboot de 920 octets comprise"],
+        ["Image du firmware", "120 604 / 120 832 octets · 99,81 % · 228 octets libres, image de chargement multiboot de 920 octets comprise"],
         ["Pile", "réservation de 4 096 octets ; valeurs en cours et maximales affichées par SystemInfo.app"],
         ["Outils GOGUFW", "Messenger · HEARD · Auto Check · Range Check · CALLTX · RF Log Lite · Full Watch · noms et RSSI FM"],
-        ["CHIRP", "module 3.6.0 correspondant : 1024 mémoires, réglages Messenger, noms FM et toutes les règles de canal"],
+        ["CHIRP", "module 3.6.3 correspondant : 1024 mémoires, réglages Messenger, noms FM et toutes les règles de canal"],
     ], [2.4, 5.6])]
 
     s += [CondPageBreak(60 * mm), H("Compatibilité et téléchargements")]
     s += [P("GOGUFW est prévu uniquement pour les Quansheng <b>UV-K1 / UV-K5 V3</b> construites autour du <b>microcontrôleur PY32F071 et de la puce radio BK4829</b>. "
             "Ne l'installe pas sur d'autres radios à puce BK4819. La version actuelle contient :")]
     s += Bul([
-        "<b>GOGUFW-v3.6.0.bin</b> et <b>GOGUFW-v3.6.0-multiboot.bin</b> : images normale et multiboot ;",
-        "<b>Gogufw_3.6.0_chirp_module.py</b> : le module CHIRP personnalisé correspondant ;",
+        "<b>GOGUFW-v3.6.3.bin</b> : image du firmware ;",
+        "<b>Gogufw_3.6.3_chirp_module.py</b> : le module CHIRP personnalisé correspondant ;",
         "<b>Apps.zip</b> : le lot qui réunit Search, FM VFO et FM Memory ;",
-        "<b>FMVFO.app</b> et <b>FMMemory.app</b> : les deux applications obligatoires pour la radio FM ;",
-        "<b>Search.app</b> : l'application de recherche de fréquence et de ton correspondante.",
+        "<b>ACARS-APRS-Apps.zip</b> : ACARS RX, fixé sur 131,725 MHz en AM, et le jeu d'applications APRS Edit / RX / TX / Digi correspondant. APRS RX utilise la fréquence enregistrée dans APRS Edit ; APRS TX et APRS Digi utilisent sa fréquence et sa puissance d'émission enregistrées, sans changer le VFO de la radio ;",
+        "les archives <b>Source code (zip)</b> et <b>Source code (tar.gz)</b> que GitHub génère depuis l'étiquette exacte v3.6.3.",
     ])
     s += [Note("Attention.",
                "GOGUFW 3.3.1 a remplacé les anciens niveaux d'API expérimentaux 4 à 9 de GOGUFW par la disposition officielle ABI 1 / API 3 de F4HWN. "
                "<b>Les anciennes applications GOGUFW compilées pour ces API expérimentales 4 à 9 ne fonctionnent pas et sont volontairement refusées.</b> "
                "GOGUFW 3.6.0 ajoute maintenant les services de l'API 4 officielle de F4HWN ; les applications API 3 compilées pour GOGUFW 3.3.1 et suivantes restent compatibles. Les services propres à GOGU utilisent une extension de capacités versionnée à part.")]
-    s += [P("<b>La radio FM n'est pas un écran résident. Installe les FMVFO.app et FMMemory.app mises à jour de cette version après avoir flashé la 3.6.0 ; n'en installer qu'une laisse le changement de mode incomplet. "
+    s += [P("<b>La radio FM n'est pas un écran résident. Installe les FMVFO.app et FMMemory.app correspondantes après avoir flashé la 3.6.3 ; n'en installer qu'une laisse le changement de mode incomplet. "
             "Installe la Search.app de cette version pour F + 4 et F + *.</b>")]
     s += [P("FMVFO.app et FMMemory.app ont changé avec la 3.6.0 : réinstalle-les toutes les deux. Search.app est identique à celle de la 3.3.5 : si elle est déjà installée, inutile de la réinstaller.")]
+    s += [H("Nouveautés de la 3.6.2 et de la 3.6.3 (d'après le CHANGELOG)")]
+    s += Bul([
+        "<b>3.6.3, spectre</b> : le comportement d'Armel (une mesure par colonne) est gardé jusqu'à 128 échantillons ; 256, 512 et 1024 remplissent un tampon caché et n'affichent que des balayages complets de 128 colonnes, pour que des balayages partiels ou de vieux pics de bruit n'aplatissent pas le graphe. Choix VFO corrigés : <b>16 à 1024</b> échantillons ; un réglage 2048 enregistré est ramené à 1024. Même échelle et même tampon pour le spectre des mémoires.",
+        "<b>3.6.3, canaux</b> : le Scrambler redevient un réglage du moment : il s'applique tout de suite au VFO actif sans réécrire la mémoire ; pas, puissance, largeur et Scrambler reprennent les valeurs enregistrées (CHIRP / EEPROM) au retour sur le canal, sauf <b>Save Channel</b>. Le pas changé au menu ou à la touche latérale s'affiche tout de suite.",
+        "<b>3.6.3, applications</b> : extension de capacités GOGU niveau 5, avec une cible de réception AM non enregistrée : <b>ACARS RX 0.2</b> (nom installé « ACARS RX GOGU ») s'ouvre directement sur <b>131,725 MHz AM</b> sans toucher au canal choisi, puis rétablit la radio à la sortie. Sélection du profil APRS corrigée (fréquence et puissance lues dans le profil GOGU APRS TX seulement). FM VFO, FM Memory et Search sont inchangées.",
+        "<b>3.6.2</b> : réglage Scrambler par canal rétabli dans l'édition Fusion de GOGUFW, appliqué à la réception FM et à l'émission vocale (DTMF, FSK, tonalités, Roger et MDC partent sans inversion), petit « S » dans la barre d'état ; retour d'une application : le compte à rebours d'économie d'énergie repart, la radio ne se met plus en veille dès le retour à l'écran normal.",
+    ])
+    s += [Note("Note du guide.", "Le Scrambler (inversion de voix) est un brouillage : ne l'utilise pas sur les bandes amateurs (fiche L02 du livret des firmwares, point 4).")]
     s += [H("Nouveautés de la 3.6.0 (d'après le CHANGELOG)")]
     s += Bul([
         "<b>Spectre</b> : 16 à 2048 échantillons en VFO, calcul de la fenêtre centrée et des bords de bande corrigé, hauteur du graphe inchangée, valeur « M--- » qui restait affichée corrigée, icône de batterie identique à celle de la radio.",
@@ -423,9 +431,9 @@ def m02():
     s += [CondPageBreak(50 * mm), H("Applications overlay")]
     s += [P("GOGUFW offre 48 emplacements d'applications en mémoire flash externe. Les emplacements vides sont masqués ; un appui long sur UP / DOWN parcourt vite la liste et * fait passer la colonne de droite de la taille à la version de l'application. "
             "Installe les fichiers .app depuis la page <b>Apps</b> d'UV Studio d'Armel, radio en fonctionnement normal.")]
-    s += [P("GOGUFW 3.6.0 expose le contrat officiel de F4HWN ABI 1 / API 4, qui ne fait qu'ajouter des services à la suite : accès aux canaux mémoire et sélection d'une mémoire, puissance d'émission par application, emplacement du service de position GPS. Les services propres à GOGUFW utilisent APP_CAP_GOGU_EXT et une table d'extension versionnée à part. "
+    s += [P("GOGUFW 3.6.0 expose le contrat officiel de F4HWN ABI 1 / API 4, qui ne fait qu'ajouter des services à la suite : accès aux canaux mémoire et sélection d'une mémoire, puissance d'émission par application, emplacement du service de position GPS. Les services propres à GOGUFW utilisent APP_CAP_GOGU_EXT et une table d'extension versionnée à part. GOGUFW 3.6.3 fait passer cette extension au niveau 5, avec une cible de réception AM privée et non enregistrée, utilisée par ACARS RX 0.2. "
             "Cela remplace la disposition expérimentale API 4 à 9 : les anciennes applications GOGUFW compilées pour elle ne sont pas compatibles. Les applications compilées pour le préfixe officiel API 3 de GOGUFW 3.3.1 à 3.3.5 restent compatibles "
-            "avec la 3.6.0 et n'ont pas besoin d'être réinstallées pour une mise à jour du firmware seul. Les applications officielles API 3 fonctionnent quand les capacités résidentes qu'elles déclarent sont disponibles ; Beam n'est toujours pas pris en charge.")]
+            "avec la 3.6.3 et n'ont pas besoin d'être réinstallées pour une mise à jour du firmware seul. Les applications officielles API 3 fonctionnent quand les capacités résidentes qu'elles déclarent sont disponibles ; Beam n'est toujours pas pris en charge.")]
     s += [H("Règles par canal et indicateurs de l'écran principal")]
     s += Bul([
         "<b>No FSK TX</b> bloque l'émission Messenger et Range Check sur un canal mémoire, tout en laissant disponibles l'émission vocale normale et la réception FSK.",
@@ -440,7 +448,8 @@ def m02():
     s += [P("Ouvre le spectre avec <b>F + 5</b>.")]
     s += Bul([
         "Depuis le mode MR, il balaye les mémoires valides enregistrées et affiche le nom et la fréquence du canal choisi. Depuis le mode VFO, il balaye une plage de fréquences continue.",
-        "En mode VFO, on choisit 16, 32, 64, 128, 256, 512, 1024 ou 2048 échantillons. Les grandes valeurs regroupent plusieurs mesures dans chacune des 128 colonnes de l'écran pour couvrir une plage plus large ; à partir de 512, la règle graduée est simplifiée.",
+        "En mode VFO, on choisit 16, 32, 64, 128, 256, 512 ou 1024 échantillons. Jusqu'à 128, une mesure par colonne, comme chez Armel. Les modes plus larges remplissent le balayage en cours dans un tampon caché et n'affichent que des images complètes de 128 colonnes : un balayage partiel ou d'anciens pics de bruit ne peuvent plus aplatir ni trouer le graphe.",
+        "Le spectre des mémoires utilise la même échelle et le même tampon de balayage complet quand plus de 128 canaux enregistrés sont balayés.",
         "Appuie sur <b>PTT</b> sur un pic pour arrêter et écouter. <b>MENU</b> pendant l'écoute permet de voir ou de régler les commandes LNA / PGA.",
         "Appuie de nouveau sur <b>PTT</b> pour ouvrir le canal MR enregistré ou transférer un pic VFO dans le VFO actif ; cela n'émet pas.",
         "<b>UP / DOWN</b> reprend le balayage, <b>EXIT</b> revient et <b>SIDE1</b> exclut temporairement le pic en cours.",
@@ -469,10 +478,10 @@ def m02():
         ["Multiboot", "MENU maintenu à l'allumage"],
     ], [2.8, 5.2])]
     s += [Sp(3), H("CHIRP")]
-    s += [P("Utilise le module qui correspond à la version du firmware. Pour GOGUFW 3.6.0 :")]
+    s += [P("Utilise le module qui correspond à la version du firmware. Pour GOGUFW 3.6.3 :")]
     s += Bul([
         "1. Lance CHIRP et choisis <b>File → Load Module</b>.",
-        "2. Choisis Gogufw_3.6.0_chirp_module.py.",
+        "2. Choisis Gogufw_3.6.3_chirp_module.py.",
         "3. Lis la radio avec <b>Quansheng → UV-K1 / UV-K5 V3 GOGUFW Messenger</b>.",
         "4. Modifie selon tes besoins les canaux, les actions des touches latérales, les réglages Messenger / Call, les noms FM, No FSK TX, No Roger, Scrambler et Compander.",
         "5. Envoie l'image terminée dans la radio.",
@@ -481,7 +490,7 @@ def m02():
     s += [H("Compiler depuis les sources")]
     s += [P("Le préréglage Fusion demande CMake, Ninja et la chaîne de compilation ARM GNU Embedded (arm-none-eabi-gcc) :")]
     s += [Code("cmake --preset Fusion --fresh\ncmake --build --preset Fusion")]
-    s += [P("La compilation produit le gogufw.bin normal et le fichier multiboot au nom standard f4hwn.gogufw.v3.6.0.bin. Les applications FM associées se compilent avec build.sh dans App/apps/fm et App/apps/fmmemory : "
+    s += [P("La compilation produit le gogufw.bin normal et le fichier multiboot au nom standard f4hwn.gogufw.v3.6.3.bin. Les applications FM associées se compilent avec build.sh dans App/apps/fm et App/apps/fmmemory : "
             "elles donnent FMVFO.app et FMMemory.app. Pour préparer l'environnement, voir BUILD_VSCODE_MAC.md ou BUILD_WITH_VSCODE.md.")]
 
     s += [CondPageBreak(60 * mm), H("Crédits et licence")]
@@ -506,14 +515,14 @@ def m02():
     return s
 
 
-# ============================================================================ M03 Apex (NR7Y CW)
+# ============================================================================ M03 Brass (ex-NR7Y CW)
 def m03():
-    s = Fiche("m03", CH, "M03", "Manuel Apex (NR7Y CW)",
-              "Manuel d'origine du firmware CW de NR7Y, traduit : flasher, écran, menus CW, Code Practice, paddle, modifications",
-              "documentation v1.4, traduite")
+    s = Fiche("m03", CH, "M03", "Manuel Brass (ex-NR7Y CW)",
+              "Manuel d'origine du firmware CW Brass (ex-NR7Y), traduit : flasher, écran, menus CW, Code Practice, paddle, F4HWN",
+              "documentation v2.0, traduite")
     s += head([
-        ["Firmware", "Firmware CW de NR7Y (appelé « Apex » dans ce guide), basé sur Fusion de F4HWN, pour UV-K5 V3 et UV-K1. Fiche du guide : K15."],
-        ["Manuel", "« CW Firmware Docs », manuel compagnon (dépôt mis à jour le 27 octobre 2026), pour le firmware v1.4. Seules les parties UV-K5 V3 et UV-K1 sont reprises."],
+        ["Firmware", "Firmware CW de NR7Y, nommé <b>Brass</b> depuis la v2.0 (« Apex » dans les éditions précédentes de ce guide), basé sur le code v6.x de F4HWN (jusqu'à F4HWN v6.3.0), pour UV-K5 V3 et UV-K1. Fiche du guide : K15."],
+        ["Manuel", "« CW Firmware Docs », manuel compagnon (dépôt mis à jour le 11 novembre 2026), pour le firmware Brass v2.0. Seules les parties UV-K5 V3 et UV-K1 sont reprises ; les pages « F4HWN Functions » et « Release notes » sont traduites en fin de fiche. Les menus du manuel donnent encore 10 à 45 mots par minute et 450 à 800 Hz ; les notes de la v2.0 annoncent 60 mots par minute et 400 à 900 Hz."],
         ["Sources", "Documentation : briand.github.io/cw-firmware-docs (dépôt github.com/briand/cw-firmware-docs). Firmware : github.com/briand/uv-k1-k5v3-firmware-custom"],
         ["Licence", "Documentation : CC BY-NC-SA 4.0, © 2026 NR7Y et contributeurs (même licence que ce livre). Firmware : Apache 2.0. Schéma de modification d'origine : MentalDetector."],
     ])
@@ -547,7 +556,12 @@ def m03():
     s += [Note("Danger.", "Assure-toi de connaître le modèle de ta radio et d'utiliser la bonne famille de firmware et le bon outil ou mode de flashage. "
                          "Il est très facile de flasher le mauvais firmware ou d'utiliser le mauvais mode, et très difficile de réparer ensuite.")]
     s += [P("Télécharge un fichier prêt à flasher sur la page Releases du dépôt : inutile de compiler quoi que ce soit (les sources permettent aussi de le faire). "
-            "Pour UV-K5 V3 / UV-K1 : <b>nr7y.k1-k5v3.v1.4.bin</b> et le module CHIRP <b>nr7y.k1-k5v3.chirp.v1.4a.py</b> (module mis à jour en 1.4a le 15 octobre pour corriger un problème de choix d'actions).")]
+            "Pour UV-K5 V3 / UV-K1 : <b>brass.k1-k5v3.v2.0.bin</b> et le module CHIRP <b>brass.k1-k5v3.chirp.v2.0.py</b> (un fichier <b>.uf2</b> est aussi publié). Ce qui change à chaque version : voir les notes de version, plus bas.")]
+    s += [Note("Mise à jour depuis la v1.x.", "La v2.0 change l'organisation des réglages. Enregistre une image CHIRP avec ton module v1.x <b>avant</b> de flasher, "
+               "sinon tes réglages CW, tes messages et tes affectations de touches reviennent à leurs valeurs par défaut. Suis les étapes « Avant de mettre à jour » des notes de version."),
+          Note("Multiboot.", "Depuis la v2.0, le firmware UV-K5 V3 / UV-K1 peut garder plusieurs images de firmware dans la radio et passer de l'une à l'autre à l'allumage. "
+               "Flasher avec l'un de ces outils met aussi à jour l'emplacement Main du multiboot. Lis la partie « Multiboot » (fonctions F4HWN, plus bas) avant de flasher par-dessus "
+               "une installation multiboot ou de mettre un firmware dans un emplacement.")]
     s += [P("Utilise le module CHIRP de la même version que le firmware. Les modules récents vérifient la radio avant l'envoi et refusent d'écrire dans une radio qui tourne avec un firmware plus ancien, car cela brouillerait ses réglages de canaux CW et USB. "
             "Si CHIRP dit que le firmware de la radio est trop ancien, flashe d'abord le nouveau firmware, puis envoie. Une image enregistrée avec un ancien firmware s'ouvre encore et est convertie au chargement.")]
     s += Bul([
@@ -563,10 +577,10 @@ def m03():
         "1. Installe une version récente de CHIRP-next si tu n'en as pas.",
         "2. Active le mode développeur : <b>Help → Developer Mode</b>. CHIRP demande à redémarrer : accepte. Une seule fois suffit.",
         "3. Charge le module : <b>File → Load Module</b>, puis choisis le fichier .py téléchargé. CHIRP avertit que les modules peuvent exécuter du code sur l'ordinateur : accepte pour continuer.",
-        "4. Lis la radio : <b>Radio → Download from radio</b>. Choisis le fabricant <b>Quansheng</b>, le modèle <b>UV-K1 & UV-K5 V3 (F4HWN Fusion)</b> avec la variante <b>NR7Y</b>, puis ton port série.",
+        "4. Lis la radio : <b>Radio → Download from radio</b>. Choisis le fabricant <b>Quansheng</b>, le modèle <b>UV-K1 & UV-K5 V3 (F4HWN Fusion)</b> avec la variante <b>Brass</b>, puis ton port série. Chaque version du firmware publie un module CHIRP du même numéro, à côté du fichier du firmware : prends celui de la version qui tourne dans ta radio.",
         "5. Fais tes changements, puis <b>Radio → Upload to radio</b>.",
     ])
-    s += [Note("Attention.", "Un module chargé ne dure que jusqu'à la fermeture de CHIRP. À chaque lancement, refais File → Load Module avant de lire ou d'écrire la radio : sinon le modèle NR7Y n'apparaît pas. "
+    s += [Note("Attention.", "Un module chargé ne dure que jusqu'à la fermeture de CHIRP. À chaque lancement, refais File → Load Module avant de lire ou d'écrire la radio : sinon la variante Brass n'apparaît pas. "
                             "N'utilise pas à la place un modèle Quansheng intégré à CHIRP : il ne connaît pas les réglages CW. Si CHIRP n'arrive pas à dialoguer avec la radio, vérifie qu'elle n'est pas en mode CW avec une entrée paddle par le port.")]
 
     s += [CondPageBreak(60 * mm), H("Écran principal : décodage CW")]
@@ -576,7 +590,14 @@ def m03():
         "Un petit triangle de lecture apparaît à gauche de la ligne pendant la relecture d'un message enregistré.",
         "Les zéros sont pointillés pour ne pas les confondre avec la lettre O.",
         "Les prosignes SK, BK, KA, SN, UR (U et R liés) et SOS s'affichent en lettres soulignées. Ceux qui ont le même code qu'une ponctuation s'affichent en symbole : BT =, AR +, KN ( et AS &.",
+        "Sur l'UV-K5 V3 / UV-K1, <b>CWdisp</b> règle combien de temps ton texte envoyé reste affiché après la fin de la manipulation : environ 1, 5 ou 10 secondes, ou jusqu'à ce qu'il soit effacé.",
     ])
+    s += [H("Indicateur d'entrée du manipulateur (UV-K5 V3 / UV-K1)"),
+          P("Quand le VFO d'émission est en CW, la barre d'état en haut de l'écran affiche l'entrée du manipulateur en cours (CWkin), en deux ou trois lettres. "
+            "Elle est à la place où F4HWN affiche le mode PTT, qui ne sert pas en CW. La première lettre est l'entrée, la deuxième <b>H</b> pour manipulateur droit (handkey) "
+            "ou <b>I</b> pour iambique, et une troisième lettre <b>R</b> indique un paddle inversé."),
+          Tab([["Indicateur", "Entrée du manipulateur"], ["PH", "PTT HandKey"], ["TH", "TRS HandKey"], ["SI / SIR", "Side Btn Iambic / Reversed"],
+               ["TI / TIR", "TRS Iambic / Reversed"], ["BI / BIR", "TRS+Btn Iambic / Reversed"], ["UI / UIR", "USB Port Iambic / Reversed"], ["UH", "USB Port HandKey"]], [2.0, 6.0]), Sp(2)]
     s += [H("Raccourcis de l'écran principal"), keys([
         ["0 / FM long", "Fait tourner la modulation : FM → AM → USB → CW → FM."],
         ["F puis 0 / FM long", "Active la radio FM (radiodiffusion)."],
@@ -622,7 +643,7 @@ def m03():
     s += [P("Ces actions s'affectent aux touches latérales et à l'appui long sur M, dans les menus F1Shrt, F1Long, F2Shrt, F2Long et M Long, ou depuis CHIRP. Les actions de lecture et de répétition des messages CW sont dans la même liste.")]
     s += [Tab([
         ["Action", "Effet"],
-        ["PROPER ROGER", "Envoie un « proper roger » : un R avec un trait long (di-daaaah-dit). CWrgr règle la longueur du trait. La LED s'allume en orange pendant l'envoi. En mode CW seulement ; ailleurs, bip d'erreur."],
+        ["PROPER ROGER", "Envoie un « proper roger » : un R avec un trait long (di-daaaah-dit). CWrgr règle la longueur du trait, et sur l'UV-K5 V3 / UV-K1, CWrtyp peut le faire précéder de E E ou de E S. Sur l'UV-K5 V3 / UV-K1, la LED s'allume en orange pendant l'envoi. En mode CW seulement ; ailleurs, bip d'erreur."],
         ["CW SPEED", "Ouvre une fenêtre où les flèches changent tout de suite la vitesse (10 à 45 mots par minute). La vitesse est enregistrée à la fermeture."],
         ["CW KEYER MODE", "Le premier appui montre le mode de manipulateur en cours ; chaque appui suivant (ou les flèches) passe par Iambic A, Iambic B, Ultimatic et Bug. Appuie sur M pour appliquer."],
         ["CW KEY INPUT", "Comme CW KEYER MODE, pour l'entrée du manipulateur. Si la nouvelle entrée semble bloquée, la radio revient à PTT HandKey et affiche KEY STUCK."],
@@ -655,15 +676,17 @@ def m03():
             "taper le numéro d'un réglage sur l'écran des catégories y mène directement.")]
     s += [Tab([
         ["Menu", "Rôle", "Valeurs (défaut)"],
-        ["CWfreq", "Fréquence de la tonalité locale et de la tonalité CW émise.", "450 à 800 Hz par pas de 50 Hz (600 Hz)"],
+        ["CWfreq", "Fréquence de la tonalité locale et de la tonalité CW émise.", "450 à 800 Hz par pas de 50 Hz (600 Hz) ; notes de la v2.0 : 400 à 900 Hz"],
         ["CWvol", "Volume de la tonalité locale entendue pendant l'envoi. Chaque niveau règle aussi le gain du convertisseur audio : les niveaux bas restent discrets même volume monté pour une station faible. "
                   "Une radio mise à jour depuis un firmware à 6 niveaux garde le même volume sous un autre numéro (anciens 1 à 6 → 6, 11, 12, 13, 14, 15). Sans effet sur le signal émis ; OFF sert surtout avec un manipulateur externe qui a sa propre tonalité.", "OFF puis 1 à 15 (7)"],
         ["CWkmod", "Mode du manipulateur iambique, quand une entrée paddle est choisie dans CWkin (détail ci-dessous).", "Mode A, Mode B, Ultimatic, Bug (Mode B)"],
-        ["CWwpm", "Vitesse en mots par minute, pour le manipulateur iambique et la relecture des messages.", "10 à 45 (18)"],
+        ["CWwpm", "Vitesse en mots par minute, pour le manipulateur iambique et la relecture des messages.", "10 à 45 (18) ; notes de la v2.0 : jusqu'à 60"],
         ["CWkin", "Matériel utilisé comme entrée du manipulateur, avec ou sans logique iambique (détail ci-dessous).", "(PTT HandKey)"],
         ["CWmsg1 à CWmsg4", "Quatre mémoires de messages CW courts (indicatif, appel CQ, report…) : jusqu'à 46 caractères chacune, espaces non comptés.", "Record new?, Play, Repeat"],
         ["CWmrpt", "Pause entre deux répétitions d'un message en mode Repeat.", "0 à 127 s (4 s)"],
         ["CWrgr", "Longueur du trait du PROPER ROGER, en points ; la radio l'affiche « Dah » et un nombre. 3 envoie un R simple.", "3 à 20 (9)"],
+        ["CWrtyp", "(UV-K5 V3 / UV-K1) Ce que la touche PROPER ROGER envoie avant son R à trait long : Normal = R (di-daaaah-dit) ; Stutter = E E R (dit dit di-daaaah-dit) ; Skipping = E S R (dit dididit di-daaaah-dit). Chaque type laisse 3 points d'espace avant le trait long ; CWrgr règle sa longueur.", "Normal, Stutter, Skipping (Normal)"],
+        ["CWdisp", "(UV-K5 V3 / UV-K1) Durée d'affichage du texte décodé de ton envoi après la fin de la manipulation ; la radio l'affiche « CW Decode » et une durée. Vaut pour le paddle ou le manipulateur, avec ou sans break-in, et la relecture des messages ; la nouvelle durée s'applique à la manipulation suivante. Infinite : le texte ne s'efface plus tout seul, mais il s'efface en passant à une entrée handkey, et d'autres écrans peuvent prendre la ligne.", "1000 ms, 5000 ms, 10000 ms, Infinite (1000 ms) ; durées approximatives"],
         ["CWbkin", "Break-in : la manipulation commande l'émetteur pendant l'envoi (comportement full break-in / QSK), sans appuyer sur le PTT.", "OFF / ON (ON)"],
         ["CWhang", "Délai après le dernier élément avant le retour en réception : avec break-in, durée pendant laquelle l'émetteur reste en émission ; sans break-in, durée pendant laquelle la tonalité locale garde l'audio.", "10 à 2000 ms par pas de 10 ms (300 ms)"],
     ], [1.5, 4.4, 2.1])]
@@ -692,7 +715,9 @@ def m03():
         ["USB Port Iambic Reversed **", "Comme ci-dessus, point et trait inversés."],
         ["USB Port Handkey **", "Entrée USB-C traitée comme un manipulateur droit sur l'un ou l'autre contact du paddle, sans manipulateur iambique."],
     ], [2.6, 5.4])]
-    s += [P("* Les entrées « Port » demandent la modification matérielle. ** Les entrées « USB Port » demandent un câble USB-C vers TRS. Par défaut : PTT HandKey.", st_cap)]
+    s += [P("* Les entrées « Port » demandent la modification matérielle ; sur l'UV-K5 V3 / UV-K1, le menu les appelle « TRS » (TRS HandKey, TRS Iambic…), pour ne pas les confondre avec les entrées USB Port. "
+            "** Les entrées « USB Port » demandent un câble USB-C vers TRS ; dans les trois modes USB Port, le PTT sert aussi de manipulateur droit, pour envoyer un roger à la main (ou autre chose) sans quitter le mode paddle, "
+            "et un appui arrête un message en cours de relecture, comme le paddle. Par défaut : PTT HandKey.", st_cap)]
     s += [H("Messages CW (CWmsg1 à CWmsg4)")]
     s += Bul([
         "<b>Record new?</b> : lance l'enregistrement. Manipule le message avec ton entrée configurée, puis appuie sur M pour l'enregistrer ; EXIT quitte sans enregistrer. Il faut une entrée iambique : l'enregistrement au manipulateur droit ne fonctionne pas.",
@@ -837,328 +862,115 @@ def m03():
     ])
     s += [Img("man_apex_k1.png", width=FW * 0.8, max_h=92 * mm, caption="UV-K1 : résistances à retirer (à gauche) et fils à ajouter (à droite). Photos du manuel d'origine.")]
     s += [P("<b>Après la modification</b> : choisis une entrée Port dans le menu CWkin et branche un paddle. L'entrée Handkey fonctionne aussi avec un manipulateur droit branché sur la prise.")]
-    return s
-
-
-# ============================================================================ M04 Falcon
-def m04():
-    s = Fiche("m04", CH, "M04", "Manuel Falcon 4K",
-              "Manuel d'origine du firmware Falcon, traduit : référence des touches et guide détaillé",
-              "guide 3.0.0, traduit")
-    s += head([
-        ["Firmware", "Falcon 4K v3.0.0 pour Quansheng UV-K5 V3 et UV-K1, dérivé de Sonic, compatible F4HWN v7 et UV Studio. Fiche du guide : K12."],
-        ["Manuel", "« Falcon 4K v3.0.0 — Guide EN », référence des touches et guide détaillé (10 pages, 27 octobre 2026), écrit d'après le Falcon USER GUIDE et le code du firmware."],
-        ["Dépôt", "Pas de dépôt GitHub public : firmware et guide diffusés directement par l'auteur."],
-        ["Auteur, licence", "P-E-lab, licence Apache 2.0 (dépôt github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, fichier NOTICE). Falcon dérive de Sonic (Robby69400) et reprend du code de F4HWN. Ce manuel suit le guide 3.0.0 ; la version en cours est la 3.1.1 (guide dans le dossier docs du dépôt)."],
-    ])
-    s += [Note("À lire.", "Le guide sert de référence rapide : vérifie toujours le comportement sur ta radio.")]
-
-    s += [H("Nouveautés de cette version")]
-    s += [P("La liste est titrée « 2.3.0-OA Changelog » dans le guide de la v3.0.0.", st_cap)]
-    s += Bul([
-        "<b>Installation en un seul fichier</b> : installateur automatique, qui installe puis démarre sur Falcon.",
-        "Compatibilité avec F4HWN v7.0.0 et UV Studio v2.2.0 : jusqu'à 64 applications.",
-        "Fonction VOX ajoutée au menu.",
-        "<b>Page Journal</b> (* court dans l'historique) : 512 entrées permanentes, qui enregistrent les événements RX et TX en VFO, scan VFO, Full Watch et Multilist Watch, avec les noms des mémoires. "
-        "Même zone mémoire et même format que le RF Log de F4HWN : les entrées se lisent dans les deux firmwares et s'extraient dans UV Studio en démarrant sur F4HWN.",
-        "Raccourci History pour F1 / F2 / M Long en VFO : pas de réception pendant la consultation de l'historique depuis le VFO ; le scan de l'historique et toutes ses fonctions restent.",
-        "<b>Full Watch</b> remplace Triple et Quad Watch, avec 4 canaux prioritaires au lieu de 2 : jusqu'à 6 canaux écoutés avec les VFO A et B. F + 1 à F + 4 enregistre ou retire un canal prioritaire directement depuis le VFO. Détection en réception plus rapide.",
-        "F + 4 pour mettre un canal en surveillance est remplacé par <b>F + EXIT</b>.",
-        "PONSCR ajouté au menu : écran ou mode de démarrage de la radio. PTT2 ajouté au raccourci programmable M Long.",
-        "Nouvelle couleur de LED jaunâtre pendant le balayage. Nouvelle architecture du firmware, code plus propre ; mémoire flash : 91,50 %.",
-        "<b>Petites corrections</b> : seuil d'enregistrement du spectre lié à la valeur DS dans Sentinel ; saisie en MHz (5, 50 et 500 donnent bien 5, 50 et 500 MHz) ; saisie décimale explicite, y compris à quatre chiffres de MHz comme 1000*0 ; "
-        "traces visuelles supprimées pendant la saisie en double VFO ; EXIT court (effacement) et EXIT long (annulation) dans les éditeurs de canal, bande et liste ; curseur du nom placé sur le dernier caractère ; "
-        "inversion de navigation corrigée dans les éditeurs et les fenêtres Edit / New / Delete ; un EXIT long relâché ne déclenche plus d'autre action en quittant un éditeur ; saisie et effacement unifiés dans l'éditeur de plage ; "
-        "les flèches de la plage gardent la largeur de l'intervalle, respectent les limites et n'affichent plus de nom de bande.",
-    ])
-    s += [H("Installation")]
-    s += Bul([
-        "<b>Emplacement principal</b> : flashe Falcon4K_v3.0.0-OA.bin avec UV Studio en mode DFU, puis attends la fin de l'installation automatique après le redémarrage.",
-        "<b>Emplacement multiboot</b> : démarre sur F4HWN (ou un firmware multiboot compatible UV Studio), supprime l'ancien emplacement Falcon s'il existe, installe Falcon sur un emplacement libre (ou le même), éteins, démarre sur Falcon et attends la fin de l'installation automatique.",
-        "Falcon v3.0.0 est testé avec l'organisation mémoire de F4HWN 7.0.0. Une future mise à jour de F4HWN qui la changerait pourrait gêner le multiboot ou les applications en ligne d'UV Studio.",
-        "<b>Applications Falcon fournies</b> : FGuide (toutes les touches et raccourcis de Falcon dans une application) et FSystemInfos (informations système compatibles Falcon).",
-    ])
-    s += [P("<b>Notation</b> : Long X = appui long sur X. F + X = appui court sur F, puis sur X. ◄ / ► = flèches. SK1 / SK2 = touches latérales (F1 / F2). F (#) ouvre la fenêtre « Keys Infos » sur les écrans qui la proposent.")]
-
-    s += [CondPageBreak(60 * mm), H("Référence des touches · 1. Touches principales du VFO")]
-    s += [keys([
-        ["0 à 9", "Saisie d'une fréquence (mode fréquence) ou d'un numéro de canal (mode mémoire). Six chiffres = XXX,xxx MHz, validés automatiquement ; MENU valide plus tôt."],
-        ["* (pendant la saisie)", "Insère la virgule (par exemple 1000 * 0 = 1000,0 MHz)."],
-        ["◄ / ►", "Mode fréquence : change la fréquence du pas choisi. Mode mémoire : parcourt les canaux, groupés par liste."],
-        ["MENU", "Ouvre le menu principal. Pendant une saisie : valide la fréquence."],
-        ["EXIT", "Efface le dernier chiffre saisi. Rétroéclairage éteint : le premier appui le rallume seulement."],
-        ["Long EXIT", "Commence une nouvelle saisie (efface la saisie en cours)."],
-        ["Long 1", "Canal mémoire → mode fréquence, sur la même fréquence avec les mêmes réglages."],
-        ["Long 2", "Change de VFO A ↔ B (DUAL, FULL WATCH et ML WATCH)."],
-        ["Long 3", "Mode fréquence ↔ mode mémoire."],
-        ["Long 4", "Change le pas. En mode mémoire, le nouveau pas est enregistré dans le canal."],
-        ["Long 5", "WIDE / NARROW (la FM étroite suit SetNFM)."],
-        ["Long 6", "Change la puissance d'émission (LOW 1 à 5, MID, HIGH)."],
-        ["Long 7", "Active ou coupe le mode Falcon (SINGLE ou DUAL)."],
-        ["Long 8", "Squelch 1 → 9, en boucle. Niveau 0 et réglage fin : menu Sql."],
-        ["Long 9", "Rétroéclairage ON / OFF, ou à la demande."],
-        ["Long 0", "Modulation FM → AM → USB."],
-        ["Long MENU", "Action réglée dans le menu « M Long » (par défaut : lampe ; nouveaux appuis dans les 3 s pour changer de mode)."],
-        ["Long *", "Sur un canal mémoire : balaye sa liste à vitesse normale, avec les fréquences Monitor. A et B en mode fréquence (DUAL) : balaye la plage entre A et B."],
-        ["Long F", "Verrouillage du clavier (SetLck : touches seules, ou touches + PTT)."],
-    ], fr=(2.0, 6.0))]
-    s += [P("Un appui long sur un chiffre annule la saisie en cours avant d'agir. En SINGLE, Long 2 est sans effet. Dans la barre d'état, SW / DW / FW / MW indique le mode de réception (Single, Dual, Full Watch, ML Watch) et VX que le VOX est actif.", st_cap)]
-
-    s += [CondPageBreak(60 * mm), H("2. Raccourcis F + touche")]
-    s += [keys([
-        ["F + MENU", "En mode fréquence : crée un canal avec les réglages en cours. Sur un canal mémoire : EDIT / NEW / DEL CH. Sur un emplacement de bande (4067 à 4096) : actions de bande (BND)."],
-        ["F + EXIT", "Canaux mémoire seulement : ajoute ou retire sa fréquence du groupe Monitor (« MONI ADD » / « MONI DEL », 50 au plus). Sans effet sur une fréquence VFO non enregistrée."],
-        ["F + 0", "Entre dans la radio FM ou en sort."],
-        ["F + 1 à F + 4", "Fait du canal mémoire affiché le canal prioritaire PRICH1 à PRICH4 (« CH PRI n »), ou le retire s'il l'est déjà."],
-        ["F + 5", "Menu des applications."],
-        ["F + 6", "Ouvre Sentinel (LIST / BAND / RANGE, à changer avec la touche 6)."],
-        ["F + 7 / 8 / 9", "Ouvre le spectre en mode LIST / BAND / RANGE."],
-        ["F + ◄ / ►", "Règle le seuil de squelch en dBm du VFO (SQLSCN). La valeur s'affiche un instant."],
-        ["F + SK1 / SK2", "Augmente / diminue le pas (enregistré dans le canal en mode mémoire)."],
-        ["F + *", "Sur un canal mémoire : balayage rapide (FastScan) de tous les canaux éligibles, sauf le groupe Monitor et les bandes. En mode fréquence : balayage rapide depuis la fréquence du VFO, avec sa modulation, sa largeur et son pas."],
-    ], fr=(2.0, 6.0), h=("Combinaison", "Action"))]
-    s += [P("Appuie brièvement sur F : l'icône F apparaît, puis appuie sur la touche voulue. Les canaux prioritaires servent au mode Full Watch (guide détaillé, section 2).", st_cap)]
-
-    s += [H("3. Touches latérales programmables et M Long")]
-    s += [P("Menus F1Shrt, F1Long, F2Shrt, F2Long (appui court / long sur SK1 et SK2) et M Long (appui long sur MENU). Actions disponibles :")]
-    s += [Tab([
-        ["Action", "Effet"],
-        ["NONE", "Aucune action."],
-        ["FLASHLIGHT", "Lampe (modes ON, SOS, BEACON réglés dans le menu LIGHT)."],
-        ["POWER", "Change la puissance d'émission."],
-        ["MONITOR", "Ouvre le squelch tant que la touche est tenue."],
-        ["FM RADIO", "Entre dans la radio FM ou en sort."],
-        ["LOCK KEYPAD", "Verrouille / déverrouille le clavier."],
-        ["FREQ / MEM", "Mode fréquence ↔ mode mémoire."],
-        ["MODE", "Change la modulation."],
-        ["PTT TOGGLE", "Change le mode du PTT : tenir pour parler, ou un appui pour émettre et un pour arrêter."],
-        ["WIDE NARROW", "WIDE / NARROW."],
-        ["ScanLst Up / Dw", "Liste mémoire suivante / précédente."],
-        ["RXMOD", "SINGLE → DUAL → FULL WATCH → ML WATCH (les modes indisponibles sont sautés)."],
-        ["SCAN / SCAN ALL", "Mêmes fonctions que Long * et F + * en VFO."],
-        ["PTT 2", "Émet sur le VFO non sélectionné ; le PTT principal reste sur le VFO actif."],
-        ["HISTORY", "Ouvre l'historique depuis le VFO, sans écoute ; * passe au Journal."],
-        ["VOX", "Active / coupe le VOX."],
-        ["VFO A/B", "Change de VFO A ↔ B (pas proposé pour M Long)."],
-    ], [2.0, 6.0])]
-    s += [P("Réglages d'usine : F1 court = ScanLst Up, F1 long = MONITOR, F2 court = ScanLst Dw, F2 long = RXMOD, M Long = FLASHLIGHT.", st_cap)]
-
-    s += [CondPageBreak(60 * mm), H("4. Spectre et Sentinel")]
-    s += [keys([
-        ["1", "Saute la réception en cours (temporaire, rien n'est effacé)."],
-        ["2", "Rétroéclairage ON / OFF. ON : suit BLTime et s'allume en réception et à l'appui des touches. OFF : reste éteint jusqu'à un nouvel appui sur 2 ou la réouverture du scan."],
-        ["3", "Vitesse Normal ↔ FastScan."],
-        ["5", "Écran détaillé de la fréquence en cours ou de la dernière reçue."],
-        ["6", "LIST → BAND → RANGE dans la vue en cours."],
-        ["7", "Enregistre les réglages du scanner."],
-        ["9", "Ouvre l'historique."],
-        ["0", "Change la modulation pour la session de scan (canaux et bandes ne sont pas modifiés)."],
-        ["* / F", "Spectre : monte / baisse le squelch en dBm (ligne pointillée). Sentinel : monte / baisse le squelch relatif (valeurs en boucle)."],
-        ["◄ / ►", "Liste ou bande précédente / suivante. En RANGE : décale toute la plage de sa propre largeur."],
-        ["SK1", "NORMAL → FREQ LOCK (reste sur la dernière fréquence reçue) → MONITOR (squelch ouvert)."],
-        ["SK2", "Met la fréquence reçue en liste noire et reprend le balayage."],
-        ["MENU", "Choix de liste ou de bande ; en RANGE, l'éditeur SCANRANGE."],
-        ["Long MENU", "Page des paramètres du scanner (F (#) pour l'aide)."],
-        ["PTT", "Émet selon l'option PTT : CHANNEL (VFO choisi avant d'entrer) ou LAST RX (dernière fréquence reçue). PTT 2 a sa propre option."],
-        ["EXIT", "Retour au VFO."],
-    ])]
-    s += [P("Le spectre applique un seuil en dBm en plus de la détection relative ; Sentinel n'utilise que la détection relative. Chaque mode garde ses réglages et ses sélections. Pense à appuyer sur 7 pour garder tes réglages.", st_cap)]
-    s += [H("5. Choix des listes et des bandes")]
-    s += [keys([
-        ["◄ / ►", "Parcourt les entrées (les entrées choisies sont affichées en premier)."],
-        ["4", "Ajoute / retire l'entrée en surbrillance de la sélection multiple."],
-        ["MENU", "Ne choisit que cette entrée et lance le balayage."],
-        ["Long MENU", "EDIT / NEW / DEL de la liste ou de la bande."],
-        ["*", "Tout choisir / tout désélectionner."],
-        ["EXIT", "Lance le balayage de la sélection multiple (vide : « SELECT A LIST » ou « SELECT A BAND »)."],
-        ["F (#)", "Keys Infos."],
-    ])]
-
-    s += [CondPageBreak(60 * mm), H("6. Historique")]
-    s += [keys([
-        ["9 (dans le scanner)", "Ouvre l'historique : jusqu'à 200 fréquences détectées, avec le code reçu, la durée, le nombre de réceptions et la liste noire."],
-        ["◄ / ►", "Choisit une entrée et l'écoute avec sa modulation et sa largeur ; le balayage fait une pause."],
-        ["MENU", "Menu : CLEAR HISTORY, CLEAR BLACKLIST, CLEAR NON BLACKLIST, SAVE HISTORY, SAVE HIST TO CH (lancés avec MENU ou 1)."],
-        ["Long MENU", "Crée un canal prérempli (fréquence, pas, modulation, largeur, code) ; MENU l'enregistre."],
-        ["*", "Passe au Journal."],
-        ["Long *", "Lance / arrête le balayage des fréquences de l'historique."],
-        ["6", "Efface l'entrée (un canal déjà enregistré n'est pas touché)."],
-        ["Long 1", "Envoie l'entrée au VFO en mode fréquence, avec sa modulation, sa largeur et son code, et ferme le scanner."],
-        ["SK2", "Ajoute / retire l'entrée de la liste noire."],
-        ["SK1", "NORMAL → FREQ LOCK → MONITOR."],
-        ["0", "Change la modulation."],
-        ["F (#)", "Keys Infos."],
-        ["EXIT", "Pendant le balayage de l'historique : l'arrête et reste sur la page. Sinon : retour au scanner ou au VFO."],
-    ], fr=(2.0, 6.0))]
-    s += [P("Ouvert depuis le spectre ou Sentinel, l'historique s'affiche par-dessus le scanner, qui continue : de nouvelles entrées arrivent tant qu'aucune n'est choisie. Ouvert depuis le VFO (action HISTORY), il n'écoute rien : ni en fond, ni sur l'entrée choisie, et la LED reste éteinte ; "
-            "seul le balayage de l'historique (Long *) écoute. SAVE HISTORY garde l'historique pour les sessions suivantes ; SAVE HIST TO CH copie toutes les entrées dans des canaux libres.", st_cap)]
-    s += [H("7. Journal")]
-    s += [keys([
-        ["* (dans l'historique)", "Ouvre le Journal ; * revient à l'historique."],
-        ["◄ / ►", "Choisit une entrée."],
-        ["F puis ◄ / ►", "Va à l'entrée la plus récente ou la plus ancienne."],
-        ["MENU", "FILTER : ALL / RX / TX (filtre actif marqué « &lt;==== », MENU valide et revient au Journal). CLEAR JOURNAL efface tout après confirmation (SURE?, second appui sur MENU)."],
-        ["Long MENU", "Enregistre la fréquence dans un canal (éditeur prérempli)."],
-        ["6", "Efface l'entrée."],
-        ["Long 1", "Envoie la fréquence au VFO, avec les réglages enregistrés."],
-        ["EXIT", "Quitte (retour au scanner ou au VFO)."],
-    ], fr=(2.0, 6.0))]
-    s += [P("Le Journal garde 512 entrées en mémoire permanente, au format RF Log de F4HWN. Il enregistre les réceptions d'au moins 1 s et les émissions de la radio en VFO et en mode mémoire, y compris pendant les balayages lancés depuis le VFO, en Full Watch et en ML Watch. "
-            "Les réceptions et émissions du spectre et de Sentinel n'y sont pas (elles restent dans l'historique). Chaque ligne montre le numéro et le nom du canal (ou la fréquence), le niveau S ou « TX » et la puissance, puis la durée. "
-            "Une ligne VFO dont la fréquence existe en mémoire montre le premier canal trouvé. Une ligne pointillée marque chaque mise en marche. Pas de balayage, pas d'écoute et pas de LED sur cette page.", st_cap)]
-
-    s += [CondPageBreak(60 * mm), H("8. Mode Falcon")]
-    s += [Tab([
-        ["Action", "Comment faire"],
-        ["Activer", "Long 7 en SINGLE ou DUAL : 3 éclairs verts. Le rétroéclairage et la lampe s'éteignent."],
-        ["Désactiver", "EXIT court ou Long 7 : les commandes normales reviennent."],
-        ["Changer A / B", "En DUAL, Long 2 : 1 éclair rouge = VFO A, 2 éclairs rouges plus lents = VFO B."],
-        ["Touches actives", "Seulement le PTT et Long 2 (en DUAL) ; toutes les autres touches sont bloquées."],
-        ["Indications", "Réception : bref éclair vert. Émission : LED rouge, limitée à 1 s."],
-    ], [2.0, 6.0])]
-    s += [H("9. Radio FM")]
-    s += [keys([
-        ["F + 0 / EXIT", "Entre dans la radio FM / revient au VFO."],
-        ["◄ / ►", "Mode auto : station suivante. Mode manuel : pas de 0,1 MHz, en boucle aux limites de la bande."],
-        ["*", "Recherche automatique ↔ accord manuel."],
-        ["1 à 9", "Rappelle un favori (sans effet s'il est vide)."],
-        ["Long 1 à 9", "Enregistre la station dans ce favori (remplace le précédent)."],
-        ["MENU", "Affiche / masque le nom de la station."],
-        ["0", "Active / coupe la réception du VFO en fond ; la radio FM continue de jouer."],
-        ["PTT", "Émet sur le VFO radio (jamais sur la station FM), puis l'écoute FM reprend."],
-    ])]
-    s += [P("Pendant l'écoute FM, les actions qui changeraient les réglages du VFO radio sont bloquées ; la lampe et les autres actions compatibles restent disponibles.", st_cap)]
-    s += [H("10. Éditeurs (canal, liste, bande)")]
-    s += [keys([
-        ["◄ / ►", "Champ précédent / suivant."],
-        ["1 / 3", "Valeur précédente / suivante. Sur NAME : déplace le curseur."],
-        ["4 / 6 (NAME)", "Fait défiler les lettres (tenir pour répéter)."],
-        ["7 / 9 (NAME)", "Fait défiler espace, chiffres et symboles."],
-        ["Chiffres (fréquence)", "Saisie de la fréquence ou du décalage, jusqu'à 5 décimales."],
-        ["* (fréquence)", "Insère la virgule. Saisis les 5 décimales pour éviter l'arrondi au pas."],
-        ["MENU", "Vérifie, enregistre et quitte. En cas d'erreur, l'éditeur reste ouvert pour corriger."],
-        ["EXIT", "Efface le chiffre en attente ; sinon, quitte sans enregistrer."],
-        ["Long EXIT", "Quitte sans enregistrer."],
-        ["F (#)", "Keys Infos (pas dans SCANRANGE)."],
-        ["PTT", "Quitte sans enregistrer et émet."],
-        ["Long 4 / Long MENU", "Dans la liste des canaux d'une liste (EDIT LST) : met le canal en Monitor / l'ouvre pour le gérer."],
-    ], fr=(2.0, 6.0))]
-
-    s += [CondPageBreak(60 * mm), H("Guide détaillé · 1. VFO simple et double")]
-    s += [P("Chaque VFO fonctionne en mode fréquence (fréquence libre) ou en mode mémoire. Long 3 passe de l'un à l'autre en gardant l'état mémorisé ; Long 1 copie exactement le canal affiché en mode fréquence, avec ses réglages. "
-            "En DUAL, FULL WATCH et ML WATCH, Long 2 change le VFO actif (A ou B). La saisie directe à six chiffres marche dans les deux dispositions. 5, 50 et 500 sont validés comme 5, 50 et 500 MHz ; * insère la virgule pour les fréquences à quatre chiffres de MHz (1000 * 0). "
-            "En mode mémoire, les flèches parcourent les canaux groupés par liste, sans renuméroter la mémoire.")]
-    s += [H("2. Full Watch et Multilist Watch")]
-    s += [P("Règle RxMode = FULL WATCH : la radio surveille A, B et jusqu'à quatre canaux prioritaires (PRICH1 à PRICH4), six canaux au plus. ML WATCH balaye en fond les listes mémoire de A et B.")]
-    s += [Tab([
-        ["Élément", "Fonction"],
-        ["PRICH1 à PRICH4", "Canaux mémoire ordinaires (pas des bandes) ou NONE. Réglés dans le menu ou avec F + 1 à F + 4 depuis le VFO."],
-        ["Affichage", "En Full Watch, les canaux prioritaires apparaissent en bulles numérotées au milieu de l'écran. ML WATCH n'affiche pas de bulles."],
-        ["Réception", "Un canal surveillé qui reçoit passe sur le VFO actif ; celui qu'il remplace reste dans le cycle de veille."],
-        ["Long 2", "Change le VFO choisi A / B, sans effacer les priorités."],
-        ["Cycle", "Les canaux sont vérifiés l'un après l'autre, pas en même temps : il n'y a qu'un récepteur."],
-        ["Restrictions", "Le mode Falcon n'est disponible qu'en SINGLE et DUAL."],
-    ], [2.0, 6.0])]
-    s += [P("<b>Règles du Multilist Watch</b>")]
-    s += Bul([
-        "RXMOD fait tourner Single → Dual → Full Watch → ML Watch → Single ; les modes indisponibles sont sautés.",
-        "Avec deux listes différentes : liste A → Monitor → PRICH1 → … → PRICH4 → liste B → Monitor → PRICH1 → … → PRICH4, puis on recommence. Chaque liste garde sa position.",
-        "Si A et B sont dans la même liste, elle n'est balayée qu'une fois (par A).",
-        "Une mémoire sans liste choisit les canaux sans liste. Les emplacements de bande et les copies Monitor internes sont exclus.",
-        "Un VFO en mode fréquence n'apporte aucune liste ; l'autre peut quand même être balayé. Sans aucune liste, la radio revient en Dual.",
-        "Les priorités valides qui ne sont pas dans les listes balayées sont vérifiées entre les listes ; un doublon n'est vérifié qu'une fois.",
-        "Au repos, A et B montrent leur fréquence d'origine. Une réception montre le canal reçu sur son VFO, puis l'affichage revient à la fin de la réception.",
-        "Le PTT utilise toujours le VFO choisi et ses réglages d'émission, jamais le canal reçu temporairement.",
-        "Changer de VFO n'interrompt pas la réception sur l'autre ; agir sur le VFO qui reçoit, ou EXIT, peut l'interrompre.",
-        "SQLSCN règle le seuil d'ouverture du balayage ; SQLHYS ajoute une marge de maintien de 0 à 8 dBm (ouverture au seuil, fermeture sous seuil − SQLHYS).",
-        "Le scan manuel, le spectre, Sentinel, la radio FM, les menus et les applications passent avant ; le ML Watch reprend au retour sur l'écran VFO.",
-        "Le mode Falcon est coupé en entrant en ML Watch. Le balayage tourne en continu en FastScan, sans le cycle d'économie d'énergie du Dual Watch.",
-    ])
-    s += [H("3. Mode Falcon")]
-    s += [P("Mode discret et économe en batterie pour de simples échanges RX / TX : rétroéclairage éteint, presque toutes les touches bloquées, indications par la LED seulement. Il utilise la réception SINGLE ou DUAL choisie.")]
-
-    s += [CondPageBreak(60 * mm), H("4. Spectre et Sentinel")]
-    s += [Tab([
-        ["Mode / vue", "Description"],
-        ["LIST", "Balaye les canaux d'une ou plusieurs listes. Chaque canal apporte sa modulation et son pas ; la largeur d'écoute vient de ListenBW."],
-        ["BAND", "Balaye une ou plusieurs bandes enregistrées : limites, modulation et pas."],
-        ["RANGE", "Balaye une plage temporaire ; MENU ouvre SCANRANGE (FSTART, FSTOP, STEP, MOD, BANDW)."],
-        ["Spectre", "Graphique d'activité sur toute la largeur, avec un bas de page (listes ou bandes choisies, ou limites de la plage)."],
-        ["Sentinel", "Affichage compact : fréquence active, progression ou S-mètre, dernière réception, compteur. Le minuteur compte le temps depuis la dernière réception."],
-        ["Normal / FastScan", "La touche 3 change la vitesse. FastScan mesure le signal plus brièvement ; la vitesse réelle dépend du balayage et des signaux."],
-    ], [2.0, 6.0])]
-    s += [P("<b>Balayages lancés depuis le VFO</b> : Long * balaye la liste du canal à vitesse normale ; F + * balaye tous les canaux éligibles en FastScan ; en mode fréquence, F + * part de la fréquence du VFO avec ses réglages. L'affichage du VFO est gardé : "
-            "1 saute la réception, SK2 met la fréquence en liste noire, EXIT ou une autre touche arrête le balayage. Avec A et B en mode fréquence, Long * balaye la plage entre eux ; la liste noire de ce balayage est temporaire et distincte de celle de l'historique.")]
-    s += [H("5. Historique et listes noires")]
-    s += [P("L'historique garde jusqu'à 200 détections du scanner : fréquence, code reçu, liste noire, durée et nombre de réceptions. Les réceptions VFO en SINGLE, DUAL ou FULL WATCH n'y sont pas ajoutées : elles vont dans le Journal. "
-            "SK2 bascule la liste noire, Long MENU crée un canal prérempli, Long 1 envoie l'entrée au VFO.")]
-    s += [H("6. Journal RX / TX")]
-    s += [P("Le Journal est un historique permanent de l'activité de la radio (référence des touches, section 7). Il partage le format RF Log de F4HWN : ses entrées restent lisibles sous le firmware F4HWN. Le filtre ALL / RX / TX du menu limite l'affichage sans rien effacer.")]
-    s += [H("7. VOX")]
-    s += [P("Menu VOX : OFF ou niveaux 1 à 10. Le VOX marche en FM et affiche « VX » dans la barre d'état ; une touche latérale peut le basculer avec l'action VOX. La sensibilité dépend aussi du gain du micro (menu Mic) : "
-            "si les clics des touches déclenchent de courtes émissions, baisse Mic ou choisis un autre niveau de VOX.")]
-
-    s += [CondPageBreak(60 * mm), H("8. Éditeurs de canal, de liste et de bande")]
-    s += [P("<b>Créer ou modifier un canal</b> : depuis un VFO en mode fréquence, F + MENU crée un canal avec les réglages en cours. Depuis une mémoire, F + MENU propose EDIT CH, NEW CH et DEL CH : choisis avec les flèches et valide avec MENU (DEL demande une seconde confirmation). "
-            "Un nouveau canal affecté à une liste est placé après les canaux de cette liste s'il reste de la place.")]
-    s += [Tab([
-        ["Champ", "Fonction"],
-        ["LIST et NAME", "Appartenance à une liste (ou destination BAND / MONITOR quand c'est proposé) et nom du canal (7 caractères ; listes : 6, bandes : 8)."],
-        ["STEP et FREQ", "Pas et fréquence de réception. Une saisie incomplète peut être arrondie au pas ; 5 décimales gardent la valeur exacte."],
-        ["MOD et BAND", "FM, AM ou USB, puis largeur WIDE / NARROW."],
-        ["POWER", "LOW 1 à 5, MID ou HIGH (la puissance réelle dépend de la calibration et de la fréquence)."],
-        ["OFFSET", "Décalage d'émission et sens OFF, + ou −."],
-        ["CTCSS RX / TX", "OFF ou un sous-ton, séparément en réception et en émission ; remplace un code DCS dans le même sens."],
-        ["DCS RX / TX", "OFF ou un code DCS normal / inversé, séparément en RX et TX ; remplace un sous-ton CTCSS dans le même sens."],
-    ], [2.0, 6.0])]
-    s += [P("<b>Créer ou modifier une liste</b> : en mode LIST du spectre ou de Sentinel, MENU ouvre la sélection ; Long MENU propose EDIT LST, NEW LST et DEL LST. NEW demande un numéro libre de 1 à 25 et un nom de 6 caractères au plus. "
-            "Changer le numéro d'une liste y déplace ses canaux sans changer leurs fréquences. DEL LST efface la liste et ses canaux, après confirmation. Dans EDIT LST, Long 4 met un canal en Monitor ou l'en retire, Long MENU l'ouvre pour le gérer.")]
-    s += [P("<b>Créer ou modifier une bande</b> : en mode BAND du spectre ou de Sentinel, Long MENU dans la sélection propose EDIT BND, NEW BND et DEL BND. Les mêmes actions s'ouvrent avec F + MENU sur les mémoires 4067 à 4096, qui contiennent les 30 définitions de bandes.")]
-    s += [Tab([
-        ["Champ", "Fonction"],
-        ["Emplacement et NAME", "Emplacement de la bande et nom facultatif (8 caractères). Une nouvelle bande demande un emplacement libre."],
-        ["STEP", "Pas de balayage."],
-        ["FSTART / FSTOP", "Limites de réception valides, FSTOP strictement supérieur à FSTART."],
-        ["MOD / BANDW", "Modulation et largeur utilisées pour balayer la bande."],
-        ["Enregistrer / effacer", "MENU enregistre. DEL BND demande une confirmation et n'efface pas les canaux qui sont dans la bande."],
-    ], [2.0, 6.0])]
-    s += [P("<b>Plage temporaire (SCANRANGE)</b> : en RANGE, MENU ouvre SCANRANGE : FSTART, FSTOP, STEP, MOD et BANDW. Les flèches changent de champ, 1 / 3 changent les valeurs, MENU applique la plage. EXIT efface d'abord le chiffre en attente, puis annule.")]
-    s += [P("<b>Fréquences Monitor et canaux prioritaires</b> : sur un canal mémoire, F + EXIT fait une copie Monitor dans un emplacement libre, en gardant la liste du canal d'origine ; un second F + EXIT la retire. Le groupe contient 50 fréquences au plus (« MONI FULL »), selon la place libre ; "
-            "les emplacements de bande ne peuvent pas y être ajoutés. Active MONITOR CH dans les paramètres du scanner pour l'inclure dans les balayages. F + 1 à F + 4 affectent de la même façon le canal affiché à PRICH1 à PRICH4.")]
-    s += [H("9. Radio FM")]
-    s += [P("Entre avec F + 0 ou une touche latérale réglée sur FM RADIO. Neuf favoris, distincts des canaux radio, recherche automatique ou pas de 0,1 MHz, nom de la station et mesures de réception. La réception du VFO peut rester active en fond (touche 0).")]
-
-    s += [CondPageBreak(60 * mm), H("10. Menus propres à Falcon")]
-    s += [Tab([
-        ["Menu", "Fonction"],
-        ["RxMode", "SINGLE, DUAL, FULL WATCH ou ML WATCH."],
-        ["PRICH1 à PRICH4", "Canaux prioritaires pour Full Watch et ML Watch."],
-        ["F1Shrt … M Long", "Actions des touches latérales et de l'appui long sur MENU (référence des touches, section 3)."],
-        ["POWER", "Puissance LOW 1 à 5, MID ou HIGH."],
-        ["Sql / SQLSCN / SQLHYS", "Squelch en niveaux (VFO fixe) ; seuil d'ouverture en dBm pour le VFO et ses balayages ; marge de maintien de 0 à 8 dBm."],
-        ["VOX", "OFF ou niveaux 1 à 10."],
-        ["Roger / AUROG", "Bip de fin d'émission (OFF, STARWARS, R2D2, FALCON, ROGGER, OURO) ; émission automatique du Roger toutes les 10 s, 30 s, 2, 5, 10 ou 30 min."],
-        ["Tone", "OFF ou 1750 Hz : SK2 envoie la tonalité pendant l'émission."],
-        ["LIGHT", "Mode de la lampe : ON, SOS, BEACON, OFF."],
-        ["SetCtr / SetVol / SetMet", "Contraste de l'écran ; volume de réception ; style du S-mètre."],
-        ["BatTyp", "Modèle et capacité de la batterie (UV-K1 / UV-K5)."],
-        ["ListenBW FM / AM", "Dans les paramètres du scanner : largeur d'écoute FM (25k / 12.5k / 6.25k) et AM (Wide / Narrow)."],
-        ["PONSCR", "Écran ou mode de démarrage de la radio (nouveauté de la version)."],
-    ], [2.2, 5.8])]
-    s += [H("Annexe : différences avec Sonic")]
-    s += [Tab([
-        ["Sujet", "Dans Falcon"],
-        ["Ultra Watch", "Devient Sentinel, avec LIST / BAND / RANGE et un affichage compact."],
-        ["Accès au scan", "F + 7 / 8 / 9 : spectre LIST / BAND / RANGE ; F + 6 : Sentinel. Le cycle SPECTRUM / ULTRA WATCH / SMOOTH SPECTRUM et le changement de vue par la touche 8 sont supprimés."],
-        ["Historique", "Lignes compactes, Keys Infos ; Long * balaye, MENU ouvre les actions, Long MENU crée un canal, 6 efface, SK2 gère la liste noire. Close Call et les anciens raccourcis sont supprimés."],
-        ["Listes et bandes", "25 listes (noms de 6 caractères) et 30 bandes (8 caractères) dans les mémoires 4067 à 4096."],
-        ["Saisie VFO", "Saisie directe à six chiffres en VFO simple et double ; Long 1 copie la mémoire, Long 3 bascule fréquence / mémoire."],
-        ["Navigation", "Mémoires groupées par liste, sans renuméroter la mémoire."],
-        ["Filtres RF", "Profils FM et AM Narrow de F4HWN pour l'UV-K1 ; filtre d'écoute AM propre au scanner."],
-        ["Affichage", "Codes CTCSS / DCS affichés à la place d'AM / FM quand c'est utile ; rafraîchissement de l'écran à la façon de F4HWN."],
-        ["Démarrage", "La radio redémarre sur le VFO ; l'écran d'accueil montre la batterie et la température du processeur."],
-        ["Ajouts", "Éditeurs sur la radio, Full Watch, ML Watch, mode Falcon, groupe Monitor, ListenBW AM, menus SetVol, AUROG, POWER, SetMet, LIGHT et Tone."],
-    ], [2.0, 6.0])]
+    # ---- ajouts de la documentation v2.0 (Brass) : fonctions F4HWN et notes de version
+    s += [CondPageBreak(70 * mm), H("Fonctions F4HWN (UV-K5 V3 / UV-K1)"),
+          P("Le firmware UV-K5 V3 / UV-K1 est construit sur le code v6.x d'Armel F4HWN, et il en garde plusieurs fonctions en plus des ajouts CW. Cette partie donne un court aperçu "
+            "de chacune, dit où elle interagit avec le travail en CW, et renvoie au wiki d'Armel pour le détail (github.com/armel/uv-k1-k5v3-firmware-custom/wiki)."),
+          Note("Remarque.", "Ces fonctions sont dans le firmware UV-K5 V3 / UV-K1 depuis la v2.0 (nommé Brass depuis la v2.0). Le firmware de l'UV-K5 (V1) ne les a pas. "
+               "Voir les notes de la v2.0 pour le reste des changements et pour reprendre tes réglages de la v1.x."),
+          H("Multiboot"),
+          P("Le multiboot garde plusieurs images de firmware dans la mémoire flash externe de la radio, et te laisse choisir celle qui tourne à l'allumage. Tu peux garder ce firmware et "
+            "Fusion de F4HWN côte à côte, et passer de l'un à l'autre sans ordinateur. Détail : « Multiboot and Multiconfig » sur le wiki d'Armel."),
+          P("<b>Emplacements.</b> La radio fait toujours tourner le firmware de sa mémoire flash interne, celle qu'écrivent les outils de flashage habituels. Le multiboot ajoute des "
+            "emplacements de stockage sur la puce de flash externe :"),
+          Tab([["Emplacement", "Contenu"], ["M (Main)", "Une copie du dernier firmware flashé avec un outil de flashage habituel. La radio la tient à jour elle-même."],
+               ["1 à 4", "Les images de firmware que tu y mets avec la vue Firmware Slots d'UV Studio."]], [1.8, 6.2]), Sp(2),
+          P("Passer à un emplacement copie son image dans la flash interne, et la radio redémarre dessus. Les emplacements eux-mêmes ne changent pas : tu peux revenir plus tard. "
+            "Après un flashage avec un outil habituel, le premier démarrage affiche <b>Init Main</b> et <b>DO NOT POWER OFF</b> avec une barre de progression, pendant que la radio copie "
+            "le nouveau firmware dans l'emplacement M. Cela n'arrive qu'une fois, et remplace ce que M contenait. Pour garder ce firmware-là, copie-le dans l'un des emplacements 1 à 4 "
+            "avec UV Studio <b>avant</b> de flasher autre chose."),
+          P("<b>Changer de firmware.</b>")]
+    s += Bul(["1. Éteins la radio.", "2. Tiens <b>M</b> (la touche MENU) et allume la radio.", "3. Quand l'écran dit <b>Release keys</b>, relâche. La radio liste les emplacements.",
+              "4. Choisis un emplacement avec <b>Up</b> / <b>Down</b> et appuie sur <b>M</b>. La radio demande <b>Restore slot N?</b> (ou <b>Restore Main?</b>). Appuie encore sur <b>M</b> pour confirmer.",
+              "5. La radio affiche <b>DO NOT POWER OFF</b> pendant qu'elle écrit le firmware, puis redémarre dessus."])
+    s += [P("<b>Exit</b>, dans la liste, continue le démarrage du firmware actuel. Si un emplacement est inutilisable (vide, incomplet ou abîmé), la radio affiche <b>SLOT NOT VALID</b> "
+            "et une raison, et ne touche pas à la flash interne."),
+          Note("Attention.", "N'éteins pas la radio pendant qu'elle affiche <b>DO NOT POWER OFF</b> lors d'un changement : elle réécrit la flash interne, et une écriture interrompue ne laisse "
+               "aucun firmware qui marche. Si cela arrive, mets la radio en mode flashage (allumage en tenant PTT) et reflashe un firmware avec un outil habituel."),
+          Note("Danger : chaque emplacement demande un firmware multiboot.", "Ne mets dans un emplacement qu'un firmware qui contient le multiboot : ce firmware depuis la v2.0, ou Fusion "
+               "de F4HWN v6.x et ses éditions. Ni UV Studio ni la radio ne le vérifient. Si tu passes à un firmware sans multiboot, tenir <b>M</b> à l'allumage ne fait plus rien et UV Studio "
+               "ne voit plus les emplacements. Ils sont toujours là : pour les retrouver, flashe un firmware multiboot avec un outil habituel. Il se copie dans l'emplacement M au premier "
+               "démarrage, et les emplacements 1 à 4 restent comme ils étaient."),
+          P("<b>Banques de réglages.</b> Chaque emplacement a sa propre banque de réglages : canaux, réglages du menu et affectations de touches, réglages CW et messages compris. "
+            "L'emplacement M utilise la zone de réglages d'origine de la radio, et les emplacements 1 à 4 ont chacun la leur : un firmware ne lit jamais les réglages qu'un autre a écrits "
+            "dans son propre format.")]
+    s += Bul(["<b>SysInf</b>, dans le menu, montre l'emplacement et la banque en service, par des étiquettes comme <b>SLOT 2</b> et <b>CFG 2</b>.",
+              "<b>SetCfg</b>, dans le menu, fait utiliser au firmware en service une autre banque (<b>CFG M</b>, <b>CFG 1</b> à <b>CFG 4</b>). Il demande confirmation, puis redémarre la radio sur la nouvelle banque."])
+    s += [Note("Différences avec F4HWN.", "Le firmware d'Armel change de banque avec SetCfg sans redémarrer, et affiche la banque active dans la barre d'état. Ce firmware redémarre à la place, "
+               "et n'a pas ce badge, pour garder de la place en flash pour les fonctions CW."),
+          P("<b>Conseils.</b> Avant d'essayer un nouveau firmware, copie celui qui te convient dans l'un des emplacements 1 à 4 : tu pourras toujours y revenir. Sauvegarde les données de "
+            "calibration de la radio avant de commencer (voir « Télécharger et flasher »)."),
+          H("Applications overlay"),
+          P("Les applications overlay sont de petits programmes rangés dans la flash externe de la radio et chargés en mémoire vive quand on les lance. Le catalogue d'Armel compte des "
+            "décodeurs (APRS, POCSAG, radiosondes et d'autres), des outils, des jeux et des applications CW. Des fonctions autrefois intégrées au firmware, comme la radio FM et l'analyseur "
+            "de spectre, sont maintenant des applications, ce qui laisse de la place dans le firmware pour les fonctions CW. Détail : « Overlay apps » et le catalogue « Overlay applications » "
+            "sur le wiki d'Armel."),
+          P("<b>Installer des applications</b> : depuis un ordinateur, avec la vue <b>Apps</b> d'UV Studio, à partir de son catalogue ou d'un fichier .app local (voir « Apps » sur la page UV Studio du wiki d'Armel)."),
+          P("<b>Lancer une application</b> : appuie sur <b>F</b>, puis <b>7</b> ; le lanceur liste les applications installées. Choisis-en une avec <b>Up</b> / <b>Down</b> et appuie sur <b>M</b>. "
+            "<b>Exit</b>, dans l'application, la quitte ; la plupart reviennent au lanceur, et un nouvel <b>Exit</b> ramène à l'écran principal. Dans le lanceur, <b>*</b> fait alterner la "
+            "colonne de droite entre la taille et la version de chaque application. Certaines s'ouvrent aussi directement par une touche latérale programmable (FM RADIO, FOX HUNT, BEACON, "
+            "BEAM, TONE CALL) ; l'action ne marche que si l'application correspondante est installée, sinon la radio fait le bip d'erreur.")]
+    s += [Note("Interactions avec la CW.", "En mode CW, <b>F</b> puis <b>7</b> ouvre le lanceur, et un appui long sur <b>7</b> (sans F) active ou coupe le break-in. Ouvrir le lanceur, ou une "
+               "application par une touche latérale, arrête tout message en cours de relecture et termine tout de suite une émission CW ; le paddle et les entrées du manipulateur ne font pas "
+               "émettre la radio tant que le lanceur ou une application est ouvert. En sortant, le manipulateur est de nouveau prêt, et en CW et en USB la radio revient en écoute (silencieux "
+               "ouvert, LED RX verte). Les applications CW du catalogue d'Armel, comme CW Keyer et CW Decode, sont distinctes du manipulateur intégré de ce firmware : elles gardent leurs "
+               "propres réglages et n'utilisent pas ceux du menu CW (CW Keyer a par exemple son propre réglage de vitesse)."),
+          H("UV Studio Live Viewer"),
+          P("Le <b>Live Viewer</b> d'UV Studio (aussi appelé K5Viewer) reproduit l'écran et les LED de la radio dans le navigateur quand la radio est branchée en USB. On peut se servir de la "
+            "radio avec le clavier virtuel ou celui de l'ordinateur, et faire des captures d'écran. Le viewer ne peut pas lancer une émission. Détail : « Live Viewer » sur la page UV Studio du wiki d'Armel."),
+          Note("Interactions avec la CW : rythme de manipulation pendant la connexion.", "Pendant que le Live Viewer reproduit l'écran, chaque mise à jour de l'écran met en pause la boucle "
+               "principale de la radio, en général 10 à 20 ms. Si une pause tombe au milieu d'un élément, ce point ou ce trait dure d'autant plus. Aux essais, 1 à 2 % des éléments étaient "
+               "touchés. On le remarque à peine aux vitesses habituelles, mais à grande vitesse, 20 ms font un point entier (à 60 mots par minute). Pour la manipulation la plus propre, "
+               "débranche UV Studio pendant le trafic.")]
+    s += [CondPageBreak(70 * mm), H("Notes de version (UV-K5 V3 / UV-K1)"),
+          P("Ce qui a changé à chaque version du firmware UV-K5 V3 / UV-K1, de la plus récente à la plus ancienne. Les fichiers de chaque version sont sur la page des Releases du dépôt "
+            "du firmware. Ces notes ne couvrent que le firmware UV-K5 V3 / UV-K1 ; l'UV-K5 d'origine (V1) a sa propre page de versions."),
+          P("<b>v2.0.</b> Le firmware CW mod de NR7Y s'appelle maintenant <b>Brass</b> ! La v2.0 passe le firmware sur le code v6.x d'Armel F4HWN, jusqu'à F4HWN v6.3.0 (la v1.4 était "
+            "au niveau de Fusion v5.9.0). Depuis la v2.0, l'édition s'appelle Brass, et les fichiers s'appellent brass.k1-k5v3.v2.0.bin, brass.k1-k5v3.v2.0.uf2 et brass.k1-k5v3.chirp.v2.0.py."),
+          P("<b>Avant de mettre à jour.</b> La v2.0 range les réglages autrement : les réglages CW et les messages changent de place, et les affectations de touches sont numérotées "
+            "autrement. <b>Le firmware ne convertit pas tes anciens réglages ; le module CHIRP v2.0, si.</b> Sans ces étapes, tes canaux restent, mais les réglages CW, les messages et "
+            "les affectations de touches reviennent aux valeurs par défaut.")]
+    s += Bul(["1. <b>Avant de flasher la v2.0</b>, pendant que la radio tourne encore en v1.x, utilise CHIRP avec le module de ta version v1.x (par exemple nr7y.k1-k5v3.chirp.v1.4a.py). "
+              "Lis la radio et <b>enregistre l'image</b> (.img). Garde ce fichier : c'est ta sauvegarde.",
+              "2. Flashe la v2.0 (voir « Télécharger et flasher »).",
+              "3. Sur la radio, démarre en « menu caché » en tenant PTT + latérale 1 à l'allumage, puis choisis <b>Reset → ALL</b> dans le menu et laisse-la redémarrer. Cela efface "
+              "l'ancienne organisation ; la calibration n'est pas touchée.",
+              "4. Dans CHIRP, charge le module v2.0 (brass.k1-k5v3.chirp.v2.0.py), puis <b>ouvre l'image enregistrée à l'étape 1</b>. Le module la convertit au format v2.0 au chargement : "
+              "canaux, réglages, réglages CW, messages et affectations de touches. Les canaux CW et USB démarrent avec les filtres par défaut de la v2.0 (CW étroit, USB large).",
+              "5. Envoie à la radio."])
+    s += [P("Après la mise à jour, n'utilise que le module CHIRP v2.0 : il refuse d'écrire dans un firmware v1.x, et un module v1.x écrirait les réglages CW et les messages là où la v2.0 "
+            "ne les lit plus. Si tu sautes l'étape CHIRP sur une radio qui avait des messages enregistrés, CHIRP peut montrer jusqu'à 12 entrées sans queue ni tête aux canaux 449 à 460, "
+            "où la v1.x rangeait les messages : efface-les, ou fais les étapes ci-dessus."),
+          P("<b>De F4HWN v6.0 à v6.3</b> : multiboot (jusqu'à quatre images de firmware dans la radio, choix à l'allumage en tenant M ; chaque emplacement a sa banque de réglages, que "
+            "SetCfg peut changer, la radio redémarrant pour changer de banque) ; applications overlay (F puis 7 ouvre le lanceur ; installation avec UV Studio) ; Live Viewer d'UV Studio, "
+            "qui reproduit l'écran de la radio dans le navigateur. Les notes de version d'Armel décrivent le reste des nouveautés des v6.0.0, v6.1.0, v6.2.0 et v6.3.0."),
+          P("<b>Passé en application, ou retiré</b>, pour faire de la place aux fonctions CW : la radio FM et l'analyseur de spectre ne sont plus intégrés ; ce sont maintenant des "
+            "applications overlay, à installer avec UV Studio si tu t'en sers. L'action de touche latérale FM RADIO et F puis appui long sur 0 FM ouvrent l'application FM, avec le bip "
+            "d'erreur si elle n'est pas installée. Les DTMF et les plages de scan sont retirés de ce firmware. L'AM est en réception seulement, comme dans F4HWN : la v1.4 pouvait émettre "
+            "en « AM », ce qui n'était pas vraiment de l'AM (et, attention, divulgâchage : la « SSB » n'émet pas de BLU non plus).")]
+    s += [P("<b>CW</b> :")] + Bul([
+        "CWwpm monte jusqu'à 60 mots par minute (au lieu de 45). C'est la limite de ce que ce firmware et ce processeur font de façon fiable, et le rythme n'est pas toujours parfait.",
+        "CWfreq couvre 400 à 900 Hz par pas de 50 Hz (au lieu de 450 à 800 Hz).",
+        "Nouveau menu CWdisp : durée d'affichage du texte décodé de ton envoi après la fin de la manipulation : 1000 ms (comme avant), 5000 ms, 10000 ms ou Infinite. Même réglage dans CHIRP (contribution de frye).",
+        "Nouveau menu CWrtyp : ce qu'envoie PROPER ROGER : Normal (R), Stutter (E E R) ou Skipping (E S R). Même réglage dans CHIRP (contribution de dechristopher).",
+        "Dans les entrées USB Port, le PTT sert aussi de manipulateur droit, pour envoyer un roger à la main à côté du paddle.",
+        "La barre d'état affiche l'entrée du manipulateur en CW, par exemple UI pour USB Port Iambic (voir l'indicateur d'entrée).",
+        "Les entrées Port s'appellent maintenant TRS (TRS HandKey, TRS Iambic…), pour ne pas les confondre avec les entrées USB Port.",
+        "CW et USB ont de nouveau un filtre large et un filtre étroit. F puis appui long sur 4, l'action FILTER WIDTH et le menu Filter passent de l'un à l'autre, et la ligne d'état montre W ou N. "
+        "Un canal passé en CW démarre en étroit ; l'USB et les autres modes démarrent en large.",
+        "Après avoir quitté une application ou la saisie d'une fréquence VFO, la CW et l'USB reviennent en écoute (silencieux ouvert, LED RX verte).",
+        "Ouvrir le lanceur d'applications, ou une application par une touche latérale, arrête un message en cours et termine une émission CW ; le paddle et les entrées du manipulateur "
+        "ne font pas émettre tant qu'une application est ouverte.",
+        "Dans les exercices d'indicatifs du Code Practice, l'indicatif et ta réponse sont décalés d'un caractère, loin du bord de l'écran."])
+    s += [P("<b>Corrections</b> : en CW, un refus d'émission (par exemple sur un canal verrouillé en émission) ne laisse plus l'écran bloqué sur TX DISABLE. La connexion USB-C "
+            "apparaît comme <b>Quansheng USB</b> dans le choix d'appareils du navigateur, avec un numéro de série propre à la radio ; le pilote USB rejette aussi les requêtes mal formées "
+            "qui pouvaient déborder ses tampons."),
+          P("<b>CHIRP</b> : une colonne <b>Filter</b> montre le filtre large ou étroit de chaque canal, dans tous les modes ; en FM et AM, l'étroit s'affiche aussi NFM et NAM. Corrigé : un code "
+            "DTMF vide ou trop court dans la radio empêchait CHIRP d'enregistrer ses réglages ; CHIRP lit maintenant un tel code comme sa valeur par défaut, comme le fait le firmware."),
+          P("<b>v1.4</b> (15 octobre 2026) : grand ensemble de fonctions de dechristopher (KF1BER), devenu co-mainteneur : actions CW des touches latérales « Proper Roger », RIT / XIT, délai "
+            "limite d'émission en cas de manipulateur bloqué, décodage des prosignes, exercices d'indicatifs ; le verrouillage du clavier bloque aussi la manipulation CW quand le PTT est "
+            "verrouillé ; F LOCK du menu caché verrouille bien l'émission en VHF ; logo de démarrage ; radio FM (F puis appui long sur 0 FM, ou une mémoire). Le firmware était au niveau "
+            "de Fusion v5.9.0. Module CHIRP mis à jour le 15/10 en nr7y.k1-k5v3.chirp.v1.4a.py.", st_cap)]
     return s
 
 
@@ -1169,5 +981,5 @@ def story():
     from reportlab.platypus import NextPageTemplate, PageBreak, Spacer
     head = []
     # depuis le 5/11/2026, les manuels forment la partie 3 (page de titre posée par build.py, « @man »)
-    import cman_tarsat, cman_iotcu, cman_karina
-    return head + m01() + m02() + m03() + m04() + cman_tarsat.m05() + cman_iotcu.m06() + cman_karina.m07()
+    import cman_falcon, cman_tarsat, cman_iotcu, cman_karina
+    return head + m01() + m02() + m03() + cman_falcon.m04() + cman_tarsat.m05() + cman_iotcu.m06() + cman_karina.m07()

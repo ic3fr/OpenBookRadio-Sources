@@ -20,7 +20,7 @@ def story():
                "<b>M</b> ouvre le menu sur la liste des <b>catégories</b> (Channels, Scan, Keys, Power, Display, Timers, Audio, Radio, DTMF, puis All). "
                "UP / DOWN choisit (LEFT / RIGHT sur UV-K1 selon SetNav), <b>M</b> ouvre la catégorie puis le réglage, <b>M</b> valide, <b>EXIT</b> remonte. "
                "La catégorie <b>All</b> garde l'ordre numéroté d'origine : sur l'écran des catégories, taper le numéro d'un réglage y mène directement. "
-               "Labs, FieldOps, Transfer, GOGUFW et Apex reprennent ce menu et y ajoutent leurs propres réglages (fiches K11, K14 et K15). Sonic et Falcon ont un menu à eux (fiches K13 et K12).")]
+               "Labs, FieldOps, Transfer, GOGUFW et Brass reprennent ce menu et y ajoutent leurs propres réglages (fiches K11, K14 et K15). Sonic et Falcon ont un menu à eux (fiches K13 et K12).")]
     s += [P("La colonne « Pour l'écoute » donne un point de départ, pas une règle. Les réglages notés <b>v7</b> sont ceux de la version en préparation (branche publique du dépôt, 3 novembre 2026).", st_cap)]
 
     s += cat("Channels : le canal ou le VFO en cours", [

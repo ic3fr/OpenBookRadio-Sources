@@ -28,10 +28,10 @@ def l01():
         ["Fusion, FieldOps, Transfer (F4HWN)", "la référence : spectre, Full Watch, APRS… (fiche K09)", "oui (c'est lui qui le fournit)", "Labs : oui ; Fusion : selon l'édition"],
         ["Labs (F4HWN)", "édition des applications overlay (fiche K11)", "oui", "oui"],
         ["GOGUFW (Gogu-Qs)", "Messenger, HEARD, Range Check (fiche K14)", "oui", "oui (API 3 officielle + extension GOGU)"],
-        ["Apex (NR7Y)", "CW complète, manipulateur iambique, paddle (fiche K15)", NSP, NSP],
+        ["Brass (NR7Y)", "CW complète, manipulateur iambique, paddle (fiche K15)", NSP, NSP],
         ["F4HWN Si4732 (IOTCU)", "récepteur Si4732 de la carte IOTCU (fiche K16)", "oui (version MB)", NSP],
         ["Sonic (Robby69400)", "spectre, Ultra Watch, 4000 canaux (fiche K13)", "oui", "non (pas d'applications overlay)"],
-        ["Falcon 4K", "Sentinel, Full Watch, journal (fiche K12)", "oui", "oui (jusqu'à 64 applications)"],
+        ["Falcon 4K", "Sentinel, Full Watch, cascade et zoom du spectre (fiche K12)", "oui", "oui (jusqu'à 64 applications)"],
     ], [2.3, 2.9, 1.3, 1.5])]
     s += [CondPageBreak(70 * mm), H("Les firmwares alternatifs")]
     s += [Tab([
@@ -39,7 +39,7 @@ def l01():
         ["N7SIX", "F4HWN", "spectre avec waterfall, décodage Morse sur la radio, encodage d'un texte tapé en Morse", "oui", NSP],
         ["F4HWN 8K (busybin)", "F4HWN 6.3.0", "fenêtre d'application de 8 Ko au lieu de 4 Ko, pour de plus grosses applications ; outil de flashage à lui", "oui", "en partie : celles de niveau d'API 3 ou moins ; ses applications 8K ne marchent pas ailleurs"],
         ["BD1AHN", "F4HWN", "trois VFO", NSP, NSP],
-        ["Delta", "F4HWN", "mot de passe à l'allumage, canaux enregistrés chiffrés, décodage Morse de l'envoi", NSP, NSP],
+        ["deltafw (qshosfw)", "F4HWN", "version 1.6.0, GPLv3, github.com/qshosfw/deltafw-k1-k5v3 : correctif AM, spectre (F + 5), interface modernisée, touches configurables, AirCopy (copie des réglages par radio), application Mémoires avec saisie T9 ; selon l'édition compilée : mot de passe à l'allumage, mémoires chiffrées, décodage Morse. Éditions Fusion (radios à mémoire étendue) et Custom ; flashage avec UVTools2", NSP, NSP],
         ["E25WOP", "F4HWN", "décodage Morse sur la radio, manipulateur iambique par USB-C", NSP, NSP],
         ["Karina v3 (autumn1rain)", "mod de fagci v1.2.1", "le spectre le plus rapide (plages ou plusieurs bandes) ; module CHIRP à lui ; UV-K5 V3, UV-K1 et UV-K1(8) ; version 2026.11.02 ; manuel et guide d'installation en anglais et en russe ; Apache 2.0", "non", "non"],
         ["KA50 · KA52", "?", "spectre rapide sur plages, canaux et plusieurs bandes", "non", "non"],
@@ -66,6 +66,7 @@ def l01():
         ["5 novembre 2026", "Karina v3 (version 2026.11.02) ajouté ; Falcon a son dépôt GitHub (P-E-lab, Apache 2.0, version 3.1.1)"],
         ["6 novembre 2026", "KA52M : les 12 applications OURO sont retirées du pack de Dim0s ; Temp 433 passe en 0.4 dans le pack"],
         ["7 novembre 2026", "Aucune nouvelle version publiée (Fusion 6.3.0, Sonic V75, GOGUFW 3.6.0, Falcon 3.1.1, Karina 2026.11.02). Falcon retire de son dépôt une ancienne version anglaise de ce guide. Pack de Dim0s : nouveaux fichiers IJV seulement"],
+        ["12 novembre 2026", "Falcon 3.2.0 (cascade et zoom du spectre, VFO BAND SCAN ; guide français d'origine en fiche M04) ; GOGUFW 3.6.3 (ACARS RX et APRS, spectre jusqu'à 1024 échantillons) ; Brass v2.0 (ex-NR7Y CW) ; deltafw 1.6.0 (dépôt qshosfw, GPLv3) ; Karina inchangé (2026.11.02)"],
     ], [2.0, 6.0])]
     return s
 
@@ -106,7 +107,7 @@ def l02():
         ["F4HWN 8K", "github.com/busybin/uv-k1-k5v3-firmware-f4hwn-8k et son outil busybin.github.io/uvstudio-8k-flasher"],
         ["Discussion d'origine (en russe)", "forum 4PDA, sujet 1071343"],
     ], [3.2, 4.8])]
-    s += [Sp(2), P("Relevé du 7 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
+    s += [Sp(2), P("Relevé du 12 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
     s += [Sp(3)] + NotesBox(5)
     return s
 

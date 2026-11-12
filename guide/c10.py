@@ -37,6 +37,7 @@ def body():
         ["Touche", "Action"],
         ["1 / SK2", "Saute la réception en cours / met la fréquence en liste noire"],
         ["2 · 3", "Rétroéclairage · vitesse normale / rapide"],
+        ["4 · 8", "Spectre BAND / RANGE : zoom autour de la dernière réception (±800 à ±50 kHz) · cascade on/off (v3.2.0)"],
         ["5 · 6 · 7", "Écran détaillé de la fréquence · LIST / BAND / RANGE · enregistre les réglages"],
         ["9 · 0", "Historique (200 détections) · modulation de la session"],
         ["* / F", "Spectre : seuil de squelch en dBm plus ou moins ; Sentinel : squelch relatif"],
@@ -71,10 +72,10 @@ def body():
         ["Sig Finder (fiche 44)", "1 : FOLLOW / SWEEP · 2 : mode audio · 3 : atténuation · 4 : atténuation auto · 5 : vitesse de décroissance · M : remise à zéro · maintenir F : verrouille · EXIT : quitte"],
         ["ATIS RX (fiche 19)", "UP / LEFT et DOWN / RIGHT : station plus récente / plus ancienne · 1 : haut-parleur · 2 : efface · EXIT : quitte"],
     ], [1.8, 6.2])]
-    s += [H("NR7Y CW (Apex ?) : touches CW"), Tab([
+    s += [H("Brass (ex-NR7Y CW) : touches CW"), Tab([
         ["Touche (appui long)", "Action"],
-        ["0 FM", "Modulation FM, AM, USB, CW (le squelch s'ouvre en USB et CW)"],
-        ["4 FC", "Largeur du filtre en CW (sur K1 : F puis long 4)"],
+        ["0 FM", "Modulation FM, AM, USB, CW (le squelch s'ouvre en USB et CW) ; F puis long 0 : application radio FM (si installée)"],
+        ["4 FC", "Largeur du filtre large / étroit en CW et USB : F puis long 4 (W ou N sur la ligne d'état)"],
         ["5 NOAA", "Oscillateur d'entraînement CW (VFO en CW ; sur K1 : F puis long 5)"],
         ["7 VOX", "Break-in CW"],
         ["8 R", "Cross-mode SSB : émission décalée de la tonalité (CWfreq)"],

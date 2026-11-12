@@ -55,7 +55,7 @@ def story():
     ], [1.8, 6.2])]
     s += [H("4. À chaque nouvelle version")]
     s += Bul([
-        "Relever les nouveautés de <b>UV Studio</b>, des firmwares (Fusion, Labs, multiboot, et ceux de la communauté : Sonic, GOGUFW, Apex, Falcon…) et des <b>applications overlay</b>, officielles et communautaires.",
+        "Relever les nouveautés de <b>UV Studio</b>, des firmwares (Fusion, Labs, multiboot, et ceux de la communauté : Sonic, GOGUFW, Brass, Falcon…) et des <b>applications overlay</b>, officielles et communautaires.",
         "Vérifier liens, touches et captures ; retirer les « à confirmer » devenus sûrs.",
         "Le livre ne garde que la version en cours de chaque firmware. Le <b>livret AltFw</b> est le suivi de tous les firmwares existants : ce qu'ils font, leur historique et leurs anciennes versions. Chercher sur le web à chaque version pour l'enrichir (nouveaux firmwares, nouvelles versions, dépôts, compatibilités).",
         "Ajouter une ligne en haut de la liste des modifications, et retraduire dans les livrets tout ce qui a changé.",

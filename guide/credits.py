@@ -6,7 +6,7 @@ from reportlab.platypus import PageBreak, Flowable
 
 PROJETS = [
     ("Firmwares Fusion, Labs, Multiboot", "Armel (F4HWN) et muzkr"),
-    ("Firmwares Sonic, GOGUFW, Apex", "Robby69400 ; Gogu-Qs ; NR7Y"),
+    ("Firmwares Sonic, GOGUFW, Brass", "Robby69400 ; Gogu-Qs ; NR7Y"),
     ("Applications des utilisateurs (Labs)", "atakusi, SP6HAX, DO7OO, Maciekbac, WRCX212"),
     ("CHIRP", "Dan Smith (KK7DS)"),
     ("acarsdec", "Thierry Leconte (F4ICR)"),

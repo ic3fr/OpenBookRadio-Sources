@@ -9,7 +9,7 @@ Règles (à garder) :
   - pas de version « development » ; pas les jeux du catalogue (choix du livre) ;
   - SEULEMENT la dernière version publiée au jour de la génération, celle que décrit le livre (pas les anciennes versions) ;
   - les fichiers sont copiés tels que publiés ; SHA256SUMS.txt les liste avec leur empreinte.
-Les firmwares publiés seulement en « Releases » GitHub (GOGUFW, Apex NR7Y, Karina) ne sont pas récupérables par git :
+Les firmwares publiés seulement en « Releases » GitHub (GOGUFW, Brass NR7Y, Karina) ne sont pas récupérables par git :
   leurs modules CHIRP sont copiés quand ils sont dans le dépôt, et le LISEZMOI dit où prendre le .bin."""
 import os, sys, shutil, subprocess, tempfile, hashlib, fnmatch
 
@@ -104,9 +104,9 @@ d = os.path.join(CH, "GOGUFW"); lic(tmp, d)
 keep_c = latest_only([f for f in os.listdir(tmp) if f.endswith(".py")], r"(?P<fam>Gogufw)_(?P<v>[\d.]+)_chirp_module\.py$")
 n = copy(tmp, d, lambda r: r in keep_c); SRC.append(("CHIRP/GOGUFW", "Gogu-Qs/GOGUFW-UV-K1-Messenger", rev, n)); shutil.rmtree(tmp)
 
-# 5. Apex / NR7Y (briand) : module CHIRP du dépôt (le .bin est dans les Releases)
+# 5. Brass / NR7Y (briand) : module CHIRP du dépôt (le .bin est dans les Releases)
 tmp, rev = fetch("briand/uv-k1-k5v3-firmware-custom", ["/LICENSE", "/NOTICE", "/chirp/brass.k1-k5v3.chirp.py"])
-d = os.path.join(CH, "Apex-NR7Y"); lic(tmp, d); n = copy(os.path.join(tmp, "chirp"), d, lambda r: r.endswith(".py")); SRC.append(("CHIRP/Apex-NR7Y", "briand/uv-k1-k5v3-firmware-custom (chirp)", rev, n)); shutil.rmtree(tmp)
+d = os.path.join(CH, "Brass-NR7Y"); lic(tmp, d); n = copy(os.path.join(tmp, "chirp"), d, lambda r: r.endswith(".py")); SRC.append(("CHIRP/Brass-NR7Y", "briand/uv-k1-k5v3-firmware-custom (chirp)", rev, n)); shutil.rmtree(tmp)
 
 # 6. quansheng_toolkit (knoinok) : l'outil Python (canaux, calibration, flash DFU), sans son dossier de firmwares
 #    (il contient des firmwares Quansheng protégés et des firmwares UV-K5 V1 / K6, hors du livre)
@@ -130,7 +130,7 @@ FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Intern
       "Empreintes SHA-256 : SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt sous Linux).",
       "Non inclus : firmwares et logo d'usine de Quansheng (protégés), firmwares UV-K5 V1 / K6, versions de développement, jeux.",
       "Publiés seulement dans les Releases GitHub, à télécharger quand Internet marche et à ranger ici :",
-      "  GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Apex NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",
+      "  GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Brass NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",
       "  Karina (github.com/autumn1rain/karina-v3-k1). Leurs modules CHIRP présents dans les dépôts sont dans CHIRP/.",
       "Applications des contributeurs (fusion-community) : pas de licence, donc pas redistribuées ; elles s'installent en ligne depuis UV Studio.",
       "Avant de flasher : sauvegarde la calibration (UV Studio, Calibration) et lis la fiche du firmware.", "", "Origine des fichiers :"]
@@ -140,7 +140,7 @@ EN = ["Firmwares, applications, CHIRP modules and tools to flash without Interne
       "SHA-256 checksums: SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt on Linux).",
       "Not included: Quansheng factory firmwares and logo (protected), UV-K5 V1 / K6 firmwares, development builds, games.",
       "Published only in GitHub Releases, to download while Internet works and to store here:",
-      "  GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Apex NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",
+      "  GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Brass NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",
       "  Karina (github.com/autumn1rain/karina-v3-k1). Their CHIRP modules found in the repositories are in CHIRP/.",
       "Contributor apps (fusion-community): no license, so not redistributed; install them online from UV Studio.",
       "Before flashing: back up the calibration (UV Studio, Calibration) and read the firmware's sheet.", "", "Origin of the files:"]

@@ -26,7 +26,7 @@ def story():
                "On change de firmware sans ordinateur : radio éteinte, <b>MENU</b> maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît, <b>UP / DOWN</b> pour choisir, <b>MENU</b> pour restaurer, <b>EXIT</b> pour sortir sans rien changer. "
                "<b>Ne coupe jamais l'alimentation pendant une restauration</b> : la flash interne resterait à moitié écrite. Répartition courante : Main = une Fusion sûre, un emplacement Fusion pour tous les jours, Transfer pour programmer, FieldOps pour les chasses, Labs pour les essais (fiche K11)."), Sp(2),
           Img("multiboot_map.png", width=FW * 0.85, max_h=48 * mm, caption="Organisation de la mémoire : la flash externe garde Main et 4 emplacements, chacun avec sa banque de configuration ; le choix recopie une image dans la flash interne."), Sp(3)]
-    s += Fiche("k03", 9, "K03", 'Les firmwares du guide : choisir, flasher, sauvegarder', 'Fusion, Labs, FieldOps, Transfer, GOGUFW, Apex, Sonic, Falcon, et comment les installer', 'vérifié en ligne')
+    s += Fiche("k03", 9, "K03", 'Les firmwares du guide : choisir, flasher, sauvegarder', 'Fusion, Labs, FieldOps, Transfer, GOGUFW, Brass, Sonic, Falcon, et comment les installer', 'vérifié en ligne')
     s += [H("Les firmwares du guide"), Tab([
         ["Firmware", "Ce que c'est", "À retenir", "Vérifié"],
         ["Fusion (F4HWN)<br/>fiche K09", "Édition de référence du projet d'Armel (F4HWN) et muzkr pour UV-K1 et UV-K5 V3. Version 6.3.0 ; V7 en préparation (64 emplacements d'applications, API 4).",
@@ -37,14 +37,14 @@ def story():
          "Ajoute RescueOps, Fox Hunt (récepteur) et Beacon (balise Morse) : chasses au renard, SOTA / POTA, communications d'urgence. Se range dans un emplacement multiboot.", "En ligne"],
         ["Transfer<br/>fiche K09", "Édition de F4HWN basée sur Fusion pour cloner des radios.",
          "Ajoute AirCopy (transfert de banques par radio), Beam (transfert d'un canal), clonage par câble et copie complète de la flash. Utile pour un club.", "En ligne"],
-["GOGUFW<br/>fiche K14", "Fork de F4HWN 6.3.0 (avec une partie de F4HWN 7.0), version stable 3.6.0. UV-K1 et UV-K5 V3 seulement.",
-         "Messenger : messages texte en FSK entre radios GOGUFW. Aussi HEARD, Range Check, CALLTX et spectre jusqu'à 2048 échantillons. 48 emplacements d'applications, API 4. Module CHIRP dédié, image « multiboot ».", "En ligne"],
-        ["Apex (NR7Y CW)<br/>fiche K15", "Firmware CW (Morse) de NR7Y, basé sur Fusion (F4HWN). UV-K1 et UV-K5 V3, version 1.4. La documentation du projet l'appelle « NR7Y CW Firmware ».",
+["GOGUFW<br/>fiche K14", "Fork de F4HWN 6.3.0 (avec une partie de F4HWN 7.0), version stable 3.6.3. UV-K1 et UV-K5 V3 seulement.",
+         "Messenger : messages texte en FSK entre radios GOGUFW. Aussi HEARD, Range Check, CALLTX et spectre jusqu'à 1024 échantillons, ACARS RX et APRS en applications. 48 emplacements d'applications, API 4. Module CHIRP dédié, image « multiboot ».", "En ligne"],
+        ["Brass (ex-NR7Y CW)<br/>fiche K15", "Firmware CW (Morse) de NR7Y, nommé Brass depuis la v2.0, basé sur le code v6.x de F4HWN : multiboot et applications overlay. UV-K1 et UV-K5 V3, version 2.0.",
          "Manipulateur iambic automatique (modes A, B, Ultimatic, Bug), paddle sur PTT / Side1 ou externe, macros enregistrées, mode Code Practice, RIT / XIT, décodage CW affiché. Long 0 : FM, AM, USB, CW ; long 5 : oscillateur d'entraînement ; long 7 : break-in.", "Doc. en ligne"],
         ["Sonic (Robby69400)<br/>fiche K13", "Fork de F4HWN avec du code de NTOIVOLA, egzumer et Dual Tachyon. Versions Sonic 1K et 4K. UV-K1 (USB-C) et versions RS232. Version V75. Dépôt : github.com/Robby69400/Sonic.",
          "Spectre à ~300 canaux/s avec 50 listes de scan et 50 bandes personnalisées (CHIRP), ULTRA WATCH ~600 canaux/s, historique de 200 détections, close call, pas de menu caché. Pas d'applications ; logo et calibration à gérer avec F4HWN.", "Manuel"],
-        ["Falcon<br/>fiche K12", "Falcon 4K v3.1.1 (dérivé de Sonic, compatible F4HWN v7 et UV Studio). UV-K5 V3 et UV-K1. Dépôt github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, Apache 2.0.",
-         "Spectre et Sentinel (LIST, BAND, RANGE), historique de 200 détections, journal RX / TX de 512 entrées, veille Full Watch (4 canaux prioritaires) ou multiliste, mode Falcon discret, VOX, radio FM. Installation automatique en un fichier.", "Guide 3.0.0"],
+        ["Falcon<br/>fiche K12", "Falcon 4K v3.2.0 (dérivé de Sonic, compatible F4HWN v7 et UV Studio). UV-K5 V3 et UV-K1. Dépôt github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, Apache 2.0.",
+         "Spectre et Sentinel (LIST, BAND, RANGE), cascade et zoom, historique de 200 détections, page MESSAGES, veille Full Watch (4 canaux prioritaires) ou multiliste, mode Falcon discret, VOX, radio FM. Installation automatique en un fichier.", "Guide FR 3.2.0"],
     ], [1.3, 2.4, 4, 0.8])]
     s += [H("Flasher et sauvegarder")]
     s += Bul([
@@ -125,7 +125,7 @@ def story():
         "Le Live Viewer d'UV Studio reflète l'écran de la radio sur l'ordinateur : pratique pour capturer un relevé de Sig Finder.",
     ])
     s += [Sp(4), Note("À savoir.", "Les messages de GOGUFW Messenger sont des émissions : ils exigent un indicatif ou un usage autorisé sur la fréquence choisie. "
-                      "Informations sur Fusion et GOGUFW relues en ligne ; Sonic d'après son manuel ; Falcon d'après son guide utilisateur ; applications Labs reprises du guide. Apex d'après la documentation NR7Y CW en ligne.")]
+                      "Informations sur Fusion et GOGUFW relues en ligne ; Sonic d'après son manuel ; Falcon d'après son guide utilisateur ; applications Labs reprises du guide. Brass d'après la documentation NR7Y CW en ligne.")]
 
     # ------------------------------------------------------------------ FICHE 5
     return s
