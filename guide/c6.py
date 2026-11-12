@@ -4,8 +4,8 @@ from lib import *
 
 def story():
     s = []
-    # ---------------------------------------------------------------- FICHE 24
-    s += Fiche("24", 5, "24", "Fréquences d'urgence", "Écoutables de 1 kHz à 20 GHz : fréquence, modulation, codage, écoute avec l'UV-K1 ou l'UV-K5 V3", "de mémoire, à vérifier")
+    # ---------------------------------------------------------------- FICHE 27
+    s += Fiche("27", 5, "27", "Fréquences d'urgence", "Écoutables de 1 kHz à 20 GHz : fréquence, modulation, codage, écoute avec l'UV-K1 ou l'UV-K5 V3", "de mémoire, à vérifier")
     s += [Note("Lecture du tableau.",
                "<b>Direct</b> : la phonie s'écoute telle quelle (AM, FM, BLU). <b>Décodage externe</b> : on entend des sons de données à passer à un décodeur (PC, smartphone, SDR). "
                "<b>Détection seule</b> : une salve ou une impulsion, sans contenu lisible. <b>Non écoutable</b> : chiffré ou hors de portée d'un récepteur courant."),
@@ -16,14 +16,14 @@ def story():
         ["LF, MF ET HF (30 kHz à 30 MHz) : rien d'écoutable sous 457 kHz", "", "", "", ""],
         ["457 kHz", "OOK", "Impulsion brève environ chaque seconde", "ARVA : détecteurs de victimes d'avalanche", "Détection seule"],
         ["500 kHz", "A1A (CW)", "Morse", "Ancienne détresse, abandonnée en 1999", "Historique"],
-        ["518 · 490 · 4209,5 kHz", "FSK 100 bd, 170 Hz", "SITOR-B, 7 éléments", "NAVTEX : avis, détresse et SAR relayés (fiche 17)", "Décodage externe"],
+        ["518 · 490 · 4209,5 kHz", "FSK 100 bd, 170 Hz", "SITOR-B, 7 éléments", "NAVTEX : avis, détresse et SAR relayés (fiche 20)", "Décodage externe"],
         ["2174,5 kHz", "FSK 100 bd", "NBDP (télex radio)", "Détresse imprimante MF", "Décodage externe"],
         ["2182 kHz", "BLU, USB", "Phonie", "Détresse et appel MF", "Direct"],
-        ["2187,5 kHz", "FSK 100 bd", "DSC (UIT-R M.493)", "Alerte numérique MF (fiche 17)", "Décodage externe"],
+        ["2187,5 kHz", "FSK 100 bd", "DSC (UIT-R M.493)", "Alerte numérique MF (fiche 20)", "Décodage externe"],
         ["3023 · 5680 kHz", "BLU, USB", "Phonie", "SAR sur zone, avions et navires", "Direct"],
         ["4125 · 6215 · 8291 · 12290 · 16420 kHz", "BLU, USB", "Phonie", "Détresse voix HF maritime (4125 aussi SAR)", "Direct"],
         ["4177,5 · 6268 · 8376,5 · 12520 · 16695 kHz", "FSK 100 bd", "NBDP", "Détresse imprimante HF", "Décodage externe"],
-        ["4207,5 · 6312 · 8414,5 · 12577 · 16804,5 kHz", "FSK 100 bd", "DSC", "Alertes DSC HF, portée mondiale (fiche 17)", "Décodage externe"],
+        ["4207,5 · 6312 · 8414,5 · 12577 · 16804,5 kHz", "FSK 100 bd", "DSC", "Alertes DSC HF, portée mondiale (fiche 20)", "Décodage externe"],
         ["8364 kHz", "BLU, USB", "Phonie", "Canots et radeaux de survie", "Direct"],
         ["3760 · 7110 (LSB) · 14 300 kHz (USB)", "BLU", "Phonie", "Réseaux de secours radioamateurs IARU région 1 ; 18 160 et 21 360 kHz en USB", "Direct"],
         ["27,065 MHz (CB 9)", "AM ou FM", "Phonie", "Urgence par convention en CB, veille non garantie", "Direct"],
@@ -31,9 +31,9 @@ def story():
         ["121,500 MHz", "AM", "Phonie ; balises ELT : sirène 1600 → 300 Hz", "Détresse aviation, guidage final des balises", "Direct"],
         ["123,100 MHz", "AM", "Phonie", "SAR sur zone, aviation", "Direct"],
         ["156,800 MHz (canal 16)", "FM", "Phonie", "Détresse, urgence, sécurité maritimes ; CROSS en veille", "Direct"],
-        ["156,525 MHz (canal 70)", "FM, AFSK 1200 bd", "DSC", "Alerte numérique maritime (fiche 17)", "Décodage externe"],
+        ["156,525 MHz (canal 70)", "FM, AFSK 1200 bd", "DSC", "Alerte numérique maritime (fiche 20)", "Décodage externe"],
         ["156,300 MHz (canal 6)", "FM", "Phonie", "Entre bateaux ; coordination SAR", "Direct"],
-        ["161,975 · 162,025 MHz", "GMSK 9600 bd", "AIS (fiche 16)", "AIS-SART, MOB AIS, EPIRB AIS en détresse", "Décodage externe"],
+        ["161,975 · 162,025 MHz", "GMSK 9600 bd", "AIS (fiche 19)", "AIS-SART, MOB AIS, EPIRB AIS en détresse", "Décodage externe"],
         ["144,800 MHz", "AFSK 1200 bd", "AX.25 (APRS)", "Positions et messages utilisés en secours", "Décodage externe"],
         ["145,500 MHz", "FM", "Phonie", "Appel radioamateur VHF, réseaux de secours", "Direct"],
         ["162,400 - 162,550 MHz", "FM", "SAME : AFSK 520,83 bd", "NOAA Weather Radio, alertes (États-Unis, pas en France)", "Décodage externe"],
@@ -41,9 +41,9 @@ def story():
         ["243,000 MHz", "AM", "Phonie", "Détresse militaire", "Direct"],
         ["225 - 400 MHz", "AM ; HAVE QUICK", "Phonie, parfois chiffrée", "Aviation et urgences militaires", "Direct (partiel)"],
         ["380 - 400 MHz", "TETRAPOL / TETRA", "Numérique chiffré", "Secours français (ANTARES, INPT, puis RRF) : SDIS, SAMU, police", "Non écoutable"],
-        ["406,0 - 406,1 MHz", "BPSK ±1,1 rad, 400 bit/s", "Manchester, 112 ou 144 bits, BCH", "EPIRB, PLB, ELT : Cospas-Sarsat (fiche 25)", "Détection seule"],
+        ["406,0 - 406,1 MHz", "BPSK ±1,1 rad, 400 bit/s", "Manchester, 112 ou 144 bits, BCH", "EPIRB, PLB, ELT : Cospas-Sarsat (fiche 28)", "Détection seule"],
         ["433,500 MHz", "FM", "Phonie", "Appel radioamateur UHF, réseaux de secours", "Direct"],
-        ["1090 MHz", "PPM, 1 Mbit/s", "Mode S, 112 bits, CRC-24", "ADS-B : urgence (squawk 7700, fiche 13)", "Décodage externe"],
+        ["1090 MHz", "PPM, 1 Mbit/s", "Mode S, 112 bits, CRC-24", "ADS-B : urgence (squawk 7700, fiche 15)", "Décodage externe"],
         ["1537 - 1545 MHz", "BPSK 1200 symboles/s (600 bit/s)", "Inmarsat-C, SafetyNET", "Alertes maritimes par satellite", "Antenne dédiée"],
         ["1544,1 · 1544,5 MHz", "Liaison satellite", "Transposition du 406 MHz", "Descente Cospas-Sarsat", "Non écoutable"],
         ["SHF (3 - 30 GHz) : rien d'écoutable avec un récepteur courant", "", "", "", ""],
@@ -67,8 +67,8 @@ def story():
     ])
     s += [Note("Rappel.", "N'émets jamais sur une fréquence de détresse sans nécessité réelle : les fausses alertes sont sanctionnées et mobilisent les secours.")]
 
-    # ---------------------------------------------------------------- FICHE 25
-    s += Fiche("25", 5, "25", "Balises de détresse", "EPIRB, PLB, ELT, AIS-SART, SART radar : signaux, alerte et écoute", "de mémoire, à vérifier")
+    # ---------------------------------------------------------------- FICHE 28
+    s += Fiche("28", 5, "28", "Balises de détresse", "EPIRB, PLB, ELT, AIS-SART, SART radar : signaux, alerte et écoute", "de mémoire, à vérifier")
     s += [H("Les familles de balises"), Tab([
         ["Type", "Pour qui", "Activation", "Signal", "Fréquence"],
         ["EPIRB", "Navires, bateaux", "Automatique (hydrostatique) ou manuelle", "Salve numérique + guidage", "406 MHz ; guidage 121,5 MHz"],
@@ -104,9 +104,9 @@ def story():
     ], [2.4, 5.6])]
     s += [H("Écoute avec l'UV-K1 / UV-K5 V3 et la clé SDR")]
     s += Bul([
-        "<b>406 MHz</b> : détection seule. En FM sur 406,025 - 406,076 MHz, tu entends au mieux un bref crachement et le S-mètre saute. Le BPSK ne se décode qu'avec un SDR et un décodeur type dec406. Un détecteur de salve (squelch + chrono de 50 s) tient dans une petite application (fiche 35).",
+        "<b>406 MHz</b> : détection seule. En FM sur 406,025 - 406,076 MHz, tu entends au mieux un bref crachement et le S-mètre saute. Le BPSK ne se décode qu'avec un SDR et un décodeur type dec406. Un détecteur de salve (squelch + chrono de 50 s) tient dans une petite application (fiche 42).",
         "<b>121,5 MHz</b> : mode AM (AIR) ; tonalité balayée descendante en continu.",
-        "<b>AIS-SART</b> (161,975 / 162,025 MHz) : pas décodable à l'UV-K1 ; SDR + décodeur AIS (fiche 16).",
+        "<b>AIS-SART</b> (161,975 / 162,025 MHz) : pas décodable à l'UV-K1 ; SDR + décodeur AIS (fiche 19).",
         "Enregistrement obligatoire (en France : balise de navire avec MMSI via l'ANFR ; balise personnelle PLB au registre 406 du FMCC, au CNES) ; pile d'environ 5 ans ; test uniquement avec la fonction « self-test », jamais en déclenchant la balise.",
         "N'émets jamais sur 406 MHz. Si tu captes une vraie alerte, ce n'est pas un test : préviens le CROSS (196) ou le 112.",
     ])

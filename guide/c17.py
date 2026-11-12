@@ -1,16 +1,16 @@
 # -*- coding: utf-8 -*-
-"""Fiches 20 (Meshtastic) et 17 (MeshCore)."""
+"""Fiches 23 (Meshtastic) et 17 (MeshCore)."""
 from lib import *
 
 
 def story():
     s = []
     # ==== Meshtastic
-    s += Fiche("20", 4, "20", "Meshtastic", "Réseau maillé LoRa : principe, rôles, réglages UE 868 MHz, mise en route", "vérifié en ligne")
+    s += Fiche("23", 4, "23", "Meshtastic", "Réseau maillé LoRa : principe, rôles, réglages UE 868 MHz, mise en route", "vérifié en ligne")
     s += [Note("En bref.",
                "Meshtastic est un firmware libre qui transforme une petite carte LoRa (Heltec, LilyGO T-Beam ou T-Deck, RAK, Seeed XIAO) en messagerie sans Internet ni antenne-relais, pilotée depuis un téléphone. "
-               "Chaque carte est un nœud : il envoie ses messages, et relaie ceux des autres. Il ne parle pas à MeshCore (fiche 21), même si les deux utilisent la même modulation LoRa. "
-               "En Europe, il vit dans la sous-bande SRD 869,4 - 869,65 MHz, à côté des capteurs 868 MHz de la fiche 19."),
+               "Chaque carte est un nœud : il envoie ses messages, et relaie ceux des autres. Il ne parle pas à MeshCore (fiche 24), même si les deux utilisent la même modulation LoRa. "
+               "En Europe, il vit dans la sous-bande SRD 869,4 - 869,65 MHz, à côté des capteurs 868 MHz de la fiche 22."),
           Sp(3), Kpi([("869,5 MHz", "centre de la sous-bande UE (869,4 - 869,65)"), ("10 %", "durée d'émission max."), ("27 dBm", "puissance max. (500 mW)"), ("3 / 7", "sauts par défaut / maximum")]), Sp(3)]
     s += [Img("mesh_principe.png", width=FW * 0.8)]
     s += [H("Comment un message voyage"), Img("mt_flood.png", width=FW * 0.8)]
@@ -64,17 +64,17 @@ def story():
     s += [H("Écouter avec l'UV-K1 / UV-K5 V3 et la clé SDR")]
     s += Bul([
         "<b>UV-K1</b> : inutile. La modulation LoRa (chirps) ne se démodule pas en FM ou AM ; la radio ne montre qu'une activité. GOGUFW Messenger (fiche K14) est l'équivalent pour les radios, en FSK.",
-        "<b>Clé RTL-SDR</b> : un waterfall centré sur 869,5 MHz (SDR++ ou GQRX) montre les paquets sous forme de petits traits inclinés. Ils ne se décodent pas avec rtl_433 (fiche 19) ; on les lit avec un nœud Meshtastic.",
+        "<b>Clé RTL-SDR</b> : un waterfall centré sur 869,5 MHz (SDR++ ou GQRX) montre les paquets sous forme de petits traits inclinés. Ils ne se décodent pas avec rtl_433 (fiche 22) ; on les lit avec un nœud Meshtastic.",
     ])
     s += [Note("Légalité.", "Ce sont des émissions : la sous-bande 869,4 - 869,65 MHz impose 10 % de cycle d'émission et 500 mW e.r.p. (27 dBm) ; gain d'antenne et pertes de câble comptent. Un indicatif radioamateur ne donne aucun droit supplémentaire sur cette bande ; les messages chiffrés ne sont pas admis sur les bandes radioamateur. Vérifie les règles de ton régulateur.")]
     s += [Sp(3)] + NotesBox(5, "Notes personnelles (matériel, canal, réglages de ton réseau local)")
     s += [P("Sources : documentation Meshtastic (LoRa Configuration, Device Config), notes de version du firmware, guides communautaires.", st_cap)]
 
     # ==== MeshCore
-    s += Fiche("21", 4, "21", "MeshCore", "Réseau maillé LoRa à répéteurs : rôles, routage par chemin, réglages, mise en route", "vérifié en ligne")
+    s += Fiche("24", 4, "24", "MeshCore", "Réseau maillé LoRa à répéteurs : rôles, routage par chemin, réglages, mise en route", "vérifié en ligne")
     s += [Note("En bref.",
                "MeshCore est un autre firmware libre de messagerie LoRa, conçu pour de plus grands réseaux. Au lieu de faire relayer chaque message par tous les nœuds, il sépare les rôles : les <b>appareils personnels (companions)</b> envoient et reçoivent, des <b>répéteurs</b> dédiés relaient, un <b>serveur de salon</b> garde les messages pour les absents. "
-               "Le premier message à un contact est inondé pour découvrir le chemin ; les suivants le suivent. MeshCore ne parle pas à Meshtastic (fiche 20) : les deux systèmes ne se mélangent pas sur un même réseau."),
+               "Le premier message à un contact est inondé pour découvrir le chemin ; les suivants le suivent. MeshCore ne parle pas à Meshtastic (fiche 23) : les deux systèmes ne se mélangent pas sur un même réseau."),
           Sp(3), Kpi([("64", "sauts max. (chemin direct)"), ("3", "rôles : companion, répéteur, salon"), ("868 MHz", "version Europe de la carte"), ("1 octet", "identifiant d'un répéteur dans le chemin")]), Sp(3)]
     s += [H("Les trois rôles"), Img("mc_roles.png", width=FW * 0.74)]
     s += [Tab([
@@ -103,7 +103,7 @@ def story():
         ["Bande", "Carte 868 MHz (Europe) ; 433 MHz possible", "Choisis la bonne variante de carte à l'achat"],
         ["Exemple (Essex Ham)", "869,618 MHz, 62,5 kHz, SF 8, CR 8", "Les réglages varient d'un réseau à l'autre : un groupe tchèque publie 869,525 MHz, SF 7, CR 5. Demande ceux de ton réseau local"],
         ["Largeur de bande", "62,5 kHz par défaut", "Plus étroit que Meshtastic LONG_FAST (250 kHz)"],
-        ["Cycle d'émission", "Réglable de 1 à 100 %, 50 % par défaut", "En Europe, la limite est de 10 % : abaisse-le (voir le schéma de la fiche 20)"],
+        ["Cycle d'émission", "Réglable de 1 à 100 %, 50 % par défaut", "En Europe, la limite est de 10 % : abaisse-le (voir le schéma de la fiche 23)"],
         ["Répétition client (EU)", "869,495 MHz depuis la 1.16.0", "Remplace 869,0 MHz"],
     ], [1.6, 2.8, 3.6]), Sp(2),
         P("Tous les nœuds du réseau doivent avoir exactement la même fréquence, la même largeur de bande, le même SF et le même CR.", st_cap)]
@@ -116,7 +116,7 @@ def story():
         "<b>Répéteur</b> : à poser le plus haut possible, avec une bonne antenne. Un répéteur mal placé n'aide pas ; deux bien placés suffisent souvent.",
     ])
     s += [H("Meshtastic ou MeshCore ?"), Tab([
-        ["", "Meshtastic (fiche 20)", "MeshCore"],
+        ["", "Meshtastic (fiche 23)", "MeshCore"],
         ["Routage", "Inondation gérée ; messages directs : route apprise depuis la 2.6", "Inondation une fois, puis chemin mémorisé ; retour à l'inondation si l'ACK manque"],
         ["Sauts", "3 par défaut, 7 maximum", "Jusqu'à 64"],
         ["Rôles", "Tous les nœuds relaient (réglable)", "Companion ne relaie pas ; répéteurs dédiés"],
@@ -129,7 +129,7 @@ def story():
     s += Bul([
         "Publication 1.16.0 (6 juin 2026) : variables flood.max.unscoped et flood.max.advert, préambule plus long aux faibles SF, ACK étendus sur 6 octets (mets à jour les <b>répéteurs d'abord</b>), économies d'énergie, nouvelles cartes (T-Echo Card, T-Impulse Plus, Station G3, Heltec Mesh Node T1, nouvelles variantes XIAO S3), annonce inondée toutes les 47 h.",
     ])
-    s += [Note("Légalité.", "Les règles de la fiche 20 s'appliquent aussi : 10 % de cycle d'émission, 500 mW e.r.p., pas de message chiffré sur les bandes radioamateur. L'écoute du trafic d'autres personnes ne se divulgue pas.")]
+    s += [Note("Légalité.", "Les règles de la fiche 23 s'appliquent aussi : 10 % de cycle d'émission, 500 mW e.r.p., pas de message chiffré sur les bandes radioamateur. L'écoute du trafic d'autres personnes ne se divulgue pas.")]
     s += [Sp(3)] + NotesBox(4, "Notes personnelles (répéteurs du coin, canaux, réglages locaux)")
     s += [P("Sources : notes de version MeshCore 1.16.0, wiki EastMesh (routage), guides communautaires, comparatifs publiés en 2026.", st_cap)]
     return s

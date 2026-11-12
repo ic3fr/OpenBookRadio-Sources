@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Fiche 41 ter : logique et numération (tables de vérité des portes, binaire, hexadécimal, ASCII).
-Aide-mémoire dans la forme de la fiche 39. Valeurs exactes : table ASCII d'après la norme ANSI X3.4 (ISO 646, version internationale)."""
+"""Fiche 52 : logique et numération (tables de vérité des portes, binaire, hexadécimal, ASCII).
+Aide-mémoire dans la forme de la fiche 48. Valeurs exactes : table ASCII d'après la norme ANSI X3.4 (ISO 646, version internationale)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
@@ -19,13 +19,13 @@ CTRL = ["NUL", "SOH", "STX", "ETX", "EOT", "ENQ", "ACK", "BEL", "BS", "HT", "LF"
 
 def story():
     s = []
-    s += Fiche("41ter", 11, "41 ter", "Logique et numération : binaire, hexadécimal, ASCII",
+    s += Fiche("52", 11, "52", "Logique et numération : binaire, hexadécimal, ASCII",
                "Les 0 et 1 des portes logiques, compter en binaire et en hexadécimal, la table des caractères",
                "valeurs exactes, ASCII ANSI X3.4")
     s += [Note("En bref.",
                "Un circuit numérique ne connaît que deux états : <b>0</b> (tension basse, faux) et <b>1</b> (tension haute, vrai). "
-               "Les portes logiques (symboles fiche 41 bis) combinent ces 0 et 1 ; les nombres s'écrivent en <b>binaire</b> (base 2), plus lisible en <b>hexadécimal</b> (base 16, un chiffre pour 4 bits) ; "
-               "le texte se code en <b>ASCII</b>, un nombre par caractère. On les retrouve dans les firmwares, les réglages en mémoire (EEPROM) des radios, les décodeurs (fiche 38 bis) et les trames APRS et KISS (fiches 29 et 30).")]
+               "Les portes logiques (symboles fiche 51) combinent ces 0 et 1 ; les nombres s'écrivent en <b>binaire</b> (base 2), plus lisible en <b>hexadécimal</b> (base 16, un chiffre pour 4 bits) ; "
+               "le texte se code en <b>ASCII</b>, un nombre par caractère. On les retrouve dans les firmwares, les réglages en mémoire (EEPROM) des radios, les décodeurs (fiche 47) et les trames APRS et KISS (fiches 35 et 36).")]
 
     # ---------- portes logiques ----------
     s += [H("Tables de vérité des portes logiques")]
@@ -111,7 +111,7 @@ def story():
         ["127", "7F", "DEL", "Effacement", "Sur bande perforée, toutes les cases percées : le caractère est effacé"],
     ], [0.8, 0.8, 1.1, 1.5, 4.6], bold_first=True), Sp(2)]
     s += [Note("Repères radio.",
-               "Une trame KISS (TNC, fiche 30) commence et finit par l'octet " + M("C0") + " (FEND) ; un " + M("C0") + " dans les données devient " + M("DB DC") + ", un " + M("DB") + " devient " + M("DB DD") + ". "
+               "Une trame KISS (TNC, fiche 36) commence et finit par l'octet " + M("C0") + " (FEND) ; un " + M("C0") + " dans les données devient " + M("DB DC") + ", un " + M("DB") + " devient " + M("DB DD") + ". "
                "Les adresses et réglages de la mémoire EEPROM des radios (CHIRP, UV Studio) s'affichent en hexadécimal. "
-               "Le RTTY n'utilise pas l'ASCII mais le code Baudot (ITA2) à 5 bits, avec un caractère d'inversion lettres / chiffres (fiche 27).")]
+               "Le RTTY n'utilise pas l'ASCII mais le code Baudot (ITA2) à 5 bits, avec un caractère d'inversion lettres / chiffres (fiche 32).")]
     return s

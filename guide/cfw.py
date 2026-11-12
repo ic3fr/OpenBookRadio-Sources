@@ -13,18 +13,18 @@ def story():
     s += [Sp(2), H("Trois choses différentes dans la radio")]
     s += [Tab([
         ["Élément", "Ce que c'est", "Outil", "Fiche"],
-        ["Firmware", "Le programme du microcontrôleur", "UV Studio, en mode DFU", "7, K03"],
-        ["Canaux", "Fréquences, noms, tons et réglages enregistrés", "CHIRP, avec le pilote du firmware installé", "6"],
-        ["Calibration", "Réglages d'usine propres à chaque exemplaire", "UV Studio (sauvegarde et restauration)", "7"],
+        ["Firmware", "Le programme du microcontrôleur", "UV Studio, en mode DFU", "8, K03"],
+        ["Canaux", "Fréquences, noms, tons et réglages enregistrés", "CHIRP, avec le pilote du firmware installé", "7"],
+        ["Calibration", "Réglages d'usine propres à chaque exemplaire", "UV Studio (sauvegarde et restauration)", "8"],
     ], [1.3, 2.8, 2.6, 0.8])]
     s += [H("Firmware d'origine ou firmware libre ?")]
     s += [Tab([
         ["", "Firmware d'origine (Quansheng)", "Firmware libre (F4HWN et dérivés)"],
         ["Écoute", "FM et AM sur les bandes prévues", "Plages étendues, analyseur de spectre, modes de scan plus fins"],
         ["HF avec le Si4732", "Non", "Oui, avec le module ajouté (fiche K06) et un firmware qui le gère"],
-        ["Applications", "Non", "Édition Labs : applications overlay (fiches K11, K17 à K21b)"],
+        ["Applications", "Non", "Édition Labs : applications overlay (fiches K11, K17 à K22)"],
         ["Risque", "Aucun", "Un mauvais fichier peut bloquer la radio ; elle se récupère en général en mode DFU (fiche K03)"],
-        ["Retour en arrière", "-", "Possible : UV Studio sait remettre le firmware d'origine (fiche 7)"],
+        ["Retour en arrière", "-", "Possible : UV Studio sait remettre le firmware d'origine (fiche 8)"],
     ], [1.4, 2.6, 4.0])]
     s += [H("Les firmwares du guide")]
     s += [Tab([

@@ -6,8 +6,8 @@ V = "vérifié en partie"
 
 def story():
     s = []
-    # ------------------------------------------------------------- FICHE 35
-    s += Fiche("35", 6, "35", "SigID", "Identifier un signal radio par ses tons (UV-K1, UV-K5 V3)", V)
+    # ------------------------------------------------------------- FICHE 42
+    s += Fiche("42", 6, "42", "SigID", "Identifier un signal radio par ses tons (UV-K1, UV-K5 V3)", V)
     s += [Note("En bref.",
                "SigID est une petite application pour l'UV-K1 qui identifie le type de signal reçu (CW, RTTY, NAVTEX, FT8) et l'affiche. Elle ne décode pas le contenu : une fois le mode connu, le décodage se fait sur smartphone ou PC. "
                "Elle part de la base de l'application SelCall CCIR (overlay Labs F4HWN v6.0.0), qui mesure l'énergie de quelques tons avec l'algorithme de Goertzel sur l'audio échantillonné à 8 kHz. Contrainte principale : 4 Ko maximum une fois compilée."),
@@ -17,9 +17,9 @@ def story():
     s += [Tab([
         ["Mode", "Tons", "Débit et écart", "Repère temporel", "Où l'écouter"],
         ["CW", "1", "Ton allumé / éteint, vitesse variable", "Un trait dure environ trois points", "Bandes radioamateur"],
-        ["RTTY", "2", "45,45 bd, écart 170 Hz (radioamateur) ; 50 bd, 425 ou 450 Hz (commercial, météo)", "Continu, Baudot 5 bits", "Bandes radioamateur, HF utilitaire (fiche 27)"],
-        ["NAVTEX", "2", "100 bd, écart 170 Hz, CCIR 476 (SITOR-B)", "Créneau de 10 min par station, lettre A à 00:00 UTC, toutes les 4 h ; phasage d'au moins 10 s puis ZCZC", "518 kHz, 490 kHz, 4209,5 kHz (fiche 17)"],
-        ["FT8", "8", "~6,25 bd, tons espacés de ~6,25 Hz", "Salve de 12,64 s toutes les 15 s (00, 15, 30, 45)", "7,074 ; 14,074 ; 21,074 ; 28,074 MHz (fiche 26)"],
+        ["RTTY", "2", "45,45 bd, écart 170 Hz (radioamateur) ; 50 bd, 425 ou 450 Hz (commercial, météo)", "Continu, Baudot 5 bits", "Bandes radioamateur, HF utilitaire (fiche 32)"],
+        ["NAVTEX", "2", "100 bd, écart 170 Hz, CCIR 476 (SITOR-B)", "Créneau de 10 min par station, lettre A à 00:00 UTC, toutes les 4 h ; phasage d'au moins 10 s puis ZCZC", "518 kHz, 490 kHz, 4209,5 kHz (fiche 20)"],
+        ["FT8", "8", "~6,25 bd, tons espacés de ~6,25 Hz", "Salve de 12,64 s toutes les 15 s (00, 15, 30, 45)", "7,074 ; 14,074 ; 21,074 ; 28,074 MHz (fiche 29)"],
     ], [0.8, 0.5, 2.5, 2.3, 1.9])]
     s += [H("La chaîne dans la radio"), Img("p55_0.png", width=FW * 0.95)]
     s += [H("Goertzel : mesurer un ton à peu de frais"),
@@ -44,16 +44,16 @@ def story():
     ], [2, 6]), Sp(3), Tab([
         ["Mode identifié", "Décodage sur smartphone ou PC"],
         ["CW", "Décodeur Morse à partir du son"],
-        ["RTTY", "Décodeur RTTY (écart et débit selon l'identification) : fiche 27"],
-        ["NAVTEX", "Décodeur NAVTEX FEC 100 bd, texte entre ZCZC et NNNN : fiche 17"],
-        ["FT8", "Application FT8 avec horloge bien synchronisée : fiche 26"],
+        ["RTTY", "Décodeur RTTY (écart et débit selon l'identification) : fiche 32"],
+        ["NAVTEX", "Décodeur NAVTEX FEC 100 bd, texte entre ZCZC et NNNN : fiche 20"],
+        ["FT8", "Application FT8 avec horloge bien synchronisée : fiche 29"],
     ], [2, 6]), Sp(3),
-        Note("Pour aller plus loin.", "Ajouter d'autres modes (SelCall fiche 28, DTMF, SSTV, AIS, ATIS), afficher le niveau, la durée et le débit mesuré, tester sur des références connues (NAVTEX 518 kHz, balises). Cette fiche donne le principe, pas le code : les valeurs de N, les seuils et les touches sont à adapter à ta version.")]
+        Note("Pour aller plus loin.", "Ajouter d'autres modes (SelCall fiche 33, DTMF, SSTV, AIS, ATIS), afficher le niveau, la durée et le débit mesuré, tester sur des références connues (NAVTEX 518 kHz, balises). Cette fiche donne le principe, pas le code : les valeurs de N, les seuils et les touches sont à adapter à ta version.")]
 
-    # ------------------------------------------------------------- FICHE 36
+    # ------------------------------------------------------------- FICHE 44
     import cdata2
     s += cdata2.radars()
-    s += Fiche("36", 6, "36", "Sig Finder", "Radiogoniométrie sur UV-K1 / UV-K5 V3 (édition Labs)", V)
+    s += Fiche("44", 6, "44", "Sig Finder", "Radiogoniométrie sur UV-K1 / UV-K5 V3 (édition Labs)", V)
     s += [Note("En bref.",
                "Sig Finder est une application de l'édition Labs qui aide à trouver la direction d'une porteuse : balise d'une chasse au renard, brouilleur, ou radioralliement à 121,5 / 243 MHz d'une balise de détresse. Son indication principale n'est pas le niveau absolu mais le nombre de dB sous le niveau le plus fort récent. "
                "Elle reconnaît aussi la tonalité balayée vers le bas d'un radioralliement et affiche ELT. Réception seule."),

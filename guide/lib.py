@@ -169,7 +169,7 @@ def is_local(n):
 
 
 def link(n, text=None):
-    """Lien interne cliquable vers la fiche n (clé : 14bis, 2bis, 28...) ; renvoi vers un autre fichier : texte en italique gris."""
+    """Lien interne cliquable vers la fiche n (clé : 17, 28, k22...) ; renvoi vers un autre fichier : texte en italique gris."""
     if not is_local(n):
         return f'<font color="#5F6B76"><i>{text or n}</i></font>'
     return f'<a href="#{_key(n)}" color="{_LINK_COL}"><u>{text or n}</u></a>'
@@ -375,24 +375,24 @@ def Fiche(key, ch, num, title, sub, badge):
         if _grew(key):
             BUILD["fill_prev"] = True
         out += [Banner(key), Spacer(1, 2.5 * mm)]
-    if key in WFIMG and os.path.exists(IMG + WFIMG[key][0]):  # vignette « à quoi ça ressemble » tirée de la fiche 5 bis
-        out += [Img(WFIMG[key][0], width=FW, max_h=30 * mm, caption=WFIMG[key][1] + " (simulation, fiche 5 bis)."), Spacer(1, 1 * mm)]
+    if key in WFIMG and os.path.exists(IMG + WFIMG[key][0]):  # vignette « à quoi ça ressemble » tirée de la fiche 7
+        out += [Img(WFIMG[key][0], width=FW, max_h=30 * mm, caption=WFIMG[key][1] + " (simulation, fiche 6)."), Spacer(1, 1 * mm)]
     return out
 
 
-# vignettes waterfall des fiches DATA (chapitre 7), reprises de la fiche 5 bis (gen/gen_modulations.py)
+# vignettes waterfall des fiches DATA (chapitre 7), reprises de la fiche 7 (gen/gen_modulations.py)
 WFIMG = {
-    "26": ("mod_ft8.jpg", "FT8 sur le waterfall : des bandes de 50 Hz qui durent 12,6 s et reviennent toutes les 15 s"),
-    "27": ("mod_rtty.jpg", "RTTY sur le waterfall : deux traits parallèles à 170 Hz d'écart"),
-    "28": ("mod_selcall.jpg", "Selcall CCIR sur le waterfall : cinq tonalités en escalier, 100 ms chacune"),
-    "29": ("mod_afsk.jpg", "APRS (AFSK 1200 bauds) dans le son du récepteur FM : une bande de 1200 à 2200 Hz, en salves"),
-    "30": ("mod_afsk.jpg", "Ce que le TNC reçoit : l'AFSK 1200 bauds, deux tonalités à 1200 et 2200 Hz"),
-    "31": ("mod_sstv.jpg", "SSTV sur le waterfall : tops de synchro à 1200 Hz et image entre 1500 et 2300 Hz"),
-    "32": ("mod_fax.jpg", "Fax météo sur le waterfall : 1500 Hz pour le noir, 2300 Hz pour le blanc"),
-    "33": ("mod_texte.jpg", "Un texte dessiné dans le waterfall : chaque ligne de l'image devient un groupe de tonalités"),
-    "36": ("mod_elt.jpg", "Une cible typique de Sig Finder, la sirène ELT sur 121,5 MHz : porteuse et bandes latérales qui glissent"),
-    "37": ("mod_pocsag.jpg", "POCSAG sur le waterfall : deux traits pendant le préambule, puis une bande pleine"),
-    "38": ("mod_4fsk.jpg", "Voix numérique en 4FSK (DMR, C4FM, NXDN) : un bloc plein, souvent en salves"),
+    "35": ("mod_ft8.jpg", "FT8 sur le waterfall : des bandes de 50 Hz qui durent 12,6 s et reviennent toutes les 15 s"),
+    "38": ("mod_rtty.jpg", "RTTY sur le waterfall : deux traits parallèles à 170 Hz d'écart"),
+    "40": ("mod_selcall.jpg", "Selcall CCIR sur le waterfall : cinq tonalités en escalier, 100 ms chacune"),
+    "42": ("mod_afsk.jpg", "APRS (AFSK 1200 bauds) dans le son du récepteur FM : une bande de 1200 à 2200 Hz, en salves"),
+    "44": ("mod_afsk.jpg", "Ce que le TNC reçoit : l'AFSK 1200 bauds, deux tonalités à 1200 et 2200 Hz"),
+    "45": ("mod_sstv.jpg", "SSTV sur le waterfall : tops de synchro à 1200 Hz et image entre 1500 et 2300 Hz"),
+    "46": ("mod_fax.jpg", "Fax météo sur le waterfall : 1500 Hz pour le noir, 2300 Hz pour le blanc"),
+    "49": ("mod_texte.jpg", "Un texte dessiné dans le waterfall : chaque ligne de l'image devient un groupe de tonalités"),
+    "55": ("mod_elt.jpg", "Une cible typique de Sig Finder, la sirène ELT sur 121,5 MHz : porteuse et bandes latérales qui glissent"),
+    "56": ("mod_pocsag.jpg", "POCSAG sur le waterfall : deux traits pendant le préambule, puis une bande pleine"),
+    "57": ("mod_4fsk.jpg", "Voix numérique en 4FSK (DMR, C4FM, NXDN) : un bloc plein, souvent en salves"),
 }
 
 
@@ -434,14 +434,14 @@ class FillNotes(Flowable):
             c.line(0, y, self.w, y); y -= 7.5 * mm
 
 
-# Bandeaux d'illustration en haut de fiche (images IA de l'auteur, 6/11/2026, recadrées en 3,4:1 ; 7 bis en 3:2)
+# Bandeaux d'illustration en haut de fiche (images IA de l'auteur, 6/11/2026, recadrées en 3,4:1 ; fiche 11 en 3:2)
 BANNER_CAP = "Illustration générée par IA"
 # fichier, centre vertical du recadrage (fraction de la hauteur de l'image d'origine)
-BANNERS = {"2": ("ia_02_reglages.jpg", .64), "5": ("ia_05_signal.jpg", .60), "10": ("ia_10_broadcast.jpg", .74),
-           "11": ("ia_11_radio_libre.jpg", .63), "12": ("ia_12_aviation.jpg", .55), "17": ("ia_17_marine.jpg", .55),
-           "24": ("ia_24_urgence.jpg", .54), "25": ("ia_25_balise.jpg", .74), "29": ("ia_29_aprs.jpg", .64),
-           "31": ("ia_31_sstv.jpg", .37), "32": ("ia_32_fax_meteo.jpg", .66), "34": ("ia_34_satcom.jpg", .60),
-           "39": ("ia_39_morse.jpg", .66), "7bis": ("ia_07bis_kit.jpg", .28), "r02": ("ia_r02_pace.jpg", .61),
+BANNERS = {"2": ("ia_02_reglages.jpg", .64), "5": ("ia_05_signal.jpg", .60), "14": ("ia_10_broadcast.jpg", .74),
+           "15": ("ia_11_radio_libre.jpg", .63), "16": ("ia_12_aviation.jpg", .55), "23": ("ia_17_marine.jpg", .55),
+           "32": ("ia_24_urgence.jpg", .54), "33": ("ia_25_balise.jpg", .74), "42": ("ia_29_aprs.jpg", .64),
+           "45": ("ia_31_sstv.jpg", .37), "46": ("ia_32_fax_meteo.jpg", .66), "50": ("ia_34_satcom.jpg", .60),
+           "59": ("ia_39_morse.jpg", .66), "11": ("ia_07bis_kit.jpg", .28), "r02": ("ia_r02_pace.jpg", .61),
            "diy01": ("ia_diy01_atelier.jpg", .59), "diy16": ("ia_diy16_solaire.jpg", .66)}
 # présentation : 1 = pleine largeur 40 mm, légende sur l'image ; 2 = pleine largeur 32 mm avec fondu vers le blanc ;
 # 3 = pleine largeur 45 mm, filet couleur du chapitre dessous et légende sous l'image

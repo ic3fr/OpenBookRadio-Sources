@@ -4,13 +4,13 @@ from lib import *
 
 def story():
     s = []
-    # ------------------------------------------------------------------ FICHE 9
-    s += Fiche("9", 1, "9", "Bandes radioamateur", "Attributions (IARU région 1 / France), sous-bandes, modes et fréquences repères", "valeurs de mémoire")
-    # --- Carte des régions IARU (avant le tableau de la fiche 9)
+    # ------------------------------------------------------------------ FICHE 11
+    s += Fiche("11", 1, "11", "Bandes radioamateur", "Attributions (IARU région 1 / France), sous-bandes, modes et fréquences repères", "valeurs de mémoire")
+    # --- Carte des régions IARU (avant le tableau de la fiche 11)
     s += [P("Le monde radioamateur est découpé en <b>trois régions</b>, celles de l'UIT (Union internationale des télécommunications) : "
             "l'IARU y a une organisation par région. Les attributions de fréquences, les sous-bandes et certaines habitudes changent "
-            "d'une région à l'autre : les tableaux de la fiche 9 et de la fiche 10 sont ceux de la <b>région 1</b> (Europe, France). "
-            "Les bandes des régions 2 et 3 sont après la fiche 10."),
+            "d'une région à l'autre : les tableaux de la fiche 11 et de la fiche 12 sont ceux de la <b>région 1</b> (Europe, France). "
+            "Les bandes des régions 2 et 3 sont après la fiche 12."),
           Sp(3), Img("iaru_regions.png", max_h=58 * mm, caption="Les trois régions IARU / UIT. Carte simplifiée : les contours sont approximatifs ; les traits pointillés sont les lignes A, B et C qui définissent les régions."),
           H("Les trois régions"), Tab([
         ["Région", "Zone couverte", "Exemples", "À retenir"],
@@ -82,13 +82,13 @@ def story():
     s += Bul([
         "<b>Bande latérale</b> : LSB sous 10 MHz (160, 80, 40 m), USB à partir de 10 MHz. Exception : 60 m en USB.",
         "<b>Appels</b> : « CQ » appel général ; « QRZ ? » qui m'appelle ; réseaux de secours sur 3760 et 7110 kHz (région 1) et 14 300 kHz (monde).",
-        "<b>Indicatifs, rapports RST, abréviations CW et code Q</b> : fiche 39. Modes numériques : fiche 26.",
+        "<b>Indicatifs, rapports RST, abréviations CW et code Q</b> : fiche 48. Modes numériques : fiche 29.",
         "<b>Puissance</b> : selon la classe de licence et la bande, avec des limites plus basses en secondaire (2200 m, 630 m, 60 m). À vérifier dans la décision ARCEP.",
         "<b>Émission</b> : elle exige un indicatif (examen ANFR). Pour écouter, l'UV-K1 couvre le VHF/UHF en FM et la HF avec son Si4732 (fiche K06).",
     ])
 
-    # ------------------------------------------------------------------ FICHE 10
-    s += Fiche("10", 1, "10", "Bandes broadcast", "Radio et télévision : fréquences, modulation et écoute (région 1 / Europe)", "valeurs de mémoire")
+    # ------------------------------------------------------------------ FICHE 12
+    s += Fiche("12", 1, "12", "Bandes broadcast", "Radio et télévision : fréquences, modulation et écoute (région 1 / Europe)", "valeurs de mémoire")
     s += [H("Radio AM (HF et en dessous)"), Tab([
         ["Bande", "Plage", "Modulation / format", "Pas", "Remarques"],
         ["Grandes ondes (GO / LW)", "148,5 - 283,5 kHz (Europe : 153 - 279 kHz)", "AM, DRM", "9 kHz", "Portée de plusieurs centaines de km. De nombreux émetteurs ont été arrêtés."],
@@ -115,7 +115,7 @@ def story():
     s += [H("Radio FM, numérique et TV"), Tab([
         ["Bande", "Plage", "Modulation / format", "Pas / canal", "Remarques"],
         ["FM (bande II)", "87,5 - 108 MHz", "FM large (WFM), +/-75 kHz", "100 kHz (grille européenne)", "Stéréo : pilote 19 kHz ; RDS : sous-porteuse 57 kHz ; préaccentuation 50 μs."],
-        ["VOR / ILS (aviation)", "108 - 118 MHz", "AM (VOR : 30 Hz)", "50 kHz", "Radionavigation, pas de la radio publique : VOR (radiophare omnidirectionnel) et ILS (fiche 15)."],
+        ["VOR / ILS (aviation)", "108 - 118 MHz", "AM (VOR : 30 Hz)", "50 kHz", "Radionavigation, pas de la radio publique : VOR (radiophare omnidirectionnel) et ILS (fiche 18)."],
         ["DAB / DAB+ (bande III)", "174 - 240 MHz (blocs 5A à 13F)", "OFDM, COFDM", "1,536 MHz par bloc", "5A : 174,928 MHz ; 13F : 239,200 MHz."],
         ["TNT (UHF)", "470 - 694 MHz (France)", "DVB-T / DVB-T2 selon les multiplex, MPEG-4 (H.264)", "8 MHz par canal", "Bande 700 MHz libérée en 2019 pour la téléphonie mobile."],
         ["TV historique VHF", "47 - 68 · 174 - 230 MHz", "Analogique (arrêtée en France en 2011)", "7 / 8 MHz", "Les bandes sont maintenant réaffectées."],
@@ -138,9 +138,9 @@ def story():
         "<b>Conseils</b> : écoute les PO la nuit et les OC selon l'heure (49 m le soir, 25 et 19 m le jour). Les horaires et fréquences des diffuseurs changent selon les saisons (A et B) : consulte les programmes HFCC.",
     ])
 
-    # ------------------------------------------------------------------ SUITE FICHES 9 ET 10 : RÉGIONS 2 ET 3
-    s += [PageBreak(), Marker("10b", 1, "10", "Régions 2 et 3 : radioamateur et broadcast",
-                              "Compléments des fiches 9 et 10 pour les Amériques (région 2) et l'Asie-Pacifique (région 3)", "valeurs de mémoire")]
+    # ------------------------------------------------------------------ SUITE FICHES 11 ET 12 : RÉGIONS 2 ET 3
+    s += [PageBreak(), Marker("12b", 1, "12", "Régions 2 et 3 : radioamateur et broadcast",
+                              "Compléments des fiches 11 et 12 pour les Amériques (région 2) et l'Asie-Pacifique (région 3)", "valeurs de mémoire")]
     hdr = ["Bande", "Plage", "Segments usuels", "Fréquences repères", "Mode / remarque"]
     fr = [0.8, 1.3, 3.3, 2.1, 1.9]
     s += [H("Région 2 (Amériques) : bandes radioamateur"),
@@ -166,7 +166,7 @@ def story():
         ["23 cm", "1240 - 1300 MHz", "TV amateur · liaisons · relais FM 1270-1276 / 1282-1288 · signaux faibles 1295,8-1296,4 · balises 1296,2-1296,4", "1294,5 (appel FM) · 1296,100 (appel SSB)", "FM, numérique, TV amateur"],
     ], fr, hl_rows=(1, 12), spans=(1, 12), zebra=False),
           Sp(2),
-          P("Les fréquences repères FT8, FT4 et WSPR sont presque les mêmes dans le monde entier (tableau de la fiche 9) ; exception notable : PSK31 sur 40 m se trouve vers 7070 kHz en régions 2 et 3.")]
+          P("Les fréquences repères FT8, FT4 et WSPR sont presque les mêmes dans le monde entier (tableau de la fiche 11) ; exception notable : PSK31 sur 40 m se trouve vers 7070 kHz en régions 2 et 3.")]
 
     s += [PageBreak(), H("Région 3 (Asie-Pacifique) : bandes radioamateur"),
           P("D'après le plan de bandes IARU région 3 (révision 2, 2024). Les allocations varient beaucoup d'un pays à l'autre (Japon, Chine, Inde, Australie...) : vérifie la réglementation nationale."),
@@ -192,7 +192,7 @@ def story():
           P("Les bandes 70 cm, 23 cm et 60 m sont en usage secondaire dans une grande partie de la région 3 : le droit de les utiliser varie beaucoup.")]
 
     s += [PageBreak(), H("Régions 2 et 3 : radio et télévision (broadcast)"),
-          P("Les bandes d'ondes courtes de radiodiffusion sont les mêmes dans le monde entier (tableau de la fiche 10). Ce qui change : la gamme des ondes moyennes, le pas des canaux, la FM et la télévision."),
+          P("Les bandes d'ondes courtes de radiodiffusion sont les mêmes dans le monde entier (tableau de la fiche 12). Ce qui change : la gamme des ondes moyennes, le pas des canaux, la FM et la télévision."),
           Tab([
         ["Service", "Région 1 (rappel)", "Région 2 (Amériques)", "Région 3 (Asie-Pacifique)"],
         ["Grandes ondes", "148,5 - 283,5 kHz (Europe : 153 - 279)", "Pas de radiodiffusion (balises NDB aviation 190 - 535 kHz)", "Pas de radiodiffusion en général"],
@@ -206,7 +206,7 @@ def story():
     ], [1.4, 2, 3, 3]), Sp(3)]
     s += [H("Signaux horaires (régions 2 et 3)"), Tab([
         ["Station", "Fréquence", "Modulation / format", "Remarques"],
-        ["WWV (Colorado) et WWVH (Hawaï)", "2,5 · 5 · 10 · 15 MHz (WWV aussi 20 MHz)", "AM, annonces vocales", "Déjà citées plus haut dans la fiche 10. Heure UTC."],
+        ["WWV (Colorado) et WWVH (Hawaï)", "2,5 · 5 · 10 · 15 MHz (WWV aussi 20 MHz)", "AM, annonces vocales", "Déjà citées plus haut dans la fiche 12. Heure UTC."],
         ["WWVB (États-Unis)", "60 kHz", "Code horaire", "Horloges radio-pilotées d'Amérique du Nord."],
         ["CHU (Canada)", "3,330 · 7,850 · 14,670 MHz", "USB, annonces en français et en anglais", "Heure d'Ottawa, annonces en voix et signal FSK."],
         ["JJY (Japon)", "40 kHz et 60 kHz", "Code horaire", "Deux émetteurs : Fukushima (40 kHz) et Kyushu (60 kHz)."],
@@ -222,8 +222,8 @@ def story():
     ])
     s += [Sp(2), Note("Sources.", "Plans de bandes IARU région 2 (2020) et région 3 (rév. 2, 2024) ; répartition des régions UIT. Les bandes de radiodiffusion et les signaux horaires sont des valeurs de mémoire, à vérifier pour le pays concerné.")]
 
-    # ------------------------------------------------------------------ FICHE 11
-    s += Fiche("11", 1, "11", "Radio libre : PMR446, CB, LPD433, LoRa", "Radio en usage libre en France : fréquences et écoute", "valeurs de mémoire")
+    # ------------------------------------------------------------------ FICHE 13
+    s += Fiche("13", 1, "13", "Radio libre : PMR446, CB, LPD433, LoRa", "Radio en usage libre en France : fréquences et écoute", "valeurs de mémoire")
     s += [H("Comparatif"), Tab([
         ["Service", "Fréquences", "Mode", "Puissance", "Portée"],
         ["PMR446", "446,00625 - 446,19375 MHz (16 canaux)", "FM étroite, ou numérique (dPMR / DMR Tier 1)", "0,5 W", "1 à 3 km"],
@@ -239,13 +239,13 @@ def story():
         ["446,10625", "446,11875", "446,13125", "446,14375", "446,15625", "446,16875", "446,18125", "446,19375"],
     ], [1] * 8, bold_first=False, hl_rows=(2,), zebra=False)]
     s += Bul([
-        "Les utilisateurs ajoutent des codes CTCSS ou DCS (sous-tons) : le squelch les masque, donc désactive-les pour tout entendre (fiches 2 et 8).",
-        "Le numérique (dPMR, DMR) n'est pas décodé par l'UV-K1 : tu entends un « buzz » ou rien (fiche 38).",
+        "Les utilisateurs ajoutent des codes CTCSS ou DCS (sous-tons) : le squelch les masque, donc désactive-les pour tout entendre (fiches 2 et 10).",
+        "Le numérique (dPMR, DMR) n'est pas décodé par l'UV-K1 : tu entends un « buzz » ou rien (fiche 46).",
     ])
     s += [H("CB 27 MHz : canaux repères"), Tab([
         ["Canal", "Fréquence", "Usage habituel"],
         ["1", "26,965 MHz", "Début de bande"],
-        ["9", "27,065 MHz", "Canal d'urgence par convention (fiche 24). Veille non garantie."],
+        ["9", "27,065 MHz", "Canal d'urgence par convention (fiche 27). Veille non garantie."],
         ["19", "27,185 MHz", "Routiers et info trafic"],
         ["40", "27,405 MHz", "Fin de bande"],
     ], [0.6, 1.2, 4]), Sp(2),
@@ -253,7 +253,7 @@ def story():
     s += [H("LPD433 et bande ISM 433 MHz")]
     s += Bul([
         "69 canaux de 25 kHz de 433,075 à 434,775 MHz, FM, 10 mW. Canal 1 : 433,075 MHz.",
-        "La bande 433 MHz abrite aussi télécommandes, stations météo, sonnettes et capteurs : 433,920 MHz est la fréquence la plus courante. Ils émettent en OOK ou FSK, par courtes salves (fiche 19).",
+        "La bande 433 MHz abrite aussi télécommandes, stations météo, sonnettes et capteurs : 433,920 MHz est la fréquence la plus courante. Ils émettent en OOK ou FSK, par courtes salves (fiche 22).",
         "La bande chevauche la bande radioamateur 70 cm (usage secondaire).",
     ])
     s += [H("LoRa : fréquences habituelles"), Tab([

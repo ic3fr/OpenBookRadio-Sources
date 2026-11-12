@@ -1,14 +1,14 @@
 # -*- coding: utf-8 -*-
-"""Fiche 7 : UV Studio (d'après le manuel F4HWN et UV Studio 2.6.0)."""
+"""Fiche 8 : UV Studio (d'après le manuel F4HWN et UV Studio 2.6.0)."""
 from lib import *
 
 
 def story():
     s = []
-    s += Fiche("7", 0, "7", "UV Studio", "L'atelier de la radio dans le navigateur : flasher, sauvegarder, voir l'écran, installer les applications", "vérifié en ligne")
+    s += Fiche("8", 0, "8", "UV Studio", "L'atelier de la radio dans le navigateur : flasher, sauvegarder, voir l'écran, installer les applications", "vérifié en ligne")
     s += [Note("En bref.",
                "<b>UV Studio</b> est l'application web de F4HWN pour l'UV-K1 et l'UV-K5 V3 : <b>armel.github.io/uvstudio</b>. Elle parle directement à la radio par le câble USB "
-               "(fonction Web Serial du navigateur) : rien à installer, pas de compte, les données restent sur ton ordinateur. Elle complète CHIRP (fiche 6) : "
+               "(fonction Web Serial du navigateur) : rien à installer, pas de compte, les données restent sur ton ordinateur. Elle complète CHIRP (fiche 7) : "
                "CHIRP gère les canaux, UV Studio gère le programme de la radio, sa calibration et ses applications. Version décrite : <b>2.6.0</b>.")]
     s += [Sp(2), H("Ce qu'il faut")]
     s += Bul([
@@ -25,7 +25,7 @@ def story():
         ["Firmware Slots", "Allumée normalement", "Gère les emplacements multiboot 1 à 4 : écrire un firmware, le nommer (15 caractères), effacer le firmware ou sa configuration (fiche K02)."],
         ["Calibration", "Allumée normalement", "Sauvegarde et restauration de la calibration. À n'utiliser qu'avec la même radio."],
         ["Logo de démarrage", "Allumée normalement", "Lire, convertir et écrire l'image affichée à l'allumage."],
-        ["Apps", "Labs, allumée", "Installe et retire les applications overlay : catalogue officiel de la version, onglet Community (fiche K21b) ou fichier .app ; lien vers le manuel de chaque application."],
+        ["Apps", "Labs, allumée", "Installe et retire les applications overlay : catalogue officiel de la version, onglet Community (fiche K22) ou fichier .app ; lien vers le manuel de chaque application."],
         ["External Flash", "Labs 6.1.0 ou plus", "Sauvegarde complète de la mémoire flash externe (2 Mio) et restauration ; la calibration de la radio est toujours préservée."],
         ["Factory reset", "Labs, puis DFU", "Retour guidé au firmware Quansheng d'origine pour l'UV-K1 ou l'UV-K5 V3."],
     ], [1.4, 1.5, 5.1])]

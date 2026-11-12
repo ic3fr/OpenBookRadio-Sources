@@ -4,8 +4,8 @@ from lib import *
 
 def story():
     s = []
-    # ---------------------------------------------------------------- FICHE 18
-    s += Fiche("18", 4, "18", "Radiosondes", "Ballons météo : réception et suivi à 400 - 406 MHz", "vérifié en partie")
+    # ---------------------------------------------------------------- FICHE 21
+    s += Fiche("21", 4, "21", "Radiosondes", "Ballons météo : réception et suivi à 400 - 406 MHz", "vérifié en partie")
     s += [Note("En bref.",
                "Une radiosonde est un petit instrument à pile, emporté par un ballon météo, qui mesure l'atmosphère et envoie ses mesures par radio. Environ 800 à 900 sites dans le monde lancent des ballons, surtout pour les observations de 00 et 12 UTC (lancement environ une heure avant). "
                "La sonde mesure température, humidité et, selon le modèle, pression ; son GPS donne la position et, par ses déplacements, le vent. Elle émet en UHF vers 400 à 406 MHz (certains modèles à 1680 MHz). "
@@ -66,7 +66,7 @@ def story():
     ])
     s += [H("Avec l'UV-K1 / UV-K5 V3")]
     s += Bul([
-        "Le firmware Labs propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K21), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K21b) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
+        "Le firmware Labs propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K21), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K22) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
         "Sans application, la radio sert à entendre la sonde : FM étroite, fréquence relevée sur SondeHub, signal de type « sifflement » à bande étroite. Le décodage complet se fait avec la clé SDR et auto_rx.",
     ])
     s += [H("La télémétrie"), Img("p37_1.png", width=FW * 0.9), Sp(3),
@@ -88,8 +88,8 @@ def story():
     ], [2, 6]), Sp(3),
         Note("À savoir.", "Recevoir est libre, mais sur le terrain n'entre pas dans une propriété privée et évite lignes électriques, grands arbres, plans d'eau et routes. Les sondes appartiennent aux services météo et portent souvent une étiquette indiquant que faire en cas de découverte. N'émets jamais sur ces fréquences.")]
 
-    # ---------------------------------------------------------------- FICHE 19
-    s += Fiche("19", 4, "19", "Capteurs sans fil : rtl_433", "Décodeur générique de capteurs 433 et 868 MHz, focus 868 MHz", "vérifié en partie")
+    # ---------------------------------------------------------------- FICHE 22
+    s += Fiche("22", 4, "22", "Capteurs sans fil : rtl_433", "Décodeur générique de capteurs 433 et 868 MHz, focus 868 MHz", "vérifié en partie")
     s += [Note("En bref.",
                "rtl_433 est un décodeur libre des capteurs sans fil des bandes ISM : surtout 433,92 MHz, mais aussi 868 MHz (SRD en Europe), 315, 345 et 915 MHz. Il fonctionne avec une clé RTL-SDR (ou tout SDR pris en charge par SoapySDR). "
                "Stations météo, thermostats, détecteurs et compteurs émettent en clair, sans appairage, de courts messages à intervalles réguliers ; rtl_433 les identifie parmi ses décodeurs (numérotés jusqu'à 386)."),

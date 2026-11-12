@@ -46,7 +46,7 @@
 - Méthode qui marche : `git ls-remote` et `git clone --bare --filter=blob:none --depth=N` (API GitHub et gh bloqués).
 
 ## Numérotation
-- R01, R02 ; K01–K23, K21b ; P01 ; DIY01–DIY19 (DIY14 = M5Stack, guide/cm5.py) ; M01–M04.
+- R01, R02 ; K01–K24 ; P01 ; DIY01–DIY20 (DIY14 = M5Stack, guide/cm5.py) ; M01–M07. Fiches 1 à 60 à la suite (plus de bis ni ter depuis le 12/11).
 
 ## Technique
 - OBR_DOC=all (défaut) : MAN forcé ; PartMark (build.py) pose STATE["part"] et part_start ; une 4e de couverture est insérée avant chaque « @partie » ; parties book / uvk / man / pro (lib.PART_ORDER, PART_NAME, PART_VER ; part_of : m… → man) ; pages de titre extras.draw_part (uvk, pro) et covers_ov.draw_man (man).
@@ -134,7 +134,7 @@
 - **7/11, 12 h 01, décision de l'auteur : le livre plein poids s'appelle désormais {Lg}OpenBookRadioAIO-{Version}.PDF** (AIO = all in one, « juste avant la version », comme Lite). Changé dans tools/build_release_fr.sh, gen_changes_en.py (« File names »), guide/cfutur.py et guide_en/cfutur.py (Notes à la future IA), notes/README-OBRadio.txt (13 langues, « (AIO = all in one) » après le nom), traduction anglaise de la cellule reportée. Inchangés : Lite, EPUB ({Lg}OpenBookRadio-{Version}.epub), EssentialPrint, PosterA3, livrets, ZIP ({Lg}OpenBookRadio-{Version}.zip). La V6.9 déjà livrée garde son ancien nom ; s'applique à partir de la V7.0 (ligne à prévoir dans la liste des modifications).
 - **7/11, 12 h 08, décision de l'auteur pour la V7 : le Lite en un seul fichier est remplacé par 4 tomes** (le livre plein poids reste en un seul fichier : {Lg}OpenBookRadioAIO-{Version}.PDF, avec tout dedans) :
   - T1 : {Lg}OpenBookRadioLiteT1-{Version}.PDF : le livre principal (introduction, chapitres 1 à 10, rubrique R, crédits, Notes à la future IA) ;
-  - T2 : {Lg}OpenBookRadioLiteUvkT2-{Version}.PDF : l'annexe UV-K1 / UV-K5 V3 **sans les fiches overlay K17 à K21b** ;
+  - T2 : {Lg}OpenBookRadioLiteUvkT2-{Version}.PDF : l'annexe UV-K1 / UV-K5 V3 **sans les fiches overlay K17 à K22** ;
   - T3 : {Lg}OpenBookRadioLiteOverlayT3-{Version}.PDF : **l'actuel livret Overlay**, qui prend ce nom et remplace les fiches K17 à K21b dans le Lite (l'ancien nom {Lg}BookUVK1-K5V3-Overlay disparaît) ;
   - T4 : {Lg}OpenBookRadioLiteManT4-{Version}.PDF : l'annexe Manuels (M01 à M04).
   - Le livret AltFw reste à part, inchangé : {Lg}BookUVK1-K5V3-AltFw-{Version}.PDF.
@@ -161,3 +161,11 @@
   - **Voix de synthèse à formants** (voice()) : syllabes inventées consonne + voyelle (formants de a, e, i, o, u…), fricatives s, ch, f, plosives, nasales, intonation qui descend en fin de phrase ; voix d'homme, de femme (station de nombres, ISS). Elle ne dit pas de vrais mots (c'est écrit en pied de page).
   - **Musique de synthèse** (music()) : la mineur, fa, do, sol ; basse, accords, mélodie, batterie, en stéréo.
   - **AM** : un jingle puis l'animateur sur un fond musical (8 s). **FM** (talkie) : voix, puis le « kchh » du squelch à la fin. **FM stéréo et RDS** : 4 s en mono puis 4 s en stéréo, mélodie à gauche, accords à droite ; sur l'écran, le bloc L-R à 38 kHz n'apparaît que dans la partie stéréo ; son en stéréo (casque). **Fading** : la station AM, son obtenu par détection d'enveloppe du signal reçu (on entend la vraie distorsion). Lignes « Écoute » ajoutées aux fiches AM, FM et FM stéréo, 13 langues.
+
+
+## 12/11 : renumérotation V7 (demande de l'auteur : « plus de bis ni ter »)
+- Faite par tools/renum_v7.py (table de correspondance dans le fichier) : fiches 1 à 49 + 11 bis/ter → **1 à 60** à la suite ; **K21b → K22, K22 → K23, K23 → K24** ; R, DIY, M, P, L inchangés. Clé interne de la suite de la fiche 12 (régions 2 et 3) : « 12b ».
+- Correspondance : 5 bis → 6 ; 6 → 7 ; 7 → 8 ; 7 bis → 9 ; 8 → 10 ; 9 → 11 ; 10 → 12 ; 11 → 13 ; 12 → 14 ; 13 → 15 ; 14 → 16 ; 14 bis → 17 ; 15 → 18 ; 16 → 19 ; 17 → 20 ; 18 → 21 ; 19 → 22 ; 20 → 23 ; 21 → 24 ; 22 → 25 ; 23 → 26 ; 24 → 27 ; 25 → 28 ; 26 → 29 ; 26 bis → 30 ; 26 ter → 31 ; 27 → 32 ; 28 → 33 ; 28 bis → 34 ; 29 → 35 ; 30 → 36 ; 31 → 37 ; 32 → 38 ; 32 bis → 39 ; 33 → 40 ; 34 → 41 ; 35 → 42 ; 35 bis → 43 ; 36 → 44 ; 37 → 45 ; 38 → 46 ; 38 bis → 47 ; 39 → 48 ; 40 → 49 ; 41 → 50 ; 41 bis → 51 ; 41 ter → 52 ; 42 → 53 ; 43 → 54 ; 44 → 55 ; 45 → 56 ; 46 → 57 ; 47 → 58 ; 48 → 59 ; 49 → 60.
+- Reporté partout : sources guide/ (textes, colonnes « Fiche », sommaire, index, levels, BANNERS, WFIMG), traduction anglaise du livre (tr/book/en.json, 232 phrases), livrets traduits (tr/fr_strings.json et tr/<lg>.py, 25 phrases × 12 langues), VSISA (13 langues, 64 phrases) et sa copie du kit, CSV CHIRP (gen_freq_csv), EssentialPrint, poster A3, LISEZMOI du kit, EPUB Overlay, couvertures traduites. Les journaux historiques (guide/changes.py, gen_changes_en.py, gen_relecture.py) gardent les anciens numéros.
+- Vérification : les 1 516 liens du livre test pointent vers les mêmes fiches qu'avant (comparaison lien par lien), check_links 0 faux 0 cassé, livre anglais 0 cassé, livrets : mêmes textes manquants qu'avant.
+- **Règle pour la suite** : une nouvelle fiche prend le numéro suivant de son chapitre et on renumérote la suite avec un script du même genre ; jamais de bis/ter.

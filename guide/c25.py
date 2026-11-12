@@ -6,7 +6,7 @@ from reportlab.platypus import CondPageBreak
 
 def story():
     s = []
-    s += Fiche("6", 0, "6", "CHIRP : programmer les canaux de la radio", "Fichier de canaux, firmware, flashage : ne pas les confondre ; mode développeur et pilotes Python", "de mémoire, à vérifier")
+    s += Fiche("7", 0, "7", "CHIRP : programmer les canaux de la radio", "Fichier de canaux, firmware, flashage : ne pas les confondre ; mode développeur et pilotes Python", "de mémoire, à vérifier")
     s += [Note("En bref.",
                "<b>CHIRP</b> est un logiciel libre et gratuit qui écrit dans la radio ses <b>canaux</b> (fréquences, noms, tons) et ses <b>réglages</b>. "
                "Il ne remplace <b>pas</b> le firmware : changer le programme de la radio, c'est un <b>flashage</b>, qui se fait avec un autre outil (UV Studio, fiche K03). "

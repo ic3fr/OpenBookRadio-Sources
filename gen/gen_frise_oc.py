@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Frise de 100 kHz à 30 MHz (échelle logarithmique) : bandes de radiodiffusion (GO, PO, OC) au-dessus,
 bandes radioamateur (2200 m à 10 m, région 1) en dessous, chacune avec son début et sa fin.
-Valeurs reprises des fiches 9 et 10. Usage : python3 gen_frise_oc.py SORTIE.png [fr|en]"""
+Valeurs reprises des fiches 11 et 12. Usage : python3 gen_frise_oc.py SORTIE.png [fr|en]"""
 import sys, numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt

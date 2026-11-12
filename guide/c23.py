@@ -18,7 +18,7 @@ def story():
         ["Clé RTL-SDR", "Environ 1 à 1,5 W (USB 5 V)", "Sans compter l'ordinateur ou le smartphone (fiche 3)"],
         ["Ordinateur monocarte (type Raspberry Pi)", "Environ 3 à 6 W", "Selon le modèle et la charge"],
         ["Smartphone en charge", "5 à 15 W", "Il consomme beaucoup moins en veille"],
-        ["Module GNSS (fiche 23)", "Environ 0,1 W", "Très faible"],
+        ["Module GNSS (fiche 26)", "Environ 0,1 W", "Très faible"],
     ], [2.2, 2.2, 3.6]),
           P("Ces valeurs sont des ordres de grandeur : un wattmètre USB peu cher donne la consommation réelle de chaque appareil.", st_cap), Sp(2)]
     s += [Img("alim_autonomie.png", width=FW * 0.62, max_h=64 * mm, caption="Exemple : une batterie de 20 Wh alimente 1 W pendant 20 heures, et 5 W pendant 4 heures.")]
@@ -45,5 +45,5 @@ def story():
         "<b>Écoute avant tout</b> : économise la batterie en réduisant le rétroéclairage et le volume, en coupant ce qui n'est pas utile, et en veillant seulement aux heures du plan (fiche R02).",
     ])
     s += [P("Pour fabriquer une batterie 12 V avec des cellules 18650 (bornes de moto, USB, afficheur), voir la fiche DIY17."), Sp(3)] + NotesBox(3, "Notes personnelles (batteries possédées, panneaux, consommation mesurée)")
-    s += [P("Pour approfondir : formules de puissance et d'énergie (fiche 40), ponts de diodes et chargeur à dynamo (fiche 46), mesurer une batterie (fiche 47).", st_cap)]
+    s += [P("Pour approfondir : formules de puissance et d'énergie (fiche 49), ponts de diodes et chargeur à dynamo (fiche 57), mesurer une batterie (fiche 58).", st_cap)]
     return s

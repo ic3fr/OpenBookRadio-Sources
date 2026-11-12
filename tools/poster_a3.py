@@ -18,13 +18,13 @@ subprocess.run([sys.executable, S + "gen/gen_frise_hf.py", hf, LG], check=True, 
 oc = S + "test/chk/_frise_oc_%s.png" % LG
 subprocess.run([sys.executable, S + "gen/gen_frise_oc.py", oc, LG], check=True, stdout=subprocess.DEVNULL)
 T = {"fr": dict(t="Les ondes, les fréquences et les stations du monde", s="Guide d'écoute radio · OpenBookRadio · à afficher près du poste",
-                a="Du son à la lumière (fiche 1)", b="Bandes radioamateur HF : les fréquences reconnues (fiches 9, 26 et 26 bis)", c="Stations de référence dans le monde (fiche 1)", d="Bandes de radiodiffusion et radioamateur, début et fin (fiches 9 et 10)",
+                a="Du son à la lumière (fiche 1)", b="Bandes radioamateur HF : les fréquences reconnues (fiches 11, 29 et 30)", c="Stations de référence dans le monde (fiche 1)", d="Bandes de radiodiffusion et radioamateur, début et fin (fiches 11 et 12)",
                 src="Fréquences : centres d'activité du plan de bandes HF de l'IARU région 1 (2020) pour la CW QRP, la BLU QRP, la SSTV et l'urgence (14 300 et 21 360 kHz : centres mondiaux) ; "
                     "fréquences par défaut de WSJT-X, les mêmes dans le monde entier, pour FT8, FT4 et WSPR ; balises du projet IBP (ncdxf.org). Fréquences du dial en USB : des centres d'activité, pas des canaux réservés. "
                     "Bandes : radiodiffusion selon le Règlement des radiocommunications de l'UIT, radioamateur selon l'IARU région 1 ; elles changent selon la région, vérifiez le plan de votre pays.",
                 lic="Gratuit, non commercial, ne pas vendre · CC BY-NC-SA 4.0 · ic3ric4 (ic3fr)"),
      "en": dict(t="Waves, frequencies and stations of the world", s="Radio Listening Guide · OpenBookRadio · to pin up next to the radio",
-                a="From sound to light (sheet 1)", b="HF amateur bands: recognized frequencies (sheets 9, 26 and 26 bis)", c="Reference stations around the world (sheet 1)", d="Broadcast and amateur bands, start and end (sheets 9 and 10)",
+                a="From sound to light (sheet 1)", b="HF amateur bands: recognized frequencies (sheets 11, 29 and 30)", c="Reference stations around the world (sheet 1)", d="Broadcast and amateur bands, start and end (sheets 11 and 12)",
                 src="Frequencies: IARU Region 1 HF band plan (2020) centres of activity for QRP CW, QRP SSB, SSTV and emergency (14,300 and 21,360 kHz: global centres); "
                     "WSJT-X default frequencies, the same worldwide, for FT8, FT4 and WSPR; IBP beacons (ncdxf.org). USB dial frequencies: centres of activity, not reserved channels. "
                     "Bands: broadcasting from the ITU Radio Regulations, amateur radio from IARU Region 1; they vary by region, check your country's plan.",

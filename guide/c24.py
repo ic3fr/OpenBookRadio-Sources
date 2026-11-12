@@ -32,7 +32,7 @@ def story():
         ["Fusion (F4HWN)<br/>fiche K09", "Édition de référence du projet d'Armel (F4HWN) et muzkr pour UV-K1 et UV-K5 V3. Version 6.3.0 ; V7 en préparation (64 emplacements d'applications, API 4).",
          "UV Studio (flash, calibration, Live Viewer), pilote CHIRP livré avec chaque version, spectre, APRS. Menu caché 76/77 SetNav : régler UP/DOWN ou LEFT/RIGHT selon le modèle.", "En ligne"],
         ["Labs<br/>fiche K11", "Édition expérimentale de F4HWN avec applications installables en « overlay ».",
-         "Applications installées avec UV Studio, lancées par F + 7 : liste complète des applications : fiches K17 à K21b (ATIS RX, Sig Finder, APRS, SSTV, sondes...). Une application se compile pour une version précise du firmware.", "Guide"],
+         "Applications installées avec UV Studio, lancées par F + 7 : liste complète des applications : fiches K17 à K22 (ATIS RX, Sig Finder, APRS, SSTV, sondes...). Une application se compile pour une version précise du firmware.", "Guide"],
                 ["FieldOps<br/>fiche K09", "Édition de F4HWN basée sur Fusion pour le terrain.",
          "Ajoute RescueOps, Fox Hunt (récepteur) et Beacon (balise Morse) : chasses au renard, SOTA / POTA, communications d'urgence. Se range dans un emplacement multiboot.", "En ligne"],
         ["Transfer<br/>fiche K09", "Édition de F4HWN basée sur Fusion pour cloner des radios.",
@@ -48,9 +48,9 @@ def story():
     ], [1.3, 2.4, 4, 0.8])]
     s += [H("Flasher et sauvegarder")]
     s += Bul([
-        "<b>UV Studio</b> (armel.github.io/uvstudio, version 2.6.0, fiche 7), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
+        "<b>UV Studio</b> (armel.github.io/uvstudio, version 2.6.0, fiche 8), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
         "<b>Sauvegarde de la calibration tout de suite après le premier flash.</b> Elle est propre à ta radio et se restaure avant de revenir au firmware d'origine.",
-        "<b>CHIRP</b> (fiche 6) : utilise le pilote livré avec la version flashée (pilote GOGUFW pour GOGUFW). Un pilote d'une autre version lit mal les réglages.",
+        "<b>CHIRP</b> (fiche 7) : utilise le pilote livré avec la version flashée (pilote GOGUFW pour GOGUFW). Un pilote d'une autre version lit mal les réglages.",
         "<b>quansheng_toolkit</b> (libre, Apache 2.0) : lecture et écriture des canaux, calibration et flash DFU avec liste de firmwares compatibles.",
         "Le mauvais firmware peut rendre la radio inutilisable. Chaque firmware vise des modèles précis : lis sa fiche avant de flasher.",
     ])
@@ -108,19 +108,19 @@ def story():
     s += Fiche("k07", 9, "K07", 'Quel outil pour quelle fiche', "Choisir entre l'UV-K1 / UV-K5 V3 et la clé SDR, et répartition des rôles", 'guide')
     s += [H("Quel outil pour quelle fiche"), Tab([
         ["Je veux...", "UV-K1 (firmware)", "Clé SDR (logiciel)", "Fiche"],
-        ["Écouter avions, marine, radioamateur, PMR", "Direct : AM/FM selon la bande, squelch bas, mémoires", "Facultatif : spectre large avec SDR++ ou GQRX", "2, 9, 11, 12"],
-        ["Voir les avions et leurs messages", "Voix ; messages ACARS avec l'application ACARS RX (fiche K18)", "readsb ou dump1090 (ADS-B), acarsdec (ACARS), dumpvdl2", "13, 14"],
-        ["Suivre les bateaux", "ATIS RX (Labs) pour les voies navigables", "AIS-catcher ou rtl_ais, OpenCPN", "16"],
-        ["Suivre les ballons météo", "Applications Sonde M10, M20, RS41 (fiche K21) et GeoNav (fiche K20)", "radiosonde_auto_rx, SondeHub", "18"],
-        ["Lire les capteurs sans fil", "Détection d'une salve seulement", "rtl_433", "19"],
-        ["Chercher une balise ou une source", "Sig Finder (Labs), AM sur 121,5 ou 243 MHz", "Décodage de la trame 406 MHz avec dec406", "25, 36"],
-        ["Identifier un signal à tons", "SigID (fiche 35), puis décodage sur smartphone", "SDR + waterfall pour voir la forme", "5, 35"],
-        ["Décoder FT8, RTTY, SSTV, fax, APRS", "Si4732 en USB, audio vers PC ou smartphone", "Décodeur sur l'ordinateur (fldigi, WSJT-X, Direwolf)", "26 à 32"],
+        ["Écouter avions, marine, radioamateur, PMR", "Direct : AM/FM selon la bande, squelch bas, mémoires", "Facultatif : spectre large avec SDR++ ou GQRX", "2, 11, 13, 14"],
+        ["Voir les avions et leurs messages", "Voix ; messages ACARS avec l'application ACARS RX (fiche K18)", "readsb ou dump1090 (ADS-B), acarsdec (ACARS), dumpvdl2", "15, 16"],
+        ["Suivre les bateaux", "ATIS RX (Labs) pour les voies navigables", "AIS-catcher ou rtl_ais, OpenCPN", "19"],
+        ["Suivre les ballons météo", "Applications Sonde M10, M20, RS41 (fiche K21) et GeoNav (fiche K20)", "radiosonde_auto_rx, SondeHub", "21"],
+        ["Lire les capteurs sans fil", "Détection d'une salve seulement", "rtl_433", "22"],
+        ["Chercher une balise ou une source", "Sig Finder (Labs), AM sur 121,5 ou 243 MHz", "Décodage de la trame 406 MHz avec dec406", "28, 44"],
+        ["Identifier un signal à tons", "SigID (fiche 42), puis décodage sur smartphone", "SDR + waterfall pour voir la forme", "5, 42"],
+        ["Décoder FT8, RTTY, SSTV, fax, APRS", "Si4732 en USB, audio vers PC ou smartphone", "Décodeur sur l'ordinateur (fldigi, WSJT-X, Direwolf)", "29 à 38"],
         ["Écrire à une autre radio sans Internet", "GOGUFW Messenger, entre radios GOGUFW", "Sans objet", "K14"],
     ], [2.2, 2.6, 2.6, 0.8])]
     s += [H("Répartition des rôles")]
     s += Bul([
-        "La radio capte, filtre et donne le signal ou l'audio. Avec les applications Labs (fiches K17 à K21b), elle décode aussi l'AIS, l'ACARS, l'APRS, le POCSAG, le SSTV et plusieurs radiosondes ; elle ne décode pas le FT8 ni l'ADS-B (1090 MHz, hors de sa plage).",
+        "La radio capte, filtre et donne le signal ou l'audio. Avec les applications Labs (fiches K17 à K22), elle décode aussi l'AIS, l'ACARS, l'APRS, le POCSAG, le SSTV et plusieurs radiosondes ; elle ne décode pas le FT8 ni l'ADS-B (1090 MHz, hors de sa plage).",
         "La clé SDR numérise une large bande et décode, mais n'a ni squelch pratique ni autonomie : elle reste à la maison ou dans le sac avec un ordinateur.",
         "Le Live Viewer d'UV Studio reflète l'écran de la radio sur l'ordinateur : pratique pour capturer un relevé de Sig Finder.",
     ])

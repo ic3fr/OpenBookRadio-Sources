@@ -159,7 +159,7 @@ def story():
         "Modèle C : « Twin paddle CW key by EA7HVO », Printables (modèle 1228467, réupload).",
         "Modèle D : PY2OHH, « A mini CW key », qsl.net/py2ohh.",
         "Modèle E : schéma original pour ce guide ; paddle automatique : TinyKeyer de PP5VX (github.com/pp5vx/TinyKeyer).",
-        "Pour approfondir : charge fictive (fiche 47), NE555 et transistors (fiche 45), soudure (fiche 48) ; calculs et charge fictive sur qrpedia.com.",
+        "Pour approfondir : charge fictive (fiche 58), NE555 et transistors (fiche 56), soudure (fiche 59) ; calculs et charge fictive sur qrpedia.com.",
         "Autre projet utile : « wrc-morse-key-adapter » (GPL-3.0), adaptateur USB à Arduino pour manipulateur droit ou paddle.",
     ])
     s += [Sp(3)] + NotesBox(2, "Notes personnelles (modèle choisi, réglages, essais)")

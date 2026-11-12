@@ -26,7 +26,7 @@ def story():
           Note("Écoute seulement.",
                "La notice d'origine prévoit aussi l'émission (290 à 315 MHz, jusqu'à 60 W). Ces satellites sont militaires : "
                "émettre dessus est interdit et repérable. Dans ce guide, on ne s'en sert que pour <b>écouter</b> la voie "
-               "descendante, entre 240 et 270 MHz (fiche 34). Coupe-la donc pour le milieu de ce qui t'intéresse, vers 255 MHz.")]
+               "descendante, entre 240 et 270 MHz (fiche 41). Coupe-la donc pour le milieu de ce qui t'intéresse, vers 255 MHz.")]
     s += [H("Ce qu'elle fait"),
           Tab([["Caractéristique", "Valeur (d'après la notice)"],
                ["Bandes prévues", "240 à 265 MHz (réception) ; 290 à 315 MHz (émission, non utilisée ici)"],
@@ -87,7 +87,7 @@ def story():
         "basse, raccourcis un peu les pales ; si l'adaptation est mauvaise, retouche L1.",
         "Fais glisser la butée du réflecteur sur le boom jusqu'au ROS le plus bas : en général <b>18 à 20 cm</b> des pales. "
         "Colle alors la butée, en alignant ses encoches sur celles de la tête pour que les rayons s'y rangent une fois pliés.",
-        "Sans analyseur : vise un satellite connu de la fiche 34 et règle H pour le meilleur signal au S-mètre.",
+        "Sans analyseur : vise un satellite connu de la fiche 41 et règle H pour le meilleur signal au S-mètre.",
     ])
     s += [Note("Pour aller plus loin.",
                "La version 300 MHz accepte une rallonge de 5 directeurs repliables (« Iolka ») qui resserre le lobe : plus de "

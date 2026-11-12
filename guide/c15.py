@@ -35,8 +35,8 @@ EXTRA = [
     ("cwmemedit", "CW Mem Edit", "Modifie l'indicatif et les messages utilisés par CW Mem"),
     ("cwqsoauto", "CW QSO Auto (émission)", "Envoie et répète automatiquement 16 messages Morse personnalisables pour les contacts CW"),
     ("cwtrainer", "CW Trainer", "Apprend et fait pratiquer le Morse : manipulation libre avec décodage en direct, exercices de copie et d'écoute-répétition"),
-    ("scan406", "Scan 406", "Balaie les onze canaux Cospas-Sarsat 406 MHz et passe les salves de balises de première génération à EPIRB 406 (fiche 25). Version 1.8 (branche v7) : une balise proche, qui déborde sur tous les canaux, est rattachée à son vrai canal ; une porteuse continue est traitée comme un brouillage ; la touche 1 ajoute la veille de la sirène des balises ELT ou PLB sur 121,500 et 121,375 MHz (exercices), avec passage à Sig Finder. Un filtre coupe-bande FM (88-108 MHz) entre l'antenne et la radio aide beaucoup sur 121 MHz"),
-    ("sondemrz", "Sonde MRZ", "Décode les radiosondes MRZ-N1 / MP3-H1 : identifiant, position, altitude, température, humidité, vitesse et cap (fiche 18)"),
+    ("scan406", "Scan 406", "Balaie les onze canaux Cospas-Sarsat 406 MHz et passe les salves de balises de première génération à EPIRB 406 (fiche 28). Version 1.8 (branche v7) : une balise proche, qui déborde sur tous les canaux, est rattachée à son vrai canal ; une porteuse continue est traitée comme un brouillage ; la touche 1 ajoute la veille de la sirène des balises ELT ou PLB sur 121,500 et 121,375 MHz (exercices), avec passage à Sig Finder. Un filtre coupe-bande FM (88-108 MHz) entre l'antenne et la radio aide beaucoup sur 121 MHz"),
+    ("sondemrz", "Sonde MRZ", "Décode les radiosondes MRZ-N1 / MP3-H1 : identifiant, position, altitude, température, humidité, vitesse et cap (fiche 21)"),
 ]
 
 
@@ -96,14 +96,14 @@ SHEET_KEYS = ["K18", "K19", "K20", "K21"]
 # applications des utilisateurs (dépôt fusion-community, onglet Community de UV Studio) : (id, nom, auteur, version, fonction, touches, émet ?)
 COMMUNITY = [
     ("bandscan", "BandScan", "atakusi", "1.0", "Scanner UHF « large bande » avec AM.", NOKEYS, False),
-    ("flexrx", "FLEX RX", "Bob Strijk", "0.1", "Reçoit les messages P2000 néerlandais (bipeurs des secours, protocole FLEX, proche du POCSAG : fiche 37).", NOKEYS, False),
-    ("horusrx", "Horus RX", "Alex", "0.3", "Reçoit la télémétrie Horus Binary (4FSK) des ballons stratosphériques amateurs : position, altitude, synchro et CRC (fiche 18).", NOKEYS, False),
+    ("flexrx", "FLEX RX", "Bob Strijk", "0.1", "Reçoit les messages P2000 néerlandais (bipeurs des secours, protocole FLEX, proche du POCSAG : fiche 45).", NOKEYS, False),
+    ("horusrx", "Horus RX", "Alex", "0.3", "Reçoit la télémétrie Horus Binary (4FSK) des ballons stratosphériques amateurs : position, altitude, synchro et CRC (fiche 21).", NOKEYS, False),
     ("cwtxrx", "CW Tx Rx (émission)", "BernieMad", "1.2", "Émission et réception du Morse dans une seule application : texte tapé envoyé en CW, vitesse en mots par minute.", "PTT : émettre · MENU : mode · F : réception · * : effacer", True),
     ("cbskaner", "CBSkaner", "SP6HAX", "1.0", "Scanner CB pour l'UV-K1.", NOKEYS, False),
     ("invaudio", "InvAudio", "DO7OO", "1.2.1", "Inverseur audio, de 2 kHz à 5 kHz.", NOKEYS, None),
     ("messenger", "MESSENGER", "Claudiu Panga", "1.6", "Envoie et reçoit de courts messages par modem FSK. Annoncée pour un firmware « ReFleX v6.3.0 » (non identifié).", "MENU : écrire / envoyer · 0 : espace · * : ABC / abc / 123 · F : effacer · EXIT : quitter", True),
     ("noisefind", "NOISE FIND", "Claudiu Panga", "1.7", "Chasse aux parasites : le bip s'accélère et monte en approchant de la source ; surveille 8 fréquences fixes, sans accord. Annoncée pour « ReFleX v6.3.0 ».", NOKEYS, False),
-    ("rttyrx", "RTTY RX", "Alex", "0.1", "Décode le RTTY (ASCII ou Baudot, 45 à 300 bauds, shift automatique), avec la télémétrie UKHAS des ballons et le passage de la position à QR Map (fiche 18).", NOKEYS, False),
+    ("rttyrx", "RTTY RX", "Alex", "0.1", "Décode le RTTY (ASCII ou Baudot, 45 à 300 bauds, shift automatique), avec la télémétrie UKHAS des ballons et le passage de la position à QR Map (fiche 21).", NOKEYS, False),
     ("temp433", "Temp 433", "Maciekbac", "0.4", "Lit les capteurs sans fil de température et d'humidité sur 433 MHz (Nexus, inFactory, Rubicson, Bresser, Auriol et autres).", NOKEYS, False),
     ("wrcx212cb40", "WRCX212 CB-40", "WRCX212", "0.3", "Récepteur CB expérimental de 40 canaux en AM, FM et BLU, avec balayage et squelch ; émission bloquée.", "M : mode · 5 : scan · * : écoute (MON)", False),
 ]
@@ -151,7 +151,7 @@ def story():
     # K17 : liste alphabétique, sans les touches
     s += Fiche("k17", 9, "K17", "Applications overlay : liste alphabétique", "Labs, F + 7 : toutes les applications et leur fonction", "guide")
     s += [Note("Lecture.", "Les applications Labs sont lancées par <b>F + 7</b>, après avoir réglé le VFO de réception. Cette fiche les donne toutes, par ordre alphabétique. "
-               "Les fiches K18 à K21b présentent ensuite chacune par un pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.")]
+               "Les fiches K18 à K22 présentent ensuite chacune par un pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.")]
     rows = [["", "Application", "Fonction"]] + [["", n, _DETAIL[n][0]] for n in ALL]
     t = Tab(rows, [0.7, 1.9, 5.9])
     for r, n in enumerate(ALL, 1):
@@ -163,7 +163,7 @@ def story():
                              "Logos : catalogue d'applications d'UV Studio (F4HWN).", st_cap)]
     s += [H("Applications des utilisateurs"),
           Note("À lire avant d'installer.", "Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. "
-               "N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 4 novembre 2026), les pavés sont à la fiche K21b."),
+               "N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 4 novembre 2026), les pavés sont à la fiche K22."),
           Sp(2), Tab([["Application", "Auteur", "Fonction"]] + [[c[1] + " " + c[3], c[2], c[4]] for c in COMMUNITY], [1.9, 1.3, 5.3])]
     # K18 à K21 : pavés
     CW = (FW - 2 * 3 * mm) / 3
@@ -181,8 +181,8 @@ def story():
         tb.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 3 * mm),
                                 ("TOPPADDING", (0, 0), (-1, -1), 0), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.5 * mm)]))
         s += [tb]
-    # K21b : applications des utilisateurs
-    s += Fiche("k21b", 9, "K21b", "Overlay, pavés : applications des utilisateurs", "Écran, touches et rôle des applications proposées par la communauté (dépôt fusion-community)", "guide")
+    # K22 : applications des utilisateurs
+    s += Fiche("k22", 9, "K22", "Overlay, pavés : applications des utilisateurs", "Écran, touches et rôle des applications proposées par la communauté (dépôt fusion-community)", "guide")
     s += [Paragraph(fix("Applications <b>non vérifiées par F4HWN</b>, publiées par leurs auteurs pour Fusion v6.3.0. Liseré <font color='#1B9E3E'><b>vert</b></font> : l'application ne fait que recevoir, d'après sa description ; "
                         "liseré <font color='#D32F2F'><b>rouge</b></font> : elle peut émettre ou on ne le sait pas. Les touches non indiquées restent à compléter."), _S("lg2", 7, 9.5)), Spacer(1, 2.5 * mm)]
     rows = []

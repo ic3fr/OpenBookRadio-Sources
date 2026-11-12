@@ -116,7 +116,7 @@ add("style.css", CSS, "text/css")
 pres = f"""<h1>Booklet: overlay applications</h1>
 <p><b>OpenBookRadio · Radio Listening Guide</b></p>
 <p>UV-K1 · UV-K5 V3 — all the overlay applications from F4HWN (Labs) and from the community, with their screen, keys and role.</p>
-<p>Taken from the UV-K1 / UV-K5 V3 annex of the “Radio Listening Guide” (OpenBookRadio): sheets K17 to K21b. The sheet numbers quoted refer to the full book (PDF).</p>
+<p>Taken from the UV-K1 / UV-K5 V3 annex of the “Radio Listening Guide” (OpenBookRadio): sheets K17 to K22. The sheet numbers quoted refer to the full book (PDF).</p>
 <div class="note"><p><b>Receive or transmit.</b> Each application is marked <b>“Receive only”</b> or <b>“TRANSMITS: licence required”</b>. On a color e-reader, the screen frame is green (receive) or red (transmit). Applications that transmit require an amateur radio callsign or an authorized use.</p></div>
 <p><b>Keys.</b> {rl2x(c15.CAP)}</p>
 <p class="small">Version {VER} · Free, non-commercial, not for sale · Creative Commons BY-NC-SA 4.0 licence. Author of the guide: Aymeric (ic3ric4), documentation written with the help of an AI. Applications and logos: F4HWN and the authors credited.</p>"""
@@ -167,12 +167,12 @@ for key, names in zip(c15.SHEET_KEYS, c15._chunks()):
     body = f"<h1>{html.escape(t)}</h1>" + "".join(card(n) for n in names)
     add(f"{key.lower()}.xhtml", page(t, body), "application/xhtml+xml", sp=True, title=f"{key} · {c15._title(names[0])} to {c15._title(names[-1])}")
 
-body = ("<h1>Sheet K21b · Overlay: user apps</h1>"
+body = ("<h1>Sheet K22 · Overlay: user apps</h1>"
         "<p>Apps <b>not checked by F4HWN</b>, published by their authors for Fusion v6.3.0. “Receive only” according to their description; "
         "“may transmit” when they can transmit or when we do not know. Keys not given are still to be completed.</p>"
         + "".join(card(c[1], c) for c in c15.COMMUNITY)
         + "<p class=\"small\">Sources: github.com/armel/fusion-community repository and its apps.json list; the authors keep the rights to their apps.</p>")
-add("k21b.xhtml", page("Sheet K21b", body), "application/xhtml+xml", sp=True, title="K21b · User apps")
+add("k22.xhtml", page("Sheet K22", body), "application/xhtml+xml", sp=True, title="K22 · User apps")
 
 # ---------------------------------------------------------------- 4e de couverture
 add("images/back.jpg", jpg(SCR + "covers/back_v7_sans_logos.jpg", maxw=1024, q=82), "image/jpeg")

@@ -12,7 +12,7 @@ def story():
     s += [Note("En bref.",
                "Cette radio reçoit les stations en <b>modulation d'amplitude</b> (ondes moyennes, 530 à 1600 kHz) avec une bobine, un condensateur variable, une diode et un seul transistor. "
                "Elle ne se branche à rien d'autre qu'une antenne filaire, une prise de terre et deux piles. C'est un montage d'école : fiable, réparable, et utile pour comprendre le principe de toute radio. "
-               "Les émetteurs AM sont aujourd'hui peu nombreux en Europe : vérifie ce qui émet encore près de chez toi (ondes courtes : fiche 10).")]
+               "Les émetteurs AM sont aujourd'hui peu nombreux en Europe : vérifie ce qui émet encore près de chez toi (ondes courtes : fiche 12).")]
     s += [Sp(3), H("Schéma électrique"), Img("am_schema.png", width=FW, max_h=74 * mm, caption="Schéma redessiné pour ce guide. Le circuit L1 + C1 choisit la station, D1 détecte, Q1 amplifie.")]
     s += [Note("Une correction par rapport au schéma d'origine.",
                "Le schéma d'origine annonçait une radio « sans alimentation externe » avec un transistor : un transistor a besoin d'une pile pour amplifier. "
@@ -53,7 +53,7 @@ def story():
     s += [Sp(3)] + NotesBox(2, "Notes personnelles (stations reçues, réglages, variantes)")
 
     # ------------------------------------------------------------------ 54
-    s += [P("Pour approfondir : résonance (fiche 41), condensateurs (fiche 43), bobines (fiche 44), diodes et transistors (fiche 45).", st_cap)]
+    s += [P("Pour approfondir : résonance (fiche 50), condensateurs (fiche 54), bobines (fiche 55), diodes et transistors (fiche 56).", st_cap)]
     s += Fiche("diy12", 10, "DIY12", "Radio multibande : AM, ondes courtes, BLU et CW", "Une radio sans circuit intégré : principe, oscillateur et mise au point par étapes", BADGE)
     s += [Note("En bref.",
                "Cette fiche décrit une radio à <b>composants discrets</b> (transistors, diodes, bobines) qui reçoit l'AM, les <b>ondes courtes</b> et la <b>BLU</b> (USB / LSB, SSB) ou le <b>CW</b>. "
@@ -96,21 +96,21 @@ def story():
     s += [Note("Limites.", "Cette radio a une sensibilité et une sélectivité modestes, et le VFO dérive avec la température : une radio à circuit intégré fait mieux, la fiche DIY13 en est l'exemple. Elle sert surtout à comprendre, à s'entraîner et à dépanner.")]
     s += [H("Améliorer la voie ondes courtes")]
     s += Bul([
-        "<b>Filtre de bande à l'entrée</b> : deux circuits LC accordés sur la bande (par exemple 7,0 à 7,2 MHz pour le 40 m, fiche 41), entre l'antenne et le mélangeur. Il arrête les stations puissantes hors bande, qui saturent un mélangeur à diodes le soir.",
+        "<b>Filtre de bande à l'entrée</b> : deux circuits LC accordés sur la bande (par exemple 7,0 à 7,2 MHz pour le 40 m, fiche 50), entre l'antenne et le mélangeur. Il arrête les stations puissantes hors bande, qui saturent un mélangeur à diodes le soir.",
         "<b>Préampli à JFET en grille commune</b> (J310) : le signal entre par la source, la grille est à la masse. Son entrée est proche de 50 Ω sans réglage, il est très stable et ne s'emballe pas. Il apporte environ 10 dB : utile avec une petite antenne, inutile (et même gênant) avec un long fil.",
         "<b>Mélangeur tout fait</b> : un mélangeur à diodes en boîtier (types SBL-1 ou TUF-1) remplace l'anneau de diodes et ses deux tores ; il est plus équilibré, donc moins de ronflement et de stations AM parasites.",
         "<b>Ordre de montage</b> : filtre de bande → préampli (option) → mélangeur → filtre passe-bas audio → amplificateur audio. Mets un atténuateur ou un potentiomètre de gain HF avant le mélangeur si les stations fortes déforment le son.",
-        "<b>Fréquences pour s'entraîner</b> : CW autour de 7030 kHz, BLU (LSB) autour de 7090 kHz, FT8 sur 7074 kHz (fiche 9).",
+        "<b>Fréquences pour s'entraîner</b> : CW autour de 7030 kHz, BLU (LSB) autour de 7090 kHz, FT8 sur 7074 kHz (fiche 11).",
     ])
     s += [P("Variantes décrites ici avec nos propres mots, d'après les principes classiques du récepteur à conversion directe. Pour aller plus loin : qrpedia.com (rubriques Receivers et RX front ends) et <i>Experimental Methods in RF Design</i> (ARRL).", st_cap)]
     s += [Sp(3)] + NotesBox(3, "Notes personnelles (bobinages, valeurs mesurées, essais)")
 
     # ------------------------------------------------------------------ 55
-    s += [P("Pour approfondir : résonance et VFO (fiche 41), bobine de 8 µH sur tore (fiche 44), JFET et diodes du mélangeur (fiche 45), montage sur plan de masse (fiche 48).", st_cap)]
+    s += [P("Pour approfondir : résonance et VFO (fiche 50), bobine de 8 µH sur tore (fiche 55), JFET et diodes du mélangeur (fiche 56), montage sur plan de masse (fiche 59).", st_cap)]
     s += Fiche("diy13", 10, "DIY13", "Radio FM / AM / OC avec Si4732 et ESP32", "Un récepteur compact à écran : câblage, bibliothèque, antennes et réglages", BADGE)
     s += [Note("En bref.",
                "Le <b>Si4732</b> est un récepteur radio presque complet dans une puce : FM, ondes longues, moyennes et courtes, avec RDS. Un <b>ESP32</b> (ou un Arduino) le commande par le bus I2C et pilote un écran et un encodeur. "
-               "C'est la voie la plus simple pour une radio FM / AM / OC fiable, et c'est la même puce que le module ajouté à l'UV-K1 (fiche K06). Elle ne reçoit pas les signaux VHF aviation ni le numérique : pour cela, voir les fiches 3 et 12.")]
+               "C'est la voie la plus simple pour une radio FM / AM / OC fiable, et c'est la même puce que le module ajouté à l'UV-K1 (fiche K06). Elle ne reçoit pas les signaux VHF aviation ni le numérique : pour cela, voir les fiches 3 et 14.")]
     s += [Sp(3), H("Câblage"), Img("esp_cablage.png", width=FW, max_h=112 * mm, caption="Schéma dessiné pour ce guide : découplage au plus près du Si4732, rappels I2C, audio par deux condensateurs de 1 µF. Les numéros de broches sont ceux du programme du kit ; ils se changent en tête du programme.")]
     s += [Note("Deux corrections par rapport au schéma d'origine.",
                "L'audio ne passe <b>pas</b> par le convertisseur de l'ESP32 : le Si4732 produit lui-même du son analogique sur ses sorties LOUT et ROUT, qui vont à l'amplificateur par deux condensateurs de 1 µF. "
@@ -144,7 +144,7 @@ def story():
     s += [P("Le programme écrit pour ce guide (environ 380 lignes, trop long pour être imprimé ici) est dans le kit : dossier <b>Kit/Programmes/DIY13_Radio_Si4732</b> du ZIP du livre, fichier DIY13_Radio_Si4732.ino, sous la même licence que le livre. "
             "Il fait FM avec RDS, GO, PO, ondes courtes (bandes de radiodiffusion, bandes radioamateur et CB) en AM, LSB et USB, avec recherche automatique, filtres, pas, volume, niveau reçu et tension de la batterie ; il garde les réglages en mémoire.")]
     s += Bul([
-        "<b>Installer</b> : dans l'Arduino IDE, ajoute les cartes ESP32 (gestionnaire de cartes, « esp32 » d'Espressif), puis les bibliothèques <b>PU2CLR SI4735</b> (Ricardo Caratti, licence MIT, avec le correctif BLU), <b>Adafruit SSD1306</b> et <b>Adafruit GFX</b>. Sans Internet : garde ces fichiers dans le kit hors ligne (fiche 7 bis).",
+        "<b>Installer</b> : dans l'Arduino IDE, ajoute les cartes ESP32 (gestionnaire de cartes, « esp32 » d'Espressif), puis les bibliothèques <b>PU2CLR SI4735</b> (Ricardo Caratti, licence MIT, avec le correctif BLU), <b>Adafruit SSD1306</b> et <b>Adafruit GFX</b>. Sans Internet : garde ces fichiers dans le kit hors ligne (fiche 9).",
         "<b>Téléverser</b> : carte « ESP32 Dev Module », port USB de la carte, puis Téléverser. Interrupteur de la batterie coupé pendant ce temps.",
         "<b>Adapter</b> : les broches, l'adresse de l'écran et le sens du BFO se changent dans les premières lignes. L'adresse I2C du Si4732 (0x11 ou 0x63 selon la broche SEN du module) est trouvée seule.",
         "<b>Message « Si4732 absent ! »</b> : vérifie l'alimentation 3,3 V, SDA, SCL et RST, puis les rappels I2C.",

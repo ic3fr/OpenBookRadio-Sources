@@ -116,7 +116,7 @@ add("style.css", CSS, "text/css")
 pres = f"""<h1>Livret : les applications overlay</h1>
 <p><b>OpenBookRadio · Guide d'écoute radio</b></p>
 <p>UV-K1 · UV-K5 V3 — toutes les applications overlay de F4HWN (Labs) et de la communauté, avec leur écran, leurs touches et leur rôle.</p>
-<p>Extrait de l'annexe UV-K1 / UV-K5 V3 du « Guide d'écoute radio » (OpenBookRadio) : fiches K17 à K21b. Les numéros de fiche cités renvoient au livre complet (PDF).</p>
+<p>Extrait de l'annexe UV-K1 / UV-K5 V3 du « Guide d'écoute radio » (OpenBookRadio) : fiches K17 à K22. Les numéros de fiche cités renvoient au livre complet (PDF).</p>
 <div class="note"><p><b>Réception ou émission.</b> Chaque application porte la mention <b>« Réception seule »</b> ou <b>« ÉMET : licence requise »</b>. Sur une liseuse en couleur, le cadre de l'écran est vert (réception) ou rouge (émission). Les applications qui émettent exigent un indicatif radioamateur ou un usage autorisé.</p></div>
 <p><b>Touches.</b> {rl2x(c15.CAP)}</p>
 <p class="small">Version {VER} · Gratuit, non commercial, ne pas vendre · licence Creative Commons BY-NC-SA 4.0. Auteur du guide : Aymeric (ic3ric4), documentation rédigée à l'aide d'une IA. Applications et logos : F4HWN et les auteurs cités.</p>"""
@@ -167,12 +167,12 @@ for key, names in zip(c15.SHEET_KEYS, c15._chunks()):
     body = f"<h1>{html.escape(t)}</h1>" + "".join(card(n) for n in names)
     add(f"{key.lower()}.xhtml", page(t, body), "application/xhtml+xml", sp=True, title=f"{key} · {c15._title(names[0])} à {c15._title(names[-1])}")
 
-body = ("<h1>Fiche K21b · Overlay : applications des utilisateurs</h1>"
+body = ("<h1>Fiche K22 · Overlay : applications des utilisateurs</h1>"
         "<p>Applications <b>non vérifiées par F4HWN</b>, publiées par leurs auteurs pour Fusion v6.3.0. « Réception seule » d'après leur description ; "
         "« émission possible » quand elles peuvent émettre ou qu'on ne le sait pas. Les touches non indiquées restent à compléter.</p>"
         + "".join(card(c[1], c) for c in c15.COMMUNITY)
         + "<p class=\"small\">Sources : dépôt github.com/armel/fusion-community et sa liste apps.json ; les auteurs gardent les droits de leur application.</p>")
-add("k21b.xhtml", page("Fiche K21b", body), "application/xhtml+xml", sp=True, title="K21b · Applications des utilisateurs")
+add("k22.xhtml", page("Fiche K22", body), "application/xhtml+xml", sp=True, title="K22 · Applications des utilisateurs")
 
 # ---------------------------------------------------------------- 4e de couverture
 add("images/back.jpg", jpg(SCR + "covers/back_v7_sans_logos.jpg", maxw=1024, q=82), "image/jpeg")

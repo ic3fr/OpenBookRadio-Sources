@@ -4,12 +4,12 @@ from lib import *
 
 def story():
     s = []
-    # ------------------------------------------------------------------ FICHE 16
-    s += Fiche("16", 3, "16", "AIS et ATIS", "Identification des navires par radio VHF : AIS et ATIS", "vérifié en ligne")
+    # ------------------------------------------------------------------ FICHE 19
+    s += Fiche("19", 3, "19", "AIS et ATIS", "Identification des navires par radio VHF : AIS et ATIS", "vérifié en ligne")
     s += [Note("En bref.",
                "L'AIS est un système d'identification et de localisation des navires par radio VHF. Chaque émetteur diffuse automatiquement, en clair, son identité, sa position, sa route et sa vitesse. "
                "Le but : éviter les collisions, aider les autorités à suivre le trafic et faciliter le sauvetage en mer. L'emport est rendu obligatoire par la convention SOLAS (OMI) pour les navires de commerce concernés depuis 2002, avec une mise en place progressive jusqu'en 2004."),
-          Sp(4), Kpi([("2 canaux", "161,975 et 162,025 MHz"), ("9600 bit/s", "GMSK, canaux de 25 kHz"), ("2250", "créneaux par minute et par canal"), ("9 chiffres", "identifiant MMSI (fiche 17)")])]
+          Sp(4), Kpi([("2 canaux", "161,975 et 162,025 MHz"), ("9600 bit/s", "GMSK, canaux de 25 kHz"), ("2250", "créneaux par minute et par canal"), ("9 chiffres", "identifiant MMSI (fiche 20)")])]
     s += [H("Comment ça circule"), Img("p28_0.png", width=FW * 0.95),
           P("Il n'y a pas de destinataire : tous les émetteurs (navires, stations de base, bouées) diffusent et tous les récepteurs à portée décodent. Les stations côtières relaient les données vers les centres de trafic ; les satellites en orbite basse captent les mêmes signaux au-dessus des océans.")]
     s += [H("Les classes d'équipement"), Tab([
@@ -37,7 +37,7 @@ def story():
         "Le bit stuffing insère un 0 après cinq 1 consécutifs, pour que le fanion de trame (01111110, soit 7E en hexadécimal) n'apparaisse jamais par hasard dans les données.",
     ])
     s += [H("Identifier un émetteur : le MMSI"),
-          P("Le MMSI compte 9 chiffres ; les trois premiers (MID) donnent le pays pour un navire. Les formats complets (navire, station côtière, aide à la navigation, balises AIS-SART) et la liste des MID sont dans la fiche 17.")]
+          P("Le MMSI compte 9 chiffres ; les trois premiers (MID) donnent le pays pour un navire. Les formats complets (navire, station côtière, aide à la navigation, balises AIS-SART) et la liste des MID sont dans la fiche 20.")]
     s += [H("Partage du temps : TDMA"), Img("p30_0.png", width=FW * 0.95)]
     s += Bul([
         "<b>SOTDMA</b> (classe A) : chaque station choisit un créneau libre et annonce ses créneaux futurs dans le champ d'état radio. Les stations sont synchronisées sur l'heure UTC, en général via le GPS.",
@@ -77,7 +77,7 @@ def story():
         Note("À savoir.", "Émettre est une autre affaire que recevoir : il faut un équipement agréé et un MMSI attribué, et diffuser de fausses positions ou de fausses balises est illégal et dangereux. Les données sont saisies par les équipages : elles peuvent être erronées ou absentes (AIS éteint), il ne faut pas s'y fier seul pour naviguer.")]
     s += [H("Bonus : l'ATIS des voies navigables"),
           P("Sur les fleuves et canaux européens, un autre système d'identification coexiste avec l'AIS : l'ATIS (Automatic Transmitter Identification System). Au lieu d'émettre en continu comme l'AIS, le bateau envoie une courte rafale numérique à chaque relâchement du bouton d'émission (PTT) d'une communication vocale VHF, sur le même canal. "
-            "Elle permet d'identifier qui vient de parler. Ne pas confondre avec l'ATIS aéronautique, le message vocal d'information des aéroports (fiche 12)."),
+            "Elle permet d'identifier qui vient de parler. Ne pas confondre avec l'ATIS aéronautique, le message vocal d'information des aéroports (fiche 14)."),
           Sp(3), Tab([
               ["", "AIS", "ATIS"],
               ["Usage", "Mondial, navires de mer", "Voies navigables intérieures européennes"],
@@ -103,8 +103,8 @@ def story():
               ["EXIT", "Quitte l'application"],
           ], [2, 6])]
 
-    # ------------------------------------------------------------------ FICHE 17
-    s += Fiche("17", 3, "17", "DSC, MMSI et NAVTEX", "Appel sélectif numérique (UIT-R M.493) et avis aux navigateurs : signal, codes, réglages", "valeurs de mémoire")
+    # ------------------------------------------------------------------ FICHE 20
+    s += Fiche("20", 3, "20", "DSC, MMSI et NAVTEX", "Appel sélectif numérique (UIT-R M.493) et avis aux navigateurs : signal, codes, réglages", "valeurs de mémoire")
     s += [H("DSC (Digital Selective Calling) : signaux par bande"), Tab([
         ["Bande", "Fréquence(s)", "Modulation", "Tons audio", "Débit", "Remarque"],
         ["VHF canal 70", "156,525 MHz", "FM, AFSK", "1300 Hz / 2100 Hz", "1200 baud", "Détresse, urgence, sécurité, appels individuels ou de groupe. Pas de phonie sur ce canal."],
@@ -131,7 +131,7 @@ def story():
         "<b>VHF (canal 70)</b> : UV-K1 sur 156,525 MHz en FM. Tu entends un bref « bzzz » de quelques secondes (1200 baud, deux tons rapides). Un décodeur sur PC ou smartphone, alimenté par l'audio, lit le message.",
         "<b>HF</b> : USB ou LSB, tons à 1615 et 1785 Hz (centre vers 1700 Hz). La fréquence exacte du dial se règle 1700 Hz sous la porteuse indiquée, en USB.",
         "<b>Décodeurs</b> : YADD (Yet Another DSC Decoder) et MultiPSK sous Windows ; pour un décodeur maison, même approche que pour NAVTEX : détection FSK, synchro sur le dot pattern, vote DX / RX, vérification des 3 bits de contrôle. À vérifier : disponibilité de ces logiciels.",
-        "Si tu décodes une vraie détresse (format 112), note le MMSI, la position et l'heure, puis préviens le CROSS (196) ou le 112 si aucun accusé de réception n'est entendu (fiche 24).",
+        "Si tu décodes une vraie détresse (format 112), note le MMSI, la position et l'heure, puis préviens le CROSS (196) ou le 112 si aucun accusé de réception n'est entendu (fiche 27).",
     ])
     s += [H("MMSI et MID : lire un identifiant maritime"), Tab([
         ["Type d'identifiant", "Format", "Exemple / remarque"],
@@ -139,8 +139,8 @@ def story():
         ["Station côtière", "00 + MID + 4 chiffres", "00 226 1234 (France)"],
         ["Groupe de navires", "0 + MID + 5 chiffres", "Appel d'un groupe"],
         ["Aéronef SAR", "111 + MID + 3 chiffres", "Recherche et sauvetage aéronautique"],
-        ["Aide à la navigation (AtoN)", "99 + MID + 4 chiffres", "Bouée, balise (fiche 16)"],
-        ["AIS-SART / MOB AIS / EPIRB-AIS", "970 / 972 / 974 + 6 chiffres", "Appareils de détresse AIS (fiche 25)"],
+        ["Aide à la navigation (AtoN)", "99 + MID + 4 chiffres", "Bouée, balise (fiche 19)"],
+        ["AIS-SART / MOB AIS / EPIRB-AIS", "970 / 972 / 974 + 6 chiffres", "Appareils de détresse AIS (fiche 28)"],
     ], [2.2, 2.2, 3.4]), Sp(3),
         Tab([["MID courants", ""],
              ["France", "226, 227, 228"], ["Royaume-Uni", "232 à 235"], ["Allemagne", "211, 218"], ["Espagne", "224, 225"], ["Italie", "247"],

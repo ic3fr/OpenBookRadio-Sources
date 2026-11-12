@@ -285,7 +285,7 @@ fiw = 60 + 1.4648 * syw[(tw * bdw).astype(int)]; xw = fm_from_freq(fiw, fw) * ((
 xw += 0.6 * fm_from_freq(52 + 1.4648 * rng.integers(0, 4, int(Dw * bdw) + 2)[(tw * bdw).astype(int)], fw) * ((tw > 12) & (tw < 122.6))
 plot("WSPR", xw, fw, (np.arange(31), 1.4648 * np.append(syw[:30], syw[29])), "freq", (45, 70), 512, 64, "mod_wspr.png", step=True, pad=4)
 
-# 29. Texte dans le waterfall : chaque ligne d'une image devient un groupe de tonalités (« spectrum painting », fiche 33)
+# 29. Texte dans le waterfall : chaque ligne d'une image devient un groupe de tonalités (« spectrum painting », fiche 40)
 from PIL import Image, ImageDraw, ImageFont
 img = Image.new("L", (120, 28), 0); ImageDraw.Draw(img).text((6, 4), "OBR 73", fill=255, font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 20))
 bm = np.array(img)[::-1].T  # colonnes = fréquences, lignes = temps (le haut du texte s'émet en premier)

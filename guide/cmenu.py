@@ -27,7 +27,7 @@ def story():
         ["Step", "Pas de fréquence (UP / DOWN avancent de ce pas)", "0,01 à 500 kHz", "12,5 (PMR, marine) · 25 ou 8,33 (aviation) · 9 ou 10 (PO)"],
         ["Power", "Puissance d'émission", "USER, LOW 1 à 5, MID, HIGH", "sans effet en écoute"],
         ["SetPwr", "Valeur de la puissance USER", "&lt; 20 mW à 5 W", "—"],
-        ["RxDCS / RxCTCS", "Code DCS ou sous-ton CTCSS attendu pour ouvrir le squelch ; * SCAN dans ce menu cherche le code reçu", "OFF ou un code", "OFF pour tout entendre (fiche 8)"],
+        ["RxDCS / RxCTCS", "Code DCS ou sous-ton CTCSS attendu pour ouvrir le squelch ; * SCAN dans ce menu cherche le code reçu", "OFF ou un code", "OFF pour tout entendre (fiche 10)"],
         ["TxDCS / TxCTCS", "Code ou sous-ton envoyé en émission", "OFF ou un code", "—"],
         ["TxODir / TxOffs", "Sens et valeur du décalage d'émission (relais)", "OFF, +, − · MHz", "—"],
         ["W/N · SetNFM", "Largeur de bande · finesse de la FM étroite", "WIDE / NARROW · NARROW / NARROWER", "NARROW en PMR et radioamateur ; WIDE pour la FM large"],
@@ -88,13 +88,13 @@ def story():
         ["UPCode · DWCode", "Code DTMF de début · de fin d'émission", "jusqu'à 16 caractères", "—"],
         ["D ST", "Entendre ses propres tonalités DTMF", "OFF / ON", "—"],
         ["D Prel", "Préchargement avant le DTMF", "× 10 ms", "—"],
-        ["D Live", "Affiche les codes DTMF reçus au milieu de l'écran", "OFF / ON", "ON pour lire les codes entendus (fiche 8)"],
+        ["D Live", "Affiche les codes DTMF reçus au milieu de l'écran", "OFF / ON", "ON pour lire les codes entendus (fiche 10)"],
     ])
 
     s += [CondPageBreak(60 * mm), H("Menu caché (Service)")]
     s += [Note("Attention.",
                "Il s'ouvre en maintenant <b>PTT + touche latérale 1</b> à l'allumage, puis apparaît dans la catégorie <b>Service</b> et à la fin de All. "
-               "<b>F Lock</b> règle les bandes où l'émission est autorisée : n'émets que dans le cadre de ta licence (fiche R01). <b>Reset ALL</b> efface aussi tous les canaux : sauvegarde avant (fiche 7).")]
+               "<b>F Lock</b> règle les bandes où l'émission est autorisée : n'émets que dans le cadre de ta licence (fiche R01). <b>Reset ALL</b> efface aussi tous les canaux : sauvegarde avant (fiche 8).")]
     s += [Tab([["Menu", "Rôle", "Valeurs", "Conseil"],
                ["F Lock", "Plan des bandes d'émission", "DEFAULT+, FCC HAM, CA HAM, CE HAM, GB HAM, PMR 446, GMRS FRS MURS, DISABLE ALL, UNLOCK ALL…", "CE HAM (144-146, 430-440) en Europe"],
                ["350 En", "Réception de la bande 350 MHz", "OFF / ON", "—"],

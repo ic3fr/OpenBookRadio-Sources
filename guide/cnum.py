@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fiches 37 (POCSAG) et 38 (voix numérique), à la fin du chapitre 7 « Modes DATA et images »."""
+"""Fiches 45 (POCSAG) et 38 (voix numérique), à la fin du chapitre 7 « Modes DATA et images »."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
@@ -7,7 +7,7 @@ CH = 6
 
 
 def f37():
-    s = Fiche("37", CH, "37", "POCSAG : les messageurs",
+    s = Fiche("45", CH, "45", "POCSAG : les messageurs",
               "Le protocole des bipeurs : signal, structure, où l'entendre, décodage dans la radio et avec une clé SDR",
               "vérifié en partie")
     s += [Note("C'est quoi ?",
@@ -31,7 +31,7 @@ def f37():
     s += [Tab([
         ["Usage", "Fréquence", "Remarque"],
         ["DAPNET (radioamateurs)", "439,9875 MHz", "réseau libre de messages radioamateur (Allemagne, Pays-Bas, Belgique, Suisse, et relais locaux) ; à l'écouter sans souci"],
-        ["P2000 (Pays-Bas)", "169,650 MHz", "bipeurs des secours néerlandais, protocole FLEX : application communautaire FLEX RX (fiche K21b)"],
+        ["P2000 (Pays-Bas)", "169,650 MHz", "bipeurs des secours néerlandais, protocole FLEX : application communautaire FLEX RX (fiche K22)"],
         ["Messageurs professionnels", "bandes VHF (vers 146 à 170 MHz) et UHF (vers 440 à 470 MHz) selon les pays", "fréquences à relever au spectre (fiche K08) ou au waterfall ; contenu privé"],
     ], [2.2, 2.4, 3.4])]
     s += [Note("La loi.", "Les messages professionnels (secours, santé, entreprises) relèvent du secret des correspondances : on peut reconnaître le signal, mais <b>ni noter, ni garder, ni diffuser</b> le contenu. "
@@ -56,7 +56,7 @@ def f37():
 
 
 def f38():
-    s = Fiche("38", CH, "38", "Voix numérique : DMR, D-STAR, Fusion, M17…",
+    s = Fiche("46", CH, "46", "Voix numérique : DMR, D-STAR, Fusion, M17…",
               "Reconnaître les modes de phonie numérique, savoir ce qu'on peut écouter, et avec quoi",
               "vérifié en partie")
     s += [Note("En bref.",
@@ -72,7 +72,7 @@ def f38():
         ["C4FM / System Fusion", "4FSK, AMBE+2 (Yaesu)", "12,5 kHz", "radioamateurs (relais Wires-X)", "souffle continu, proche du DMR sans le hachage"],
         ["NXDN · dPMR", "4FSK étroit (FDMA)", "6,25 kHz", "professionnels ; dPMR en PMR446 numérique (446,1 à 446,2 MHz)", "souffle fin et continu"],
         ["P25", "C4FM, IMBE ou AMBE+2", "12,5 kHz", "secours d'Amérique du Nord", "souffle continu"],
-        ["TETRA · TETRAPOL", "TETRA : π/4-DQPSK, 4 voies TDMA ; TETRAPOL : GMSK", "25 kHz · 12,5 kHz", "secours et réseaux publics (en France : 380 à 400 MHz, fiche 24)", "bloc bruité permanent ; chiffré"],
+        ["TETRA · TETRAPOL", "TETRA : π/4-DQPSK, 4 voies TDMA ; TETRAPOL : GMSK", "25 kHz · 12,5 kHz", "secours et réseaux publics (en France : 380 à 400 MHz, fiche 27)", "bloc bruité permanent ; chiffré"],
         ["M17", "4FSK, vocodeur libre Codec2", "9 kHz", "radioamateurs : projet ouvert et sans brevet", "souffle continu"],
     ], [1.3, 1.9, 0.9, 2.2, 1.7])]
 
@@ -87,7 +87,7 @@ def f38():
     s += [Tab([
         ["Bande", "Ce qu'on trouve"],
         ["2 m et 70 cm radioamateur", "relais DMR, D-STAR et Fusion, souvent reliés à Internet ; listes des relais sur les sites des associations (REF en France)"],
-        ["PMR446", "446,1 à 446,2 MHz : canaux numériques dPMR et DMR Tier 1 (fiche 11)"],
+        ["PMR446", "446,1 à 446,2 MHz : canaux numériques dPMR et DMR Tier 1 (fiche 13)"],
         ["Professionnels", "VHF et UHF : souvent chiffrés ; leur contenu est protégé, même quand il ne l'est pas"],
     ], [2.4, 5.6])]
     s += [Note("La loi.", "Écouter les relais radioamateur est libre. Les communications professionnelles et de sécurité relèvent du secret des correspondances : "

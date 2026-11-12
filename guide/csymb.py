@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fiche 41 bis : les symboles des composants électroniques (lire un schéma).
+"""Fiche 51 : les symboles des composants électroniques (lire un schéma).
 Symboles dessinés par le code (vectoriels), d'après les conventions IEC 60617, avec les variantes américaines courantes.
 Les noms sont dans le dictionnaire NOMS, une entrée par langue : la version de chaque langue prend ses noms."""
 from lib import *
@@ -359,7 +359,7 @@ class SymGrid(Flowable):
 
 def story():
     s = []
-    s += Fiche("41bis", 11, "41 bis", "Symboles électroniques : lire un schéma",
+    s += Fiche("51", 11, "51", "Symboles électroniques : lire un schéma",
                "Les symboles des composants du guide, avec leur repère sur les schémas",
                "symboles IEC 60617, variantes US")
     s += [Note("En bref.",
@@ -369,6 +369,6 @@ def story():
         s += [CondPageBreak(32 * mm), H(grp if LG == "fr" else GROUP_EN[grp]), SymGrid(items), Sp(2)]
     s += [Note("Pour lire un schéma.",
                "Deux fils qui se croisent ne sont reliés que s'il y a un <b>point</b>. Les flèches des diodes et des transistors montrent le sens conventionnel du courant (du + vers le −). "
-               "Le <b>+</b> d'une alimentation est souvent en haut du dessin et la masse en bas. Les valeurs s'écrivent à côté du repère, souvent avec la lettre à la place de la virgule : 4k7 = 4,7 kΩ, 2R2 = 2,2 Ω, 100n = 100 nF (fiches 42 et 43). "
-               "Les brochages réels (ordre des pattes d'un transistor, d'un régulateur) ne se lisent pas sur le symbole : vérifie la fiche technique du composant (fiche 45).")]
+               "Le <b>+</b> d'une alimentation est souvent en haut du dessin et la masse en bas. Les valeurs s'écrivent à côté du repère, souvent avec la lettre à la place de la virgule : 4k7 = 4,7 kΩ, 2R2 = 2,2 Ω, 100n = 100 nF (fiches 53 et 54). "
+               "Les brochages réels (ordre des pattes d'un transistor, d'un régulateur) ne se lisent pas sur le symbole : vérifie la fiche technique du composant (fiche 56).")]
     return s

@@ -17,9 +17,9 @@ def story():
     s += [H("Plan A : le bon câble USB-C")]
     s += Bul([
         "Beaucoup de câbles USB-C fournis avec des appareils ne font que <b>charger</b> : ils n'ont pas les fils de données. Avec eux, l'ordinateur ne voit rien.",
-        "<b>Le test</b> : branche la radio allumée normalement. Sous Windows, un nouveau port COM apparaît dans le Gestionnaire de périphériques ; sous Linux, un /dev/ttyACM0 (commande <i>ls /dev/ttyACM*</i>). UV Studio (fiche 7) propose alors le port. Rien ne s'affiche : change de câble.",
-        "Garde un câble court et de bonne qualité, et un de rechange dans le kit hors ligne (fiche 7 bis). Marque-le (adhésif de couleur) pour ne pas le confondre avec un câble de charge.",
-        "Le flashage du firmware avec UV Studio passe par l'USB-C, en mode DFU (fiche 7). Le câble double jack sert surtout à la programmation des canaux avec CHIRP.",
+        "<b>Le test</b> : branche la radio allumée normalement. Sous Windows, un nouveau port COM apparaît dans le Gestionnaire de périphériques ; sous Linux, un /dev/ttyACM0 (commande <i>ls /dev/ttyACM*</i>). UV Studio (fiche 8) propose alors le port. Rien ne s'affiche : change de câble.",
+        "Garde un câble court et de bonne qualité, et un de rechange dans le kit hors ligne (fiche 9). Marque-le (adhésif de couleur) pour ne pas le confondre avec un câble de charge.",
+        "Le flashage du firmware avec UV Studio passe par l'USB-C, en mode DFU (fiche 8). Le câble double jack sert surtout à la programmation des canaux avec CHIRP.",
     ])
     s += [CondPageBreak(95 * mm), H("Plan B : le câble double jack à fabriquer")]
     s += [Img("cable_prog.png", width=FW, max_h=85 * mm,
@@ -47,15 +47,15 @@ def story():
         "<b>2. Soude</b> trois fils : TXD vers le manchon 3,5 mm, RXD vers la bague 2,5 mm, GND vers le manchon 2,5 mm. Rien d'autre. Gaine chaque soudure.",
         "<b>3. Contrôle</b> au multimètre : aucun court-circuit entre les contacts d'une même fiche, ni entre les deux fiches (sauf par le module).",
         "<b>4. Installe le pilote</b> du module si l'ordinateur le demande (CP210x, CH34x ou FTDI, sur le site du fabricant de la puce). Sous Linux, il est déjà dans le système ; ajoute ton utilisateur au groupe « dialout ».",
-        "<b>5. Essaie</b> avec CHIRP (fiche 6) : Radio → Télécharger depuis la radio, en choisissant le port du module et le pilote qui va avec le firmware de ta radio. Radio allumée, volume bas, fiches enfoncées à fond.",
+        "<b>5. Essaie</b> avec CHIRP (fiche 7) : Radio → Télécharger depuis la radio, en choisissant le port du module et le pilote qui va avec le firmware de ta radio. Radio allumée, volume bas, fiches enfoncées à fond.",
         "<b>6. Ça ne répond pas ?</b> Échange les fils TXD et RXD : beaucoup de modules ont ces deux noms inversés. Vérifie ensuite que les fiches sont bien enfoncées, puis le cavalier 3,3 V.",
     ])
     s += [Note("Attention.",
                "<b>3,3 V, pas 5 V</b> : le microcontrôleur de la radio travaille en 3,3 V ; un module réglé en 5 V peut abîmer son entrée série. "
                "<b>Ne relie jamais VCC ni 3V3</b> à la radio : elle a sa batterie. "
                "Le manchon du jack 3,5 mm sert aussi au <b>PTT</b> sur ces prises : si la radio passe en émission quand tu branches le câble, débranche tout et vérifie le câblage (fil TXD relié à la masse par erreur, ou module non alimenté). "
-               "Fais tes essais avec une charge fictive (fiche 47) ou l'antenne d'origine et une fréquence permise.")]
-    s += [P("Le même câble double jack, avec un module CH340, CP210x, PL2303, FT232 ou CDC-ACM, relie aussi la radio à une tablette M5Stack Tab5 qui l'affiche et la pilote avec K1Viewer, à 38 400 bauds (fiche K22, branche v7 de Fusion).", st_cap)]
+               "Fais tes essais avec une charge fictive (fiche 58) ou l'antenne d'origine et une fréquence permise.")]
+    s += [P("Le même câble double jack, avec un module CH340, CP210x, PL2303, FT232 ou CDC-ACM, relie aussi la radio à une tablette M5Stack Tab5 qui l'affiche et la pilote avec K1Viewer, à 38 400 bauds (fiche K23, branche v7 de Fusion).", st_cap)]
     s += [H("Sans module : une carte Arduino Uno")]
     s += [P("Une Arduino Uno peut servir de pont USB-série : relie sa broche RESET à GND (le microcontrôleur s'arrête, seule la puce USB travaille). "
             "Les noms des broches sont alors <b>inversés</b> : la broche 0 (RX) envoie vers la radio, la broche 1 (TX) reçoit de la radio. "

@@ -48,7 +48,7 @@ ANT = [
     ]),
     ("DIY06", "4. ", "Antenne n° 4 : fil demi-onde (EFHW)", "HF 3 à 30 MHz · moyenne", [
         ["Fil rayonnant", "20,1 m pour le 40 m", "39,0 m pour le 80 m ; 10,0 m pour le 20 m ; fil de cuivre isolé"],
-        ["Transformateur d'impédance (unun) 49:1", "1", "tore FT140-43 ou FT240-43 ; 3 spires / 21 spires pour le 80 m, 2 / 14 possibles à partir du 40 m (calcul : fiche 44)"],
+        ["Transformateur d'impédance (unun) 49:1", "1", "tore FT140-43 ou FT240-43 ; 3 spires / 21 spires pour le 80 m, 2 / 14 possibles à partir du 40 m (calcul : fiche 55)"],
         ["Boîtier étanche", "1", "abrite l'unun"],
         ["Embase de connecteur", "1", "SO-239 sur le boîtier"],
         ["Contrepoids", "2 à 3 m", "fil relié à la masse de l'unun ; ou ferrites sur le coaxial"],

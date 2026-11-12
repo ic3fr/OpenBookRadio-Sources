@@ -4,7 +4,7 @@ from lib import *
 
 def story():
     s = []
-    s += Fiche("39", 7, "39", "Morse, alphabet, codes Q et CB, préfixes", "Aide-mémoire du radioamateur et de l'écouteur", "de mémoire, à vérifier")
+    s += Fiche("48", 7, "48", "Morse, alphabet, codes Q et CB, préfixes", "Aide-mémoire du radioamateur et de l'écouteur", "de mémoire, à vérifier")
     L = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
     mo = ["•—", "—•••", "—•—•", "—••", "•", "••—•", "——•", "••••", "••", "•———", "—•—", "•—••", "——",
           "—•", "———", "•——•", "——•—", "•—•", "•••", "—", "••—", "•••—", "•——", "—••—", "—•——", "——••"]
@@ -38,7 +38,7 @@ def story():
     s += Bul([
         "RST : R = lisibilité (1 à 5), S = force (1 à 9), T = tonalité (1 à 9, CW seulement). 599 = parfait en CW ; 59 en phonie.",
         "Appel type : CQ CQ CQ DE F4ABC F4ABC K ; réponse : F4ABC DE DL1XYZ K.",
-        "<b>Où écouter la CW</b> : bas de chaque bande (fiche 9). Fréquences de rendez-vous QRP (faible puissance) : 1836, 3560, 7030, 10 116, 14 060, 18 086, 21 060, 24 906, 28 060 kHz (plan de bandes IARU région 1) ; 50,096 et 144,060 MHz (qrpedia.com, d'après QRP ARCI). Ce sont des centres d'activité : écoute de part et d'autre.",
+        "<b>Où écouter la CW</b> : bas de chaque bande (fiche 11). Fréquences de rendez-vous QRP (faible puissance) : 1836, 3560, 7030, 10 116, 14 060, 18 086, 21 060, 24 906, 28 060 kHz (plan de bandes IARU région 1) ; 50,096 et 144,060 MHz (qrpedia.com, d'après QRP ARCI). Ce sont des centres d'activité : écoute de part et d'autre.",
     ])
     s += [Tab([
         ["Abr.", "Sens", "Abr.", "Sens", "Abr.", "Sens"],
@@ -67,9 +67,9 @@ def story():
         ["QRS", "Transmets plus lentement", "QTH", "Position, lieu"],
         ["QRT", "Cesse l'émission, fin de trafic", "QTR", "Heure exacte"],
     ], [0.8, 3.2, 0.8, 3.2], bold_first=True), Sp(2),
-        P("Un code Q suivi de « ? » est une question (QRZ ? = qui m'appelle ?). QNH, QFE, QFU, QDM et QDR sont des codes Q aéronautiques (fiche 12).", st_cap)]
+        P("Un code Q suivi de « ? » est une question (QRZ ? = qui m'appelle ?). QNH, QFE, QFU, QDM et QDR sont des codes Q aéronautiques (fiche 14).", st_cap)]
     s += [H("Code CB (codes 10 et jargon)"),
-          P("Sur la CB (27 MHz, canaux dans la fiche 11), on utilise les « codes 10 » venus des États-Unis, souvent mêlés au jargon. L'usage varie selon les régions et les groupes : ce sont des repères, pas une norme."),
+          P("Sur la CB (27 MHz, canaux dans la fiche 13), on utilise les « codes 10 » venus des États-Unis, souvent mêlés au jargon. L'usage varie selon les régions et les groupes : ce sont des repères, pas une norme."),
           Tab([
         ["Code", "Sens", "Code", "Sens"],
         ["10-1", "Réception mauvaise", "10-20", "Position (ta position ?)"],
@@ -96,7 +96,7 @@ def story():
         ["Radio check", "Demande de test de réception"],
         ["Mobile, base", "Station dans un véhicule, station fixe"],
     ], [2.4, 5.6]), Sp(2),
-        P("Valeurs de mémoire, à vérifier : plusieurs codes sont différents d'un groupe à l'autre. Le canal 9 sert de canal d'urgence par convention (fiche 24). Les ponctuations et abréviations CW (73, 88, QSL...) se trouvent plus haut.", st_cap)]
+        P("Valeurs de mémoire, à vérifier : plusieurs codes sont différents d'un groupe à l'autre. Le canal 9 sert de canal d'urgence par convention (fiche 27). Les ponctuations et abréviations CW (73, 88, QSL...) se trouvent plus haut.", st_cap)]
     s += [H("Indicatifs radioamateur"),
           P("Structure : préfixe (pays) + chiffre + suffixe. F4ABC = F (France), 4, ABC. Suffixes : /P portable, /M mobile, /MM bateau en mer, /AM avion."),
           Tab([

@@ -29,7 +29,7 @@ def m06():
               "Installation de la carte ondes courtes et Bluetooth IOTCU V1.2B / V2.0B dans l'UV-K1 (K1, K18), traduite du chinois",
               "tutoriel traduit")
     s += [H("Ce tutoriel"), Tab([["Point", "Détail"],
-        ["Carte", "Carte de modification IOTCU (Si4732 ondes courtes, AM, BLU, FM + Bluetooth), versions V1.2B et V2.0B, qui remplace la puce radio BK1080 de l'UV-K1 ou de l'UV-K18. Fiches du guide : K06 (la modification), K16 (firmware F4HWN Si4732 IOTCU) et K23 (module Bluetooth)."],
+        ["Carte", "Carte de modification IOTCU (Si4732 ondes courtes, AM, BLU, FM + Bluetooth), versions V1.2B et V2.0B, qui remplace la puce radio BK1080 de l'UV-K1 ou de l'UV-K18. Fiches du guide : K06 (la modification), K16 (firmware F4HWN Si4732 IOTCU) et K24 (module Bluetooth)."],
         ["Document", "« IOTCU_V1.2B 蓝牙短波板改装安装教程 » (tutoriel d'installation de la carte ondes courtes Bluetooth IOTCU V1.2B), fichier Word."],
         ["Site", "k1.iotcu.cn (tutoriels, firmwares F4HWN Si4732 en chinois et en anglais, outil de flashage). Vidéos : rechercher « iotcu » sur Douyin, Bilibili, Xiaohongshu."],
         ["Firmware", "F4HWN Si4732 (version chinoise ou anglaise), à flasher avant la modification : k1.iotcu.cn/#k1 ou UV Studio, armel.github.io/uvstudio/#flash."],

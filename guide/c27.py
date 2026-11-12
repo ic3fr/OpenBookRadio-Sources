@@ -5,8 +5,8 @@ from reportlab.platypus import CondPageBreak
 
 def story():
     s = []
-    # ------------------------------------------------------------------ FICHE 8
-    s += Fiche("8", 0, "8", "CTCSS, DCS et DTMF : sous-tons et appel sélectif",
+    # ------------------------------------------------------------------ FICHE 10
+    s += Fiche("10", 0, "10", "CTCSS, DCS et DTMF : sous-tons et appel sélectif",
                "Ouvrir le squelch sur un ton, appeler une radio précise avec des chiffres", "menus vérifiés sur F4HWN 6.3.0")
     s += [Note("En bref.", "Le <b>CTCSS</b> et le <b>DCS</b> sont des sous-tons continus, inaudibles, qui trient les stations : le récepteur n'ouvre son squelch que si le bon ton accompagne la voix. "
                "Le <b>DTMF</b> envoie des chiffres sous forme de tons audibles, pour appeler une radio précise ou commander un relais. "
@@ -57,7 +57,7 @@ def story():
         "<b>Identifiant d'émission (PTT ID)</b> : la radio envoie automatiquement son identifiant au début ou à la fin de chaque émission.",
         "<b>Commande à distance</b> : certains relais ou balises répondent à des codes DTMF (allumer une fonction, par exemple). Un code capté peut être rejoué par n'importe qui : ne l'utilise jamais pour une commande sensible.",
         "<b>Tonalité 1750 Hz</b> : un ton bref (environ 0,5 à 1 s) au début de l'émission ouvre encore certains relais européens ; sur l'UV-K1, PTT + SK2 (fiche K09).",
-        "<b>À ne pas confondre avec le Selcall CCIR</b> (fiche 28) : le Selcall envoie les tons un par un, le DTMF deux à la fois.",
+        "<b>À ne pas confondre avec le Selcall CCIR</b> (fiche 33) : le Selcall envoie les tons un par un, le DTMF deux à la fois.",
     ])
 
     s += [CondPageBreak(125 * mm), H("Exemple : trois radios"),

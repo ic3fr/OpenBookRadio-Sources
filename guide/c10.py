@@ -68,8 +68,8 @@ def body():
         P("Sonic : réinitialisation complète en allumant avec PTT + SK2 maintenus (écran d'avertissement, tenir 4 secondes). LED rouge en émission, verte en réception, jaune clignotante pendant un scan ou un close call.", st_cap)]
     s += [H("Labs : applications (F + 7)"), Tab([
         ["Application", "Touches principales"],
-        ["Sig Finder (fiche 36)", "1 : FOLLOW / SWEEP · 2 : mode audio · 3 : atténuation · 4 : atténuation auto · 5 : vitesse de décroissance · M : remise à zéro · maintenir F : verrouille · EXIT : quitte"],
-        ["ATIS RX (fiche 16)", "UP / LEFT et DOWN / RIGHT : station plus récente / plus ancienne · 1 : haut-parleur · 2 : efface · EXIT : quitte"],
+        ["Sig Finder (fiche 44)", "1 : FOLLOW / SWEEP · 2 : mode audio · 3 : atténuation · 4 : atténuation auto · 5 : vitesse de décroissance · M : remise à zéro · maintenir F : verrouille · EXIT : quitte"],
+        ["ATIS RX (fiche 19)", "UP / LEFT et DOWN / RIGHT : station plus récente / plus ancienne · 1 : haut-parleur · 2 : efface · EXIT : quitte"],
     ], [1.8, 6.2])]
     s += [H("NR7Y CW (Apex ?) : touches CW"), Tab([
         ["Touche (appui long)", "Action"],

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""EssentialPrint : page de garde + 23 pages tirées du livre Lite (fiche 1 page 1, fiche 5 bis entière, fiches 9, 10 région 1, 24, 25, 39).
+"""EssentialPrint : page de garde + 23 pages tirées du livre Lite (fiche 1 page 1, fiche 6 entière, fiches 11, 12 région 1, 27, 28, 48).
 Usage : python3 essential_print.py LIVRE_LITE.pdf SORTIE.pdf VERSION"""
 import sys, io, pypdf
 from reportlab.pdfgen import canvas
@@ -31,12 +31,12 @@ def span(prefix, first_only=False):
 
 
 SEL = [("Fiche 1 ", True, "Ondes, propagation et antennes (première page : le spectre et la carte)"),
-       ("Fiche 5 bis", False, "Visualiser un signal : la méthode et les 39 signaux"),
-       ("Fiche 9 ", False, "Bandes radioamateur"),
-       ("Fiche 10 · Bandes broadcast", False, "Bandes broadcast, région 1 (Europe, Afrique)"),
-       ("Fiche 24 ", False, "Fréquences d'urgence"),
-       ("Fiche 25 ", False, "Balises de détresse"),
-       ("Fiche 39 ", False, "Morse, alphabet, codes Q et CB, préfixes")]
+       ("Fiche 6 ", False, "Visualiser un signal : la méthode et les 39 signaux"),
+       ("Fiche 11 ", False, "Bandes radioamateur"),
+       ("Fiche 12 · Bandes broadcast", False, "Bandes broadcast, région 1 (Europe, Afrique)"),
+       ("Fiche 27 ", False, "Fréquences d'urgence"),
+       ("Fiche 28 ", False, "Balises de détresse"),
+       ("Fiche 48 ", False, "Morse, alphabet, codes Q et CB, préfixes")]
 pages, rows = [], []
 for pre, fo, lab in SEL:
     k, pp = span(pre, fo); n = pre[6:].split(" ·")[0].strip()

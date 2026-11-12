@@ -19,7 +19,7 @@ shutil.copytree(prog, os.path.join(KIT, "Programmes"))
 fq = os.path.join(KIT, "Frequences" if LG == "fr" else "Frequencies")
 subprocess.run([sys.executable, os.path.join(SRC, "gen", "gen_freq_csv.py"), fq, LG], check=True, stdout=subprocess.DEVNULL)
 open(os.path.join(fq, "LISEZMOI.txt" if LG == "fr" else "README.txt"), "w", encoding="utf-8").write({
-    "fr": "Fréquences et bandes du Guide d'écoute radio, en CSV (fiches 6, 7 bis et suivantes).\n\n"
+    "fr": "Fréquences et bandes du Guide d'écoute radio, en CSV (fiches 7, 9 et suivantes).\n\n"
           "OBR_Frequences_VHF-UHF_CHIRP.csv : canaux de 18 à 1300 MHz, la plage de l'UV-K1 et de l'UV-K5 V3.\n"
           "OBR_Frequences_HF_CHIRP.csv : canaux sous 18 MHz, pour un récepteur HF (UV-K1 avec Si4732, ATS Mini, SDR).\n"
           "OBR_Bandes.csv : bandes avec début et fin (MHz), modulation, pas, usage et fiche du livre.\n\n"
@@ -28,7 +28,7 @@ open(os.path.join(fq, "LISEZMOI.txt" if LG == "fr" else "README.txt"), "w", enco
           "Nom : 10 caractères au plus. Tous les canaux sont en Duplex « off » : l'émission est bloquée (guide d'écoute).\n"
           "Une ligne en USB, LSB ou CW n'est lue que si la radio ou son firmware sait faire ce mode.\n"
           "Vérifie les règles de ton pays : les bandes et les canaux changent selon la région.\n",
-    "en": "Frequencies and bands of the Radio Listening Guide, as CSV (sheets 6, 7 bis and others).\n\n"
+    "en": "Frequencies and bands of the Radio Listening Guide, as CSV (sheets 7, 9 and others).\n\n"
           "OBR_Frequencies_VHF-UHF_CHIRP.csv: channels from 18 to 1300 MHz, the UV-K1 and UV-K5 V3 range.\n"
           "OBR_Frequencies_HF_CHIRP.csv: channels below 18 MHz, for an HF receiver (UV-K1 with Si4732, ATS Mini, SDR).\n"
           "OBR_Bands.csv: bands with start and end (MHz), modulation, step, use and sheet of the book.\n\n"
@@ -51,7 +51,7 @@ ver = TAG.replace("uvstudio-v", "")
 assert os.path.exists(os.path.join(uvs, "LICENSE")) and os.path.exists(os.path.join(uvs, "NOTICE")), "LICENSE ou NOTICE manquant"
 
 TXT = {"fr": ("LISEZMOI.txt",
-              "Kit hors ligne du Guide d'écoute radio (OpenBookRadio) - fiche 7 bis du livre\n\n"
+              "Kit hors ligne du Guide d'écoute radio (OpenBookRadio) - fiche 9 du livre\n\n"
               f"UVStudio/ : UV Studio {ver} de F4HWN (Armel Fauveau), copie du dossier uvstudio\n"
               "  du dépôt github.com/armel/armel.github.io, sous licence Apache 2.0 (fichiers LICENSE et NOTICE).\n"
               "  Retiré du kit : le dossier assets/factory (firmwares d'usine et logo de Quansheng, qui ne sont pas libres) ;\n"
@@ -62,7 +62,7 @@ TXT = {"fr": ("LISEZMOI.txt",
               "  Dernière version en ligne : armel.github.io/uvstudio\n\n"
               "Programmes/ : programmes écrits pour le livre (licence CC BY-NC-SA 4.0), avec leur LISEZMOI.\n"),
        "en": ("README.txt",
-              "Offline kit of the Radio Listening Guide (OpenBookRadio) - sheet 7 bis of the book\n\n"
+              "Offline kit of the Radio Listening Guide (OpenBookRadio) - sheet 9 of the book\n\n"
               f"UVStudio/: UV Studio {ver} by F4HWN (Armel Fauveau), copy of the uvstudio folder\n"
               "  of the github.com/armel/armel.github.io repository, under the Apache 2.0 license (LICENSE and NOTICE files).\n"
               "  Left out of the kit: the assets/factory folder (Quansheng factory firmwares and logo, which are not free);\n"

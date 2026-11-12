@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fiche 7 bis : le kit hors ligne (chapitre 1, juste après UV Studio).
+"""Fiche 9 : le kit hors ligne (chapitre 1, juste après UV Studio).
 Ce qu'il faut garder sur une clé USB pour flasher, programmer et décoder sans Internet."""
 from lib import *
 from reportlab.platypus import CondPageBreak
@@ -7,13 +7,13 @@ from reportlab.platypus import CondPageBreak
 
 def story():
     s = []
-    s += Fiche("7bis", 0, "7 bis", "Le kit hors ligne",
+    s += Fiche("9", 0, "9", "Le kit hors ligne",
                "Tout garder sur une clé USB pour flasher, programmer et décoder quand Internet ne marche plus",
                "vérifié le 4 novembre 2026")
     s += [Note("En bref.",
                "Le jour où Internet tombe, on ne peut plus télécharger un firmware, une application ou un logiciel. "
                "Le kit hors ligne se prépare <b>avant</b> : une clé USB (et sa copie), un ordinateur portable et les bons câbles. "
-               "Bonne nouvelle : <b>UV Studio marche sans Internet</b>. C'est une application web statique : on garde son dossier et on ouvre le fichier <b>index.html</b> dans le navigateur, sans serveur ni installation (fiche 7).")]
+               "Bonne nouvelle : <b>UV Studio marche sans Internet</b>. C'est une application web statique : on garde son dossier et on ouvre le fichier <b>index.html</b> dans le navigateur, sans serveur ni installation (fiche 8).")]
     s += [Sp(2), H("1. UV Studio hors ligne")]
     s += Bul([
         "<b>Déjà dans le ZIP du livre</b> : dossier <b>Kit/UVStudio</b>, UV Studio 2.6.0 de F4HWN, avec sa licence Apache 2.0 (fichiers LICENSE et NOTICE) : tu peux le copier et le donner. Seuls les firmwares et le logo d'usine de Quansheng (dossier assets/factory), qui ne sont pas libres, en sont retirés : la remise en état d'usine (Factory reset) demande la version en ligne. Pour une version plus récente : le dossier <b>uvstudio</b> du dépôt github.com/armel/armel.github.io (bouton Code, puis Download ZIP, et garder seulement ce dossier), ou la page armel.github.io/uvstudio.",
@@ -21,21 +21,21 @@ def story():
         "<b>Ce qui marche sans réseau</b> : écran en direct, clavier virtuel, journal RF, flashage d'un fichier <b>.bin</b>, emplacements du multiboot (fichiers .bin), installation d'applications à partir d'un fichier <b>.app</b>, sauvegarde et restauration de la calibration (<b>.dat</b>), logo de démarrage.",
         "<b>Firmwares et applications, déjà dans le ZIP</b> : dossier <b>Kit</b> à côté du livre : <b>Firmwares</b> (F4HWN Fusion, Labs, FieldOps et Transfer, Sonic, Falcon), <b>Apps</b> (applications F4HWN et applications Falcon), <b>CHIRP</b> (modules de Sonic, Falcon, GOGUFW et Apex) et <b>Outils</b> (quansheng_toolkit, flash.py de Sonic), tous sous licence Apache 2.0, avec les empreintes SHA-256, <b>dans la version décrite par ce livre</b> (la dernière publiée à sa date de génération) ; les anciennes versions restent sur les dépôts des auteurs. "
         "Restent à télécharger avant la panne, car publiés seulement dans les « Releases » de leurs dépôts : les fichiers .bin de GOGUFW, d'Apex et de Karina. Les applications des contributeurs (onglet Community) n'ont pas de licence : elles ne sont pas dans le ZIP.",
-        "<b>Fréquences du livre, déjà dans le ZIP</b> : dossier <b>Kit/Frequences</b>, en CSV au format de CHIRP : les canaux de 18 à 1300 MHz (plage de l'UV-K1 et de l'UV-K5 V3), les canaux HF sous 18 MHz, et les bandes avec leur début et leur fin. Ouvre le fichier dans CHIRP, copie les lignes voulues et colle-les dans l'image de ta radio (fiche 6). Noms de 10 caractères, émission bloquée (Duplex « off »).",
+        "<b>Fréquences du livre, déjà dans le ZIP</b> : dossier <b>Kit/Frequences</b>, en CSV au format de CHIRP : les canaux de 18 à 1300 MHz (plage de l'UV-K1 et de l'UV-K5 V3), les canaux HF sous 18 MHz, et les bandes avec leur début et leur fin. Ouvre le fichier dans CHIRP, copie les lignes voulues et colle-les dans l'image de ta radio (fiche 7). Noms de 10 caractères, émission bloquée (Duplex « off »).",
         "<b>Ce qui demande Internet</b> : les catalogues (firmwares officiels, applications Labs et onglet Community) et le compteur de flashages. Hors ligne, UV Studio propose simplement de charger un fichier local : d'où l'intérêt de les avoir gardés.",
     ])
     s += [CondPageBreak(70 * mm), H("2. Ce qu'il faut mettre sur la clé")]
     s += [Tab([
         ["Dossier", "Contenu", "Où le prendre (avant la panne)"],
-        ["1-Radio", "Le dossier Kit du ZIP du livre (UV Studio, firmwares, applications, modules CHIRP, outils), puis les compléments : firmwares .bin : Fusion, Labs, multiboot, et ceux que tu utilises (fiches K03, K09 à K16) ; applications .app (fiches K17 à K21b)", "Dossier <b>archive</b> du dépôt github.com/armel/uv-k1-k5v3-firmware-custom : tous les firmwares .bin et, dans archive/apps, les applications .app de chaque version (environ 6 Mo) ; dossier apps de github.com/armel/fusion-community ; pages des autres auteurs"],
-        ["2-Sauvegardes", "Calibration de chaque radio (.dat, nommée avec le numéro de série) ; fichier de canaux CHIRP (.img et export .csv) ; tes logos", "UV Studio (fiche 7) et CHIRP (fiche 6)"],
+        ["1-Radio", "Le dossier Kit du ZIP du livre (UV Studio, firmwares, applications, modules CHIRP, outils), puis les compléments : firmwares .bin : Fusion, Labs, multiboot, et ceux que tu utilises (fiches K03, K09 à K16) ; applications .app (fiches K17 à K22)", "Dossier <b>archive</b> du dépôt github.com/armel/uv-k1-k5v3-firmware-custom : tous les firmwares .bin et, dans archive/apps, les applications .app de chaque version (environ 6 Mo) ; dossier apps de github.com/armel/fusion-community ; pages des autres auteurs"],
+        ["2-Sauvegardes", "Calibration de chaque radio (.dat, nommée avec le numéro de série) ; fichier de canaux CHIRP (.img et export .csv) ; tes logos", "UV Studio (fiche 8) et CHIRP (fiche 7)"],
         ["3-Logiciels", "Installeurs hors ligne pour ton système : CHIRP, navigateur compatible, SDR++, pilote de clé SDR (Zadig sous Windows), WSJT-X, JS8Call, fldigi, multimon-ng, rtl_433, DSD-FME", "Sites officiels des projets ; prends l'installeur complet, pas un installeur « web »"],
         ["4-Téléphone", "Fichiers APK des applications Android du guide (APRSdroid, FT8CN…) et cartes hors ligne (OsmAnd ou Organic Maps, région à télécharger)", "F-Droid, GitHub ou sites des auteurs"],
         ["5-Documents", "Ce livre (version normale et Lite), ses annexes UV-K1 / UV-K5 V3 et Manuels, les livrets UVK1-K5V3, les manuels des firmwares, tes listes de fréquences locales, les fiches techniques des composants", "Le site du livre et les pages des projets"],
     ], [1.4, 3.9, 2.7])]
     s += [H("3. Le matériel qui va avec")]
     s += Bul([
-        "Un <b>câble USB-C de données</b> (pas un câble de charge seule) et un de rechange ; le câble double jack type Kenwood si ta radio en a besoin (fiches 6 et 7).",
+        "Un <b>câble USB-C de données</b> (pas un câble de charge seule) et un de rechange ; le câble double jack type Kenwood si ta radio en a besoin (fiches 7 et 8).",
         "Un adaptateur <b>USB OTG</b> pour brancher une clé SDR ou la radio sur un téléphone Android.",
         "Une batterie et un câble pour l'ordinateur et le téléphone (fiches DIY16 et DIY17) ; la clé USB et sa copie dans deux endroits différents.",
     ])
@@ -47,7 +47,7 @@ def story():
         "Note sur papier, dans la zone ci-dessous, la version de chaque firmware installé sur chaque radio.",
     ])
     s += [Note("La loi ne change pas hors ligne.",
-               "Un kit complet ne donne aucun droit nouveau : sans licence, on écoute ; on n'émet que sur les bandes libres avec une radio conforme, ou en cas de détresse (fiches R01 et 24).")]
+               "Un kit complet ne donne aucun droit nouveau : sans licence, on écoute ; on n'émet que sur les bandes libres avec une radio conforme, ou en cas de détresse (fiches R01 et 27).")]
     s += [Sp(2), P("Source : README et code de UV Studio (dépôt github.com/armel/armel.github.io, dossier uvstudio, consulté le 4 novembre 2026) : « Open index.html directly in a compatible browser. A local web server is not required. »", st_cap)]
     s += [Sp(3)] + NotesBox(4, "Notes personnelles (versions installées, contenu de la clé, date du dernier test)")
     return s

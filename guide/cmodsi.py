@@ -12,7 +12,7 @@ def k06():
     s += [Note("Ce que ça change.",
                "Le Si4732-A10 (Silicon Labs) <b>n'est pas dans l'UV-K1 d'origine</b>. Une carte de modification, comme celle d'IOTCU (site K1WEB), le pose <b>à la place de la puce FM BK1080</b> (fiche K05) : "
                "la radio reçoit alors les ondes longues, moyennes et courtes de 0,15 à 30 MHz en AM et en BLU, et la FM de 65 à 108 MHz, avec une <b>antenne séparée</b> pour les ondes courtes. "
-               "La carte ajoute un préamplificateur (sensibilité annoncée meilleure que 0,16 µV, soit −123 dBm), un amplificateur audio, trois filtres, un quartz compensé en température, des protections et, selon la version, un module Bluetooth (fiche K23). "
+               "La carte ajoute un préamplificateur (sensibilité annoncée meilleure que 0,16 µV, soit −123 dBm), un amplificateur audio, trois filtres, un quartz compensé en température, des protections et, selon la version, un module Bluetooth (fiche K24). "
                "Il faut le firmware F4HWN Si4732 d'IOTCU (fiche K16). Le futur <b>UV-K10 Pro</b> doit avoir un Si4732 sans modification.")]
     s += [Note("Avant de commencer.",
                "C'est une modification de <b>soudure fine</b> : il faut un fer à souder, idéalement une station à air chaud, des pinces fines, une perceuse et de la patience. Une erreur peut abîmer la radio pour de bon. "
@@ -67,7 +67,7 @@ def k06():
         "<b>Meilleur son</b> : le tutoriel conseille de souder un condensateur de 1 nF (boîtier 0603, marquage 102) en parallèle sur la résistance qu'il indique.",
         "<b>Tic-tic régulier en ondes courtes</b> : ce sont des parasites internes (échanges du microcontrôleur, écran). Touche 4 : affichage figé ; # long : écran éteint, seule la carte travaille. "
         "En option, un blindage (feuille de cuivre ou d'aluminium) au-dessus du préamplificateur de la carte, <b>relié à la masse</b>.",
-        "<b>Bluetooth</b> : éteins-le quand tu ne t'en sers pas, il ajoute un sifflement et des parasites sur le Si4732 (fiche K23).",
+        "<b>Bluetooth</b> : éteins-le quand tu ne t'en sers pas, il ajoute un sifflement et des parasites sur le Si4732 (fiche K24).",
         "<b>Antenne</b> : une antenne télescopique sur SMA suffit pour la radiodiffusion ; pour la BLU radioamateur, un long fil dehors fait beaucoup mieux (chapitre 10 du livre, fiches DIY01 à DIY10).",
     ])
     s += [Sp(3),

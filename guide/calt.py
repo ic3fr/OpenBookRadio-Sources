@@ -75,7 +75,7 @@ def l02():
               "Calibration, version de la carte, outils, et ce que dit la loi sur les fonctions de ces firmwares",
               "conseils")
     s += [H("1. Sauvegarder la calibration")]
-    s += [P("La calibration est propre à chaque radio : si elle est perdue, la puissance, le S-mètre et la batterie sont faux, et elle ne se récupère pas. Sauvegarde-la avant le premier flashage, avec UV Studio (fiche 7 du livre) ou l'outil du projet, et range le fichier sous le numéro de série de la radio. "
+    s += [P("La calibration est propre à chaque radio : si elle est perdue, la puissance, le S-mètre et la batterie sont faux, et elle ne se récupère pas. Sauvegarde-la avant le premier flashage, avec UV Studio (fiche 8 du livre) ou l'outil du projet, et range le fichier sous le numéro de série de la radio. "
             "Certains firmwares (Karina) demandent d'écrire leur propre calibration après le flashage : garde quand même la tienne.")]
     s += [H("2. Vérifier la version de la radio")]
     s += Bul([

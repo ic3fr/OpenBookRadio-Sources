@@ -13,7 +13,7 @@ def fw():
               "Le récepteur ondes courtes, PO, GO et FM de la carte de modification Si4732, dans F4HWN",
               "notice IOTCU, traduite")
     s += [Note("En bref.",
-               "IOTCU (site K1WEB) vend une carte de modification pour UV-K1 et UV-K5 / K6 V3 qui ajoute un récepteur <b>Si4732</b> (fiche K06) et, selon la version, un module <b>Bluetooth</b> (fiche K23). "
+               "IOTCU (site K1WEB) vend une carte de modification pour UV-K1 et UV-K5 / K6 V3 qui ajoute un récepteur <b>Si4732</b> (fiche K06) et, selon la version, un module <b>Bluetooth</b> (fiche K24). "
                "Pour s'en servir, il faut le firmware F4HWN modifié par IOTCU, qui ajoute un mode « radio » complet : AM, BLU et FM de 0,15 à 30 MHz et de 65 à 108 MHz. "
                "Le reste de la radio (menus, touches, applications) est celui de F4HWN (fiches K09 et K10).")]
     s += [H("Les fichiers (version 6.3.0)")]
@@ -25,7 +25,7 @@ def fw():
         ["SPP", "version qui gère le port série Bluetooth (module Bluetooth V2.0B)"],
     ], [1.6, 6.4])]
     s += Bul([
-        "Fondé sur <b>F4HWN 6.3.0</b> ; il existe une version normale et une version multiboot. UV Studio sert à l'installer (fiche 7).",
+        "Fondé sur <b>F4HWN 6.3.0</b> ; il existe une version normale et une version multiboot. UV Studio sert à l'installer (fiche 8).",
         "<b>Première installation</b> : allume la radio en maintenant <b>PTT + touche latérale 1</b> (menu caché), fais une remise à zéro complète et choisis le <b>bon modèle de radio (K1 ou K6)</b>. Sans cela, le Si4732 ne fonctionne pas.",
         "Depuis une version 5.x, la mise à jour <b>efface les canaux de la radio Si4732</b> : ils sont rangés ailleurs en mémoire. Note-les avant.",
         "Si la radio affiche que le Si4732 ou le Bluetooth n'a pas pu se charger, éteins-la et rallume-la : le module se charge à l'allumage et rate parfois.",
@@ -79,7 +79,7 @@ def fw():
     s += Bul([
         "Bande inconnue : cherche d'abord avec 3 / 9 ou change de bande avec 2 / 8, puis affine aux flèches.",
         "Bruit : change la largeur (6) ou active le silencieux doux ; son déformé sur une station forte : baisse le gain (*).",
-        "BLU incompréhensible : bonne bande latérale (F : LSB sous 10 MHz, USB au-dessus), puis BFO aux touches latérales (fiche 9).",
+        "BLU incompréhensible : bonne bande latérale (F : LSB sous 10 MHz, USB au-dessus), puis BFO aux touches latérales (fiche 11).",
         "Ronflement régulier : filtre secteur (M puis 8) ; bruit de l'écran : 4, ou # long pour tout éteindre.",
     ])
     s += [Sp(2), P(SRC, st_cap)]
@@ -87,7 +87,7 @@ def fw():
 
 
 def bt():
-    s = Fiche("k23", 9, "K23", "Module Bluetooth de la carte Si4732",
+    s = Fiche("k24", 9, "K24", "Module Bluetooth de la carte Si4732",
               "Envoyer le son de la radio dans un casque, et programmer ou flasher sans fil (version SPP)",
               "notice IOTCU, traduite")
     s += [Note("En bref.",
