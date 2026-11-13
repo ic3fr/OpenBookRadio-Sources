@@ -186,3 +186,4 @@
 - 2026-11-13 : en-tête remis à gauche : VSISA, description en haut à sa droite, compteurs dessous, réglages alignés à gauche.
 - 2026-11-13 : V1.8 — waterfall 3D (lignes de spectre en perspective, glisser pour tourner/incliner, barre de lecture) sous l'empreinte ; numéro de version V1.8 dans le titre.
 - 2026-11-13 : rubrique bonus « sons sous-marins » (13 signaux : baleine à bosse, rorquals bleu et commun ×10, cachalot, dauphin ÷3, orque, phoque barbu, crevettes-pistolets, sonar actif, hélice, téléphone UQC, ZEVS 82 Hz, Bloop ×16), 113 signaux ; avatar GitHub ic3fr en haut à droite (repli sur le logo GitHub hors ligne).
+- 2026-11-13 : rubrique bonus « sons de la Terre » (7 signaux accélérés : séisme proche ×20, séisme lointain ×1000, essaim sismique, trémor harmonique du Redoubt, infrasons du Stromboli ×200, microséisme ×1000, modes propres ×200 000), règle en mHz ; 120 signaux.
