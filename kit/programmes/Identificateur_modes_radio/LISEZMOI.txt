@@ -13,7 +13,7 @@ Ce qu'elle fait
   ILS, SELCAL, ASN, SITOR-A, DCS, 1750 Hz, M10/M20, balises NCDXF, signaux horaires ALS162, WWV, MSF,
   JJY, RWM, BPM…), les parasites courants (orage, fading, CPL, clôture électrique, téléphone GSM)
   et quatre rubriques bonus : sons de l'espace (raie de l'hydrogène, Soleil, Jupiter, pulsar, météores,
-  signal « Wow! », Spoutnik, Apollo…), curiosités des ondes courtes (UVB-76, balises à une lettre…)
+  signal « Wow! », Spoutnik, Apollo…), curiosités des ondes courtes (UVB-76, balises à une lettre…),
   sons sous-marins (baleines, cachalot, dauphin, orque, sonar, hélice, téléphone sous-marin,
   ZEVS à 82 Hz, le « Bloop »…) et sons de la Terre (séismes, trémor volcanique, infrasons,
   microséisme, modes propres), accélérés pour devenir audibles.
