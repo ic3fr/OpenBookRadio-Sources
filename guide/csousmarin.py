@@ -97,7 +97,7 @@ def detail():
         ["Le « Bloop » (1997)", "Quelques Hz à 50 Hz", "Un son très grave qui monte, entendu à des milliers de km : un iceberg qui se fissure"],
     ], [1.8, 1.9, 4.3]), Sp(2),
         P("Les sons des animaux et des navires sont simulés en fiche 6 et dans la page VSISA du kit (fiche 9) : treize sons sous-marins à écouter, avec leur waterfall.", st_cap)]
-    s += [H("Écouter soi-même : un hydrophone simple")]
+    s += [H("Écouter soi-même : un hydrophone simple (montage complet : fiche DIY21)")]
     s += Bul([
         "<b>Le capteur</b> : un disque piézo de buzzer (27 à 35 mm), soudé à un câble blindé, noyé dans un petit tube en plastique rempli de résine époxy ou de silicone, "
         "sans bulle d'air : la bulle renvoie le son au lieu de le laisser passer.",

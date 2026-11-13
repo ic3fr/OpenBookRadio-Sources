@@ -62,4 +62,6 @@ def story():
             "La Uno travaille en <b>5 V</b> : mets un pont diviseur sur la broche 0 (1 kΩ en série vers la radio, 2,2 kΩ vers la masse) pour descendre à 3,3 V environ. Adaptation proposée, non essayée.")]
     s += [Sp(2), P("Brochage des câbles de programmation type Baofeng / Kenwood : guides de câbles de miklor.com (Technical Section, Programming Cable) et de CHIRP (CableGuide) ; les câbles vendus pour l'UV-K5 utilisent la même prise. Texte et schéma faits pour ce guide.", st_cap)]
     s += [Sp(3)] + NotesBox(4, "Notes personnelles (module utilisé, port, pilote CHIRP)")
+    import chydro
+    s += chydro.story()  # fiche DIY21
     return s

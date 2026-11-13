@@ -18,7 +18,7 @@ FICHES = [
     (11, [('52', '52', 'Formules de base'), ('53', '53', 'Circuits RLC : la résonance'), ('54', '54', 'Symboles électroniques : lire un schéma'), ('55', '55', 'Logique et numération : binaire, hexadécimal, ASCII'), ('56', '56', 'Résistances'), ('57', '57', 'Condensateurs'), ('58', '58', 'Tores et bobines'), ('59', '59', 'Diodes et transistors'), ('60', '60', 'Ponts de diodes'), ('61', '61', 'Mesurer'), ('62', '62', 'Souder et outils'), ('63', '63', 'Récupérer des composants')]),
     (9, [('k01', 'K01', "Commandes extérieures de l'UV-K1"), ('k02', 'K02', 'Multiboot (F4HWN) : plusieurs firmwares dans la même radio'), ('k03', 'K03', 'Les firmwares du guide : choisir, flasher, sauvegarder'), ('k04', 'K04', "Technique de l'UV-K1 et puce radio BK4829"), ('k05', 'K05', 'Puce FM Beken BK1080'), ('k06', 'K06', 'Récepteur Si4732 : la modification'), ('k07', 'K07', 'Quel outil pour quelle fiche'), ('k08', 'K08', 'Analyseur de spectre (F + 5)'), ('k09', 'K09', 'Firmware Fusion (F4HWN)'), ('k10', 'K10', 'Menu de la radio : tous les réglages'), ('k11', 'K11', 'Firmware Labs (F4HWN) : applications overlay'), ('k12', 'K12', 'Firmware Falcon'), ('k13', 'K13', 'Firmware Sonic (Robby69400)'), ('k14', 'K14', 'Firmware GOGUFW'), ('k15', 'K15', 'Firmware Brass / NR7Y CW'), ('k16', 'K16', 'Firmware F4HWN Si4732 (IOTCU)'), ('k17', 'K17', 'Applications overlay : liste alphabétique'), ('k18', 'K18', 'Overlay, pavés : ACARS RX à ATIS DSC RX'), ('k19', 'K19', 'Overlay, pavés : ATIS RX à CW QSO Auto'), ('k20', 'K20', 'Overlay, pavés : CW Trainer à QR Map'), ('k21', 'K21', 'Overlay, pavés : Resistor à ToneCall'), ('k22', 'K22', 'Overlay, pavés : applications des utilisateurs'), ('k23', 'K23', 'M5Stack et K1Viewer : un écran déporté'), ('k24', 'K24', 'Module Bluetooth de la carte Si4732')]),
     (12, [('p01', 'P01', 'UV-K10 Pro : première annexe, à compléter')]),
-    (10, [('diy01', 'DIY01', "Antennes à fabriquer : vue d'ensemble"), ('diy02', 'DIY02', 'Baluns et ununs'), ('diy03', 'DIY03', 'Dipôle en V'), ('diy04', 'DIY04', "Verticale quart d'onde"), ('diy05', 'DIY05', 'J-pole'), ('diy06', 'DIY06', 'Fil demi-onde (EFHW)'), ('diy07', 'DIY07', 'CJU (boucle et tige)'), ('diy08', 'DIY08', 'IOio (EA4CYQ)'), ('diy09', 'DIY09', "SATCOM d'EA1HBX"), ('diy10', 'DIY10', 'Turnstiles I6IBE et TarSat STE'), ('diy11', 'DIY11', 'Radio AM de survie : diode et transistor'), ('diy12', 'DIY12', 'Radio multibande : AM, ondes courtes, BLU et CW'), ('diy13', 'DIY13', 'Radio FM / AM / OC avec Si4732 et ESP32'), ('diy14', 'DIY14', "M5Stack : des modules ESP32 prêts à l'emploi"), ('diy15', 'DIY15', 'ATS Mini (V4) : récepteur Si4732 et firmwares'), ('diy16', 'DIY16', 'Alimentation autonome : batteries et solaire'), ('diy17', 'DIY17', 'Batterie 12 V avec des cellules 18650'), ('diy18', 'DIY18', 'Paddle CW à fabriquer'), ('diy19', 'DIY19', 'Pont de mesure du ROS'), ('diy20', 'DIY20', 'Câble de programmation pour UV-K1 et UV-K5 V3')]),
+    (10, [('diy01', 'DIY01', "Antennes à fabriquer : vue d'ensemble"), ('diy02', 'DIY02', 'Baluns et ununs'), ('diy03', 'DIY03', 'Dipôle en V'), ('diy04', 'DIY04', "Verticale quart d'onde"), ('diy05', 'DIY05', 'J-pole'), ('diy06', 'DIY06', 'Fil demi-onde (EFHW)'), ('diy07', 'DIY07', 'CJU (boucle et tige)'), ('diy08', 'DIY08', 'IOio (EA4CYQ)'), ('diy09', 'DIY09', "SATCOM d'EA1HBX"), ('diy10', 'DIY10', 'Turnstiles I6IBE et TarSat STE'), ('diy11', 'DIY11', 'Radio AM de survie : diode et transistor'), ('diy12', 'DIY12', 'Radio multibande : AM, ondes courtes, BLU et CW'), ('diy13', 'DIY13', 'Radio FM / AM / OC avec Si4732 et ESP32'), ('diy14', 'DIY14', "M5Stack : des modules ESP32 prêts à l'emploi"), ('diy15', 'DIY15', 'ATS Mini (V4) : récepteur Si4732 et firmwares'), ('diy16', 'DIY16', 'Alimentation autonome : batteries et solaire'), ('diy17', 'DIY17', 'Batterie 12 V avec des cellules 18650'), ('diy18', 'DIY18', 'Paddle CW à fabriquer'), ('diy19', 'DIY19', 'Pont de mesure du ROS'), ('diy20', 'DIY20', 'Câble de programmation pour UV-K1 et UV-K5 V3'), ('diy21', 'DIY21', 'Hydrophone à fabriquer')]),
 ]
 if MAN:
     FICHES.append((13, [('m01', 'M01', 'Manuel Sonic (Robby69400)'), ('m02', 'M02', 'Manuel GOGUFW (Gogu-Qs)'), ('m03', 'M03', 'Manuel Brass (ex-NR7Y CW)'), ('m04', 'M04', 'Manuel Falcon 4K'), ('m05', 'M05', 'Notice TarSat STE (Robin Couton)'), ('m06', 'M06', 'Tutoriel IOTCU : carte Si4732 et Bluetooth'), ('m07', 'M07', 'Manuel Karina (autumn rain)')]))
@@ -27,6 +27,7 @@ INDEX = [
     ('Sous-marins : radio VLF et ELF, ZEVS, HWU', ['21', '48']),
     ('Sous l\'eau : sonar, téléphone sous-marin (UQC), modems JANUS, hydrophone', ['21', '48']),
     ('Baleines, cachalots, dauphins : sons sous-marins', ['48']),
+    ('Hydrophone à fabriquer (piézo, TL072)', ['DIY21']),
     ('Radioastronomie : Soleil, Jupiter, hydrogène, pulsars', ['49']),
     ('Radio naturelle VLF : sifflements, tweeks, chœur de l\'aube, SID', ['49']),
     ('JT65, MSK144, MFSK16', ['30']),
@@ -275,7 +276,7 @@ def story_annex(part):
     s += [H("Comment utiliser cette annexe")]
     s += Bul([
         "<b>Elle fait partie du même fichier que le livre</b>, à la suite du livre, et a sa propre numérotation de pages et sa propre version (en bas de page). On peut la découper pour l'imprimer ou l'emporter seule : elle commence à sa page de titre et finit à sa 4e de couverture (tableau « Les parties de ce fichier », dans le sommaire du livre).",
-        "<b>Garde le livre à côté.</b> Les fiches à numéro simple (1 à 63), les fiches DIY01 à DIY20 et les fiches R01 et R02 (réglementation) sont dans la partie Livre ; " +
+        "<b>Garde le livre à côté.</b> Les fiches à numéro simple (1 à 63), les fiches DIY01 à DIY21 et les fiches R01 et R02 (réglementation) sont dans la partie Livre ; " +
         {"pro": "les fiches K01 à K24 dans l'annexe UV-K1 / UV-K5 V3 ; les manuels M01 à M07 dans l'annexe Manuels.",
          "man": "les fiches K01 à K24 (dont les fiches de chaque firmware) dans l'annexe UV-K1 / UV-K5 V3 ; la fiche P01 dans l'annexe UV-K10 Pro.",
          "uvk": "les manuels complets des firmwares (M01 à M07) dans l'annexe Manuels."}[part] if (part == "pro" or "pro" in PARTS) else {"man": "les fiches K01 à K24 (dont les fiches de chaque firmware) dans l'annexe UV-K1 / UV-K5 V3.", "uvk": "les manuels complets des firmwares (M01 à M07) dans l'annexe Manuels."}[part],
@@ -285,7 +286,7 @@ def story_annex(part):
     ])
     s += [PageBreak(), H("Sommaire de l'annexe")]
     s += _somm(lst)
-    s += [Paragraph(f"Pages de cette annexe. <b>Livre</b> : fiches 1 à 63, DIY01 à DIY20, R01 et R02, crédits (début du fichier). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).", st_f)]
+    s += [Paragraph(f"Pages de cette annexe. <b>Livre</b> : fiches 1 à 63, DIY01 à DIY21, R01 et R02, crédits (début du fichier). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).", st_f)]
     if part == "uvk":
         s += [PageBreak(), H("Index de l'annexe")]
         s += [P("Seuls les sujets traités dans cette annexe sont repris ; l'index complet est dans le livre.", st_cap)]
@@ -335,7 +336,7 @@ def story_book():
     s += Bul([
         "<b>Chapitres 1 à 8</b> : l'écoute (bases, bandes, aviation, mer, sondes, urgences, modes DATA, langage radio). Ils valent pour toute l'Europe (région 1 de l'UIT) ; les pages « Régions 2 et 3 » de la fiche 12 donnent les bandes des autres régions.",
         "<b>Chapitre 9 : Aller plus loin</b> : l'électronique pratique (fiches 52 à 63). Les montages du DIY y renvoient pour approfondir.",
-        "<b>Chapitre 10 : DIY, antennes, radios, énergie (fiches DIY01 à DIY20)</b> : ce qu'on peut fabriquer, de l'antenne à la batterie, et les modules M5Stack (fiche DIY14).",
+        "<b>Chapitre 10 : DIY, antennes, radios, énergie (fiches DIY01 à DIY21)</b> : ce qu'on peut fabriquer, de l'antenne à la batterie, et les modules M5Stack (fiche DIY14).",
         "<b>Rubrique R : Réglementation et émission (fiches R01 et R02)</b>, après le chapitre 10. <b>Elle dépend du pays</b> : licences, bandes libres, puissances et procédures changent d'un pays à l'autre ; elle décrit la France. Chacun est libre de la garder ou de la remplacer par celle de son pays ; les autres fiches n'en dépendent pas.",
         "Puis les <b>Crédits</b> et les <b>Notes à la future IA</b>, qui ferment la partie Livre.",
         "<b>Annexe UV-K1 / UV-K5 V3 (fiches K01 à K24)</b> : la radio, ses firmwares (Fusion, Labs, Sonic, GOGUFW, Brass, Falcon…), le menu, les applications overlay, K1Viewer et le Bluetooth.",
@@ -365,7 +366,7 @@ def story_book():
         ["Flasher, sauvegarder, installer des applications", "4, 8, 9, K03"],
         ["Savoir si et comment je peux émettre", "R01"],
         ["Préparer un plan de communication de crise", "R02"],
-        ["Fabriquer une antenne, une radio, son alimentation, un câble ou un manipulateur", "DIY01 à DIY20"],
+        ["Fabriquer une antenne, une radio, son alimentation, un câble ou un manipulateur", "DIY01 à DIY21"],
         ["Tout savoir sur ma UV-K1 ou ma UV-K5 V3 (annexe)", "K01 à K24"],
         ["Lire le manuel complet d'un firmware (Sonic, GOGUFW, Brass, Falcon, Karina)", "M01 à M04, M07"],
     ], [5.2, 2.8], bold_first=False), PageBreak()]

@@ -123,8 +123,8 @@
 "t": "<b>Chapitre 9 : Aller plus loin</b> : l'électronique pratique (fiches 52 à 63). Les montages du DIY y renvoient pour approfondir.",
 "s": "front"
 },
-"fe205f4dd4c6": {
-"t": "<b>Chapitre 10 : DIY, antennes, radios, énergie (fiches DIY01 à DIY20)</b> : ce qu'on peut fabriquer, de l'antenne à la batterie, et les modules M5Stack (fiche DIY14).",
+"b447f149fbfe": {
+"t": "<b>Chapitre 10 : DIY, antennes, radios, énergie (fiches DIY01 à DIY21)</b> : ce qu'on peut fabriquer, de l'antenne à la batterie, et les modules M5Stack (fiche DIY14).",
 "s": "front"
 },
 "a13752049f9f": {
@@ -291,8 +291,8 @@
 "t": "Fabriquer une antenne, une radio, son alimentation, un câble ou un manipulateur",
 "s": "front"
 },
-"e7fb2f6022ce": {
-"t": "<a href=\"#diy01\" color=\"#1A5FB4\"><u>DIY01</u></a> à <a href=\"#diy20\" color=\"#1A5FB4\"><u>DIY20</u></a>",
+"f7218d69829b": {
+"t": "<a href=\"#diy01\" color=\"#1A5FB4\"><u>DIY01</u></a> à <a href=\"#diy21\" color=\"#1A5FB4\"><u>DIY21</u></a>",
 "s": "front"
 },
 "2c1a1104f4eb": {
@@ -18575,8 +18575,8 @@
 "t": "Les sons des animaux et des navires sont simulés en fiche 6 et dans la page VSISA du kit (fiche 9) : treize sons sous-marins à écouter, avec leur waterfall.",
 "s": "48"
 },
-"8f177b803793": {
-"t": "Écouter soi-même : un hydrophone simple",
+"0726e64b9d31": {
+"t": "Écouter soi-même : un hydrophone simple (montage complet : fiche DIY21)",
 "s": "48"
 },
 "e2a6ed4ef1a6": {
@@ -29166,6 +29166,254 @@
 "e424f82e29bd": {
 "t": "Notes personnelles (module utilisé, port, pilote CHIRP)",
 "s": "diy20"
+},
+"ccbbf3cc6411": {
+"t": "Hydrophone à fabriquer",
+"s": "diy21"
+},
+"7eb2aeca4de3": {
+"t": "Un disque piézo de buzzer, un tube, de la résine et un petit préampli : écouter sous l'eau pour quelques euros",
+"s": "diy21"
+},
+"04c094232fee": {
+"t": "montage proposé, non essayé",
+"s": "diy21"
+},
+"1e7415104965": {
+"t": "<b>En bref.</b> Un <b>hydrophone</b> est un micro pour l'eau. Le disque piézo d'un buzzer fait très bien l'affaire : il transforme la pression du son en tension. On le rend étanche dans de la résine, on ajoute un préampli à entrée très haute impédance, et on enregistre. Ce qu'on entend, et comment le reconnaître : fiches 21 et 48.",
+"s": "diy21"
+},
+"a5a185c5e421": {
+"t": "Le capteur",
+"s": "diy21"
+},
+"1962b12756f6": {
+"t": "Disque piézo",
+"s": "diy21"
+},
+"1f30fdd407df": {
+"t": "buzzer passif, 27 à 35 mm, avec ses deux fils",
+"s": "diy21"
+},
+"0df294cfe183": {
+"t": "Le laiton (grand disque) et la céramique (petit disque blanc). Pas un buzzer « actif » avec électronique",
+"s": "diy21"
+},
+"fa6bc01daa3f": {
+"t": "câble micro blindé, 1 conducteur + blindage, 3 à 10 m",
+"s": "diy21"
+},
+"56cf04406297": {
+"t": "Âme sur la céramique, blindage sur le laiton",
+"s": "diy21"
+},
+"8315d0ac1ff2": {
+"t": "Tube",
+"s": "diy21"
+},
+"d536f567865a": {
+"t": "PVC Ø 20 à 32 mm, 4 à 6 cm, ou boîte de pellicule",
+"s": "diy21"
+},
+"57bbe51c97d9": {
+"t": "Il sert de moule",
+"s": "diy21"
+},
+"2de4ac4c7be6": {
+"t": "Résine",
+"s": "diy21"
+},
+"a438c8afda9e": {
+"t": "époxy deux composants ou polyuréthane de coulée",
+"s": "diy21"
+},
+"053e4829edd5": {
+"t": "Coule lentement pour ne pas piéger de bulles",
+"s": "diy21"
+},
+"559c92cb14d0": {
+"t": "Enrobage",
+"s": "diy21"
+},
+"8067c7208e8d": {
+"t": "caoutchouc liquide (outils) ou vernis épais",
+"s": "diy21"
+},
+"a061397690d9": {
+"t": "Protège la face du disque",
+"s": "diy21"
+},
+"2741ae178f49": {
+"t": "Lest",
+"s": "diy21"
+},
+"7c8927a9cd1c": {
+"t": "quelques écrous ou un plomb de pêche, attaché au câble",
+"s": "diy21"
+},
+"8d0e4e12a0b7": {
+"t": "Le capteur doit pendre sans tourner",
+"s": "diy21"
+},
+"70da20d4ce03": {
+"t": "<b>Montage.</b>",
+"s": "diy21"
+},
+"02b238ca68dc": {
+"t": "Soude l'âme du câble au centre (céramique) et le blindage au bord (laiton), vite et pas trop chaud : la céramique craint la chaleur (fiche 62). Vérifie au multimètre qu'il n'y a pas de court-circuit (fiche 61).",
+"s": "diy21"
+},
+"41010fb0e413": {
+"t": "Fais un nœud ou pose un serre-câble à l'intérieur du tube : c'est lui qui tiendra le poids, pas les soudures.",
+"s": "diy21"
+},
+"a78aa35b1855": {
+"t": "Pose le disque au fond du tube, face laiton vers l'extérieur ; remplis de résine en plusieurs fois, sans bulles (une bulle d'air renvoie le son). Laisse durcir 24 h.",
+"s": "diy21"
+},
+"7bd8a46a5182": {
+"t": "Trempe la face du disque et le bas du tube dans le caoutchouc liquide (deux ou trois couches).",
+"s": "diy21"
+},
+"5ebb5ab857ea": {
+"t": "Le préampli",
+"s": "diy21"
+},
+"24b302f5a735": {
+"t": "U1",
+"s": "diy21"
+},
+"2626047a5703": {
+"t": "TL072 (double ampli op. à entrée JFET)",
+"s": "diy21"
+},
+"22a18a8cbfef": {
+"t": "Entrée à très haute impédance : le piézo ne fournit presque pas de courant",
+"s": "diy21"
+},
+"09ffce442c51": {
+"t": "R3",
+"s": "diy21"
+},
+"d80243ddd082": {
+"t": "10 MΩ",
+"s": "diy21"
+},
+"f9b74f8b0eb0": {
+"t": "Polarise l'entrée sur Vréf sans charger le piézo (en dessous, les sons graves disparaissent)",
+"s": "diy21"
+},
+"4601c5dc0d38": {
+"t": "1 µF film (non polarisé)",
+"s": "diy21"
+},
+"6f4cbb071965": {
+"t": "Bloque le continu entre le piézo et l'entrée",
+"s": "diy21"
+},
+"a0ae36f09728": {
+"t": "R4, R5, C4",
+"s": "diy21"
+},
+"596e05af3981": {
+"t": "100 kΩ, 2,2 kΩ, 10 µF",
+"s": "diy21"
+},
+"d62d39f9a3a4": {
+"t": "Gain d'environ 46 (33 dB) pour le son ; gain 1 pour le continu, la sortie reste à 4,5 V",
+"s": "diy21"
+},
+"742fbe7716cc": {
+"t": "C6",
+"s": "diy21"
+},
+"811c04c89fbb": {
+"t": "Coupe au-dessus d'environ 16 kHz : moins de souffle et de parasites radio",
+"s": "diy21"
+},
+"d0c89b04f455": {
+"t": "C5, R6, R7",
+"s": "diy21"
+},
+"000c4ebfe96e": {
+"t": "10 µF, 1 kΩ, 100 kΩ",
+"s": "diy21"
+},
+"0aeca667a829": {
+"t": "Sortie sans continu vers l'entrée micro ou ligne de l'enregistreur",
+"s": "diy21"
+},
+"eae7724fbf19": {
+"t": "R1, R2, C2",
+"s": "diy21"
+},
+"da591d6d1563": {
+"t": "2 × 100 kΩ, 10 µF",
+"s": "diy21"
+},
+"e546c0e227c3": {
+"t": "Tension de référence Vréf = 4,5 V (le milieu de la pile)",
+"s": "diy21"
+},
+"f09b830ed704": {
+"t": "B1, S1, C1",
+"s": "diy21"
+},
+"8b37bbe9aeb0": {
+"t": "pile 9 V, interrupteur, 100 µF",
+"s": "diy21"
+},
+"63cf7f2ef02a": {
+"t": "Environ 3 mA : une pile tient plus de 100 heures",
+"s": "diy21"
+},
+"c36766678199": {
+"t": "<b>Câblage</b> : sur une plaque à bandes ou un petit circuit imprimé, dans un boîtier métallique relié à la masse (il protège des parasites). Le câble du capteur arrive sur une prise ou directement au bornier.",
+"s": "diy21"
+},
+"34c1971b22bd": {
+"t": "<b>Premier essai</b> : pile branchée, mesure 4,5 V environ sur la broche 1 (fiche 61). Branche un casque ou l'enregistreur, tapote le capteur : chaque tapotement doit claquer fort.",
+"s": "diy21"
+},
+"76e500710f88": {
+"t": "<b>Variante plus simple</b> : un seul transistor à effet de champ (J201 ou 2N3819) en source suiveuse, 10 MΩ de grille à la masse et 2,2 kΩ de source : gain de 1 seulement, à réserver aux sons forts (fiche 59).",
+"s": "diy21"
+},
+"e5224c3f1550": {
+"t": "<b>Enregistreur</b> : un enregistreur numérique, un téléphone avec un adaptateur jack, ou l'entrée micro d'un ordinateur à 48 kHz. Coupe le contrôle automatique de gain s'il existe.",
+"s": "diy21"
+},
+"d10f75fc8287": {
+"t": "À l'eau",
+"s": "diy21"
+},
+"182113142e42": {
+"t": "<b>Essai dans un seau</b> : frotte deux cailloux sous l'eau, fais tinter une cuillère sur le bord : tu vois les clics sur le spectrogramme (Audacity, Spectrum Lab).",
+"s": "diy21"
+},
+"98d576482f08": {
+"t": "<b>Dehors</b> : un ponton, une jetée, un port, un lac. Descends le capteur à 1 ou 2 m, loin des coques et des pompes, et ne bouge plus le câble : chaque frottement fait un bruit énorme.",
+"s": "diy21"
+},
+"8b91b8a7b553": {
+"t": "<b>Ce qu'on entend</b> : moteurs et hélices des bateaux, crevettes et poissons, pluie, et parfois un sonar ou un échosondeur (fiche 48). La page VSISA du kit (fiche 9) permet de comparer.",
+"s": "diy21"
+},
+"479095022a2d": {
+"t": "<b>Sécurité</b> : rien d'autre que la pile de 9 V, et l'électronique reste au sec. Attention aux bords de quai, aux bateaux et aux hélices ; rince le capteur à l'eau douce après la mer.",
+"s": "diy21"
+},
+"b19e7e9e994c": {
+"t": "<b>Écouter seulement.</b> N'utilise pas ce montage à l'envers pour émettre du son sous l'eau : un haut-parleur immergé dérange les animaux marins, protégés par la loi.",
+"s": "diy21"
+},
+"1b3bd10e565d": {
+"t": "Montage et schémas faits pour ce guide, à partir du principe classique des hydrophones d'amateur (disque piézo et préampli à entrée JFET). Valeurs à adapter ; non essayé.",
+"s": "diy21"
+},
+"12890ed1dbe1": {
+"t": "Notes personnelles (essais, enregistrements, lieux)",
+"s": "diy21"
 },
 "92118dfcf899": {
 "t": "Émettre : licences, bandes libres et procédures",
@@ -43587,16 +43835,16 @@
 "t": "Les réponses 16 et 19 renvoient à des parties (instructions courtes de flashage, firmware REBORN en section 6) qui ne figurent pas dans cette version du manuel. Les renvois de pages des réponses 26 et 31 à 33 sont ceux de l'original.",
 "s": "m07"
 },
-"88cf86f300a8": {
-"t": "1 à 220",
+"db000860afdc": {
+"t": "1 à 223",
 "s": "m07"
 },
-"5e3312561b60": {
-"t": "221 à 266",
+"17cba7966145": {
+"t": "224 à 269",
 "s": "m07"
 },
-"664c4084f186": {
-"t": "267 à 343",
+"10bd95a44923": {
+"t": "270 à 346",
 "s": "m07"
 }
 }
