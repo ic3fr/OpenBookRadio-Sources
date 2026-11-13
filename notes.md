@@ -200,3 +200,4 @@
 
 - **13/11 13 h 25, décision de l'auteur : l'EssentialPrint garde toute la fiche 6, avec ses 100 signaux** (« garde bien tous les sons ») : 38 pages de fiches + la page de garde (README et liste des modifications corrigés).
 - **13/11 13 h 30, décision de l'auteur : plus de dossier Kit/Programmes** : **Kit/VSISA/** (identificateur-modes-radio.html + LISEZMOI) et **Kit/DIY13Pgm/** (programme renommé DIY13Pgm.ino : l'Arduino IDE veut un dossier du même nom que le croquis). Sources : kit/VSISA et kit/DIY13Pgm (ex-kit/programmes/…) ; tools/kit_build.py, tools/identificateur/build.py (sortie kit/VSISA/), fiche DIY13 (c20.py), LISEZMOI du kit mis à jour.
+- 2026-11-13 : grec et suédois (15 langues, tout traduit), drapeaux dans le menu des langues, lien « Télécharger le livre » plus petit sous le logo GitHub agrandi ; son : le contexte audio est relancé à chaque geste et au retour sur l'onglet, et recréé s'il reste bloqué (message « appuie encore sur ▶ »).
