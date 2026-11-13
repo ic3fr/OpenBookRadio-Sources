@@ -24,8 +24,9 @@ Ce qu'elle fait
 - « Son mystère » : un signal au hasard, à reconnaître parmi quatre réponses, avec un score.
 - Réglages : bruit ajouté, volume, lecture en boucle. Le curseur affiche la fréquence.
 - Affichage : jour, nuit (rouge) ou phosphore vert, bleu ou orange.
-- 15 langues (menu en haut) : français, anglais, espagnol, allemand, néerlandais, tchèque,
-  portugais, italien, polonais, grec, suédois, russe, ukrainien, chinois, japonais.
+- 20 langues (menu en haut, par ordre alphabétique) : allemand, anglais, chinois, danois, espagnol,
+  finnois, français, grec, hongrois, italien, japonais, néerlandais, norvégien, polonais, portugais,
+  roumain, russe, suédois, tchèque, ukrainien.
 - En ligne : https://ic3fr.github.io/VSISA/ (dépôt public github.com/ic3fr/VSISA).
 
 Les signaux radio (AM, FM, AIS, LoRa…) sont montrés comme sur l'écran d'un SDR, autour d'une fréquence
