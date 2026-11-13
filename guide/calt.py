@@ -42,8 +42,8 @@ def l01():
         ["deltafw (qshosfw)", "F4HWN", "version 1.6.0, GPLv3, github.com/qshosfw/deltafw-k1-k5v3 : correctif AM, spectre (F + 5), interface modernisée, touches configurables, AirCopy (copie des réglages par radio), application Mémoires avec saisie T9 ; selon l'édition compilée : mot de passe à l'allumage, mémoires chiffrées, décodage Morse. Éditions Fusion (radios à mémoire étendue) et Custom ; flashage avec UVTools2", NSP, NSP],
         ["E25WOP", "F4HWN", "décodage Morse sur la radio, manipulateur iambique par USB-C", NSP, NSP],
         ["Karina v3 (autumn1rain)", "mod de fagci v1.2.1", "le spectre le plus rapide (plages ou plusieurs bandes) ; module CHIRP à lui ; UV-K5 V3, UV-K1 et UV-K1(8) ; version 2026.11.02 ; manuel et guide d'installation en anglais et en russe ; Apache 2.0", "non", "non"],
-        ["KA50 · KA52", "?", "spectre rapide sur plages, canaux et plusieurs bandes", "non", "non"],
-        ["KA52M", "?", "comme KA52, plus Morse (décodage par application externe, envoi d'un texte ou au PTT) ; version à 2 × 3 VFO ; ses 12 applications « OURO » (jeux, calculatrice, minuteur) ne sont plus dans le pack depuis le 6 novembre 2026", "non", "non"],
+        ["KA50 · KA52 (série « KA », OURO)", "lignée Robzyl (Robby69400 et Zylka, d'après ses remerciements), avec du code de F4HWN", "auteur russe OURO (igimalek, chaîne YouTube IMOUROBOROS) ; KA52 : sources publiques sur github.com/igimalek/FW-KA52-K1-K5V3 (en-têtes Apache 2.0 de Dual Tachyon, OneOfEleven, F4HWN, muzkr ; pas de fichier LICENSE à la racine), dernière mise à jour en avril 2026 ; spectre rapide sur plages, listes et plusieurs bandes, bandes nommées, module CHIRP", "non", "non"],
+        ["KA52M « Interceptor » (K-52)", "suite de KA50 et KA52", "version 7.5 (novembre 2026), seulement en fichiers .bin (pack de Dim0s). Deux familles : 2 VFO, ou 3 VFO en deux banques (A-B-C et D-E-F, soit 6 VFO). Éditions selon la place mémoire : sans lettre (lanceur d'applications F + 0), H et D (deux affichages de la radio FM), W (écran déporté « KA viewer » par USB-C ou câble Kenwood, avec les programmes UV AIR et UV AIR DROID du même auteur). Spectre qui filtre le bruit, sur plages, listes ou plusieurs bandes réglables sur la radio ; historique des fréquences captées ; FM, AM, DSB, NFM, CW ; Morse : texte tapé envoyé en CW ou manipulation au PTT, décodage par application externe ; second PTT pour le VFO inactif ; répondeur automatique qui renvoie le niveau reçu en dBm ; brouilleur (Scrambler) dans certaines éditions : voir L02. Les 12 applications « OURO » (dont 9 jeux, calculatrice, minuteur) sont de nouveau dans le pack", "non", "non (lanceur et applications propres)"],
         ["PrepperRadio", "?", "messagerie FSK (600, 1200, 2400 bauds, FFSK) avec accusé de réception, carnet de contacts, envoi depuis un clavier d'ordinateur ; chiffrement annoncé", "non", "non"],
         ["Calypso · HAWK · Matoz", "?", "pas de description dans le pack", "non", "non"],
     ], [1.6, 1.0, 3.2, 1.0, 1.2])]
@@ -67,6 +67,7 @@ def l01():
         ["6 novembre 2026", "KA52M : les 12 applications OURO sont retirées du pack de Dim0s ; Temp 433 passe en 0.4 dans le pack"],
         ["7 novembre 2026", "Aucune nouvelle version publiée (Fusion 6.3.0, Sonic V75, GOGUFW 3.6.0, Falcon 3.1.1, Karina 2026.11.02). Falcon retire de son dépôt une ancienne version anglaise de ce guide. Pack de Dim0s : nouveaux fichiers IJV seulement"],
         ["12 novembre 2026", "Falcon 3.2.0 (cascade et zoom du spectre, VFO BAND SCAN ; guide français d'origine en fiche M04) ; GOGUFW 3.6.3 (ACARS RX et APRS, spectre jusqu'à 1024 échantillons) ; Brass v2.0 (ex-NR7Y CW) ; deltafw 1.6.0 (dépôt qshosfw, GPLv3) ; Karina inchangé (2026.11.02)"],
+        ["13 novembre 2026", "KA52M (« K-52 ») détaillé : version 7.5, éditions 2 VFO et 3 VFO, sans lettre, H, D et W ; les applications OURO sont revenues dans le pack ; dépôt des sources de KA52 (igimalek)"],
     ], [2.0, 6.0])]
     return s
 
@@ -107,7 +108,7 @@ def l02():
         ["F4HWN 8K", "github.com/busybin/uv-k1-k5v3-firmware-f4hwn-8k et son outil busybin.github.io/uvstudio-8k-flasher"],
         ["Discussion d'origine (en russe)", "forum 4PDA, sujet 1071343"],
     ], [3.2, 4.8])]
-    s += [Sp(2), P("Relevé du 12 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
+    s += [Sp(2), P("Relevé du 13 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
     s += [Sp(3)] + NotesBox(5)
     return s
 
