@@ -38,7 +38,7 @@ def m05():
         ["Images", "Photos et rendus 3D de la notice d'origine ; les textes en russe des schémas sont traduits en français sur les images. Les logos (clan Na'vi, tampon de l'équipe BEG) ne sont pas repris."],
         ["Traduction", TRAD]], [1.9, 6.1]), Sp(3),
         Note("Note du guide.", "L'auteur a conçu l'antenne pour émettre et recevoir sur les satellites. Ces satellites sont militaires : "
-             "émettre dessus est interdit. Dans ce guide, l'antenne sert uniquement à <b>écouter</b> (fiches 41 et DIY10).")]
+             "émettre dessus est interdit. Dans ce guide, l'antenne sert uniquement à <b>écouter</b> (fiches 42 et DIY10).")]
     s += one(0, "TarSat STE 260/300.", w=0.55, h=60 * mm)
 
     # ---------------------------------------------------------------- Introduction

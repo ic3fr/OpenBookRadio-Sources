@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""Fiche 25 : Bluetooth et Wi-Fi."""
+"""Fiche 26 : Bluetooth et Wi-Fi."""
 from lib import *
 
 
 def story():
     s = []
-    s += Fiche("25", 4, "25", "Bluetooth et Wi-Fi", "La bande 2,4 GHz et le 5 / 6 GHz : canaux, puissances, ce qu'on peut observer", "valeurs usuelles")
+    s += Fiche("26", 4, "26", "Bluetooth et Wi-Fi", "La bande 2,4 GHz et le 5 / 6 GHz : canaux, puissances, ce qu'on peut observer", "valeurs usuelles")
     s += [Note("En bref.",
                "Le Bluetooth et le Wi-Fi sont les deux liaisons sans licence les plus répandues : ils vivent dans les bandes ISM <b>2,4 GHz</b> (partagées avec le Zigbee, les fours à micro-ondes, les drones...), puis <b>5 GHz</b> et <b>6 GHz</b> pour le Wi-Fi récent. "
                "Ni l'UV-K1 ni une clé RTL-SDR classique (limitée vers 1,7 GHz) n'arrivent à ces fréquences : pour les observer, on utilise un téléphone, une carte ESP32, un adaptateur Wi-Fi ou un SDR large bande."),
@@ -15,7 +15,7 @@ def story():
         ["", "Bluetooth classique (BR/EDR)", "Bluetooth Low Energy (BLE)"],
         ["Canaux", "79 canaux de 1 MHz, saut de fréquence (1600 par seconde)", "40 canaux de 2 MHz (2402 à 2480 MHz) : 3 de publicité (37, 38, 39) et 37 de données"],
         ["Modulation", "GFSK, puis PSK pour les débits plus rapides", "GFSK"],
-        ["Usage", "Audio (casques, enceintes), voiture, manettes", "Capteurs, montres, balises (beacons), traceurs, nœuds Meshtastic et MeshCore (fiches 23 et 24)"],
+        ["Usage", "Audio (casques, enceintes), voiture, manettes", "Capteurs, montres, balises (beacons), traceurs, nœuds Meshtastic et MeshCore (fiches 24 et 25)"],
         ["Puissance", "Classe 1 : 100 mW ; classe 2 : 2,5 mW ; classe 3 : 1 mW", "Jusqu'à 100 mW en Bluetooth 5, souvent 1 à 10 mW"],
         ["Portée", "Environ 10 m (classe 2)", "Quelques dizaines de mètres ; le mode « longue portée » du Bluetooth 5 va plus loin"],
     ], [1.0, 3.5, 3.5]), Sp(2),

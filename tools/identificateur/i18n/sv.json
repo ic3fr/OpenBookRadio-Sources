@@ -80,7 +80,7 @@
 "nm": "SSB",
 "t": "SSB: enkelt sidband",
 "h": "Bara ett sidband finns kvar, utan bärvåg: ingenting när ingen talar.",
-"l": "Ingen linje i mitten, ett enda band ungefär 2,7 kHz brett som bara lever när någon pratar. USB över 10 MHz, LSB under (radioamatörer). Felavstämd låter rösten som en ”anka” (blad 11 och 29)."
+"l": "Ingen linje i mitten, ett enda band ungefär 2,7 kHz brett som bara lever när någon pratar. USB över 10 MHz, LSB under (radioamatörer). Felavstämd låter rösten som en ”anka” (blad 11 och 30)."
 },
 "fm": {
 "sh": "röst",
@@ -97,7 +97,7 @@
 "cw": {
 "t": "CW: morse",
 "h": "Bärvågen slås på och av: streck och punkter.",
-"l": "En mycket tunn linje som bryts i morsens takt; ett pip för örat. Här ”CQ” (blad 49).",
+"l": "En mycket tunn linje som bryts i morsens takt; ett pip för örat. Här ”CQ” (blad 51).",
 "r": [
 [
 "Hastighet",
@@ -116,7 +116,7 @@
 "rtty": {
 "t": "FSK / RTTY: två frekvenser",
 "h": "Frekvensen hoppar mellan två värden, ett för 0 och ett för 1.",
-"l": "Två parallella linjer: 170 Hz isär för radioamatörer (45,45 baud), 450 eller 850 Hz för väderbulletiner. Ett jämnt ”tidilidi” (blad 32).",
+"l": "Två parallella linjer: 170 Hz isär för radioamatörer (45,45 baud), 450 eller 850 Hz för väderbulletiner. Ett jämnt ”tidilidi” (blad 33).",
 "r": [
 [
 "Kod",
@@ -135,7 +135,7 @@
 "afsk": {
 "t": "AFSK 1200 baud: APRS och packet",
 "h": "Två ljudtoner, 1200 och 2200 Hz, matade in i en FM-sändare.",
-"l": "Sett efter FM-mottagaren (högtalarljud): ett band från 1200 till 2200 Hz i korta skurar. För örat ett sekundlångt ”grrrt” (blad 35 och 36).",
+"l": "Sett efter FM-mottagaren (högtalarljud): ett band från 1200 till 2200 Hz i korta skurar. För örat ett sekundlångt ”grrrt” (blad 36 och 37).",
 "r": [
 [
 "Frekvens",
@@ -154,7 +154,7 @@
 "psk31": {
 "t": "PSK31: fasmodulering",
 "h": "Frekvensen står still, fasen vänds; amplituden sjunker vid varje vändning.",
-"l": "En mycket tunn linje ungefär 60 Hz bred, lätt ”flätad”. Dussintals stationer får plats på 3 kHz (blad 29).",
+"l": "En mycket tunn linje ungefär 60 Hz bred, lätt ”flätad”. Dussintals stationer får plats på 3 kHz (blad 30).",
 "r": [
 [
 "Kod",
@@ -173,7 +173,7 @@
 "ft8": {
 "t": "MFSK / FT8: åtta toner",
 "h": "Frekvensen går upp och ned i steg om 6,25 Hz, 0,16 s per steg.",
-"l": "Band ungefär 50 Hz breda som varar 12,6 s och kommer tillbaka var 15:e sekund, synkade med klockan: flera stationer samtidigt inom 3 kHz, till exempel på 7,074 MHz (blad 29).",
+"l": "Band ungefär 50 Hz breda som varar 12,6 s och kommer tillbaka var 15:e sekund, synkade med klockan: flera stationer samtidigt inom 3 kHz, till exempel på 7,074 MHz (blad 30).",
 "r": [
 [
 "Ram",
@@ -192,37 +192,37 @@
 "ft4": {
 "t": "FT4: tävlingarnas FT8",
 "h": "Fyra toner 20,8 Hz isär, 20,8 baud: 105 symboler på 5 s, i tidsluckor om 7,5 s.",
-"l": "Band ungefär 90 Hz breda, kortare och bredare än FT8, som kommer tillbaka var 7,5:e sekund. 14 080, 7 047,5 kHz (blad 29)."
+"l": "Band ungefär 90 Hz breda, kortare och bredare än FT8, som kommer tillbaka var 7,5:e sekund. 14 080, 7 047,5 kHz (blad 30)."
 },
 "olivia": {
 "t": "Olivia 8/250: åtta toner",
 "h": "Åtta toner 31,25 Hz isär, en i taget, som hoppar slumpmässigt; Walsh-kodning och interfoliering.",
-"l": "Ett block av spridda prickar över 250 Hz; avkodas långt under bruset. En liten slumpmässig melodi för örat (blad 29)."
+"l": "Ett block av spridda prickar över 250 Hz; avkodas långt under bruset. En liten slumpmässig melodi för örat (blad 30)."
 },
 "hell": {
 "t": "Feld Hell: att skriva med en bärvåg",
 "h": "Bärvågen slås på och av punkt för punkt: varje bokstav består av kolumner om 14 punkter som avsöks nerifrån och upp (245 punkter per sekund).",
-"l": "I vattenfallet en hackad linje; programmets skärm (fldigi) ritar upp bokstäverna igen. Ett mjukt knaster för örat (blad 29)."
+"l": "I vattenfallet en hackad linje; programmets skärm (fldigi) ritar upp bokstäverna igen. Ett mjukt knaster för örat (blad 30)."
 },
 "4fsk": {
 "t": "4FSK: DMR, C4FM (Fusion), NXDN, dPMR",
 "h": "Fyra frekvensnivåer: varje symbol bär två bitar.",
-"l": "Ett rektangulärt block 6 till 12,5 kHz brett, fullt som brus, ofta i skurar (DMR delar kanalen i två tidsluckor). Ett hest ”frrr” för örat (blad 46)."
+"l": "Ett rektangulärt block 6 till 12,5 kHz brett, fullt som brus, ofta i skurar (DMR delar kanalen i två tidsluckor). Ett hest ”frrr” för örat (blad 47)."
 },
 "mt63": {
 "t": "MT63: nödmeddelanden (NBEMS)",
 "h": "64 toner samtidigt, var och en långsamt modulerad, med mycket redundans.",
-"l": "Ett platt block om 1 eller 2 kHz centrerat på 1500 Hz, med skarpa kanter; ett jämnt sus. Fungerar till och med med en mikrofon hållen mot en högtalare (blad 31)."
+"l": "Ett platt block om 1 eller 2 kHz centrerat på 1500 Hz, med skarpa kanter; ett jämnt sus. Fungerar till och med med en mikrofon hållen mot en högtalare (blad 32)."
 },
 "lora": {
 "t": "LoRa: frekvensramper (chirps)",
 "h": "Frekvensen sveper över hela bredden och börjar sedan om nerifrån: läget för hoppet bär datan.",
-"l": "Parallella diagonaler, lätta att känna igen: Meshtastic och MeshCore på 869,525 MHz eller 433 MHz, LoRaWAN-sensorer (blad 13, 23 och 24)."
+"l": "Parallella diagonaler, lätta att känna igen: Meshtastic och MeshCore på 869,525 MHz eller 433 MHz, LoRaWAN-sensorer (blad 13, 24 och 25)."
 },
 "sstv": {
 "t": "SSTV: bilder i ljud",
 "h": "En synkpuls på 1200 Hz, sedan följer frekvensen linjens ljushet, från 1500 (svart) till 2300 Hz (vitt).",
-"l": "Regelbundna synklinjer och ett moln som ändras med bilden; ett ”kvittrande” ljud i en till två minuter. 14,230 MHz, ISS på 145,800 MHz (blad 37).",
+"l": "Regelbundna synklinjer och ett moln som ändras med bilden; ett ”kvittrande” ljud i en till två minuter. 14,230 MHz, ISS på 145,800 MHz (blad 38).",
 "r": [
 [
 "Ram",
@@ -238,7 +238,7 @@
 "nm": "Väderfax",
 "t": "Väderfax: 1500 Hz svart, 2300 Hz vitt",
 "h": "Frekvensen rör sig steglöst från svart till vitt, 120 linjer per minut.",
-"l": "Två fasta band på 1500 och 2300 Hz (800 Hz isär), ett jämnt ”tick-tack”. Publicerade frekvenser är bärvågsfrekvenser: lyssna i USB 1,9 kHz lägre (blad 38).",
+"l": "Två fasta band på 1500 och 2300 Hz (800 Hz isär), ett jämnt ”tick-tack”. Publicerade frekvenser är bärvågsfrekvenser: lyssna i USB 1,9 kHz lägre (blad 39).",
 "r": [
 [
 "Ram",
@@ -254,13 +254,13 @@
 "nm": "ELT-siren",
 "t": "ELT/PLB-siren på 121,5 MHz",
 "h": "En AM-signal vars ton faller från 1600 till 300 Hz, två till fyra gånger per sekund.",
-"l": "En fast bärvåg och sidband som glider som en solfjäder: nödsändarnas ”uu-uu”, också på 121,375 MHz vid övningar (blad 27 och 28)."
+"l": "En fast bärvåg och sidband som glider som en solfjäder: nödsändarnas ”uu-uu”, också på 121,375 MHz vid övningar (blad 28 och 29)."
 },
 "406": {
 "nm": "406-sändare",
 "t": "Nödsändare 406 MHz: BPSK-skur",
 "h": "En halv sekunds sändning: 160 ms ren bärvåg, sedan svänger fasen ±1,1 radian med 400 bit/s.",
-"l": "En kort liten linje som kommer tillbaka var 50:e sekund, mellan 406,0 och 406,1 MHz; inget nyttigt att höra, det krävs en avkodare (EPIRB 406, blad 28)."
+"l": "En kort liten linje som kommer tillbaka var 50:e sekund, mellan 406,0 och 406,1 MHz; inget nyttigt att höra, det krävs en avkodare (EPIRB 406, blad 29)."
 },
 "adsb": {
 "t": "ADS-B / Mode S (1090 MHz): pulser",
@@ -320,7 +320,7 @@
 "sh": "5 toner",
 "t": "Selcall CCIR: toner i följd",
 "h": "Fem toner om 100 ms efter varandra, en per siffra.",
-"l": "En liten trappa av prickar, upprepad; ett snabbt ”tululululu” för att anropa en viss radio (blad 33).",
+"l": "En liten trappa av prickar, upprepad; ett snabbt ”tululululu” för att anropa en viss radio (blad 34).",
 "r": [
 [
 "Sekvens",
@@ -332,50 +332,50 @@
 "sh": "personsökare",
 "t": "POCSAG och FLEX: personsökare",
 "h": "En FSK på ±4,5 kHz; en ingress 1010… och sedan datan (nedskalad).",
-"l": "Två rena linjer under ingressen, sedan ett fullt band; ett gällt ”brrrrt”. 466,075 MHz, DAPNET 439,9875 MHz (blad 45).",
+"l": "Två rena linjer under ingressen, sedan ett fullt band; ett gällt ”brrrrt”. 466,075 MHz, DAPNET 439,9875 MHz (blad 46).",
 "n": "nedskalad"
 },
 "ale": {
 "sh": "8 toner",
 "t": "ALE: automatisk förbindelse på kortvåg",
 "h": "Åtta toner från 750 till 2500 Hz, 125 baud, i skurar.",
-"l": "Ett block ungefär 2 kHz brett av små prickar, en till två sekunder, ibland på flera närliggande frekvenser; ett gällt kvitter (blad 34)."
+"l": "Ett block ungefär 2 kHz brett av små prickar, en till två sekunder, ibland på flera närliggande frekvenser; ett gällt kvitter (blad 35)."
 },
 "rs41": {
 "nm": "Radiosond RS41",
 "t": "Radiosond RS41: oavbruten GFSK",
 "h": "En utjämnad FSK med 4800 baud, utan uppehåll; frekvensen driver sakta när sonden stiger och kyls av.",
-"l": "Ett band ungefär 10 kHz brett som glider snett under hela flygningen, mellan 400 och 406 MHz (blad 21)."
+"l": "Ett band ungefär 10 kHz brett som glider snett under hela flygningen, mellan 400 och 406 MHz (blad 22)."
 },
 "ook": {
 "nm": "433-sensorer",
 "t": "Sensorer på 433 MHz: OOK",
 "h": "Bärvågen slås på och av i korta eller långa pulser (on-off keying); meddelandet upprepas tre gånger.",
-"l": "Skurar av små prickar, ofta tre i taget, på 433,92 MHz: väderstationer, termometrar, fjärrkontroller (blad 22)."
+"l": "Skurar av små prickar, ofta tre i taget, på 433,92 MHz: väderstationer, termometrar, fjärrkontroller (blad 23)."
 },
 "fhss": {
 "t": "Bluetooth: frekvenshopp (FHSS)",
 "h": "Frekvensen byts 1600 gånger per sekund bland 79 kanaler (nedskalad).",
-"l": "Små linjer utspridda överallt över 80 MHz, aldrig på samma ställe, runt 2,4 GHz (blad 25).",
+"l": "Små linjer utspridda överallt över 80 MHz, aldrig på samma ställe, runt 2,4 GHz (blad 26).",
 "n": "nedskalad"
 },
 "wspr": {
 "t": "WSPR: utbredningsfyrar",
 "h": "Fyra toner 1,46 Hz isär, 0,68 s per symbol, i 110,6 s.",
-"l": "En mycket tunn linje ungefär 6 Hz bred som varar nästan två minuter, varannan jämn minut: man måste zooma in mycket (blad 29).",
+"l": "En mycket tunn linje ungefär 6 Hz bred som varar nästan två minuter, varannan jämn minut: man måste zooma in mycket (blad 30).",
 "n": "utdrag på 24 s (en sändning varar 110,6 s)"
 },
 "qrss": {
 "t": "QRSS: mycket långsam morse",
 "h": "En bärvåg som slås på och av, med punkter på 3 till 10 s, ofta på två närliggande frekvenser (DFCW).",
-"l": "Linjer några Hz breda som läses på en tiominutersskärm; ohörbara för örat (blad 30).",
+"l": "Linjer några Hz breda som läses på en tiominutersskärm; ohörbara för örat (blad 31).",
 "n": "uppsnabbad: punkt 0,6 s i stället för 3 till 10 s"
 },
 "texte": {
 "nm": "Text i vattenfallet",
 "t": "Text i vattenfallet",
 "h": "Varje linje i en bild blir en grupp toner: ljudet liknar brus.",
-"l": "Texten eller teckningen syns direkt på SDR-skärmen (blad 40).",
+"l": "Texten eller teckningen syns direkt på SDR-skärmen (blad 41).",
 "r": [
 [
 "Obs",
@@ -386,7 +386,7 @@
 "vara": {
 "t": "Modern HF-data: VARA, Pactor, ARDOP",
 "h": "Långa fulla skurar (OFDM eller PSK) och, emellan, korta svar från den andra stationen.",
-"l": "En rektangel ungefär 2,4 kHz bred som stannar och börjar igen, med en liten kvittens emellan; ett hackat sus (blad 29)."
+"l": "En rektangel ungefär 2,4 kHz bred som stannar och börjar igen, med en liten kvittens emellan; ett hackat sus (blad 30)."
 },
 "chirp": {
 "nm": "Jonosfärsond",
@@ -434,19 +434,19 @@
 "ofdm": {
 "t": "OFDM: dussintals underbärvågor",
 "h": "Många tätt packade bärvågor, var och en långsam: summan liknar brus.",
-"l": "En platt rektangel med skarpa kanter, alltid där: DRM på kortvåg (10 kHz), DAB+ (1,5 MHz), DVB-T, Wi-Fi. Ett oavbrutet sus för örat (blad 12 och 25)."
+"l": "En platt rektangel med skarpa kanter, alltid där: DRM på kortvåg (10 kHz), DAB+ (1,5 MHz), DVB-T, Wi-Fi. Ett oavbrutet sus för örat (blad 12 och 26)."
 },
 "dsss": {
 "t": "Spritt spektrum (DSSS): GPS, Wi-Fi 802.11b",
 "h": "Datan blandas med en mycket snabb kod: energin sprids över ett brett band.",
-"l": "En bred puckel, knappt över bruset; GPS ligger till och med under bruset och syns inte utan bearbetning (blad 25 och 26)."
+"l": "En bred puckel, knappt över bruset; GPS ligger till och med under bruset och syns inte utan bearbetning (blad 26 och 27)."
 },
 "hline": {
 "nm": "Vätelinjen",
 "sh": "1420 MHz",
 "t": "Vätelinjen på 21 cm (1420,405 MHz)",
 "h": "Kallt väte i Vintergatan sänder ett mycket svagt sus på 1420,405 MHz. Galaxarmarnas rörelse förskjuter det genom dopplereffekten: man ser flera små pucklar.",
-"l": "Nästan ingenting i vattenfallet från sekund till sekund: man måste medelvärdesbilda länge för att se pucklarna stiga ur bruset. Titta här på medelspektrumet när det är stoppat. En parabol eller ett horn, en förförstärkare och en SDR räcker (blad 47).",
+"l": "Nästan ingenting i vattenfallet från sekund till sekund: man måste medelvärdesbilda länge för att se pucklarna stiga ur bruset. Titta här på medelspektrumet när det är stoppat. En parabol eller ett horn, en förförstärkare och en SDR räcker (blad 49).",
 "n": "kraftigt överdriven signal"
 },
 "sun": {
@@ -454,21 +454,21 @@
 "sh": "utbrott",
 "t": "Solen: radioutbrott av typ III",
 "h": "Elektroner som slungas ut av en flare korsar solens korona och får den att sända på allt lägre frekvenser när de rör sig bort.",
-"l": "Linjer som faller snett från spektrumets topp till botten på under en sekund, över en bakgrund av solbrus; ett svällande ”schhh”. Från ungefär 10 till 400 MHz, även på kortvåg kring 20 MHz (blad 47)."
+"l": "Linjer som faller snett från spektrumets topp till botten på under en sekund, över en bakgrund av solbrus; ett svällande ”schhh”. Från ungefär 10 till 400 MHz, även på kortvåg kring 20 MHz (blad 49)."
 },
 "jupiter": {
 "nm": "Jupiter",
 "sh": "20 MHz",
 "t": "Jupiter: dekametriska utbrott (L och S)",
 "h": "Jupiters magnetfält och månen Io ger kraftiga utstrålningar mellan 15 och 40 MHz: långsamma L-utbrott och mycket korta S-utbrott som glider snabbt nedåt.",
-"l": "Först vågor av sus (L, som bränningar på en strand), sedan skurar av små ”pop” (S) i täta diagonaler. Kring 20,1 MHz på natten, med en enkel dipol, när Io står rätt (blad 47)."
+"l": "Först vågor av sus (L, som bränningar på en strand), sedan skurar av små ”pop” (S) i täta diagonaler. Kring 20,1 MHz på natten, med en enkel dipol, när Io står rätt (blad 49)."
 },
 "pulsar": {
 "nm": "Pulsar",
 "sh": "B0329+54",
 "t": "Pulsaren PSR B0329+54",
 "h": "En roterande neutronstjärna sveper över jorden med en radiostråle, här var 0,714:e sekund. Interstellär gas fördröjer de låga frekvenserna: varje puls kommer först i spektrumets topp.",
-"l": "Ett regelbundet ”tick”; i vattenfallet är varje puls en kurva som lutar nedåt (dispersion). Den verkliga signalen ligger under bruset: det krävs en stor antenn och att pulserna summeras över perioden (blad 47).",
+"l": "Ett regelbundet ”tick”; i vattenfallet är varje puls en kurva som lutar nedåt (dispersion). Den verkliga signalen ligger under bruset: det krävs en stor antenn och att pulserna summeras över perioden (blad 49).",
 "n": "kraftigt överdriven signal"
 },
 "meteor": {
@@ -483,28 +483,28 @@
 "sh": "VLF",
 "t": "VLF-visslare (whistlers)",
 "h": "En blixt ger ett radioklick; en del av det följer jordens magnetfältlinjer till andra halvklotet och tillbaka, höga toner först.",
-"l": "Ett ”pjuuu” som faller från högt till lågt på en till två sekunder, direkt efter ett klick; knaster (sferics) överallt. Under 10 kHz, med en VLF-mottagare långt från kraftledningar (blad 47)."
+"l": "Ett ”pjuuu” som faller från högt till lågt på en till två sekunder, direkt efter ett klick; knaster (sferics) överallt. Under 10 kHz, med en VLF-mottagare långt från kraftledningar (blad 49)."
 },
 "chorus": {
 "nm": "Gryningskör",
 "sh": "VLF",
 "t": "Gryningskören (dawn chorus)",
 "h": "Under en magnetisk storm sänder elektroner som fångats i magnetosfären små stigande toner, mest kring soluppgången.",
-"l": "Stigande kvitter som överlappar varandra, som fåglar, från ungefär 1 till 4 kHz. Samma utrustning som för visslarna (blad 47)."
+"l": "Stigande kvitter som överlappar varandra, som fåglar, från ungefär 1 till 4 kHz. Samma utrustning som för visslarna (blad 49)."
 },
 "sputnik": {
 "nm": "Sputnik 1",
 "sh": "1957",
 "t": "Sputnik 1 (1957)",
 "h": "Den första konstgjorda satelliten sände pip på ungefär 0,3 s på 20,005 och 40,002 MHz, omväxlande, i tre veckor.",
-"l": "En regelbundet bruten linje: ”pip… pip…”, ljudet som hela världen lyssnade på i oktober 1957 (rekonstruktion) (blad 41)."
+"l": "En regelbundet bruten linje: ”pip… pip…”, ljudet som hela världen lyssnade på i oktober 1957 (rekonstruktion) (blad 42)."
 },
 "doppler": {
 "nm": "Dopplereffekten",
 "sh": "satellit",
 "t": "Satellitfyr och dopplereffekten",
 "h": "En satellit i låg bana närmar sig och avlägsnar sig sedan: den mottagna frekvensen sjunker under passagen, ungefär ±3 kHz på 145 MHz och ±10 kHz på 435 MHz.",
-"l": "En linje som faller i form av ett S: långsamt först, snabbt när satelliten är närmast, sedan långsamt igen (blad 41).",
+"l": "En linje som faller i form av ett S: långsamt först, snabbt när satelliten är närmast, sedan långsamt igen (blad 42).",
 "n": "passage på 10 min sammanpressad till 12 s"
 },
 "apt": {
@@ -512,7 +512,7 @@
 "sh": "137 MHz",
 "t": "NOAA-satelliter: APT-bilder (historiskt)",
 "h": "En underbärvåg på 2400 Hz amplitudmodulerad av bilden, två linjer per sekund, med en synkpuls i början av varje linje. Upphörde 2025; Meteor-M-satelliterna sänder nu LRPT.",
-"l": "En linje på 2400 Hz med sidband som ändras med bilden, och det berömda ”tick-tack” två gånger per sekund (blad 41)."
+"l": "En linje på 2400 Hz med sidband som ändras med bilden, och det berömda ”tick-tack” två gånger per sekund (blad 42)."
 },
 "eme": {
 "nm": "Eko från månen",
@@ -527,14 +527,14 @@
 "sh": "meteorer",
 "t": "MSK144: det digitala läget för meteorscatter",
 "h": "Två toner, 1000 och 2000 Hz, med 2000 baud, i ramar om 72 ms som upprepas oavbrutet: varje meteorspår släpper igenom några av dem.",
-"l": "Skurar på 0,1 till 1 s, ungefär 2,4 kHz breda, som dyker upp och klingar av med meteorens ”ping”. På 50 och 144 MHz, med WSJT-X (blad 29)."
+"l": "Skurar på 0,1 till 1 s, ungefär 2,4 kHz breda, som dyker upp och klingar av med meteorens ”ping”. På 50 och 144 MHz, med WSJT-X (blad 30)."
 },
 "jt65": {
 "nm": "JT65",
 "sh": "65 toner",
 "t": "JT65: 65 toner, mycket långsamt",
 "h": "En synkton och 64 datatoner 2,7 Hz isär (JT65A), 0,37 s per symbol, 47 s sändning per minut.",
-"l": "En stege av små linjer över ungefär 180 Hz, med en synklinje som hela tiden återkommer till samma ställe. Används för månstudsar (JT65B och C) och mycket svaga signaler (blad 29).",
+"l": "En stege av små linjer över ungefär 180 Hz, med en synklinje som hela tiden återkommer till samma ställe. Används för månstudsar (JT65B och C) och mycket svaga signaler (blad 30).",
 "n": "utdrag på 20 s (en sändning varar 47 s)"
 },
 "tetra": {
@@ -542,7 +542,7 @@
 "sh": "π/4-DQPSK",
 "t": "TETRA: professionellt digitalt nät",
 "h": "Fasmodulering π/4-DQPSK med 18 000 symboler per sekund, fyra tidsdelade kanaler, i kanaler om 25 kHz.",
-"l": "Ett fullt block med rundade kanter, alltid där nära en basstation; ett hest sus. Krypterat: det går inte att lyssna på (blad 46).",
+"l": "Ett fullt block med rundade kanter, alltid där nära en basstation; ett hest sus. Krypterat: det går inte att lyssna på (blad 47).",
 "n": "nedskalad"
 },
 "ndb": {
@@ -572,42 +572,42 @@
 "sh": "Meteomodem",
 "t": "Radiosonderna M10 och M20 (Meteomodem)",
 "h": "En ram per sekund, i snabb FSK (ungefär 9600 baud): bredare än RS41. Skickas upp i Frankrike av Météo-France.",
-"l": "En bred skur varje sekund som driver sakta under flygningen; mellan 400 och 406 MHz (blad 21)."
+"l": "En bred skur varje sekund som driver sakta under flygningen; mellan 400 och 406 MHz (blad 22)."
 },
 "tpms": {
 "nm": "Däck (TPMS)",
 "sh": "433 MHz",
 "t": "Däcktrycksgivare (TPMS)",
 "h": "Varje hjul skickar då och då en FSK-skur på några millisekunder: tryck, temperatur, identitet.",
-"l": "Små enstaka skurar på 433,92 MHz (eller 315 MHz), ofta två och två, när en bil passerar. Avkodas av rtl_433 (blad 22)."
+"l": "Små enstaka skurar på 433,92 MHz (eller 315 MHz), ofta två och två, när en bil passerar. Avkodas av rtl_433 (blad 23)."
 },
 "als162": {
 "nm": "ALS162",
 "sh": "162 kHz",
 "t": "Tidssignalen ALS162 (Allouis, 162 kHz)",
 "h": "Bärvågen från France Inters gamla långvågssändning; tiden kodas med små, ohörbara fasmoduleringar.",
-"l": "En fast linje, mycket stark i Frankrike, knappt bredare i början av varje sekund; det krävs en avkodare för att läsa tiden (blad 39)."
+"l": "En fast linje, mycket stark i Frankrike, knappt bredare i början av varje sekund; det krävs en avkodare för att läsa tiden (blad 40)."
 },
 "wwv": {
 "nm": "WWV",
 "sh": "2,5–20 MHz",
 "t": "Tidssignalen WWV (Colorado)",
 "h": "I AM: ett ”tick” på 5 ms på 1000 Hz varje sekund, en ton på 500 eller 600 Hz, en tidskod på 100 Hz och en röst som anger UTC.",
-"l": "I det demodulerade ljudet: en linje på 500 Hz som bryts varje sekund, ticket på 1000 Hz och koden längst ned på 100 Hz (blad 39)."
+"l": "I det demodulerade ljudet: en linje på 500 Hz som bryts varje sekund, ticket på 1000 Hz och koden längst ned på 100 Hz (blad 40)."
 },
 "msf": {
 "nm": "MSF",
 "sh": "60 kHz",
 "t": "Tidssignalen MSF (Anthorn, 60 kHz)",
 "h": "Bärvågen stängs av i början av varje sekund i 0,1, 0,2 eller 0,3 s beroende på bitarna, och i 0,5 s för att markera minuten.",
-"l": "En fast linje med helt svarta avbrott varje sekund, längre än hos DCF77 (blad 39)."
+"l": "En fast linje med helt svarta avbrott varje sekund, längre än hos DCF77 (blad 40)."
 },
 "type2": {
 "nm": "Solen typ II",
 "sh": "chockvåg",
 "t": "Solen: radioutbrott av typ II",
 "h": "Chockvågen från en koronamassutkastning får plasmat att sända allt lägre, långsamt, ofta i två band (grundtonen och dess dubbla).",
-"l": "Två parallella brusband som sakta glider nedåt i flera minuter. Jämför med utbrott av typ III, som är mycket snabbare (blad 47).",
+"l": "Två parallella brusband som sakta glider nedåt i flera minuter. Jämför med utbrott av typ III, som är mycket snabbare (blad 49).",
 "n": "flera minuter sammanpressade till 6 s"
 },
 "tweeks": {
@@ -615,14 +615,14 @@
 "sh": "VLF",
 "t": "Tweeks: nattens VLF-”ping”",
 "h": "På natten studsar klicket från en avlägsen blixt mellan marken och jonosfären; frekvenser nära gränsfrekvensen (kring 1,7 kHz) kommer sist.",
-"l": "Ett litet ”ping” som faller och stannar kring 1,7 kHz, ibland med ett eko på dubbla frekvensen; knaster överallt. Under 10 kHz, på natten (blad 47)."
+"l": "Ett litet ”ping” som faller och stannar kring 1,7 kHz, ibland med ett eko på dubbla frekvensen; knaster överallt. Under 10 kHz, på natten (blad 49)."
 },
 "hiss": {
 "nm": "VLF-sus",
 "sh": "hiss",
 "t": "VLF-sus (hiss)",
 "h": "Bredbandigt brus som alstras av elektroner i plasmasfären och stiger och sjunker med den magnetiska aktiviteten.",
-"l": "Ett band av sus från några hundra Hz till några kHz, utan mönster, som långsamt sväller och klingar av (blad 47)."
+"l": "Ett band av sus från några hundra Hz till några kHz, utan mönster, som långsamt sväller och klingar av (blad 49)."
 },
 "aurora": {
 "nm": "Radionorrsken",
@@ -636,7 +636,7 @@
 "sh": "20–40 MHz",
 "t": "Bruset från Vintergatan",
 "h": "Galaxens centrum sänder ett radiosus som Karl Jansky upptäckte 1932 kring 20 MHz. Det stiger och sjunker när jorden roterar.",
-"l": "Ett bakgrundsbrus som sakta stiger och sjunker igen, ungefär 4 minuter tidigare varje dag. Syns med en enkel dipol mellan 20 och 40 MHz (blad 47).",
+"l": "Ett bakgrundsbrus som sakta stiger och sjunker igen, ungefär 4 minuter tidigare varje dag. Syns med en enkel dipol mellan 20 och 40 MHz (blad 49).",
 "n": "ett dygn sammanpressat till 12 s"
 },
 "cubesat": {
@@ -644,7 +644,7 @@
 "sh": "9600 bd",
 "t": "Telemetri från CubeSat",
 "h": "Små satelliter skickar regelbundet sina mätvärden (batteri, temperaturer) i FSK eller GMSK med 1200 eller 9600 baud, kring 435–438 MHz.",
-"l": "Regelbundna skurar som glider lite lägre varje gång, genom dopplereffekten, under passagen (blad 41).",
+"l": "Regelbundna skurar som glider lite lägre varje gång, genom dopplereffekten, under passagen (blad 42).",
 "n": "nedskalad, uppsnabbad passage"
 },
 "issfm": {
@@ -652,7 +652,7 @@
 "sh": "145,800 MHz",
 "t": "Rymdstationen (ISS): röst på FM",
 "h": "Astronauterna pratar med skolor och radioamatörer i FM på 145,800 MHz. Stationen flyger i 28 000 km/h: under passagen glider den mottagna frekvensen från ungefär +3,5 kHz till −3,5 kHz.",
-"l": "Ett band med FM-röst som sakta flyttar sig från höger till vänster under den tio minuter långa passagen (blad 41).",
+"l": "Ett band med FM-röst som sakta flyttar sig från höger till vänster under den tio minuter långa passagen (blad 42).",
 "n": "passage på 10 min sammanpressad till 10 s"
 },
 "buzzer": {
@@ -660,14 +660,14 @@
 "sh": "4625 kHz",
 "t": "UVB-76, ”The Buzzer” (4625 kHz)",
 "h": "En rysk militärstation som i årtionden har sänt ett surr på ungefär en sekund, omkring 25 gånger i minuten, ibland avbrutet av ett röstmeddelande.",
-"l": "En fast bärvåg och, vid varje surr, en kolumn av täta linjer uppifrån och ned. Lätt att hitta på 4625 kHz i USB (blad 43)."
+"l": "En fast bärvåg och, vid varje surr, en kolumn av täta linjer uppifrån och ned. Lätt att hitta på 4625 kHz i USB (blad 44)."
 },
 "pip": {
 "nm": "”The Pip”",
 "sh": "3756 / 5448 kHz",
 "t": "”The Pip”: pip utan slut",
 "h": "En annan rysk militär kortvågsfyr som dag och natt upprepar korta små pip, ibland avbrutna av meddelanden.",
-"l": "En fast linje som bryts av ett kort pip ungefär 50 gånger i minuten; för örat ett jämnt ”pip… pip…” som aldrig slutar (blad 43).",
+"l": "En fast linje som bryts av ett kort pip ungefär 50 gånger i minuten; för örat ett jämnt ”pip… pip…” som aldrig slutar (blad 44).",
 "n": "ungefärlig rytm"
 },
 "squeaky": {
@@ -675,7 +675,7 @@
 "sh": "HF",
 "t": "”Squeaky Wheel”",
 "h": "En rysk militär kortvågsfyr som lyssnarna döpt efter dess upprepade ljudmönster.",
-"l": "Ett litet mönster av två ljud, varav ett stigande, som upprepas i en slinga: som ett gnisslande hjul (blad 43).",
+"l": "Ett litet mönster av två ljud, varav ett stigande, som upprepas i en slinga: som ett gnisslande hjul (blad 44).",
 "n": "ungefärlig imitation"
 },
 "codar": {
@@ -683,7 +683,7 @@
 "sh": "havsradar",
 "t": "CODAR: radar för havsströmmar",
 "h": "Kustradarer sveper över ett frekvensband en eller två gånger per sekund för att mäta strömmar och vågor.",
-"l": "Regelbundna parallella diagonaler och ett upprepat ”svisch”; kring 4,5–5,5 MHz, 13 MHz och 25 MHz, ofta dag och natt (blad 43).",
+"l": "Regelbundna parallella diagonaler och ett upprepat ”svisch”; kring 4,5–5,5 MHz, 13 MHz och 25 MHz, ofta dag och natt (blad 44).",
 "n": "nedskalad"
 },
 "stanag": {
@@ -691,21 +691,21 @@
 "sh": "8-PSK",
 "t": "Militärt modem STANAG 4285",
 "h": "Fasmodulering 8-PSK med 2400 baud på en bärvåg på 1800 Hz, med en sondsekvens var 107:e ms för att följa kanalen.",
-"l": "Ett fullt block ungefär 3 kHz brett; för örat ett sus med ett regelbundet surr (blad 43)."
+"l": "Ett fullt block ungefär 3 kHz brett; för örat ett sus med ett regelbundet surr (blad 44)."
 },
 "link11": {
 "nm": "Link-11",
 "sh": "16 toner",
 "t": "Link-11: marin datalänk",
 "h": "Sexton toner från 605 till 2915 Hz som sänds samtidigt, var och en fasmodulerad 75 gånger per sekund.",
-"l": "En kam av fjorton regelbundna linjer från 935 till 2365 Hz, plus två fristående linjer på 605 och 2915 Hz; för örat ett musikaliskt surr (blad 43)."
+"l": "En kam av fjorton regelbundna linjer från 935 till 2365 Hz, plus två fristående linjer på 605 och 2915 Hz; för örat ett musikaliskt surr (blad 44)."
 },
 "numbers": {
 "nm": "Sifferstation",
 "sh": "röst",
 "t": "Sifferstation",
 "h": "På en fast tid en kort anropsmelodi, sedan läser en röst (ofta syntetisk) upp grupper om fem siffror, i AM eller SSB.",
-"l": "Melodin som separata toner, sedan regelbundna grupper av stavelser åtskilda av tystnad (blad 43).",
+"l": "Melodin som separata toner, sedan regelbundna grupper av stavelser åtskilda av tystnad (blad 44).",
 "n": "imiterad röst, inga riktiga siffror"
 },
 "rttydwd": {
@@ -713,14 +713,14 @@
 "sh": "50 Bd / 450 Hz",
 "t": "Väder-RTTY från DWD (Tyskland)",
 "h": "Som amatörernas RTTY, men med 50 baud och 450 Hz skift: den tyska vädertjänsten sänder sina bulletiner och sjöväderprognoser i klartext.",
-"l": "Två linjer mycket längre isär och en lite snabbare rytm. Mellan bulletinerna anropet ”CQ CQ CQ DE DDK2 DDH7 DDK9” och sedan RYRYRY. På 4583, 7646 och 10 100,8 kHz, även 147,3 kHz (blad 32)."
+"l": "Två linjer mycket längre isär och en lite snabbare rytm. Mellan bulletinerna anropet ”CQ CQ CQ DE DDK2 DDH7 DDK9” och sedan RYRYRY. På 4583, 7646 och 10 100,8 kHz, även 147,3 kHz (blad 33)."
 },
 "mfsk16": {
 "nm": "MFSK16",
 "sh": "16 toner",
 "t": "MFSK16: sexton toner",
 "h": "Sexton toner 15,625 Hz isär, en i taget, 15,625 gånger per sekund; varje ton bär fyra bitar, skyddade av felrättning.",
-"l": "Ett band på 316 Hz av små trappsteg som hoppar hela tiden, efter en fast ton i början. För örat en snabb liten melodi, som en flöjt. Används också för att skicka små bilder (blad 29)."
+"l": "Ett band på 316 Hz av små trappsteg som hoppar hela tiden, efter en fast ton i början. För örat en snabb liten melodi, som en flöjt. Används också för att skicka små bilder (blad 30)."
 },
 "sitora": {
 "nm": "SITOR-A (ARQ)",
@@ -762,14 +762,14 @@
 "sh": "14,100 MHz",
 "t": "Fyrarna NCDXF / IARU: att testa utbredningen",
 "h": "Arton fyrar runt jorden sänder i tur och ordning, tio sekunder var, på 14,100, 18,110, 21,150, 24,930 och 28,200 MHz: anropssignalen i morse, sedan fyra en sekund långa streck på 100 W, 10 W, 1 W och 0,1 W.",
-"l": "En anropssignal, sedan fyra allt svagare streck: hör du fortfarande det sista är utbredningen mot den fyren utmärkt. Här 4U1UN (New York) och sedan VE8AT (Kanada) (blad 30)."
+"l": "En anropssignal, sedan fyra allt svagare streck: hör du fortfarande det sista är utbredningen mot den fyren utmärkt. Här 4U1UN (New York) och sedan VE8AT (Kanada) (blad 31)."
 },
 "lrpt": {
 "nm": "Meteor-M LRPT",
 "sh": "137,9 MHz",
 "t": "Meteor-M-satelliterna: LRPT-bilder",
 "h": "De ryska vädersatelliterna Meteor-M skickar sina bilder digitalt: fasmodulering med fyra lägen (QPSK), 72 000 symboler per sekund, ungefär 120 kHz brett.",
-"l": "Ett fullt block med rundade kanter som glider sakta under passagen (dopplereffekt); för örat bara ett sus. På 137,9 eller 137,1 MHz, avkodas med SatDump (blad 41).",
+"l": "Ett fullt block med rundade kanter som glider sakta under passagen (dopplereffekt); för örat bara ett sus. På 137,9 eller 137,1 MHz, avkodas med SatDump (blad 42).",
 "n": "nedskalad"
 },
 "quindar": {
@@ -777,14 +777,14 @@
 "sh": "NASA",
 "t": "Quindar-tonerna: Apollos pip",
 "h": "När Houston trycker på mikrofonknappen slår ett pip på 2525 Hz (250 ms) på markstationernas sändare; när knappen släpps slår ett pip på 2475 Hz av dem.",
-"l": "Ett högt pip före varje mening och ett annat, lite lägre, efter: det berömda ljudet i inspelningarna från Apolloresorna (blad 41)."
+"l": "Ett högt pip före varje mening och ett annat, lite lägre, efter: det berömda ljudet i inspelningarna från Apolloresorna (blad 42)."
 },
 "wow": {
 "nm": "”Wow!”-signalen",
 "sh": "1977",
 "t": "”Wow!”-signalen (15 augusti 1977)",
 "h": "Radioteleskopet Big Ear (Ohio) fångade under 72 sekunder en smal och mycket stark signal nära vätelinjen, kring 1420,456 MHz. Astronomen Jerry Ehman skrev ”Wow!” på utskriften. Den sågs aldrig igen och dess ursprung diskuteras fortfarande.",
-"l": "En tunn linje som stiger ur bruset, växer och klingar av: formen hos en fast källa som driver genom antennloben. Det här är en rekonstruktion: det finns ingen ljudinspelning (blad 47).",
+"l": "En tunn linje som stiger ur bruset, växer och klingar av: formen hos en fast källa som driver genom antennloben. Det här är en rekonstruktion: det finns ingen ljudinspelning (blad 49).",
 "n": "72 s sammanpressade till 12 s"
 },
 "frb": {
@@ -792,7 +792,7 @@
 "sh": "FRB",
 "t": "Snabb radioblixt (FRB)",
 "h": "En radioblixt som varar några millisekunder och kommer från en annan galax; den första upptäcktes 2007. Gasen den passerar fördröjer de låga frekvenserna mycket: blixten kommer utsmetad, höga toner först.",
-"l": "En enda kurva som faller från spektrumets topp till botten, sedan ingenting. Några upprepas; de flesta ses bara en gång (blad 47).",
+"l": "En enda kurva som faller från spektrumets topp till botten, sedan ingenting. Några upprepas; de flesta ses bara en gång (blad 49).",
 "n": "kraftigt nedsaktad och överdriven"
 },
 "letterb": {
@@ -800,14 +800,14 @@
 "sh": "D, P, S, C…",
 "t": "Enbokstavsfyrar",
 "h": "Den ryska flottans sändare upprepar i oändlighet en enda morsebokstav, var och en 100 Hz från grannen: D, P, S, C, A, F, K eller M beroende på platsen.",
-"l": "Parallella prickade linjer, mycket tätt intill varandra, var och en med sin egen rytm. Kring 4558, 5154, 7039, 10 872, 13 528 och 16 332 kHz, i CW (blad 43)."
+"l": "Parallella prickade linjer, mycket tätt intill varandra, var och en med sin egen rytm. Kring 4558, 5154, 7039, 10 872, 13 528 och 16 332 kHz, i CW (blad 44)."
 },
 "sid": {
 "nm": "Solflare på VLF",
 "sh": "SID",
 "t": "Solflare sedd på VLF (SID)",
 "h": "Flottornas VLF-sändare (20,9 kHz i Frankrike, 23,4 kHz i Tyskland…) utbreder sig mellan marken och jonosfären. När en solflare kommer ändrar dess röntgenstrålning jonosfärens nedre del på några minuter och mottagningsnivån hoppar.",
-"l": "Ett smalt, stadigt band (sändarens MSK-signal) som plötsligt blir starkare och sedan sakta återgår till det normala. En trådslinga och ett ljudkort räcker: ett klassiskt projekt för astronomiklubbar (blad 47).",
+"l": "Ett smalt, stadigt band (sändarens MSK-signal) som plötsligt blir starkare och sedan sakta återgår till det normala. En trådslinga och ett ljudkort räcker: ett klassiskt projekt för astronomiklubbar (blad 49).",
 "n": "en timme sammanpressad till 12 s"
 },
 "qrn": {
@@ -829,7 +829,7 @@
 "sh": "2–30 MHz",
 "t": "PLC: internet via eluttagen",
 "h": "Powerline-adaptrar skickar data via husets elledningar på hundratals bärvågor mellan 2 och 30 MHz (högre för nya modeller), en var 24,4 kHz. Ledningarna strålar som en antenn.",
-"l": "En kam av regelbundna linjer som fladdrar i paket, med luckor på amatörbanden (spärrar som standarden kräver); för örat ett knaster som följer internettrafiken (blad 43).",
+"l": "En kam av regelbundna linjer som fladdrar i paket, med luckor på amatörbanden (spärrar som standarden kräver); för örat ett knaster som följer internettrafiken (blad 44).",
 "n": "nedskalad"
 },
 "fence": {
@@ -837,28 +837,28 @@
 "sh": "tick… tick…",
 "t": "Elstängsel",
 "h": "Aggregatet skickar en puls på flera tusen volt i tråden ungefär en gång per sekund. Om gräs rör vid tråden eller en isolator är skadad slår en gnista över och strålar på alla frekvenser.",
-"l": "En mycket tunn vågrät linje över hela bredden, med helt jämna mellanrum; ett ”tick… tick…” från långvåg upp till VHF. Den jämna rytmen skiljer det från åskstörningar (blad 43)."
+"l": "En mycket tunn vågrät linje över hela bredden, med helt jämna mellanrum; ett ”tick… tick…” från långvåg upp till VHF. Den jämna rytmen skiljer det från åskstörningar (blad 44)."
 },
 "gsm": {
 "nm": "GSM-telefon",
 "sh": "217 Hz",
 "t": "GSM-telefon bredvid en högtalare",
 "h": "En 2G-telefon sänder i skurar om 0,577 ms, 217 gånger per sekund. En dåligt skärmad ljudförstärkare detekterar skurarna och gör dem hörbara.",
-"l": "En kam av linjer var 217:e Hz; det berömda ”ditt-ditt-di-di-ditt” strax innan telefonen ringer, sedan ett jämnt surr under samtalet. Allt ovanligare: 2G-näten stängs ned (blad 43)."
+"l": "En kam av linjer var 217:e Hz; det berömda ”ditt-ditt-di-di-ditt” strax innan telefonen ringer, sedan ett jämnt surr under samtalet. Allt ovanligare: 2G-näten stängs ned (blad 44)."
 },
 "jjy": {
 "nm": "JJY",
 "sh": "40 / 60 kHz",
 "t": "Tidssignalen JJY (Japan, 40 och 60 kHz)",
 "h": "Varje sekund har bärvågen full effekt i 0,8 s (bit 0), 0,5 s (bit 1) eller 0,2 s (markör) och sjunker sedan till 10 %. Det är motsatsen till DCF77, som sjunker i början av sekunden.",
-"l": "En fast linje som försvagas i slutet av varje sekund, tidigare eller senare. Sändare i Fukushima (40 kHz) och Saga-Fukuoka (60 kHz), för Japans radiostyrda klockor (blad 39)."
+"l": "En fast linje som försvagas i slutet av varje sekund, tidigare eller senare. Sändare i Fukushima (40 kHz) och Saga-Fukuoka (60 kHz), för Japans radiostyrda klockor (blad 40)."
 },
 "rwm": {
 "nm": "RWM",
 "sh": "4996 kHz",
 "t": "Tidssignalen RWM (Moskva)",
 "h": "I telegrafi på 4996, 9996 och 14 996 kHz: en puls på 100 ms varje sekund och, under andra minuter, tio pulser per sekund. Anropssignalen RWM sänds i morse två gånger i timmen.",
-"l": "Anropssignalen, sedan en linje uppdelad i regelbundna ”tick”, sedan i snabba punkter. Lyssna i CW eller SSB (blad 39).",
+"l": "Anropssignalen, sedan en linje uppdelad i regelbundna ”tick”, sedan i snabba punkter. Lyssna i CW eller SSB (blad 40).",
 "n": "förkortat utdrag"
 },
 "bpm": {
@@ -866,7 +866,7 @@
 "sh": "2,5–15 MHz",
 "t": "Tidssignalen BPM (Kina)",
 "h": "Stationen i Pucheng (Shaanxi) sänder i AM på 2,5, 5, 10 och 15 MHz: ett tick på 10 ms på 1000 Hz varje sekund (300 ms vid hel minut) och, under vissa minuter, tick på 100 ms för UT1-tid. Anropssignalen BPM ges i morse och sedan av en röst.",
-"l": "I det demodulerade ljudet: anropssignalen, sedan mycket korta linjer på 1000 Hz, en per sekund, med en längre vid hel minut. Ofta blandad med WWV på samma frekvenser (blad 39).",
+"l": "I det demodulerade ljudet: anropssignalen, sedan mycket korta linjer på 1000 Hz, en per sekund, med en längre vid hel minut. Ofta blandad med WWV på samma frekvenser (blad 40).",
 "n": "förkortat utdrag"
 },
 "humpback": {
@@ -874,14 +874,14 @@
 "sh": "sång",
 "t": "Knölvalens sång",
 "h": "På vintern, i parningsområdena, sjunger hanarna: en följd av stön, brummanden och rop som bildar ett tema, upprepas likadant i timmar och ändras från säsong till säsong. Hydrofoner hör den på flera mils avstånd.",
-"l": "Tjocka spår med sina övertoner, som sakta stiger eller sjunker mellan 100 Hz och några kHz; samma följd kommer tillbaka efter några sekunder. Ekon från ytan och botten förlänger varje ton."
+"l": "Tjocka spår med sina övertoner, som sakta stiger eller sjunker mellan 100 Hz och några kHz; samma följd kommer tillbaka efter några sekunder. Ekon från ytan och botten förlänger varje ton (blad 48)."
 },
 "bluewhale": {
 "nm": "Blåval",
 "sh": "×10",
 "t": "Blåvalen: det djupaste lätet",
 "h": "Jordens största djur ger ifrån sig mycket djupa (10 till 40 Hz) och mycket kraftiga läten, 10 till 20 sekunder långa och upprepade i timmar: de hörs hundratals kilometer bort. För att höra dem snabbas inspelningen upp tio gånger.",
-"l": "En pulserande del, sedan en lång ton som knappt sjunker, med sina övertoner ovanför; följden upprepas. Skalan visar de verkliga frekvenserna.",
+"l": "En pulserande del, sedan en lång ton som knappt sjunker, med sina övertoner ovanför; följden upprepas. Skalan visar de verkliga frekvenserna (blad 48).",
 "n": "uppsnabbat 10×"
 },
 "finwhale": {
@@ -889,7 +889,7 @@
 "sh": "20 Hz",
 "t": "Sillvalen: pulserna på 20 Hz",
 "h": "Sillvalen ger ifrån sig pulser på ungefär en sekund som sjunker från cirka 25 till 18 Hz, med jämna mellanrum, ibland i flera dygn. På 1950- och 60-talet förbryllade dessa ”20 Hz-signaler” den amerikanska flottans avlyssningsnät innan de knöts till den här valen.",
-"l": "Korta streck, alla likadana, i en jämn följd eller två och två, som slagen från ett mycket långsamt hjärta; vart och ett sjunker lite i frekvens. Skalan visar de verkliga frekvenserna.",
+"l": "Korta streck, alla likadana, i en jämn följd eller två och två, som slagen från ett mycket långsamt hjärta; vart och ett sjunker lite i frekvens. Skalan visar de verkliga frekvenserna (blad 48).",
 "n": "uppsnabbat 10×"
 },
 "sperm": {
@@ -897,14 +897,14 @@
 "sh": "klick",
 "t": "Kaskelotens klick",
 "h": "Kaskeloten jagar på djupa dyk med sitt sonar: mycket kraftiga klick, ungefär ett per sekund, som snabbas upp till ett ”knarrande” när den närmar sig bytet. Sinsemellan utbyter kaskeloterna ”codas”, korta serier av klick vars rytm skiljer sig från klan till klan.",
-"l": "Vågräta linjer över hela bredden, med jämna mellanrum, sedan täta som ett surr (knarrandet), sedan ett litet rytmiskt mönster: codan. Varje klick består av flera tätt följande pulser, orsakade av reflexer i djurets huvud."
+"l": "Vågräta linjer över hela bredden, med jämna mellanrum, sedan täta som ett surr (knarrandet), sedan ett litet rytmiskt mönster: codan. Varje klick består av flera tätt följande pulser, orsakade av reflexer i djurets huvud (blad 48)."
 },
 "dolphin": {
 "nm": "Öresvin",
 "sh": "visslingar",
 "t": "Delfinens visslingar och klick",
 "h": "Öresvinet visslar mellan ungefär 5 och 20 kHz; varje individ har en ”signaturvissling” som fungerar som namn. För att jaga och orientera sig sänder det också serier av mycket korta klick, upp till flera hundra per sekund.",
-"l": "Tunna kurvor som stiger och sjunker igen, ofta upprepade likadant, och skurar av vågräta linjer för ekolokaliseringen. Frekvenserna är delade med 3 för att höras; skalan visar de verkliga värdena.",
+"l": "Tunna kurvor som stiger och sjunker igen, ofta upprepade likadant, och skurar av vågräta linjer för ekolokaliseringen. Frekvenserna är delade med 3 för att höras; skalan visar de verkliga värdena (blad 48).",
 "n": "spelas 3 gånger lägre"
 },
 "orca": {
@@ -912,14 +912,14 @@
 "sh": "pulsade läten",
 "t": "Späckhuggarens pulsade läten",
 "h": "Späckhuggare kommunicerar med pulsade läten: pulståg så snabba (500 till 2000 per sekund) att de hörs som en ton, med ett plötsligt tonhöjdshopp. Varje familjegrupp har sin egen ”dialekt”.",
-"l": "En stapel parallella spår (övertonerna) som stiger eller sjunker tillsammans, med ett tydligt knäck mitt i lätet; ibland en tunn, högre vissling."
+"l": "En stapel parallella spår (övertonerna) som stiger eller sjunker tillsammans, med ett tydligt knäck mitt i lätet; ibland en tunn, högre vissling (blad 48)."
 },
 "bseal": {
 "nm": "Storsäl",
 "sh": "drill",
 "t": "Storsälens drill",
 "h": "På våren, under den arktiska isen, ger hanen ifrån sig långa drillar som sjunker i spiral från flera kHz ned till några hundra hertz, ibland i en hel minut. De används för att försvara ett revir och locka till sig honor.",
-"l": "En vågig kurva som glider uppifrån och ned längs skalan, som en fjäder som spänns av, och en låg ton i slutet.",
+"l": "En vågig kurva som glider uppifrån och ned längs skalan, som en fjäder som spänns av, och en låg ton i slutet (blad 48).",
 "n": "förkortat"
 },
 "shrimp": {
@@ -927,28 +927,28 @@
 "sh": "rev",
 "t": "Pistolräkorna (knallräkor)",
 "h": "När räkan smäller igen sin stora klo skjuter den ut en vattenstråle så snabb att en kavitationsbubbla bildas; när bubblan faller ihop smäller den som ett skott. Tusentals räkor står för revens bakgrundsljud och kan störa sonarer.",
-"l": "Ett regn av prickar och korta vågräta linjer över hela bredden, helt utan ordning; i hörlurarna ett oavbrutet knaster, som när man steker."
+"l": "Ett regn av prickar och korta vågräta linjer över hela bredden, helt utan ordning; i hörlurarna ett oavbrutet knaster, som när man steker (blad 48)."
 },
 "sonar": {
 "nm": "Aktivt sonar",
 "sh": "ping",
 "t": "Pinget från ett aktivt sonar",
 "h": "Ett fartyg sänder en kraftig ljudpuls (här kring 3,5 kHz, området för fregatters skrovsonarer) och lyssnar efter ekot: fördröjningen ger avståndet, frekvensförskjutningen (dopplereffekten) målets fart. Ljudet kommer också tillbaka som en svans från botten och ytan: efterklangen.",
-"l": "Ett kort, starkt spår, en svans som klingar av och sedan ekot, mycket svagare och lite förskjutet i frekvens. Det andra pinget är ett frekvenssvep (chirp), som mäter avståndet bättre."
+"l": "Ett kort, starkt spår, en svans som klingar av och sedan ekot, mycket svagare och lite förskjutet i frekvens. Det andra pinget är ett frekvenssvep (chirp), som mäter avståndet bättre (blad 48)."
 },
 "propeller": {
 "nm": "Fartygspropeller",
 "sh": "kavitation",
 "t": "Propellern på ett passerande fartyg",
 "h": "Propellerbladen skapar kavitationsbubblor som spricker: ett brett sus som slår i takt med att bladen passerar. Maskinerna lägger till fasta linjer. Sonaroperatörer analyserar takten (DEMON-analys) för att räkna blad och varvtal och känna igen fartyget.",
-"l": "Ett sus över ett brett band, randigt av vågräta band i bladens takt, med några fasta lodräta linjer (motor, växellåda). Allt växer och klingar sedan av när fartyget passerar över hydrofonen."
+"l": "Ett sus över ett brett band, randigt av vågräta band i bladens takt, med några fasta lodräta linjer (motor, växellåda). Allt växer och klingar sedan av när fartyget passerar över hydrofonen (blad 48)."
 },
 "uqc": {
 "nm": "Undervattenstelefon",
 "sh": "UQC 8 kHz",
 "t": "Undervattenstelefonen (UQC, ”Gertrude”)",
 "h": "Ubåtar och fartyg pratar under vattnet med en akustisk telefon: rösten sänds i enkelt sidband ovanför en bärvåg på 8,0875 kHz, som strålas ut av en givare i skrovet. Räckvidd: några kilometer.",
-"l": "Ett SSB-röstband ovanför 8 kHz; demodulerat en avlägsen röst som svajar och ekar på grund av ekon från ytan och botten. Visningen är halverad; skalan visar de verkliga frekvenserna.",
+"l": "Ett SSB-röstband ovanför 8 kHz; demodulerat en avlägsen röst som svajar och ekar på grund av ekon från ytan och botten. Visningen är halverad; skalan visar de verkliga frekvenserna (blad 48).",
 "n": "halverad skala"
 },
 "zevs": {
@@ -956,14 +956,14 @@
 "sh": "ELF",
 "t": "ZEVS: ubåtsradion på 82 Hz",
 "h": "Radiovågor tränger knappt in i havsvatten, utom vid extremt låga frekvenser (ELF). Den ryska sändaren ZEVS på Kolahalvön sänder på 82 Hz med antennledningar flera mil långa för att nå ubåtar på stort djup. Hastigheten är pytteliten: några tecken per minut.",
-"l": "En tunn linje på 82 Hz bredvid elnätets linje på 50 Hz och dess övertoner, med störningar från åskväder. I hörlurarna ett lågt brum som knappt hörs; tas emot med en stor ramantenn och ett ljudkort. Den amerikanska motsvarigheten på 76 Hz stängdes 2004."
+"l": "En tunn linje på 82 Hz bredvid elnätets linje på 50 Hz och dess övertoner, med störningar från åskväder. I hörlurarna ett lågt brum som knappt hörs; tas emot med en stor ramantenn och ett ljudkort. Den amerikanska motsvarigheten på 76 Hz stängdes 2004 (blad 48)."
 },
 "bloop": {
 "nm": "”Bloop”",
 "sh": "1997",
 "t": "”Bloop” (1997)",
 "h": "1997 fångade NOAA:s hydrofoner i Stilla havet ett mycket djupt ljud som steg snabbt och hördes tusentals kilometer bort. Länge ett mysterium, sedan 2012 tillskrivs det ett isskalv: ett enormt isberg som spricker.",
-"l": "Ett brett band som stiger på några sekunder, med sina övertoner, och sedan sakta klingar av. Rekonstruktion, uppsnabbad 16 gånger som inspelningen NOAA publicerade.",
+"l": "Ett brett band som stiger på några sekunder, med sina övertoner, och sedan sakta klingar av. Rekonstruktion, uppsnabbad 16 gånger som inspelningen NOAA publicerade (blad 48).",
 "n": "uppsnabbat 16×"
 },
 "quake": {

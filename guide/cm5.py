@@ -19,14 +19,14 @@ def story():
         ["Appareil", "Ce que c'est", "Usage dans ce guide"],
         ["Cardputer", "Mini-ordinateur de la taille d'une carte bancaire : écran couleur, petit clavier, batterie, ESP32-S3, lecteur de carte microSD", "Écran et clavier déportés de la radio (fiche K23) ; petit terminal de terrain"],
         ["Tab5", "Tablette tactile de 5 pouces (ESP32-P4), port USB-A pour brancher un appareil, ports Grove", "Radio dessinée et tactile (fiche K23) ; tableau de bord"],
-        ["Mini GPS/BDS (U032)", "Module GPS et BeiDou en Grove, sortie série NMEA", "Position pour l'APRS (fiches 26 et 35)"],
+        ["Mini GPS/BDS (U032)", "Module GPS et BeiDou en Grove, sortie série NMEA", "Position pour l'APRS (fiches 27 et 36)"],
         ["Unit Glass (U158, U158-B)", "Petit écran OLED transparent en Grove", "Recopie d'un écran"],
     ], [1.7, 3.7, 2.6])]
     s += [H("Le connecteur Grove")]
     s += Bul([
         "Prise à 4 fils, avec détrompeur : <b>masse</b>, <b>5 V</b>, et deux fils de signal (bus <b>I²C</b> SDA / SCL, ou liaison série, ou entrées et sorties simples selon le port).",
         "Sur M5Stack, le <b>port A</b> (rouge) est en général l'I²C, le <b>port B</b> (noir) des entrées et sorties, le <b>port C</b> (bleu) la liaison série : vérifie toujours la page de l'appareil, cela change d'un modèle à l'autre.",
-        "Les signaux sont en <b>3,3 V</b> : un module 5 V sur un fil de signal peut abîmer l'ESP32 (fiche 57 pour les niveaux logiques).",
+        "Les signaux sont en <b>3,3 V</b> : un module 5 V sur un fil de signal peut abîmer l'ESP32 (fiche 59 pour les niveaux logiques).",
     ])
     s += [CondPageBreak(55 * mm), H("Flasher un programme tout fait")]
     s += Bul([

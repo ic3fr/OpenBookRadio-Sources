@@ -21,6 +21,7 @@ T = {"fr": dict(f="fréquence", hz="Hz", sp="spectre moyen (dB)", wf="waterfall 
 HAVE = set("am ssb fm cw rtty afsk psk31 ft8 4fsk mt63 lora sstv fax elt 406 adsb acars ais navtex hfdl ctcss dtmf selcall pocsag ale "
            "rs41 ook fhss wspr qrss texte vara chirp oth parasites mpx dcf77 ofdm dsss".split())
 FIRST_NON_RADIO = 12  # rubriques 12 et suivantes : sons sous-marins, sons de la Terre, son numérique (pas de la radio)
+UNDERWATER = 12       # rubrique 12, sons sous-marins : dessinés aussi, pour la fiche « Communiquer sous l'eau » (13/11/2026)
 
 STUB = """global.location={hostname:'x'};global.navigator={language:'fr'};global.localStorage={getItem:()=>null,setItem(){}};
 global.document={createElement:()=>({getContext:()=>({fillRect(){},fillText(){},getImageData:(a,b,w,h)=>({data:new Uint8ClampedArray(w*h*4)}),measureText:()=>({width:10})}),width:0,height:0}),getElementById:()=>null};
@@ -49,7 +50,7 @@ def catalogue():
     todo = []
     for i, span, nfft, rps, o in rows:
         o = json.loads(o)
-        if o["gi"] >= FIRST_NON_RADIO or i in HAVE:
+        if (o["gi"] >= FIRST_NON_RADIO and o["gi"] != UNDERWATER) or i in HAVE:
             continue
         todo.append(dict(id=i, span=[float(v) for v in span.split(",")], nfft=int(nfft), rps=int(rps), scale=o.get("scale", 1)))
     return t[a:b], todo

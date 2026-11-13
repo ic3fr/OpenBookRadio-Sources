@@ -97,7 +97,7 @@ def story():
     s += [CondPageBreak(50 * mm), H("7. Bons usages")]
     s += Bul([
         "<b>Chercher une fréquence active</b> : centre le VFO sur la bande (par exemple 145,500 MHz), garde AUTO NORM, attends quelques balayages : les pics qui reviennent sont des émetteurs.",
-        "<b>Écouter les données brèves</b> (capteurs 433 MHz, télécommandes) : réduis la fenêtre et le nombre de barres, ou utilise plutôt une clé SDR et rtl_433 (fiche 22).",
+        "<b>Écouter les données brèves</b> (capteurs 433 MHz, télécommandes) : réduis la fenêtre et le nombre de barres, ou utilise plutôt une clé SDR et rtl_433 (fiche 23).",
         "<b>Écarter les faux signaux</b> : une fréquence qui « sonne » toujours (bruit d'un ordinateur, harmonique de la radio) s'exclut avec la touche latérale 1.",
         "<b>Aviation et pas de 8,33 kHz</b> : les versions récentes arrondissent mieux les fréquences au pas aviation.",
         "<b>Comparer deux radios</b> : les niveaux, le bruit de fond et les valeurs LNA / PGA d'une UV-K5 V3 ou d'une UV-K1 (puce BK4829) ne se comparent pas à ceux des anciennes radios (puce BK4819) : chaque puce a son étage d'entrée et son échelle de RSSI.",

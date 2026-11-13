@@ -4,7 +4,7 @@ from lib import *
 
 def story():
     s = []
-    s += Fiche("49", 7, "49", "Morse, alphabet, codes Q et CB, préfixes", "Aide-mémoire du radioamateur et de l'écouteur", "de mémoire, à vérifier")
+    s += Fiche("51", 7, "51", "Morse, alphabet, codes Q et CB, préfixes", "Aide-mémoire du radioamateur et de l'écouteur", "de mémoire, à vérifier")
     L = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
     mo = ["•—", "—•••", "—•—•", "—••", "•", "••—•", "——•", "••••", "••", "•———", "—•—", "•—••", "——",
           "—•", "———", "•——•", "——•—", "•—•", "•••", "—", "••—", "•••—", "•——", "—••—", "—•——", "——••"]
@@ -96,7 +96,7 @@ def story():
         ["Radio check", "Demande de test de réception"],
         ["Mobile, base", "Station dans un véhicule, station fixe"],
     ], [2.4, 5.6]), Sp(2),
-        P("Valeurs de mémoire, à vérifier : plusieurs codes sont différents d'un groupe à l'autre. Le canal 9 sert de canal d'urgence par convention (fiche 27). Les ponctuations et abréviations CW (73, 88, QSL...) se trouvent plus haut.", st_cap)]
+        P("Valeurs de mémoire, à vérifier : plusieurs codes sont différents d'un groupe à l'autre. Le canal 9 sert de canal d'urgence par convention (fiche 28). Les ponctuations et abréviations CW (73, 88, QSL...) se trouvent plus haut.", st_cap)]
     s += [H("Indicatifs radioamateur"),
           P("Structure : préfixe (pays) + chiffre + suffixe. F4ABC = F (France), 4, ABC. Suffixes : /P portable, /M mobile, /MM bateau en mer, /AM avion."),
           Tab([

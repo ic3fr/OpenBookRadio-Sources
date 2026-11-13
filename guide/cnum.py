@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fiches 45 (POCSAG) et 38 (voix numérique), à la fin du chapitre 7 « Modes DATA et images »."""
+"""Fiches 46 (POCSAG) et 38 (voix numérique), à la fin du chapitre 7 « Modes DATA et images »."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
@@ -7,7 +7,7 @@ CH = 6
 
 
 def f37():
-    s = Fiche("45", CH, "45", "POCSAG : les messageurs",
+    s = Fiche("46", CH, "46", "POCSAG : les messageurs",
               "Le protocole des bipeurs : signal, structure, où l'entendre, décodage dans la radio et avec une clé SDR",
               "vérifié en partie")
     s += [Note("C'est quoi ?",
@@ -56,7 +56,7 @@ def f37():
 
 
 def f38():
-    s = Fiche("46", CH, "46", "Voix numérique : DMR, D-STAR, Fusion, M17…",
+    s = Fiche("47", CH, "47", "Voix numérique : DMR, D-STAR, Fusion, M17…",
               "Reconnaître les modes de phonie numérique, savoir ce qu'on peut écouter, et avec quoi",
               "vérifié en partie")
     s += [Note("En bref.",
@@ -72,7 +72,7 @@ def f38():
         ["C4FM / System Fusion", "4FSK, AMBE+2 (Yaesu)", "12,5 kHz", "radioamateurs (relais Wires-X)", "souffle continu, proche du DMR sans le hachage"],
         ["NXDN · dPMR", "4FSK étroit (FDMA)", "6,25 kHz", "professionnels ; dPMR en PMR446 numérique (446,1 à 446,2 MHz)", "souffle fin et continu"],
         ["P25", "C4FM, IMBE ou AMBE+2", "12,5 kHz", "secours d'Amérique du Nord", "souffle continu"],
-        ["TETRA · TETRAPOL", "TETRA : π/4-DQPSK, 4 voies TDMA ; TETRAPOL : GMSK", "25 kHz · 12,5 kHz", "secours et réseaux publics (en France : 380 à 400 MHz, fiche 27)", "bloc bruité permanent ; chiffré"],
+        ["TETRA · TETRAPOL", "TETRA : π/4-DQPSK, 4 voies TDMA ; TETRAPOL : GMSK", "25 kHz · 12,5 kHz", "secours et réseaux publics (en France : 380 à 400 MHz, fiche 28)", "bloc bruité permanent ; chiffré"],
         ["M17", "4FSK, vocodeur libre Codec2", "9 kHz", "radioamateurs : projet ouvert et sans brevet", "souffle continu"],
     ], [1.3, 1.9, 0.9, 2.2, 1.7])]
 
@@ -100,4 +100,5 @@ def f38():
 def story():
     import cdata3
     import cradio_astro
-    return f37() + f38() + cradio_astro.story() + cdata3.decodeurs()
+    import csousmarin
+    return f37() + f38() + csousmarin.detail() + cradio_astro.story() + cdata3.decodeurs()

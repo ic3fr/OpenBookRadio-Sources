@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Fiches 30 (WSPR et balises), 39 (signaux horaires) et 43 (radars, sondeurs et parasites), chapitre 7.
-Appelées depuis c7.py (après les fiches 29 et 38) et c8.py (après la fiche 42)."""
+"""Fiches 31 (WSPR et balises), 39 (signaux horaires) et 43 (radars, sondeurs et parasites), chapitre 7.
+Appelées depuis c7.py (après les fiches 30 et 39) et c8.py (après la fiche 43)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
@@ -9,7 +9,7 @@ VP = "vérifié en partie"
 
 def wspr():
     s = []
-    s += Fiche("30", 6, "30", "WSPR et balises de propagation",
+    s += Fiche("31", 6, "31", "WSPR et balises de propagation",
                "Savoir où la bande est ouverte, en écoutant des émetteurs qui disent seulement « je suis là »", VP)
     s += [Note("En bref.",
                "Une <b>balise</b> est un émetteur automatique qui envoie toujours le même message, à heure fixe. En l'écoutant, on voit en direct "
@@ -34,7 +34,7 @@ def wspr():
     s += Bul([
         "<b>Récepteur</b> en USB sur la fréquence du dial : SDR, récepteur ondes courtes, ou UV-K1 avec le Si4732 (fiche K06). Volume modéré, sans saturation.",
         "<b>Logiciel</b> : WSJT-X en mode WSPR, l'audio du récepteur sur l'entrée du PC. Le décodage se fait à la fin de chaque créneau de deux minutes.",
-        "<b>Horloge à la seconde</b> : par Internet (NTP), par GPS, ou à la main avec un signal horaire (fiche 39).",
+        "<b>Horloge à la seconde</b> : par Internet (NTP), par GPS, ou à la main avec un signal horaire (fiche 40).",
         "<b>Avec Internet</b>, les écoutes partent sur wsprnet.org et dessinent une carte mondiale. <b>Sans Internet</b>, WSJT-X garde ses décodages dans un journal (ALL_WSPR.TXT) : indicatif, locator, rapport signal/bruit, de quoi tracer sa propre carte.",
         "<b>Émettre</b> en WSPR demande une licence radioamateur ; 200 mW suffisent souvent pour être entendu sur un continent.",
     ])
@@ -60,7 +60,7 @@ def wspr():
     s += Bul([
         "<b>Segments balises</b> du plan de bandes (fiche 11) : 28,190 - 28,225 MHz (10 m), 50,4 - 50,5 MHz (6 m), 144,400 - 144,491 MHz (2 m), 432,400 - 432,500 MHz (70 cm). Des balises en Morse y répètent leur indicatif et leur locator : en VHF, elles annoncent les ouvertures (tropo, sporadique E).",
         "<b>Reverse Beacon Network</b> : à l'inverse, des récepteurs automatiques (« skimmers ») décodent le Morse des stations et publient ce qu'ils entendent. Il faut Internet pour le consulter.",
-        "<b>Sondeurs ionosphériques</b> : ils balaient toute la bande HF pour mesurer l'ionosphère (fiche 43).",
+        "<b>Sondeurs ionosphériques</b> : ils balaient toute la bande HF pour mesurer l'ionosphère (fiche 44).",
     ])
     s += [CondPageBreak(55 * mm), H("QRSS : le Morse qu'on lit à l'écran")]
     s += [Img("mod_qrss.jpg", width=FW, max_h=28 * mm, caption="QRSS en double fréquence (DFCW) sur dix minutes (simulation, fiche 6) : les points et les traits sont sur deux fréquences voisines, à quelques Hz.")]
@@ -77,11 +77,11 @@ def wspr():
 
 def horaires():
     s = []
-    s += Fiche("39", 6, "39", "Signaux horaires : l'heure exacte par radio",
+    s += Fiche("40", 6, "40", "Signaux horaires : l'heure exacte par radio",
                "Sans Internet ni GPS, l'heure UTC à la seconde arrive par les ondes longues et courtes", VP)
     s += [Note("En bref.",
                "Des stations officielles diffusent l'heure en continu, réglée sur des horloges atomiques. Elles servent à régler une montre, à dater un journal d'écoute, "
-               "et surtout à caler l'ordinateur à la seconde pour le FT8 et le WSPR (fiches 29 et 30) quand il n'y a plus d'Internet. Les horloges « radio-pilotées » de la maison les reçoivent déjà.")]
+               "et surtout à caler l'ordinateur à la seconde pour le FT8 et le WSPR (fiches 30 et 31) quand il n'y a plus d'Internet. Les horloges « radio-pilotées » de la maison les reçoivent déjà.")]
     s += [Img("mod_dcf77.jpg", width=FW, max_h=34 * mm, caption="DCF77 sur le waterfall (simulation, fiche 6) : la porteuse baisse une fois par seconde, 0,1 s pour un bit 0, 0,2 s pour un bit 1.")]
     s += [H("Les stations")]
     s += [Tab([
@@ -116,7 +116,7 @@ def horaires():
 
 def radars():
     s = []
-    s += Fiche("43", 6, "43", "Radars, sondeurs et parasites",
+    s += Fiche("44", 6, "44", "Radars, sondeurs et parasites",
                "Les signaux qui ne portent pas de message : les reconnaître, et trouver d'où vient le bruit", VP)
     s += [Note("En bref.",
                "Une bonne partie de ce qu'on voit sur le waterfall n'est pas un message : radars militaires, sondeurs de l'ionosphère, et surtout <b>parasites de la maison</b>. "
@@ -154,7 +154,7 @@ def radars():
     s += [Tab([
         ["Source", "Signe sur le waterfall", "À l'oreille", "Remède"],
         ["Alimentation à découpage (chargeur, box, PC, écran)", "Peigne de raies régulières, souvent tous les 20 à 200 kHz, qui dérive", "Ronflement, grésillement, sifflements",
-         "Tores de ferrite sur les câbles (fiche 56), l'éloigner, la remplacer"],
+         "Tores de ferrite sur les câbles (fiche 58), l'éloigner, la remplacer"],
         ["Ampoule ou bandeau LED", "Bosses larges en HF et VHF", "Grésillement quand la lumière est allumée", "Changer d'ampoule, essayer un autre modèle"],
         ["CPL (Ethernet par le secteur)", "Bruit plat de 2 à 30 MHz, parfois avec des trous sur les bandes radioamateur", "« Chhhh » fort et continu", "Débrancher, préférer le Wi-Fi ou un câble"],
         ["Onduleur solaire", "Bruit large et peigne, le jour seulement", "Grésillement qui suit le soleil", "Ferrites, signaler à l'installateur"],
@@ -168,7 +168,7 @@ def radars():
         "<b>1. Écoute sur piles.</b> Une radio portative en AM, sur une fréquence libre en PO ou en ondes courtes, ou l'UV-K1 avec NOISE FIND (fiche K22). Note l'heure : un bruit qui suit le soleil, la nuit ou le chauffage donne déjà un indice.",
         "<b>2. Coupe le disjoncteur général</b> en écoutant toujours sur piles. Si le bruit disparaît, il vient de chez toi ; s'il reste, il vient du voisinage.",
         "<b>3. Chez toi</b> : remets les disjoncteurs un par un, puis débranche les appareils un par un sur le circuit coupable.",
-        "<b>4. Dehors</b> : marche avec la radio portative, le bruit monte en approchant. Une antenne directive (boucle, Yagi) ou Sig Finder (fiche 44) donne la direction.",
+        "<b>4. Dehors</b> : marche avec la radio portative, le bruit monte en approchant. Une antenne directive (boucle, Yagi) ou Sig Finder (fiche 45) donne la direction.",
         "<b>5. Si la source n'est pas chez toi</b> : en parler poliment au voisin, un tore de ferrite suffit souvent. En France, l'ANFR (Agence nationale des fréquences) reçoit les plaintes en brouillage.",
     ])
     s += [Sp(2), P("Sources : ARRL News et bulletins IARUMS de la région 1 (radars transhorizon, intrus) ; expérience courante des radioamateurs pour les parasites. Consultés le 6 novembre 2026.", st_cap)]

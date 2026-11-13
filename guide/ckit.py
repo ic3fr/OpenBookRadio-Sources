@@ -47,7 +47,7 @@ def story():
         "Note sur papier, dans la zone ci-dessous, la version de chaque firmware installé sur chaque radio.",
     ])
     s += [Note("La loi ne change pas hors ligne.",
-               "Un kit complet ne donne aucun droit nouveau : sans licence, on écoute ; on n'émet que sur les bandes libres avec une radio conforme, ou en cas de détresse (fiches R01 et 27).")]
+               "Un kit complet ne donne aucun droit nouveau : sans licence, on écoute ; on n'émet que sur les bandes libres avec une radio conforme, ou en cas de détresse (fiches R01 et 28).")]
     s += [Sp(2), P("Source : README et code de UV Studio (dépôt github.com/armel/armel.github.io, dossier uvstudio, consulté le 4 novembre 2026) : « Open index.html directly in a compatible browser. A local web server is not required. »", st_cap)]
     s += [Sp(3)] + NotesBox(4, "Notes personnelles (versions installées, contenu de la clé, date du dernier test)")
     return s

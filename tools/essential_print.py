@@ -35,9 +35,9 @@ SEL = [("Fiche 1 ", True, "Ondes, propagation et antennes (première page : le s
        ("Fiche 6 ", False, "Visualiser un signal : la méthode et les 100 signaux"),
        ("Fiche 11 ", False, "Bandes radioamateur"),
        ("Fiche 12 · Bandes broadcast", False, "Bandes broadcast, région 1 (Europe, Afrique)"),
-       ("Fiche 27 ", False, "Fréquences d'urgence"),
-       ("Fiche 28 ", False, "Balises de détresse"),
-       ("Fiche 49 ", False, "Morse, alphabet, codes Q et CB, préfixes")]
+       ("Fiche 28 ", False, "Fréquences d'urgence"),
+       ("Fiche 29 ", False, "Balises de détresse"),
+       ("Fiche 51 ", False, "Morse, alphabet, codes Q et CB, préfixes")]
 pages, rows = [], []
 for pre, fo, lab in SEL:
     k, pp = span(pre, fo); n = pre[6:].split(" ·")[0].strip()

@@ -7,8 +7,8 @@ V = "de mémoire, à vérifier"
 
 def story():
     s = []
-    # ------------------------------------------------------------- FICHE 29
-    s += Fiche("29", 6, "29", "Modes DATA HF", "FT8, FT4, PSK31, Olivia, Feld Hell, JT65, MSK144, MFSK16 : signal, réglages et décodage", V)
+    # ------------------------------------------------------------- FICHE 30
+    s += Fiche("30", 6, "30", "Modes DATA HF", "FT8, FT4, PSK31, Olivia, Feld Hell, JT65, MSK144, MFSK16 : signal, réglages et décodage", V)
     s += [Tab([
         ["Mode", "Modulation", "Vitesse / durée", "Largeur", "Codage", "Repère (kHz, USB)", "Décodeurs"],
         ["FT8", "8-GFSK, 8 tons espacés de 6,25 Hz", "6,25 bd ; créneaux de 15 s (12,6 s d'émission)", "50 Hz", "77 bits + CRC 14, LDPC (174,91), 79 symboles dont 21 de synchro", "14 074 (20 m)", "WSJT-X, JTDX ; Android : FT8CN"],
@@ -48,8 +48,8 @@ def story():
         "Exemples : <b>DRM</b> en ondes courtes (4,5 à 10 kHz de large), <b>DAB+</b> (1536 sous-porteuses, 1,5 MHz), TNT (8 MHz), Wi-Fi 802.11a/g/n/ac, 4G et 5G, VARA HF.",
         "<b>DSSS</b> (étalement de spectre à séquence directe) : chaque bit est multiplié par un code pseudo-aléatoire beaucoup plus rapide (les « chips »). "
         "L'énergie s'étale sur une grande largeur et peut passer <b>sous le bruit</b> ; seul un récepteur qui connaît le code la regroupe. "
-        "Exemples : <b>GPS</b> L1 C/A (1023 chips par milliseconde, environ 2 MHz de large sur 1575,42 MHz, 20 dB sous le bruit : on ne le voit pas sans traitement, fiche 26), "
-        "Wi-Fi 802.11b (11 chips par bit, 22 MHz), balise 406 MHz de deuxième génération (fiche 28).",
+        "Exemples : <b>GPS</b> L1 C/A (1023 chips par milliseconde, environ 2 MHz de large sur 1575,42 MHz, 20 dB sous le bruit : on ne le voit pas sans traitement, fiche 27), "
+        "Wi-Fi 802.11b (11 chips par bit, 22 MHz), balise 406 MHz de deuxième génération (fiche 29).",
         "<b>Le reconnaître</b> : l'OFDM fait un bloc net et plein ; le DSSS une bosse large et douce, à peine au-dessus du bruit. Ni l'un ni l'autre ne se décode à l'oreille : "
         "il faut le récepteur du système (radio DAB+, récepteur GPS) ou un logiciel spécialisé (DREAM pour le DRM, welle.io pour le DAB+).",
     ])
@@ -67,8 +67,8 @@ def story():
     import cdata3
     s += cdata3.nbems()
 
-    # ------------------------------------------------------------- FICHE 32
-    s += Fiche("32", 6, "32", "RTTY", "Radiotélétype : fiche d'écoute et de décodage", V)
+    # ------------------------------------------------------------- FICHE 33
+    s += Fiche("33", 6, "33", "RTTY", "Radiotélétype : fiche d'écoute et de décodage", V)
     s += [Note("C'est quoi ?",
                "Transmission de texte en FSK : deux tonalités alternent, l'une pour le bit 1 (mark), l'autre pour le bit 0 (space). C'est le plus ancien mode numérique encore actif, utilisé en radioamateur (surtout en concours), pour la météo et par des stations commerciales ou militaires."),
           Sp(3), Tab([
@@ -104,8 +104,8 @@ def story():
         "Texte brouillé : essaie « Reverse », puis vérifie la vitesse (45,45 ou 50 bd) et le décalage (170 ou 450 Hz). CQ type : « CQ CQ DE F4ABC F4ABC K ».",
     ])
 
-    # ------------------------------------------------------------- FICHE 33
-    s += Fiche("33", 6, "33", "Selcall CCIR", "Appel sélectif par tons séquentiels : fiche d'écoute et de décodage", V)
+    # ------------------------------------------------------------- FICHE 34
+    s += Fiche("34", 6, "34", "Selcall CCIR", "Appel sélectif par tons séquentiels : fiche d'écoute et de décodage", V)
     s += [Note("C'est quoi ?",
                "Le selcall appelle une station précise par une suite de tons audio : un chiffre = une fréquence. Le récepteur ne sonne que s'il reconnaît son numéro (4 ou 5 chiffres). Le jeu CCIR à 5 tons sert surtout en VHF et UHF : réseaux commerciaux, ONG, services médicaux isolés, flottes. En HF, les réseaux (Codan, Barrett) utilisent un autre selcall, en FSK (CCIR 493-4). "
                "À ne pas confondre avec le DTMF (deux tons simultanés, fiche 10) : ici un seul ton à la fois, plusieurs à la suite. Le signal passe par la voie audio, en FM (VHF/UHF) ou en BLU (HF) ; la fréquence dépend du réseau."),
@@ -140,12 +140,12 @@ def story():
         "À l'oreille : une rafale de 5 petites notes de hauteurs différentes en un peu plus d'une demi-seconde, comme une courte mélodie, souvent au début d'un échange.",
         "UV-K1 : FM (ou BLU en HF avec le Si4732) sur la fréquence du réseau, squelch bas pour ne pas rater l'appel. La radio ne décode pas le selcall.",
         "Décodage : décodeur de tons séquentiels sur PC ou smartphone ; une détection de Goertzel sur les 15 fréquences, fenêtre de 100 ms, suffit. Format de sortie simple : « 11234 ».",
-        "Idée pour SigID (fiche 42) : reconnaître 4 à 6 tons de 100 ms parmi ces 15 fréquences et afficher « Selcall CCIR ».",
+        "Idée pour SigID (fiche 43) : reconnaître 4 à 6 tons de 100 ms parmi ces 15 fréquences et afficher « Selcall CCIR ».",
     ])
 
-    # ------------------------------------------------------------- FICHE 35
+    # ------------------------------------------------------------- FICHE 36
     s += cdata3.ale()
-    s += Fiche("35", 6, "35", "APRS", "Automatic Packet Reporting System : fiche d'écoute et de décodage", V)
+    s += Fiche("36", 6, "36", "APRS", "Automatic Packet Reporting System : fiche d'écoute et de décodage", V)
     s += [Note("C'est quoi ?",
                "Réseau radioamateur de positions, messages, météo et télémétrie, créé par Bob Bruninga (WB4APR). Les stations émettent de courts paquets, relayés par des digipeaters et des iGates vers Internet (APRS-IS, visible sur aprs.fi). "
                "Les paquets sont des trames AX.25 UI en AFSK 1200 bauds (Bell 202) sur porteuse FM VHF. Émettre exige un indicatif radioamateur."),
@@ -190,15 +190,15 @@ def story():
     s += [H("Écoute avec l'UV-K1 / UV-K5 V3")]
     s += Bul([
         "144,800 MHz, FM étroite, squelch ouvert ou bas : courtes rafales de « crissement » de 0,5 à 1 s.",
-        "La radio ne décode pas l'APRS : audio vers Direwolf, APRSdroid ou Xastir par câble ou micro (liaison TNC : fiche 36). Pour voir les stations reçues par d'autres : aprs.fi.",
+        "La radio ne décode pas l'APRS : audio vers Direwolf, APRSdroid ou Xastir par câble ou micro (liaison TNC : fiche 37). Pour voir les stations reçues par d'autres : aprs.fi.",
     ])
 
     s += [FillNotes()]
-    # ------------------------------------------------------------- FICHE 36
-    s += Fiche("36", 6, "36", "KISS TNC", "Protocole KISS entre un TNC et un logiciel : trame, commandes, branchement, APRS", "de mémoire, à vérifier")
+    # ------------------------------------------------------------- FICHE 37
+    s += Fiche("37", 6, "37", "KISS TNC", "Protocole KISS entre un TNC et un logiciel : trame, commandes, branchement, APRS", "de mémoire, à vérifier")
     s += [Note("En bref.",
                "KISS (Keep It Simple, Stupid) est un protocole très simple entre un TNC (Terminal Node Controller, le modem de paquets) et un ordinateur ou un téléphone. Le TNC s'occupe de la radio : modulation AFSK 1200 bauds, détection, trames AX.25. KISS ne fait que transporter les trames entières, octet par octet, sur une liaison série, USB, Bluetooth ou TCP. "
-               "Toute l'intelligence (APRS, paquet connecté, BBS) reste dans le logiciel. Créé par Mike Chepponis et Phil Karn en 1987, c'est l'interface la plus répandue entre un TNC et un logiciel APRS (fiche 35)."),
+               "Toute l'intelligence (APRS, paquet connecté, BBS) reste dans le logiciel. Créé par Mike Chepponis et Phil Karn en 1987, c'est l'interface la plus répandue entre un TNC et un logiciel APRS (fiche 36)."),
           Sp(4), Kpi([("0xC0", "FEND : début et fin de trame"), ("1200 bd", "AFSK en VHF, APRS"), ("8001", "port TCP KISS de Direwolf"), ("1987", "année de la spécification")])]
     s += [H("Où se place le TNC"), Img("kiss_0.png", width=FW * 0.9),
           P("Un TNC peut être un boîtier (Mobilinkd, OpenTracker, Kantronics), une carte (TNC-Pi) ou un logiciel : Direwolf transforme la carte son d'un ordinateur en TNC et expose une interface KISS.")]
@@ -258,7 +258,7 @@ def story():
     ], [2, 6])]
     s += [H("Au-delà de l'APRS : le packet radio")]
     s += Bul([
-        "Le même AX.25 à 1200 bauds (ou 9600) sert aussi à des <b>messageries</b> : BBS radioamateur (on y lit et dépose des messages), nœuds qui relaient d'une station à l'autre (NET/ROM), et passerelles <b>Winlink</b> en VHF pour envoyer des courriels sans Internet local (fiche 29).",
+        "Le même AX.25 à 1200 bauds (ou 9600) sert aussi à des <b>messageries</b> : BBS radioamateur (on y lit et dépose des messages), nœuds qui relaient d'une station à l'autre (NET/ROM), et passerelles <b>Winlink</b> en VHF pour envoyer des courriels sans Internet local (fiche 30).",
         "Côté logiciel : Direwolf joue le TNC (KISS sur le réseau ou le port série), LinBPQ fait BBS et nœud, Winlink Express ou Pat envoient le courrier.",
         "Pour <b>écouter</b> seulement, Direwolf affiche toutes les trames reçues, APRS ou non ; sans licence, on reste en réception.",
     ])
@@ -278,10 +278,10 @@ def story():
     ], [2.4, 5.6]), Sp(3),
         Note("À savoir.", "Valeurs par défaut, ports et vitesses de mémoire d'après la spécification KISS : à confirmer avec la documentation de ton TNC ou de Direwolf. Les positions APRS sont publiques, mais ne diffuse pas celles de personnes qui ne l'ont pas voulu.")]
 
-    # ------------------------------------------------------------- FICHE 37
-    s += Fiche("37", 6, "37", "SSTV", "Slow-Scan Television : fiche d'écoute et de décodage", V)
+    # ------------------------------------------------------------- FICHE 38
+    s += Fiche("38", 6, "38", "SSTV", "Slow-Scan Television : fiche d'écoute et de décodage", V)
     s += [Note("C'est quoi ?",
-               "Images fixes envoyées sous forme de sons, ligne par ligne, en quelques dizaines de secondes à quelques minutes. La luminosité d'un pixel est une fréquence audio : 1500 Hz = noir, 2300 Hz = blanc ; synchros de ligne à 1200 Hz (même principe que le fax, fiche 38). "
+               "Images fixes envoyées sous forme de sons, ligne par ligne, en quelques dizaines de secondes à quelques minutes. La luminosité d'un pixel est une fréquence audio : 1500 Hz = noir, 2300 Hz = blanc ; synchros de ligne à 1200 Hz (même principe que le fax, fiche 39). "
                "Le signal tient dans 3 kHz : BLU en HF, FM en VHF. Émettre exige un indicatif radioamateur."),
           Sp(3), Tab([
         ["Fréquence", "Mode", "Remarque"],
@@ -325,8 +325,8 @@ def story():
         ["Image coupée en haut", "Début manqué (entête VIS non reçu)"],
     ], [3, 5])]
 
-    # ------------------------------------------------------------- FICHE 38
-    s += Fiche("38", 6, "38", "Fax météo", "Radiofax HF : cartes météo par radio", V)
+    # ------------------------------------------------------------- FICHE 39
+    s += Fiche("39", 6, "39", "Fax météo", "Radiofax HF : cartes météo par radio", V)
     s += [Note("C'est quoi ?",
                "Des stations météo officielles diffusent en HF des cartes (analyses, prévisions, vagues, glaces, images satellite), très utilisées par les navigateurs hauturiers. Même principe que la SSTV (1500 Hz noir, 2300 Hz blanc), mais bien plus long. Réception libre et gratuite."),
           Sp(3), Tab([
@@ -354,7 +354,7 @@ def story():
     s += Bul([
         "Analyses de surface (isobares, fronts), prévisions à 24, 48, 72 et 96 h.",
         "Cartes de vent, de vagues et de houle ; température de la mer ; glaces ; images satellite ; programme d'émission.",
-        "L'APT des anciens satellites NOAA à 137 MHz, arrêté en 2025, était un cousin du fax (sous-porteuse 2400 Hz en AM, 2 lignes/s) : fiche 41.",
+        "L'APT des anciens satellites NOAA à 137 MHz, arrêté en 2025, était un cousin du fax (sous-porteuse 2400 Hz en AM, 2 lignes/s) : fiche 42.",
     ])
     s += [H("Écoute et décodage")]
     s += Bul([
@@ -369,12 +369,12 @@ def story():
         ["Bruit, stries", "Signal faible, fading : change de fréquence (jour / nuit)"],
     ], [2.4, 5.6])]
 
-    # ------------------------------------------------------------- FICHE 40
+    # ------------------------------------------------------------- FICHE 41
     s += cdata2.horaires()
-    s += Fiche("40", 6, "40", "Images dans le waterfall", "Dessiner une image dans le spectre : principe, calculs, réception", V)
+    s += Fiche("41", 6, "41", "Images dans le waterfall", "Dessiner une image dans le spectre : principe, calculs, réception", V)
     s += [Note("Principe.",
                "On construit un son dont le spectrogramme dessine une image. Chaque ligne de l'image est un morceau de son de durée T ; chaque colonne est une fréquence audio ; la luminosité du pixel devient l'amplitude de la sinusoïde correspondante. Dans un waterfall (SDR, WSJT-X, fldigi), l'image apparaît. "
-               "Il n'y a pas de décodage : ni codage, ni correction d'erreurs, ni fréquence fixe ; l'image se lit à l'œil, dans la bande audio de la BLU (300 à 2700 Hz environ). Le Feld Hell (fiche 29) fait déjà cela pour du texte."),
+               "Il n'y a pas de décodage : ni codage, ni correction d'erreurs, ni fréquence fixe ; l'image se lit à l'œil, dans la bande audio de la BLU (300 à 2700 Hz environ). Le Feld Hell (fiche 30) fait déjà cela pour du texte."),
           Sp(3), Tab([
         ["Calcul", "Formule", "Exemple"],
         ["Largeur d'une colonne", "df = B / N (B bande audio, N colonnes)", "B = 2400 Hz, N = 100 : df = 24 Hz"],
@@ -391,8 +391,8 @@ def story():
         "Émission : seulement si ton indicatif et la bande le permettent. Le signal est large : reste à l'écart des fréquences actives, de FT8, de détresse et de balises.",
     ])
 
-    # ------------------------------------------------------------- FICHE 41
-    s += Fiche("41", 6, "41", "Satcom", "Météo, radioamateur, Inmarsat, Iridium et UHF militaire : fréquences, formats et matériel", V)
+    # ------------------------------------------------------------- FICHE 42
+    s += Fiche("42", 6, "42", "Satcom", "Météo, radioamateur, Inmarsat, Iridium et UHF militaire : fréquences, formats et matériel", V)
     s += [Tab([
         ["Service", "Fréquence", "Format", "Contenu", "Matériel / décodage"],
         ["Satellites civils et radioamateur (descente)", "", "", "", ""],
@@ -412,14 +412,14 @@ def story():
     s += [H("Lecture et limites")]
     s += Bul([
         "UV-K1 : satellites radioamateur FM (435 - 438 MHz, ISS en voix sur 145,800 MHz) avec une antenne adaptée. Le 137 MHz demande une bande plus large que la FM étroite : SDR. Inmarsat, Iridium, GOES et QO-100 sont hors de portée de la radio.",
-        "Balises 406 MHz : fiche 28. Les anciennes images APT des NOAA étaient proches du fax météo (fiche 38) par la sous-porteuse de 2400 Hz ; aujourd’hui, on reçoit à 137 MHz les images LRPT des Meteor.",
+        "Balises 406 MHz : fiche 29. Les anciennes images APT des NOAA étaient proches du fax météo (fiche 39) par la sous-porteuse de 2400 Hz ; aujourd’hui, on reçoit à 137 MHz les images LRPT des Meteor.",
         "Écouter est libre ; n'émets pas sans indicatif ; satcom commerciaux et militaires réservés ; ne divulgue pas le contenu des échanges privés.",
     ])
     s += [CondPageBreak(60 * mm), H("Petits satellites, ISS et sons historiques")]
     s += [Tab([
         ["Signal", "Où et comment", "Ce qu'on voit et entend", "Décodage"],
         ["CubeSat (télémétrie)", "Segment satellite radioamateur 435 - 438 MHz (parfois 145,8 - 146 MHz), au passage du satellite (5 à 12 min)", "Salves courtes de données toutes les quelques secondes ; la fréquence glisse de +10 à -10 kHz (Doppler) pendant le passage", "AFSK 1200 bd, GMSK 9600 bd, parfois LoRa ou CW : gr-satellites, SatDump ; le réseau SatNOGS publie les passages et les trames reçues"],
-        ["ISS (station spatiale)", "Voix 145,800 MHz FM (descente) ; APRS 145,825 MHz ; SSTV lors d'événements (fiche 37)", "Une FM forte quand l'ISS est haute, qui dérive de ±3,5 kHz avec le Doppler ; contacts ARISS avec des écoles", "Aucun pour la voix ; APRS et SSTV comme sur Terre (fiches 35 et 37)"],
+        ["ISS (station spatiale)", "Voix 145,800 MHz FM (descente) ; APRS 145,825 MHz ; SSTV lors d'événements (fiche 38)", "Une FM forte quand l'ISS est haute, qui dérive de ±3,5 kHz avec le Doppler ; contacts ARISS avec des écoles", "Aucun pour la voix ; APRS et SSTV comme sur Terre (fiches 36 et 38)"],
         ["Effet Doppler", "Tout satellite en orbite basse : la fréquence reçue baisse pendant le passage", "Une courbe en « S » sur le waterfall : haute à l'approche, juste au point le plus proche, basse en s'éloignant", "Corriger l'accord à la main par pas de 5 kHz en UHF, ou avec un logiciel (Gpredict) ; l'application Doppler de l'UV-K1 le fait toute seule (fiche K17)"],
         ["Spoutnik 1 (1957)", "20,005 et 40,002 MHz ; il s'est tu au bout de 21 jours", "Des bips d'environ 0,3 s, en alternance sur les deux fréquences", "Historique : on l'entend aujourd'hui en enregistrement, ou par les répliques radioamateur lancées pour les anniversaires"],
         ["Bips Quindar (Apollo)", "Dans la voix des liaisons NASA des années 1960 et 1970", "Une tonalité de 2525 Hz (250 ms) au début de chaque phrase du contrôle au sol, 2475 Hz à la fin", "Historique : elles commandaient l'émetteur à distance ; on les entend dans les archives et les films"],

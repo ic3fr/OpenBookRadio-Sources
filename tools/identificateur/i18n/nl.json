@@ -80,7 +80,7 @@
 "nm": "SSB",
 "t": "SSB: enkelzijband",
 "h": "Er blijft maar één zijband over, zonder draaggolf: niets als er niet gesproken wordt.",
-"l": "Geen middenstreep, één band van ongeveer 2,7 kHz die alleen leeft als er gesproken wordt. USB boven 10 MHz, LSB eronder (zendamateurs). Slecht afgestemd klinkt de stem als een „eend” (bladen 11 en 29)."
+"l": "Geen middenstreep, één band van ongeveer 2,7 kHz die alleen leeft als er gesproken wordt. USB boven 10 MHz, LSB eronder (zendamateurs). Slecht afgestemd klinkt de stem als een „eend” (bladen 11 en 30)."
 },
 "fm": {
 "sh": "spraak",
@@ -97,7 +97,7 @@
 "cw": {
 "t": "CW: morse",
 "h": "De draaggolf gaat aan en uit: strepen en punten.",
-"l": "Een heel dunne streep die in het ritme van morse onderbroken wordt; een piep in het oor. Hier „CQ” (blad 49).",
+"l": "Een heel dunne streep die in het ritme van morse onderbroken wordt; een piep in het oor. Hier „CQ” (blad 51).",
 "r": [
 [
 "Snelheid",
@@ -116,7 +116,7 @@
 "rtty": {
 "t": "FSK / RTTY: twee frequenties",
 "h": "De frequentie springt tussen twee waarden, één voor 0, één voor 1.",
-"l": "Twee evenwijdige strepen: 170 Hz uit elkaar bij zendamateurs (45,45 baud), 450 of 850 Hz bij weerberichten. Een regelmatig „tidilidi” (blad 32).",
+"l": "Twee evenwijdige strepen: 170 Hz uit elkaar bij zendamateurs (45,45 baud), 450 of 850 Hz bij weerberichten. Een regelmatig „tidilidi” (blad 33).",
 "r": [
 [
 "Code",
@@ -135,7 +135,7 @@
 "afsk": {
 "t": "AFSK 1200 baud: APRS en packet",
 "h": "Twee audiotonen, 1200 en 2200 Hz, in een FM-zender gestuurd.",
-"l": "Gezien na de FM-ontvanger (luidsprekergeluid): een band van 1200 tot 2200 Hz, in korte pakketjes. In het oor een „grrrt” van een seconde (bladen 35 en 36).",
+"l": "Gezien na de FM-ontvanger (luidsprekergeluid): een band van 1200 tot 2200 Hz, in korte pakketjes. In het oor een „grrrt” van een seconde (bladen 36 en 37).",
 "r": [
 [
 "Frequentie",
@@ -154,7 +154,7 @@
 "psk31": {
 "t": "PSK31: fasemodulatie",
 "h": "De frequentie blijft gelijk, de fase keert om; bij elke omkering zakt de amplitude.",
-"l": "Een heel dunne streep van ongeveer 60 Hz, een beetje „gevlochten”. Tientallen stations passen in 3 kHz (blad 29).",
+"l": "Een heel dunne streep van ongeveer 60 Hz, een beetje „gevlochten”. Tientallen stations passen in 3 kHz (blad 30).",
 "r": [
 [
 "Code",
@@ -173,7 +173,7 @@
 "ft8": {
 "t": "MFSK / FT8: acht tonen",
 "h": "De frequentie gaat op en neer in stapjes van 6,25 Hz, 0,16 s per stap.",
-"l": "Banden van ongeveer 50 Hz die 12,6 s duren en elke 15 s terugkomen, op de klok afgestemd: meerdere stations tegelijk in 3 kHz, bijvoorbeeld op 7,074 MHz (blad 29).",
+"l": "Banden van ongeveer 50 Hz die 12,6 s duren en elke 15 s terugkomen, op de klok afgestemd: meerdere stations tegelijk in 3 kHz, bijvoorbeeld op 7,074 MHz (blad 30).",
 "r": [
 [
 "Frame",
@@ -192,37 +192,37 @@
 "ft4": {
 "t": "FT4: de FT8 voor contests",
 "h": "Vier tonen op 20,8 Hz afstand, 20,8 baud: 105 symbolen in 5 s, in tijdvakken van 7,5 s.",
-"l": "Banden van ongeveer 90 Hz, korter en breder dan FT8, die elke 7,5 s terugkomen. 14 080, 7047,5 kHz (blad 29)."
+"l": "Banden van ongeveer 90 Hz, korter en breder dan FT8, die elke 7,5 s terugkomen. 14 080, 7047,5 kHz (blad 30)."
 },
 "olivia": {
 "t": "Olivia 8/250: acht tonen",
 "h": "Acht tonen op 31,25 Hz afstand, steeds één tegelijk, die willekeurig springen; Walsh-codering en interleaving.",
-"l": "Een blok verspreide puntjes over 250 Hz; decodeert ver onder de ruis. Een klein willekeurig melodietje in het oor (blad 29)."
+"l": "Een blok verspreide puntjes over 250 Hz; decodeert ver onder de ruis. Een klein willekeurig melodietje in het oor (blad 30)."
 },
 "hell": {
 "t": "Feld Hell: schrijven met een draaggolf",
 "h": "De draaggolf gaat punt voor punt aan en uit: elke letter bestaat uit kolommen van 14 punten, van onder naar boven afgetast (245 punten per seconde).",
-"l": "In de waterval een gehakte streep; het programmascherm (fldigi) tekent de letters. Een zacht geknetter in het oor (blad 29)."
+"l": "In de waterval een gehakte streep; het programmascherm (fldigi) tekent de letters. Een zacht geknetter in het oor (blad 30)."
 },
 "4fsk": {
 "t": "4FSK: DMR, C4FM (Fusion), NXDN, dPMR",
 "h": "Vier frequentieniveaus: elk symbool draagt twee bits.",
-"l": "Een rechthoekig blok van 6 tot 12,5 kHz, vol als ruis, vaak in pakketjes (DMR deelt het kanaal in twee tijdsloten). Een schor „frrr” in het oor (blad 46)."
+"l": "Een rechthoekig blok van 6 tot 12,5 kHz, vol als ruis, vaak in pakketjes (DMR deelt het kanaal in twee tijdsloten). Een schor „frrr” in het oor (blad 47)."
 },
 "mt63": {
 "t": "MT63: noodberichten (NBEMS)",
 "h": "64 tonen tegelijk, elk langzaam gemoduleerd, met veel redundantie.",
-"l": "Een vlak blok van 1 of 2 kHz rond 1500 Hz, met scherpe randen; een regelmatig geruis. Werkt zelfs via een microfoon tegen een luidspreker (blad 31)."
+"l": "Een vlak blok van 1 of 2 kHz rond 1500 Hz, met scherpe randen; een regelmatig geruis. Werkt zelfs via een microfoon tegen een luidspreker (blad 32)."
 },
 "lora": {
 "t": "LoRa: frequentiehellingen (chirps)",
 "h": "De frequentie zwiept over de hele breedte en begint dan weer onderaan: de plaats van de sprong draagt de data.",
-"l": "Evenwijdige diagonalen, makkelijk te herkennen: Meshtastic en MeshCore op 869,525 MHz of 433 MHz, LoRaWAN-sensoren (bladen 13, 23 en 24)."
+"l": "Evenwijdige diagonalen, makkelijk te herkennen: Meshtastic en MeshCore op 869,525 MHz of 433 MHz, LoRaWAN-sensoren (bladen 13, 24 en 25)."
 },
 "sstv": {
 "t": "SSTV: beelden als geluid",
 "h": "Een synchronisatiepuls op 1200 Hz, daarna volgt de frequentie de helderheid van de lijn, van 1500 (zwart) tot 2300 Hz (wit).",
-"l": "Regelmatige synchronisatiestrepen en een wolk die met het beeld verandert; een „tjilpend” geluid gedurende een à twee minuten. 14,230 MHz, ISS op 145,800 MHz (blad 37).",
+"l": "Regelmatige synchronisatiestrepen en een wolk die met het beeld verandert; een „tjilpend” geluid gedurende een à twee minuten. 14,230 MHz, ISS op 145,800 MHz (blad 38).",
 "r": [
 [
 "Frame",
@@ -238,7 +238,7 @@
 "nm": "Weerfax",
 "t": "Weerfax: 1500 Hz zwart, 2300 Hz wit",
 "h": "De frequentie gaat traploos van zwart naar wit, 120 lijnen per minuut.",
-"l": "Twee vaste banden op 1500 en 2300 Hz (800 Hz uit elkaar), een regelmatig „tik-tak”. Gepubliceerde frequenties zijn die van de draaggolf: luister in USB 1,9 kHz lager (blad 38).",
+"l": "Twee vaste banden op 1500 en 2300 Hz (800 Hz uit elkaar), een regelmatig „tik-tak”. Gepubliceerde frequenties zijn die van de draaggolf: luister in USB 1,9 kHz lager (blad 39).",
 "r": [
 [
 "Frame",
@@ -254,13 +254,13 @@
 "nm": "ELT-sirene",
 "t": "ELT- / PLB-sirene op 121,5 MHz",
 "h": "Een AM waarvan de toon twee tot vier keer per seconde van 1600 naar 300 Hz daalt.",
-"l": "Een vaste draaggolf en zijbanden die als een waaier glijden: het „oe-oe” van noodbakens, ook op 121,375 MHz voor oefeningen (bladen 27 en 28)."
+"l": "Een vaste draaggolf en zijbanden die als een waaier glijden: het „oe-oe” van noodbakens, ook op 121,375 MHz voor oefeningen (bladen 28 en 29)."
 },
 "406": {
 "nm": "406-baken",
 "t": "406 MHz-baken: BPSK-salvo",
 "h": "Een halve seconde uitzending: 160 ms zuivere draaggolf, daarna verspringt de fase ±1,1 radiaal met 400 bit/s.",
-"l": "Een kort streepje dat elke 50 s terugkomt, tussen 406,0 en 406,1 MHz; niets nuttigs te horen, je hebt een decoder nodig (EPIRB 406, blad 28)."
+"l": "Een kort streepje dat elke 50 s terugkomt, tussen 406,0 en 406,1 MHz; niets nuttigs te horen, je hebt een decoder nodig (EPIRB 406, blad 29)."
 },
 "adsb": {
 "t": "ADS-B / mode S (1090 MHz): pulsen",
@@ -320,7 +320,7 @@
 "sh": "5 tonen",
 "t": "Selcall CCIR: tonen na elkaar",
 "h": "Vijf tonen van 100 ms na elkaar, één per cijfer.",
-"l": "Een klein trapje van puntjes, herhaald; een snel „tululululu” om één bepaalde radio op te roepen (blad 33).",
+"l": "Een klein trapje van puntjes, herhaald; een snel „tululululu” om één bepaalde radio op te roepen (blad 34).",
 "r": [
 [
 "Reeks",
@@ -332,50 +332,50 @@
 "sh": "pagers",
 "t": "POCSAG en FLEX: pagers",
 "h": "Een FSK op ±4,5 kHz; een preambule 1010… en dan de data (verkleind).",
-"l": "Twee scherpe strepen tijdens de preambule, daarna een volle band; een schel „brrrrt”. 466,075 MHz, DAPNET 439,9875 MHz (blad 45).",
+"l": "Twee scherpe strepen tijdens de preambule, daarna een volle band; een schel „brrrrt”. 466,075 MHz, DAPNET 439,9875 MHz (blad 46).",
 "n": "verkleind"
 },
 "ale": {
 "sh": "8 tonen",
 "t": "ALE: automatische oproep op kortegolf",
 "h": "Acht tonen van 750 tot 2500 Hz, 125 baud, in salvo's.",
-"l": "Een blok van ongeveer 2 kHz van kleine puntjes, een à twee seconden, soms op meerdere nabije frequenties; een hoog getjilp (blad 34)."
+"l": "Een blok van ongeveer 2 kHz van kleine puntjes, een à twee seconden, soms op meerdere nabije frequenties; een hoog getjilp (blad 35)."
 },
 "rs41": {
 "nm": "Radiosonde RS41",
 "t": "Radiosonde RS41: doorlopende GFSK",
 "h": "Een afgevlakte FSK van 4800 baud, zonder pauze; de frequentie verloopt langzaam als de sonde stijgt en afkoelt.",
-"l": "Een band van ongeveer 10 kHz die tijdens de hele vlucht schuin verschuift, tussen 400 en 406 MHz (blad 21)."
+"l": "Een band van ongeveer 10 kHz die tijdens de hele vlucht schuin verschuift, tussen 400 en 406 MHz (blad 22)."
 },
 "ook": {
 "nm": "433-sensoren",
 "t": "433 MHz-sensoren: OOK",
 "h": "De draaggolf gaat aan en uit in korte of lange pulsen (aan-uit); het bericht wordt drie keer herhaald.",
-"l": "Salvo's van kleine puntjes, vaak in drievoud, op 433,92 MHz: weerstations, temperatuursensoren, afstandsbedieningen (blad 22)."
+"l": "Salvo's van kleine puntjes, vaak in drievoud, op 433,92 MHz: weerstations, temperatuursensoren, afstandsbedieningen (blad 23)."
 },
 "fhss": {
 "t": "Bluetooth: frequentiesprongen (FHSS)",
 "h": "De frequentie wisselt 1600 keer per seconde tussen 79 kanalen (verkleind).",
-"l": "Kleine streepjes overal verspreid over 80 MHz, nooit op dezelfde plek, rond 2,4 GHz (blad 25).",
+"l": "Kleine streepjes overal verspreid over 80 MHz, nooit op dezelfde plek, rond 2,4 GHz (blad 26).",
 "n": "verkleind"
 },
 "wspr": {
 "t": "WSPR: propagatiebakens",
 "h": "Vier tonen op 1,46 Hz afstand, 0,68 s per symbool, gedurende 110,6 s.",
-"l": "Een heel dunne streep van ongeveer 6 Hz die bijna twee minuten duurt, elke even twee minuten: je moet sterk inzoomen (blad 29).",
+"l": "Een heel dunne streep van ongeveer 6 Hz die bijna twee minuten duurt, elke even twee minuten: je moet sterk inzoomen (blad 30).",
 "n": "fragment van 24 s (een uitzending duurt 110,6 s)"
 },
 "qrss": {
 "t": "QRSS: heel langzame morse",
 "h": "Een draaggolf die aan en uit gaat, met punten van 3 tot 10 s, vaak op twee nabije frequenties (DFCW).",
-"l": "Strepen van enkele Hz breed, gelezen op een scherm van tien minuten; niet hoorbaar (blad 30).",
+"l": "Strepen van enkele Hz breed, gelezen op een scherm van tien minuten; niet hoorbaar (blad 31).",
 "n": "versneld: punt van 0,6 s in plaats van 3 tot 10 s"
 },
 "texte": {
 "nm": "Tekst in de waterval",
 "t": "Tekst in de waterval",
 "h": "Elke lijn van een afbeelding wordt een groep tonen: het geluid lijkt op ruis.",
-"l": "De tekst of tekening verschijnt rechtstreeks op het SDR-scherm (blad 40).",
+"l": "De tekst of tekening verschijnt rechtstreeks op het SDR-scherm (blad 41).",
 "r": [
 [
 "Opmerking",
@@ -386,7 +386,7 @@
 "vara": {
 "t": "Moderne HF-data: VARA, Pactor, ARDOP",
 "h": "Lange volle salvo's (OFDM of PSK) en daartussen korte antwoorden van het andere station.",
-"l": "Een rechthoek van ongeveer 2,4 kHz die stopt en opnieuw begint, met een kleine ontvangstbevestiging ertussen; een gehakt geruis (blad 29)."
+"l": "Een rechthoek van ongeveer 2,4 kHz die stopt en opnieuw begint, met een kleine ontvangstbevestiging ertussen; een gehakt geruis (blad 30)."
 },
 "chirp": {
 "nm": "Ionosfeersonde",
@@ -434,19 +434,19 @@
 "ofdm": {
 "t": "OFDM: tientallen subdraaggolven",
 "h": "Veel dicht op elkaar gepakte draaggolven, elk langzaam: de som lijkt op ruis.",
-"l": "Een vlakke rechthoek met scherpe randen, altijd aanwezig: DRM op kortegolf (10 kHz), DAB+ (1,5 MHz), DVB-T, wifi. Een doorlopend geruis in het oor (bladen 12 en 25)."
+"l": "Een vlakke rechthoek met scherpe randen, altijd aanwezig: DRM op kortegolf (10 kHz), DAB+ (1,5 MHz), DVB-T, wifi. Een doorlopend geruis in het oor (bladen 12 en 26)."
 },
 "dsss": {
 "t": "Gespreid spectrum (DSSS): gps, wifi 802.11b",
 "h": "De data worden gemengd met een heel snelle code: de energie wordt over een grote breedte verspreid.",
-"l": "Een brede bult, nauwelijks boven de ruis; gps ligt zelfs onder de ruis en is zonder bewerking niet te zien (bladen 25 en 26)."
+"l": "Een brede bult, nauwelijks boven de ruis; gps ligt zelfs onder de ruis en is zonder bewerking niet te zien (bladen 26 en 27)."
 },
 "hline": {
 "nm": "Waterstoflijn",
 "sh": "1420 MHz",
 "t": "21 cm-waterstoflijn (1420,405 MHz)",
 "h": "Koud waterstof in de Melkweg zendt een heel zwak geruis uit op 1420,405 MHz. De beweging van de spiraalarmen verschuift het door het dopplereffect: je ziet een paar kleine bulten.",
-"l": "Bijna niets in de waterval van seconde tot seconde: je moet lang middelen om de bulten uit de ruis te zien komen. Kijk hier naar het gemiddelde spectrum in stilstand. Een schotel of hoorn, een voorversterker en een SDR-stick volstaan (blad 47).",
+"l": "Bijna niets in de waterval van seconde tot seconde: je moet lang middelen om de bulten uit de ruis te zien komen. Kijk hier naar het gemiddelde spectrum in stilstand. Een schotel of hoorn, een voorversterker en een SDR-stick volstaan (blad 49).",
 "n": "signaal sterk overdreven"
 },
 "sun": {
@@ -454,21 +454,21 @@
 "sh": "uitbarstingen",
 "t": "Zon: radio-uitbarstingen van type III",
 "h": "Elektronen die door een zonnevlam worden weggeslingerd, gaan door de corona en laten die steeds lager in frequentie zenden naarmate ze verder komen.",
-"l": "Strepen die in minder dan een seconde schuin van boven naar beneden door het spectrum vallen, op een achtergrond van zonneruis; een aanzwellend „sjhhh”. Ongeveer 10 tot 400 MHz, ook op kortegolf rond 20 MHz (blad 47)."
+"l": "Strepen die in minder dan een seconde schuin van boven naar beneden door het spectrum vallen, op een achtergrond van zonneruis; een aanzwellend „sjhhh”. Ongeveer 10 tot 400 MHz, ook op kortegolf rond 20 MHz (blad 49)."
 },
 "jupiter": {
 "nm": "Jupiter",
 "sh": "20 MHz",
 "t": "Jupiter: decameter-uitbarstingen (L en S)",
 "h": "Het magneetveld van Jupiter en zijn maan Io zorgen voor sterke emissies tussen 15 en 40 MHz: trage L-uitbarstingen en heel korte S-uitbarstingen die snel naar beneden glijden.",
-"l": "Eerst golven van geruis (L, zoals de branding), daarna reeksen kleine „pops” (S) in dichte diagonalen. Rond 20,1 MHz 's nachts, met een eenvoudige dipool, als Io goed staat (blad 47)."
+"l": "Eerst golven van geruis (L, zoals de branding), daarna reeksen kleine „pops” (S) in dichte diagonalen. Rond 20,1 MHz 's nachts, met een eenvoudige dipool, als Io goed staat (blad 49)."
 },
 "pulsar": {
 "nm": "Pulsar",
 "sh": "B0329+54",
 "t": "Pulsar PSR B0329+54",
 "h": "Een draaiende neutronenster veegt met een radiobundel over de aarde, hier elke 0,714 s. Interstellair gas vertraagt de lage frequenties: elke puls komt eerst bovenaan het spectrum aan.",
-"l": "Een regelmatig „tik”; in de waterval is elke puls een dalende curve (dispersie). Het echte signaal zit onder de ruis: je hebt een grote antenne nodig en moet de pulsen over hun periode optellen (blad 47).",
+"l": "Een regelmatig „tik”; in de waterval is elke puls een dalende curve (dispersie). Het echte signaal zit onder de ruis: je hebt een grote antenne nodig en moet de pulsen over hun periode optellen (blad 49).",
 "n": "signaal sterk overdreven"
 },
 "meteor": {
@@ -483,28 +483,28 @@
 "sh": "VLF",
 "t": "VLF-fluittonen (whistlers)",
 "h": "Bliksem geeft een radioklik; een deel volgt de veldlijnen van het aardmagnetisch veld naar het andere halfrond en terug, de hoge tonen eerst.",
-"l": "Een „tjiuuu” dat in een à twee seconden van hoog naar laag zakt, vlak na een klik; overal gekraak (sferics). Onder 10 kHz, met een VLF-ontvanger ver van hoogspanningslijnen (blad 47)."
+"l": "Een „tjiuuu” dat in een à twee seconden van hoog naar laag zakt, vlak na een klik; overal gekraak (sferics). Onder 10 kHz, met een VLF-ontvanger ver van hoogspanningslijnen (blad 49)."
 },
 "chorus": {
 "nm": "Ochtendkoor",
 "sh": "VLF",
 "t": "Ochtendkoor (dawn chorus)",
 "h": "Tijdens een magnetische storm zenden in de magnetosfeer gevangen elektronen kleine stijgende tonen uit, vooral rond zonsopgang.",
-"l": "Stijgende, overlappende kwetteringen, zoals vogels, van ongeveer 1 tot 4 kHz. Dezelfde apparatuur als voor fluittonen (blad 47)."
+"l": "Stijgende, overlappende kwetteringen, zoals vogels, van ongeveer 1 tot 4 kHz. Dezelfde apparatuur als voor fluittonen (blad 49)."
 },
 "sputnik": {
 "nm": "Spoetnik 1",
 "sh": "1957",
 "t": "Spoetnik 1 (1957)",
 "h": "De eerste kunstmaan zond drie weken lang piepjes van ongeveer 0,3 s uit, afwisselend op 20,005 en 40,002 MHz.",
-"l": "Een regelmatig onderbroken streep: „piep… piep…”, het geluid waar de hele wereld in oktober 1957 naar luisterde (reconstructie) (blad 41)."
+"l": "Een regelmatig onderbroken streep: „piep… piep…”, het geluid waar de hele wereld in oktober 1957 naar luisterde (reconstructie) (blad 42)."
 },
 "doppler": {
 "nm": "Dopplereffect",
 "sh": "satelliet",
 "t": "Satellietbaken en dopplereffect",
 "h": "Een satelliet in een lage baan komt dichterbij en gaat weer weg: de ontvangen frequentie daalt tijdens de overgang, ongeveer ±3 kHz op 145 MHz en ±10 kHz op 435 MHz.",
-"l": "Een streep die in een S-vorm daalt: eerst langzaam, snel als de satelliet het dichtst bij is, dan weer langzaam (blad 41).",
+"l": "Een streep die in een S-vorm daalt: eerst langzaam, snel als de satelliet het dichtst bij is, dan weer langzaam (blad 42).",
 "n": "overgang van 10 min ingekort tot 12 s"
 },
 "apt": {
@@ -512,7 +512,7 @@
 "sh": "137 MHz",
 "t": "NOAA-satellieten: APT-beelden (historisch)",
 "h": "Een hulpdraaggolf van 2400 Hz, in amplitude gemoduleerd door het beeld, twee lijnen per seconde, met een synchronisatiepuls aan het begin van elke lijn. Gestopt in 2025; de Meteor-M-satellieten zenden nu LRPT.",
-"l": "Een streep op 2400 Hz met zijbanden die met het beeld veranderen, en het bekende „tik-tak” twee keer per seconde (blad 41)."
+"l": "Een streep op 2400 Hz met zijbanden die met het beeld veranderen, en het bekende „tik-tak” twee keer per seconde (blad 42)."
 },
 "eme": {
 "nm": "Maanecho",
@@ -527,14 +527,14 @@
 "sh": "meteoren",
 "t": "MSK144: de digitale modus voor meteoorscatter",
 "h": "Twee tonen, 1000 en 2000 Hz, met 2000 baud, in frames van 72 ms die zonder pauze herhaald worden: elk meteoorspoor laat er een paar door.",
-"l": "Salvo's van 0,1 tot 1 s, ongeveer 2,4 kHz breed, die met de „ping” van de meteoor opduiken en uitdoven. Op 50 en 144 MHz, met WSJT-X (blad 29)."
+"l": "Salvo's van 0,1 tot 1 s, ongeveer 2,4 kHz breed, die met de „ping” van de meteoor opduiken en uitdoven. Op 50 en 144 MHz, met WSJT-X (blad 30)."
 },
 "jt65": {
 "nm": "JT65",
 "sh": "65 tonen",
 "t": "JT65: 65 tonen, heel traag",
 "h": "Eén synchronisatietoon en 64 datatonen op 2,7 Hz afstand (JT65A), 0,37 s per symbool, 47 s uitzending per minuut.",
-"l": "Een ladder van streepjes over ongeveer 180 Hz, met een synchronisatiestreep die steeds op dezelfde plek terugkomt. Gebruikt voor maanreflectie (JT65B en C) en heel zwakke signalen (blad 29).",
+"l": "Een ladder van streepjes over ongeveer 180 Hz, met een synchronisatiestreep die steeds op dezelfde plek terugkomt. Gebruikt voor maanreflectie (JT65B en C) en heel zwakke signalen (blad 30).",
 "n": "fragment van 20 s (een uitzending duurt 47 s)"
 },
 "tetra": {
@@ -542,7 +542,7 @@
 "sh": "π/4-DQPSK",
 "t": "TETRA: professioneel digitaal netwerk",
 "h": "Fasemodulatie π/4-DQPSK met 18 000 symbolen per seconde, vier tijdsloten, in kanalen van 25 kHz.",
-"l": "Een vol blok met afgeronde flanken, altijd aanwezig bij een basisstation; een schor geruis. Versleuteld: niet te beluisteren (blad 46).",
+"l": "Een vol blok met afgeronde flanken, altijd aanwezig bij een basisstation; een schor geruis. Versleuteld: niet te beluisteren (blad 47).",
 "n": "verkleind"
 },
 "ndb": {
@@ -572,42 +572,42 @@
 "sh": "Meteomodem",
 "t": "Radiosondes M10 en M20 (Meteomodem)",
 "h": "Eén frame per seconde in snelle FSK (ongeveer 9600 baud): breder dan de RS41. In Frankrijk opgelaten door Météo-France.",
-"l": "Elke seconde een breed salvo dat tijdens de vlucht langzaam verschuift; tussen 400 en 406 MHz (blad 21)."
+"l": "Elke seconde een breed salvo dat tijdens de vlucht langzaam verschuift; tussen 400 en 406 MHz (blad 22)."
 },
 "tpms": {
 "nm": "Banden (TPMS)",
 "sh": "433 MHz",
 "t": "Bandenspanningssensoren (TPMS)",
 "h": "Elk wiel zendt af en toe een FSK-salvo van enkele milliseconden: druk, temperatuur, identificatie.",
-"l": "Kleine losse salvo's op 433,92 MHz (of 315 MHz), vaak per twee, als er een auto voorbijrijdt. Gedecodeerd door rtl_433 (blad 22)."
+"l": "Kleine losse salvo's op 433,92 MHz (of 315 MHz), vaak per twee, als er een auto voorbijrijdt. Gedecodeerd door rtl_433 (blad 23)."
 },
 "als162": {
 "nm": "ALS162",
 "sh": "162 kHz",
 "t": "Tijdsignaal ALS162 (Allouis, 162 kHz)",
 "h": "De draaggolf van de vroegere langegolfzender van France Inter; de tijd is gecodeerd met kleine, onhoorbare fasemodulaties.",
-"l": "Een vaste streep, heel sterk in Frankrijk, aan het begin van elke seconde nauwelijks verbreed; je hebt een decoder nodig om de tijd te lezen (blad 39)."
+"l": "Een vaste streep, heel sterk in Frankrijk, aan het begin van elke seconde nauwelijks verbreed; je hebt een decoder nodig om de tijd te lezen (blad 40)."
 },
 "wwv": {
 "nm": "WWV",
 "sh": "2,5–20 MHz",
 "t": "Tijdsignaal WWV (Colorado)",
 "h": "In AM: elke seconde een „tik” van 5 ms op 1000 Hz, een toon van 500 of 600 Hz, een tijdcode op 100 Hz en een stem die UTC aankondigt.",
-"l": "In het gedemoduleerde geluid: een streep op 500 Hz die elke seconde onderbroken wordt, de tik op 1000 Hz en de code helemaal onderaan op 100 Hz (blad 39)."
+"l": "In het gedemoduleerde geluid: een streep op 500 Hz die elke seconde onderbroken wordt, de tik op 1000 Hz en de code helemaal onderaan op 100 Hz (blad 40)."
 },
 "msf": {
 "nm": "MSF",
 "sh": "60 kHz",
 "t": "Tijdsignaal MSF (Anthorn, 60 kHz)",
 "h": "De draaggolf wordt aan het begin van elke seconde 0,1, 0,2 of 0,3 s uitgezet, afhankelijk van de bits, en 0,5 s om de minuut aan te geven.",
-"l": "Een vaste streep met elke seconde volledig zwarte gaten, langer dan bij DCF77 (blad 39)."
+"l": "Een vaste streep met elke seconde volledig zwarte gaten, langer dan bij DCF77 (blad 40)."
 },
 "type2": {
 "nm": "Zon type II",
 "sh": "schokgolf",
 "t": "Zon: radio-uitbarstingen van type II",
 "h": "De schokgolf van een coronale massa-ejectie laat het plasma langzaam steeds lager zenden, vaak in twee banden (de grondtoon en het dubbele).",
-"l": "Twee evenwijdige ruisbanden die enkele minuten lang rustig dalen. Vergelijk met type III, dat veel sneller is (blad 47).",
+"l": "Twee evenwijdige ruisbanden die enkele minuten lang rustig dalen. Vergelijk met type III, dat veel sneller is (blad 49).",
 "n": "enkele minuten ingekort tot 6 s"
 },
 "tweeks": {
@@ -615,14 +615,14 @@
 "sh": "VLF",
 "t": "Tweeks: de nachtelijke VLF-„pings”",
 "h": "'s Nachts kaatst de klik van een verre bliksem tussen aarde en ionosfeer heen en weer; frequenties bij de afsnijgrens (rond 1,7 kHz) komen het laatst aan.",
-"l": "Een kleine „ping” die daalt en rond 1,7 kHz stopt, soms met een echo op het dubbele; overal gekraak. Onder 10 kHz, 's nachts (blad 47)."
+"l": "Een kleine „ping” die daalt en rond 1,7 kHz stopt, soms met een echo op het dubbele; overal gekraak. Onder 10 kHz, 's nachts (blad 49)."
 },
 "hiss": {
 "nm": "VLF-ruis",
 "sh": "hiss",
 "t": "VLF-ruis (hiss)",
 "h": "Brede ruis van elektronen in de plasmasfeer, die stijgt en daalt met de magnetische activiteit.",
-"l": "Een band van ruis van enkele honderden Hz tot enkele kHz, zonder patroon, die langzaam aanzwelt en wegzakt (blad 47)."
+"l": "Een band van ruis van enkele honderden Hz tot enkele kHz, zonder patroon, die langzaam aanzwelt en wegzakt (blad 49)."
 },
 "aurora": {
 "nm": "Radio-aurora",
@@ -636,7 +636,7 @@
 "sh": "20–40 MHz",
 "t": "Ruis van de Melkweg",
 "h": "Het centrum van de Melkweg zendt een radiogeruis uit dat Karl Jansky in 1932 rond 20 MHz ontdekte. Het stijgt en daalt met de draaiing van de aarde.",
-"l": "Een achtergrondruis die langzaam stijgt en weer daalt, elke dag ongeveer 4 minuten vroeger. Zichtbaar met een eenvoudige dipool tussen 20 en 40 MHz (blad 47).",
+"l": "Een achtergrondruis die langzaam stijgt en weer daalt, elke dag ongeveer 4 minuten vroeger. Zichtbaar met een eenvoudige dipool tussen 20 en 40 MHz (blad 49).",
 "n": "een dag ingekort tot 12 s"
 },
 "cubesat": {
@@ -644,7 +644,7 @@
 "sh": "9600 bd",
 "t": "CubeSat-telemetrie",
 "h": "Kleine satellieten zenden regelmatig hun metingen (batterij, temperaturen) in FSK of GMSK met 1200 of 9600 baud, rond 435–438 MHz.",
-"l": "Regelmatige salvo's die tijdens de overgang door het dopplereffect telkens wat lager liggen (blad 41).",
+"l": "Regelmatige salvo's die tijdens de overgang door het dopplereffect telkens wat lager liggen (blad 42).",
 "n": "verkleind, overgang versneld"
 },
 "issfm": {
@@ -652,7 +652,7 @@
 "sh": "145,800 MHz",
 "t": "Ruimtestation (ISS): spraak in FM",
 "h": "Astronauten praten met scholen en zendamateurs in FM op 145,800 MHz. Het station vliegt 28 000 km/u: tijdens de overgang schuift de ontvangen frequentie van ongeveer +3,5 kHz naar −3,5 kHz.",
-"l": "Een band FM-spraak die tijdens de overgang van 10 minuten langzaam van rechts naar links schuift (blad 41).",
+"l": "Een band FM-spraak die tijdens de overgang van 10 minuten langzaam van rechts naar links schuift (blad 42).",
 "n": "overgang van 10 min ingekort tot 10 s"
 },
 "buzzer": {
@@ -660,14 +660,14 @@
 "sh": "4625 kHz",
 "t": "UVB-76, „The Buzzer” (4625 kHz)",
 "h": "Een Russische militaire zender die al tientallen jaren een gezoem van ongeveer een seconde uitzendt, zo'n 25 keer per minuut, soms onderbroken door een gesproken bericht.",
-"l": "Een vaste draaggolf en bij elk gezoem een kolom dichte lijnen van boven naar beneden. Makkelijk te vinden op 4625 kHz in USB (blad 43)."
+"l": "Een vaste draaggolf en bij elk gezoem een kolom dichte lijnen van boven naar beneden. Makkelijk te vinden op 4625 kHz in USB (blad 44)."
 },
 "pip": {
 "nm": "„The Pip”",
 "sh": "3756 / 5448 kHz",
 "t": "„The Pip”: eindeloze piepjes",
 "h": "Nog een Russisch militair kortegolfbaken, dat dag en nacht korte piepjes herhaalt, soms onderbroken door berichten.",
-"l": "Een vaste streep die ongeveer 50 keer per minuut door een korte piep onderbroken wordt; in het oor een regelmatig „pip… pip…” dat nooit stopt (blad 43).",
+"l": "Een vaste streep die ongeveer 50 keer per minuut door een korte piep onderbroken wordt; in het oor een regelmatig „pip… pip…” dat nooit stopt (blad 44).",
 "n": "ritme benaderd"
 },
 "squeaky": {
@@ -675,7 +675,7 @@
 "sh": "KG",
 "t": "„Squeaky Wheel”: het piepende wiel",
 "h": "Een Russisch militair kortegolfbaken, door luisteraars genoemd naar zijn herhaalde klankpatroon.",
-"l": "Een klein patroon van twee klanken, waarvan één stijgt, in een lus herhaald: als een piepend wiel (blad 43).",
+"l": "Een klein patroon van twee klanken, waarvan één stijgt, in een lus herhaald: als een piepend wiel (blad 44).",
 "n": "benaderde nabootsing"
 },
 "codar": {
@@ -683,7 +683,7 @@
 "sh": "zeeradar",
 "t": "CODAR: radars voor zeestromingen",
 "h": "Kustradars zwiepen een- of tweemaal per seconde over een frequentieband om stromingen en golven te meten.",
-"l": "Regelmatige evenwijdige diagonalen en een herhaald „swish”; rond 4,5–5,5 MHz, 13 MHz en 25 MHz, vaak dag en nacht (blad 43).",
+"l": "Regelmatige evenwijdige diagonalen en een herhaald „swish”; rond 4,5–5,5 MHz, 13 MHz en 25 MHz, vaak dag en nacht (blad 44).",
 "n": "verkleind"
 },
 "stanag": {
@@ -691,21 +691,21 @@
 "sh": "8-PSK",
 "t": "Militaire modem STANAG 4285",
 "h": "8-PSK-fasemodulatie met 2400 baud op een draaggolf van 1800 Hz, met elke 107 ms een testreeks om het kanaal te volgen.",
-"l": "Een vol blok van ongeveer 3 kHz; in het oor een geruis met een regelmatig gezoem (blad 43)."
+"l": "Een vol blok van ongeveer 3 kHz; in het oor een geruis met een regelmatig gezoem (blad 44)."
 },
 "link11": {
 "nm": "Link-11",
 "sh": "16 tonen",
 "t": "Link-11: datalink van de marine",
 "h": "Zestien tonen van 605 tot 2915 Hz tegelijk, elk 75 keer per seconde in fase gemoduleerd.",
-"l": "Een kam van veertien regelmatige lijnen van 935 tot 2365 Hz, plus twee lijnen apart op 605 en 2915 Hz; in het oor een muzikaal gebrom (blad 43)."
+"l": "Een kam van veertien regelmatige lijnen van 935 tot 2365 Hz, plus twee lijnen apart op 605 en 2915 Hz; in het oor een muzikaal gebrom (blad 44)."
 },
 "numbers": {
 "nm": "Nummerstation",
 "sh": "stem",
 "t": "Nummerstation",
 "h": "Op een vast tijdstip een korte herkenningsmelodie, dan leest een (vaak synthetische) stem groepen van vijf cijfers voor, in AM of SSB.",
-"l": "De melodie als losse noten, dan regelmatige groepen lettergrepen met stiltes ertussen (blad 43).",
+"l": "De melodie als losse noten, dan regelmatige groepen lettergrepen met stiltes ertussen (blad 44).",
 "n": "nagebootste stem, geen echte cijfers"
 },
 "rttydwd": {
@@ -713,14 +713,14 @@
 "sh": "50 Bd / 450 Hz",
 "t": "Weer-RTTY van de DWD (Duitsland)",
 "h": "Zoals de RTTY van zendamateurs, maar met 50 baud en 450 Hz afstand: de Duitse weerdienst verstuurt zijn berichten en zeeweersverwachtingen in gewone tekst.",
-"l": "Twee strepen die veel verder uit elkaar liggen en een iets sneller ritme. Tussen de berichten de oproep „CQ CQ CQ DE DDK2 DDH7 DDK9” en dan RYRYRY. Op 4583, 7646 en 10 100,8 kHz, ook 147,3 kHz (blad 32)."
+"l": "Twee strepen die veel verder uit elkaar liggen en een iets sneller ritme. Tussen de berichten de oproep „CQ CQ CQ DE DDK2 DDH7 DDK9” en dan RYRYRY. Op 4583, 7646 en 10 100,8 kHz, ook 147,3 kHz (blad 33)."
 },
 "mfsk16": {
 "nm": "MFSK16",
 "sh": "16 tonen",
 "t": "MFSK16: zestien tonen",
 "h": "Zestien tonen op 15,625 Hz afstand, steeds één tegelijk, 15,625 keer per seconde; elke toon draagt vier bits, beschermd door foutcorrectie.",
-"l": "Een band van 316 Hz uit kleine trapjes die voortdurend verspringen, na een vaste toon aan het begin. In het oor een snel deuntje, als een fluit. Wordt ook gebruikt om kleine afbeeldingen te versturen (blad 29)."
+"l": "Een band van 316 Hz uit kleine trapjes die voortdurend verspringen, na een vaste toon aan het begin. In het oor een snel deuntje, als een fluit. Wordt ook gebruikt om kleine afbeeldingen te versturen (blad 30)."
 },
 "sitora": {
 "nm": "SITOR-A (ARQ)",
@@ -762,14 +762,14 @@
 "sh": "14,100 MHz",
 "t": "NCDXF-/IARU-bakens: de propagatie testen",
 "h": "Achttien bakens over de hele wereld zenden om beurten, elk tien seconden, op 14,100, 18,110, 21,150, 24,930 en 28,200 MHz: de roepnaam in morse, dan vier strepen van een seconde met 100 W, 10 W, 1 W en 0,1 W.",
-"l": "Een roepnaam en dan vier steeds zwakkere strepen: hoor je de laatste nog, dan is de propagatie naar dat baken uitstekend. Hier 4U1UN (New York) en dan VE8AT (Canada) (blad 30)."
+"l": "Een roepnaam en dan vier steeds zwakkere strepen: hoor je de laatste nog, dan is de propagatie naar dat baken uitstekend. Hier 4U1UN (New York) en dan VE8AT (Canada) (blad 31)."
 },
 "lrpt": {
 "nm": "Meteor-M LRPT",
 "sh": "137,9 MHz",
 "t": "Meteor-M-satellieten: LRPT-beelden",
 "h": "De Russische weersatellieten Meteor-M sturen hun beelden digitaal: fasemodulatie met vier toestanden (QPSK), 72 000 symbolen per seconde, ongeveer 120 kHz breed.",
-"l": "Een vol blok met afgeronde randen dat tijdens de overgang langzaam verschuift (dopplereffect); in het oor alleen geruis. Op 137,9 of 137,1 MHz, gedecodeerd met SatDump (blad 41).",
+"l": "Een vol blok met afgeronde randen dat tijdens de overgang langzaam verschuift (dopplereffect); in het oor alleen geruis. Op 137,9 of 137,1 MHz, gedecodeerd met SatDump (blad 42).",
 "n": "verkleind"
 },
 "quindar": {
@@ -777,14 +777,14 @@
 "sh": "NASA",
 "t": "Quindar-tonen: de piepjes van Apollo",
 "h": "Als Houston de microfoontoets indrukt, schakelt een piep van 2525 Hz (250 ms) de zenders van de grondstations in; bij het loslaten schakelt een piep van 2475 Hz ze uit.",
-"l": "Een hoge piep voor elke zin en een iets lagere erna: het beroemde geluid van de opnamen van de Apollo-missies (blad 41)."
+"l": "Een hoge piep voor elke zin en een iets lagere erna: het beroemde geluid van de opnamen van de Apollo-missies (blad 42)."
 },
 "wow": {
 "nm": "„Wow!”-signaal",
 "sh": "1977",
 "t": "Het „Wow!”-signaal (15 augustus 1977)",
 "h": "De radiotelescoop Big Ear (Ohio) ving 72 seconden lang een smal en zeer sterk signaal op vlak bij de waterstoflijn, rond 1420,456 MHz. Astronoom Jerry Ehman schreef „Wow!” op de uitdraai. Het is nooit meer gezien en de oorsprong blijft omstreden.",
-"l": "Een dunne streep die uit de ruis komt, aanzwelt en weer verdwijnt: de vorm van een vaste bron die door de antennebundel trekt. Dit is een reconstructie: er bestaat geen geluidsopname (blad 47).",
+"l": "Een dunne streep die uit de ruis komt, aanzwelt en weer verdwijnt: de vorm van een vaste bron die door de antennebundel trekt. Dit is een reconstructie: er bestaat geen geluidsopname (blad 49).",
 "n": "72 s ingekort tot 12 s"
 },
 "frb": {
@@ -792,7 +792,7 @@
 "sh": "FRB",
 "t": "Snelle radioflits (FRB)",
 "h": "Een radioflits van enkele milliseconden uit een ander sterrenstelsel; de eerste werd in 2007 ontdekt. Het gas onderweg vertraagt de lage frequenties sterk: de flits komt uitgesmeerd aan, de hoge tonen eerst.",
-"l": "Eén enkele curve die van boven naar beneden door het spectrum valt, en dan niets meer. Sommige herhalen zich; de meeste zie je maar één keer (blad 47).",
+"l": "Eén enkele curve die van boven naar beneden door het spectrum valt, en dan niets meer. Sommige herhalen zich; de meeste zie je maar één keer (blad 49).",
 "n": "sterk vertraagd en overdreven"
 },
 "letterb": {
@@ -800,14 +800,14 @@
 "sh": "D, P, S, C…",
 "t": "Eenletterbakens",
 "h": "Zenders van de Russische marine herhalen eindeloos één morseletter, elk op 100 Hz van zijn buur: D, P, S, C, A, F, K of M naargelang de plaats.",
-"l": "Evenwijdige stippellijnen, heel dicht bij elkaar, elk met een eigen ritme. Rond 4558, 5154, 7039, 10 872, 13 528 en 16 332 kHz, in CW (blad 43)."
+"l": "Evenwijdige stippellijnen, heel dicht bij elkaar, elk met een eigen ritme. Rond 4558, 5154, 7039, 10 872, 13 528 en 16 332 kHz, in CW (blad 44)."
 },
 "sid": {
 "nm": "Zonnevlam op VLF",
 "sh": "SID",
 "t": "Zonnevlam gezien op VLF (SID)",
 "h": "De VLF-zenders van de marines (20,9 kHz in Frankrijk, 23,4 kHz in Duitsland…) planten zich voort tussen de grond en de ionosfeer. Als er een zonnevlam aankomt, verandert de röntgenstraling de onderkant van de ionosfeer in enkele minuten en springt het ontvangen niveau.",
-"l": "Een smalle, regelmatige band (het MSK-signaal van de zender) die plots sterker wordt en dan langzaam weer normaal wordt. Een draadlus en een geluidskaart volstaan: een klassieker bij sterrenkundeclubs (blad 47).",
+"l": "Een smalle, regelmatige band (het MSK-signaal van de zender) die plots sterker wordt en dan langzaam weer normaal wordt. Een draadlus en een geluidskaart volstaan: een klassieker bij sterrenkundeclubs (blad 49).",
 "n": "een uur ingekort tot 12 s"
 },
 "qrn": {
@@ -829,7 +829,7 @@
 "sh": "2–30 MHz",
 "t": "PLC: internet via het stopcontact",
 "h": "Powerline-adapters sturen de data over de huisbedrading met honderden draaggolven tussen 2 en 30 MHz (hoger bij recente modellen), één om de 24,4 kHz. De draden stralen als een antenne.",
-"l": "Een kam van regelmatige lijnen die in pakketjes flikkert, met gaten op de amateurbanden (door de norm voorgeschreven inkepingen); in het oor een geknetter dat het internetverkeer volgt (blad 43).",
+"l": "Een kam van regelmatige lijnen die in pakketjes flikkert, met gaten op de amateurbanden (door de norm voorgeschreven inkepingen); in het oor een geknetter dat het internetverkeer volgt (blad 44).",
 "n": "verkleind"
 },
 "fence": {
@@ -837,28 +837,28 @@
 "sh": "tik… tik…",
 "t": "Schrikdraad",
 "h": "Het schrikdraadapparaat stuurt ongeveer één keer per seconde een puls van enkele duizenden volt in de draad. Raakt gras de draad of is een isolator beschadigd, dan springt er een vonk over die op alle frequenties straalt.",
-"l": "Een heel dunne horizontale streep over de hele breedte, met een perfect regelmatige tussentijd; een „tik… tik…” van langegolf tot VHF. Het vaste ritme onderscheidt het van onweer (blad 43)."
+"l": "Een heel dunne horizontale streep over de hele breedte, met een perfect regelmatige tussentijd; een „tik… tik…” van langegolf tot VHF. Het vaste ritme onderscheidt het van onweer (blad 44)."
 },
 "gsm": {
 "nm": "Gsm-telefoon",
 "sh": "217 Hz",
 "t": "Gsm-telefoon naast een luidspreker",
 "h": "Een 2G-telefoon zendt in salvo's van 0,577 ms, 217 keer per seconde. Een slecht afgeschermde audioversterker detecteert die salvo's en maakt ze hoorbaar.",
-"l": "Een kam van lijnen om de 217 Hz; het bekende „ta-ta-tatata” vlak voor de telefoon overgaat, daarna een aanhoudend gezoem tijdens het gesprek. Steeds zeldzamer: de 2G-netwerken worden uitgezet (blad 43)."
+"l": "Een kam van lijnen om de 217 Hz; het bekende „ta-ta-tatata” vlak voor de telefoon overgaat, daarna een aanhoudend gezoem tijdens het gesprek. Steeds zeldzamer: de 2G-netwerken worden uitgezet (blad 44)."
 },
 "jjy": {
 "nm": "JJY",
 "sh": "40 / 60 kHz",
 "t": "Tijdsignaal JJY (Japan, 40 en 60 kHz)",
 "h": "Elke seconde staat de draaggolf 0,8 s (bit 0), 0,5 s (bit 1) of 0,2 s (markering) op vol vermogen en zakt dan naar 10 %. Het omgekeerde van DCF77, dat aan het begin van de seconde zakt.",
-"l": "Een vaste streep die aan het eind van elke seconde vroeger of later zwakker wordt. Zenders in Fukushima (40 kHz) en Saga-Fukuoka (60 kHz), voor de radiogestuurde klokken in Japan (blad 39)."
+"l": "Een vaste streep die aan het eind van elke seconde vroeger of later zwakker wordt. Zenders in Fukushima (40 kHz) en Saga-Fukuoka (60 kHz), voor de radiogestuurde klokken in Japan (blad 40)."
 },
 "rwm": {
 "nm": "RWM",
 "sh": "4996 kHz",
 "t": "Tijdsignaal RWM (Moskou)",
 "h": "In telegrafie op 4996, 9996 en 14 996 kHz: elke seconde een puls van 100 ms en, op andere minuten, tien pulsen per seconde. De roepnaam RWM wordt twee keer per uur in morse gezonden.",
-"l": "De roepnaam, dan een streep in regelmatige „tikken”, dan in snelle puntjes. Luister in CW of SSB (blad 39).",
+"l": "De roepnaam, dan een streep in regelmatige „tikken”, dan in snelle puntjes. Luister in CW of SSB (blad 40).",
 "n": "ingekort fragment"
 },
 "bpm": {
@@ -866,7 +866,7 @@
 "sh": "2,5–15 MHz",
 "t": "Tijdsignaal BPM (China)",
 "h": "Het station Pucheng (Shaanxi) zendt in AM op 2,5, 5, 10 en 15 MHz: elke seconde een tik van 10 ms op 1000 Hz (300 ms op de minuut) en, op bepaalde minuten, tikken van 100 ms voor de UT1-tijd. De roepnaam BPM komt in morse en daarna met een stem.",
-"l": "In het gedemoduleerde geluid: de roepnaam, dan heel korte streepjes op 1000 Hz, één per seconde, met een langere op de minuut. Vaak gemengd met WWV op dezelfde frequenties (blad 39).",
+"l": "In het gedemoduleerde geluid: de roepnaam, dan heel korte streepjes op 1000 Hz, één per seconde, met een langere op de minuut. Vaak gemengd met WWV op dezelfde frequenties (blad 40).",
 "n": "ingekort fragment"
 },
 "humpback": {
@@ -874,14 +874,14 @@
 "sh": "zang",
 "t": "De zang van de bultrug",
 "h": "In de winter zingen de mannetjes in de voortplantingsgebieden: een reeks kreunen, brommen en roepen die een thema vormt, urenlang gelijk herhaald en van seizoen tot seizoen anders. Hydrofoons horen hem op tientallen kilometers.",
-"l": "Dikke sporen met hun harmonischen, die langzaam stijgen of dalen tussen 100 Hz en enkele kHz; dezelfde reeks komt na een paar seconden terug. Echo's van het oppervlak en de bodem rekken elke noot."
+"l": "Dikke sporen met hun harmonischen, die langzaam stijgen of dalen tussen 100 Hz en enkele kHz; dezelfde reeks komt na een paar seconden terug. Echo's van het oppervlak en de bodem rekken elke noot (blad 48)."
 },
 "bluewhale": {
 "nm": "Blauwe vinvis",
 "sh": "×10",
 "t": "De blauwe vinvis: de laagste roep",
 "h": "Het grootste dier ter wereld maakt zeer lage (10 tot 40 Hz) en zeer krachtige roepen, 10 tot 20 seconden lang en urenlang herhaald: ze dragen honderden kilometers ver. Om ze te horen wordt de opname tien keer versneld.",
-"l": "Een gepulst deel, dan een lange toon die nauwelijks daalt, met zijn harmonischen erboven; de reeks herhaalt zich. De schaal geeft de echte frequenties.",
+"l": "Een gepulst deel, dan een lange toon die nauwelijks daalt, met zijn harmonischen erboven; de reeks herhaalt zich. De schaal geeft de echte frequenties (blad 48).",
 "n": "10× versneld"
 },
 "finwhale": {
@@ -889,7 +889,7 @@
 "sh": "20 Hz",
 "t": "De gewone vinvis: de pulsen van 20 Hz",
 "h": "De gewone vinvis maakt pulsen van ongeveer een seconde die van zo'n 25 naar 18 Hz dalen, met regelmatige tussenpozen, soms dagenlang. In de jaren 1950-60 verbaasden deze „20 Hz-signalen” de luisternetten van de Amerikaanse marine, tot ze aan deze walvis werden toegeschreven.",
-"l": "Korte streepjes, allemaal gelijk, in een regelmatige reeks of per paar, als de slagen van een heel traag hart; elk daalt licht in frequentie. De schaal geeft de echte frequenties.",
+"l": "Korte streepjes, allemaal gelijk, in een regelmatige reeks of per paar, als de slagen van een heel traag hart; elk daalt licht in frequentie. De schaal geeft de echte frequenties (blad 48).",
 "n": "10× versneld"
 },
 "sperm": {
@@ -897,14 +897,14 @@
 "sh": "klikken",
 "t": "De klikken van de potvis",
 "h": "De potvis jaagt tijdens diepe duiken met zijn sonar: zeer krachtige klikken, ongeveer één per seconde, die versnellen tot een „kraken” als hij zijn prooi nadert. Onderling wisselen potvissen „coda's” uit, korte klikreeksen waarvan het ritme per clan verschilt.",
-"l": "Horizontale strepen over de hele breedte, regelmatig verdeeld, dan dicht opeen tot een zoemen (het kraken), dan een klein ritmisch patroon: de coda. Elke klik bestaat uit meerdere vlak opeenvolgende pulsen, door weerkaatsingen in de kop van het dier."
+"l": "Horizontale strepen over de hele breedte, regelmatig verdeeld, dan dicht opeen tot een zoemen (het kraken), dan een klein ritmisch patroon: de coda. Elke klik bestaat uit meerdere vlak opeenvolgende pulsen, door weerkaatsingen in de kop van het dier (blad 48)."
 },
 "dolphin": {
 "nm": "Tuimelaar",
 "sh": "fluiten",
 "t": "Fluitjes en klikken van de dolfijn",
 "h": "De tuimelaar fluit tussen ongeveer 5 en 20 kHz; elk dier heeft een „signatuurfluit” die als naam dient. Om te jagen en zich te oriënteren zendt hij ook reeksen heel korte klikken uit, tot enkele honderden per seconde.",
-"l": "Dunne curven die stijgen en weer dalen, vaak gelijk herhaald, en salvo's horizontale strepen voor echolocatie. De frequenties zijn door 3 gedeeld om hoorbaar te blijven; de schaal geeft de echte waarden.",
+"l": "Dunne curven die stijgen en weer dalen, vaak gelijk herhaald, en salvo's horizontale strepen voor echolocatie. De frequenties zijn door 3 gedeeld om hoorbaar te blijven; de schaal geeft de echte waarden (blad 48).",
 "n": "3× lager afgespeeld"
 },
 "orca": {
@@ -912,14 +912,14 @@
 "sh": "pulsroepen",
 "t": "De pulsroepen van de orka",
 "h": "Orka's communiceren met gepulste roepen: reeksen pulsen zo snel (500 tot 2000 per seconde) dat je ze als een toon hoort, met een plotse sprong in toonhoogte. Elke familiegroep heeft zijn eigen „dialect”.",
-"l": "Een stapel evenwijdige sporen (de harmonischen) die samen stijgen of dalen, met een scherpe knik midden in de roep; soms een dun, hoger fluitje."
+"l": "Een stapel evenwijdige sporen (de harmonischen) die samen stijgen of dalen, met een scherpe knik midden in de roep; soms een dun, hoger fluitje (blad 48)."
 },
 "bseal": {
 "nm": "Baardrob",
 "sh": "triller",
 "t": "De triller van de baardrob",
 "h": "In de lente, onder het Arctische pakijs, maakt het mannetje lange trillers die spiraalsgewijs dalen van enkele kHz tot een paar honderd hertz, soms een hele minuut lang. Ze dienen om een territorium te verdedigen en vrouwtjes te lokken.",
-"l": "Een golvende curve die van boven naar onder over de schaal glijdt, als een veer die ontspant, en een lage toon aan het eind.",
+"l": "Een golvende curve die van boven naar onder over de schaal glijdt, als een veer die ontspant, en een lage toon aan het eind (blad 48).",
 "n": "ingekort"
 },
 "shrimp": {
@@ -927,28 +927,28 @@
 "sh": "rif",
 "t": "Pistoolgarnalen (knalkreeftjes)",
 "h": "Als de garnaal zijn grote schaar dichtklapt, schiet hij een waterstraal zo snel weg dat er een cavitatiebel ontstaat; als die implodeert, knalt ze als een schot. Duizenden garnalen vormen het achtergrondgeluid van riffen en kunnen sonar storen.",
-"l": "Een regen van stippen en korte horizontale streepjes over de hele breedte, zonder enige orde; in de koptelefoon een voortdurend geknetter, als bakken in de pan."
+"l": "Een regen van stippen en korte horizontale streepjes over de hele breedte, zonder enige orde; in de koptelefoon een voortdurend geknetter, als bakken in de pan (blad 48)."
 },
 "sonar": {
 "nm": "Actieve sonar",
 "sh": "ping",
 "t": "De ping van een actieve sonar",
 "h": "Een schip zendt een krachtige geluidspuls uit (hier rond 3,5 kHz, het bereik van de rompsonars van fregatten) en luistert naar de echo: de vertraging geeft de afstand, de frequentieverschuiving (dopplereffect) de snelheid van het doel. Het geluid komt ook als een sleep terug van bodem en oppervlak: de nagalm.",
-"l": "Een korte, sterke streep, een sleep die uitdooft, dan de echo, veel zwakker en iets verschoven in frequentie. De tweede ping is een frequentiezwaai (chirp), die de afstand beter meet."
+"l": "Een korte, sterke streep, een sleep die uitdooft, dan de echo, veel zwakker en iets verschoven in frequentie. De tweede ping is een frequentiezwaai (chirp), die de afstand beter meet (blad 48)."
 },
 "propeller": {
 "nm": "Scheepsschroef",
 "sh": "cavitatie",
 "t": "De schroef van een passerend schip",
 "h": "De schroefbladen veroorzaken cavitatiebellen die imploderen: een breed geruis dat klopt op het ritme van de voorbijkomende bladen. De machines voegen vaste lijnen toe. Sonaroperators analyseren dat ritme (DEMON-analyse) om bladen en toerental te tellen en het schip te herkennen.",
-"l": "Geruis over een brede band, gestreept met horizontale banden op het ritme van de bladen, met enkele vaste verticale lijnen (motor, tandwielkast). Alles zwelt aan en dooft dan uit als het schip over de hydrofoon vaart."
+"l": "Geruis over een brede band, gestreept met horizontale banden op het ritme van de bladen, met enkele vaste verticale lijnen (motor, tandwielkast). Alles zwelt aan en dooft dan uit als het schip over de hydrofoon vaart (blad 48)."
 },
 "uqc": {
 "nm": "Onderwatertelefoon",
 "sh": "UQC 8 kHz",
 "t": "De onderwatertelefoon (UQC, „Gertrude”)",
 "h": "Onderzeeërs en schepen praten onder water met een akoestische telefoon: de stem wordt als enkelzijband boven een draaggolf van 8,0875 kHz verzonden, uitgestraald door een transducer in de romp. Bereik: enkele kilometers.",
-"l": "Een SSB-spraakband boven 8 kHz; gedemoduleerd een verre stem die golft en galmt door echo's van oppervlak en bodem. De weergave is gehalveerd; de schaal geeft de echte frequenties.",
+"l": "Een SSB-spraakband boven 8 kHz; gedemoduleerd een verre stem die golft en galmt door echo's van oppervlak en bodem. De weergave is gehalveerd; de schaal geeft de echte frequenties (blad 48).",
 "n": "schaal gehalveerd"
 },
 "zevs": {
@@ -956,14 +956,14 @@
 "sh": "ELF",
 "t": "ZEVS: radio voor onderzeeërs op 82 Hz",
 "h": "Radiogolven dringen nauwelijks door in zeewater, behalve bij extreem lage frequenties (ELF). De Russische zender ZEVS op het schiereiland Kola zendt op 82 Hz via antennelijnen van tientallen kilometers om diep gedoken onderzeeërs te bereiken. De snelheid is piepklein: een paar tekens per minuut.",
-"l": "Een dunne lijn op 82 Hz naast de 50 Hz-netlijn en haar harmonischen, met storingen van onweer. In de koptelefoon een nauwelijks hoorbaar laag brommen; te ontvangen met een grote raamantenne en een geluidskaart. Het Amerikaanse equivalent op 76 Hz sloot in 2004."
+"l": "Een dunne lijn op 82 Hz naast de 50 Hz-netlijn en haar harmonischen, met storingen van onweer. In de koptelefoon een nauwelijks hoorbaar laag brommen; te ontvangen met een grote raamantenne en een geluidskaart. Het Amerikaanse equivalent op 76 Hz sloot in 2004 (blad 48)."
 },
 "bloop": {
 "nm": "De „Bloop”",
 "sh": "1997",
 "t": "De „Bloop” (1997)",
 "h": "In 1997 vingen hydrofoons van de NOAA in de Stille Oceaan een zeer laag, snel stijgend geluid op, dat duizenden kilometers ver te horen was. Lang een raadsel, sinds 2012 toegeschreven aan een ijsbeving: een enorme ijsberg die scheurt.",
-"l": "Een brede band die in een paar seconden stijgt, met zijn harmonischen, en dan langzaam uitdooft. Reconstructie, 16× versneld zoals de opname die de NOAA uitbracht.",
+"l": "Een brede band die in een paar seconden stijgt, met zijn harmonischen, en dan langzaam uitdooft. Reconstructie, 16× versneld zoals de opname die de NOAA uitbracht (blad 48).",
 "n": "16× versneld"
 },
 "quake": {

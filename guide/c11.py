@@ -4,7 +4,7 @@ from lib import *
 
 def story():
     s = []
-    s += Fiche("31", 7, "31", "Applications overlay : touches", "Pense-bête des touches de chaque application, d'après le wiki F4HWN Labs", "vérifié en ligne")
+    s += Fiche("32", 7, "32", "Applications overlay : touches", "Pense-bête des touches de chaque application, d'après le wiki F4HWN Labs", "vérifié en ligne")
     s += [Note("Lecture.",
                "Lancer une application : <b>F + 7</b>, après avoir réglé le VFO de réception (modulation et fréquence). <b>NAV</b> = UP / DOWN sur UV-K5 V3, LEFT / RIGHT sur UV-K1. <b>F puis X</b> = appuyer sur F puis sur la touche : en général l'action inverse. "
                "<b>EXIT</b> quitte toutes les applications. Beaucoup demandent le firmware 6.3.0 ou plus (Labs) et la version d'application correspondante, installée avec UV Studio. Seules les touches documentées sont listées : les autres n'ont pas d'action connue."),
@@ -37,7 +37,7 @@ def story():
         ["APRS TX (émission)", "PTT ou M : envoie une trame · 1 (F puis 1) : niveau de tonalité · 2 (F puis 2) : twist 2200 Hz · 3 : intervalle de balise 1 / 5 / 15 / 30 / 60 min (F puis 3 : arrêt) · 0 : APRS Edit · * : vue · NAV : défile"],
         ["APRS Edit", "NAV : champ · M : ouvre l'éditeur, valide · EXIT : annule le champ, ou enregistre et revient à APRS TX · chiffres : saisie · * : mode de texte, hémisphère · F : efface · PTT : messages prédéfinis (commentaire)"],
         ["APRS DIGI (émission)", "1 : W1 ou W12 · EXIT : arrête. Indicatif de 1 à 6 caractères dans CHIRP (Message Line 1), squelch non nul"],
-        ["KISS TNC", "1 : audio · 2 : trame d'essai vers l'hôte, sans radio · 3 : mode réception seule · EXIT : arrête (fiche 36)"],
+        ["KISS TNC", "1 : audio · 2 : trame d'essai vers l'hôte, sans radio · 3 : mode réception seule · EXIT : arrête (fiche 37)"],
     ])
     s += T("Tons, Morse, images", [
         ["ToneCall (émission)", "Liste : NAV choisit le préréglage (1 à 4), M ou PTT envoie, F modifie. Éditeur : 0 à 9 chiffres (8 max.), F efface, * norme (ZVEI-1 / 2, CCIR-1 / 2), M garde"],

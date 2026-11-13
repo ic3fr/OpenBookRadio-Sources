@@ -4,8 +4,8 @@ from lib import *
 
 def story():
     s = []
-    # ---------------------------------------------------------------- FICHE 27
-    s += Fiche("27", 5, "27", "Fréquences d'urgence", "Écoutables de 1 kHz à 20 GHz : fréquence, modulation, codage, écoute avec l'UV-K1 ou l'UV-K5 V3", "de mémoire, à vérifier")
+    # ---------------------------------------------------------------- FICHE 28
+    s += Fiche("28", 5, "28", "Fréquences d'urgence", "Écoutables de 1 kHz à 20 GHz : fréquence, modulation, codage, écoute avec l'UV-K1 ou l'UV-K5 V3", "de mémoire, à vérifier")
     s += [Note("Lecture du tableau.",
                "<b>Direct</b> : la phonie s'écoute telle quelle (AM, FM, BLU). <b>Décodage externe</b> : on entend des sons de données à passer à un décodeur (PC, smartphone, SDR). "
                "<b>Détection seule</b> : une salve ou une impulsion, sans contenu lisible. <b>Non écoutable</b> : chiffré ou hors de portée d'un récepteur courant."),
@@ -41,7 +41,7 @@ def story():
         ["243,000 MHz", "AM", "Phonie", "Détresse militaire", "Direct"],
         ["225 - 400 MHz", "AM ; HAVE QUICK", "Phonie, parfois chiffrée", "Aviation et urgences militaires", "Direct (partiel)"],
         ["380 - 400 MHz", "TETRAPOL / TETRA", "Numérique chiffré", "Secours français (ANTARES, INPT, puis RRF) : SDIS, SAMU, police", "Non écoutable"],
-        ["406,0 - 406,1 MHz", "BPSK ±1,1 rad, 400 bit/s", "Manchester, 112 ou 144 bits, BCH", "EPIRB, PLB, ELT : Cospas-Sarsat (fiche 28)", "Détection seule"],
+        ["406,0 - 406,1 MHz", "BPSK ±1,1 rad, 400 bit/s", "Manchester, 112 ou 144 bits, BCH", "EPIRB, PLB, ELT : Cospas-Sarsat (fiche 29)", "Détection seule"],
         ["433,500 MHz", "FM", "Phonie", "Appel radioamateur UHF, réseaux de secours", "Direct"],
         ["1090 MHz", "PPM, 1 Mbit/s", "Mode S, 112 bits, CRC-24", "ADS-B : urgence (squawk 7700, fiche 15)", "Décodage externe"],
         ["1537 - 1545 MHz", "BPSK 1200 symboles/s (600 bit/s)", "Inmarsat-C, SafetyNET", "Alertes maritimes par satellite", "Antenne dédiée"],
@@ -67,8 +67,8 @@ def story():
     ])
     s += [Note("Rappel.", "N'émets jamais sur une fréquence de détresse sans nécessité réelle : les fausses alertes sont sanctionnées et mobilisent les secours.")]
 
-    # ---------------------------------------------------------------- FICHE 28
-    s += Fiche("28", 5, "28", "Balises de détresse", "EPIRB, PLB, ELT, AIS-SART, SART radar : signaux, alerte et écoute", "de mémoire, à vérifier")
+    # ---------------------------------------------------------------- FICHE 29
+    s += Fiche("29", 5, "29", "Balises de détresse", "EPIRB, PLB, ELT, AIS-SART, SART radar : signaux, alerte et écoute", "de mémoire, à vérifier")
     s += [H("Les familles de balises"), Tab([
         ["Type", "Pour qui", "Activation", "Signal", "Fréquence"],
         ["EPIRB", "Navires, bateaux", "Automatique (hydrostatique) ou manuelle", "Salve numérique + guidage", "406 MHz ; guidage 121,5 MHz"],
@@ -104,7 +104,7 @@ def story():
     ], [2.4, 5.6])]
     s += [H("Écoute avec l'UV-K1 / UV-K5 V3 et la clé SDR")]
     s += Bul([
-        "<b>406 MHz</b> : détection seule. En FM sur 406,025 - 406,076 MHz, tu entends au mieux un bref crachement et le S-mètre saute. Le BPSK ne se décode qu'avec un SDR et un décodeur type dec406. Un détecteur de salve (squelch + chrono de 50 s) tient dans une petite application (fiche 42).",
+        "<b>406 MHz</b> : détection seule. En FM sur 406,025 - 406,076 MHz, tu entends au mieux un bref crachement et le S-mètre saute. Le BPSK ne se décode qu'avec un SDR et un décodeur type dec406. Un détecteur de salve (squelch + chrono de 50 s) tient dans une petite application (fiche 43).",
         "<b>121,5 MHz</b> : mode AM (AIR) ; tonalité balayée descendante en continu.",
         "<b>AIS-SART</b> (161,975 / 162,025 MHz) : pas décodable à l'UV-K1 ; SDR + décodeur AIS (fiche 19).",
         "Enregistrement obligatoire (en France : balise de navire avec MMSI via l'ANFR ; balise personnelle PLB au registre 406 du FMCC, au CNES) ; pile d'environ 5 ans ; test uniquement avec la fonction « self-test », jamais en déclenchant la balise.",

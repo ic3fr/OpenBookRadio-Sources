@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Chapitre 9 « Aller plus loin » : électronique pratique (fiches 50 à 61)."""
+"""Chapitre 9 « Aller plus loin » : électronique pratique (fiches 52 à 63)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 import importlib
@@ -8,7 +8,7 @@ CH = 11
 
 
 def f38():
-    s = Fiche("50", CH, "50", "Formules de base", "Ohm, puissance, montages série et parallèle, diviseur, réactance, décibels : avec un exemple chiffré pour chaque formule", "formules classiques")
+    s = Fiche("52", CH, "52", "Formules de base", "Ohm, puissance, montages série et parallèle, diviseur, réactance, décibels : avec un exemple chiffré pour chaque formule", "formules classiques")
     s += [Note("En bref.", "Quelques formules suffisent pour comprendre et dépanner presque tous les montages du guide. Unités : volt (V), ampère (A), ohm (Ω), watt (W), farad (F), henry (H), hertz (Hz). "
                "Préfixes : m = millième, µ = millionième, n = milliardième, p = millième de milliardième ; k = mille, M = million.")]
     s += [Sp(2), H("Courant, tension, puissance")]
@@ -23,7 +23,7 @@ def f38():
     s += [Tab([
         ["Montage", "Résistances", "Condensateurs", "Exemple"],
         ["Série", "R = R1 + R2 + ...", "1 / C = 1 / C1 + 1 / C2 + ...", "100 Ω + 100 Ω = 200 Ω"],
-        ["Parallèle", "1 / R = 1 / R1 + 1 / R2 + ... (deux : R1 × R2 / (R1 + R2))", "C = C1 + C2 + ...", "20 résistances de 1 kΩ en parallèle = 50 Ω : une charge fictive (fiche 59)"],
+        ["Parallèle", "1 / R = 1 / R1 + 1 / R2 + ... (deux : R1 × R2 / (R1 + R2))", "C = C1 + C2 + ...", "20 résistances de 1 kΩ en parallèle = 50 Ω : une charge fictive (fiche 61)"],
         ["Diviseur de tension", "Vs = Ve × R2 / (R1 + R2)", "-", "Mesurer 12,6 V avec une entrée de 3,3 V : R1 = 33 kΩ, R2 = 10 kΩ donnent 2,93 V"],
     ], [1.3, 2.6, 2.0, 2.1])]
     s += [H("En alternatif : réactance et constante de temps")]
@@ -32,7 +32,7 @@ def f38():
         ["XL = 2π × f × L", "Une bobine s'oppose d'autant plus que la fréquence monte", "1 µH à 7 MHz : 44 Ω"],
         ["XC = 1 / (2π × f × C)", "Un condensateur laisse d'autant mieux passer que la fréquence monte", "100 nF : 1600 Ω à 1 kHz, mais 0,16 Ω à 10 MHz (découplage)"],
         ["τ = R × C", "Temps de charge : 63 % après τ, presque plein après 5 τ", "10 kΩ et 100 µF : τ = 1 s"],
-        ["f = 1 / (2π √(L × C))", "Fréquence de résonance (fiche 51)", "230 µH et 300 pF : 606 kHz"],
+        ["f = 1 / (2π √(L × C))", "Fréquence de résonance (fiche 53)", "230 µH et 300 pF : 606 kHz"],
         ["λ (m) = 300 / f (MHz)", "Longueur d'onde (fiche 1)", "145 MHz : 2,07 m"],
     ], [2.2, 3.0, 2.8])]
     s += [H("Les décibels")]
@@ -41,12 +41,12 @@ def f38():
         ["Puissance : dB = 10 log (P2 / P1)", "+3 dB = × 2 ; +10 dB = × 10 ; -3 dB = moitié", "10 dBm = 10 mW ; 27 dBm = 0,5 W ; 30 dBm = 1 W"],
         ["Tension : dB = 20 log (U2 / U1)", "+6 dB = tension × 2 (puissance × 4)", "37 dBm = 5 W ; 40 dBm = 10 W ; -73 dBm = S9 en HF (fiche 2)"],
     ], [2.6, 2.7, 2.7])]
-    s += [P("Pour approfondir : résonance (fiche 51), résistances (fiche 54), condensateurs (fiche 55), bobines (fiche 56).", st_cap)]
+    s += [P("Pour approfondir : résonance (fiche 53), résistances (fiche 56), condensateurs (fiche 57), bobines (fiche 58).", st_cap)]
     return s
 
 
 def f39():
-    s = Fiche("51", CH, "51", "Circuits RLC : la résonance", "Pourquoi une bobine et un condensateur choisissent une station, fabriquent une fréquence ou filtrent", "principe et calculs")
+    s = Fiche("53", CH, "53", "Circuits RLC : la résonance", "Pourquoi une bobine et un condensateur choisissent une station, fabriquent une fréquence ou filtrent", "principe et calculs")
     s += [Note("L'image de la balançoire.", "Pousse une balançoire au hasard : elle bouge à peine. Pousse-la à son rythme naturel : elle monte de plus en plus haut. "
                "Une bobine (L) et un condensateur (C) ensemble ont aussi un rythme naturel, la <b>fréquence de résonance</b> : à cette fréquence le circuit réagit très fort, presque pas aux autres. "
                "La résistance (R) joue le rôle des frottements : plus il y en a, plus la réaction est faible et « molle ».")]
@@ -55,8 +55,8 @@ def f39():
     s += [Tab([
         ["Composant", "Ce qu'il fait", "En radio"],
         ["R, résistance", "Freine le courant de la même façon à toutes les fréquences ; transforme l'énergie en chaleur", "Les pertes : fil, contacts, charge (écouteur, antenne)"],
-        ["L, bobine", "Stocke l'énergie dans un champ magnétique ; s'oppose davantage aux fréquences hautes", "Bobines d'accord, VFO, filtres, tores (fiche 56)"],
-        ["C, condensateur", "Stocke l'énergie dans un champ électrique ; laisse mieux passer les fréquences hautes", "Condensateur variable d'accord, filtres, découplage (fiche 55)"],
+        ["L, bobine", "Stocke l'énergie dans un champ magnétique ; s'oppose davantage aux fréquences hautes", "Bobines d'accord, VFO, filtres, tores (fiche 58)"],
+        ["C, condensateur", "Stocke l'énergie dans un champ électrique ; laisse mieux passer les fréquences hautes", "Condensateur variable d'accord, filtres, découplage (fiche 57)"],
     ], [1.5, 3.4, 3.1])]
     s += [H("Les calculs utiles")]
     s += [Tab([
@@ -70,7 +70,7 @@ def f39():
     s += Bul([
         "<b>LC en parallèle (« circuit bouchon »)</b> : à la résonance, son impédance devient très grande. Placé entre l'antenne et la masse, il laisse partir toutes les fréquences à la masse sauf la bonne, qui reste disponible : c'est l'accord de la radio AM (fiche DIY11) et de l'oscillateur (fiche DIY12).",
         "<b>LC en série</b> : à la résonance, son impédance devient très petite. Il laisse passer une seule fréquence, ou, placé vers la masse, la supprime : c'est un « piège » contre une station gênante.",
-        "<b>Filtres</b> : plusieurs L et C enchaînés laissent passer le bas (passe-bas), le haut (passe-haut) ou une bande (passe-bande) : valeurs des passe-bas HF dans la fiche 56.",
+        "<b>Filtres</b> : plusieurs L et C enchaînés laissent passer le bas (passe-bas), le haut (passe-haut) ou une bande (passe-bande) : valeurs des passe-bas HF dans la fiche 58.",
         "<b>Antennes</b> : un dipôle accordé se comporte comme un circuit résonant ; on le raccourcit pour monter en fréquence, comme on diminue C (fiche 1).",
     ])
     s += [H("Petite expérience")]
@@ -80,7 +80,7 @@ def f39():
 
 
 def f40():
-    s = Fiche("54", CH, "54", "Résistances", "Lire une valeur, choisir la puissance, séries normalisées et composants montés en surface", "valeurs normalisées")
+    s = Fiche("56", CH, "56", "Résistances", "Lire une valeur, choisir la puissance, séries normalisées et composants montés en surface", "valeurs normalisées")
     s += [H("Le code des couleurs")]
     s += [Tab([
         ["Couleur", "Chiffre", "Multiplicateur", "Tolérance"],
@@ -91,14 +91,14 @@ def f40():
     s += Bul([
         "<b>4 anneaux</b> : deux chiffres, le multiplicateur, la tolérance. Jaune, violet, rouge, or = 47 × 100 = <b>4,7 kΩ</b> à 5 %. Marron, noir, orange, or = <b>10 kΩ</b>.",
         "<b>5 anneaux</b> (résistances à 1 %) : trois chiffres puis le multiplicateur. Marron, noir, noir, rouge, marron = 100 × 100 = <b>10 kΩ</b> à 1 %.",
-        "<b>Dans quel sens lire ?</b> L'anneau de tolérance (or, argent ou marron) est un peu à l'écart des autres. En cas de doute, mesure au multimètre (fiche 59).",
+        "<b>Dans quel sens lire ?</b> L'anneau de tolérance (or, argent ou marron) est un peu à l'écart des autres. En cas de doute, mesure au multimètre (fiche 61).",
         "L'application <b>Resistor</b> de l'édition Labs fait la conversion sur la radio (fiche K20).",
     ])
     s += [H("Séries normalisées, puissance et marquage")]
     s += [Tab([
         ["Sujet", "À retenir"],
         ["Série E12 (5 à 10 %)", "10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82, puis × 10, × 100... Une valeur calculée se remplace par la plus proche, ou par deux résistances en série ou en parallèle"],
-        ["Puissance", "Calcule P = R × I² (fiche 50) et prends au moins le double : 1/4 W pour les petits signaux, 1 à 5 W pour une charge fictive ou une alimentation"],
+        ["Puissance", "Calcule P = R × I² (fiche 52) et prends au moins le double : 1/4 W pour les petits signaux, 1 à 5 W pour une charge fictive ou une alimentation"],
         ["Composants montés en surface", "3 chiffres : 103 = 10 × 10³ = 10 kΩ ; 472 = 4,7 kΩ. 4 chiffres : 1002 = 10 kΩ. « R » marque la virgule : 4R7 = 4,7 Ω"],
         ["Potentiomètres", "Linéaires (réglages) ou logarithmiques (volume audio) : le marquage A / B varie selon les fabricants, vérifie à la mesure"],
         ["Spéciales", "Thermistance NTC 10 kΩ (température, fiche DIY17), photorésistance (lumière), résistances non inductives à couche métallique pour la HF"],
@@ -107,7 +107,7 @@ def f40():
 
 
 def f41():
-    s = Fiche("55", CH, "55", "Condensateurs", "Lire un marquage, choisir le bon type, polarité et sécurité", "valeurs normalisées")
+    s = Fiche("57", CH, "57", "Condensateurs", "Lire un marquage, choisir le bon type, polarité et sécurité", "valeurs normalisées")
     s += [H("Lire un marquage")]
     s += [Tab([
         ["Marquage", "Valeur", "Remarque"],
@@ -124,25 +124,25 @@ def f41():
         ["Céramique C0G / NP0", "1 pF à 10 nF", "Accord, oscillateurs, filtres HF : très stable", "Le meilleur choix pour la HF"],
         ["Céramique X7R", "1 nF à 10 µF", "Découplage, liaison", "La valeur varie avec la température et la tension"],
         ["Film (polyester, polypropylène)", "1 nF à quelques µF", "Audio, filtres basse fréquence", "Encombrant"],
-        ["Électrolytique aluminium", "1 µF à plusieurs dizaines de mF", "Lissage d'alimentation (fiche 58), réservoir", "Polarisé : inversé ou en surtension, il peut gonfler ou éclater"],
+        ["Électrolytique aluminium", "1 µF à plusieurs dizaines de mF", "Lissage d'alimentation (fiche 60), réservoir", "Polarisé : inversé ou en surtension, il peut gonfler ou éclater"],
         ["Tantale", "0,1 à 100 µF", "Découplage compact", "Polarisé ; brûle en court-circuit s'il est inversé"],
         ["Variable (CV) et ajustable", "5 à 500 pF", "Accord des radios (fiches DIY11, DIY12)", "Récupérable dans les vieux postes"],
     ], [1.9, 1.5, 2.4, 2.2])]
     s += Bul([
         "<b>Tension</b> : choisis une tension au moins 1,5 fois plus grande que celle du circuit (25 V pour un montage 12 V).",
         "<b>Découplage</b> : un 100 nF au plus près de chaque circuit intégré, plus 10 à 100 µF sur l'alimentation, évite les ronflements et les oscillations.",
-        "<b>Réactance</b> : XC = 1 / (2π f C) (fiche 50) : un condensateur laisse passer l'alternatif et bloque le continu.",
+        "<b>Réactance</b> : XC = 1 / (2π f C) (fiche 52) : un condensateur laisse passer l'alternatif et bloque le continu.",
     ])
     s += [Note("Sécurité.", "Un gros condensateur reste chargé après l'arrêt : jusqu'à 400 V dans une alimentation à découpage, 300 V dans un flash photo. Décharge-le avec une résistance de 1 à 10 kΩ de quelques watts tenue par une pince isolée, jamais avec un tournevis. Ne touche jamais un condensateur de micro-ondes ou de télévision à tube.")]
     return s
 
 
 def f43():
-    s = Fiche("57", CH, "57", "Diodes et transistors", "Les semi-conducteurs du guide : choisir, calculer, brancher dans le bon sens", "valeurs usuelles, brochages à vérifier")
+    s = Fiche("59", CH, "59", "Diodes et transistors", "Les semi-conducteurs du guide : choisir, calculer, brancher dans le bon sens", "valeurs usuelles, brochages à vérifier")
     s += [H("Les diodes")]
     s += [Tab([
         ["Type", "Exemples", "Chute de tension", "Usage"],
-        ["Redressement", "1N4007 (1 A, 1000 V), 1N5408 (3 A)", "≈ 0,7 à 1 V", "Alimentations, ponts (fiche 58), protection"],
+        ["Redressement", "1N4007 (1 A, 1000 V), 1N5408 (3 A)", "≈ 0,7 à 1 V", "Alimentations, ponts (fiche 60), protection"],
         ["Signal", "1N4148", "≈ 0,7 V", "Commutation, détection, petits signaux"],
         ["Schottky", "1N5819, BAT43, 1N5711", "≈ 0,2 à 0,45 V", "Faibles pertes ; mélangeurs (fiche DIY12), détection"],
         ["Germanium", "1N34A, OA91", "≈ 0,2 à 0,3 V", "Radio à cristal (fiche DIY11)"],
@@ -150,7 +150,7 @@ def f43():
         ["LED", "rouge ≈ 2 V, bleue / blanche ≈ 3 V", "selon la couleur", "Voyants ; toujours avec une résistance"],
     ], [1.4, 2.4, 1.6, 2.6])]
     s += Bul([
-        "<b>Sens</b> : la bague marque la cathode. Au multimètre en mode diode : 0,2 à 0,7 V dans un sens, rien dans l'autre (fiche 59).",
+        "<b>Sens</b> : la bague marque la cathode. Au multimètre en mode diode : 0,2 à 0,7 V dans un sens, rien dans l'autre (fiche 61).",
         "<b>Résistance d'une LED</b> : R = (Ualim - ULED) / I. Sur 5 V, LED rouge à 10 mA : (5 - 2) / 0,010 = 300 Ω, prends 330 Ω.",
         "<b>Zener</b> : R = (Ue - UZ) / I. Une Zener 5V1 alimentée en 12 V avec 10 mA : R = 690 Ω, prends 680 Ω (P = 0,07 W).",
     ])
@@ -168,14 +168,14 @@ def f43():
         ["MPF102, J310, BF245 (JFET)", "Oscillateurs, préamplis HF (fiche DIY12)", "MPF102 n'est plus fabriqué"],
         ["BS170, IRLZ44N (MOSFET)", "Commuter du courant avec une sortie logique", "Sensibles à l'électricité statique"],
         ["7805, 7812", "Régulateur fixe 5 V, 12 V", "Entrée au moins 2 à 3 V au-dessus de la sortie ; chauffe : radiateur"],
-        ["LM317", "Régulateur réglable : Us = 1,25 × (1 + R2 / R1)", "R1 = 240 Ω, R2 = 2 kΩ : 11,7 V (fiche 58)"],
+        ["LM317", "Régulateur réglable : Us = 1,25 × (1 + R2 / R1)", "R1 = 240 Ω, R2 = 2 kΩ : 11,7 V (fiche 60)"],
         ["NE555 / TLC555", "Oscillateur, temporisation", "Tonalité du modèle E de la fiche DIY18"],
     ], [2.6, 2.6, 2.8])]
     return s
 
 
 def f44():
-    s = Fiche("58", CH, "58", "Ponts de diodes : du courant alternatif au continu", "Redresser, lisser, régler : quatre petits montages pour alimenter et protéger", "calculs, montages à valider")
+    s = Fiche("60", CH, "60", "Ponts de diodes : du courant alternatif au continu", "Redresser, lisser, régler : quatre petits montages pour alimenter et protéger", "calculs, montages à valider")
     s += [Note("L'aiguillage.", "Le courant alternatif (secteur après transformateur, dynamo, éolienne) change de sens 50 fois par seconde ou plus. Les appareils radio veulent du continu. "
                "Le pont, ce sont 4 diodes en carré : quel que soit le sens d'arrivée, elles envoient toujours le courant vers la même sortie, + d'un côté, - de l'autre. "
                "Un condensateur lisse ensuite les bosses, un régulateur stabilise la tension.")]
@@ -206,7 +206,7 @@ def f44():
         ["Entrée minimale", "6,5 V", "8 V", "12 V", "15 V", "17 V"],
     ], [2.2, 1.1, 1.2, 1.1, 1.3, 1.1])]
     s += Bul([
-        "R2 = R1 × (Us / 1,25 - 1). Le LM317 a besoin d'environ 3 V de plus à l'entrée qu'à la sortie, et chauffe de P = (Ue - Us) × I (fiche 50).",
+        "R2 = R1 × (Us / 1,25 - 1). Le LM317 a besoin d'environ 3 V de plus à l'entrée qu'à la sortie, et chauffe de P = (Ue - Us) × I (fiche 52).",
         "Câblage sûr : 100 nF sur l'entrée, 10 µF sur la sortie, 10 µF entre la broche ADJ et la masse (moins d'ondulation) ; une diode 1N4002 de la sortie vers l'entrée protège le régulateur quand on coupe l'alimentation.",
         "<b>Deux sorties</b> : deux LM317 sur le même pont et le même condensateur de lissage, chacun avec ses résistances (par exemple 13,8 V pour la radio et 5 V pour un module). Chacun a son propre radiateur.",
     ])
@@ -223,15 +223,15 @@ def f44():
         "<b>Un MOSFET canal P</b> : presque aucune perte, mais demande quelques composants de plus.",
     ])
     s += [H("Montage 4 : tester un pont de récupération")]
-    s += [P("Multimètre en mode diode (fiche 59) : pointe noire sur le -, pointe rouge sur chaque borne ~ : environ 0,5 V. Pointe rouge sur chaque ~, noire sur le + : environ 0,5 V. "
+    s += [P("Multimètre en mode diode (fiche 61) : pointe noire sur le -, pointe rouge sur chaque borne ~ : environ 0,5 V. Pointe rouge sur chaque ~, noire sur le + : environ 0,5 V. "
             "Dans l'autre sens : rien (OL). Une valeur proche de 0 indique une diode en court-circuit : le pont est à jeter.")]
     s += [Note("Pont ou anneau ?", "Le mélangeur de la radio multibande (fiche DIY12) utilise aussi 4 diodes, mais montées en anneau, avec des transformateurs : il mélange deux signaux au lieu de redresser. Ce n'est pas un pont, même si le dessin y ressemble.")]
-    s += [Note("Sécurité.", "Ne travaille que du côté basse tension du transformateur ; le 230 V reste dans un boîtier fermé, avec fusible et prise de terre. Décharge les gros condensateurs avant d'y toucher (fiche 55).")]
+    s += [Note("Sécurité.", "Ne travaille que du côté basse tension du transformateur ; le 230 V reste dans un boîtier fermé, avec fusible et prise de terre. Décharge les gros condensateurs avant d'y toucher (fiche 57).")]
     return s
 
 
 def f45():
-    s = Fiche("59", CH, "59", "Mesurer", "Multimètre, charge fictive, puissance HF et autres mesures simples", "méthodes usuelles")
+    s = Fiche("61", CH, "61", "Mesurer", "Multimètre, charge fictive, puissance HF et autres mesures simples", "méthodes usuelles")
     s += [H("Le multimètre")]
     s += [Tab([
         ["Mesure", "Comment", "Attention"],
@@ -240,7 +240,7 @@ def f45():
         ["Courant (A)", "En série : on coupe le circuit et le multimètre le referme", "Fiche rouge dans la borne « A » ; jamais en parallèle sur une batterie, c'est un court-circuit"],
         ["Résistance (Ω)", "Circuit hors tension, composant si possible dessoudé d'un côté", "Les autres composants faussent la mesure en place"],
         ["Continuité (bip)", "Fils, soudures, contacts du paddle (fiche DIY18)", "Hors tension"],
-        ["Diode", "Affiche la chute de tension : 0,2 à 0,7 V dans le bon sens", "Teste les diodes, les ponts (fiche 58) et les jonctions des transistors"],
+        ["Diode", "Affiche la chute de tension : 0,2 à 0,7 V dans le bon sens", "Teste les diodes, les ponts (fiche 60) et les jonctions des transistors"],
         ["Capacité (F)", "Sur les multimètres qui l'ont", "Décharge le condensateur avant"],
     ], [1.7, 3.2, 3.1])]
     s += [H("La charge fictive : émettre sans rayonner")]
@@ -258,13 +258,13 @@ def f45():
         ["Propreté d'une émission", "Clé SDR à distance ou derrière un fort atténuateur, jamais branchée directement", "3"],
         ["Forme d'un signal audio", "Oscilloscope, ou application AF Scope / AF Spectro de la radio", "K18"],
         ["Capacité d'une batterie", "Chargeur-testeur, wattmètre USB", "DIY16, DIY17"],
-        ["Valeur AL d'un tore inconnu", "10 spires, mesure de L au NanoVNA : AL = L (nH) / 100", "56"],
+        ["Valeur AL d'un tore inconnu", "10 spires, mesure de L au NanoVNA : AL = L (nH) / 100", "58"],
     ], [2.6, 4.4, 1.0])]
     return s
 
 
 def f46():
-    s = Fiche("60", CH, "60", "Souder et outils", "Réussir une soudure, dessouder, construire proprement en radio, et l'outillage minimal", "pratique")
+    s = Fiche("62", CH, "62", "Souder et outils", "Réussir une soudure, dessouder, construire proprement en radio, et l'outillage minimal", "pratique")
     s += [H("Une bonne soudure en quatre gestes")]
     s += Bul([
         "<b>1. Préparer</b> : panne propre et étamée, pièces propres, composant tenu (troisième main, ruban).",
@@ -296,7 +296,7 @@ def f46():
         ["Fer à souder", "Station régulée de 40 à 60 W, panne biseautée de 2 mm, support et éponge en laiton"],
         ["Fournitures", "Étain de 0,8 mm avec flux, flux en stylo, tresse et pompe à dessouder, gaine thermorétractable"],
         ["Outils à main", "Pince coupante, pince à dénuder, pince plate, tournevis de précision, cutter"],
-        ["Contrôle", "Multimètre (fiche 59), loupe ou lampe-loupe, troisième main"],
+        ["Contrôle", "Multimètre (fiche 61), loupe ou lampe-loupe, troisième main"],
         ["Pour aller plus loin", "Décapeur thermique, perceuse et forets de 1 mm, NanoVNA (fiche 1)"],
     ], [2.0, 6.0])]
     s += [Note("Sécurité.", "Lunettes de protection, fumées aspirées ou pièce aérée, fer toujours reposé sur son support. Avec l'étain au plomb, lave-toi les mains après et ne mange pas à l'établi.")]
@@ -304,9 +304,9 @@ def f46():
 
 
 def f47():
-    s = Fiche("61", CH, "61", "Récupérer des composants", "Ce qu'on trouve dans les appareils jetés, comment le tester, et ce qu'il ne faut jamais ouvrir", "pratique")
-    s += [Note("En bref.", "Quand on ne peut plus rien acheter, les appareils hors service deviennent un magasin. Débranche toujours l'appareil depuis longtemps, décharge les condensateurs (fiche 55), "
-               "dessoude proprement (fiche 60) et teste chaque pièce avant de la réutiliser (fiche 59).")]
+    s = Fiche("63", CH, "63", "Récupérer des composants", "Ce qu'on trouve dans les appareils jetés, comment le tester, et ce qu'il ne faut jamais ouvrir", "pratique")
+    s += [Note("En bref.", "Quand on ne peut plus rien acheter, les appareils hors service deviennent un magasin. Débranche toujours l'appareil depuis longtemps, décharge les condensateurs (fiche 57), "
+               "dessoude proprement (fiche 62) et teste chaque pièce avant de la réutiliser (fiche 61).")]
     s += [Sp(2), H("Où trouver quoi")]
     s += [Tab([
         ["Appareil", "Ce qu'on récupère", "Pour quelle fiche"],
@@ -321,9 +321,9 @@ def f47():
     ], [2.4, 4.0, 1.6])]
     s += [H("Reconnaître et tester")]
     s += Bul([
-        "<b>Tores</b> : ceux des alimentations de PC sont souvent jaunes et blancs (poudre de fer de mélange 26) : bons pour filtrer le continu et le secteur, médiocres en HF. Les tores gris ou noirs sans couleur sont en ferrite. Mesure l'AL avec 10 spires (fiches 56 et 59).",
+        "<b>Tores</b> : ceux des alimentations de PC sont souvent jaunes et blancs (poudre de fer de mélange 26) : bons pour filtrer le continu et le secteur, médiocres en HF. Les tores gris ou noirs sans couleur sont en ferrite. Mesure l'AL avec 10 spires (fiches 58 et 61).",
         "<b>Condensateurs</b> : un électrolytique gonflé ou qui a fui est à jeter ; mesure la capacité si possible.",
-        "<b>Diodes, ponts, transistors</b> : multimètre en mode diode (fiche 59) ; note la référence et cherche la fiche technique.",
+        "<b>Diodes, ponts, transistors</b> : multimètre en mode diode (fiche 61) ; note la référence et cherche la fiche technique.",
         "<b>Cellules lithium</b> : tension au repos d'au moins 2,5 V, capacité mesurée au chargeur-testeur, aucune déformation (fiche DIY17).",
     ])
     s += [Note("Ne jamais ouvrir.", "<b>Four à micro-ondes</b> (condensateur haute tension mortel, même débranché), <b>télévision ou écran à tube</b> (très haute tension), <b>flash d'appareil photo</b> (300 V), "
@@ -342,8 +342,8 @@ def story():
         s += f()
     import clogique
     importlib.reload(clogique)
-    s += csymb.story()  # fiche 52, symboles électroniques
-    s += clogique.story()  # fiche 53, logique et numération
+    s += csymb.story()  # fiche 54, symboles électroniques
+    s += clogique.story()  # fiche 55, logique et numération
     for f in (f40, f41):
         s += f()
     s += c_tores.story()

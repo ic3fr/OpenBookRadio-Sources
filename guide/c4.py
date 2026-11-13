@@ -131,7 +131,7 @@ def story():
         "<b>VHF (canal 70)</b> : UV-K1 sur 156,525 MHz en FM. Tu entends un bref « bzzz » de quelques secondes (1200 baud, deux tons rapides). Un décodeur sur PC ou smartphone, alimenté par l'audio, lit le message.",
         "<b>HF</b> : USB ou LSB, tons à 1615 et 1785 Hz (centre vers 1700 Hz). La fréquence exacte du dial se règle 1700 Hz sous la porteuse indiquée, en USB.",
         "<b>Décodeurs</b> : YADD (Yet Another DSC Decoder) et MultiPSK sous Windows ; pour un décodeur maison, même approche que pour NAVTEX : détection FSK, synchro sur le dot pattern, vote DX / RX, vérification des 3 bits de contrôle. À vérifier : disponibilité de ces logiciels.",
-        "Si tu décodes une vraie détresse (format 112), note le MMSI, la position et l'heure, puis préviens le CROSS (196) ou le 112 si aucun accusé de réception n'est entendu (fiche 27).",
+        "Si tu décodes une vraie détresse (format 112), note le MMSI, la position et l'heure, puis préviens le CROSS (196) ou le 112 si aucun accusé de réception n'est entendu (fiche 28).",
     ])
     s += [H("MMSI et MID : lire un identifiant maritime"), Tab([
         ["Type d'identifiant", "Format", "Exemple / remarque"],
@@ -140,7 +140,7 @@ def story():
         ["Groupe de navires", "0 + MID + 5 chiffres", "Appel d'un groupe"],
         ["Aéronef SAR", "111 + MID + 3 chiffres", "Recherche et sauvetage aéronautique"],
         ["Aide à la navigation (AtoN)", "99 + MID + 4 chiffres", "Bouée, balise (fiche 19)"],
-        ["AIS-SART / MOB AIS / EPIRB-AIS", "970 / 972 / 974 + 6 chiffres", "Appareils de détresse AIS (fiche 28)"],
+        ["AIS-SART / MOB AIS / EPIRB-AIS", "970 / 972 / 974 + 6 chiffres", "Appareils de détresse AIS (fiche 29)"],
     ], [2.2, 2.2, 3.4]), Sp(3),
         Tab([["MID courants", ""],
              ["France", "226, 227, 228"], ["Royaume-Uni", "232 à 235"], ["Allemagne", "211, 218"], ["Espagne", "224, 225"], ["Italie", "247"],
@@ -163,7 +163,9 @@ def story():
         ["Modulation", "Même FSK que le NAVTEX : 100 bauds, 170 Hz d'écart, code CCIR 476 à 7 bits"],
         ["Rythme", "Cycle de 450 ms : un bloc de 210 ms (3 caractères), puis 240 ms de silence pendant lesquels l'autre station répond par un signal de 70 ms"],
         ["À l'oreille, sur le waterfall", "Un « tchip-tchip » haché, très régulier ; deux traits FSK en salves courtes, et, si les deux stations sont reçues, les petites réponses entre les blocs"],
-        ["Où", "Bandes marines HF (4, 6, 8, 12, 16, 22 MHz), autour des canaux NBDP ; devenu rare depuis les liaisons par satellite (Inmarsat-C, fiche 41)"],
+        ["Où", "Bandes marines HF (4, 6, 8, 12, 16, 22 MHz), autour des canaux NBDP ; devenu rare depuis les liaisons par satellite (Inmarsat-C, fiche 42)"],
         ["Décoder", "MultiPSK, fldigi (selon la version, à vérifier) : on ne lit bien qu'une liaison où l'on reçoit la station émettrice ; le contenu relève du secret des correspondances"],
     ], [1.6, 6.4])]
+    import csousmarin
+    s += csousmarin.resume()
     return s

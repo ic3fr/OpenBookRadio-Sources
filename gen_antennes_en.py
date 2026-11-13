@@ -100,7 +100,7 @@ note("Meteosat 0°\nL band 1.69 GHz", 0.0, 0, -12, -26, "right", GRN)
 note("Meteosat 45.5°E\nL band 1.69 GHz", 45.5, 0, 62, -20, "left", GRN)
 note("Himawari 140.7°E\nL band 1.69 GHz", 140.7, 0, 178, -14, "right", GRN)
 
-# balises NCDXF / IARU (projet IBP, fiche 30) : 18 balises, positions approximatives
+# balises NCDXF / IARU (projet IBP, fiche 31) : 18 balises, positions approximatives
 IBP = [("4U1UN", -73.97, 40.75), ("VE8AT", -85.9, 79.99), ("W6WX", -121.9, 37.16), ("KH6RS", -156.25, 20.75), ("ZL6B", 175.6, -41.06),
        ("VK6RBP", 116.05, -32.1), ("JA2IGY", 136.8, 34.46), ("RR9O", 82.9, 54.98), ("VR2B", 114.15, 22.27), ("4S7B", 79.87, 6.9),
        ("ZS6DN", 28.27, -25.9), ("5Z4B", 36.8, -1.3), ("4X6TU", 34.8, 32.06), ("OH2B", 24.8, 60.3), ("CS3B", -16.9, 32.8),

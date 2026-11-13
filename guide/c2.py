@@ -82,7 +82,7 @@ def story():
     s += Bul([
         "<b>Bande latérale</b> : LSB sous 10 MHz (160, 80, 40 m), USB à partir de 10 MHz. Exception : 60 m en USB.",
         "<b>Appels</b> : « CQ » appel général ; « QRZ ? » qui m'appelle ; réseaux de secours sur 3760 et 7110 kHz (région 1) et 14 300 kHz (monde).",
-        "<b>Indicatifs, rapports RST, abréviations CW et code Q</b> : fiche 49. Modes numériques : fiche 29.",
+        "<b>Indicatifs, rapports RST, abréviations CW et code Q</b> : fiche 51. Modes numériques : fiche 30.",
         "<b>Puissance</b> : selon la classe de licence et la bande, avec des limites plus basses en secondaire (2200 m, 630 m, 60 m). À vérifier dans la décision ARCEP.",
         "<b>Émission</b> : elle exige un indicatif (examen ANFR). Pour écouter, l'UV-K1 couvre le VHF/UHF en FM et la HF avec son Si4732 (fiche K06).",
     ])
@@ -240,12 +240,12 @@ def story():
     ], [1] * 8, bold_first=False, hl_rows=(2,), zebra=False)]
     s += Bul([
         "Les utilisateurs ajoutent des codes CTCSS ou DCS (sous-tons) : le squelch les masque, donc désactive-les pour tout entendre (fiches 2 et 10).",
-        "Le numérique (dPMR, DMR) n'est pas décodé par l'UV-K1 : tu entends un « buzz » ou rien (fiche 46).",
+        "Le numérique (dPMR, DMR) n'est pas décodé par l'UV-K1 : tu entends un « buzz » ou rien (fiche 47).",
     ])
     s += [H("CB 27 MHz : canaux repères"), Tab([
         ["Canal", "Fréquence", "Usage habituel"],
         ["1", "26,965 MHz", "Début de bande"],
-        ["9", "27,065 MHz", "Canal d'urgence par convention (fiche 27). Veille non garantie."],
+        ["9", "27,065 MHz", "Canal d'urgence par convention (fiche 28). Veille non garantie."],
         ["19", "27,185 MHz", "Routiers et info trafic"],
         ["40", "27,405 MHz", "Fin de bande"],
     ], [0.6, 1.2, 4]), Sp(2),
@@ -253,7 +253,7 @@ def story():
     s += [H("LPD433 et bande ISM 433 MHz")]
     s += Bul([
         "69 canaux de 25 kHz de 433,075 à 434,775 MHz, FM, 10 mW. Canal 1 : 433,075 MHz.",
-        "La bande 433 MHz abrite aussi télécommandes, stations météo, sonnettes et capteurs : 433,920 MHz est la fréquence la plus courante. Ils émettent en OOK ou FSK, par courtes salves (fiche 22).",
+        "La bande 433 MHz abrite aussi télécommandes, stations météo, sonnettes et capteurs : 433,920 MHz est la fréquence la plus courante. Ils émettent en OOK ou FSK, par courtes salves (fiche 23).",
         "La bande chevauche la bande radioamateur 70 cm (usage secondaire).",
     ])
     s += [H("LoRa : fréquences habituelles"), Tab([

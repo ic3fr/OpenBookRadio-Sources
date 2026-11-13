@@ -30,7 +30,7 @@ def story():
     s += Bul([
         "<b>1. La source.</b> Il faut un signal HF de faible niveau sur la fréquence de l'antenne : un générateur, un module Si5351, ou un émetteur radioamateur réglé au minimum (1 W au plus, et seulement avec une licence). La source doit être constante pendant toute la mesure.",
         "<b>2. La référence.</b> Laisse la prise antenne <b>ouverte</b> (rien de branché) : note la tension <b>V0</b>. C'est le maximum possible.",
-        "<b>3. Le contrôle.</b> Branche une résistance de 50 Ω (ou une charge fictive, fiche 59) à la place de l'antenne : la tension doit tomber presque à 0. Sinon, les trois résistances ne sont pas assez identiques.",
+        "<b>3. Le contrôle.</b> Branche une résistance de 50 Ω (ou une charge fictive, fiche 61) à la place de l'antenne : la tension doit tomber presque à 0. Sinon, les trois résistances ne sont pas assez identiques.",
         "<b>4. L'antenne.</b> Branche l'antenne : note la tension <b>V</b>. Calcule <b>Γ = V / V0</b>, puis lis le ROS dans le tableau.",
         "<b>5. Le réglage.</b> Change la fréquence de la source pour trouver où V est le plus bas : c'est la résonance. Si elle est trop basse en fréquence, raccourcis l'antenne ; trop haute, rallonge-la.",
     ])

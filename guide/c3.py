@@ -11,11 +11,11 @@ def story():
         ["118,000 - 136,975 MHz", "AM", "Aviation civile : tours, approches, centres, ATIS"],
         ["138 - 144 MHz", "AM / FM", "Militaire dans plusieurs pays (selon les États)"],
         ["225,000 - 399,975 MHz", "AM", "Aviation militaire (OTAN)"],
-        ["400,15 - 406,0 MHz", "FM étroite (GFSK)", "Radiosondes météo (fiche 21)"],
-        ["406,0 - 406,1 MHz", "BPSK", "Balises de détresse (fiche 28)"],
+        ["400,15 - 406,0 MHz", "FM étroite (GFSK)", "Radiosondes météo (fiche 22)"],
+        ["406,0 - 406,1 MHz", "BPSK", "Balises de détresse (fiche 29)"],
         ["1090 MHz", "Impulsions", "ADS-B : positions des avions, SDR requis (fiche 15)"],
     ], [2, 1.4, 4.6]), Sp(3),
-        P("<b>Urgences aviation</b> : fréquences 121,500 et 243,000 MHz, recherche et sauvetage : fiche 27. Les codes transpondeur <b>7700</b> (urgence), <b>7600</b> (panne radio) et <b>7500</b> (détournement) sont visibles en ADS-B (fiche 15).")]
+        P("<b>Urgences aviation</b> : fréquences 121,500 et 243,000 MHz, recherche et sauvetage : fiche 28. Les codes transpondeur <b>7700</b> (urgence), <b>7600</b> (panne radio) et <b>7500</b> (détournement) sont visibles en ADS-B (fiche 15).")]
     s += [H("Trafic civil (répartition indicative, à vérifier dans l'AIP)"), Tab([
         ["Plage", "Usage typique"],
         ["118,0 - 121,4 MHz", "Tours de contrôle et approches"],
@@ -54,7 +54,7 @@ def story():
     s += [KeepTogether([Tab([["Nuages", "Couverture"], ["FEW", "1 à 2 huitièmes"], ["SCT", "3 à 4 huitièmes"], ["BKN", "5 à 7 huitièmes"], ["OVC", "8 huitièmes (couvert)"]], [1, 2]),]), Sp(3),
           Tab([["Code", "Phénomène"], ["RA / DZ", "Pluie / bruine"], ["SN", "Neige"], ["FG / BR", "Brouillard / brume"], ["TS / SH", "Orage / averse"]], [1, 2]),
           Sp(3),
-          P("Intensité : « - » faible, « + » fort (ex. +RA = forte pluie). TAF : prévision sur 9 à 30 h, avec BECMG (évolution), TEMPO (temporaire), PROB30 / PROB40 (probabilité). Codes Q aéronautiques : QNH, QFE, QFU, QDM, QDR (fiche 49).")]
+          P("Intensité : « - » faible, « + » fort (ex. +RA = forte pluie). TAF : prévision sur 9 à 30 h, avec BECMG (évolution), TEMPO (temporaire), PROB30 / PROB40 (probabilité). Codes Q aéronautiques : QNH, QFE, QFU, QDM, QDR (fiche 51).")]
     s += [H("Militaire")]
     s += Bul([
         "Bande UHF 225 - 400 MHz en AM : exercices, patrouilles, ravitaillement en vol, bases aériennes. Les fréquences sont publiées dans l'AIP militaire et dans des bases d'amateurs d'écoute.",
@@ -65,8 +65,8 @@ def story():
         ["Type", "Fréquence / bande", "Remarque"],
         ["Montgolfière (équipe au sol)", "PMR446 : 446,0 - 446,2 MHz (FM) ; CB 27 MHz", "Usage courant, non officiel : écoute de l'équipe de récupération (fiche 13)."],
         ["Montgolfière (en vol)", "VHF aviation 118 - 137 MHz, AM", "Quand l'engin est équipé d'une radio, sur la fréquence locale."],
-        ["Radiosondes météo", "400,15 - 406,0 MHz", "Réception, modèles et suivi : fiche 21."],
-        ["Ballons stratosphériques amateurs", "434 MHz (RTTY, LoRa) ; APRS 144,800 MHz ; WSPR 14,0956 MHz", "Suivi sur SondeHub Amateur (habhub est arrêté depuis 2022) (fiches 32 et 35)."],
+        ["Radiosondes météo", "400,15 - 406,0 MHz", "Réception, modèles et suivi : fiche 22."],
+        ["Ballons stratosphériques amateurs", "434 MHz (RTTY, LoRa) ; APRS 144,800 MHz ; WSPR 14,0956 MHz", "Suivi sur SondeHub Amateur (habhub est arrêté depuis 2022) (fiches 33 et 36)."],
     ], [2, 2.8, 3.2])]
     s += [H("Le pas de 8,33 kHz : du nom du canal à la fréquence réglée"),
           P("Depuis 2018, un canal de 25 kHz est découpé en trois canaux de 8,33 kHz. Les contrôleurs et les cartes donnent le <b>nom du canal</b> (6 chiffres, comme 124,835), qui n'est pas la fréquence réelle émise. Une radio qui ne règle que des pas de 25, 12,5 ou 6,25 kHz ne peut pas afficher ce nom : il faut le convertir."),
@@ -319,7 +319,7 @@ def story():
         ["Variante", "Le <b>DVOR</b> (VOR Doppler) donne le même résultat avec un effet Doppler : plus précis, c'est le type des installations récentes. Côté récepteur, rien ne change"],
         ["Compagnon", "Le <b>DME</b> mesure la distance à la balise (UHF, 962 à 1213 MHz) : sa fréquence est appariée à celle du VOR"],
     ], [1.2, 6.8]), Sp(2),
-        P("En Europe, le nombre de VOR est réduit peu à peu au profit du GNSS (fiche 26) : un réseau minimal est conservé en secours.", st_cap)]
+        P("En Europe, le nombre de VOR est réduit peu à peu au profit du GNSS (fiche 27) : un réseau minimal est conservé en secours.", st_cap)]
     s += [H("Écouter un VOR")]
     s += Bul([
         "<b>Récepteur</b> : clé RTL-SDR en AM, ou UV-K1 en AM si la plage du firmware descend à 108 MHz (vérifie).",

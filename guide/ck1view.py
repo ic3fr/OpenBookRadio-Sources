@@ -54,7 +54,7 @@ def story():
     s += [CondPageBreak(50 * mm), H("La position GPS vers la radio")]
     s += Bul([
         "Branche le module <b>Mini GPS/BDS (U032)</b> ou <b>Unit GPS v1.1 (U032-V11)</b> sur le port Grove A de la Tab5 : aucun réglage, la vitesse du module est trouvée seule (9600 bauds pour l'ancien, 115 200 pour le v1.1, et d'autres vitesses courantes). Chaque position valide est envoyée à la radio tant que le câble est branché. Après un changement de module, redémarre la Tab5.",
-        "La radio garde la position 15 secondes en mémoire vive (service <b>gps_position</b> de l'API 4, fiche K11) : <b>APRS TX</b> l'utilise à chaque émission, <b>GeoNav</b> s'en sert comme position « maison » (fiches 35 et 21).",
+        "La radio garde la position 15 secondes en mémoire vive (service <b>gps_position</b> de l'API 4, fiche K11) : <b>APRS TX</b> l'utilise à chaque émission, <b>GeoNav</b> s'en sert comme position « maison » (fiches 36 et 22).",
         "Sans réception GPS, les deux applications reprennent la position enregistrée dans <b>APRS Edit</b>, qui n'est jamais écrasée.",
         "Le premier calage du module peut demander une vue dégagée du ciel.",
     ])

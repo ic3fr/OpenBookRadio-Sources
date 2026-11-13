@@ -6,7 +6,7 @@ from reportlab.platypus import CondPageBreak
 
 def story():
     s = []
-    s += Fiche("56", 11, "56", "Tores et bobines : lequel pour quel besoin",
+    s += Fiche("58", 11, "58", "Tores et bobines : lequel pour quel besoin",
                "Calculer le nombre de spires, choisir le mélange, et les bobinages des montages du guide", "calculs à partir des données AL, à mesurer")
     s += [Note("En bref.",
                "Un tore est un anneau de poudre de fer (cœurs « T », peints) ou de ferrite (cœurs « FT », gris). On y enroule du fil émaillé pour faire une bobine, "

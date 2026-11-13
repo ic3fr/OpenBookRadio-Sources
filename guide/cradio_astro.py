@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Fiche 47 « Radioastronomie et radio naturelle VLF » (13/11/2026) : les signaux de l'espace et de la magnétosphère
+"""Fiche 49 « Radioastronomie et radio naturelle VLF » (13/11/2026) : les signaux de l'espace et de la magnétosphère
 qu'on peut écouter ou enregistrer, avec un matériel d'amateur. Ajoutée pour couvrir les signaux « sons de l'espace » de VSISA."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
 
 def story():
-    s = Fiche("47", 6, "47", "Radioastronomie et radio naturelle VLF",
+    s = Fiche("49", 6, "49", "Radioastronomie et radio naturelle VLF",
               "Le Soleil, Jupiter, la Voie lactée, l'hydrogène, les pulsars, et les sifflements de la magnétosphère : ce qu'un amateur peut capter", "valeurs usuelles")
     s += [Note("En bref.",
                "Le ciel et la Terre émettent eux-mêmes des ondes radio. Ce ne sont pas des messages : ce sont des <b>bruits naturels</b>, mais chacun a une forme reconnaissable "

@@ -20,10 +20,10 @@ def story():
     s += [H("Du son à la lumière : la place des ondes radio"),
           Img("spectre_frise.png", caption="Frise des ondes, en échelle logarithmique (chaque graduation multiplie la fréquence par 10). Le son est une vibration de la matière : l'oreille entend de 20 Hz à 20 kHz. Les ondes radio, la lumière et les rayons X sont toutes des ondes électromagnétiques : seule une petite fenêtre est visible. Plus la fréquence monte, plus l'onde est courte (λ = 300 / f, en mètres et MHz).")]
     s += [H("Stations de référence dans le monde"),
-          Img("antennes_monde_v2.png", caption="Principales stations qu'on peut écouter, avec leurs fréquences : signaux horaires (cercle : portée d'environ 1500 km pour les stations en ondes longues), VOLMET, radiofax, satellites météo géostationnaires, sites de lancement de radiosondes et les 18 balises du projet IBP, l'International Beacon Project de la NCDXF et de l'IARU (fiche 30 ; positions approximatives). "
+          Img("antennes_monde_v2.png", caption="Principales stations qu'on peut écouter, avec leurs fréquences : signaux horaires (cercle : portée d'environ 1500 km pour les stations en ondes longues), VOLMET, radiofax, satellites météo géostationnaires, sites de lancement de radiosondes et les 18 balises du projet IBP, l'International Beacon Project de la NCDXF et de l'IARU (fiche 31 ; positions approximatives). "
               "Positions et fréquences de mémoire : à vérifier avant usage (CHU, BPC, RWM, VOLMET et radiofax non confirmés en ligne). Les stations de radiodiffusion ne sont pas représentées : leurs fréquences changent selon la saison.", max_h=96 * mm)]
     s += [CondPageBreak(130 * mm), H("Bandes radioamateur HF : les fréquences reconnues"),
-          Img("frise_hf.png", max_h=118 * mm, caption="Seules les fréquences reconnues : centres d'activité du plan de bandes HF de l'IARU région 1 (2020) pour la CW QRP, la BLU QRP, la SSTV et l'urgence (14 300 et 21 360 kHz : centres mondiaux) ; fréquences par défaut de WSJT-X, les mêmes dans le monde entier, pour FT8, FT4 et WSPR ; balises du projet IBP (ncdxf.org). Fréquences du dial en USB : des centres d'activité, pas des canaux réservés (fiches 11, 29 et 30)."),
+          Img("frise_hf.png", max_h=118 * mm, caption="Seules les fréquences reconnues : centres d'activité du plan de bandes HF de l'IARU région 1 (2020) pour la CW QRP, la BLU QRP, la SSTV et l'urgence (14 300 et 21 360 kHz : centres mondiaux) ; fréquences par défaut de WSJT-X, les mêmes dans le monde entier, pour FT8, FT4 et WSPR ; balises du projet IBP (ncdxf.org). Fréquences du dial en USB : des centres d'activité, pas des canaux réservés (fiches 11, 30 et 31)."),
           H("Radiodiffusion et radioamateur : début et fin des bandes"),
           Img("frise_oc.png", max_h=70 * mm, caption="De 100 kHz à 30 MHz, en échelle logarithmique : bandes de radiodiffusion selon le Règlement des radiocommunications de l'UIT, bandes radioamateur selon l'IARU région 1 (fiches 11 et 12). Elles changent selon la région : vérifie le plan de ton pays.")]
     s += [PageBreak()]
@@ -55,9 +55,9 @@ def story():
          "Antenne de réception basse et directive (boucle), filtre étroit ; les cartes de foudre en ligne (Blitzortung) montrent d'où il vient"],
         ["QSB : fading", "Le signal monte et descend lentement (secondes à minutes)", "HF, au lever et au coucher du Soleil, et sur les longues distances", "Patience ; le Morse et les modes numériques avec correction d'erreurs résistent mieux que la voix"],
         ["Fading sélectif", "Des « trous » qui traversent la bande passante ; en AM, la porteuse disparaît et la voix devient métallique, déformée", "Ondes courtes et PO la nuit, quand deux chemins (deux sauts) se mélangent",
-         "En AM, écouter en BLU sur une seule bande latérale (ECSS) ou avec la détection synchrone ; le DRM et l'OFDM le corrigent tout seuls (fiche 29)"],
+         "En AM, écouter en BLU sur une seule bande latérale (ECSS) ou avec la détection synchrone ; le DRM et l'OFDM le corrigent tout seuls (fiche 30)"],
         ["Échos de météores", "Des « pings » de quelques dixièmes de seconde, parfois des traînées de plusieurs secondes, sur une fréquence qu'on n'entend pas autrement", "Toute l'année, surtout tôt le matin, et pendant les essaims : Quadrantides (début janvier), Perséides (mi-août), Géminides (mi-décembre)",
-         "Écouter le radar français <b>GRAVES</b> sur 143,050 MHz, en USB sur 143,049 MHz : chaque météore donne un bip vers 1 kHz ; ou les liaisons MSK144 des radioamateurs (fiche 29)"],
+         "Écouter le radar français <b>GRAVES</b> sur 143,050 MHz, en USB sur 143,049 MHz : chaque météore donne un bip vers 1 kHz ; ou les liaisons MSK144 des radioamateurs (fiche 30)"],
         ["Propagation aurorale", "Les signaux VHF deviennent rauques, soufflés, comme chuchotés ; le Morse « bourdonne » (on le note « Au »)", "Lors des orages magnétiques (indice K de 5 ou plus), surtout dans le nord de l'Europe, sur 50 et 144 MHz",
          "Tourner l'antenne vers le nord ; la voix est à peine compréhensible, le Morse passe"],
         ["Écho de la Lune (EME)", "Un signal très faible qui revient environ 2,5 s après l'émission, déformé par le Doppler et la libration", "Quand la Lune est levée, surtout en 144, 432 et 1296 MHz",
@@ -152,7 +152,7 @@ def story():
         "<b>Précautions</b> : écarte l'antenne des objets et de ton corps pendant la mesure ; ajoute un choke (fiche DIY02) si la courbe change quand tu touches le câble ; ne branche jamais le NanoVNA sur une antenne reliée à un émetteur en marche.",
         "<b>Logiciels</b> : NanoVNA-Saver sur ordinateur permet de sauvegarder les courbes, de les superposer et d'exporter les fichiers.",
     ])
-    s += [P("Pour approfondir : la résonance d'un circuit et d'une antenne (fiche 51), les décibels et la puissance (fiche 50).", st_cap)]
+    s += [P("Pour approfondir : la résonance d'un circuit et d'une antenne (fiche 53), les décibels et la puissance (fiche 52).", st_cap)]
     s += Fiche("2", 0, "2", "Réglages d'écoute", "Modes, bande passante, squelch, gain et branchement audio", "valeurs de mémoire")
     s += [H("Les réglages qui font la différence"), Tab([
         ["Réglage", "Repères habituels"],
@@ -167,10 +167,10 @@ def story():
     s += [H("Quel mode pour quoi ?"), Tab([
         ["Je veux écouter...", "Mode et réglage", "Fiche"],
         ["Aviation (tours, approches)", "AM, 118 - 137 MHz, pas de 25 kHz (8,33 kHz sur les canaux récents), squelch bas", "14"],
-        ["Marine VHF", "FM, 156 - 162 MHz, canal 16 en veille", "27"],
+        ["Marine VHF", "FM, 156 - 162 MHz, canal 16 en veille", "28"],
         ["Radioamateur HF", "USB / LSB, bande passante 2,4 kHz", "11"],
-        ["Modes DATA (FT8, RTTY, SSTV...)", "USB, audio envoyé vers un décodeur sur PC ou smartphone", "29"],
-        ["Avions en direct, bateaux, sondes, capteurs", "SDR avec le décodeur correspondant", "15, 19, 21, 22"],
+        ["Modes DATA (FT8, RTTY, SSTV...)", "USB, audio envoyé vers un décodeur sur PC ou smartphone", "30"],
+        ["Avions en direct, bateaux, sondes, capteurs", "SDR avec le décodeur correspondant", "15, 19, 22, 23"],
     ], [3, 4.4, 1.4])]
     s += [H("Du récepteur au décodeur")]
     s += Bul([
@@ -245,23 +245,23 @@ def story():
         ["Courte rafale numérique à la fin d'une phrase", "ATIS des voies navigables", "Canal de travail marine, FM", "19"],
         ["Voix marine puis « bip-bip » aigu et rapide", "DSC, appel sélectif numérique", "156,525 MHz (canal 70), 2187,5 kHz", "20"],
         ["Deux tons rapides en continu", "NAVTEX, avis aux navigateurs", "518, 490, 4209,5 kHz", "20"],
-        ["Données continues, signal étroit, sans silence", "Radiosonde", "400 - 406 MHz, FM étroite", "21"],
-        ["Salve brève, sans voix, une à deux fois par minute", "Capteur sans fil (météo, sonde)", "433,92 et 868 MHz, SDR", "22"],
-        ["Tonalité qui descend en balayage, répétée", "Radioralliement d'une balise de détresse", "121,5 et 243 MHz, AM", "28"],
-        ["Sifflement en paquets de 1 à 2 secondes", "APRS, positions radioamateur", "144,800 MHz, FM", "35"],
+        ["Données continues, signal étroit, sans silence", "Radiosonde", "400 - 406 MHz, FM étroite", "22"],
+        ["Salve brève, sans voix, une à deux fois par minute", "Capteur sans fil (météo, sonde)", "433,92 et 868 MHz, SDR", "23"],
+        ["Tonalité qui descend en balayage, répétée", "Radioralliement d'une balise de détresse", "121,5 et 243 MHz, AM", "29"],
+        ["Sifflement en paquets de 1 à 2 secondes", "APRS, positions radioamateur", "144,800 MHz, FM", "36"],
     ], [3.2, 2.6, 2.6, 0.6])]
     s += [H("Sur la HF et en USB"), Tab([
         ["Ce que j'entends", "De quoi s'agit-il ?", "Où ?", "Fiche"],
-        ["Ton fixe haché en points et traits", "CW, Morse", "Bandes radioamateurs, bas de bande", "49"],
-        ["Deux tons qui alternent sans pause, gazouillis régulier", "RTTY", "HF, bandes amateurs et utilitaires", "32"],
-        ["Séquence de tons par cycles de 15 s", "FT8", "Fréquences repères : fiche 11", "29"],
-        ["Rafale de 4 à 6 petites notes en une demi-seconde", "Selcall CCIR", "VHF / HF, canaux de réseau", "33"],
-        ["Grincement qui change de hauteur, plus d'une minute", "SSTV, images lentes", "14,230 MHz, 28,680 MHz...", "37"],
-        ["Bruit de machine rythmé par ligne, tons bas et hauts", "Fax météo", "HF, stations météo", "38"],
+        ["Ton fixe haché en points et traits", "CW, Morse", "Bandes radioamateurs, bas de bande", "51"],
+        ["Deux tons qui alternent sans pause, gazouillis régulier", "RTTY", "HF, bandes amateurs et utilitaires", "33"],
+        ["Séquence de tons par cycles de 15 s", "FT8", "Fréquences repères : fiche 11", "30"],
+        ["Rafale de 4 à 6 petites notes en une demi-seconde", "Selcall CCIR", "VHF / HF, canaux de réseau", "34"],
+        ["Grincement qui change de hauteur, plus d'une minute", "SSTV, images lentes", "14,230 MHz, 28,680 MHz...", "38"],
+        ["Bruit de machine rythmé par ligne, tons bas et hauts", "Fax météo", "HF, stations météo", "39"],
     ], [3.2, 2.6, 2.6, 0.6])]
     s += [Sp(4), Note("Les fréquences repères et les fréquences d'urgence",
-                      "sont regroupées une seule fois : détresse et urgences dans la fiche 27, bandes radioamateur dans la fiche 11. Pour classer automatiquement un signal à tons, l'application SigID (fiche 42) ; "
-                      "pour relever la direction d'un émetteur, Sig Finder (fiche 44). Pour un signal inconnu, enregistre quelques secondes d'audio et regarde-les dans un spectrogramme : la forme dessinée aide à trancher (fiche 6)."),
+                      "sont regroupées une seule fois : détresse et urgences dans la fiche 28, bandes radioamateur dans la fiche 11. Pour classer automatiquement un signal à tons, l'application SigID (fiche 43) ; "
+                      "pour relever la direction d'un émetteur, Sig Finder (fiche 45). Pour un signal inconnu, enregistre quelques secondes d'audio et regarde-les dans un spectrogramme : la forme dessinée aide à trancher (fiche 6)."),
           Sp(3), P("Ce tableau donne des indices, pas des certitudes : plusieurs services utilisent des sons voisins, et les fréquences varient selon les pays.", st_cap)]
     import cmodul, c25, cuvs, c27
     for _m in (cmodul, c25, cuvs, c27):

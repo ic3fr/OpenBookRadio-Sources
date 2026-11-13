@@ -35,8 +35,8 @@ EXTRA = [
     ("cwmemedit", "CW Mem Edit", "Modifie l'indicatif et les messages utilisés par CW Mem"),
     ("cwqsoauto", "CW QSO Auto (émission)", "Envoie et répète automatiquement 16 messages Morse personnalisables pour les contacts CW"),
     ("cwtrainer", "CW Trainer", "Apprend et fait pratiquer le Morse : manipulation libre avec décodage en direct, exercices de copie et d'écoute-répétition"),
-    ("scan406", "Scan 406", "Balaie les onze canaux Cospas-Sarsat 406 MHz et passe les salves de balises de première génération à EPIRB 406 (fiche 28). Version 1.9 (branche v7) : seuil qui suit le bruit de plus près, plus de blocage sur le bruit ; une balise proche, qui déborde sur tous les canaux, est rattachée à son vrai canal ; une porteuse continue est traitée comme un brouillage ; la touche 1 ajoute la veille de la sirène des balises ELT ou PLB sur 121,500 et 121,375 MHz (exercices), avec passage à Sig Finder. Un filtre coupe-bande FM (88-108 MHz) entre l'antenne et la radio aide beaucoup sur 121 MHz"),
-    ("sondemrz", "Sonde MRZ", "Décode les radiosondes MRZ-N1 / MP3-H1 : identifiant, position, altitude, température, humidité, vitesse et cap (fiche 21)"),
+    ("scan406", "Scan 406", "Balaie les onze canaux Cospas-Sarsat 406 MHz et passe les salves de balises de première génération à EPIRB 406 (fiche 29). Version 1.9 (branche v7) : seuil qui suit le bruit de plus près, plus de blocage sur le bruit ; une balise proche, qui déborde sur tous les canaux, est rattachée à son vrai canal ; une porteuse continue est traitée comme un brouillage ; la touche 1 ajoute la veille de la sirène des balises ELT ou PLB sur 121,500 et 121,375 MHz (exercices), avec passage à Sig Finder. Un filtre coupe-bande FM (88-108 MHz) entre l'antenne et la radio aide beaucoup sur 121 MHz"),
+    ("sondemrz", "Sonde MRZ", "Décode les radiosondes MRZ-N1 / MP3-H1 : identifiant, position, altitude, température, humidité, vitesse et cap (fiche 22)"),
 ]
 
 
@@ -96,18 +96,18 @@ SHEET_KEYS = ["K18", "K19", "K20", "K21"]
 # applications des utilisateurs (dépôt fusion-community, onglet Community de UV Studio) : (id, nom, auteur, version, fonction, touches, émet ?)
 COMMUNITY = [
     ("bandscan", "BandScan", "atakusi", "1.0", "Scanner UHF « large bande » avec AM.", NOKEYS, False),
-    ("flexrx", "FLEX RX", "Bob Strijk", "0.1", "Reçoit les messages P2000 néerlandais (bipeurs des secours, protocole FLEX, proche du POCSAG : fiche 45).", NOKEYS, False),
-    ("horusrx", "Horus RX", "Alex", "0.3", "Reçoit la télémétrie Horus Binary (4FSK) des ballons stratosphériques amateurs : position, altitude, synchro et CRC (fiche 21).", NOKEYS, False),
+    ("flexrx", "FLEX RX", "Bob Strijk", "0.1", "Reçoit les messages P2000 néerlandais (bipeurs des secours, protocole FLEX, proche du POCSAG : fiche 46).", NOKEYS, False),
+    ("horusrx", "Horus RX", "Alex", "0.3", "Reçoit la télémétrie Horus Binary (4FSK) des ballons stratosphériques amateurs : position, altitude, synchro et CRC (fiche 22).", NOKEYS, False),
     ("cwtxrx", "CW Tx Rx (émission)", "BernieMad", "1.3", "Émission et réception du Morse dans une seule application : texte tapé envoyé en CW, vitesse en mots par minute.", "PTT : émettre · MENU : mode · F : réception · * : effacer · UP / DOWN : vitesse (WPM)", True),
     ("cbskaner", "CBSkaner", "SP6HAX", "1.0", "Scanner CB pour l'UV-K1.", NOKEYS, False),
     ("invaudio", "InvAudio", "DO7OO", "1.2.1", "Inverseur audio, de 2 kHz à 5 kHz.", NOKEYS, None),
     ("messenger", "MESSENGER", "Claudiu Panga", "1.8", "Envoie et reçoit de courts messages par modem FSK. Annoncée pour un firmware « ReFleX v6.3.0 » (non identifié).", "MENU : écrire / envoyer · 0 : espace · * : ABC / abc / 123 · F : effacer · EXIT : quitter", True),
     ("noisefind", "NOISE FIND", "Claudiu Panga", "1.7", "Chasse aux parasites : le bip s'accélère et monte en approchant de la source ; surveille 8 fréquences fixes, sans accord. Annoncée pour « ReFleX v6.3.0 ».", NOKEYS, False),
-    ("rttyrx", "RTTY RX", "Alex", "0.1", "Décode le RTTY (ASCII ou Baudot, 45 à 300 bauds, shift automatique), avec la télémétrie UKHAS des ballons et le passage de la position à QR Map (fiche 21).", NOKEYS, False),
+    ("rttyrx", "RTTY RX", "Alex", "0.1", "Décode le RTTY (ASCII ou Baudot, 45 à 300 bauds, shift automatique), avec la télémétrie UKHAS des ballons et le passage de la position à QR Map (fiche 22).", NOKEYS, False),
     ("temp433", "Temp 433", "Maciekbac", "0.4", "Lit les capteurs sans fil de température et d'humidité sur 433 MHz (Nexus, inFactory, Rubicson, Bresser, Auriol et autres).", NOKEYS, False),
     ("wrcx212cb40", "WRCX212 CB-40", "WRCX212", "0.3", "Récepteur CB expérimental de 40 canaux en AM, FM et BLU, avec balayage et squelch ; émission bloquée.", "M : mode · 5 : scan · * : écoute (MON)", False),
     ("cwpractice", "CW PRACTICE", "Claudiu Panga", "1.2", "Entraînement simple au Morse : la lettre et son code s'affichent en grand. Annoncée pour « ReFleX v6.3.0 ».", "MENU : mode · EXIT : quitter", False),
-    ("doppler", "Doppler", "MBHG", "0.3", "Suit le décalage Doppler d'un satellite (ISS…) ou d'un avion et recentre l'accord tout seul pendant le passage, à partir de l'heure de lever, de la durée, de l'élévation maximale et de l'altitude (fiche 37). Réception seule ; accord à ±2 MHz du VFO. Source et licence : github.com/MarcBoettinger/uv-k1-k5v3_Doppler.",
+    ("doppler", "Doppler", "MBHG", "0.3", "Suit le décalage Doppler d'un satellite (ISS…) ou d'un avion et recentre l'accord tout seul pendant le passage, à partir de l'heure de lever, de la durée, de l'élévation maximale et de l'altitude (fiche 38). Réception seule ; accord à ±2 MHz du VFO. Source et licence : github.com/MarcBoettinger/uv-k1-k5v3_Doppler.",
      "4 : préparer un passage · NAV : accord (correction gardée) · 1 / 3 : RIT · 0 : remise à zéro · 8 : « c'est le point le plus proche » · 9 : battement nul auto · * : pas · F : approche / éloignement · MENU : saisir F0 et la vitesse", False),
     ("selcall", "SelCall", "Nosen92", "1.0", "Décode les appels sélectifs CCIR à 5 tons (3 à 10 chiffres, ton de répétition E) et garde un petit historique ; l'audio reçu passe en FM étroite. Testée sur UV-K1 avec Labs 6.0.0. Apache 2.0.", "3 : moniteur on/off · MENU : efface l'historique · EXIT : quitter", False),
     ("tpmseu", "TPMS EU", "M3COL", "0.3", "Liste en direct les capteurs de pression des pneus (Ford, Toyota, Schrader MRXGG4) sur 433,92 MHz (ou 315 MHz) : modèle, identifiant, pression, température, signal. Réception seule. Source : github.com/swooningfish/uv-k1-k5v3_tpmsrx.", "1 : haut-parleur · 2 : bande 315 / 433,92 MHz · * : FSK / OOK / AUTO · 0 : rétroéclairage", False),

@@ -111,11 +111,11 @@ def story():
         ["Écouter avions, marine, radioamateur, PMR", "Direct : AM/FM selon la bande, squelch bas, mémoires", "Facultatif : spectre large avec SDR++ ou GQRX", "2, 11, 13, 14"],
         ["Voir les avions et leurs messages", "Voix ; messages ACARS avec l'application ACARS RX (fiche K18)", "readsb ou dump1090 (ADS-B), acarsdec (ACARS), dumpvdl2", "15, 16"],
         ["Suivre les bateaux", "ATIS RX (Labs) pour les voies navigables", "AIS-catcher ou rtl_ais, OpenCPN", "19"],
-        ["Suivre les ballons météo", "Applications Sonde M10, M20, RS41 (fiche K21) et GeoNav (fiche K20)", "radiosonde_auto_rx, SondeHub", "21"],
-        ["Lire les capteurs sans fil", "Détection d'une salve seulement", "rtl_433", "22"],
-        ["Chercher une balise ou une source", "Sig Finder (Labs), AM sur 121,5 ou 243 MHz", "Décodage de la trame 406 MHz avec dec406", "28, 44"],
-        ["Identifier un signal à tons", "SigID (fiche 42), puis décodage sur smartphone", "SDR + waterfall pour voir la forme", "5, 42"],
-        ["Décoder FT8, RTTY, SSTV, fax, APRS", "Si4732 en USB, audio vers PC ou smartphone", "Décodeur sur l'ordinateur (fldigi, WSJT-X, Direwolf)", "29 à 38"],
+        ["Suivre les ballons météo", "Applications Sonde M10, M20, RS41 (fiche K21) et GeoNav (fiche K20)", "radiosonde_auto_rx, SondeHub", "22"],
+        ["Lire les capteurs sans fil", "Détection d'une salve seulement", "rtl_433", "23"],
+        ["Chercher une balise ou une source", "Sig Finder (Labs), AM sur 121,5 ou 243 MHz", "Décodage de la trame 406 MHz avec dec406", "29, 45"],
+        ["Identifier un signal à tons", "SigID (fiche 43), puis décodage sur smartphone", "SDR + waterfall pour voir la forme", "5, 43"],
+        ["Décoder FT8, RTTY, SSTV, fax, APRS", "Si4732 en USB, audio vers PC ou smartphone", "Décodeur sur l'ordinateur (fldigi, WSJT-X, Direwolf)", "30 à 39"],
         ["Écrire à une autre radio sans Internet", "GOGUFW Messenger, entre radios GOGUFW", "Sans objet", "K14"],
     ], [2.2, 2.6, 2.6, 0.8])]
     s += [H("Répartition des rôles")]

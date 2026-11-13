@@ -382,17 +382,17 @@ def Fiche(key, ch, num, title, sub, badge):
 
 # vignettes waterfall des fiches DATA (chapitre 7), reprises de la fiche 7 (gen/gen_modulations.py)
 WFIMG = {
-    "29": ("mod_ft8.jpg", "FT8 sur le waterfall : des bandes de 50 Hz qui durent 12,6 s et reviennent toutes les 15 s"),
-    "32": ("mod_rtty.jpg", "RTTY sur le waterfall : deux traits parallèles à 170 Hz d'écart"),
-    "33": ("mod_selcall.jpg", "Selcall CCIR sur le waterfall : cinq tonalités en escalier, 100 ms chacune"),
-    "35": ("mod_afsk.jpg", "APRS (AFSK 1200 bauds) dans le son du récepteur FM : une bande de 1200 à 2200 Hz, en salves"),
-    "36": ("mod_afsk.jpg", "Ce que le TNC reçoit : l'AFSK 1200 bauds, deux tonalités à 1200 et 2200 Hz"),
-    "37": ("mod_sstv.jpg", "SSTV sur le waterfall : tops de synchro à 1200 Hz et image entre 1500 et 2300 Hz"),
-    "38": ("mod_fax.jpg", "Fax météo sur le waterfall : 1500 Hz pour le noir, 2300 Hz pour le blanc"),
-    "40": ("mod_texte.jpg", "Un texte dessiné dans le waterfall : chaque ligne de l'image devient un groupe de tonalités"),
-    "44": ("mod_elt.jpg", "Une cible typique de Sig Finder, la sirène ELT sur 121,5 MHz : porteuse et bandes latérales qui glissent"),
-    "45": ("mod_pocsag.jpg", "POCSAG sur le waterfall : deux traits pendant le préambule, puis une bande pleine"),
-    "46": ("mod_4fsk.jpg", "Voix numérique en 4FSK (DMR, C4FM, NXDN) : un bloc plein, souvent en salves"),
+    "30": ("mod_ft8.jpg", "FT8 sur le waterfall : des bandes de 50 Hz qui durent 12,6 s et reviennent toutes les 15 s"),
+    "33": ("mod_rtty.jpg", "RTTY sur le waterfall : deux traits parallèles à 170 Hz d'écart"),
+    "34": ("mod_selcall.jpg", "Selcall CCIR sur le waterfall : cinq tonalités en escalier, 100 ms chacune"),
+    "36": ("mod_afsk.jpg", "APRS (AFSK 1200 bauds) dans le son du récepteur FM : une bande de 1200 à 2200 Hz, en salves"),
+    "37": ("mod_afsk.jpg", "Ce que le TNC reçoit : l'AFSK 1200 bauds, deux tonalités à 1200 et 2200 Hz"),
+    "38": ("mod_sstv.jpg", "SSTV sur le waterfall : tops de synchro à 1200 Hz et image entre 1500 et 2300 Hz"),
+    "39": ("mod_fax.jpg", "Fax météo sur le waterfall : 1500 Hz pour le noir, 2300 Hz pour le blanc"),
+    "41": ("mod_texte.jpg", "Un texte dessiné dans le waterfall : chaque ligne de l'image devient un groupe de tonalités"),
+    "45": ("mod_elt.jpg", "Une cible typique de Sig Finder, la sirène ELT sur 121,5 MHz : porteuse et bandes latérales qui glissent"),
+    "46": ("mod_pocsag.jpg", "POCSAG sur le waterfall : deux traits pendant le préambule, puis une bande pleine"),
+    "47": ("mod_4fsk.jpg", "Voix numérique en 4FSK (DMR, C4FM, NXDN) : un bloc plein, souvent en salves"),
 }
 
 
@@ -439,9 +439,9 @@ BANNER_CAP = "Illustration générée par IA"
 # fichier, centre vertical du recadrage (fraction de la hauteur de l'image d'origine)
 BANNERS = {"2": ("ia_02_reglages.jpg", .64), "5": ("ia_05_signal.jpg", .60), "12": ("ia_10_broadcast.jpg", .74),
            "13": ("ia_11_radio_libre.jpg", .63), "14": ("ia_12_aviation.jpg", .55), "20": ("ia_17_marine.jpg", .55),
-           "27": ("ia_24_urgence.jpg", .54), "28": ("ia_25_balise.jpg", .74), "35": ("ia_29_aprs.jpg", .64),
-           "37": ("ia_31_sstv.jpg", .37), "38": ("ia_32_fax_meteo.jpg", .66), "41": ("ia_34_satcom.jpg", .60),
-           "49": ("ia_39_morse.jpg", .66), "9": ("ia_07bis_kit.jpg", .28), "r02": ("ia_r02_pace.jpg", .61),
+           "28": ("ia_24_urgence.jpg", .54), "29": ("ia_25_balise.jpg", .74), "36": ("ia_29_aprs.jpg", .64),
+           "38": ("ia_31_sstv.jpg", .37), "39": ("ia_32_fax_meteo.jpg", .66), "42": ("ia_34_satcom.jpg", .60),
+           "51": ("ia_39_morse.jpg", .66), "9": ("ia_07bis_kit.jpg", .28), "r02": ("ia_r02_pace.jpg", .61),
            "diy01": ("ia_diy01_atelier.jpg", .59), "diy16": ("ia_diy16_solaire.jpg", .66)}
 # présentation : 1 = pleine largeur 40 mm, légende sur l'image ; 2 = pleine largeur 32 mm avec fondu vers le blanc ;
 # 3 = pleine largeur 45 mm, filet couleur du chapitre dessous et légende sous l'image
