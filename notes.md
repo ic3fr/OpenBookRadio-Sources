@@ -197,3 +197,5 @@
   - **Fiche 6** : 100 exemples (39 + 61 signaux de radio de VSISA ; sons sous-marins, de la Terre et numériques exclus). Vignettes par **gen/gen_modvsisa.py** : les générateurs JavaScript de VSISA tournent dans node (graine fixe), à gauche le spectre moyen (« Le signal. »), à droite le waterfall ; images max 36 mm. Textes repris de VSISA, renvois vers les fiches qui les expliquent ; même renvois ajoutés dans VSISA (13 langues, 39 textes × 13). Fiche 6 : 26 pages.
   - EssentialPrint : la fiche 6 n'y met plus que ses deux pages de méthode (14 pages au lieu de 23) ; option nombre de pages dans essential_print.span.
   - Essai : 339 pages (sans bandeaux), 1 617 renvois, 0 faux, 0 cassé ; VSISA check.js : 127 signaux, 0 problème. À faire : traduction EN des nouveaux textes ; publier la page VSISA sur ic3fr/VSISA (liste à montrer).
+
+- **13/11 13 h 25, décision de l'auteur : l'EssentialPrint garde toute la fiche 6, avec ses 100 signaux** (« garde bien tous les sons ») : 38 pages de fiches + la page de garde (README et liste des modifications corrigés).
