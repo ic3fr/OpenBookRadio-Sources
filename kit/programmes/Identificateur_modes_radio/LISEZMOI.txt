@@ -5,18 +5,19 @@ Une seule page HTML, sans installation : ouvre identificateur-modes-radio.html d
 (Firefox, Chrome, Safari, Edge), même sans Internet.
 
 Ce qu'elle fait
-- 120 signaux simulés : les 39 signaux de la fiche « Visualiser un signal » du livre (AM, BLU, FM, CW,
+- 127 signaux simulés : les 39 signaux de la fiche « Visualiser un signal » du livre (AM, BLU, FM, CW,
   RTTY, APRS, PSK31, FT8, DMR, MT63, LoRa, SSTV, fax météo, ELT, balise 406, ADS-B, ACARS, AIS, NAVTEX,
   HFDL, CTCSS, DTMF, Selcall, POCSAG, ALE, RS41, capteurs 433, Bluetooth, WSPR, QRSS, texte dans le
   waterfall, VARA, sondeur, radar transhorizon, parasites, FM stéréo et RDS, DCF77, OFDM, DSSS),
   d'autres signaux du livre (FT4, Olivia, Feld Hell, MFSK16, RTTY du DWD, MSK144, JT65, TETRA, NDB, VOR,
   ILS, SELCAL, ASN, SITOR-A, DCS, 1750 Hz, M10/M20, balises NCDXF, signaux horaires ALS162, WWV, MSF,
   JJY, RWM, BPM…), les parasites courants (orage, fading, CPL, clôture électrique, téléphone GSM)
-  et quatre rubriques bonus : sons de l'espace (raie de l'hydrogène, Soleil, Jupiter, pulsar, météores,
+  et cinq rubriques bonus : sons de l'espace (raie de l'hydrogène, Soleil, Jupiter, pulsar, météores,
   signal « Wow! », Spoutnik, Apollo…), curiosités des ondes courtes (UVB-76, balises à une lettre…),
   sons sous-marins (baleines, cachalot, dauphin, orque, sonar, hélice, téléphone sous-marin,
-  ZEVS à 82 Hz, le « Bloop »…) et sons de la Terre (séismes, trémor volcanique, infrasons,
-  microséisme, modes propres), accélérés pour devenir audibles.
+  ZEVS à 82 Hz, le « Bloop »…), sons de la Terre (séismes, trémor volcanique, infrasons,
+  microséisme, modes propres, accélérés pour devenir audibles) et son numérique (un air façon
+  jeu vidéo en 2, 4, 8, 16 et 32 bits, et à 3 et 6 kHz).
 - Pour chacun : le son, le spectre et le waterfall en direct, l'empreinte complète du signal, un waterfall 3D
   qu'on fait tourner à la souris ou au doigt,
   et une fiche (principe, aspect sur l'écran, numéro de fiche du livre).
