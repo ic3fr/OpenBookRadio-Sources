@@ -1,5 +1,5 @@
 /*
-  DIY13_Radio_Si4732.ino - Radio FM / AM / ondes courtes / BLU avec Si4732 et ESP32
+  DIY13Pgm.ino - Radio FM / AM / ondes courtes / BLU avec Si4732 et ESP32
   Guide d'écoute radio (OpenBookRadio), fiche DIY13. Programme écrit pour ce guide.
   Licence : CC BY-NC-SA 4.0 - ic3ric4 (ic3fr). Gratuit, non commercial, ne pas vendre.
 

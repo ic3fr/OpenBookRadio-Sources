@@ -4,7 +4,7 @@
 - Textes des autres langues et de l'interface : tools/identificateur/i18n/<langue>.json
   (fr, en, es, de, nl, cs, pt, it, pl, ru, uk, zh, ja). Après une modification d'un texte français
   de cmodul.py, mettre à jour la même phrase dans les 12 autres fichiers.
-Sortie : kit/programmes/Identificateur_modes_radio/identificateur-modes-radio.html (Kit/Programmes du ZIP).
+Sortie : kit/VSISA/identificateur-modes-radio.html (dossier Kit/VSISA du ZIP).
 La même page est publiée dans le dépôt public ic3fr/VSISA (index.html).
 Usage : python3 tools/identificateur/build.py [SORTIE]"""
 import ast, json, os, sys
@@ -22,7 +22,7 @@ for m in ast.literal_eval(src[i + 8:j]):
         if k not in data[l]["modes"]: print("à traduire :", l, k)
 tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
 assert "/*I18N*/{}" in tpl
-out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "kit", "programmes", "Identificateur_modes_radio", "identificateur-modes-radio.html")
+out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "kit", "VSISA", "identificateur-modes-radio.html")
 os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
 open(out, "w", encoding="utf-8").write(tpl.replace("/*I18N*/{}", json.dumps(data, ensure_ascii=False, separators=(",", ":"))))
 print("ok", n, "signaux du livre,", len(LANGS), "langues ->", out)

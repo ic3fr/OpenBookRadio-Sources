@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """Prépare le dossier Kit/ du ZIP de distribution : programmes du livre et UV Studio hors ligne.
 Usage : python3 tools/kit_build.py DOSSIER_SORTIE [fr|en] [TAG_UVSTUDIO]
-  - Kit/Programmes/ : copie de kit/programmes/ (la version de la langue si elle existe : kit/programmes_<lg>/)
+  - Kit/VSISA/     : l'identificateur de modes radio VSISA (kit/VSISA/)
+  - Kit/DIY13Pgm/  : le programme de la radio DIY13 (kit/DIY13Pgm/, ou kit/DIY13Pgm_<lg>/ pour une autre langue)
   - Kit/UVStudio/   : dossier uvstudio du dépôt github.com/armel/armel.github.io au tag demandé (par défaut uvstudio-v2.6.0),
                       copié avec ses fichiers LICENSE (Apache 2.0) et NOTICE, SANS le dossier assets/factory (firmwares d'usine et logo de Quansheng, protégés).
   - Kit/LISEZMOI.txt (ou README.txt en anglais)."""
@@ -11,10 +12,12 @@ OUT = sys.argv[1]; LG = sys.argv[2] if len(sys.argv) > 2 else "fr"; TAG = sys.ar
 SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KIT = os.path.join(OUT, "Kit"); shutil.rmtree(KIT, ignore_errors=True); os.makedirs(KIT)
 
-prog = os.path.join(SRC, "kit", "programmes_" + LG)
-if not os.path.isdir(prog):
-    prog = os.path.join(SRC, "kit", "programmes")
-shutil.copytree(prog, os.path.join(KIT, "Programmes"))
+# un dossier par programme du livre (décision de l'auteur, 13/11/2026) : Kit/VSISA et Kit/DIY13Pgm
+for name in ("VSISA", "DIY13Pgm"):
+    src = os.path.join(SRC, "kit", name + "_" + LG)
+    if not os.path.isdir(src):
+        src = os.path.join(SRC, "kit", name)
+    shutil.copytree(src, os.path.join(KIT, name))
 # fréquences et bandes du livre, en CSV (format CHIRP pour les canaux)
 fq = os.path.join(KIT, "Frequences" if LG == "fr" else "Frequencies")
 subprocess.run([sys.executable, os.path.join(SRC, "gen", "gen_freq_csv.py"), fq, LG], check=True, stdout=subprocess.DEVNULL)
@@ -60,7 +63,9 @@ TXT = {"fr": ("LISEZMOI.txt",
               "  Sans réseau : écran en direct, clavier, journal RF, flashage d'un fichier .bin, emplacements multiboot,\n"
               "  applications .app, calibration, logo. Les catalogues en ligne et Factory reset demandent Internet.\n"
               "  Dernière version en ligne : armel.github.io/uvstudio\n\n"
-              "Programmes/ : programmes écrits pour le livre (licence CC BY-NC-SA 4.0), avec leur LISEZMOI.\n"),
+              "VSISA/ : l'identificateur de modes radio du livre (une page HTML, sans Internet), avec son LISEZMOI.\n"
+              "DIY13Pgm/ : le programme de la radio Si4732 de la fiche DIY13 (Arduino IDE), avec son LISEZMOI.\n"
+              "Ces deux programmes sont écrits pour le livre (licence CC BY-NC-SA 4.0).\n"),
        "en": ("README.txt",
               "Offline kit of the Radio Listening Guide (OpenBookRadio) - sheet 9 of the book\n\n"
               f"UVStudio/: UV Studio {ver} by F4HWN (Armel Fauveau), copy of the uvstudio folder\n"
@@ -71,6 +76,8 @@ TXT = {"fr": ("LISEZMOI.txt",
               "  Offline: live screen, keypad, RF log, flashing a .bin file, multiboot slots, .app applications,\n"
               "  calibration, boot logo. The online catalogs and Factory reset need Internet.\n"
               "  Latest version online: armel.github.io/uvstudio\n\n"
-              "Programmes/: programs written for the book (CC BY-NC-SA 4.0 license), with their README.\n")}[LG]
+              "VSISA/: the book's radio mode identifier (one HTML page, no Internet needed), with its README.\n"
+              "DIY13Pgm/: the program of the Si4732 radio of sheet DIY13 (Arduino IDE), with its README.\n"
+              "Both programs are written for the book (CC BY-NC-SA 4.0 license).\n")}[LG]
 open(os.path.join(KIT, TXT[0]), "w", encoding="utf-8").write(TXT[1])
 n = sum(len(f) for _, _, f in os.walk(KIT)); print("ok", KIT, n, "fichiers")

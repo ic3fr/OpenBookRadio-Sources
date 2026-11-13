@@ -1,11 +1,11 @@
-DIY13_Radio_Si4732 - programme de la fiche DIY13 du Guide d'écoute radio (OpenBookRadio)
+DIY13Pgm - programme de la fiche DIY13 du Guide d'écoute radio (OpenBookRadio)
 Radio FM (RDS) / GO / PO / ondes courtes en AM, LSB et USB, avec Si4732, ESP32, écran OLED SSD1306 et encodeur.
 
 Installer (Arduino IDE 2) :
 1. Gestionnaire de cartes : « esp32 » d'Espressif Systems. Carte : ESP32 Dev Module.
 2. Gestionnaire de bibliothèques : PU2CLR SI4735 (Ricardo Lima Caratti, licence MIT ; fournit patch_init.h, le correctif BLU),
    Adafruit SSD1306 et Adafruit GFX Library (Adafruit, licence BSD).
-3. Ouvrir DIY13_Radio_Si4732.ino, vérifier les broches en tête du fichier, téléverser (interrupteur de la batterie coupé).
+3. Ouvrir DIY13Pgm.ino (il doit rester dans un dossier nommé DIY13Pgm, comme le veut l'Arduino IDE), vérifier les broches en tête du fichier, téléverser (interrupteur de la batterie coupé).
 
 Câblage : schémas de la fiche DIY13. Commandes : en tête du programme et dans la fiche.
 État : programme neuf, écrit pour la bibliothèque PU2CLR SI4735 2.1.8, pas encore essayé sur un montage réel.

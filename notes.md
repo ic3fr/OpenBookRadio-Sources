@@ -199,3 +199,4 @@
   - Essai : 339 pages (sans bandeaux), 1 617 renvois, 0 faux, 0 cassé ; VSISA check.js : 127 signaux, 0 problème. À faire : traduction EN des nouveaux textes ; publier la page VSISA sur ic3fr/VSISA (liste à montrer).
 
 - **13/11 13 h 25, décision de l'auteur : l'EssentialPrint garde toute la fiche 6, avec ses 100 signaux** (« garde bien tous les sons ») : 38 pages de fiches + la page de garde (README et liste des modifications corrigés).
+- **13/11 13 h 30, décision de l'auteur : plus de dossier Kit/Programmes** : **Kit/VSISA/** (identificateur-modes-radio.html + LISEZMOI) et **Kit/DIY13Pgm/** (programme renommé DIY13Pgm.ino : l'Arduino IDE veut un dossier du même nom que le croquis). Sources : kit/VSISA et kit/DIY13Pgm (ex-kit/programmes/…) ; tools/kit_build.py, tools/identificateur/build.py (sortie kit/VSISA/), fiche DIY13 (c20.py), LISEZMOI du kit mis à jour.
