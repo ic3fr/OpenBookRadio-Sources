@@ -184,3 +184,4 @@
 - 2026-11-13 : titre de l'identificateur remplacé par « VSISA » (13 langues), sous-titre Virtual Simulator identification Signal Audio · OpenBookRadio.
 - 2026-11-13 : en-tête centré, titre VSISA plus grand, compteurs dessous.
 - 2026-11-13 : en-tête remis à gauche : VSISA, description en haut à sa droite, compteurs dessous, réglages alignés à gauche.
+- 2026-11-13 : V1.8 — waterfall 3D (lignes de spectre en perspective, glisser pour tourner/incliner, barre de lecture) sous l'empreinte ; numéro de version V1.8 dans le titre.

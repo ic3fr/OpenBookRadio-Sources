@@ -14,7 +14,8 @@ Ce qu'elle fait
   JJY, RWM, BPM…), les parasites courants (orage, fading, CPL, clôture électrique, téléphone GSM)
   et deux rubriques bonus : sons de l'espace (raie de l'hydrogène, Soleil, Jupiter, pulsar, météores,
   signal « Wow! », Spoutnik, Apollo…) et curiosités des ondes courtes (UVB-76, balises à une lettre…).
-- Pour chacun : le son, le spectre et le waterfall en direct, l'empreinte complète du signal,
+- Pour chacun : le son, le spectre et le waterfall en direct, l'empreinte complète du signal, un waterfall 3D
+  qu'on fait tourner à la souris ou au doigt,
   et une fiche (principe, aspect sur l'écran, numéro de fiche du livre).
 - « Son mystère » : un signal au hasard, à reconnaître parmi quatre réponses, avec un score.
 - Réglages : bruit ajouté, volume, lecture en boucle. Le curseur affiche la fréquence.
