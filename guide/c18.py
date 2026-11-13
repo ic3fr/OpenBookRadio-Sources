@@ -37,7 +37,7 @@ def story():
     ])
     s += [H("Unun 49:1 pour fil demi-onde (EFHW)"), Img("balun_491.png", width=FW * 0.86)]
     s += Bul([
-        "Un fil de λ/2 alimenté par le bout présente une impédance très élevée, environ 2500 Ω. Le tore la ramène vers 50 Ω avec un rapport de spires de 1 à 7 : 3 spires et 21 spires conviennent du 80 m au 10 m (2 et 14 spires seulement à partir du 40 m : calcul dans la fiche 55).",
+        "Un fil de λ/2 alimenté par le bout présente une impédance très élevée, environ 2500 Ω. Le tore la ramène vers 50 Ω avec un rapport de spires de 1 à 7 : 3 spires et 21 spires conviennent du 80 m au 10 m (2 et 14 spires seulement à partir du 40 m : calcul dans la fiche 56).",
         "Le contrepoids (2 à 3 m de fil) ou la tresse du coaxial sert de retour. Quelques ferrites sur le coaxial côté radio limitent le courant parasite.",
         "Un petit condensateur (100 à 200 pF) en parallèle sur l'entrée (les 2 spires, côté coaxial) est souvent ajouté pour améliorer le ROS ; sa valeur se règle à l'analyseur. Protège le montage dans un boîtier étanche.",
     ])
@@ -52,5 +52,5 @@ def story():
         P("Liste établie d'après les montages classiques de radioamateurs : vérifie les références et les nombres de spires avant de souder, et contrôle le résultat à l'analyseur.", st_cap), Sp(2)]
     s += [Note("Sécurité.", "Les tores ferrite chauffent si le montage est mal adapté : fais un essai à faible puissance et touche le tore. Ces montages servent d'abord à <b>écouter</b> ; en émission, la puissance et la bande dépendent de ta licence.")]
     s += [Sp(3)] + NotesBox(5, "Notes personnelles (tore utilisé, nombre de spires, mesures de ROS)")
-    s += [P("Pour approfondir : calcul des spires et choix des tores (fiche 55), mesure de l'AL d'un tore inconnu (fiche 58). Calculateurs en ligne : qrpedia.com.", st_cap)]
+    s += [P("Pour approfondir : calcul des spires et choix des tores (fiche 56), mesure de l'AL d'un tore inconnu (fiche 59). Calculateurs en ligne : qrpedia.com.", st_cap)]
     return s

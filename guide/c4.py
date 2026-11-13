@@ -155,4 +155,15 @@ def story():
         ["Horaires", "Chaque station émet dans un créneau de 10 minutes, toutes les 4 heures. Le créneau est décalé de 10 minutes par lettre (A à 00h00, B à 00h10, C à 00h20...) pour que deux stations ne se gênent pas. Les côtes françaises de l'Atlantique et de la Manche sont dans la zone NAVAREA II, la Méditerranée dans la zone NAVAREA III"],
         ["Décodage", "MultiPSK, YAND (Windows), fldigi (mode NAVTEX / SITOR-B dans les versions récentes, à vérifier) ; ou un décodeur FSK 100 baud maison avec détection de phase puis voting DX / RX"],
     ], [1.4, 6.6])]
+    s += [H("SITOR-A : le télex maritime avec accusé de réception")]
+    s += [P("Le NAVTEX utilise le <b>SITOR-B</b> : une diffusion, sans réponse, où chaque caractère est envoyé deux fois. Le <b>SITOR-A</b> (mode ARQ, aussi appelé AMTOR-A chez les radioamateurs) "
+            "relie <b>deux</b> stations : la station qui émet envoie un bloc de 3 caractères, l'autre répond aussitôt par un court accusé de réception, ou demande de répéter.")]
+    s += [Tab([
+        ["Point", "Détail"],
+        ["Modulation", "Même FSK que le NAVTEX : 100 bauds, 170 Hz d'écart, code CCIR 476 à 7 bits"],
+        ["Rythme", "Cycle de 450 ms : un bloc de 210 ms (3 caractères), puis 240 ms de silence pendant lesquels l'autre station répond par un signal de 70 ms"],
+        ["À l'oreille, sur le waterfall", "Un « tchip-tchip » haché, très régulier ; deux traits FSK en salves courtes, et, si les deux stations sont reçues, les petites réponses entre les blocs"],
+        ["Où", "Bandes marines HF (4, 6, 8, 12, 16, 22 MHz), autour des canaux NBDP ; devenu rare depuis les liaisons par satellite (Inmarsat-C, fiche 41)"],
+        ["Décoder", "MultiPSK, fldigi (selon la version, à vérifier) : on ne lit bien qu'une liaison où l'on reçoit la station émettrice ; le contenu relève du secret des correspondances"],
+    ], [1.6, 6.4])]
     return s

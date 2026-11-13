@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Fiche 52 : logique et numération (tables de vérité des portes, binaire, hexadécimal, ASCII).
-Aide-mémoire dans la forme de la fiche 48. Valeurs exactes : table ASCII d'après la norme ANSI X3.4 (ISO 646, version internationale)."""
+"""Fiche 53 : logique et numération (tables de vérité des portes, binaire, hexadécimal, ASCII).
+Aide-mémoire dans la forme de la fiche 49. Valeurs exactes : table ASCII d'après la norme ANSI X3.4 (ISO 646, version internationale)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
@@ -19,13 +19,13 @@ CTRL = ["NUL", "SOH", "STX", "ETX", "EOT", "ENQ", "ACK", "BEL", "BS", "HT", "LF"
 
 def story():
     s = []
-    s += Fiche("52", 11, "52", "Logique et numération : binaire, hexadécimal, ASCII",
+    s += Fiche("53", 11, "53", "Logique et numération : binaire, hexadécimal, ASCII",
                "Les 0 et 1 des portes logiques, compter en binaire et en hexadécimal, la table des caractères",
                "valeurs exactes, ASCII ANSI X3.4")
     s += [Note("En bref.",
                "Un circuit numérique ne connaît que deux états : <b>0</b> (tension basse, faux) et <b>1</b> (tension haute, vrai). "
-               "Les portes logiques (symboles fiche 51) combinent ces 0 et 1 ; les nombres s'écrivent en <b>binaire</b> (base 2), plus lisible en <b>hexadécimal</b> (base 16, un chiffre pour 4 bits) ; "
-               "le texte se code en <b>ASCII</b>, un nombre par caractère. On les retrouve dans les firmwares, les réglages en mémoire (EEPROM) des radios, les décodeurs (fiche 47) et les trames APRS et KISS (fiches 35 et 36).")]
+               "Les portes logiques (symboles fiche 52) combinent ces 0 et 1 ; les nombres s'écrivent en <b>binaire</b> (base 2), plus lisible en <b>hexadécimal</b> (base 16, un chiffre pour 4 bits) ; "
+               "le texte se code en <b>ASCII</b>, un nombre par caractère. On les retrouve dans les firmwares, les réglages en mémoire (EEPROM) des radios, les décodeurs (fiche 48) et les trames APRS et KISS (fiches 35 et 36).")]
 
     # ---------- portes logiques ----------
     s += [H("Tables de vérité des portes logiques")]

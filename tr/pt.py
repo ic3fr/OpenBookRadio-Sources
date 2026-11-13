@@ -23,7 +23,7 @@ O = {
 21: "Transfere por rádio a configuração de um canal entre rádios compatíveis",
 23: "Escuta as estações de rádio FM",
 25: "Percorre os canais de memória por lista de varrimento, por letra ou por número, e acerta o VFO no canal escolhido. Requer a V7 (API 4)",
-27: "Descodifica a telegrafia por portadora (A1A) com correção do cristal e escuta USB (ficha 48)",
+27: "Descodifica a telegrafia por portadora (A1A) com correção do cristal e escuta USB (ficha 49)",
 28: "CW Keyer (emissão)",
 29: "Envia Morse à mão com o PTT ou as teclas laterais (fichas 39 e A41)",
 30: "CW Mem (emissão)",

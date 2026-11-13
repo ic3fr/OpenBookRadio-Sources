@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 from lib import *
+from reportlab.platypus import CondPageBreak
 
 
 def story():
@@ -142,6 +143,18 @@ def story():
     ], [1, 4, 3]), Sp(3),
         Code('{ "time":"2026-10-14 07:12:03", "model":"Bresser-6in1", "id":12345678, "channel":0,\n  "battery_ok":1, "temperature_C":14.2, "humidity":71, "mic":"CRC" }'),
         P("Exemple illustratif, valeurs inventées. Les champs varient selon le capteur ; -M level ajoute le niveau de signal.", st_cap)]
+    s += [CondPageBreak(55 * mm), H("Les capteurs de pression des pneus (TPMS)")]
+    s += [P("Depuis 2014, toute voiture neuve vendue dans l'Union européenne surveille ses pneus. Dans la plupart, un petit capteur à pile est vissé sur la valve de chaque roue "
+            "et envoie par radio la pression et la température au calculateur. On les reçoit très bien au bord d'une route ou sur un parking.")]
+    s += [Tab([
+        ["Point", "Détail"],
+        ["Fréquence", "433,92 MHz en Europe (315 MHz en Amérique du Nord et en Asie)"],
+        ["Signal", "Salve très courte (quelques millisecondes) en FSK ou en OOK, codage Manchester, environ 10 à 20 kbit/s ; identifiant du capteur sur 28 à 32 bits, pression, température, état de la pile, CRC"],
+        ["Rythme", "Rien à l'arrêt ; une salve environ toutes les minutes quand la voiture roule, et tout de suite si la pression change vite"],
+        ["Sur le waterfall", "Des points brefs, souvent en double ou en triple, un peu partout autour de 433,92 MHz ; une voiture qui passe en laisse quatre groupes (une par roue)"],
+        ["Décoder", "rtl_433 (clé SDR, réglage par défaut sur 433,92 MHz) reconnaît une vingtaine de familles (Schrader, Toyota, Ford, Renault, Citroën…) ; sur l'UV-K1, l'application TPMS EU (fiches K17 et K22)"],
+    ], [1.4, 6.6]), Sp(2),
+        Note("Vie privée.", "L'identifiant d'un capteur ne change jamais : il permettrait de suivre une voiture. Écouter pour comprendre est sans risque ; ne garde ni ne publie les identifiants des voitures des autres.")]
     s += [H("Commandes utiles"), Tab([
         ["Commande", "Effet"],
         ["rtl_433 -f 868.3M", "Écoute 868,3 MHz et affiche les messages décodés"],

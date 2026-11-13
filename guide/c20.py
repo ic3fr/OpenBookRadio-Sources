@@ -53,7 +53,7 @@ def story():
     s += [Sp(3)] + NotesBox(2, "Notes personnelles (stations reçues, réglages, variantes)")
 
     # ------------------------------------------------------------------ 54
-    s += [P("Pour approfondir : résonance (fiche 50), condensateurs (fiche 54), bobines (fiche 55), diodes et transistors (fiche 56).", st_cap)]
+    s += [P("Pour approfondir : résonance (fiche 51), condensateurs (fiche 55), bobines (fiche 56), diodes et transistors (fiche 57).", st_cap)]
     s += Fiche("diy12", 10, "DIY12", "Radio multibande : AM, ondes courtes, BLU et CW", "Une radio sans circuit intégré : principe, oscillateur et mise au point par étapes", BADGE)
     s += [Note("En bref.",
                "Cette fiche décrit une radio à <b>composants discrets</b> (transistors, diodes, bobines) qui reçoit l'AM, les <b>ondes courtes</b> et la <b>BLU</b> (USB / LSB, SSB) ou le <b>CW</b>. "
@@ -96,7 +96,7 @@ def story():
     s += [Note("Limites.", "Cette radio a une sensibilité et une sélectivité modestes, et le VFO dérive avec la température : une radio à circuit intégré fait mieux, la fiche DIY13 en est l'exemple. Elle sert surtout à comprendre, à s'entraîner et à dépanner.")]
     s += [H("Améliorer la voie ondes courtes")]
     s += Bul([
-        "<b>Filtre de bande à l'entrée</b> : deux circuits LC accordés sur la bande (par exemple 7,0 à 7,2 MHz pour le 40 m, fiche 50), entre l'antenne et le mélangeur. Il arrête les stations puissantes hors bande, qui saturent un mélangeur à diodes le soir.",
+        "<b>Filtre de bande à l'entrée</b> : deux circuits LC accordés sur la bande (par exemple 7,0 à 7,2 MHz pour le 40 m, fiche 51), entre l'antenne et le mélangeur. Il arrête les stations puissantes hors bande, qui saturent un mélangeur à diodes le soir.",
         "<b>Préampli à JFET en grille commune</b> (J310) : le signal entre par la source, la grille est à la masse. Son entrée est proche de 50 Ω sans réglage, il est très stable et ne s'emballe pas. Il apporte environ 10 dB : utile avec une petite antenne, inutile (et même gênant) avec un long fil.",
         "<b>Mélangeur tout fait</b> : un mélangeur à diodes en boîtier (types SBL-1 ou TUF-1) remplace l'anneau de diodes et ses deux tores ; il est plus équilibré, donc moins de ronflement et de stations AM parasites.",
         "<b>Ordre de montage</b> : filtre de bande → préampli (option) → mélangeur → filtre passe-bas audio → amplificateur audio. Mets un atténuateur ou un potentiomètre de gain HF avant le mélangeur si les stations fortes déforment le son.",
@@ -106,7 +106,7 @@ def story():
     s += [Sp(3)] + NotesBox(3, "Notes personnelles (bobinages, valeurs mesurées, essais)")
 
     # ------------------------------------------------------------------ 55
-    s += [P("Pour approfondir : résonance et VFO (fiche 50), bobine de 8 µH sur tore (fiche 55), JFET et diodes du mélangeur (fiche 56), montage sur plan de masse (fiche 59).", st_cap)]
+    s += [P("Pour approfondir : résonance et VFO (fiche 51), bobine de 8 µH sur tore (fiche 56), JFET et diodes du mélangeur (fiche 57), montage sur plan de masse (fiche 60).", st_cap)]
     s += Fiche("diy13", 10, "DIY13", "Radio FM / AM / OC avec Si4732 et ESP32", "Un récepteur compact à écran : câblage, bibliothèque, antennes et réglages", BADGE)
     s += [Note("En bref.",
                "Le <b>Si4732</b> est un récepteur radio presque complet dans une puce : FM, ondes longues, moyennes et courtes, avec RDS. Un <b>ESP32</b> (ou un Arduino) le commande par le bus I2C et pilote un écran et un encodeur. "

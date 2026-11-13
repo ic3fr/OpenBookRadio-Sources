@@ -135,17 +135,33 @@ def radars():
          "Messages chiffrés à des agents, connus depuis la guerre froide ; on peut les écouter, mais pas les déchiffrer. Le site Priyom en tient la liste"],
     ], [1.6, 2.1, 1.7, 2.6])]
     s += [P("Les radioamateurs signalent ces intrus au système de surveillance de l'IARU (<b>IARUMS</b>), qui publie un bulletin mensuel ; en France, la demande passe par le REF. Ne jamais tenter de « répondre » à un radar : il n'écoute pas.", st_cap)]
+    s += [CondPageBreak(60 * mm), H("Curiosités et signaux militaires des ondes courtes")]
+    s += [Tab([
+        ["Signal", "Où (USB ou AM)", "Ce qu'on voit et entend", "À savoir"],
+        ["UVB-76, « The Buzzer »", "4625 kHz, jour et nuit", "Un bourdonnement grave d'environ 1 s, environ 25 fois par minute ; de temps en temps une voix lit un message en russe",
+         "Station militaire russe connue depuis les années 1970 ; personne n'en a publié le rôle exact"],
+        ["« The Pip »", "5448 kHz le jour, 3756 kHz la nuit (à vérifier)", "Des bips courts et rapides, sans fin", "Même famille que le Buzzer, rares messages vocaux"],
+        ["« Squeaky Wheel »", "5473 kHz le jour, 3828 kHz la nuit (à vérifier)", "Un motif de deux tonalités qui « grince », répété en boucle", "Même famille ; le motif change parfois"],
+        ["Balises à une lettre", "Fréquences fixes entre 3 et 17 MHz (par exemple 4558, 5154, 7039, 10 872, 13 528 et 16 332 kHz), en CW", "Une seule lettre en Morse (S, D, P, C…), répétée sans arrêt", "Réseau de balises de la marine russe ; une lettre par station"],
+        ["CODAR (radars des courants marins)", "Bandes réservées entre 4 et 45 MHz (vers 4,5 · 5,3 · 13,5 · 16,1 · 24,5 MHz…)", "Des balayages en dents de scie qui reviennent une ou deux fois par seconde ; un « chouf-chouf » régulier",
+         "Radars côtiers qui mesurent les courants de surface ; ils couvrent souvent plusieurs dizaines de kHz"],
+        ["STANAG 4285", "Ondes courtes, fréquences militaires", "Un bloc plein d'environ 3 kHz, centré sur 1800 Hz ; un « brrr » continu", "Modem de l'OTAN (8-PSK à 2400 bauds) ; le contenu est chiffré"],
+        ["Link-11", "Ondes courtes, marines militaires", "Seize tonalités en même temps : un peigne de quatorze raies de 935 à 2365 Hz, plus deux raies à l'écart, à 605 et 2915 Hz ; un ronflement musical", "Liaison de données entre navires (TADIL-A), 75 trames par seconde"],
+    ], [1.6, 1.9, 2.4, 2.1])]
+    s += [P("Ces signaux s'écoutent librement, mais on ne les décode pas (ou leur contenu est chiffré). Les listes à jour (fréquences, horaires) sont tenues par des sites d'amateurs comme Priyom et le Signal Identification Wiki. Tous sont simulés en fiche 6.", st_cap)]
     s += [CondPageBreak(70 * mm), H("Les parasites de la maison")]
     s += [Img("mod_parasites.jpg", width=FW, max_h=30 * mm, caption="Alimentation à découpage (simulation, fiche 6) : un peigne de raies régulières qui dérivent ensemble.")]
     s += [Tab([
         ["Source", "Signe sur le waterfall", "À l'oreille", "Remède"],
         ["Alimentation à découpage (chargeur, box, PC, écran)", "Peigne de raies régulières, souvent tous les 20 à 200 kHz, qui dérive", "Ronflement, grésillement, sifflements",
-         "Tores de ferrite sur les câbles (fiche 55), l'éloigner, la remplacer"],
+         "Tores de ferrite sur les câbles (fiche 56), l'éloigner, la remplacer"],
         ["Ampoule ou bandeau LED", "Bosses larges en HF et VHF", "Grésillement quand la lumière est allumée", "Changer d'ampoule, essayer un autre modèle"],
         ["CPL (Ethernet par le secteur)", "Bruit plat de 2 à 30 MHz, parfois avec des trous sur les bandes radioamateur", "« Chhhh » fort et continu", "Débrancher, préférer le Wi-Fi ou un câble"],
         ["Onduleur solaire", "Bruit large et peigne, le jour seulement", "Grésillement qui suit le soleil", "Ferrites, signaler à l'installateur"],
         ["Clôture électrique", "Trait vertical fin, une fois par seconde", "« Tac » régulier", "Isolateurs ou fils abîmés à réparer"],
         ["Moteur à balais (perceuse, aspirateur)", "Bruit large tant que le moteur tourne", "Crépitement", "Condensateur d'antiparasitage, ferrite"],
+        ["Téléphone GSM (2G) près d'un haut-parleur, d'un ampli ou de la radio", "Dans le son : des raies régulières tous les 217 Hz (la trame TDMA du GSM), en salves", "« Dit-dit-didit-dit » bourdonnant, surtout quand un appel ou un SMS arrive",
+         "Éloigner le téléphone d'un mètre, ferrite sur le câble audio ; ce n'est pas la radio qui reçoit, c'est l'audio qui redresse l'émission"],
     ], [1.9, 2.2, 1.7, 2.2])]
     s += [H("Trouver la source : la méthode")]
     s += Bul([

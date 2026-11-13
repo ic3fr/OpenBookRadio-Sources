@@ -49,6 +49,20 @@ def story():
         ["Ligne grise", "Zone de transition jour-nuit autour de la Terre (le terminateur)", "Au lever et au coucher du Soleil, l'absorption de la couche D est faible alors que la F réfléchit encore : les liaisons longue distance sur 160 à 40 m sont à leur meilleur le long de cette ligne. Cartes en ligne de la ligne grise sur de nombreux sites radioamateur"],
     ], [1.3, 2.7, 4.0]), Sp(2),
         P("Sources courantes : bulletin du SWPC de la NOAA, sites de propagation radioamateur (affichage du SFI, de K et de la ligne grise). Les valeurs sont celles de la journée et changent en quelques heures.", st_cap)]
+    s += [H("Ce que la propagation fait entendre"), Tab([
+        ["Phénomène", "Ce qu'on entend et voit", "Quand et où", "Comment faire"],
+        ["QRN : parasites d'orage", "Des claquements secs et des crépitements ; sur le waterfall, des traits horizontaux fins sur toute la largeur", "Surtout l'été, le soir et la nuit, sur les basses fréquences (PO, 160 à 40 m) ; un orage s'entend à plus de 1000 km",
+         "Antenne de réception basse et directive (boucle), filtre étroit ; les cartes de foudre en ligne (Blitzortung) montrent d'où il vient"],
+        ["QSB : fading", "Le signal monte et descend lentement (secondes à minutes)", "HF, au lever et au coucher du Soleil, et sur les longues distances", "Patience ; le Morse et les modes numériques avec correction d'erreurs résistent mieux que la voix"],
+        ["Fading sélectif", "Des « trous » qui traversent la bande passante ; en AM, la porteuse disparaît et la voix devient métallique, déformée", "Ondes courtes et PO la nuit, quand deux chemins (deux sauts) se mélangent",
+         "En AM, écouter en BLU sur une seule bande latérale (ECSS) ou avec la détection synchrone ; le DRM et l'OFDM le corrigent tout seuls (fiche 29)"],
+        ["Échos de météores", "Des « pings » de quelques dixièmes de seconde, parfois des traînées de plusieurs secondes, sur une fréquence qu'on n'entend pas autrement", "Toute l'année, surtout tôt le matin, et pendant les essaims : Quadrantides (début janvier), Perséides (mi-août), Géminides (mi-décembre)",
+         "Écouter le radar français <b>GRAVES</b> sur 143,050 MHz, en USB sur 143,049 MHz : chaque météore donne un bip vers 1 kHz ; ou les liaisons MSK144 des radioamateurs (fiche 29)"],
+        ["Propagation aurorale", "Les signaux VHF deviennent rauques, soufflés, comme chuchotés ; le Morse « bourdonne » (on le note « Au »)", "Lors des orages magnétiques (indice K de 5 ou plus), surtout dans le nord de l'Europe, sur 50 et 144 MHz",
+         "Tourner l'antenne vers le nord ; la voix est à peine compréhensible, le Morse passe"],
+        ["Écho de la Lune (EME)", "Un signal très faible qui revient environ 2,5 s après l'émission, déformé par le Doppler et la libration", "Quand la Lune est levée, surtout en 144, 432 et 1296 MHz",
+         "Réservé aux grandes antennes et aux modes numériques très sensibles (JT65, Q65) ; on peut écouter les grosses stations avec une Yagi et un SDR"],
+    ], [1.4, 2.4, 2.1, 2.1])]
     s += [H("Bandes et propagation dominante"), Tab([
         ["Bande (UIT)", "Fréquences", "Longueur d'onde", "Propagation dominante", "Portée typique"],
         ["LF", "30 - 300 kHz", "10 km - 1 km", "Onde de sol", "Plusieurs centaines à milliers de km"],
@@ -138,7 +152,7 @@ def story():
         "<b>Précautions</b> : écarte l'antenne des objets et de ton corps pendant la mesure ; ajoute un choke (fiche DIY02) si la courbe change quand tu touches le câble ; ne branche jamais le NanoVNA sur une antenne reliée à un émetteur en marche.",
         "<b>Logiciels</b> : NanoVNA-Saver sur ordinateur permet de sauvegarder les courbes, de les superposer et d'exporter les fichiers.",
     ])
-    s += [P("Pour approfondir : la résonance d'un circuit et d'une antenne (fiche 50), les décibels et la puissance (fiche 49).", st_cap)]
+    s += [P("Pour approfondir : la résonance d'un circuit et d'une antenne (fiche 51), les décibels et la puissance (fiche 50).", st_cap)]
     s += Fiche("2", 0, "2", "Réglages d'écoute", "Modes, bande passante, squelch, gain et branchement audio", "valeurs de mémoire")
     s += [H("Les réglages qui font la différence"), Tab([
         ["Réglage", "Repères habituels"],
@@ -238,7 +252,7 @@ def story():
     ], [3.2, 2.6, 2.6, 0.6])]
     s += [H("Sur la HF et en USB"), Tab([
         ["Ce que j'entends", "De quoi s'agit-il ?", "Où ?", "Fiche"],
-        ["Ton fixe haché en points et traits", "CW, Morse", "Bandes radioamateurs, bas de bande", "48"],
+        ["Ton fixe haché en points et traits", "CW, Morse", "Bandes radioamateurs, bas de bande", "49"],
         ["Deux tons qui alternent sans pause, gazouillis régulier", "RTTY", "HF, bandes amateurs et utilitaires", "32"],
         ["Séquence de tons par cycles de 15 s", "FT8", "Fréquences repères : fiche 11", "29"],
         ["Rafale de 4 à 6 petites notes en une demi-seconde", "Selcall CCIR", "VHF / HF, canaux de réseau", "33"],

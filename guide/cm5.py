@@ -26,7 +26,7 @@ def story():
     s += Bul([
         "Prise à 4 fils, avec détrompeur : <b>masse</b>, <b>5 V</b>, et deux fils de signal (bus <b>I²C</b> SDA / SCL, ou liaison série, ou entrées et sorties simples selon le port).",
         "Sur M5Stack, le <b>port A</b> (rouge) est en général l'I²C, le <b>port B</b> (noir) des entrées et sorties, le <b>port C</b> (bleu) la liaison série : vérifie toujours la page de l'appareil, cela change d'un modèle à l'autre.",
-        "Les signaux sont en <b>3,3 V</b> : un module 5 V sur un fil de signal peut abîmer l'ESP32 (fiche 56 pour les niveaux logiques).",
+        "Les signaux sont en <b>3,3 V</b> : un module 5 V sur un fil de signal peut abîmer l'ESP32 (fiche 57 pour les niveaux logiques).",
     ])
     s += [CondPageBreak(55 * mm), H("Flasher un programme tout fait")]
     s += Bul([

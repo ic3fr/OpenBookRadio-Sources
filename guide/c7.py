@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 from lib import *
+from reportlab.platypus import CondPageBreak
 
 V = "de mémoire, à vérifier"
 
@@ -7,7 +8,7 @@ V = "de mémoire, à vérifier"
 def story():
     s = []
     # ------------------------------------------------------------- FICHE 29
-    s += Fiche("29", 6, "29", "Modes DATA HF", "FT8, FT4, PSK31, Olivia, Feld Hell : signal, réglages et décodage", V)
+    s += Fiche("29", 6, "29", "Modes DATA HF", "FT8, FT4, PSK31, Olivia, Feld Hell, JT65, MSK144, MFSK16 : signal, réglages et décodage", V)
     s += [Tab([
         ["Mode", "Modulation", "Vitesse / durée", "Largeur", "Codage", "Repère (kHz, USB)", "Décodeurs"],
         ["FT8", "8-GFSK, 8 tons espacés de 6,25 Hz", "6,25 bd ; créneaux de 15 s (12,6 s d'émission)", "50 Hz", "77 bits + CRC 14, LDPC (174,91), 79 symboles dont 21 de synchro", "14 074 (20 m)", "WSJT-X, JTDX ; Android : FT8CN"],
@@ -32,6 +33,26 @@ def story():
         ["VARA, ARDOP", "Modems pour Winlink : VARA HF (OFDM, environ 2,4 kHz de large, version gratuite à débit bridé) et ARDOP (libre)", "Dans la bande de la passerelle", "Un modem plus rapide que le paquet pour envoyer des pièces jointes et des cartes"],
     ], [0.9, 2.9, 1.7, 2.5]), Sp(2),
         P("JS8Call et WSPR se reçoivent comme FT8 : audio du récepteur USB vers WSJT-X (WSPR) ou JS8Call. Winlink et VARA demandent un échange à deux sens (une passerelle répond) : à ne pas utiliser sans indicatif.", st_cap)]
+    s += [CondPageBreak(60 * mm), H("Trois autres modes à reconnaître : JT65, MSK144, MFSK16"), Tab([
+        ["Mode", "Signal", "Rythme", "Largeur", "Où l'entendre (USB)", "Décodeur"],
+        ["JT65", "65 tons espacés de 2,69 Hz (un ton de synchro, 64 tons de données), 2,69 bd", "Créneaux de 60 s : 46,8 s d'émission ; décode jusqu'à -25 dB", "~180 Hz", "14 076 et 7 076 kHz (rare en HF depuis le FT8) ; EME en VHF-UHF (fiche 1)", "WSJT-X (mode JT65)"],
+        ["MSK144", "MSK à 2000 bauds, deux tonalités de 1000 et 2000 Hz ; trames de 72 ms répétées tant qu'on émet", "Créneaux de 15 s ; on décode les « pings » laissés par les traînées de météores", "~2,4 kHz", "50,280 MHz (6 m) ; 144,360 MHz (2 m, région 1), surtout pendant les essaims de météores", "WSJT-X (mode MSK144)"],
+        ["MFSK16", "16 tons espacés de 15,625 Hz, un seul à la fois, 15,625 bd ; FEC et entrelacement", "Texte en continu, environ 42 mots/min", "~316 Hz", "Segments numériques HF (ex. 14 070 - 14 112 kHz) ; peu utilisé, mais robuste au fading", "fldigi, MultiPSK"],
+    ], [0.8, 2.1, 1.6, 0.7, 1.8, 1.0]), Sp(2),
+        P("Sur le waterfall : le JT65 forme une échelle de points très fins qui sautent pendant presque une minute ; le MSK144 n'apparaît qu'en éclairs de quelques dixièmes de seconde, "
+          "à l'instant où un météore passe ; le MFSK16 est une bande étroite où un seul petit trait saute de marche en marche. Les trois sont simulés en fiche 6.", st_cap)]
+    s += [H("Les signaux larges : OFDM et étalement de spectre")]
+    s += Bul([
+        "<b>OFDM</b> (multiplexage par répartition orthogonale de fréquence) : des dizaines à des milliers de sous-porteuses très serrées, chacune lente, émises en même temps. "
+        "Un trajet qui efface une partie de la bande n'abîme que quelques sous-porteuses, que le code correcteur répare. Sur le waterfall : un rectangle plat aux bords nets, toujours présent. "
+        "Exemples : <b>DRM</b> en ondes courtes (4,5 à 10 kHz de large), <b>DAB+</b> (1536 sous-porteuses, 1,5 MHz), TNT (8 MHz), Wi-Fi 802.11a/g/n/ac, 4G et 5G, VARA HF.",
+        "<b>DSSS</b> (étalement de spectre à séquence directe) : chaque bit est multiplié par un code pseudo-aléatoire beaucoup plus rapide (les « chips »). "
+        "L'énergie s'étale sur une grande largeur et peut passer <b>sous le bruit</b> ; seul un récepteur qui connaît le code la regroupe. "
+        "Exemples : <b>GPS</b> L1 C/A (1023 chips par milliseconde, environ 2 MHz de large sur 1575,42 MHz, 20 dB sous le bruit : on ne le voit pas sans traitement, fiche 26), "
+        "Wi-Fi 802.11b (11 chips par bit, 22 MHz), balise 406 MHz de deuxième génération (fiche 28).",
+        "<b>Le reconnaître</b> : l'OFDM fait un bloc net et plein ; le DSSS une bosse large et douce, à peine au-dessus du bruit. Ni l'un ni l'autre ne se décode à l'oreille : "
+        "il faut le récepteur du système (radio DAB+, récepteur GPS) ou un logiciel spécialisé (DREAM pour le DRM, welle.io pour le DAB+).",
+    ])
     s += [H("Réglages et UV-K1")]
     s += Bul([
         "USB, volume modéré sans saturation, filtre de 2,4 à 3 kHz. Pour FT8 et FT4, l'heure du PC ou du téléphone doit être synchronisée (NTP ou GPS).",
@@ -394,4 +415,13 @@ def story():
         "Balises 406 MHz : fiche 28. Les anciennes images APT des NOAA étaient proches du fax météo (fiche 38) par la sous-porteuse de 2400 Hz ; aujourd’hui, on reçoit à 137 MHz les images LRPT des Meteor.",
         "Écouter est libre ; n'émets pas sans indicatif ; satcom commerciaux et militaires réservés ; ne divulgue pas le contenu des échanges privés.",
     ])
+    s += [CondPageBreak(60 * mm), H("Petits satellites, ISS et sons historiques")]
+    s += [Tab([
+        ["Signal", "Où et comment", "Ce qu'on voit et entend", "Décodage"],
+        ["CubeSat (télémétrie)", "Segment satellite radioamateur 435 - 438 MHz (parfois 145,8 - 146 MHz), au passage du satellite (5 à 12 min)", "Salves courtes de données toutes les quelques secondes ; la fréquence glisse de +10 à -10 kHz (Doppler) pendant le passage", "AFSK 1200 bd, GMSK 9600 bd, parfois LoRa ou CW : gr-satellites, SatDump ; le réseau SatNOGS publie les passages et les trames reçues"],
+        ["ISS (station spatiale)", "Voix 145,800 MHz FM (descente) ; APRS 145,825 MHz ; SSTV lors d'événements (fiche 37)", "Une FM forte quand l'ISS est haute, qui dérive de ±3,5 kHz avec le Doppler ; contacts ARISS avec des écoles", "Aucun pour la voix ; APRS et SSTV comme sur Terre (fiches 35 et 37)"],
+        ["Effet Doppler", "Tout satellite en orbite basse : la fréquence reçue baisse pendant le passage", "Une courbe en « S » sur le waterfall : haute à l'approche, juste au point le plus proche, basse en s'éloignant", "Corriger l'accord à la main par pas de 5 kHz en UHF, ou avec un logiciel (Gpredict) ; l'application Doppler de l'UV-K1 le fait toute seule (fiche K17)"],
+        ["Spoutnik 1 (1957)", "20,005 et 40,002 MHz ; il s'est tu au bout de 21 jours", "Des bips d'environ 0,3 s, en alternance sur les deux fréquences", "Historique : on l'entend aujourd'hui en enregistrement, ou par les répliques radioamateur lancées pour les anniversaires"],
+        ["Bips Quindar (Apollo)", "Dans la voix des liaisons NASA des années 1960 et 1970", "Une tonalité de 2525 Hz (250 ms) au début de chaque phrase du contrôle au sol, 2475 Hz à la fin", "Historique : elles commandaient l'émetteur à distance ; on les entend dans les archives et les films"],
+    ], [1.3, 2.3, 2.3, 2.1])]
     return s

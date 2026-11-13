@@ -13,9 +13,9 @@ FICHES = [
     (3, [('19', '19', 'AIS et ATIS'), ('20', '20', 'DSC, MMSI et NAVTEX')]),
     (4, [('21', '21', 'Radiosondes'), ('22', '22', 'Capteurs sans fil : rtl_433'), ('23', '23', 'Meshtastic'), ('24', '24', 'MeshCore'), ('25', '25', 'Bluetooth et Wi-Fi'), ('26', '26', 'GPS et GNSS : se repérer par satellite')]),
     (5, [('27', '27', "Fréquences d'urgence"), ('28', '28', 'Balises de détresse')]),
-    (6, [('29', '29', 'Modes DATA HF'), ('30', '30', 'WSPR et balises de propagation'), ('31', '31', "NBEMS : messages et formulaires d'urgence sans Internet"), ('32', '32', 'RTTY'), ('33', '33', 'Selcall CCIR'), ('34', '34', "ALE : l'appel automatique en ondes courtes"), ('35', '35', 'APRS'), ('36', '36', 'KISS TNC'), ('37', '37', 'SSTV'), ('38', '38', 'Fax météo'), ('39', '39', 'Signaux horaires : l\'heure exacte par radio'), ('40', '40', 'Images dans le waterfall'), ('41', '41', 'Satcom'), ('42', '42', 'SigID'), ('43', '43', 'Radars, sondeurs et parasites'), ('44', '44', 'Sig Finder'), ('45', '45', 'POCSAG : les messageurs'), ('46', '46', 'Voix numérique : DMR, D-STAR, Fusion, M17…'), ('47', '47', 'Décodeurs : quel logiciel pour quel mode')]),
-    (7, [('48', '48', 'Morse, alphabet, codes Q et CB, préfixes')]),
-    (11, [('49', '49', 'Formules de base'), ('50', '50', 'Circuits RLC : la résonance'), ('51', '51', 'Symboles électroniques : lire un schéma'), ('52', '52', 'Logique et numération : binaire, hexadécimal, ASCII'), ('53', '53', 'Résistances'), ('54', '54', 'Condensateurs'), ('55', '55', 'Tores et bobines'), ('56', '56', 'Diodes et transistors'), ('57', '57', 'Ponts de diodes'), ('58', '58', 'Mesurer'), ('59', '59', 'Souder et outils'), ('60', '60', 'Récupérer des composants')]),
+    (6, [('29', '29', 'Modes DATA HF'), ('30', '30', 'WSPR et balises de propagation'), ('31', '31', "NBEMS : messages et formulaires d'urgence sans Internet"), ('32', '32', 'RTTY'), ('33', '33', 'Selcall CCIR'), ('34', '34', "ALE : l'appel automatique en ondes courtes"), ('35', '35', 'APRS'), ('36', '36', 'KISS TNC'), ('37', '37', 'SSTV'), ('38', '38', 'Fax météo'), ('39', '39', 'Signaux horaires : l\'heure exacte par radio'), ('40', '40', 'Images dans le waterfall'), ('41', '41', 'Satcom'), ('42', '42', 'SigID'), ('43', '43', 'Radars, sondeurs et parasites'), ('44', '44', 'Sig Finder'), ('45', '45', 'POCSAG : les messageurs'), ('46', '46', 'Voix numérique : DMR, D-STAR, Fusion, M17…'), ('47', '47', 'Radioastronomie et radio naturelle VLF'), ('48', '48', 'Décodeurs : quel logiciel pour quel mode')]),
+    (7, [('49', '49', 'Morse, alphabet, codes Q et CB, préfixes')]),
+    (11, [('50', '50', 'Formules de base'), ('51', '51', 'Circuits RLC : la résonance'), ('52', '52', 'Symboles électroniques : lire un schéma'), ('53', '53', 'Logique et numération : binaire, hexadécimal, ASCII'), ('54', '54', 'Résistances'), ('55', '55', 'Condensateurs'), ('56', '56', 'Tores et bobines'), ('57', '57', 'Diodes et transistors'), ('58', '58', 'Ponts de diodes'), ('59', '59', 'Mesurer'), ('60', '60', 'Souder et outils'), ('61', '61', 'Récupérer des composants')]),
     (9, [('k01', 'K01', "Commandes extérieures de l'UV-K1"), ('k02', 'K02', 'Multiboot (F4HWN) : plusieurs firmwares dans la même radio'), ('k03', 'K03', 'Les firmwares du guide : choisir, flasher, sauvegarder'), ('k04', 'K04', "Technique de l'UV-K1 et puce radio BK4829"), ('k05', 'K05', 'Puce FM Beken BK1080'), ('k06', 'K06', 'Récepteur Si4732 : la modification'), ('k07', 'K07', 'Quel outil pour quelle fiche'), ('k08', 'K08', 'Analyseur de spectre (F + 5)'), ('k09', 'K09', 'Firmware Fusion (F4HWN)'), ('k10', 'K10', 'Menu de la radio : tous les réglages'), ('k11', 'K11', 'Firmware Labs (F4HWN) : applications overlay'), ('k12', 'K12', 'Firmware Falcon'), ('k13', 'K13', 'Firmware Sonic (Robby69400)'), ('k14', 'K14', 'Firmware GOGUFW'), ('k15', 'K15', 'Firmware Brass / NR7Y CW'), ('k16', 'K16', 'Firmware F4HWN Si4732 (IOTCU)'), ('k17', 'K17', 'Applications overlay : liste alphabétique'), ('k18', 'K18', 'Overlay, pavés : ACARS RX à ATIS DSC RX'), ('k19', 'K19', 'Overlay, pavés : ATIS RX à CW QSO Auto'), ('k20', 'K20', 'Overlay, pavés : CW Trainer à QR Map'), ('k21', 'K21', 'Overlay, pavés : Resistor à ToneCall'), ('k22', 'K22', 'Overlay, pavés : applications des utilisateurs'), ('k23', 'K23', 'M5Stack et K1Viewer : un écran déporté'), ('k24', 'K24', 'Module Bluetooth de la carte Si4732')]),
     (12, [('p01', 'P01', 'UV-K10 Pro : première annexe, à compléter')]),
     (10, [('diy01', 'DIY01', "Antennes à fabriquer : vue d'ensemble"), ('diy02', 'DIY02', 'Baluns et ununs'), ('diy03', 'DIY03', 'Dipôle en V'), ('diy04', 'DIY04', "Verticale quart d'onde"), ('diy05', 'DIY05', 'J-pole'), ('diy06', 'DIY06', 'Fil demi-onde (EFHW)'), ('diy07', 'DIY07', 'CJU (boucle et tige)'), ('diy08', 'DIY08', 'IOio (EA4CYQ)'), ('diy09', 'DIY09', "SATCOM d'EA1HBX"), ('diy10', 'DIY10', 'Turnstiles I6IBE et TarSat STE'), ('diy11', 'DIY11', 'Radio AM de survie : diode et transistor'), ('diy12', 'DIY12', 'Radio multibande : AM, ondes courtes, BLU et CW'), ('diy13', 'DIY13', 'Radio FM / AM / OC avec Si4732 et ESP32'), ('diy14', 'DIY14', "M5Stack : des modules ESP32 prêts à l'emploi"), ('diy15', 'DIY15', 'ATS Mini (V4) : récepteur Si4732 et firmwares'), ('diy16', 'DIY16', 'Alimentation autonome : batteries et solaire'), ('diy17', 'DIY17', 'Batterie 12 V avec des cellules 18650'), ('diy18', 'DIY18', 'Paddle CW à fabriquer'), ('diy19', 'DIY19', 'Pont de mesure du ROS'), ('diy20', 'DIY20', 'Câble de programmation pour UV-K1 et UV-K5 V3')]),
@@ -24,6 +24,17 @@ if MAN:
     FICHES.append((13, [('m01', 'M01', 'Manuel Sonic (Robby69400)'), ('m02', 'M02', 'Manuel GOGUFW (Gogu-Qs)'), ('m03', 'M03', 'Manuel Brass (ex-NR7Y CW)'), ('m04', 'M04', 'Manuel Falcon 4K'), ('m05', 'M05', 'Notice TarSat STE (Robin Couton)'), ('m06', 'M06', 'Tutoriel IOTCU : carte Si4732 et Bluetooth'), ('m07', 'M07', 'Manuel Karina (autumn rain)')]))
 
 INDEX = [
+    ('Radioastronomie : Soleil, Jupiter, hydrogène, pulsars', ['47']),
+    ('Radio naturelle VLF : sifflements, tweeks, chœur de l\'aube, SID', ['47']),
+    ('JT65, MSK144, MFSK16', ['29']),
+    ('OFDM, DSSS (étalement de spectre)', ['29']),
+    ('NDB (radiophare non directionnel)', ['18']),
+    ('SELCAL (appel sélectif des avions)', ['17']),
+    ('SITOR-A, AMTOR', ['20']),
+    ('TPMS : capteurs des pneus', ['22', 'K17']),
+    ('QRN, QSB, fading, aurore, météores, EME', ['1']),
+    ('UVB-76, balises à une lettre, CODAR, STANAG, Link-11', ['43']),
+    ('CubeSat, ISS, Doppler, Spoutnik', ['41']),
     ('Si4732 : modification, carte IOTCU, firmware', ['K06', 'K16']),
     ('Bluetooth (module, SPP, casque)', ['K24']),
     ('K1WEB, IOTCU', ['K06', 'K16', 'K24']),
@@ -33,7 +44,7 @@ INDEX = [
     ('M5Stack, K1Viewer, Cardputer, Tab5', ['K23', 'DIY14']),
     ('Grove, ESP32, ESP Launchpad, M5Burner', ['DIY13', 'DIY14']),
     ('ChannelBook (application)', ['K17']),
-    ('Alphabet phonétique, Morse', ['48']),
+    ('Alphabet phonétique, Morse', ['49']),
     ('Analyseur de spectre (F + 5)', ['K08']),
     ('Spectre des ondes : son, radio, lumière', ['1']),
     ('Régions IARU / UIT', ['11', '12']),
@@ -67,14 +78,14 @@ INDEX = [
     ('CB, PMR446, LPD433, LoRa', ['13']),
     ('Clé RTL-SDR', ['3']),
     ('Si4732 (récepteur HF)', ['3', 'K06', 'DIY13', 'DIY15']),
-    ('Code Q, RST, code CB (codes 10)', ['48']),
-    ('CW', ['5', '42', '48']),
+    ('Code Q, RST, code CB (codes 10)', ['49']),
+    ('CW', ['5', '42', '49']),
     ('DSC', ['20']),
     ('FT8, FT4, PSK31', ['29']),
     ('Fax météo (radiofax)', ['38']),
     ('Firmwares (Fusion, Labs, Brass, Falcon, Sonic, GOGUFW)', ['K03']),
     ('ILS', ['18']),
-    ('Indicatifs radioamateur', ['48']),
+    ('Indicatifs radioamateur', ['49']),
     ('Images dans le spectre', ['40']),
     ('METAR, météo aéronautique', ['14']),
     ('MMSI, MID', ['20']),
@@ -193,7 +204,7 @@ def _index(only_local, part="book"):
         ('Yagi portative, QFH, discône', ['DIY01']), ('ADRASEC', ['R01']), ('CRR, VHF marine, MMSI', ['R01', '20']),
         ('RRF, ANTARES, INPT', ['27']), ('Balises de deuxième génération (SGB)', ['28']),
         ('BeiDou, EGNOS, SBAS', ['26']), ('SFI, indice K, ligne grise', ['1']),
-        ('Paddle, manipulateur CW à fabriquer, interface prise micro', ['DIY18']), ('Pont de mesure du ROS (return-loss bridge)', ['DIY19']), ('Câble de programmation (USB-C, double jack type Kenwood, module USB-série)', ['DIY20']), ('Kit hors ligne, UV Studio sans Internet', ['9']), ('NBEMS, fldigi, flmsg, MT63 : formulaires d\'urgence', ['31']), ('ALE (appel automatique HF)', ['34']), ('HFDL (avions en ondes courtes)', ['17']), ('Décodeurs : logiciels par mode', ['47']), ('QRSS (Morse très lent)', ['30']), ('Packet radio, BBS, Winlink VHF', ['36']), ('Stations de nombres', ['43']), ('WSPR, balises de propagation, NCDXF', ['30']), ('Signaux horaires (DCF77, ALS162, WWV, CHU, RWM)', ['39']), ('Heure exacte sans Internet', ['39']), ('Parasites, brouillages, CPL, radars transhorizon', ['43']), ('Waterfall : reconnaître un signal à l\'œil', ['6']), ('Modulations (AM, BLU, FM, FSK, PSK, OFDM…) en images', ['6']), ('LM317, régulateur réglable', ['57']), ('Préampli HF à JFET (J310), filtre de bande', ['DIY12']), ('Fréquences QRP', ['11', '48']), ('Symboles électroniques, lire un schéma, repères R C L D Q', ['51']), ('Portes logiques (ET, OU, NON)', ['51']), ('Tables de vérité des portes logiques', ['52']), ('Binaire, hexadécimal, octal', ['52']), ('ASCII, table des caractères, CR LF', ['52']), ('UV-K10 Pro', ['P01']), ('UV-K5 V3 (avec UV-K1)', ['3', '4', 'K03', 'K09']),
+        ('Paddle, manipulateur CW à fabriquer, interface prise micro', ['DIY18']), ('Pont de mesure du ROS (return-loss bridge)', ['DIY19']), ('Câble de programmation (USB-C, double jack type Kenwood, module USB-série)', ['DIY20']), ('Kit hors ligne, UV Studio sans Internet', ['9']), ('NBEMS, fldigi, flmsg, MT63 : formulaires d\'urgence', ['31']), ('ALE (appel automatique HF)', ['34']), ('HFDL (avions en ondes courtes)', ['17']), ('Décodeurs : logiciels par mode', ['48']), ('QRSS (Morse très lent)', ['30']), ('Packet radio, BBS, Winlink VHF', ['36']), ('Stations de nombres', ['43']), ('WSPR, balises de propagation, NCDXF', ['30']), ('Signaux horaires (DCF77, ALS162, WWV, CHU, RWM)', ['39']), ('Heure exacte sans Internet', ['39']), ('Parasites, brouillages, CPL, radars transhorizon', ['43']), ('Waterfall : reconnaître un signal à l\'œil', ['6']), ('Modulations (AM, BLU, FM, FSK, PSK, OFDM…) en images', ['6']), ('LM317, régulateur réglable', ['58']), ('Préampli HF à JFET (J310), filtre de bande', ['DIY12']), ('Fréquences QRP', ['11', '49']), ('Symboles électroniques, lire un schéma, repères R C L D Q', ['52']), ('Portes logiques (ET, OU, NON)', ['52']), ('Tables de vérité des portes logiques', ['53']), ('Binaire, hexadécimal, octal', ['53']), ('ASCII, table des caractères, CR LF', ['53']), ('UV-K10 Pro', ['P01']), ('UV-K5 V3 (avec UV-K1)', ['3', '4', 'K03', 'K09']),
     ]
     if part == "uvk" or (DOC == "all" and not only_local):
         import c15 as _c15
@@ -261,7 +272,7 @@ def story_annex(part):
     s += [H("Comment utiliser cette annexe")]
     s += Bul([
         "<b>Elle fait partie du même fichier que le livre</b>, à la suite du livre, et a sa propre numérotation de pages et sa propre version (en bas de page). On peut la découper pour l'imprimer ou l'emporter seule : elle commence à sa page de titre et finit à sa 4e de couverture (tableau « Les parties de ce fichier », dans le sommaire du livre).",
-        "<b>Garde le livre à côté.</b> Les fiches à numéro simple (1 à 60), les fiches DIY01 à DIY20 et les fiches R01 et R02 (réglementation) sont dans la partie Livre ; " +
+        "<b>Garde le livre à côté.</b> Les fiches à numéro simple (1 à 61), les fiches DIY01 à DIY20 et les fiches R01 et R02 (réglementation) sont dans la partie Livre ; " +
         {"pro": "les fiches K01 à K24 dans l'annexe UV-K1 / UV-K5 V3 ; les manuels M01 à M07 dans l'annexe Manuels.",
          "man": "les fiches K01 à K24 (dont les fiches de chaque firmware) dans l'annexe UV-K1 / UV-K5 V3 ; la fiche P01 dans l'annexe UV-K10 Pro.",
          "uvk": "les manuels complets des firmwares (M01 à M07) dans l'annexe Manuels."}[part] if (part == "pro" or "pro" in PARTS) else {"man": "les fiches K01 à K24 (dont les fiches de chaque firmware) dans l'annexe UV-K1 / UV-K5 V3.", "uvk": "les manuels complets des firmwares (M01 à M07) dans l'annexe Manuels."}[part],
@@ -271,7 +282,7 @@ def story_annex(part):
     ])
     s += [PageBreak(), H("Sommaire de l'annexe")]
     s += _somm(lst)
-    s += [Paragraph(f"Pages de cette annexe. <b>Livre</b> : fiches 1 à 60, DIY01 à DIY20, R01 et R02, crédits (début du fichier). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).", st_f)]
+    s += [Paragraph(f"Pages de cette annexe. <b>Livre</b> : fiches 1 à 61, DIY01 à DIY20, R01 et R02, crédits (début du fichier). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).", st_f)]
     if part == "uvk":
         s += [PageBreak(), H("Index de l'annexe")]
         s += [P("Seuls les sujets traités dans cette annexe sont repris ; l'index complet est dans le livre.", st_cap)]
@@ -320,7 +331,7 @@ def story_book():
     s += [H("Chapitres et annexes")]
     s += Bul([
         "<b>Chapitres 1 à 8</b> : l'écoute (bases, bandes, aviation, mer, sondes, urgences, modes DATA, langage radio). Ils valent pour toute l'Europe (région 1 de l'UIT) ; les pages « Régions 2 et 3 » de la fiche 12 donnent les bandes des autres régions.",
-        "<b>Chapitre 9 : Aller plus loin</b> : l'électronique pratique (fiches 49 à 60). Les montages du DIY y renvoient pour approfondir.",
+        "<b>Chapitre 9 : Aller plus loin</b> : l'électronique pratique (fiches 50 à 61). Les montages du DIY y renvoient pour approfondir.",
         "<b>Chapitre 10 : DIY, antennes, radios, énergie (fiches DIY01 à DIY20)</b> : ce qu'on peut fabriquer, de l'antenne à la batterie, et les modules M5Stack (fiche DIY14).",
         "<b>Rubrique R : Réglementation et émission (fiches R01 et R02)</b>, après le chapitre 10. <b>Elle dépend du pays</b> : licences, bandes libres, puissances et procédures changent d'un pays à l'autre ; elle décrit la France. Chacun est libre de la garder ou de la remplacer par celle de son pays ; les autres fiches n'en dépendent pas.",
         "Puis les <b>Crédits</b> et les <b>Notes à la future IA</b>, qui ferment la partie Livre.",
@@ -347,7 +358,7 @@ def story_book():
         ["Savoir quoi faire si j'entends une détresse", "27, 28"],
         ["Décoder du numérique ou des images", "29 à 41"],
         ["Trouver l'origine d'un signal", "42, 44"],
-        ["Comprendre l'électronique d'un montage", "49 à 60"],
+        ["Comprendre l'électronique d'un montage", "50 à 61"],
         ["Flasher, sauvegarder, installer des applications", "4, 8, 9, K03"],
         ["Savoir si et comment je peux émettre", "R01"],
         ["Préparer un plan de communication de crise", "R02"],

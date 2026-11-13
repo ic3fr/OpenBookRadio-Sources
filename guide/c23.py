@@ -45,5 +45,5 @@ def story():
         "<b>Écoute avant tout</b> : économise la batterie en réduisant le rétroéclairage et le volume, en coupant ce qui n'est pas utile, et en veillant seulement aux heures du plan (fiche R02).",
     ])
     s += [P("Pour fabriquer une batterie 12 V avec des cellules 18650 (bornes de moto, USB, afficheur), voir la fiche DIY17."), Sp(3)] + NotesBox(3, "Notes personnelles (batteries possédées, panneaux, consommation mesurée)")
-    s += [P("Pour approfondir : formules de puissance et d'énergie (fiche 49), ponts de diodes et chargeur à dynamo (fiche 57), mesurer une batterie (fiche 58).", st_cap)]
+    s += [P("Pour approfondir : formules de puissance et d'énergie (fiche 50), ponts de diodes et chargeur à dynamo (fiche 58), mesurer une batterie (fiche 59).", st_cap)]
     return s

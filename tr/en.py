@@ -22,7 +22,7 @@ O = {
 21: "Transfers a channel's settings between compatible radios over the air",
 23: "Listens to FM broadcast stations",
 25: "Browses memory channels by scan list, by letter or by number, then sets the VFO to the chosen channel. Needs V7 (API 4)",
-27: "Decodes carrier telegraphy (A1A) with crystal correction and USB listening (sheet 48)",
+27: "Decodes carrier telegraphy (A1A) with crystal correction and USB listening (sheet 49)",
 28: "CW Keyer (transmit)",
 29: "Sends Morse by hand with the PTT or the side keys (sheets 39 and A41)",
 30: "CW Mem (transmit)",

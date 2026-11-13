@@ -22,7 +22,7 @@ O = {
 21: "Przesyła drogą radiową ustawienia kanału między zgodnymi radiotelefonami",
 23: "Odbiór stacji radiowych FM",
 25: "Przegląda kanały pamięci według listy skanowania, litery lub numeru, potem ustawia VFO na wybrany kanał. Wymaga V7 (API 4)",
-27: "Dekoduje telegrafię z nośną (A1A) z korekcją kwarcu i odsłuchem USB (karta 48)",
+27: "Dekoduje telegrafię z nośną (A1A) z korekcją kwarcu i odsłuchem USB (karta 49)",
 28: "CW Keyer (nadawanie)",
 29: "Nadaje Morse'a ręcznie przyciskiem PTT lub klawiszami bocznymi (karty 39 i A41)",
 30: "CW Mem (nadawanie)",

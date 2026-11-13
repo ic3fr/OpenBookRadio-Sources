@@ -27,7 +27,7 @@ def story():
     s += [H("Devenir radioamateur")]
     s += Bul([
         "<b>Examen</b> : questions de réglementation et de technique passées auprès de l'ANFR ; une fois le certificat obtenu, un <b>indicatif</b> personnel est attribué et donne le droit d'émettre sur les bandes radioamateur (fiche 11).",
-        "<b>Ce que ça ouvre</b> : le VHF/UHF (2 m et 70 cm) en FM avec relais et APRS (fiche 35), la HF en phonie, en CW (fiche 48) et en modes numériques (fiche 29), les satellites. Puissance et sous-bandes dépendent de la classe de licence.",
+        "<b>Ce que ça ouvre</b> : le VHF/UHF (2 m et 70 cm) en FM avec relais et APRS (fiche 35), la HF en phonie, en CW (fiche 49) et en modes numériques (fiche 29), les satellites. Puissance et sous-bandes dépendent de la classe de licence.",
         "<b>Pourquoi le préparer maintenant</b> : c'est la seule voie légale pour émettre sur les bandes radioamateur : en VHF/UHF avec une radio comme l'UV-K1 (qui ne fait que recevoir en HF), et en HF avec un émetteur-récepteur HF. Les réseaux de secours radioamateurs (3760, 7110 et 14 300 kHz) sont déjà organisés (fiche 27).",
     ])
     s += [H("Deux autres voies : l'ADRASEC et la VHF marine")]
@@ -56,7 +56,7 @@ def story():
     s += [H("Bonne pratique à l'émission")]
     s += Bul([
         "<b>Écoute avant d'émettre</b> : la fréquence est-elle libre ? En AM et BLU, patiente quelques secondes.",
-        "<b>Court et clair</b> : qui j'appelle, qui je suis, ce que je veux. Épelle avec l'alphabet phonétique (fiche 48) ce qui est important (noms, indicatifs, coordonnées).",
+        "<b>Court et clair</b> : qui j'appelle, qui je suis, ce que je veux. Épelle avec l'alphabet phonétique (fiche 49) ce qui est important (noms, indicatifs, coordonnées).",
         "<b>Mots-clés</b> : « ICI » (je suis), « À VOUS » (j'attends), « REÇU » (j'ai compris), « RÉPÈTE » (redis), « TERMINÉ » (fin d'échange).",
         "<b>Discrétion</b> : pas de noms privés ni de lieux sensibles sur une fréquence ouverte à tous ; la radio est publique.",
         "<b>Puissance minimale</b> : juste ce qu'il faut pour être entendu : tu économises la batterie (fiche DIY16) et tu gênes moins les autres.",

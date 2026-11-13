@@ -27,7 +27,7 @@
 "ChannelBook",
 "Parcourt les canaux mémoire par liste de scan, par lettre ou par numéro, puis règle le VFO sur le canal choisi. Demande la V7 (API 4)",
 "CW Decode",
-"Décode la télégraphie par porteuse (A1A) avec correction de quartz et écoute USB (fiche 48)",
+"Décode la télégraphie par porteuse (A1A) avec correction de quartz et écoute USB (fiche 49)",
 "CW Keyer (émission)",
 "Envoie du Morse à la main avec le PTT ou les touches latérales (fiches 39 et A41)",
 "CW Mem (émission)",

@@ -54,7 +54,7 @@ def story():
     s += [KeepTogether([Tab([["Nuages", "Couverture"], ["FEW", "1 à 2 huitièmes"], ["SCT", "3 à 4 huitièmes"], ["BKN", "5 à 7 huitièmes"], ["OVC", "8 huitièmes (couvert)"]], [1, 2]),]), Sp(3),
           Tab([["Code", "Phénomène"], ["RA / DZ", "Pluie / bruine"], ["SN", "Neige"], ["FG / BR", "Brouillard / brume"], ["TS / SH", "Orage / averse"]], [1, 2]),
           Sp(3),
-          P("Intensité : « - » faible, « + » fort (ex. +RA = forte pluie). TAF : prévision sur 9 à 30 h, avec BECMG (évolution), TEMPO (temporaire), PROB30 / PROB40 (probabilité). Codes Q aéronautiques : QNH, QFE, QFU, QDM, QDR (fiche 48).")]
+          P("Intensité : « - » faible, « + » fort (ex. +RA = forte pluie). TAF : prévision sur 9 à 30 h, avec BECMG (évolution), TEMPO (temporaire), PROB30 / PROB40 (probabilité). Codes Q aéronautiques : QNH, QFE, QFU, QDM, QDR (fiche 49).")]
     s += [H("Militaire")]
     s += Bul([
         "Bande UHF 225 - 400 MHz en AM : exercices, patrouilles, ravitaillement en vol, bases aériennes. Les fréquences sont publiées dans l'AIP militaire et dans des bases d'amateurs d'écoute.",
@@ -327,6 +327,19 @@ def story():
         "<b>Ce qu'on entend</b> : le Morse d'identification à 1020 Hz, parfois une voix. Les 30 Hz et le 9960 Hz ne s'entendent pas (le premier est trop grave, le second est filtré) ; ils se voient dans une analyse FFT de l'audio.",
         "<b>Ce qu'on retire</b> : l'identification permet de reconnaître la balise (les lettres figurent sur les cartes aéronautiques) et donc d'estimer ta distance à un aéroport ou à une route aérienne.",
     ])
+    s += [H("La balise NDB : le plus ancien radiophare")]
+    s += [P("Le <b>NDB</b> (Non-Directional Beacon, radiophare non directionnel) émet une porteuse en ondes longues et moyennes, dans toutes les directions. "
+            "Dans l'avion, le radiocompas (<b>ADF</b>) tourne son antenne cadre vers la balise et indique simplement « elle est par là ». Beaucoup ont fermé, mais il en reste des centaines en Europe, "
+            "et chercher les plus lointaines est un loisir à part entière (le « NDB DX »).")]
+    s += [Tab([
+        ["Point", "Détail"],
+        ["Fréquences", "190 à 535 kHz en général (en Europe surtout 255 à 526,5 kHz) ; quelques-unes au-dessus de 1600 kHz près des côtes"],
+        ["Signal", "Porteuse continue ; identification de 2 ou 3 lettres en Morse, par une tonalité de 400 ou 1020 Hz modulée en AM (classe A2A), répétée toutes les 10 à 30 s"],
+        ["Sur le waterfall", "Un trait fixe (la porteuse) avec, de chaque côté, deux petits traits qui s'allument au rythme du Morse, à ±400 ou ±1020 Hz"],
+        ["Écouter", "AM, ou BLU / CW un peu à côté de la porteuse pour entendre le Morse en bip ; UV-K1 avec le Si4732 (fiche K06, ondes longues), clé SDR en échantillonnage direct (fiche 3), boucle ou fil long"],
+        ["Identifier", "Les lettres et la fréquence se retrouvent dans les listes en ligne (par exemple rxdx.org, à vérifier) et sur les cartes aéronautiques"],
+    ], [1.4, 6.6]), Sp(2),
+        P("Portée : de 50 à plusieurs centaines de kilomètres, bien plus la nuit en hiver, quand l'onde de ciel revient (fiche 1).", st_cap)]
     s += [H("Recevoir et observer l'ILS"), Tab([
         ["Besoin", "Détail"],
         ["Récepteur", "Clé RTL-SDR, en mode AM (fiche 3)"],

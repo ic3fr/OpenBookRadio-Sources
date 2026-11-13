@@ -4,7 +4,7 @@ from lib import *
 
 def story():
     s = []
-    s += Fiche("48", 7, "48", "Morse, alphabet, codes Q et CB, préfixes", "Aide-mémoire du radioamateur et de l'écouteur", "de mémoire, à vérifier")
+    s += Fiche("49", 7, "49", "Morse, alphabet, codes Q et CB, préfixes", "Aide-mémoire du radioamateur et de l'écouteur", "de mémoire, à vérifier")
     L = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
     mo = ["•—", "—•••", "—•—•", "—••", "•", "••—•", "——•", "••••", "••", "•———", "—•—", "•—••", "——",
           "—•", "———", "•——•", "——•—", "•—•", "•••", "—", "••—", "•••—", "•——", "—••—", "—•——", "——••"]

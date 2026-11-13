@@ -37,6 +37,15 @@ def hfdl():
         "<b>Où chercher</b> : les bandes aéronautiques HF (vers 5,5 · 6,6 · 8,9 · 10,0 · 11,3 · 13,3 · 17,9 MHz). La nuit, les basses fréquences ; le jour, les hautes.",
         "<b>À l'oreille</b> : un chuintement de modem qui part et revient, plus large qu'un signal BLU. Sur le waterfall, il ressemble à un petit radar, en plus étroit (fiche 43).",
     ])
+    s += [H("SELCAL : l'appel sélectif des avions en ondes courtes")]
+    s += [P("Au-dessus des océans, l'équipage ne garde pas la radio HF en écoute : le souffle serait insupportable pendant des heures. Le centre de contrôle (Shanwick, Gander, Santa Maria…) "
+            "envoie un <b>code SELCAL</b> de quatre lettres, propre à l'avion ; le décodeur de bord fait sonner un carillon dans le cockpit, et le pilote répond en voix.")]
+    s += Bul([
+        "<b>Le signal</b> : deux paires de tonalités <b>jouées ensemble</b>, 1 s chacune, séparées de 0,2 s. Exemple : code « AB-CD » = tons A et B pendant 1 s, silence, puis C et D pendant 1 s.",
+        "<b>Les 16 tons</b> (lettres A à S, sans I, N, O) vont de 312,6 Hz (A) à 1479,1 Hz (S), en progression régulière (environ +11 % par lettre). Sur le waterfall : deux paires de traits courts, l'une sous l'autre.",
+        "<b>Où l'entendre</b> : sur les fréquences voix HF aéronautiques en USB (par exemple Shanwick vers 2899, 5616 et 8864 kHz, à vérifier), souvent juste avant « Speedbird 123, Shanwick… ». Le SELCAL sert aussi en VHF AM.",
+        "<b>Décoder</b> : à l'oreille, un double « bip-bip » grave puis aigu ; logiciels de décodage des tonalités (MultiPSK, ou un simple affichage de spectre). Ne pas confondre avec le <b>Selcall</b> CCIR des radios professionnelles (fiche 33), qui envoie ses tonalités une à une.",
+    ])
     s += [Note("La loi.", "Comme pour l'ACARS, écouter est toléré, mais le contenu des messages relève du secret des correspondances : ne publie ni ne partage ce que tu décodes, à part les positions déjà publiques.")]
     s += [Sp(2), P("Sources : documentation Airframes (« Introduction to HFDL », liste des stations sol) ; Signal Identification Wiki (HFDL). Consultés le 7 novembre 2026. Fréquences des bandes aéronautiques de mémoire, à vérifier.", st_cap)]
     return s
@@ -117,15 +126,15 @@ def ale():
 
 def decodeurs():
     s = []
-    s += Fiche("47", 6, "47", "Décodeurs : quel logiciel pour quel mode",
+    s += Fiche("48", 6, "48", "Décodeurs : quel logiciel pour quel mode",
                "Le tableau à garder dans le kit : quel programme décode quoi, sur quel système, et s'il marche sans Internet", VP)
     s += [Note("En bref.",
                "Presque tous les modes du chapitre se décodent avec des <b>logiciels libres et gratuits</b> qui marchent <b>sans Internet</b>. "
                "Télécharge-les avant d'en avoir besoin et range les installateurs sur la clé du kit hors ligne (fiche 9). Seules les cartes (avions, bateaux, APRS) demandent des fonds de carte enregistrés à l'avance.")]
     s += [Tab([
         ["Mode", "Windows", "Linux / Mac", "Android", "Fiche"],
-        ["CW, RTTY, PSK, Olivia, MT63, Hell, NAVTEX", "fldigi, MultiPSK", "fldigi", "AndFlmsg (MT63, Olivia…)", "29, 32, 48"],
-        ["FT8, FT4, WSPR", "WSJT-X, JTDX", "WSJT-X", "FT8CN", "29, 30"],
+        ["CW, RTTY, PSK, Olivia, MFSK16, MT63, Hell, NAVTEX, SITOR", "fldigi, MultiPSK", "fldigi", "AndFlmsg (MT63, Olivia…)", "20, 29, 32, 49"],
+        ["FT8, FT4, WSPR, JT65, MSK144, Q65", "WSJT-X, JTDX", "WSJT-X", "FT8CN", "29, 30"],
         ["JS8", "JS8Call", "JS8Call", "–", "29"],
         ["NBEMS (formulaires)", "fldigi + flmsg", "fldigi + flmsg", "AndFlmsg", "31"],
         ["SSTV", "MMSSTV", "QSSTV", "Robot36", "37"],
@@ -136,11 +145,12 @@ def decodeurs():
         ["ADS-B", "readsb / dump1090 (via WSL), Virtual Radar Server", "readsb, dump1090", "–", "15"],
         ["ACARS, VDL2, HFDL", "acarsdec, PC-HFDL", "acarsdec, dumpvdl2, dumphfdl", "–", "16, 17"],
         ["AIS", "AIS-catcher", "AIS-catcher", "–", "19"],
-        ["Capteurs 433 MHz", "rtl_433", "rtl_433", "–", "22"],
+        ["Capteurs 433 MHz, pneus (TPMS)", "rtl_433", "rtl_433", "–", "22"],
         ["Radiosondes", "SondeMonitor", "radiosonde_auto_rx", "–", "21"],
-        ["Satellites météo (Meteor LRPT)", "SatDump", "SatDump", "SatDump", "41"],
+        ["Satellites météo (Meteor LRPT), CubeSat", "SatDump, gr-satellites", "SatDump, gr-satellites", "SatDump", "41"],
         ["ALE", "PC-ALE, MARS-ALE, MultiPSK", "Black Cat ALE (Mac)", "–", "34"],
-        ["DRM (radio numérique OC)", "DREAM", "DREAM", "–", "12"],
+        ["DRM (radio numérique OC)", "DREAM", "DREAM", "–", "12, 29"],
+        ["Radioastronomie, VLF, SID (spectre et moyenne)", "Spectrum Lab, SDR++", "SDR++, GNU Radio, Audacity", "–", "47"],
         ["Récepteur SDR (pour tout le reste)", "SDR++, SDR#", "SDR++, GQRX, SDRangel", "SDRangel, SDR++", "3"],
     ], [2.3, 1.9, 1.8, 1.2, 0.8])]
     s += [H("Conseils")]

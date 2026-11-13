@@ -22,7 +22,7 @@ O = {
 21: "Überträgt die Einstellungen eines Kanals per Funk zwischen kompatiblen Geräten",
 23: "Empfängt UKW-Rundfunksender",
 25: "Durchblättert die Speicherkanäle nach Scanliste, Buchstabe oder Nummer und stellt den VFO auf den gewählten Kanal. Benötigt V7 (API 4)",
-27: "Dekodiert Telegrafie mit Träger (A1A), mit Quarzkorrektur und USB-Abhören (Blatt 48)",
+27: "Dekodiert Telegrafie mit Träger (A1A), mit Quarzkorrektur und USB-Abhören (Blatt 49)",
 28: "CW Keyer (Senden)",
 29: "Sendet Morse von Hand mit der PTT oder den Seitentasten (Blätter 39 und A41)",
 30: "CW Mem (Senden)",

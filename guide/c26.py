@@ -73,5 +73,5 @@ def story():
         "<b>Stockage</b> : autour de 3,7 V par cellule (50 % de charge) au frais, et contrôle la tension de temps en temps.",
     ])
     s += [Sp(3)] + NotesBox(4, "Notes personnelles (cellules testées, capacité mesurée, BMS utilisé, mesures de consommation)")
-    s += [P("Pour approfondir : formules de base (fiche 49), diviseur de tension et thermistance (fiches 49 et 53), soudure (fiche 59), cellules de récupération (fiche 60).", st_cap)]
+    s += [P("Pour approfondir : formules de base (fiche 50), diviseur de tension et thermistance (fiches 50 et 54), soudure (fiche 60), cellules de récupération (fiche 61).", st_cap)]
     return s

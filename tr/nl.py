@@ -22,7 +22,7 @@ O = {
 21: "Zet via de radio de instellingen van een kanaal over tussen compatibele toestellen",
 23: "Luistert naar FM-omroepzenders",
 25: "Doorloopt de geheugenkanalen per scanlijst, letter of nummer en zet de VFO op het gekozen kanaal. Vereist V7 (API 4)",
-27: "Decodeert telegrafie met draaggolf (A1A) met kristalcorrectie en USB-meeluisteren (blad 48)",
+27: "Decodeert telegrafie met draaggolf (A1A) met kristalcorrectie en USB-meeluisteren (blad 49)",
 28: "CW Keyer (zenden)",
 29: "Seint Morse met de hand met de PTT of de zijtoetsen (bladen 39 en A41)",
 30: "CW Mem (zenden)",

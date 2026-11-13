@@ -1559,9 +1559,9 @@
 "STEP",
 "STEP"
 ],
-"37603815ec21": [
-"20 résistances de 1 kΩ en parallèle = 50 Ω : une charge fictive (fiche 58)",
-"20 resistors of 1 kΩ in parallel = 50 Ω: a dummy load (sheet 58)"
+"c6a4ed2391e6": [
+"20 résistances de 1 kΩ en parallèle = 50 Ω : une charge fictive (fiche 59)",
+"20 resistors of 1 kΩ in parallel = 50 Ω: a dummy load (sheet 59)"
 ],
 "0ca820607f48": [
 "<b>Ce que ça fait</b> : ça trie, ça ne protège pas. Une radio sans CTCSS (ou avec un autre ton) qui est réglée sur la fréquence entend tout, sauf si son propre squelch est réglé sur un ton.",
@@ -1587,9 +1587,9 @@
 "LoRa APRS",
 "LoRa APRS"
 ],
-"cc0d334ad11f": [
-"Un fil de λ/2 alimenté par le bout présente une impédance très élevée, environ 2500 Ω. Le tore la ramène vers 50 Ω avec un rapport de spires de 1 à 7 : 3 spires et 21 spires conviennent du 80 m au 10 m (2 et 14 spires seulement à partir du 40 m : calcul dans la fiche 55).",
-"A λ/2 wire fed at the end has a very high impedance, about 2500 Ω. The toroid brings it down to 50 Ω with a turns ratio of 1 to 7: 3 turns and 21 turns work from 80 m to 10 m (2 and 14 turns only from 40 m up: calculation in sheet 55)."
+"522a516e320c": [
+"Un fil de λ/2 alimenté par le bout présente une impédance très élevée, environ 2500 Ω. Le tore la ramène vers 50 Ω avec un rapport de spires de 1 à 7 : 3 spires et 21 spires conviennent du 80 m au 10 m (2 et 14 spires seulement à partir du 40 m : calcul dans la fiche 56).",
+"A λ/2 wire fed at the end has a very high impedance, about 2500 Ω. The toroid brings it down to 50 Ω with a turns ratio of 1 to 7: 3 turns and 21 turns work from 80 m to 10 m (2 and 14 turns only from 40 m up: calculation in sheet 56)."
 ],
 "0cd834950193": [
 "Structure d'un appel de détresse (dans l'ordre)",
@@ -2591,9 +2591,9 @@
 "QSA",
 "QSA"
 ],
-"f6fea0eb4c70": [
-"<b>Sens</b> : la bague marque la cathode. Au multimètre en mode diode : 0,2 à 0,7 V dans un sens, rien dans l'autre (fiche 58).",
-"<b>Direction</b>: the ring marks the cathode. On a multimeter in diode mode: 0.2 to 0.7 V one way, nothing the other way (sheet 58)."
+"8890bc4ec814": [
+"<b>Sens</b> : la bague marque la cathode. Au multimètre en mode diode : 0,2 à 0,7 V dans un sens, rien dans l'autre (fiche 59).",
+"<b>Direction</b>: the ring marks the cathode. On a multimeter in diode mode: 0.2 to 0.7 V one way, nothing the other way (sheet 59)."
 ],
 "1596f2d13a6c": [
 "Son distordu ou saturé",
@@ -3511,9 +3511,9 @@
 "Mélangeurs, multiplexeur, ADC",
 "Mixers, multiplexer, ADC"
 ],
-"10520c8a0c08": [
-"Lissage d'alimentation (fiche 57), réservoir",
-"Power supply smoothing (sheet 57), reservoir"
+"782569dd39aa": [
+"Lissage d'alimentation (fiche 58), réservoir",
+"Power supply smoothing (sheet 58), reservoir"
 ],
 "1c0d68cf437a": [
 "calculs, montages à valider",
@@ -3679,9 +3679,9 @@
 "Avec un Arduino 5 V, passe par un adaptateur de niveau pour l'I2C",
 "With a 5 V Arduino, use a level shifter for the I2C"
 ],
-"82720ee3a423": [
-"Pour approfondir : résonance (fiche 50), condensateurs (fiche 54), bobines (fiche 55), diodes et transistors (fiche 56).",
-"To go deeper: resonance (sheet 50), capacitors (sheet 54), coils (sheet 55), diodes and transistors (sheet 56)."
+"5c055cd7c7b5": [
+"Pour approfondir : résonance (fiche 51), condensateurs (fiche 55), bobines (fiche 56), diodes et transistors (fiche 57).",
+"To go deeper: resonance (sheet 51), capacitors (sheet 55), coils (sheet 56), diodes and transistors (sheet 57)."
 ],
 "1d1162316fd6": [
 "7038,6",
@@ -4039,9 +4039,9 @@
 "Le montage de Guanella met deux lignes 1:1 en parallèle à l'entrée et en série à la sortie. La tension double, le courant diminue de moitié : l'impédance est multipliée par 4.",
 "The Guanella circuit puts two 1:1 lines in parallel at the input and in series at the output. The voltage doubles, the current halves: the impedance is multiplied by 4."
 ],
-"eebc987feb37": [
-"tore FT140-43 ou FT240-43 ; 3 spires / 21 spires pour le 80 m, 2 / 14 possibles à partir du 40 m (calcul : fiche 55)",
-"FT140-43 or FT240-43 toroid; 3 turns / 21 turns for 80 m, 2 / 14 possible from 40 m up (calculation: sheet 55)"
+"225443681b5f": [
+"tore FT140-43 ou FT240-43 ; 3 spires / 21 spires pour le 80 m, 2 / 14 possibles à partir du 40 m (calcul : fiche 56)",
+"FT140-43 or FT240-43 toroid; 3 turns / 21 turns for 80 m, 2 / 14 possible from 40 m up (calculation: sheet 56)"
 ],
 "1f857e9f1b31": [
 "Notes personnelles (tores achetés, spires réelles, mesures)",
@@ -4615,9 +4615,9 @@
 "222,100 (appel SSB/CW)",
 "222.100 (SSB/CW calling)"
 ],
-"0c111612d947": [
-"Calcule P = R × I² (fiche 49) et prends au moins le double : 1/4 W pour les petits signaux, 1 à 5 W pour une charge fictive ou une alimentation",
-"Work out P = R × I² (sheet 49) and take at least double: 1/4 W for small signals, 1 to 5 W for a dummy load or a power supply"
+"1c321ed6d62f": [
+"Calcule P = R × I² (fiche 50) et prends au moins le double : 1/4 W pour les petits signaux, 1 à 5 W pour une charge fictive ou une alimentation",
+"Work out P = R × I² (sheet 50) and take at least double: 1/4 W for small signals, 1 to 5 W for a dummy load or a power supply"
 ],
 "24194f422c9d": [
 "Flash Map (application) montre aussi les registres de sécurité de la flash.",
@@ -4791,9 +4791,9 @@
 "HF en USB (longue portée) ou VHF selon les pays",
 "HF in USB (long range) or VHF depending on the country"
 ],
-"2d826cb7b336": [
-"Pour approfondir : formules de puissance et d'énergie (fiche 49), ponts de diodes et chargeur à dynamo (fiche 57), mesurer une batterie (fiche 58).",
-"To go further: power and energy formulas (sheet 49), diode bridges and dynamo charger (sheet 57), measuring a battery (sheet 58)."
+"117c910fd014": [
+"Pour approfondir : formules de puissance et d'énergie (fiche 50), ponts de diodes et chargeur à dynamo (fiche 58), mesurer une batterie (fiche 59).",
+"To go further: power and energy formulas (sheet 50), diode bridges and dynamo charger (sheet 58), measuring a battery (sheet 59)."
 ],
 "255dbb243556": [
 "Depuis F4HWN v6 : emplacements, mémoire flash, changement de firmware",
@@ -5939,9 +5939,9 @@
 "Liste non exhaustive : l'usage varie selon les compagnies.",
 "Not a complete list: usage varies between airlines."
 ],
-"53957c7df63a": [
-"<b>En bref.</b> Quand on ne peut plus rien acheter, les appareils hors service deviennent un magasin. Débranche toujours l'appareil depuis longtemps, décharge les condensateurs (fiche 54), dessoude proprement (fiche 59) et teste chaque pièce avant de la réutiliser (fiche 58).",
-"<b>In short.</b> When you can no longer buy anything, broken devices become a shop. Always unplug the device long beforehand, discharge the capacitors (sheet 54), desolder cleanly (sheet 59) and test each part before reusing it (sheet 58)."
+"da0f79590c9b": [
+"<b>En bref.</b> Quand on ne peut plus rien acheter, les appareils hors service deviennent un magasin. Débranche toujours l'appareil depuis longtemps, décharge les condensateurs (fiche 55), dessoude proprement (fiche 60) et teste chaque pièce avant de la réutiliser (fiche 59).",
+"<b>In short.</b> When you can no longer buy anything, broken devices become a shop. Always unplug the device long beforehand, discharge the capacitors (sheet 55), desolder cleanly (sheet 60) and test each part before reusing it (sheet 59)."
 ],
 "2e5051815a2f": [
 "Reprise après un signal",
@@ -6635,9 +6635,9 @@
 "Antennes plus grandes, résistant mieux à la pluie.",
 "Larger dishes, better resistance to rain."
 ],
-"75376e5117de": [
-"<b>Sécurité.</b> Ne travaille que du côté basse tension du transformateur ; le 230 V reste dans un boîtier fermé, avec fusible et prise de terre. Décharge les gros condensateurs avant d'y toucher (fiche 54).",
-"<b>Safety.</b> Work only on the low-voltage side of the transformer; the 230 V stays in a closed box, with a fuse and an earth connection. Discharge large capacitors before touching them (sheet 54)."
+"6aaae1a29fc8": [
+"<b>Sécurité.</b> Ne travaille que du côté basse tension du transformateur ; le 230 V reste dans un boîtier fermé, avec fusible et prise de terre. Décharge les gros condensateurs avant d'y toucher (fiche 55).",
+"<b>Safety.</b> Work only on the low-voltage side of the transformer; the 230 V stays in a closed box, with a fuse and an earth connection. Discharge large capacitors before touching them (sheet 55)."
 ],
 "346d083b8271": [
 "Ce que mesure la sonde",
@@ -6703,9 +6703,9 @@
 "4700 µF 35 V + 100 nF",
 "4700 µF 35 V + 100 nF"
 ],
-"8b599c21c9f6": [
-"<a href=\"#49\" color=\"#1A5FB4\"><u>49</u></a> à <a href=\"#60\" color=\"#1A5FB4\"><u>60</u></a>",
-"<a href=\"#49\" color=\"#1A5FB4\"><u>49</u></a> to <a href=\"#60\" color=\"#1A5FB4\"><u>60</u></a>"
+"42bc24943a94": [
+"<a href=\"#50\" color=\"#1A5FB4\"><u>50</u></a> à <a href=\"#61\" color=\"#1A5FB4\"><u>61</u></a>",
+"<a href=\"#50\" color=\"#1A5FB4\"><u>50</u></a> to <a href=\"#61\" color=\"#1A5FB4\"><u>61</u></a>"
 ],
 "34f3a06a7265": [
 "Historique",
@@ -6835,9 +6835,9 @@
 "Entrées FM / SW et AM / LW",
 "FM / SW and AM / LW inputs"
 ],
-"8d71753d1565": [
-"Pour approfondir : calcul des spires et choix des tores (fiche 55), mesure de l'AL d'un tore inconnu (fiche 58). Calculateurs en ligne : qrpedia.com.",
-"To go further: turn calculation and toroid choice (sheet 55), measuring the AL of an unknown toroid (sheet 58). Online calculators: qrpedia.com."
+"efc82f15281c": [
+"Pour approfondir : calcul des spires et choix des tores (fiche 56), mesure de l'AL d'un tore inconnu (fiche 59). Calculateurs en ligne : qrpedia.com.",
+"To go further: turn calculation and toroid choice (sheet 56), measuring the AL of an unknown toroid (sheet 59). Online calculators: qrpedia.com."
 ],
 "35e995c107a7": [
 "73",
@@ -8447,9 +8447,9 @@
 "Fiche rouge dans la borne « A » ; jamais en parallèle sur une batterie, c'est un court-circuit",
 "Red lead in the “A” socket; never in parallel across a battery, it is a short circuit"
 ],
-"479b81510d8a": [
-"<b>3. Le contrôle.</b> Branche une résistance de 50 Ω (ou une charge fictive, fiche 58) à la place de l'antenne : la tension doit tomber presque à 0. Sinon, les trois résistances ne sont pas assez identiques.",
-"<b>3. The check.</b> Connect a 50 Ω resistor (or a dummy load, sheet 58) instead of the antenna: the voltage must drop almost to 0. If not, the three resistors are not identical enough."
+"759ab4fb58d2": [
+"<b>3. Le contrôle.</b> Branche une résistance de 50 Ω (ou une charge fictive, fiche 59) à la place de l'antenne : la tension doit tomber presque à 0. Sinon, les trois résistances ne sont pas assez identiques.",
+"<b>3. The check.</b> Connect a 50 Ω resistor (or a dummy load, sheet 59) instead of the antenna: the voltage must drop almost to 0. If not, the three resistors are not identical enough."
 ],
 "42099b4af021": [
 "/",
@@ -9991,9 +9991,9 @@
 "Station",
 "Station"
 ],
-"3cb40ca3522c": [
-"<b>Dans quel sens lire ?</b> L'anneau de tolérance (or, argent ou marron) est un peu à l'écart des autres. En cas de doute, mesure au multimètre (fiche 58).",
-"<b>Which way to read?</b> The tolerance band (gold, silver or brown) is set a little apart from the others. If in doubt, measure with a multimeter (sheet 58)."
+"5d14e178ee1f": [
+"<b>Dans quel sens lire ?</b> L'anneau de tolérance (or, argent ou marron) est un peu à l'écart des autres. En cas de doute, mesure au multimètre (fiche 59).",
+"<b>Which way to read?</b> The tolerance band (gold, silver or brown) is set a little apart from the others. If in doubt, measure with a multimeter (sheet 59)."
 ],
 "4cce6ffc73b3": [
 "TLC555 (ou NE555 avec 4,5 V)",
@@ -11775,9 +11775,9 @@
 "Roumanie",
 "Romania"
 ],
-"a3c577dc450d": [
-"<b>Tores</b> : ceux des alimentations de PC sont souvent jaunes et blancs (poudre de fer de mélange 26) : bons pour filtrer le continu et le secteur, médiocres en HF. Les tores gris ou noirs sans couleur sont en ferrite. Mesure l'AL avec 10 spires (fiches 55 et 58).",
-"<b>Toroids</b>: those in PC power supplies are often yellow and white (mix 26 iron powder): good for filtering DC and mains, poor on HF. Gray or black uncolored toroids are ferrite. Measure the AL with 10 turns (sheets 55 and 58)."
+"d4610b2f873b": [
+"<b>Tores</b> : ceux des alimentations de PC sont souvent jaunes et blancs (poudre de fer de mélange 26) : bons pour filtrer le continu et le secteur, médiocres en HF. Les tores gris ou noirs sans couleur sont en ferrite. Mesure l'AL avec 10 spires (fiches 56 et 59).",
+"<b>Toroids</b>: those in PC power supplies are often yellow and white (mix 26 iron powder): good for filtering DC and mains, poor on HF. Gray or black uncolored toroids are ferrite. Measure the AL with 10 turns (sheets 56 and 59)."
 ],
 "5a638a0a46ed": [
 "Europe, nuit et régional",
@@ -12975,9 +12975,9 @@
 "Veille Full Watch ou multiliste",
 "Full Watch or multi-list watch"
 ],
-"8ea67b7e8e69": [
-"Envoie du Morse à la main avec le PTT ou les touches latérales (fiches 48 et DIY18)",
-"Sends Morse by hand with the PTT or the side keys (sheets 48 and DIY18)"
+"97aa6614b582": [
+"Envoie du Morse à la main avec le PTT ou les touches latérales (fiches 49 et DIY18)",
+"Sends Morse by hand with the PTT or the side keys (sheets 49 and DIY18)"
 ],
 "63d05a4c046c": [
 "L'enveloppe de Messenger ne dépend pas d'AUTO CHECK : elle n'apparaît que s'il reste au moins un message non lu et disparaît dès que le dernier est lu ou supprimé.",
@@ -13419,9 +13419,9 @@
 "Glide (GS)",
 "Glide (GS)"
 ],
-"17f732c80d19": [
-"Teste les diodes, les ponts (fiche 57) et les jonctions des transistors",
-"Tests diodes, bridges (sheet 57) and transistor junctions"
+"e7b69c3d6ab9": [
+"Teste les diodes, les ponts (fiche 58) et les jonctions des transistors",
+"Tests diodes, bridges (sheet 58) and transistor junctions"
 ],
 "66f1a98a952d": [
 "Martinique",
@@ -13643,9 +13643,9 @@
 "<b>Onde de sol</b> (sous ~3 MHz) : suit la courbure de la Terre, mieux au-dessus de la mer. De jour, la couche D absorbe les MF : seule l'onde de sol porte (quelques centaines de km). La nuit, la couche D disparaît et l'onde de ciel apporte des stations lointaines en PO.",
 "<b>Ground wave</b> (below ~3 MHz): follows the curve of the Earth, better over the sea. By day, the D layer absorbs MF: only the ground wave carries (a few hundred km). At night, the D layer disappears and the sky wave brings distant stations on mediumwave."
 ],
-"35f883873cac": [
-"<b>Indicatifs, rapports RST, abréviations CW et code Q</b> : fiche 48. Modes numériques : fiche 29.",
-"<b>Callsigns, RST reports, CW abbreviations and Q code</b>: sheet 48. Digital modes: sheet 29."
+"5e7c599fbdd3": [
+"<b>Indicatifs, rapports RST, abréviations CW et code Q</b> : fiche 49. Modes numériques : fiche 29.",
+"<b>Callsigns, RST reports, CW abbreviations and Q code</b>: sheet 49. Digital modes: sheet 29."
 ],
 "6886438be060": [
 "NAV : centre",
@@ -14227,9 +14227,9 @@
 "Nombre de spires",
 "Number of turns"
 ],
-"da926edb6f3a": [
-"Multimètre en mode diode (fiche 58) : pointe noire sur le -, pointe rouge sur chaque borne ~ : environ 0,5 V. Pointe rouge sur chaque ~, noire sur le + : environ 0,5 V. Dans l'autre sens : rien (OL). Une valeur proche de 0 indique une diode en court-circuit : le pont est à jeter.",
-"Multimeter in diode mode (sheet 58): black probe on -, red probe on each ~ terminal: about 0.5 V. Red probe on each ~, black on +: about 0.5 V. The other way round: nothing (OL). A value close to 0 means a shorted diode: throw the bridge away."
+"d5986224dc9c": [
+"Multimètre en mode diode (fiche 59) : pointe noire sur le -, pointe rouge sur chaque borne ~ : environ 0,5 V. Pointe rouge sur chaque ~, noire sur le + : environ 0,5 V. Dans l'autre sens : rien (OL). Une valeur proche de 0 indique une diode en court-circuit : le pont est à jeter.",
+"Multimeter in diode mode (sheet 59): black probe on -, red probe on each ~ terminal: about 0.5 V. Red probe on each ~, black on +: about 0.5 V. The other way round: nothing (OL). A value close to 0 means a shorted diode: throw the bridge away."
 ],
 "6d0b17d80444": [
 "FSK, BLU (J2B)",
@@ -15535,9 +15535,9 @@
 "Change le VFO choisi A / B, sans effacer les priorités.",
 "Changes the selected VFO A / B, without clearing the priorities."
 ],
-"23866a1c4d18": [
-"<b>Court et clair</b> : qui j'appelle, qui je suis, ce que je veux. Épelle avec l'alphabet phonétique (fiche 48) ce qui est important (noms, indicatifs, coordonnées).",
-"<b>Short and clear</b>: who I am calling, who I am, what I want. Spell what matters (names, callsigns, coordinates) with the phonetic alphabet (sheet 48)."
+"b8b0580d1f41": [
+"<b>Court et clair</b> : qui j'appelle, qui je suis, ce que je veux. Épelle avec l'alphabet phonétique (fiche 49) ce qui est important (noms, indicatifs, coordonnées).",
+"<b>Short and clear</b>: who I am calling, who I am, what I want. Spell what matters (names, callsigns, coordinates) with the phonetic alphabet (sheet 49)."
 ],
 "76e40c6e10a2": [
 "2,4, 5 et 6 GHz",
@@ -15663,9 +15663,9 @@
 "——•",
 "——•"
 ],
-"d7d348425522": [
-"Les signaux sont en <b>3,3 V</b> : un module 5 V sur un fil de signal peut abîmer l'ESP32 (fiche 56 pour les niveaux logiques).",
-"The signals are <b>3.3 V</b>: a 5 V module on a signal wire can damage the ESP32 (sheet 56 for logic levels)."
+"614ae05fc91a": [
+"Les signaux sont en <b>3,3 V</b> : un module 5 V sur un fil de signal peut abîmer l'ESP32 (fiche 57 pour les niveaux logiques).",
+"The signals are <b>3.3 V</b>: a 5 V module on a signal wire can damage the ESP32 (sheet 57 for logic levels)."
 ],
 "77d61e784ec2": [
 "SINGLE, DUAL, FULL WATCH ou ML WATCH.",
@@ -17023,9 +17023,9 @@
 "CW",
 "CW"
 ],
-"ad6f3289836c": [
-"Pour approfondir : résonance et VFO (fiche 50), bobine de 8 µH sur tore (fiche 55), JFET et diodes du mélangeur (fiche 56), montage sur plan de masse (fiche 59).",
-"To go deeper: resonance and VFO (sheet 50), 8 µH coil on a toroid (sheet 55), JFET and mixer diodes (sheet 56), building on a ground plane (sheet 59)."
+"030f772a178e": [
+"Pour approfondir : résonance et VFO (fiche 51), bobine de 8 µH sur tore (fiche 56), JFET et diodes du mélangeur (fiche 57), montage sur plan de masse (fiche 60).",
+"To go deeper: resonance and VFO (sheet 51), 8 µH coil on a toroid (sheet 56), JFET and mixer diodes (sheet 57), building on a ground plane (sheet 60)."
 ],
 "81e36ce4f998": [
 "module 3.6.0 correspondant : 1024 mémoires, réglages Messenger, noms FM et toutes les règles de canal",
@@ -17107,9 +17107,9 @@
 "Réception : bref éclair vert. Émission : LED rouge, limitée à 1 s.",
 "Receive: short green flash. Transmit: red LED, limited to 1 s."
 ],
-"c9aae38d6f5d": [
-"R2 = R1 × (Us / 1,25 - 1). Le LM317 a besoin d'environ 3 V de plus à l'entrée qu'à la sortie, et chauffe de P = (Ue - Us) × I (fiche 49).",
-"R2 = R1 × (Uout / 1.25 - 1). The LM317 needs about 3 V more at the input than at the output, and heats by P = (Uin - Uout) × I (sheet 49)."
+"850a1654304a": [
+"R2 = R1 × (Us / 1,25 - 1). Le LM317 a besoin d'environ 3 V de plus à l'entrée qu'à la sortie, et chauffe de P = (Ue - Us) × I (fiche 50).",
+"R2 = R1 × (Uout / 1.25 - 1). The LM317 needs about 3 V more at the input than at the output, and heats by P = (Uin - Uout) × I (sheet 50)."
 ],
 "825c39cb2493": [
 "Situation de l'avion",
@@ -22179,9 +22179,9 @@
 "Lance le Code Practice Oscillator.",
 "Starts the Code Practice Oscillator."
 ],
-"6222e5da78ad": [
-"R1 = 240 Ω, R2 = 2 kΩ : 11,7 V (fiche 57)",
-"R1 = 240 Ω, R2 = 2 kΩ: 11.7 V (sheet 57)"
+"e2440816391e": [
+"R1 = 240 Ω, R2 = 2 kΩ : 11,7 V (fiche 58)",
+"R1 = 240 Ω, R2 = 2 kΩ: 11.7 V (sheet 58)"
 ],
 "aa350dbaca33": [
 "SI4735 (exemple ESP32 OLED)",
@@ -22355,9 +22355,9 @@
 "chiffres : saisie",
 "digits: input"
 ],
-"f05a5ce9c352": [
-"Pour approfondir : la résonance d'un circuit et d'une antenne (fiche 50), les décibels et la puissance (fiche 49).",
-"To go further: resonance of a circuit and an antenna (sheet 50), decibels and power (sheet 49)."
+"ccca76a77c8c": [
+"Pour approfondir : la résonance d'un circuit et d'une antenne (fiche 51), les décibels et la puissance (fiche 50).",
+"To go further: resonance of a circuit and an antenna (sheet 51), decibels and power (sheet 50)."
 ],
 "ab546c237a66": [
 "Erreur",
@@ -22731,9 +22731,9 @@
 "Même filetage que les montants",
 "Same thread as the posts"
 ],
-"f40f6fe41e79": [
-"Condensateur variable d'accord, filtres, découplage (fiche 54)",
-"Variable tuning capacitor, filters, decoupling (sheet 54)"
+"50ca49c3d37a": [
+"Condensateur variable d'accord, filtres, découplage (fiche 55)",
+"Variable tuning capacitor, filters, decoupling (sheet 55)"
 ],
 "adb8b817ec93": [
 "M : SPECTRO, SONO, AF Scope",
@@ -23503,9 +23503,9 @@
 "Talkie-walkie du commerce, quelques centaines de mètres à quelques km (fiche 13)",
 "Off-the-shelf walkie-talkie, a few hundred meters to a few km (sheet 13)"
 ],
-"e8692b28afab": [
-"C'est la plus rapide à poser en HF : un fil, deux cordes. L'enroulement de l'unun est de 3 spires et 21 spires sur un tore FT240-43 pour descendre au 80 m (2 et 14 spires ne suffisent qu'à partir du 40 m) : calcul dans la fiche 55.",
-"It is the quickest to put up on HF: one wire, two ropes. The unun winding is 3 turns and 21 turns on an FT240-43 toroid to go down to 80 m (2 and 14 turns are only enough from 40 m up): calculation on sheet 55."
+"69f3e7ce821d": [
+"C'est la plus rapide à poser en HF : un fil, deux cordes. L'enroulement de l'unun est de 3 spires et 21 spires sur un tore FT240-43 pour descendre au 80 m (2 et 14 spires ne suffisent qu'à partir du 40 m) : calcul dans la fiche 56.",
+"It is the quickest to put up on HF: one wire, two ropes. The unun winding is 3 turns and 21 turns on an FT240-43 toroid to go down to 80 m (2 and 14 turns are only enough from 40 m up): calculation on sheet 56."
 ],
 "b2e0e6d1a139": [
 "Début de message",
@@ -26787,9 +26787,9 @@
 "2. Quel modèle choisir ?",
 "2. Which model to choose?"
 ],
-"9d3af4f9e529": [
-"Pour approfondir : résonance (fiche 50), résistances (fiche 53), condensateurs (fiche 54), bobines (fiche 55).",
-"To go deeper: resonance (sheet 50), resistors (sheet 53), capacitors (sheet 54), coils (sheet 55)."
+"d88b3d081c3c": [
+"Pour approfondir : résonance (fiche 51), résistances (fiche 54), condensateurs (fiche 55), bobines (fiche 56).",
+"To go deeper: resonance (sheet 51), resistors (sheet 54), capacitors (sheet 55), coils (sheet 56)."
 ],
 "caf3a6019f3e": [
 "En mode fréquence : crée un canal avec les réglages en cours. Sur un canal mémoire : EDIT / NEW / DEL CH. Sur un emplacement de bande (4067 à 4096) : actions de bande (BND).",
@@ -27151,9 +27151,9 @@
 "La touche pause du casque coupe et rétablit l'envoi du son ; le volume du casque reste indépendant.",
 "The pause button on the headphones stops and restarts the sound; the headphone volume stays separate."
 ],
-"feddd7f42344": [
-"Intensité : « - » faible, « + » fort (ex. +RA = forte pluie). TAF : prévision sur 9 à 30 h, avec BECMG (évolution), TEMPO (temporaire), PROB30 / PROB40 (probabilité). Codes Q aéronautiques : QNH, QFE, QFU, QDM, QDR (fiche 48).",
-"Intensity: “-” light, “+” heavy (e.g. +RA = heavy rain). TAF: forecast over 9 to 30 h, with BECMG (becoming), TEMPO (temporary), PROB30 / PROB40 (probability). Aviation Q codes: QNH, QFE, QFU, QDM, QDR (sheet 48)."
+"4c38a82fa623": [
+"Intensité : « - » faible, « + » fort (ex. +RA = forte pluie). TAF : prévision sur 9 à 30 h, avec BECMG (évolution), TEMPO (temporaire), PROB30 / PROB40 (probabilité). Codes Q aéronautiques : QNH, QFE, QFU, QDM, QDR (fiche 49).",
+"Intensity: “-” light, “+” heavy (e.g. +RA = heavy rain). TAF: forecast over 9 to 30 h, with BECMG (becoming), TEMPO (temporary), PROB30 / PROB40 (probability). Aviation Q codes: QNH, QFE, QFU, QDM, QDR (sheet 49)."
 ],
 "cd7e286d7292": [
 "Remarques",
@@ -27447,9 +27447,9 @@
 "La clé SDR numérise une large bande et décode, mais n'a ni squelch pratique ni autonomie : elle reste à la maison ou dans le sac avec un ordinateur.",
 "The SDR dongle digitizes a wide band and decodes, but has no handy squelch and no battery: it stays at home or in the bag with a computer."
 ],
-"9a70f2b8c264": [
-"<b>Chapitre 9 : Aller plus loin</b> : l'électronique pratique (fiches 49 à 60). Les montages du DIY y renvoient pour approfondir.",
-"<b>Chapter 9: Going further</b>: practical electronics (sheets 49 to 60). The DIY projects refer to it for more depth."
+"8d5c135d96b3": [
+"<b>Chapitre 9 : Aller plus loin</b> : l'électronique pratique (fiches 50 à 61). Les montages du DIY y renvoient pour approfondir.",
+"<b>Chapter 9: Going further</b>: practical electronics (sheets 50 to 61). The DIY projects refer to it for more depth."
 ],
 "cfbed09c601b": [
 "Sources : documentation M5Stack (docs.m5stack.com) et Espressif (ESP Launchpad, esptool), consultées le 4 novembre 2026. Texte écrit pour ce guide ; détails des ports à vérifier sur la page de chaque appareil.",
@@ -27603,9 +27603,9 @@
 "Dipôle λ/2",
 "Dipole λ/2"
 ],
-"9a3c2e306b7d": [
-"Bobines d'accord, VFO, filtres, tores (fiche 55)",
-"Tuning coils, VFO, filters, toroids (sheet 55)"
+"538359350646": [
+"Bobines d'accord, VFO, filtres, tores (fiche 56)",
+"Tuning coils, VFO, filters, toroids (sheet 56)"
 ],
 "d0d452fed853": [
 "120 lignes/min (2 par seconde), la plus courante ; 60, 90 et 240 existent",
@@ -27755,9 +27755,9 @@
 "Balaye les entrées de l'historique.",
 "Scan the history entries."
 ],
-"a6df95832d0d": [
-"<b>Ce que ça ouvre</b> : le VHF/UHF (2 m et 70 cm) en FM avec relais et APRS (fiche 35), la HF en phonie, en CW (fiche 48) et en modes numériques (fiche 29), les satellites. Puissance et sous-bandes dépendent de la classe de licence.",
-"<b>What it opens up</b>: VHF/UHF (2 m and 70 cm) in FM with repeaters and APRS (sheet 35), HF in voice, CW (sheet 48) and digital modes (sheet 29), satellites. Power and sub-bands depend on the licence class."
+"86188fc48469": [
+"<b>Ce que ça ouvre</b> : le VHF/UHF (2 m et 70 cm) en FM avec relais et APRS (fiche 35), la HF en phonie, en CW (fiche 49) et en modes numériques (fiche 29), les satellites. Puissance et sous-bandes dépendent de la classe de licence.",
+"<b>What it opens up</b>: VHF/UHF (2 m and 70 cm) in FM with repeaters and APRS (sheet 35), HF in voice, CW (sheet 49) and digital modes (sheet 29), satellites. Power and sub-bands depend on the licence class."
 ],
 "d27c49db80bb": [
 "L'application GeoNav calcule azimut et distance à partir de ta position « maison ».",
@@ -27879,9 +27879,9 @@
 "Montgolfières, ballons et sondes",
 "Hot-air balloons, balloons and sondes"
 ],
-"f192c6354f3c": [
-"<b>Filtre de bande à l'entrée</b> : deux circuits LC accordés sur la bande (par exemple 7,0 à 7,2 MHz pour le 40 m, fiche 50), entre l'antenne et le mélangeur. Il arrête les stations puissantes hors bande, qui saturent un mélangeur à diodes le soir.",
-"<b>Band filter at the input</b>: two LC circuits tuned to the band (for example 7.0 to 7.2 MHz for 40 m, sheet 50), between the antenna and the mixer. It stops strong out-of-band stations, which overload a diode mixer in the evening."
+"536270fbb853": [
+"<b>Filtre de bande à l'entrée</b> : deux circuits LC accordés sur la bande (par exemple 7,0 à 7,2 MHz pour le 40 m, fiche 51), entre l'antenne et le mélangeur. Il arrête les stations puissantes hors bande, qui saturent un mélangeur à diodes le soir.",
+"<b>Band filter at the input</b>: two LC circuits tuned to the band (for example 7.0 to 7.2 MHz for 40 m, sheet 51), between the antenna and the mixer. It stops strong out-of-band stations, which overload a diode mixer in the evening."
 ],
 "d385ee3c36e1": [
 "<b>Attention</b> : il existe une version dont l'étiquette porte V3 mais dont la carte est marquée V1.8, avec un autre microcontrôleur (parfois « V2 » écrit au feutre sur la carte). C'est une <b>version 2</b> : elle ne fonctionne avec aucun de ces firmwares. Elle serait rare (discussion n° 54 du dépôt d'Armel).",
@@ -27983,9 +27983,9 @@
 "Monter ou réduire la descente",
 "Climb or reduce the descent"
 ],
-"8882b2c8dd04": [
-"Décode la télégraphie par porteuse (A1A) avec correction de quartz et écoute USB (fiche 48)",
-"Decodes carrier telegraphy (A1A) with crystal correction and USB listening (sheet 48)"
+"512d481cf50d": [
+"Décode la télégraphie par porteuse (A1A) avec correction de quartz et écoute USB (fiche 49)",
+"Decodes carrier telegraphy (A1A) with crystal correction and USB listening (sheet 49)"
 ],
 "d49006c59229": [
 "QRX",
@@ -28571,9 +28571,9 @@
 "Plage",
 "Range"
 ],
-"029740b2f176": [
-"Envoie du Morse avec un manipulateur ou un paddle passif sur l'USB-C (fiches 48 et DIY18)",
-"Sends Morse with a passive straight key or paddle on the USB-C port (sheets 48 and DIY18)"
+"bb4a531d7316": [
+"Envoie du Morse avec un manipulateur ou un paddle passif sur l'USB-C (fiches 49 et DIY18)",
+"Sends Morse with a passive straight key or paddle on the USB-C port (sheets 49 and DIY18)"
 ],
 "d87dd55e6ea5": [
 "Long : change le pas (enregistré dans le canal en mode mémoire). F + : canal prioritaire PRICH4",
@@ -28667,9 +28667,9 @@
 "Se décharge toute seule : choisir « basse autodécharge »",
 "Self-discharges: choose “low self-discharge”"
 ],
-"0279c1dc63e6": [
-"Fréquence de résonance (fiche 50)",
-"Resonant frequency (sheet 50)"
+"76633edd9c27": [
+"Fréquence de résonance (fiche 51)",
+"Resonant frequency (sheet 51)"
 ],
 "d971614b1339": [
 "Écoute de l'air : bandes, trafic, ATIS, VOLMET, METAR, militaire, ballons et sondes",
@@ -29755,9 +29755,9 @@
 "518 kHz (anglais, international) ; 490 kHz (langue nationale) ; 4209,5 kHz (HF, transmissions complémentaires)",
 "518 kHz (English, international); 490 kHz (national language); 4209.5 kHz (HF, additional broadcasts)"
 ],
-"b5e055feae9e": [
-"Alimentations, ponts (fiche 57), protection",
-"Power supplies, bridges (sheet 57), protection"
+"37752d59dfb9": [
+"Alimentations, ponts (fiche 58), protection",
+"Power supplies, bridges (sheet 58), protection"
 ],
 "e19f8bc5a255": [
 "TV amateur 420-432 · signaux faibles 432,000-432,400 · balises 432,300-432,420 · satellites 435-438 · le reste en option locale",
@@ -30255,9 +30255,9 @@
 "Firmware CW de NR7Y (appelé « Apex » dans ce guide), basé sur Fusion de F4HWN, pour UV-K5 V3 et UV-K1. Fiche du guide : K15.",
 "CW firmware by NR7Y (called “Apex” in this guide), based on Fusion by F4HWN, for UV-K5 V3 and UV-K1. Guide sheet: K15."
 ],
-"3d2131ffef22": [
-"<b>Réactance</b> : XC = 1 / (2π f C) (fiche 49) : un condensateur laisse passer l'alternatif et bloque le continu.",
-"<b>Reactance</b>: XC = 1 / (2π f C) (sheet 49): a capacitor passes AC and blocks DC."
+"ed8ccc239205": [
+"<b>Réactance</b> : XC = 1 / (2π f C) (fiche 50) : un condensateur laisse passer l'alternatif et bloque le continu.",
+"<b>Reactance</b>: XC = 1 / (2π f C) (sheet 50): a capacitor passes AC and blocks DC."
 ],
 "e5c06f1c939e": [
 "Portage commun UV-K1 / UV-K5 V3 sur PY32F071, support de la carte, pilotes et travail sur la flash SPI externe et les réglages.",
@@ -30483,9 +30483,9 @@
 "Bande L : au-dessus de la plage de la radio, mais dans celle d'une clé RTL-SDR (jusqu'à environ 1,7 GHz) avec une antenne active adaptée.",
 "L band: above the radio's range, but within that of an RTL-SDR dongle (up to about 1.7 GHz) with a suitable active antenna."
 ],
-"5914792a17a3": [
-"Pour approfondir : formules de base (fiche 49), diviseur de tension et thermistance (fiches 49 et 53), soudure (fiche 59), cellules de récupération (fiche 60).",
-"To go further: basic formulas (sheet 49), voltage divider and thermistor (sheets 49 and 53), soldering (sheet 59), salvaged cells (sheet 60)."
+"81952fe5887f": [
+"Pour approfondir : formules de base (fiche 50), diviseur de tension et thermistance (fiches 50 et 54), soudure (fiche 60), cellules de récupération (fiche 61).",
+"To go further: basic formulas (sheet 50), voltage divider and thermistor (sheets 50 and 54), soldering (sheet 60), salvaged cells (sheet 61)."
 ],
 "e758b3d6a3ab": [
 "Modèle B : laiton et chêne, pour environ 5 dollars",
@@ -30495,9 +30495,9 @@
 "Branche le module <b>Mini GPS/BDS (U032)</b> ou <b>Unit GPS v1.1 (U032-V11)</b> sur le port Grove A de la Tab5 : aucun réglage, la vitesse du module est trouvée seule (9600 bauds pour l'ancien, 115 200 pour le v1.1, et d'autres vitesses courantes). Chaque position valide est envoyée à la radio tant que le câble est branché. Après un changement de module, redémarre la Tab5.",
 "Plug the <b>Mini GPS/BDS (U032)</b> module into Grove port A of the Tab5: no setting needed. Each valid position is sent to the radio as long as the cable is connected."
 ],
-"581eebb94c80": [
-"<a href=\"#48\" color=\"#1A5FB4\"><u>48</u></a>",
-"<a href=\"#48\" color=\"#1A5FB4\"><u>48</u></a>"
+"859299a25dc5": [
+"<a href=\"#49\" color=\"#1A5FB4\"><u>49</u></a>",
+"<a href=\"#49\" color=\"#1A5FB4\"><u>49</u></a>"
 ],
 "e76cc28257a0": [
 "fréquences à relever au spectre (fiche K08) ou au waterfall ; contenu privé",
@@ -31283,9 +31283,9 @@
 "Une seule trame de position reçue : attendre la paire, ou fournir une position de référence",
 "Only one position frame received: wait for the pair, or give a reference position"
 ],
-"c3c5dddd13b6": [
-"Multimètre (fiche 58), loupe ou lampe-loupe, troisième main",
-"Multimeter (sheet 58), magnifier or magnifying lamp, helping hands"
+"4b54a048fedc": [
+"Multimètre (fiche 59), loupe ou lampe-loupe, troisième main",
+"Multimeter (sheet 59), magnifier or magnifying lamp, helping hands"
 ],
 "edc3c475bb30": [
 "<b>2. Écarter l'écran.</b> Déclipse-le par l'ergot en bas à gauche avec un tournevis plat, sans tirer sur sa nappe.",
@@ -31387,9 +31387,9 @@
 "-g 0",
 "-g 0"
 ],
-"c2495b50ce2e": [
-"Pour approfondir : charge fictive (fiche 58), NE555 et transistors (fiche 56), soudure (fiche 59) ; calculs et charge fictive sur qrpedia.com.",
-"To go further: dummy load (sheet 58), NE555 and transistors (sheet 56), soldering (sheet 59); calculations and dummy load on qrpedia.com."
+"632d2727a72c": [
+"Pour approfondir : charge fictive (fiche 59), NE555 et transistors (fiche 57), soudure (fiche 60) ; calculs et charge fictive sur qrpedia.com.",
+"To go further: dummy load (sheet 59), NE555 and transistors (sheet 57), soldering (sheet 60); calculations and dummy load on qrpedia.com."
 ],
 "ee87f9071dc9": [
 "Plus le courant est fort, plus la section doit être grande",
@@ -31463,9 +31463,9 @@
 "2 : haut-parleur",
 "2: speaker"
 ],
-"c825a9d2c46a": [
-"<b>Filtres</b> : plusieurs L et C enchaînés laissent passer le bas (passe-bas), le haut (passe-haut) ou une bande (passe-bande) : valeurs des passe-bas HF dans la fiche 55.",
-"<b>Filters</b>: several L and C in a chain pass the low end (low-pass), the high end (high-pass) or a band (band-pass): values of HF low-pass filters on sheet 55."
+"7df4358663e4": [
+"<b>Filtres</b> : plusieurs L et C enchaînés laissent passer le bas (passe-bas), le haut (passe-haut) ou une bande (passe-bande) : valeurs des passe-bas HF dans la fiche 56.",
+"<b>Filters</b>: several L and C in a chain pass the low end (low-pass), the high end (high-pass) or a band (band-pass): values of HF low-pass filters on sheet 56."
 ],
 "eef21586e1c2": [
 "<a href=\"#19\" color=\"#1A5FB4\"><u>19</u></a>",
@@ -32391,9 +32391,9 @@
 "<b>Premier essai</b> sur charge fictive ou à puissance minimale, avec un récepteur SDR pour contrôler le signal : l'application prévient qu'elle émet dès qu'un contact se ferme après l'armement.",
 "<b>First test</b> on a dummy load or at minimum power, with an SDR receiver to check the signal: the app warns that it transmits as soon as a contact closes after arming."
 ],
-"2d135bfca9bc": [
-"<b>Diodes, ponts, transistors</b> : multimètre en mode diode (fiche 58) ; note la référence et cherche la fiche technique.",
-"<b>Diodes, bridges, transistors</b>: multimeter in diode mode (sheet 58); note the part number and look up the datasheet."
+"f245d3582e29": [
+"<b>Diodes, ponts, transistors</b> : multimètre en mode diode (fiche 59) ; note la référence et cherche la fiche technique.",
+"<b>Diodes, bridges, transistors</b>: multimeter in diode mode (sheet 59); note the part number and look up the datasheet."
 ],
 "f5c42b5b7d3d": [
 "Pas 6,25 kHz",

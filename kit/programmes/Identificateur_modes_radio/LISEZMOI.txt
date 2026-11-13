@@ -5,7 +5,7 @@ Une seule page HTML, sans installation : ouvre identificateur-modes-radio.html d
 (Firefox, Chrome, Safari, Edge), même sans Internet.
 
 Ce qu'elle fait
-- 127 signaux simulés : les 39 signaux de la fiche « Visualiser un signal » du livre (AM, BLU, FM, CW,
+- 127 signaux simulés : des signaux de la fiche « Visualiser un signal » du livre (AM, BLU, FM, CW,
   RTTY, APRS, PSK31, FT8, DMR, MT63, LoRa, SSTV, fax météo, ELT, balise 406, ADS-B, ACARS, AIS, NAVTEX,
   HFDL, CTCSS, DTMF, Selcall, POCSAG, ALE, RS41, capteurs 433, Bluetooth, WSPR, QRSS, texte dans le
   waterfall, VARA, sondeur, radar transhorizon, parasites, FM stéréo et RDS, DCF77, OFDM, DSSS),

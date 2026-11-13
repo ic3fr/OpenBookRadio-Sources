@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""EssentialPrint : page de garde + 23 pages tirées du livre Lite (fiche 1 page 1, fiche 6 entière, fiches 11, 12 région 1, 27, 28, 48).
+"""EssentialPrint : page de garde + 14 pages tirées du livre Lite (fiche 1 page 1, fiche 6 : les deux pages de la méthode, fiches 11, 12 région 1, 27, 28, 48).
 Usage : python3 essential_print.py LIVRE_LITE.pdf SORTIE.pdf VERSION"""
 import sys, io, pypdf
 from reportlab.pdfgen import canvas
@@ -26,17 +26,18 @@ def span(prefix, first_only=False):
     for i, k in enumerate(ks):
         if k.startswith(prefix):
             a = o[k]; b = o[ks[i + 1]] - 1
-            return (k, list(range(a, a + 1 if first_only else b + 1)))
+            n = 1 if first_only is True else (first_only or 0)
+            return (k, list(range(a, min(b + 1, a + n) if n else b + 1)))
     raise SystemExit("introuvable : " + prefix)
 
 
 SEL = [("Fiche 1 ", True, "Ondes, propagation et antennes (première page : le spectre et la carte)"),
-       ("Fiche 6 ", False, "Visualiser un signal : la méthode et les 39 signaux"),
+       ("Fiche 6 ", 2, "Visualiser un signal : la méthode (les 100 exemples restent dans le livre)"),
        ("Fiche 11 ", False, "Bandes radioamateur"),
        ("Fiche 12 · Bandes broadcast", False, "Bandes broadcast, région 1 (Europe, Afrique)"),
        ("Fiche 27 ", False, "Fréquences d'urgence"),
        ("Fiche 28 ", False, "Balises de détresse"),
-       ("Fiche 48 ", False, "Morse, alphabet, codes Q et CB, préfixes")]
+       ("Fiche 49 ", False, "Morse, alphabet, codes Q et CB, préfixes")]
 pages, rows = [], []
 for pre, fo, lab in SEL:
     k, pp = span(pre, fo); n = pre[6:].split(" ·")[0].strip()

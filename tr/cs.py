@@ -22,7 +22,7 @@ O = {
 21: "Přenáší rádiem nastavení kanálu mezi kompatibilními stanicemi",
 23: "Poslech rozhlasových stanic FM",
 25: "Prochází paměťové kanály podle skenovacího seznamu, písmene nebo čísla a nastaví VFO na zvolený kanál. Vyžaduje V7 (API 4)",
-27: "Dekóduje telegrafii s nosnou (A1A) s korekcí krystalu a poslechem USB (list 48)",
+27: "Dekóduje telegrafii s nosnou (A1A) s korekcí krystalu a poslechem USB (list 49)",
 28: "CW Keyer (vysílání)",
 29: "Vysílá morseovku ručně tlačítkem PTT nebo bočními klávesami (listy 39 a A41)",
 30: "CW Mem (vysílání)",

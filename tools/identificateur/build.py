@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Construit l'identificateur de modes radio VSISA (page HTML autonome, hors ligne, 13 langues).
-- Textes français des 39 signaux du livre : repris de guide/cmodul.py (MODES), donc toujours à jour avec la fiche.
+- Textes français des 100 signaux du livre : repris de guide/cmodul.py (MODES), donc toujours à jour avec la fiche.
 - Textes des autres langues et de l'interface : tools/identificateur/i18n/<langue>.json
   (fr, en, es, de, nl, cs, pt, it, pl, ru, uk, zh, ja). Après une modification d'un texte français
   de cmodul.py, mettre à jour la même phrase dans les 12 autres fichiers.

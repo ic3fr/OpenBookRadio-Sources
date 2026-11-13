@@ -441,7 +441,7 @@ BANNERS = {"2": ("ia_02_reglages.jpg", .64), "5": ("ia_05_signal.jpg", .60), "12
            "13": ("ia_11_radio_libre.jpg", .63), "14": ("ia_12_aviation.jpg", .55), "20": ("ia_17_marine.jpg", .55),
            "27": ("ia_24_urgence.jpg", .54), "28": ("ia_25_balise.jpg", .74), "35": ("ia_29_aprs.jpg", .64),
            "37": ("ia_31_sstv.jpg", .37), "38": ("ia_32_fax_meteo.jpg", .66), "41": ("ia_34_satcom.jpg", .60),
-           "48": ("ia_39_morse.jpg", .66), "9": ("ia_07bis_kit.jpg", .28), "r02": ("ia_r02_pace.jpg", .61),
+           "49": ("ia_39_morse.jpg", .66), "9": ("ia_07bis_kit.jpg", .28), "r02": ("ia_r02_pace.jpg", .61),
            "diy01": ("ia_diy01_atelier.jpg", .59), "diy16": ("ia_diy16_solaire.jpg", .66)}
 # présentation : 1 = pleine largeur 40 mm, légende sur l'image ; 2 = pleine largeur 32 mm avec fondu vers le blanc ;
 # 3 = pleine largeur 45 mm, filet couleur du chapitre dessous et légende sous l'image

@@ -99,4 +99,5 @@ def f38():
 
 def story():
     import cdata3
-    return f37() + f38() + cdata3.decodeurs()
+    import cradio_astro
+    return f37() + f38() + cradio_astro.story() + cdata3.decodeurs()

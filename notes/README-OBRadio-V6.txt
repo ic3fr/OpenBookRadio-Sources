@@ -15,7 +15,7 @@ The book comes as these files (the PDF is one single file with all the parts):
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): standard version (full-quality images, for printing)
 - FrOpenBookRadioLite-V7.0.PDF: same content without the illustrations at the top of the sheets, smaller file (screen, phone)
 - FrOpenBookRadioAIO-V7.0.epub: e-book version, for e-readers (text adapts to the screen)
-- FrOpenBookRadioEssentialPrint-V7.0.PDF: “essential” selection of 23 pages to print and pin above your desk (sheets 1, 6, 11, 12, 27, 28, 48: waves, signals on the waterfall, bands, emergencies, beacons, Morse and codes)
+- FrOpenBookRadioEssentialPrint-V7.0.PDF: “essential” selection of 14 pages to print and pin above your desk (sheets 1, 6, 11, 12, 27, 28, 49: waves, signals on the waterfall, bands, emergencies, beacons, Morse and codes)
 
 The file has three parts. Each one has its own title page, its own page numbering (starting again at 1), its own version at the bottom of the page and its own back cover:
 1. Book: introduction, chapters 1 to 9, chapter 10 DIY (sheets DIY01 to DIY20), section R Regulations and transmitting (sheets R01 and R02), credits, notes to the future AI. The book can be read on its own.
@@ -53,7 +53,7 @@ Le livre se présente en ces fichiers (le PDF est un seul fichier avec toutes le
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one) : version normale (images en pleine qualité, pour imprimer)
 - FrOpenBookRadioLite-V7.0.PDF : même contenu sans les illustrations en haut des fiches, fichier plus léger (écran, téléphone)
 - FrOpenBookRadioAIO-V7.0.epub : version livre numérique, pour liseuse (le texte s'adapte à l'écran)
-- FrOpenBookRadioEssentialPrint-V7.0.PDF : sélection « essentiel » de 23 pages à imprimer et à afficher au-dessus du bureau (fiches 1, 6, 11, 12, 27, 28, 48 : ondes, signaux sur le waterfall, bandes, urgences, balises, morse et codes)
+- FrOpenBookRadioEssentialPrint-V7.0.PDF : sélection « essentiel » de 14 pages à imprimer et à afficher au-dessus du bureau (fiches 1, 6, 11, 12, 27, 28, 49 : ondes, signaux sur le waterfall, bandes, urgences, balises, morse et codes)
 
 Le fichier contient trois parties. Chacune a sa page de titre, sa numérotation de pages (qui repart à 1), sa version en bas de page et sa 4e de couverture :
 1. Livre : introduction, chapitres 1 à 9, chapitre 10 DIY (fiches DIY01 à DIY20), rubrique R Réglementation et émission (fiches R01 et R02), crédits, notes à la future IA. Le livre se lit seul.
@@ -91,7 +91,7 @@ El libro se presenta en estos archivos (el PDF es un solo archivo con todas las 
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): versión normal (imágenes con calidad completa, para imprimir)
 - FrOpenBookRadioLite-V7.0.PDF: mismo contenido sin las ilustraciones en la parte superior de las fichas, archivo más ligero (pantalla, teléfono)
 - FrOpenBookRadioAIO-V7.0.epub: versión de libro electrónico, para lectores (el texto se adapta a la pantalla)
-- FrOpenBookRadioEssentialPrint-V7.0.PDF: selección «esencial» de 23 páginas para imprimir y colgar sobre la mesa de trabajo (fichas 1, 6, 11, 12, 27, 28, 48: ondas, señales en la cascada, bandas, emergencias, radiobalizas, morse y códigos)
+- FrOpenBookRadioEssentialPrint-V7.0.PDF: selección «esencial» de 14 páginas para imprimir y colgar sobre la mesa de trabajo (fichas 1, 6, 11, 12, 27, 28, 49: ondas, señales en la cascada, bandas, emergencias, radiobalizas, morse y códigos)
 
 El archivo tiene tres partes. Cada una tiene su portada, su numeración de páginas (que vuelve a empezar en 1), su versión al pie de página y su contraportada:
 1. Libro: introducción, capítulos 1 a 9, capítulo 10 DIY (fichas DIY01 a DIY20), sección R Reglamentación y emisión (fichas R01 y R02), créditos, notas a la futura IA. El libro se lee solo.
@@ -129,7 +129,7 @@ Das Buch gibt es als folgende Dateien (das PDF ist eine einzige Datei mit allen 
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): normale Ausgabe (Bilder in voller Qualität, zum Drucken)
 - FrOpenBookRadioLite-V7.0.PDF: gleicher Inhalt ohne die Illustrationen oben auf den Blättern, kleinere Datei (Bildschirm, Handy)
 - FrOpenBookRadioAIO-V7.0.epub: E-Book-Ausgabe für E-Reader (der Text passt sich dem Bildschirm an)
-- FrOpenBookRadioEssentialPrint-V7.0.PDF: Auswahl „Das Wichtigste“, 23 Seiten zum Ausdrucken und Aufhängen über dem Arbeitsplatz (Blätter 1, 6, 11, 12, 27, 28, 48: Wellen, Signale im Wasserfall, Bänder, Notfälle, Notfunkbaken, Morse und Codes)
+- FrOpenBookRadioEssentialPrint-V7.0.PDF: Auswahl „Das Wichtigste“, 14 Seiten zum Ausdrucken und Aufhängen über dem Arbeitsplatz (Blätter 1, 6, 11, 12, 27, 28, 49: Wellen, Signale im Wasserfall, Bänder, Notfälle, Notfunkbaken, Morse und Codes)
 
 Die Datei hat drei Teile. Jeder Teil hat eine eigene Titelseite, eine eigene Seitenzählung (beginnt wieder bei 1), eine eigene Version unten auf der Seite und eine eigene Rückseite:
 1. Buch: Einleitung, Kapitel 1 bis 9, Kapitel 10 DIY (Blätter DIY01 bis DIY20), Rubrik R Vorschriften und Senden (Blätter R01 und R02), Danksagungen, Notizen an die künftige KI. Das Buch ist allein lesbar.
@@ -167,7 +167,7 @@ Książka występuje w tych plikach (PDF to jeden plik ze wszystkimi częściami
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): wersja normalna (obrazy w pełnej jakości, do druku)
 - FrOpenBookRadioLite-V7.0.PDF: ta sama treść bez ilustracji u góry kart, mniejszy plik (ekran, telefon)
 - FrOpenBookRadioAIO-V7.0.epub: wersja e-book na czytniki (tekst dopasowuje się do ekranu)
-- FrOpenBookRadioEssentialPrint-V7.0.PDF: wybór „najważniejsze”, 23 stron do wydrukowania i powieszenia nad biurkiem (karty 1, 6, 11, 12, 27, 28, 48: fale, sygnały na wodospadzie, pasma, sytuacje awaryjne, radiolatarnie, Morse i kody)
+- FrOpenBookRadioEssentialPrint-V7.0.PDF: wybór „najważniejsze”, 14 stron do wydrukowania i powieszenia nad biurkiem (karty 1, 6, 11, 12, 27, 28, 49: fale, sygnały na wodospadzie, pasma, sytuacje awaryjne, radiolatarnie, Morse i kody)
 
 Plik ma trzy części. Każda ma własną stronę tytułową, własną numerację stron (od 1), własną wersję u dołu strony i własną tylną okładkę:
 1. Książka: wstęp, rozdziały 1–9, rozdział 10 DIY (karty DIY01–DIY20), dział R Przepisy i nadawanie (karty R01 i R02), podziękowania, notatki dla przyszłej SI. Książkę można czytać samodzielnie.
@@ -205,7 +205,7 @@ Il libro è disponibile in questi file (il PDF è un unico file con tutte le par
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): versione normale (immagini a piena qualità, per la stampa)
 - FrOpenBookRadioLite-V7.0.PDF: stesso contenuto senza le illustrazioni in cima alle schede, file più leggero (schermo, telefono)
 - FrOpenBookRadioAIO-V7.0.epub: versione e-book, per lettori digitali (il testo si adatta allo schermo)
-- FrOpenBookRadioEssentialPrint-V7.0.PDF: selezione «essenziale» di 23 pagine da stampare e appendere sopra la scrivania (schede 1, 6, 11, 12, 27, 28, 48: onde, segnali sul waterfall, bande, emergenze, radiofari, Morse e codici)
+- FrOpenBookRadioEssentialPrint-V7.0.PDF: selezione «essenziale» di 14 pagine da stampare e appendere sopra la scrivania (schede 1, 6, 11, 12, 27, 28, 49: onde, segnali sul waterfall, bande, emergenze, radiofari, Morse e codici)
 
 Il file ha tre parti. Ognuna ha la sua pagina del titolo, la sua numerazione delle pagine (che riparte da 1), la sua versione a piè di pagina e la sua quarta di copertina:
 1. Libro: introduzione, capitoli da 1 a 9, capitolo 10 DIY (schede da DIY01 a DIY20), rubrica R Normativa e trasmissione (schede R01 e R02), crediti, note alla futura IA. Il libro si legge da solo.
@@ -243,7 +243,7 @@ O livro apresenta-se nestes ficheiros (o PDF é um único ficheiro com todas as 
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): versão normal (imagens com qualidade total, para imprimir)
 - FrOpenBookRadioLite-V7.0.PDF: mesmo conteúdo sem as ilustrações no topo das fichas, ficheiro mais leve (ecrã, telemóvel)
 - FrOpenBookRadioAIO-V7.0.epub: versão livro digital, para leitores (o texto adapta-se ao ecrã)
-- FrOpenBookRadioEssentialPrint-V7.0.PDF: seleção «essencial» de 23 páginas para imprimir e afixar por cima da secretária (fichas 1, 6, 11, 12, 27, 28, 48: ondas, sinais na cascata, bandas, emergências, radiobalizas, Morse e códigos)
+- FrOpenBookRadioEssentialPrint-V7.0.PDF: seleção «essencial» de 14 páginas para imprimir e afixar por cima da secretária (fichas 1, 6, 11, 12, 27, 28, 49: ondas, sinais na cascata, bandas, emergências, radiobalizas, Morse e códigos)
 
 O ficheiro tem três partes. Cada uma tem a sua página de título, a sua numeração de páginas (que recomeça em 1), a sua versão no rodapé e a sua contracapa:
 1. Livro: introdução, capítulos 1 a 9, capítulo 10 DIY (fichas DIY01 a DIY20), rubrica R Regulamentação e emissão (fichas R01 e R02), créditos, notas à futura IA. O livro lê-se sozinho.
@@ -281,7 +281,7 @@ Het boek bestaat uit deze bestanden (de pdf is één bestand met alle delen):
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): normale versie (afbeeldingen in volle kwaliteit, om te printen)
 - FrOpenBookRadioLite-V7.0.PDF: zelfde inhoud zonder de illustraties boven aan de bladen, kleiner bestand (scherm, telefoon)
 - FrOpenBookRadioAIO-V7.0.epub: e-bookversie voor e-readers (de tekst past zich aan het scherm aan)
-- FrOpenBookRadioEssentialPrint-V7.0.PDF: selectie "het belangrijkste", 23 pagina's om te printen en boven je bureau op te hangen (fiches 1, 6, 11, 12, 27, 28, 48: golven, signalen in de waterval, banden, noodgevallen, noodbakens, morse en codes)
+- FrOpenBookRadioEssentialPrint-V7.0.PDF: selectie "het belangrijkste", 14 pagina's om te printen en boven je bureau op te hangen (fiches 1, 6, 11, 12, 27, 28, 49: golven, signalen in de waterval, banden, noodgevallen, noodbakens, morse en codes)
 
 Het bestand heeft drie delen. Elk deel heeft een eigen titelpagina, een eigen paginanummering (begint weer bij 1), een eigen versie onderaan de pagina en een eigen achterkant:
 1. Boek: inleiding, hoofdstukken 1 tot 9, hoofdstuk 10 DIY (fiches DIY01 tot DIY20), rubriek R Regelgeving en zenden (fiches R01 en R02), dankwoord, notities voor de toekomstige AI. Het boek is op zichzelf leesbaar.
@@ -319,7 +319,7 @@ Kniha je v těchto souborech (PDF je jeden soubor se všemi částmi):
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): běžná verze (obrázky v plné kvalitě, pro tisk)
 - FrOpenBookRadioLite-V7.0.PDF: stejný obsah bez ilustrací v horní části listů, menší soubor (obrazovka, telefon)
 - FrOpenBookRadioAIO-V7.0.epub: verze e-knihy pro čtečky (text se přizpůsobí obrazovce)
-- FrOpenBookRadioEssentialPrint-V7.0.PDF: výběr „to hlavní“, 23 stran k vytištění a pověšení nad stůl (listy 1, 6, 11, 12, 27, 28, 48: vlny, signály ve vodopádu, pásma, nouzové situace, nouzové majáky, morseovka a kódy)
+- FrOpenBookRadioEssentialPrint-V7.0.PDF: výběr „to hlavní“, 14 stran k vytištění a pověšení nad stůl (listy 1, 6, 11, 12, 27, 28, 49: vlny, signály ve vodopádu, pásma, nouzové situace, nouzové majáky, morseovka a kódy)
 
 Soubor má tři části. Každá má vlastní titulní stranu, vlastní číslování stran (začíná znovu od 1), vlastní verzi v zápatí a vlastní zadní obálku:
 1. Kniha: úvod, kapitoly 1 až 9, kapitola 10 DIY (listy DIY01 až DIY20), oddíl R Předpisy a vysílání (listy R01 a R02), poděkování, poznámky pro budoucí AI. Knihu lze číst samostatně.
@@ -357,7 +357,7 @@ Ua - УКРАЇНСЬКА
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): звичайна версія (зображення в повній якості, для друку)
 - FrOpenBookRadioLite-V7.0.PDF: той самий зміст без ілюстрацій угорі аркушів, менший файл (екран, телефон)
 - FrOpenBookRadioAIO-V7.0.epub: версія електронної книги для рідерів (текст підлаштовується під екран)
-- FrOpenBookRadioEssentialPrint-V7.0.PDF: добірка «найважливіше», 23 сторінок, щоб надрукувати й повісити над робочим столом (картки 1, 6, 11, 12, 27, 28, 48: хвилі, сигнали на водоспаді, діапазони, екстрені частоти, аварійні маяки, морзе й коди)
+- FrOpenBookRadioEssentialPrint-V7.0.PDF: добірка «найважливіше», 14 сторінок, щоб надрукувати й повісити над робочим столом (картки 1, 6, 11, 12, 27, 28, 49: хвилі, сигнали на водоспаді, діапазони, екстрені частоти, аварійні маяки, морзе й коди)
 
 Файл має три частини. Кожна має власну титульну сторінку, власну нумерацію сторінок (знову з 1), власну версію внизу сторінки і власну задню обкладинку:
 1. Книга: вступ, розділи 1–9, розділ 10 DIY (картки DIY01–DIY20), рубрика R «Правила і передавання» (картки R01 і R02), подяки, нотатки для майбутнього ШІ. Книгу можна читати окремо.
@@ -395,7 +395,7 @@ Ru - РУССКИЙ
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one): обычная версия (изображения в полном качестве, для печати)
 - FrOpenBookRadioLite-V7.0.PDF: то же содержание без иллюстраций в верхней части листов, файл меньше (экран, телефон)
 - FrOpenBookRadioAIO-V7.0.epub: версия электронной книги для ридеров (текст подстраивается под экран)
-- FrOpenBookRadioEssentialPrint-V7.0.PDF: подборка «самое важное», 23 страниц, чтобы распечатать и повесить над рабочим столом (карточки 1, 6, 11, 12, 27, 28, 48: волны, сигналы на водопаде, диапазоны, аварийные частоты, аварийные маяки, морзе и коды)
+- FrOpenBookRadioEssentialPrint-V7.0.PDF: подборка «самое важное», 14 страниц, чтобы распечатать и повесить над рабочим столом (карточки 1, 6, 11, 12, 27, 28, 49: волны, сигналы на водопаде, диапазоны, аварийные частоты, аварийные маяки, морзе и коды)
 
 Файл состоит из трёх частей. У каждой своя титульная страница, своя нумерация страниц (снова с 1), своя версия внизу страницы и своя задняя обложка:
 1. Книга: введение, главы 1–9, глава 10 DIY (карточки DIY01–DIY20), рубрика R «Правила и передача» (карточки R01 и R02), благодарности, заметки для будущего ИИ. Книгу можно читать отдельно.
@@ -433,7 +433,7 @@ Cn - 中文（简体）
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one)：普通版（图片为完整质量，适合打印）
 - FrOpenBookRadioLite-V7.0.PDF：内容相同，但不含页首插图，文件更小（适合屏幕、手机）
 - FrOpenBookRadioAIO-V7.0.epub：电子书版本，适合电子阅读器（文字随屏幕调整）
-- FrOpenBookRadioEssentialPrint-V7.0.PDF：“精华”选页，共 23 页，可打印后贴在工作台上方（卡片 1、6、11、12、27、28、48：电波、瀑布图上的信号、频段、应急、遇险信标、摩尔斯电码与代码）
+- FrOpenBookRadioEssentialPrint-V7.0.PDF：“精华”选页，共 14 页，可打印后贴在工作台上方（卡片 1、6、11、12、27、28、49：电波、瀑布图上的信号、频段、应急、遇险信标、摩尔斯电码与代码）
 
 文件分为三个部分。每个部分都有自己的标题页、自己的页码（从 1 重新开始）、页脚上自己的版本号和自己的封底：
 1. 本书：前言，第 1 至 9 章，第 10 章 DIY（卡片 DIY01 至 DIY20），R 栏目“法规与发射”（卡片 R01 和 R02），致谢，给未来 AI 的说明。本书可以单独阅读。
@@ -471,7 +471,7 @@ Jp - 日本語
 - FrOpenBookRadioAIO-V7.0.PDF (AIO = all in one)：通常版（画像はフル品質、印刷用）
 - FrOpenBookRadioLite-V7.0.PDF：内容は同じ（シート上部のイラストなし）で、ファイルが軽い版（画面・スマートフォン用）
 - FrOpenBookRadioAIO-V7.0.epub：電子書籍版、電子書籍リーダー用（文字が画面に合わせて調整されます）
-- FrOpenBookRadioEssentialPrint-V7.0.PDF：「基本」23 ページの抜粋。印刷して机の上に貼れます（シート 1、6、11、12、27、28、48：電波、ウォーターフォール上の信号、バンド、緊急、遭難信号ビーコン、モールスと略号）
+- FrOpenBookRadioEssentialPrint-V7.0.PDF：「基本」14 ページの抜粋。印刷して机の上に貼れます（シート 1、6、11、12、27、28、49：電波、ウォーターフォール上の信号、バンド、緊急、遭難信号ビーコン、モールスと略号）
 
 ファイルは 3 つの部分に分かれています。各部分には、それぞれのタイトルページ、ページ番号（1 から振り直し）、ページ下部のバージョン、裏表紙があります：
 1. 本編：はじめに、第 1 章〜第 9 章、第 10 章 DIY（シート DIY01〜DIY20）、R「規則と送信」（シート R01 と R02）、クレジット、未来の AI へのメモ。本編だけで読めます。
