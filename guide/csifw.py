@@ -25,7 +25,7 @@ def fw():
         ["SPP", "version qui gère le port série Bluetooth (module Bluetooth V2.0B)"],
     ], [1.6, 6.4])]
     s += Bul([
-        "Fondé sur <b>F4HWN 6.3.0</b> ; il existe une version normale et une version multiboot. UV Studio sert à l'installer (fiche 8).",
+        "Fondé sur <b>F4HWN 6.3.0</b> (dernière révision : 6.3.0 b02, 14 novembre 2026) ; il existe une version normale et une version multiboot. UV Studio sert à l'installer (fiche 8).",
         "<b>Première installation</b> : allume la radio en maintenant <b>PTT + touche latérale 1</b> (menu caché), fais une remise à zéro complète et choisis le <b>bon modèle de radio (K1 ou K6)</b>. Sans cela, le Si4732 ne fonctionne pas.",
         "Depuis une version 5.x, la mise à jour <b>efface les canaux de la radio Si4732</b> : ils sont rangés ailleurs en mémoire. Note-les avant.",
         "Si la radio affiche que le Si4732 ou le Bluetooth n'a pas pu se charger, éteins-la et rallume-la : le module se charge à l'allumage et rate parfois.",
