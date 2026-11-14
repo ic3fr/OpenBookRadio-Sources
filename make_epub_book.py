@@ -9,6 +9,10 @@ SCR = "/tmp/claude-0/-home-claude/c286c674-8a19-5d80-a5e6-63610786f621/scratchpa
 sys.path.insert(0, SRC); sys.path.insert(1, SCR)
 os.environ["OBR_DOC"] = "all"
 import lib
+TRLG = os.environ.get("OBR_TR", "")  # langue de traduction (tr/book/<lg>.json), vide = français
+if TRLG:
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+    import tr_book; TRMISS = []; tr_book.install(lib, TRLG, TRMISS)
 from lib import *
 from reportlab.platypus import Paragraph, Table, Spacer, PageBreak, CondPageBreak, KeepTogether, NextPageTemplate, Flowable
 from reportlab.platypus import Image as RLImage

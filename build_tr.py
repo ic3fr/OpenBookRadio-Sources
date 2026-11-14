@@ -1,4 +1,5 @@
-# Traduction des deux livrets UVK : python3 build_tr.py <lang> <overlay|alt> <out.pdf>
+# Traduction des deux livrets UVK : python3 build_tr.py <lang> <overlay|alt> <out.pdf> [VERSION]
+import os
 import sys, re, json, inspect, importlib.util
 sys.path.insert(0, "guide")
 lang, kind, out = sys.argv[1:4]
@@ -13,9 +14,16 @@ X = T.X
 COMP = re.compile(r"^(.*) <b>([^<]+)</b>, version ([\d.]+)\.$")
 MISS = set()
 
+sys.path.insert(0, "tools")
+import tr_book as _TB
+BOOK = _TB.load(lang)  # traductions du livre (tr/book/<lang>.json), utilisées quand le livret n'a pas la phrase
+
 def tr(s):
     if s in MAP: return MAP[s]
+    if _TB.key(s) in BOOK: return BOOK[_TB.key(s)][1]
     m = COMP.match(s)
+    if m and m.group(1) not in MAP and _TB.key(m.group(1)) in BOOK:
+        return f"{BOOK[_TB.key(m.group(1))][1]} <b>{m.group(2)}</b>, {T.VERSION_WORD} {m.group(3)}."
     if m and m.group(1) in MAP:
         return f"{MAP[m.group(1)]} <b>{m.group(2)}</b>, {T.VERSION_WORD} {m.group(3)}."
     MISS.add(s)
@@ -31,7 +39,7 @@ import lib
 lib.DOC = "booklet"  # livret : pied de page avec lib.VERSION, pas les versions des parties du livre
 lib.fix = lambda t: t
 lib.linknums = lambda t: t
-lib.VERSION = X["VERSION"]
+lib.VERSION = re.sub(r"V\d+(?:\.\d+)*", sys.argv[4], X["VERSION"]) if len(sys.argv) > 4 else X["VERSION"]  # 4e argument : version (ex. V6.98)
 for _k in ("A17","A18","A19","A20","A21"):
     lib.CREDITS[_k] = X["CRED"].format(f=lib._F)
 _chlab = lib.chlab
@@ -57,6 +65,7 @@ _minit = lib.Marker.__init__
 PAV = re.compile(r"^Overlay, pavés : (.+) à (.+)$")
 def _tt(s):
     if s in X: return X[s]
+    if isinstance(s, str) and _TB.key(s) in BOOK: return BOOK[_TB.key(s)][1]
     m = PAV.match(s)
     if m: return X["PAVES"].format(a=m.group(1), b=m.group(2))
     MISS.add("[marker] " + s); return s
@@ -117,4 +126,4 @@ n = build(out); STATE["total"] = n; n = build(out)
 print(lang, kind, "pages", n)
 fr = re.compile(r"[éèàùçêâôî]|\b(le|la|les|des|du|et|ou|pour|avec|fiche)\b", re.I)
 for s in sorted(MISS):
-    if fr.search(s): print("  MISS:", s[:110])
+    if fr.search(s): print("  MISS:", s if os.environ.get("TR_FULL") else s[:110])

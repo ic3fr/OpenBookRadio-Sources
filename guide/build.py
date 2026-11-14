@@ -20,7 +20,7 @@ class PartMark(Flowable):
         STATE.update(ch=None, num="", title="", sub="", badge="", part=self.part, _outch=None)
         STATE.setdefault("part_start", {})[self.part] = self.canv.getPageNumber()
         self.canv.bookmarkPage("part_" + self.part)
-        self.canv.addOutlineEntry(("PARTIE · " + PART_NAME[self.part]).upper(), "part_" + self.part, level=0)
+        self.canv.addOutlineEntry((fix("Partie") + " · " + PART_NAME[self.part]).upper(), "part_" + self.part, level=0)
 
 
 def build(front=True):

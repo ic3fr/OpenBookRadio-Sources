@@ -1,17 +1,40 @@
 # -*- coding: utf-8 -*-
 """Fiche DIY21 (hydrophone à fabriquer) : schéma du préampli (TL072, pile 9 V) et coupe du capteur. Dessins originaux pour le guide.
-Usage : python3 gen/gen_hydrophone.py DOSSIER_IMAGES"""
+Usage : python3 gen/gen_hydrophone.py DOSSIER_IMAGES [fr|en]"""
 import sys, os
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle, Circle, Polygon, FancyBboxPatch
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "imgs"; os.makedirs(OUT, exist_ok=True)
+LANG = sys.argv[2] if len(sys.argv) > 2 else "fr"
+EN = {"capteur\npiézo": "piezo\nsensor", "blindage du câble\n= laiton du disque": "cable shield\n= disc brass",
+      "C3  1 µF (film)": "C3  1 µF (film)", "Vréf": "Vref", "R5  2,2 kΩ": "R5  2.2 kΩ",
+      "jack 3,5 mm\nvers l'enregistreur": "3.5 mm jack\nto the recorder", "alimentation et Vréf (4,5 V)": "power supply and Vref (4.5 V)",
+      "pile\n9 V": "9 V\nbattery",
+      "Moitié B du TL072 (broches 5, 6, 7) : 5 à Vréf, 6 relié à 7.  Gain ≈ 1 + R4/R5 = 46 (33 dB) ; C6 coupe au-dessus d'environ 16 kHz.":
+      "TL072 half B (pins 5, 6, 7): 5 to Vref, 6 tied to 7.  Gain ≈ 1 + R4/R5 = 46 (33 dB); C6 cuts above about 16 kHz.",
+      "eau : le son arrive sur la face du disque": "water: the sound reaches the face of the disc",
+      "câble blindé (micro), 3 à 10 m": "shielded (microphone) cable, 3 to 10 m",
+      "serre-câble ou nœud : le câble ne tire pas sur les soudures": "cable tie or knot: the cable does not pull on the solder joints",
+      "tube PVC Ø 20 à 32 mm": "PVC tube Ø 20 to 32 mm", "résine (époxy ou polyuréthane), sans bulle d'air": "resin (epoxy or polyurethane), no air bubbles",
+      "âme → céramique (centre du disque)": "core → ceramic (center of the disc)", "blindage → laiton (bord du disque)": "shield → brass (edge of the disc)",
+      "disque piézo de buzzer, 27 à 35 mm": "piezo buzzer disc, 27 to 35 mm",
+      "couche de caoutchouc liquide ou de vernis, étanche": "watertight coat of liquid rubber or varnish"}
+T = (lambda s: EN.get(s, s)) if LANG == "en" else (lambda s: s)
 INK = "#1F2A44"; BLUE = "#1A5FB4"; RED = "#C62828"; GREY = "#6B6B6B"; GREEN = "#2E7D32"
 
 
+
+def _wrap(ax):
+    """traduit les textes posés par ax.text et ax.annotate"""
+    ot, oa = ax.text, ax.annotate
+    ax.text = lambda x, y, s, *a, **k: ot(x, y, T(s), *a, **k)
+    ax.annotate = lambda s, *a, **k: oa(T(s), *a, **k)
+
+
 def schema():
-    fig, ax = plt.subplots(figsize=(11, 8.6), dpi=200); ax.set_xlim(0, 22.4); ax.set_ylim(-5.8, 12.2); ax.axis("off")
+    fig, ax = plt.subplots(figsize=(11, 8.6), dpi=200); _wrap(ax); ax.set_xlim(0, 22.4); ax.set_ylim(-5.8, 12.2); ax.axis("off")
     def L(x1, y1, x2, y2, c=INK, w=1.6): ax.plot([x1, x2], [y1, y2], color=c, lw=w, solid_capstyle="round")
     def dot(x, y): ax.add_patch(Circle((x, y), 0.09, color=INK, zorder=5))
     def gnd(x, y):
@@ -92,7 +115,7 @@ def schema():
 
 
 def coupe():
-    fig, ax = plt.subplots(figsize=(9, 5.2), dpi=200); ax.set_xlim(0, 18); ax.set_ylim(0, 10.4); ax.axis("off")
+    fig, ax = plt.subplots(figsize=(9, 5.2), dpi=200); _wrap(ax); ax.set_xlim(0, 18); ax.set_ylim(0, 10.4); ax.axis("off")
     def L(x1, y1, x2, y2, c=INK, w=1.6): ax.plot([x1, x2], [y1, y2], color=c, lw=w, solid_capstyle="round")
     def lab(x, y, tx, xt, yt, c=INK):
         ax.annotate(tx, (x, y), xytext=(xt, yt), fontsize=9, color=c, va="center",

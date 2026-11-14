@@ -194,21 +194,36 @@ def _ui(lib, lg):
         lib.IMG = mix + "/"
 
 
+LGCODE = {"en": "En", "es": "Es", "de": "De", "nl": "Nl", "cs": "Cz", "pt": "Pt", "it": "It", "pl": "Pl", "ru": "Ru", "uk": "Ua", "zh": "Cn", "ja": "Jp"}
+
+
+def install(lib, lg, miss):
+    """Crochets de traduction (livre PDF et EPUB) : habillage, textes, titres de fiches, renvois, noms des fichiers."""
+    d = load(lg)
+    _ui(lib, lg)          # d'abord : il redéfinit Marker, que la suite patche
+    of = lib.fix
+    code = LGCODE.get(lg, lg.capitalize())
+    def tr(t):
+        if not isinstance(t, str) or not t.strip(): return t
+        v = d.get(key(t))
+        if v: return re.sub(r"\bFr(OpenBookRadio|BookUVK)", code + r"\1", v[1])
+        if lg == "en" and not re.search(r"[A-Za-zÀ-ÿ]{2,}", re.sub(r"<[^>]+>|\b(?:à|et|K\d\d|M\d\d|DIY\d\d|R\d\d)\b", "", t)):
+            # renvois et plages calculés (« 1 à 222 », « K01 à K24 ») : seuls « à » et « et » changent
+            return re.sub(r"(?<=[\s>\d]) à (?=[\s<\w])", " to ", re.sub(r"(?<=[\s>\d]) et (?=[\s<\w])", " and ", t))
+        miss.append(t); return t
+    lib.fix = lambda t: of(tr(t))
+    oi = lib.Marker.__init__
+    lib.Marker.__init__ = lambda self, k, ch, num, title, sub, badge: oi(self, k, ch, num, tr(title), tr(sub), tr(badge))
+    lib._REF = re.compile(r"(?i)\b(" + REFWORDS + r")(\s+)(" + lib._NUM + r")((?:\s*(?:,|et|à|and|to|y|a|und|bis|en|tot|a|až|e|i|и|до|та|і)\s*" + lib._NUM + r")*)")
+    lib.TOME_FILES = {k: (v[0], re.sub(r"^Fr", code, v[1])) for k, v in getattr(lib, "TOME_FILES", {}).items()}
+    return tr
+
+
 def build(lg, out):
-    d = load(lg); miss = []
-    def patch(lib):
-        _ui(lib, lg)          # d'abord : il redéfinit Marker, que la suite patche
-        of = lib.fix
-        def tr(t):
-            if not isinstance(t, str) or not t.strip(): return t
-            v = d.get(key(t))
-            if v: return v[1]
-            miss.append(t); return t
-        lib.fix = lambda t: of(tr(t))
-        oi = lib.Marker.__init__
-        lib.Marker.__init__ = lambda self, k, ch, num, title, sub, badge: oi(self, k, ch, num, tr(title), tr(sub), tr(badge))
-        lib._REF = re.compile(r"(?i)\b(" + REFWORDS + r")(\s+)(" + lib._NUM + r")((?:\s*(?:,|et|à|and|to|y|a|und|bis|en|tot|a|až|e|i|и|до|та|і)\s*" + lib._NUM + r")*)")
-    _run_build("guide", out, MODS, patch)
+    """Livre traduit. OBR_TR_MODS (variable d'environnement) remplace la liste des modules (tomes : sans c15)."""
+    miss = []
+    mods = os.environ.get("OBR_TR_MODS", "").split() or MODS
+    _run_build("guide", out, mods, lambda lib: install(lib, lg, miss))
     m = sorted(set(miss))
     json.dump(m, open(out + ".manquants.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print(len(m), "textes encore en français (liste :", out + ".manquants.json)")

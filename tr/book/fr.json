@@ -39,8 +39,8 @@
 "t": "-",
 "s": "front"
 },
-"6f8ef886fcf7": {
-"t": "Livre V6.9.5",
+"e2de85b81e7b": {
+"t": "Livre V6.98",
 "s": "front"
 },
 "3acc73679ac4": {
@@ -51,8 +51,8 @@
 "t": "Fiches K01 à K24",
 "s": "front"
 },
-"adcdbe79a0aa": {
-"t": "Annexe UV-K1 / UV-K5 V3 V6.9.5",
+"8a7676bf4949": {
+"t": "Annexe UV-K1 / UV-K5 V3 V6.98",
 "s": "front"
 },
 "5945c7eb4eef": {
@@ -63,8 +63,8 @@
 "t": "Manuels M01 à M07 : Sonic, GOGUFW, Brass, Falcon, TarSat, IOTCU, Karina",
 "s": "front"
 },
-"c92dffbb0ff4": {
-"t": "Annexe Manuels V6.9.5",
+"0dcf43d71948": {
+"t": "Annexe Manuels V6.98",
 "s": "front"
 },
 "03d1bfa270c4": {
@@ -2407,6 +2407,18 @@
 "t": "<a href=\"#k12\" color=\"#1A5FB4\"><u>K12</u></a>",
 "s": "4"
 },
+"62577e8460c2": {
+"t": "N7SIX ApeXLabs",
+"s": "4"
+},
+"d7234518244c": {
+"t": "Spectre avec waterfall et applications",
+"s": "4"
+},
+"71af12acf86e": {
+"t": "Labs (applications overlay) plus le waterfall de N7SIX, Morse, Roger MDC-1200",
+"s": "4"
+},
 "0e0bc9410d13": {
 "t": "Avant de flasher",
 "s": "4"
@@ -3687,16 +3699,16 @@
 "t": "UVB-76, « The Buzzer » (4625 kHz)",
 "s": "6"
 },
-"ab6aa1a1b518": {
-"t": "<b>Le signal.</b> Une station militaire russe qui émet depuis des décennies un bourdonnement d'environ une seconde, répété environ 25 fois par minute, parfois interrompu par un message vocal. <b>Waterfall.</b> Une porteuse fixe et, à chaque bourdonnement, une colonne de raies serrées de haut en bas. Facile à trouver sur 4625 kHz en USB (fiche 44).",
+"0bfc5065b042": {
+"t": "<b>Le signal.</b> Une station militaire russe qui émet depuis des décennies un bourdonnement rauque d'environ 1,2 s, répété environ 25 fois par minute (un toutes les 2,2 à 2,5 s), parfois interrompu par un message vocal. Derrière, on entend parfois la salle : le micro est ouvert. <b>Waterfall.</b> À chaque bourdonnement, un bloc de raies verticales très serrées (harmoniques espacées d'environ 32 Hz) qui montent bien au-delà de 3 kHz, avec une hauteur qui monte un peu ; entre deux, seulement du souffle et du fading. Un faible signal Morse, vers 3,1 kHz, transparaît souvent. Sur 4625 kHz en USB (fiche 44).",
 "s": "6"
 },
 "da495c653291": {
 "t": "« The Pip » : bips sans fin",
 "s": "6"
 },
-"e66103c65d0a": {
-"t": "<b>Le signal.</b> Une autre balise militaire russe des ondes courtes, qui répète de petits bips brefs, jour et nuit, parfois interrompus par des messages. <b>Waterfall.</b> Un trait fixe coupé par un bip bref environ 50 fois par minute ; à l'oreille, un « pip… pip… » régulier qui ne s'arrête jamais (fiche 44).",
+"edfa735e9aea": {
+"t": "<b>Le signal.</b> Une autre balise militaire russe des ondes courtes : des bips brefs riches en harmoniques, environ 50 par minute, jour et nuit, parfois interrompus par des messages vocaux. Le signal a changé en février 2024 (son plus grave) et, depuis fin 2025, il est parfois remplacé par un signal du genre « Squeaky Wheel ». <b>Waterfall.</b> De petits points, avec leurs harmoniques empilées au-dessus, toutes les 1,2 s ; de temps en temps, il en manque un. À l'oreille, un « pip… pip… » régulier qui ne s'arrête jamais. 5448 kHz le jour, 3756 kHz la nuit (fiche 44).",
 "s": "6"
 },
 "a2e928283a6a": {
@@ -4387,8 +4399,8 @@
 "t": "<b>Ce qui marche sans réseau</b> : écran en direct, clavier virtuel, journal RF, flashage d'un fichier <b>.bin</b>, emplacements du multiboot (fichiers .bin), installation d'applications à partir d'un fichier <b>.app</b>, sauvegarde et restauration de la calibration (<b>.dat</b>), logo de démarrage.",
 "s": "9"
 },
-"3de5ed97b5b5": {
-"t": "<b>Firmwares et applications, déjà dans le ZIP</b> : dossier <b>Kit</b> à côté du livre : <b>Firmwares</b> (F4HWN Fusion, Labs, FieldOps et Transfer, Sonic, Falcon), <b>Apps</b> (applications F4HWN et applications Falcon), <b>CHIRP</b> (modules de Sonic, Falcon, GOGUFW et Brass) et <b>Outils</b> (quansheng_toolkit, flash.py de Sonic), tous sous licence Apache 2.0, avec les empreintes SHA-256, <b>dans la version décrite par ce livre</b> (la dernière publiée à sa date de génération) ; les anciennes versions restent sur les dépôts des auteurs. Restent à télécharger avant la panne, car publiés seulement dans les « Releases » de leurs dépôts : les fichiers .bin de GOGUFW, d'Brass et de Karina. Les applications des contributeurs (onglet Community) n'ont pas de licence : elles ne sont pas dans le ZIP.",
+"5d884e89b4e8": {
+"t": "<b>Firmwares et applications, déjà dans le ZIP</b> : dossier <b>Kit</b> à côté du livre : <b>Firmwares</b> (F4HWN Fusion, Labs, FieldOps et Transfer, Sonic, Falcon, N7SIX ApeXLabs), <b>Apps</b> (applications F4HWN et applications Falcon), <b>CHIRP</b> (modules de Sonic, Falcon, GOGUFW, Brass et N7SIX ApeXLabs) et <b>Outils</b> (quansheng_toolkit, flash.py de Sonic), tous sous licence Apache 2.0, avec les empreintes SHA-256, <b>dans la version décrite par ce livre</b> (la dernière publiée à sa date de génération) ; les anciennes versions restent sur les dépôts des auteurs. Restent à télécharger avant la panne, car publiés seulement dans les « Releases » de leurs dépôts : les fichiers .bin de GOGUFW, d'Brass et de Karina. Les applications des contributeurs (onglet Community) n'ont pas de licence : elles ne sont pas dans le ZIP.",
 "s": "9"
 },
 "22ee76551544": {
@@ -30263,8 +30275,8 @@
 "t": "Les firmwares du guide : choisir, flasher, sauvegarder",
 "s": "k03"
 },
-"2d949d06182f": {
-"t": "Fusion, Labs, FieldOps, Transfer, GOGUFW, Brass, Sonic, Falcon, et comment les installer",
+"d7d112f77b57": {
+"t": "Fusion, Labs, FieldOps, Transfer, GOGUFW, Brass, Sonic, Falcon, N7SIX ApeXLabs, et comment les installer",
 "s": "k03"
 },
 "9d41e59554bc": {
@@ -30385,6 +30397,22 @@
 },
 "d013f72a1df8": {
 "t": "Guide FR 3.2.0",
+"s": "k03"
+},
+"e756f1efa3bc": {
+"t": "N7SIX ApeXLabs<br/>livret AltFw",
+"s": "k03"
+},
+"6145be01ee1b": {
+"t": "Fork de F4HWN par N7SIX, édition ApeXLabs v7.6.13 (14 novembre 2026) = Labs (applications overlay) + waterfall ApeX. UV-K1 et UV-K5 V3. Dépôt github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0, Apache 2.0 avec NOTICE.",
+"s": "k03"
+},
+"b3862c8162c4": {
+"t": "Waterfall en temps réel dans le spectre ; applications overlay de F4HWN (F + 7, 48 emplacements ; KISS TNC pas encore utilisable) ; décodage Morse et texte tapé envoyé en Morse ; Roger MDC-1200 (trois vraies salves FFSK, émission seulement) ; multiboot ; module CHIRP dédié. À ne pas confondre avec Brass.",
+"s": "k03"
+},
+"2e76e48d93e8": {
+"t": "Notes de version",
 "s": "k03"
 },
 "ce456033f0c4": {
@@ -33371,8 +33399,8 @@
 "t": "version qui gère le port série Bluetooth (module Bluetooth V2.0B)",
 "s": "k16"
 },
-"3238e2d0bcac": {
-"t": "Fondé sur <b>F4HWN 6.3.0</b> ; il existe une version normale et une version multiboot. UV Studio sert à l'installer (fiche 8).",
+"7c67604d07b7": {
+"t": "Fondé sur <b>F4HWN 6.3.0</b> (dernière révision : 6.3.0 b02, 14 novembre 2026) ; il existe une version normale et une version multiboot. UV Studio sert à l'installer (fiche 8).",
 "s": "k16"
 },
 "b27404e32f11": {
