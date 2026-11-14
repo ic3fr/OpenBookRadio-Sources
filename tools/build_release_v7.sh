@@ -29,8 +29,7 @@ for o in r.outline:
 starts = sorted(set(starts)); assert len(starts) == 3, starts
 ends = starts[1:] + [len(r.pages)]
 for name, a, b in zip(["t1", "t2", "t4"], starts, ends):
-    w = PdfWriter()
-    for i in range(a, b): w.add_page(r.pages[i])
+    w = PdfWriter(); w.append(r, pages=(a, b), import_outline=True)
     w.write(f"{sys.argv[2]}/{name}.pdf"); print(name, a + 1, "à", b)
 EOF
 python3 reduce_pdf.py "$W/t1.pdf" "$OUT/${L}OpenBookRadioLiteT1-$VER.PDF"

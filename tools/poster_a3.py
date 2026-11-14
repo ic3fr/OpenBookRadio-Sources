@@ -13,6 +13,7 @@ S = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/"
 pdfmetrics.registerFont(TTFont("DV", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
 pdfmetrics.registerFont(TTFont("DV-B", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"))
 IM = S + ("imgs/" if LG == "fr" else "imgs_en_all/")
+os.makedirs(S + "test/chk", exist_ok=True)
 hf = S + "test/chk/_frise_hf_%s.png" % LG
 subprocess.run([sys.executable, S + "gen/gen_frise_hf.py", hf, LG], check=True, stdout=subprocess.DEVNULL)
 oc = S + "test/chk/_frise_oc_%s.png" % LG
