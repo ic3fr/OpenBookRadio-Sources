@@ -8,7 +8,7 @@ pl = pdfplumber.open(PDF)
 head, foot = {}, {}
 for i, pg in enumerate(pl.pages):
     top = pg.crop((0, 0, pg.width, 60)).extract_text() or ""
-    m = re.search(r"Fiche ([0-9A-Za-z]+(?: bis| ter)?) ·", top)
+    m = re.search(r"(?:Fiche|Sheet) ([0-9A-Za-z]+(?: bis| ter)?) ·", top)
     head[i] = m.group(1) if m else None
     bot = pg.crop((0, pg.height - 45, pg.width, pg.height)).extract_text() or ""
     mm_ = re.search(r"Page (\d+)", bot); foot[i] = int(mm_.group(1)) if mm_ else None

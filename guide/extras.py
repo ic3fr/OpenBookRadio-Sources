@@ -22,7 +22,9 @@ PW = W
 
 
 def draw_cover(c, doc):
-    _full(c, SCR + "cover_img.png")
+    import lib as _L
+    _lg = getattr(_L, "LG", "fr")
+    _full(c, SCR + ("cover_img_%s.png" % _lg if _lg != "fr" and os.path.exists(SCR + "cover_img_%s.png" % _lg) else "cover_img.png"))
     # pastille orange « UV-K » en haut à droite, modèles en bas (validé le 3/11/2026)
     c.saveState()
     cx, cy, r = PW - 23 * mm, PH - 23 * mm, 14.5 * mm
@@ -117,7 +119,8 @@ def draw_part(c, doc, part):
 def draw_back(c, doc):
     """4e de couverture du livre principal et de la Lite : image V7 sans logos + texte dessiné (guide/back_v7.py)."""
     import back_v7
-    back_v7.draw(c, PW, PH, lang="fr", text=True)
+    import lib as _L
+    back_v7.draw(c, PW, PH, lang=getattr(_L, "LG", "fr"), text=True)
 
 
 def draw_notice(c, doc):

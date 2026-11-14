@@ -203,6 +203,7 @@ def install(lib, lg, miss):
     _ui(lib, lg)          # d'abord : il redéfinit Marker, que la suite patche
     of = lib.fix
     code = LGCODE.get(lg, lg.capitalize())
+    DIRECT = []
     def tr(t):
         if not isinstance(t, str) or not t.strip(): return t
         v = d.get(key(t))
@@ -210,13 +211,74 @@ def install(lib, lg, miss):
         if lg == "en" and not re.search(r"[A-Za-zÀ-ÿ]{2,}", re.sub(r"<[^>]+>|\b(?:à|et|K\d\d|M\d\d|DIY\d\d|R\d\d)\b", "", t)):
             # renvois et plages calculés (« 1 à 222 », « K01 à K24 ») : seuls « à » et « et » changent
             return re.sub(r"(?<=[\s>\d]) à (?=[\s<\w])", " to ", re.sub(r"(?<=[\s>\d]) et (?=[\s<\w])", " and ", t))
-        miss.append(t); return t
+        return DIRECT[0](t) if DIRECT else (miss.append(t) or t)
     lib.fix = lambda t: of(tr(t))
     oi = lib.Marker.__init__
     lib.Marker.__init__ = lambda self, k, ch, num, title, sub, badge: oi(self, k, ch, num, tr(title), tr(sub), tr(badge))
     lib._REF = re.compile(r"(?i)\b(" + REFWORDS + r")(\s+)(" + lib._NUM + r")((?:\s*(?:,|et|à|and|to|y|a|und|bis|en|tot|a|až|e|i|и|до|та|і)\s*" + lib._NUM + r")*)")
     lib.TOME_FILES = {k: (v[0], re.sub(r"^Fr", code, v[1])) for k, v in getattr(lib, "TOME_FILES", {}).items()}
+    lib.LG = lg
+    if lg == "en":   # page de titre de la rubrique M (covers_ov.draw_man)
+        lib.MAN_T = {"ANNEX": "ANNEX", "T1": "MANUALS", "T2": "FIRMWARES", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
+                     "SUB2": "TUTORIALS: TARSAT ANTENNA · IOTCU SI4732 BOARD", "TAG": "The original manuals and tutorials, in English",
+                     "LIC2": "use with the book Radio Listening Guide · Free, not for sale · CC BY-NC-SA 4.0"}
+    DIRECT.append(_hook_direct(d, lg, code, miss))
     return tr
+
+
+FRW = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|des|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ton|ta|tes|pas)\b", re.I)
+SHEETW = {"en": ("Sheet", "sheet", "sheets", "and", "to")}
+
+
+def _hook_direct(d, lg, code, miss):
+    """Textes posés directement (Paragraph, canvas) sans passer par fix() : page d'information, sommaire, index,
+    pavés overlay, couvertures. Recherche dans le même dictionnaire, plus quelques formes calculées."""
+    from reportlab.platypus import paragraph as _pp
+    from reportlab.pdfgen import canvas as _cv
+    W = SHEETW.get(lg)
+    def look(t):
+        v = d.get(key(t))
+        return re.sub(r"\bFr(OpenBookRadio|BookUVK)", code + r"\1", v[1]) if v else None
+    def trp(t):
+        if not isinstance(t, str) or not t.strip():
+            return t
+        v = look(t)
+        if v: return v
+        if not FRW.search(re.sub(r"<[^>]+>", " ", t)):
+            return t
+        if W:
+            m = re.match(r'^(<a [^>]*>)<b>Fiche ([^<]+)</b> · (.*)</a>$', t, re.S)   # ligne du sommaire
+            if m:
+                ti = look(m.group(3)) or m.group(3)
+                if ti == m.group(3) and FRW.search(ti): miss.append(ti)
+                return f"{m.group(1)}<b>{W[0]} {m.group(2)}</b> · {ti}</a>"
+            m = re.match(r'^(fiches?) (.*)$', t, re.S)   # renvois de l'index
+            if m and not re.search(r"[A-Za-zÀ-ÿ]{3,}", re.sub(r"<[^>]+>|\b(?:et|à|K\d\d\w?|M\d\d|DIY\d\d|R\d\d|P\d\d)\b", "", m.group(2))):
+                rest = re.sub(r"(?<=[\s>\d]) et (?=[\s<\w])", f" {W[3]} ", re.sub(r"(?<=[\s>\d]) à (?=[\s<\w])", f" {W[4]} ", m.group(2)))
+                return (W[2] if m.group(1) == "fiches" else W[1]) + " " + rest
+        if SUBS:
+            u = t
+            for a, b in SUBS: u = u.replace(a, b)
+            if u != t:
+                u = re.sub(r"(?<=[\s>\d\w]) à (?=[\s<\w])", f" {W[4]} " if W else " à ", u)
+                if not FRW.search(re.sub(r"<[^>]+>", " ", u)): return u
+                miss.append(t); return u
+        miss.append(t)
+        return t
+    sp = os.path.join(TRDIR, "subs_%s.json" % lg)
+    SUBS = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else []
+    oi = _pp.Paragraph.__init__
+    def pinit(self, text, *a, **k):
+        oi(self, trp(text), *a, **k)
+    _pp.Paragraph.__init__ = pinit
+    for name in ("drawString", "drawCentredString", "drawRightString"):
+        f0 = getattr(_cv.Canvas, name)
+        def mk(f0):
+            def g(self, x, y, text, *a, **k):
+                return f0(self, x, y, trp(text), *a, **k)
+            return g
+        setattr(_cv.Canvas, name, mk(f0))
+    return trp
 
 
 def build(lg, out):

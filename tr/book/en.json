@@ -643,6 +643,10 @@
 "Plus N est grand, plus c'est précis mais lent. NAVTEX (bit de 10 ms) impose un N court, FT8 (tons de 6,25 Hz) un N long",
 "The larger N, the more precise but the slower. NAVTEX (10 ms bit) needs a short N, FT8 (6.25 Hz tones) a long N"
 ],
+"03a11167ed51": [
+"noyau réglable",
+"adjustable core"
+],
 "03a8f0ac68ec": [
 "<b>Avec un récepteur HF</b> en USB (UV-K1 avec le Si4732, fiche K06) : une seule fréquence à la fois ; l'audio va vers un décodeur sur ordinateur (PC-HFDL sous Windows).",
 "<b>With an HF receiver</b> in USB (UV-K1 with the Si4732, sheet K06): one frequency at a time; the audio goes to a decoder on a computer (PC-HFDL on Windows)."
@@ -671,6 +675,10 @@
 "Canal 8",
 "Channel 8"
 ],
+"03c23dee5cdc": [
+"ex. J310 (fiche DIY12)",
+"e.g. J310 (sheet DIY12)"
+],
 "03c7e125a13d": [
 "432,200 (appel SSB) · 433,500 (appel FM) · 433,775 (LoRa APRS)",
 "432.200 (SSB calling) · 433.500 (FM calling) · 433.775 (LoRa APRS)"
@@ -678,6 +686,10 @@
 "03d1bfa270c4": [
 "<b>Annexe UV-K10 Pro</b>",
 "<b>UV-K10 Pro Annex</b>"
+],
+"03d2221b149d": [
+"Radio naturelle VLF : sifflements, tweeks, chœur de l'aube, SID",
+"VLF natural radio: whistlers, tweeks, dawn chorus, SID"
 ],
 "03daa28f7408": [
 "UV-K1 : prise en place.",
@@ -702,6 +714,10 @@
 "03f725a012a3": [
 "Image décalée",
 "Shifted picture"
+],
+"03f7c687e942": [
+"Résistance",
+"Resistor"
 ],
 "03f7d5a32f20": [
 "FK",
@@ -995,6 +1011,10 @@
 "<font size=\"6\">EM</font> <font size=\"5.6\" color=\"#6B6B7B\">25</font>",
 "<font size=\"6\">EM</font> <font size=\"5.6\" color=\"#6B6B7B\">25</font>"
 ],
+"05c21bcc4574": [
+"varie avec la température",
+"varies with temperature"
+],
 "05ceeb73f2d7": [
 "118,005",
 "118.005"
@@ -1002,6 +1022,10 @@
 "05d453fecdfd": [
 "-62",
 "-62"
+],
+"05e66d14cf98": [
+"Fréquences QRP",
+"QRP frequencies"
 ],
 "05f15e1de766": [
 "symboles IEC 60617, variantes US",
@@ -1094,6 +1118,10 @@
 "06928ae000e9": [
 "Câblage sûr : 100 nF sur l'entrée, 10 µF sur la sortie, 10 µF entre la broche ADJ et la masse (moins d'ondulation) ; une diode 1N4002 de la sortie vers l'entrée protège le régulateur quand on coupe l'alimentation.",
 "Safe wiring: 100 nF on the input, 10 µF on the output, 10 µF between the ADJ pin and ground (less ripple); a 1N4002 diode from output to input protects the regulator when the supply is switched off."
+],
+"069ce70ae41b": [
+"<b>ÉMET : licence requise</b>",
+"<b>TRANSMITS: licence required</b>"
 ],
 "06a5a7a9e49d": [
 "protège la soudure du point de prise",
@@ -2091,6 +2119,10 @@
 "il tourne en boucle selon la SList choisie ;",
 "it loops according to the chosen SList;"
 ],
+"0c166bed38b6": [
+"QRSS (Morse très lent)",
+"QRSS (very slow Morse)"
+],
 "0c1caea323be": [
 "bande ISM : 2400 - 2483,5 MHz",
 "ISM band: 2400 - 2483.5 MHz"
@@ -2271,6 +2303,10 @@
 "K de 0 à 2 : calme, HF stable. K de 3 à 4 : agité. K de 5 ou plus : orage géomagnétique, HF dégradée, coupures aux hautes latitudes, aurores",
 "K from 0 to 2: quiet, stable HF. K from 3 to 4: unsettled. K of 5 or more: geomagnetic storm, degraded HF, blackouts at high latitudes, auroras"
 ],
+"0d3d7f7048c8": [
+"Potentiomètre",
+"Potentiometer"
+],
 "0d3e92a483c3": [
 "Échantillonnage (défaut 250 kHz) ; 1000k ou 1200k pour le wM-Bus",
 "Sample rate (default 250 kHz); 1000k or 1200k for wM-Bus"
@@ -2395,6 +2431,10 @@
 "Firmware",
 "Firmware"
 ],
+"0dcf3c5bbdeb": [
+"Ce guide s'adresse à tous les curieux de radio : l'essentiel vaut pour n'importe quel récepteur, et une simple clé SDR suffit pour explorer une bonne partie des fiches. Il a pourtant été écrit pour les <b>UV-K de Quansheng</b> (UV-K1 et UV-K5 V3). Bon marché et solides, ces radios deviennent, avec leurs firmwares libres, de vrais outils d'écoute : l'idéal pour débuter.",
+"This guide is for everyone curious about radio: the essentials apply to any receiver, and a simple SDR dongle is enough to explore a good part of the sheets. It was nevertheless written for the <b>Quansheng UV-K</b> radios (UV-K1 and UV-K5 V3). Cheap and sturdy, these radios become, with their free firmwares, real listening tools: ideal for getting started."
+],
 "0dcf43d71948": [
 "Annexe Manuels V6.98",
 "Manuals annex V6.98"
@@ -2502,6 +2542,10 @@
 "0e7f02debdf0": [
 "869,618 MHz, 62,5 kHz, SF 8, CR 8",
 "869.618 MHz, 62.5 kHz, SF 8, CR 8"
+],
+"0e7f15ecfb51": [
+"Radioastronomie : Soleil, Jupiter, hydrogène, pulsars",
+"Radio astronomy: Sun, Jupiter, hydrogen, pulsars"
 ],
 "0e8279e9b29b": [
 "Autres mesures utiles",
@@ -2614,6 +2658,10 @@
 "0f01c4167441": [
 "<b>Où chercher</b> : les bandes aéronautiques HF (vers 5,5 · 6,6 · 8,9 · 10,0 · 11,3 · 13,3 · 17,9 MHz). La nuit, les basses fréquences ; le jour, les hautes.",
 "<b>Where to look</b>: the HF aeronautical bands (around 5.5 · 6.6 · 8.9 · 10.0 · 11.3 · 13.3 · 17.9 MHz). At night, the low frequencies; by day, the high ones."
+],
+"0f0bc61161ae": [
+"Fiches K01 à K24 · firmwares, multiboot, Fusion, applications overlay",
+"Sheets K01 to K24 · firmwares, multiboot, Fusion, overlay applications"
 ],
 "0f0cf6682374": [
 "La calibration et le logo de démarrage restent communs.",
@@ -3275,6 +3323,10 @@
 "Codage / format",
 "Coding / format"
 ],
+"134e98ccddd7": [
+"Portes logiques (ET, OU, NON)",
+"Logic gates (AND, OR, NOT)"
+],
 "13630ae3c70f": [
 "Mode A, Mode B, Ultimatic, Bug (Mode B)",
 "Mode A, Mode B, Ultimatic, Bug (Mode B)"
@@ -3487,6 +3539,10 @@
 "<font name=\"DVM\">x9</font>",
 "<font name=\"DVM\">x9</font>"
 ],
+"14dfd5d338d2": [
+"entrées − et +",
+"inputs − and +"
+],
 "14e274db2c35": [
 "Sous la pente",
 "Below the slope"
@@ -3582,6 +3638,10 @@
 "1547c0626794": [
 "Spectre F + 5 (fiche K08), APRS, menu caché 76 / 77 (SetNav). C'est la base de Labs, GOGUFW, Apex et Falcon.",
 "Spectrum F + 5 (sheet K08), APRS, hidden menu 76 / 77 (SetNav). It is the base of Labs, GOGUFW, Apex and Falcon."
+],
+"1548245de24a": [
+"Touches de l'UV-K1 et de l'UV-K5 V3 par firmware",
+"UV-K1 and UV-K5 V3 keys by firmware"
 ],
 "154bebb45417": [
 "<b>Antenne</b> : la plus grande amélioration vient presque toujours de l'antenne, dehors et dégagée (fiche 1).",
@@ -3715,6 +3775,10 @@
 "Numéro",
 "Number"
 ],
+"15eaaeb58830": [
+"Décodeurs : logiciels par mode",
+"Decoders: software by mode"
+],
 "15eaf1250290": [
 "Homme à la mer, balise de bateau",
 "Man overboard, boat beacon"
@@ -3766,6 +3830,10 @@
 "1639526a78e5": [
 "FEND, commande 0 : trame de données sur le port 0",
 "FEND, command 0: data frame on port 0"
+],
+"16402b732609": [
+"Menu de la radio, réglages",
+"Radio menu, settings"
 ],
 "164ca25b6673": [
 "<a href=\"#51\" color=\"#1A5FB4\"><u>51</u></a>",
@@ -3878,6 +3946,10 @@
 "16d6daa41e94": [
 "<b>3. Écrire</b> : Radio → Envoyer vers la radio. Garde la radio allumée et le câble en place jusqu'à la fin.",
 "<b>3. Write</b>: Radio → Upload to radio. Keep the radio on and the cable in place until the end."
+],
+"16db5d82b4b4": [
+"norme européenne IEC",
+"European IEC standard"
 ],
 "16dfdf09c036": [
 "4-GFSK, 4 tons espacés de 20,83 Hz",
@@ -4171,6 +4243,10 @@
 "Fréquences fixes entre 3 et 17 MHz (par exemple 4558, 5154, 7039, 10 872, 13 528 et 16 332 kHz), en CW",
 "Fixed frequencies between 3 and 17 MHz (for example 4558, 5154, 7039, 10 872, 13 528 and 16 332 kHz), in CW"
 ],
+"1870b13d1607": [
+"OU inversé",
+"inverted OR"
+],
 "187cbb663ab9": [
 "7 bits du code VIS (poids faible d'abord)",
 "7 bits of VIS code (least significant first)"
@@ -4407,6 +4483,10 @@
 "Rappels internes activés par le programme ; l'autre patte du bouton et le commun de l'encodeur à la masse. Évite GPIO 0, 2, 5, 12 et 15 (broches de démarrage)",
 "Internal pull-ups enabled by the program; the other button pin and the encoder common to ground. Avoid GPIO 0, 2, 5, 12 and 15 (boot pins)"
 ],
+"19a4012646f3": [
+"Hydrophone à fabriquer (piézo, TL072)",
+"Hydrophone to build (piezo, TL072)"
+],
 "19aa27117445": [
 "La touche 3 change la vitesse. FastScan mesure le signal plus brièvement ; la vitesse réelle dépend du scan et des signaux.",
 "Key 3 changes the speed. FastScan measures the signal more briefly; the real speed depends on the scan and the signals."
@@ -4434,6 +4514,10 @@
 "19bcb1e4e617": [
 "Code Practice Oscillator (CPO)",
 "Code Practice Oscillator (CPO)"
+],
+"19c7f5346965": [
+"Antennes : tailles à utiliser",
+"Antennas: sizes to use"
 ],
 "19c97b81f60e": [
 "Recherche automatique ↔ accord manuel.",
@@ -4587,6 +4671,10 @@
 "OFF, +, − · MHz",
 "OFF, +, − · MHz"
 ],
+"1a86ff1f3b79": [
+"Toute radio aux caractéristiques équivalentes peut aussi servir pour l'écoute de base. Trois autres tomes le complètent : tome 2, annexe UV-K1 / UV-K5 V3 ; tome 3, applications overlay ; tome 4, Manuels et tutoriels.",
+"Any radio with equivalent characteristics can also be used for basic listening. Three other volumes complete it: volume 2, UV-K1 / UV-K5 V3 annex; volume 3, overlay applications; volume 4, Manuals and tutorials."
+],
 "1a9329c61c8c": [
 "Réglable de 1 à 100 %, 50 % par défaut",
 "Settable from 1 to 100 %, 50 % by default"
@@ -4614,6 +4702,10 @@
 "1ac442692a9e": [
 "Plus étroit que Meshtastic LONG_FAST (250 kHz)",
 "Narrower than Meshtastic LONG_FAST (250 kHz)"
+],
+"1ac73cd45fe9": [
+"plusieurs éléments en série",
+"several cells in series"
 ],
 "1ac78913dd19": [
 "17,5 / 9,4 / 4,8",
@@ -5071,6 +5163,10 @@
 "<b>Relais</b> : beaucoup de relais exigent un ton à l'émission pour s'ouvrir (par exemple 71,9, 88,5 ou 123,0 Hz selon le relais). Sans le bon ton, ils ne répondent pas.",
 "<b>Repeaters</b>: many repeaters need a tone on transmit to open (for example 71.9, 88.5 or 123.0 Hz depending on the repeater). Without the right tone, they do not answer."
 ],
+"1cd28b1b9554": [
+"Voix numérique (DMR, D-STAR, Fusion, dPMR, TETRA, M17)",
+"Digital voice (DMR, D-STAR, Fusion, dPMR, TETRA, M17)"
+],
 "1cd3172aa2d8": [
 "Le mode Falcon n'est disponible qu'en SINGLE et DUAL.",
 "Falcon mode is only available in SINGLE and DUAL."
@@ -5158,6 +5254,10 @@
 "1d5a853fcbc3": [
 "Ce guide est libre et gratuit, sans but commercial, sous licence Creative Commons BY-NC-SA 4.0. Il peut contenir des erreurs : les corrections et les ajouts sont les bienvenus. Les marques et les noms de projets appartiennent à leurs propriétaires et leurs auteurs gardent les droits sur leur travail.",
 "This guide is free and open, non-commercial, under the Creative Commons BY-NC-SA 4.0 licence. It may contain errors: corrections and additions are welcome. Trademarks and project names belong to their owners, and their authors keep the rights to their work."
+],
+"1d5be1c33fba": [
+"en série",
+"in series"
 ],
 "1d636e4cac8d": [
 "ChDele",
@@ -5543,6 +5643,10 @@
 "21 34 38 ... 54 65 73 74",
 "21 34 38 ... 54 65 73 74"
 ],
+"1f4e3222904f": [
+"générateur, secteur",
+"generator, mains"
+],
 "1f565f1be7c1": [
 "* : HEX / TEXT",
 "*: HEX / TEXT"
@@ -5650,6 +5754,10 @@
 "1fe8b581cce5": [
 "NAV : défile, puis page suivante",
 "NAV: scroll, then next page"
+],
+"1febd6f102b1": [
+"Ils complètent les fiches K12 à K16 de l'annexe UV-K1 / UV-K5 V3, la fiche K06 (carte IOTCU), la fiche DIY10 du livre (antenne TarSat) et le livret des firmwares alternatifs (Karina) : la fiche résume, le manuel détaille.",
+"They complete sheets K12 to K16 of the UV-K1 / UV-K5 V3 annex, sheet K06 (IOTCU board), sheet DIY10 of the book (TarSat antenna) and the alternative firmware booklet (Karina): the sheet summarizes, the manual details."
 ],
 "2001a5716e97": [
 "VHF aviation 118 - 137 MHz, AM",
@@ -5774,6 +5882,10 @@
 "20cfd9415b7a": [
 "Vue directe stricte",
 "Strict line of sight"
+],
+"20d41242cec2": [
+"Porte ET, norme IEC",
+"AND gate, IEC standard"
 ],
 "20e3703fe985": [
 "Environ 20 à 40 milles nautiques entre navires (vue directe, selon la hauteur des antennes)",
@@ -6034,6 +6146,10 @@
 "2269bccfcfac": [
 "Utile aux hautes latitudes ; souvent combiné au GPS",
 "Useful at high latitudes; often combined with GPS"
+],
+"226b7ddb3d58": [
+"Bandes broadcast : radio et télévision",
+"Broadcast bands: radio and television"
 ],
 "226d6b24eea6": [
 "Usages, appels et conventions",
@@ -6479,6 +6595,10 @@
 "<b>Tores</b> : ceux des alimentations de PC sont souvent jaunes et blancs (poudre de fer de mélange 26) : bons pour filtrer le continu et le secteur, médiocres en HF. Les tores gris ou noirs sans couleur sont en ferrite. Mesure l'AL avec 10 spires (fiches 58 et 61).",
 "<b>Toroids</b>: those in PC power supplies are often yellow and white (mix 26 iron powder): good for filtering DC and mains, poor on HF. Gray or black uncolored toroids are ferrite. Measure the AL with 10 turns (sheets 58 and 61)."
 ],
+"2501e72084b2": [
+"le point marque la soudure",
+"the dot marks the joint"
+],
 "250af68709d1": [
 "<b>Recevoir du DTMF</b> : le menu <b>D Live</b> affiche en direct les chiffres DTMF reçus.",
 "<b>Receiving DTMF</b>: the <b>D Live</b> menu shows received DTMF digits live."
@@ -6875,6 +6995,10 @@
 "oui (édition ApeXLabs, F + 7)",
 "yes (ApeXLabs edition, F + 7)"
 ],
+"275ab0f5516e": [
+"coupe en cas de surintensité",
+"cuts on overcurrent"
+],
 "275e0ba19c21": [
 "<b>FirstAid</b> : gestes de premiers secours (ERC 2025) et métronome de RCP",
 "<b>FirstAid</b>: first aid actions (ERC 2025) and CPR metronome"
@@ -7178,6 +7302,10 @@
 "28d929aed700": [
 "rtl_433 -f 868.3M -S unknown",
 "rtl_433 -f 868.3M -S unknown"
+],
+"28e481fb80d0": [
+"flèche vers l'extérieur",
+"arrow pointing out"
 ],
 "28ea5dcfde4a": [
 "M5Stack : des modules ESP32 prêts à l'emploi",
@@ -7615,6 +7743,10 @@
 "Pour approfondir : résonance (fiche 53), résistances (fiche 56), condensateurs (fiche 57), bobines (fiche 58).",
 "To go deeper: resonance (sheet 53), resistors (sheet 56), capacitors (sheet 57), coils (sheet 58)."
 ],
+"2b4b02900f7c": [
+"Porte ET (AND)",
+"AND gate"
+],
 "2b4e797c542e": [
 "« Описание прошивки KARINA (autumn rain) », version du 21.08.2026 (le numéro de version est le jour et le mois de sortie), 32 pages, en russe. Une version anglaise est aussi dans le dépôt.",
 "“Описание прошивки KARINA (autumn rain)”, version of 21.08.2026 (the version number is the release day and month), 32 pages, in Russian. An English version is also in the repository."
@@ -7686,6 +7818,10 @@
 "2bc1b84ac146": [
 "Courte rafale numérique à la fin d'une phrase",
 "Short digital burst at the end of a sentence"
+],
+"2bc5a5f0f49f": [
+"Symboles électroniques, lire un schéma, repères R C L D Q",
+"Electronic symbols, reading a schematic, designators R C L D Q"
 ],
 "2bca689fb02c": [
 "L'ensemble d'élévation, lui, s'assemble assez simplement : il faut 1 vis à tête hexagonale M6 × 45, un écrou M6 qui se place dans le collier qui entoure et tient le tube-boom de l'antenne, et 2 vis à tête Torx, qui serrent ce collier sur le tube-boom. Leurs écrous se placent dans des logements prévus dans le collier, comme pour les vis M4. Il faut aussi y insérer de l'intérieur le boulon M6. On le passe par la pièce verte (le corps), dans le trou central, et la molette papillon a un logement pour l'écrou M6. Comment tout s'assemble et fonctionne n'est pas difficile à deviner. Le corps (vert) a aussi une place pour visser la bague d'adaptation pour trépied photo.",
@@ -7886,6 +8022,10 @@
 "2d0da2ee20e7": [
 "WIDE NARROW",
 "WIDE NARROW"
+],
+"2d0e99f3b76c": [
+"Toute radio aux caractéristiques équivalentes peut aussi servir pour l'écoute de base. Deux annexes, à la fin de ce fichier, le complètent : UV-K1 / UV-K5 V3 et Manuels (firmwares et tutoriels).",
+"Any radio with equivalent characteristics can also be used for basic listening. Two annexes, at the end of this file, complete it: UV-K1 / UV-K5 V3 and Manuals (firmwares and tutorials)."
 ],
 "2d14ab97cc3d": [
 ";",
@@ -8214,6 +8354,10 @@
 "2ecfa93210a6": [
 "Verte",
 "Green"
+],
+"2edcab0ef7ae": [
+"Cette annexe ne se lit pas seule : elle renvoie au livre pour les bases (ondes, antennes, réglages, loi, bandes, modes) sans les répéter.",
+"This annex is not read on its own: it refers to the book for the basics (waves, antennas, settings, law, bands, modes) without repeating them."
 ],
 "2edef8d3f908": [
 "<b>FATDMA</b> : créneaux fixes réservés par les stations de base.",
@@ -8627,6 +8771,10 @@
 "10011",
 "10011"
 ],
+"3159ecc1027e": [
+"SELCAL (appel sélectif des avions)",
+"SELCAL (selective calling of aircraft)"
+],
 "31629294078b": [
 "Andorre",
 "Andorra"
@@ -8666,6 +8814,10 @@
 "3189e7c4a554": [
 "WRCX212 CB-40 0.3",
 "WRCX212 CB-40 0.3"
+],
+"3196133a6eff": [
+"Applications Labs : F4HWN (Armel) et contributeurs",
+"Labs applications: F4HWN (Armel) and contributors"
 ],
 "31b1da92d75b": [
 "Active une liste de scan et désactive toutes les autres.",
@@ -8775,6 +8927,10 @@
 "Long : modulation FM, AM, USB. F + : radio FM broadcast",
 "Long: FM, AM, USB modulation. F +: FM broadcast radio"
 ],
+"3246ed337e75": [
+"Turnstiles I6IBE et TarSat STE",
+"I6IBE and TarSat STE turnstiles"
+],
 "325ea957a6e2": [
 "Corriger vers la gauche",
 "Correct to the left"
@@ -8782,6 +8938,10 @@
 "326ff8b0da75": [
 "Numérotation",
 "Numbering"
+],
+"32704c336193": [
+"Porte OU (OR)",
+"OR gate"
 ],
 "3273dc348ea0": [
 "-89",
@@ -9179,6 +9339,10 @@
 "<b>Pour lire un schéma.</b> Deux fils qui se croisent ne sont reliés que s'il y a un <b>point</b>. Les flèches des diodes et des transistors montrent le sens conventionnel du courant (du + vers le −). Le <b>+</b> d'une alimentation est souvent en haut du dessin et la masse en bas. Les valeurs s'écrivent à côté du repère, souvent avec la lettre à la place de la virgule : 4k7 = 4,7 kΩ, 2R2 = 2,2 Ω, 100n = 100 nF (fiches 56 et 57). Les brochages réels (ordre des pattes d'un transistor, d'un régulateur) ne se lisent pas sur le symbole : vérifie la fiche technique du composant (fiche 59).",
 "<b>Reading a schematic.</b> Two wires that cross are only connected if there is a <b>dot</b>. The arrows of diodes and transistors show the conventional direction of current (from + to −). The <b>+</b> of a supply is often at the top of the drawing and ground at the bottom. Values are written next to the designator, often with the letter in place of the decimal point: 4k7 = 4.7 kΩ, 2R2 = 2.2 Ω, 100n = 100 nF (sheets 56 and 57). Real pinouts (pin order of a transistor, of a regulator) cannot be read on the symbol: check the component's datasheet (sheet 59)."
 ],
+"353d785833db": [
+"Voltmètre",
+"Voltmeter"
+],
 "353e30fc1c9e": [
 "Images dans le waterfall",
 "Pictures in the waterfall"
@@ -9498,6 +9662,10 @@
 "3703975b4188": [
 "bipeurs des secours néerlandais, protocole FLEX : application communautaire FLEX RX (fiche K22)",
 "Dutch emergency services pagers, FLEX protocol: community app FLEX RX (sheet K22)"
+],
+"3703d6dfc72a": [
+"Gratuit, et fait pour le rester",
+"Free, and meant to stay that way"
 ],
 "3704f1f9dae9": [
 "MP",
@@ -10111,6 +10279,10 @@
 "1. UV Studio hors ligne",
 "1. UV Studio offline"
 ],
+"3a3b57805f65": [
+"Yagi portative, QFH, discône",
+"Portable Yagi, QFH, discone"
+],
 "3a3e5535486e": [
 "Pologne",
 "Poland"
@@ -10178,6 +10350,10 @@
 "3aaff43b4038": [
 "UH",
 "UH"
+],
+"3ab5dbe6e7bc": [
+"Photorésistance",
+"Photoresistor"
 ],
 "3acc73679ac4": [
 "<a href=\"#part_uvk\" color=\"#1A5FB4\"><b>Annexe UV-K1 / UV-K5 V3</b></a>",
@@ -10278,6 +10454,10 @@
 "3b4379bf0bf5": [
 "tube aluminium Ø 8 mm (trépied intégré) ;",
 "aluminum tube Ø 8 mm (built-in tripod);"
+],
+"3b473bf2d9bf": [
+"thyristor dans les deux sens",
+"thyristor in both directions"
 ],
 "3b4bcd4f9298": [
 "multitrajets forts (FM) : son haché",
@@ -10659,6 +10839,10 @@
 "<b>Appel sélectif complet</b> (identifiant ANI, réponse automatique, liste de contacts, comme dans le schéma 2) : <b>il est désactivé dans Fusion et ses éditions</b> (option DTMF calling non compilée). Il existe dans le firmware d'origine de la radio et dans les firmwares compilés avec cette option.",
 "<b>Full selective calling</b> (ANI ID, auto-reply, contact list, as in diagram 2): <b>it is disabled in Fusion and its editions</b> (DTMF calling option not compiled). It exists in the radio's original firmware and in firmwares compiled with this option."
 ],
+"3d665359839b": [
+"Régions 2 et 3 : bandes radioamateur et broadcast (suite)",
+"Regions 2 and 3: amateur and broadcast bands (continued)"
+],
 "3d679493dd2e": [
 "Une boucle rectangulaire de 232 × 107 mm et une tige de 336 mm, 50 mm en dessous, sur deux supports parallèles : très compacte, elle tient dans un sac.",
 "A 232 × 107 mm rectangular loop and a 336 mm rod, 50 mm below it, on two parallel supports: very compact, it fits in a bag."
@@ -10686,6 +10870,10 @@
 "3d88a9e88b7b": [
 "SetCfg",
 "SetCfg"
+],
+"3d8a531eeacb": [
+"CJU (boucle et tige)",
+"CJU (loop and rod)"
 ],
 "3d8a816679cb": [
 "Canal d'urgence par convention (fiche 28). Veille non garantie.",
@@ -11431,6 +11619,10 @@
 "Gain trop fort (saturation) : réduire. Éloigner la clé de l'ordinateur avec une rallonge USB",
 "Gain too high (overload): reduce it. Move the dongle away from the computer with a USB extension"
 ],
+"419ff11dcbc7": [
+"Temp 433 (application des utilisateurs)",
+"Temp 433 (user application)"
+],
 "41a17aae659c": [
 "<b><font name=\"DVM\">{</font></b> <font size=\"5.6\" color=\"#6B6B7B\">123</font>",
 "<b><font name=\"DVM\">{</font></b> <font size=\"5.6\" color=\"#6B6B7B\">123</font>"
@@ -11454,6 +11646,10 @@
 "41b28df80f28": [
 "Fork de F4HWN avec du code de NTOIVOLA, egzumer et Dual Tachyon. Versions Sonic 1K et 4K. UV-K1 (USB-C) et versions RS232. Version V75. Dépôt : github.com/Robby69400/Sonic.",
 "Fork of F4HWN with code from NTOIVOLA, egzumer and Dual Tachyon. Sonic 1K and 4K versions. UV-K1 (USB-C) and RS232 versions. Version V75. Repository: github.com/Robby69400/Sonic."
+],
+"41b5fa184720": [
+"Images dans le spectre",
+"Pictures in the spectrum"
 ],
 "41b747819f25": [
 "Secondaire, partagé avec l'ISM",
@@ -11638,6 +11834,10 @@
 "42b207e875fb": [
 "Valeurs par défaut de la spécification ; Direwolf règle ces paramètres dans son fichier de configuration.",
 "Default values from the specification; Direwolf sets these parameters in its configuration file."
+],
+"42b3868378ec": [
+"CHIRP, fichier .img et .csv, pilote Python, mode développeur",
+"CHIRP, .img and .csv files, Python driver, developer mode"
 ],
 "42b39cd3e529": [
 "1 pF à 10 nF",
@@ -11859,6 +12059,10 @@
 "Voisins directs seulement ; les répéteurs ne la retransmettent pas",
 "Direct neighbors only; repeaters do not retransmit it"
 ],
+"43d363eac050": [
+"<b>Réception seule (selon l'auteur)</b>",
+"<b>Receive only (according to the author)</b>"
+],
 "43da4aa3117e": [
 "<b>UP / DOWN</b> reprend le balayage, <b>EXIT</b> revient et <b>SIDE1</b> exclut temporairement le pic en cours.",
 "<b>UP / DOWN</b> resumes the scan, <b>EXIT</b> goes back and <b>SIDE1</b> temporarily excludes the current peak."
@@ -11891,6 +12095,10 @@
 "Voix numérique : DMR, D-STAR, Fusion, M17…",
 "Digital voice: DMR, D-STAR, Fusion, M17…"
 ],
+"440b29649a89": [
+"<b>ÉMISSION POSSIBLE : non vérifié</b>",
+"<b>MAY TRANSMIT: not checked</b>"
+],
 "440d137c5cd6": [
 "Le détail des trames",
 "Frame details"
@@ -11918,6 +12126,10 @@
 "442b8d4bab6f": [
 "Pourquoi j'entends un correspondant et pas l'autre ?",
 "Why do I hear one station and not the other?"
+],
+"442ca9302a6e": [
+"<b>Annexes</b>, à la suite du livre dans ce fichier ; chaque partie a sa propre numérotation de pages : les numéros ci-dessous sont ceux de l'annexe.",
+"<b>Annexes</b>, after the book in this file; each part has its own page numbering: the numbers below are those of the annex."
 ],
 "442d2d8dd34b": [
 "Commandes de Messenger",
@@ -12219,6 +12431,10 @@
 "546",
 "546"
 ],
+"461786165755": [
+"METAR, météo aéronautique",
+"METAR, aviation weather"
+],
 "461f0b22da7c": [
 "<b>Le signal.</b> Le radar français GRAVES émet sans arrêt sur 143,050 MHz. Quand une étoile filante ionise l'air, sa traînée renvoie un peu de ce signal vers ton récepteur, pendant une fraction de seconde à quelques secondes. <b>Waterfall.</b> En USB sur 143,049 MHz : des « ping » brefs vers 1000 Hz, parfois un écho qui glisse (la tête du météore, effet Doppler) ou qui dure. Bien plus nombreux pendant les essaims (Perséides, Géminides) (fiche 1).",
 "<b>The signal.</b> The French GRAVES radar transmits non-stop on 143.050 MHz. When a shooting star ionizes the air, its trail reflects a little of this signal toward your receiver, for a fraction of a second to a few seconds. <b>Waterfall.</b> In USB on 143.049 MHz: short “pings” around 1000 Hz, sometimes an echo that slides (the meteor head, Doppler effect) or lasts. Much more frequent during showers (Perseids, Geminids) (sheet 1)."
@@ -12294,6 +12510,10 @@
 "468f01d50615": [
 "530 - 1700 kHz, pas de 10 kHz. AM et HD Radio (IBOC) aux États-Unis",
 "530 - 1700 kHz, 10 kHz step. AM and HD Radio (IBOC) in the United States"
+],
+"4693155f13b8": [
+"reliée au boîtier",
+"connected to the case"
 ],
 "469d29436e3e": [
 "1 (F puis 1) : niveau de tonalité",
@@ -12371,6 +12591,10 @@
 "Les mélanges et les tores courants",
 "Mixes and common toroids"
 ],
+"46f707a97471": [
+"À lire avant de commencer",
+"Read before you start"
+],
 "46f71a5d4437": [
 "Choisis un modèle avec protection de surcharge, de décharge profonde, de surintensité et de court-circuit",
 "Choose a model with overcharge, deep discharge, overcurrent and short-circuit protection"
@@ -12426,6 +12650,10 @@
 "471e1c6039b9": [
 "Tension",
 "Voltage"
+],
+"472007ca4c2e": [
+"Ampèremètre",
+"Ammeter"
 ],
 "47263c646307": [
 "Cascade",
@@ -12611,6 +12839,10 @@
 "Fréquence / bande",
 "Frequency / band"
 ],
+"482517f85893": [
+"GUIDE D'ÉCOUTE RADIO · PARTIE 2",
+"RADIO LISTENING GUIDE · PART 2"
+],
 "48329a582778": [
 "USB ; FM au-dessus de 29,1 MHz",
 "USB; FM above 29.1 MHz"
@@ -12722,6 +12954,10 @@
 "48eb4405e5fe": [
 "0, 16",
 "0, 16"
+],
+"48eb61de11bb": [
+"5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (FrOpenBookRadio).",
+"5 firmware manuals (Sonic, GOGUFW, Brass, Falcon, Karina) and 2 tutorials (TarSat antenna, IOTCU Si4732 board), in English, to complete the <b>Radio Listening Guide</b> (EnOpenBookRadio)."
 ],
 "48f2679180bc": [
 "CW QSO Auto",
@@ -13127,6 +13363,10 @@
 "Ce que tu vois",
 "What you see"
 ],
+"4adc5c66f2bd": [
+"1 si les entrées diffèrent",
+"1 if the inputs differ"
+],
 "4ae4d7252b7b": [
 "Les pertes : fil, contacts, charge (écouteur, antenne)",
 "Losses: wire, contacts, load (earphone, antenna)"
@@ -13267,6 +13507,10 @@
 "Touches CW",
 "CW keys"
 ],
+"4b83ca8ea3ad": [
+"1 si une entrée à 1",
+"1 if one input is 1"
+],
 "4b8a76c3ea8e": [
 "0 : efface",
 "0: clear"
@@ -13395,6 +13639,10 @@
 "PRICH1 à PRICH4",
 "PRICH1 to PRICH4"
 ],
+"4c2f231ed9f4": [
+"MAYDAY, PAN-PAN, procédure de détresse",
+"MAYDAY, PAN-PAN, distress procedure"
+],
 "4c2f6a488bd6": [
 "DAB / DAB+, DRM",
 "DAB / DAB+, DRM"
@@ -13454,6 +13702,10 @@
 "4c7f90934ee6": [
 "Rhauderfehn (Allemagne)",
 "Rhauderfehn (Germany)"
+],
+"4c850f545daa": [
+"Circuit intégré",
+"Integrated circuit"
 ],
 "4c8649a5607a": [
 "Câble de données, autre port USB, navigateur compatible ; sous Linux, droits sur le port série (groupe dialout)",
@@ -14619,6 +14871,10 @@
 "Autres : 116 tous navires, 120 appel individuel, 123 individuel semi-automatique, 102 zone géographique, 114 groupe",
 "Others: 116 all ships, 120 individual call, 123 semi-automatic individual, 102 geographic area, 114 group"
 ],
+"53700dca0b85": [
+"Préampli HF à JFET (J310), filtre de bande",
+"JFET HF preamplifier (J310), band filter"
+],
 "5376b0538abd": [
 "Somfy io-homecontrol (189)",
 "Somfy io-homecontrol (189)"
@@ -15171,6 +15427,10 @@
 "Tons 1200 / 2200 Hz sur FM, accès au canal",
 "1200 / 2200 Hz tones over FM, channel access"
 ],
+"5661add68f71": [
+"ferrite ou fer",
+"ferrite or iron"
+],
 "5664bd7aba88": [
 "Avant des essais de multiboot ou d'applications",
 "Before trying multiboot or apps"
@@ -15475,6 +15735,10 @@
 "YL / XYL",
 "YL / XYL"
 ],
+"581f295f2174": [
+"ASCII, table des caractères, CR LF",
+"ASCII, character table, CR LF"
+],
 "58263fb4d563": [
 "LISTENBW",
 "LISTENBW"
@@ -15490,6 +15754,10 @@
 "583e6b9372e5": [
 "1124 - 1197 - 1275 - 1358 - 1446",
 "1124 - 1197 - 1275 - 1358 - 1446"
+],
+"58405ca7238a": [
+"CW Tx Rx (émission) (application des utilisateurs)",
+"CW Tx Rx (transmit) (user application)"
 ],
 "5842acb40423": [
 "Téléphone GSM (2G) près d'un haut-parleur, d'un ampli ou de la radio",
@@ -15542,6 +15810,10 @@
 "5880e7c65a46": [
 "Sonnerie",
 "Bell"
+],
+"588757327e73": [
+"bipolaire, flèche sortante",
+"bipolar, arrow pointing out"
 ],
 "58895a50fb2f": [
 "Le MMSI compte 9 chiffres ; les trois premiers (MID) donnent le pays pour un navire. Les formats complets (navire, station côtière, aide à la navigation, balises AIS-SART) et la liste des MID sont dans la fiche 20.",
@@ -16131,6 +16403,10 @@
 "<b>Sous-tons</b> : le CTCSS ou DCS reçu s'affiche, et F + 0 très long reprend celui de la dernière réception.",
 "<b>Subtones</b>: the received CTCSS or DCS is shown, and very long F + 0 takes the one from the last reception."
 ],
+"5b6757a84b2c": [
+"Programmer les canaux de la radio",
+"Programming the radio's channels"
+],
 "5b6825d3c67a": [
 "Site",
 "Website"
@@ -16230,6 +16506,10 @@
 "5bf4f475f48d": [
 "BW 125 kHz",
 "BW 125 kHz"
+],
+"5bf64849b259": [
+"InvAudio (application des utilisateurs)",
+"InvAudio (user application)"
 ],
 "5bf8debb0554": [
 "Niveau de la CAG AM (réduit le bruit dans certains cas).",
@@ -17435,6 +17715,10 @@
 "8. Shift",
 "8. Shift"
 ],
+"636009751baf": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 63, DIY01 à DIY21, R01 et R02, crédits (début du fichier). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Pages of this annex. <b>Book</b>: sheets 1 to 63, DIY01 to DIY21, R01 and R02, credits (start of the file). <b>List of changes</b>: EN-listofchange-OBRadio.pdf."
+],
 "63628bb38f9e": [
 "F : effacer",
 "F: delete"
@@ -17462,6 +17746,10 @@
 "638802e8a210": [
 "<b>⚠ Installation de la V1.2B ⚠</b>",
 "<b>⚠ Installing the V1.2B ⚠</b>"
+],
+"638a55930830": [
+"BandScan (application des utilisateurs)",
+"BandScan (user application)"
 ],
 "638ee20c91d6": [
 "18. Beep",
@@ -17603,6 +17891,10 @@
 "CW 28,000-28,070 · CW/bande étroite 28,070-28,190 · balises 28,190-28,225 · tous modes 28,225-29,100 · large 29,100-29,300 · satellites 29,300-29,510 · relais FM 29,510-29,700",
 "CW 28.000-28.070 · CW/narrow band 28.070-28.190 · beacons 28.190-28.225 · all modes 28.225-29.100 · wide 29.100-29.300 · satellites 29.300-29.510 · FM repeaters 29.510-29.700"
 ],
+"643a153195dd": [
+"Régions IARU / UIT",
+"IARU / ITU regions"
+],
 "643dd0ed0ce7": [
 "La puissance dissipée",
 "The power dissipated"
@@ -17734,6 +18026,10 @@
 "6503b75b3904": [
 "Une radio <b>UV-K1 ou UV-K5 V3</b> (microcontrôleur PY32F071).",
 "A <b>UV-K1 or UV-K5 V3</b> radio (PY32F071 microcontroller)."
+],
+"65071123cefa": [
+"Applications overlay Labs (liste, pavés)",
+"Labs overlay applications (list, cards)"
 ],
 "650ffacd89c4": [
 "Patch, SDR ; en partie chiffré",
@@ -17991,6 +18287,10 @@
 "MFSK / FT8 : huit tonalités",
 "MFSK / FT8: eight tones"
 ],
+"666e2b8c84b9": [
+"400 MHz à 1.4 GHz",
+"400 MHz to 1.4 GHz"
+],
 "6671afe2c881": [
 "F + : copie de fréquence et CTCSS ; enregistrer avec M",
 "F +: frequency and CTCSS copy; save with M"
@@ -18035,6 +18335,10 @@
 "Maroc",
 "Morocco"
 ],
+"669ffb37d619": [
+"Émettre, licence, indicatif, examen radioamateur",
+"Transmitting, licence, call sign, amateur exam"
+],
 "66af557a9cde": [
 "1,53 µH",
 "1.53 µH"
@@ -18074,6 +18378,10 @@
 "66d2eb121d06": [
 "072",
 "072"
+],
+"66d6c9918985": [
+"1 si toutes les entrées à 1",
+"1 if all inputs are 1"
 ],
 "66da1581ed6c": [
 "Roulements",
@@ -18718,6 +19026,10 @@
 "6a379e50e20c": [
 "MFSK 4 à 64 tons avec FEC",
 "MFSK 4 to 64 tones with FEC"
+],
+"6a3dc0e8f11c": [
+"L'idée de ce livre est née d'un besoin simple : réunir en quelques fiches claires de quoi comprendre, écouter et se débrouiller avec la radio. Il a été conçu par son auteur et rédigé avec l'aide de Claude, l'assistant d'Anthropic. Il doit aussi beaucoup à la communauté open source et à toutes celles et ceux qui partagent leurs connaissances : développeurs de firmwares, auteurs de logiciels libres, radioamateurs, documentalistes et passionnés qui publient leurs plans, leurs notices et leurs retours d'expérience. Les projets cités (firmwares, applications, outils) restent la propriété de leurs auteurs et de leurs licences : reporte-toi à leurs dépôts pour les connaître.",
+"The idea for this book came from a simple need: to gather, in a few clear sheets, what you need to understand, listen and get by with radio. It was designed by its author and written with the help of Claude, Anthropic's assistant. It also owes a great deal to the open-source community and to everyone who shares their knowledge: firmware developers, free software authors, radio amateurs, documentalists and enthusiasts who publish their plans, their leaflets and their experience. The projects mentioned (firmwares, applications, tools) remain the property of their authors and subject to their licences: see their repositories for details."
 ],
 "6a50f08df137": [
 "Avec ScnRng, la liste des fréquences exclues du spectre est limitée à 15. Ouvrir le spectre depuis ScnRng ne change plus le pas et le nombre de barres enregistrés : c'est la plage qui fixe la fenêtre.",
@@ -20219,6 +20531,10 @@
 "* (scan)",
 "* (scan)"
 ],
+"72cdeef40281": [
+"le rond marque l'inversion",
+"the circle marks the inversion"
+],
 "72d1b7f3d6c4": [
 "1 / 3",
 "1 / 3"
@@ -20335,6 +20651,10 @@
 "Mode Falcon (discret, rétroéclairage éteint)",
 "Falcon mode (discreet, backlight off)"
 ],
+"739a5c44bc72": [
+"passe dans le sens de la flèche",
+"conducts in the direction of the arrow"
+],
 "739a9d24bc71": [
 "Radars côtiers qui mesurent les courants de surface ; ils couvrent souvent plusieurs dizaines de kHz",
 "Coastal radars measuring surface currents; they often cover several tens of kHz"
@@ -20394,6 +20714,10 @@
 "73f9f39c1dba": [
 "SDR++, GNU Radio, Audacity",
 "SDR++, GNU Radio, Audacity"
+],
+"73fffd5ed3a0": [
+"Fils reliés",
+"Connected wires"
 ],
 "7401b4e36030": [
 "Quelle sauvegarde pour quoi ?",
@@ -21323,6 +21647,10 @@
 "V2.0B (Bluetooth SPP)",
 "V2.0B (Bluetooth SPP)"
 ],
+"789c33115327": [
+"Un guide libre, gratuit et partagé",
+"A free, open and shared guide"
+],
 "789daa95686e": [
 "R = R1 + R2 + ...",
 "R = R1 + R2 + ..."
@@ -21358,6 +21686,10 @@
 "78bca11c8d4d": [
 "14,15 m",
 "14.15 m"
+],
+"78c56e3cd6f0": [
+"Les règles sur l'écoute, l'émission, les fréquences, les équipements et la confidentialité des communications <b>varient d'un pays à l'autre</b>, et changent avec le temps. Chacun doit connaître et respecter les lois et règlements en vigueur dans son pays. Écouter est en général permis, mais ce que l'on entend ne se divulgue pas. Émettre exige le plus souvent une licence ou un équipement agréé, et il est interdit d'émettre sur les fréquences de détresse. Ce guide n'incite à aucun usage illégal et décline toute responsabilité en cas de non-respect de la réglementation.",
+"The rules on listening, transmitting, frequencies, equipment and the confidentiality of communications <b>vary from country to country</b>, and change over time. Everyone must know and respect the laws and regulations in force in their country. Listening is generally allowed, but what you hear is not to be disclosed. Transmitting most often requires a licence or approved equipment, and transmitting on distress frequencies is forbidden. This guide does not encourage any illegal use and declines all responsibility in case of failure to comply with the regulations."
 ],
 "78d04c070a3e": [
 "Territoire",
@@ -21871,6 +22203,10 @@
 "<b>4 long</b> : menu Loot. Dans le Loot : 4 ajoute la fréquence à la liste noire (Lock) jusqu'à l'arrêt ; 0 efface la liste noire du Loot du spectre. La liste Loot s'efface à l'arrêt de la radio.",
 "<b>Long 4</b>: Loot menu. In the Loot: 4 adds the frequency to the blacklist (Lock) until power-off; 0 clears the spectrum's Loot blacklist. The Loot list is cleared when the radio is switched off."
 ],
+"7ba7acdde3fd": [
+"Porte NON-OU (NOR)",
+"NOR gate"
+],
 "7bab16da96d8": [
 "—•——•  /  —•——•—",
 "—•——•  /  —•——•—"
@@ -21902,6 +22238,10 @@
 "7bc9b4f53dc4": [
 "12 spires : 155 µH, X ≈ 3,4 kΩ à 3,5 MHz",
 "12 turns: 155 µH, X ≈ 3.4 kΩ at 3.5 MHz"
+],
+"7bce0e17b5e2": [
+"rtl_433 : Benjamin Larsson et contributeurs",
+"rtl_433: Benjamin Larsson and contributors"
 ],
 "7bd1fd188c43": [
 "Avec quel programme programmer (régler) la radio ?",
@@ -21950,6 +22290,10 @@
 "7c0314281964": [
 "Ouvre l'Historique : jusqu'à 200 fréquences détectées, avec code reçu, durée, nombre de réceptions et liste noire.",
 "Opens the History: up to 200 detected frequencies, with received code, duration, number of receptions and blacklist."
+],
+"7c0befcbf6cc": [
+"<b>Annexes</b>, dans les tomes 2 et 4 (applications overlay K17 à K22 : tome 3) ; les numéros de page ci-dessous sont ceux de chaque tome.",
+"<b>Annexes</b>, in volumes 2 and 4 (overlay applications K17 to K22: volume 3); the page numbers below are those of each volume."
 ],
 "7c0eb9a98006": [
 "Notes personnelles (membres du groupe, essais, remarques)",
@@ -22122,6 +22466,10 @@
 "7cf710acb557": [
 "3 : gain",
 "3: gain"
+],
+"7d0a96884fb1": [
+"Urgences : fréquences",
+"Emergencies: frequencies"
 ],
 "7d0e7dd46e51": [
 "0,33",
@@ -22703,6 +23051,10 @@
 "Rapide, très répandu en VHF",
 "Fast, very common on VHF"
 ],
+"805d5eac65c3": [
+"Des erreurs sont possibles",
+"Errors are possible"
+],
 "805fbc4e576c": [
 "TRS+Btn Iambic / Reversed",
 "TRS+Btn Iambic / Reversed"
@@ -22846,6 +23198,10 @@
 "810c5957ab6a": [
 "Les semi-conducteurs du guide : choisir, calculer, brancher dans le bon sens",
 "The guide's semiconductors: choose, calculate, connect the right way round"
+],
+"810c8135ad8f": [
+"Antennes à fabriquer, plans (dipôle, J-pole, EFHW)",
+"Antennas to build, plans (dipole, J-pole, EFHW)"
 ],
 "810ce806a5b5": [
 "Récepteur Si4732-A10 (Silicon Labs), en option",
@@ -23030,6 +23386,10 @@
 "820b0047f205": [
 "99 + MID + 4 chiffres",
 "99 + MID + 4 digits"
+],
+"820d9388ce87": [
+"Binaire, hexadécimal, octal",
+"Binary, hexadecimal, octal"
 ],
 "820f0d1e060b": [
 "Pages du PDF",
@@ -23307,6 +23667,10 @@
 "Change la puissance d'émission.",
 "Changes transmit power."
 ],
+"839f7f01ac05": [
+"Régulateur de tension",
+"Voltage regulator"
+],
 "83a9e6a66a91": [
 "Règle le seuil de squelch en dBm du VFO (SQLSCN). La valeur s'affiche un instant.",
 "Sets the VFO squelch threshold in dBm (SQLSCN). The value is shown for a moment."
@@ -23423,6 +23787,10 @@
 "1 km - 100 m",
 "1 km - 100 m"
 ],
+"8440fc5becd9": [
+"Doppler (application des utilisateurs)",
+"Doppler (user application)"
+],
 "844503934d41": [
 "Tension voulue",
 "Voltage wanted"
@@ -23471,6 +23839,10 @@
 "Redresser, lisser, régler : quatre petits montages pour alimenter et protéger",
 "Rectify, smooth, regulate: four small circuits to power and protect"
 ],
+"84b6bb7a01ab": [
+"SMA mâle et femelle, RTL-SDR Blog V4",
+"SMA male and female, RTL-SDR Blog V4"
+],
 "84b8642a156e": [
 "Réinitialisation",
 "Reset"
@@ -23494,6 +23866,10 @@
 "84d52b9963c2": [
 "* : efface un chiffre",
 "*: deletes a digit"
+],
+"84d787f373fc": [
+"fixe une fréquence",
+"sets a frequency"
 ],
 "84dfd6b11569": [
 "Urgence : situation grave mais sans danger immédiat",
@@ -24055,6 +24431,10 @@
 "En mode CW, le firmware décode ce qui est manipulé, ton propre envoi comme le Morse entendu en réception, et l'affiche sur la ligne du milieu de l'écran.",
 "In CW mode, the firmware decodes what is keyed, both your own sending and the Morse heard on receive, and shows it on the middle line of the screen."
 ],
+"885768dd0b95": [
+"MESSENGER (application des utilisateurs)",
+"MESSENGER (user application)"
+],
 "8865a4c28387": [
 "boom ; le cœur passe dedans",
 "boom; the core goes inside"
@@ -24174,6 +24554,10 @@
 "891061986460": [
 "Interface plus intuitive (clic et double-clic), menus et accord plus logiques ; fichiers dans le dossier FIRMWARE",
 "More intuitive interface (click and double-click), more logical menus and tuning; files in the FIRMWARE folder"
+],
+"891a657a394a": [
+"Logos et catalogue des applications UV Studio",
+"UV Studio application logos and catalog"
 ],
 "892381c2a536": [
 "Position Mic-E",
@@ -24519,6 +24903,10 @@
 "<b>1.</b> Construis et teste l'amplificateur audio seul (un doigt sur l'entrée doit donner un ronflement).",
 "<b>1.</b> Build and test the audio amplifier on its own (a finger on the input should give a hum)."
 ],
+"8a9daecd3fea": [
+"Ce livre est un cadeau : il se partage, il ne se vend pas.",
+"This book is a gift: it is shared, not sold."
+],
 "8aa20a502f90": [
 "CBSkaner",
 "CBSkaner"
@@ -24762,6 +25150,10 @@
 "8bfa67cb5618": [
 "Position, télémétrie et infos de nœud périodiques",
 "Periodic position, telemetry and node info"
+],
+"8bfe171e32b6": [
+"ajustable par réglage",
+"adjustable by trimming"
 ],
 "8c0166db65c5": [
 "F + 4 pour mettre un canal en surveillance est remplacé par <b>F + EXIT</b>.",
@@ -25207,6 +25599,10 @@
 "Rythme de morse rapide ; le texte apparaît comme une image (double ligne) que l'on lit à l'œil",
 "Fast Morse-like rhythm; the text shows up as an image (double line) that you read by eye"
 ],
+"8e7e261a1ff0": [
+"Réunion",
+"Réunion"
+],
 "8e7e8dfb45fb": [
 "<b>Onde de ciel</b> (HF, 3 - 30 MHz) : l'ionosphère (couches E et F, ionisées par le Soleil) réfléchit l'onde. Un saut atteint 2000 à 4000 km, plusieurs sauts font le tour du monde. Entre la fin de l'onde de sol et le point de retour, on trouve la <b>zone de silence</b>.",
 "<b>Sky wave</b> (HF, 3 - 30 MHz): the ionosphere (E and F layers, ionized by the Sun) reflects the wave. One hop reaches 2000 to 4000 km, several hops go round the world. Between the end of the ground wave and the point where the wave comes back down lies the <b>skip zone</b>."
@@ -25510,6 +25906,10 @@
 "90549a05a4c2": [
 "<b>Les fréquences repères et les fréquences d'urgence</b> sont regroupées une seule fois : détresse et urgences dans la fiche 24, bandes radioamateur dans la fiche 9. Pour classer automatiquement un signal à tons, l'application SigID (fiche 35) ; pour relever la direction d'un émetteur, Sig Finder (fiche 36). Pour un signal inconnu, enregistre quelques secondes d'audio et regarde-les dans un spectrogramme : la forme dessinée aide à trancher (fiche 5 bis).",
 "<b>Reference frequencies and emergency frequencies</b> are gathered in one place only: distress and emergencies in sheet 24, amateur bands in sheet 9. To classify a tone signal automatically, use the SigID application (sheet 35); to find the direction of a transmitter, Sig Finder (sheet 36). For an unknown signal, record a few seconds of audio and look at it in a spectrogram: the shape it draws helps you decide."
+],
+"90597d41f970": [
+"un commun, deux contacts",
+"one common, two contacts"
 ],
 "905cf26c81f3": [
 "monter  ·  descendre",
@@ -26179,6 +26579,10 @@
 "Sans objet",
 "Not applicable"
 ],
+"93fdaa4fc43c": [
+"Les valeurs « de mémoire » doivent être vérifiées avant usage ; les fiches indiquent ce qui a été confirmé en ligne.",
+"Values “from memory” must be checked before use; the sheets say what has been confirmed online."
+],
 "9400745e39a1": [
 "Sources : NASA Radio JOVE et INSPIRE ; réseau e-Callisto (ETH Zurich) ; AAVSO, programme SID ; Union radio-scientifique internationale (URSI). Fréquences usuelles, de mémoire, à vérifier avant un projet.",
 "Sources: NASA Radio JOVE and INSPIRE; e-Callisto network (ETH Zurich); AAVSO, SID program; International Union of Radio Science (URSI). Usual frequencies, from memory, to be checked before a project."
@@ -26370,6 +26774,10 @@
 "94e9ab7b5069": [
 "Même principe que sur l'UV-K5, mais la carte est un peu différente. Vérifie que tu travailles bien sur une UV-K1 et relis les remarques générales ci-dessus.",
 "Same principle as on the UV-K5, but the board is slightly different. Check that you really are working on a UV-K1 and reread the general notes above."
+],
+"94ea605b1b52": [
+"Waterfall : reconnaître un signal à l'œil",
+"Waterfall: recognizing a signal by eye"
 ],
 "94ee1ea2c6b0": [
 "Long F",
@@ -27247,6 +27655,10 @@
 "Écran principal et rôle des touches 1 à 5 (image du manuel d'origine).",
 "Main screen and the role of keys 1 to 5 (image from the original manual)."
 ],
+"9a8480696e7b": [
+"Mode DFU, flash raté",
+"DFU mode, failed flash"
+],
 "9a8600aabf7c": [
 "<b>2. Former les 3 groupes</b> : 4 cellules <b>dans le même sens</b> en parallèle (tous les + ensemble, tous les − ensemble) pour chaque groupe. Un groupe fait 3,7 V.",
 "<b>2. Form the 3 groups</b>: 4 cells <b>facing the same way</b> in parallel (all + together, all − together) for each group. A group gives 3.7 V."
@@ -27951,9 +28363,17 @@
 "<b>Le signal.</b> Un éclair radio de quelques millisecondes venu d'une autre galaxie ; le premier a été découvert en 2007. Le gaz traversé retarde beaucoup les basses fréquences : le sursaut arrive étalé, les aigus d'abord. <b>Waterfall.</b> Une seule courbe qui tombe du haut vers le bas du spectre, puis plus rien. Certains se répètent ; la plupart ne sont vus qu'une fois (fiche 49).",
 "<b>The signal.</b> A radio flash of a few milliseconds from another galaxy; the first was discovered in 2007. The gas it crosses delays the low frequencies a lot: the burst arrives spread out, high frequencies first. <b>Waterfall.</b> A single curve falling from the top to the bottom of the spectrum, then nothing. Some repeat; most are seen only once (sheet 49)."
 ],
+"9ed15964d94b": [
+"à enrichissement",
+"enhancement"
+],
 "9ed8690db629": [
 "<b>UV-K1</b> : inutile. La modulation LoRa (chirps) ne se démodule pas en FM ou AM ; la radio ne montre qu'une activité. GOGUFW Messenger (fiche K14) est l'équivalent pour les radios, en FSK.",
 "<b>UV-K1</b>: no use. LoRa modulation (chirps) cannot be demodulated in FM or AM; the radio only shows activity. GOGUFW Messenger (sheet K14) is the radio equivalent, in FSK."
+],
+"9ed9cf883a7b": [
+"Réglages (mode, bande passante, squelch)",
+"Settings (mode, bandwidth, squelch)"
 ],
 "9edee36a2a45": [
 "Comment utiliser cette annexe",
@@ -27962,6 +28382,10 @@
 "9ee9fb540917": [
 "1 : manipulateur (KEY)",
 "1: key type (KEY)"
+],
+"9ef24913c3b2": [
+"ATS Mini (V4) : récepteur Si4732 et firmwares",
+"ATS Mini (V4): Si4732 receiver and firmwares"
 ],
 "9ef8a2fd52ee": [
 "<b>6. Raccorder le régulateur de charge</b> sur le bus (+ et −) ou sur un connecteur dédié : même fil que la sortie, la charge passe par le BMS.",
@@ -28034,6 +28458,10 @@
 "9f4b309be0f4": [
 "<b>Choisis la bonne variante</b> : une version OSPI ou QSPI selon la mémoire PSRAM de ton ESP32-S3 (la page Settings → About indique une PSRAM non nulle si la variante est la bonne). La variante « lilygo-t-embed » ne convient qu'au Lilygo T-Embed : sur un autre appareil, elle peut l'abîmer.",
 "<b>Pick the right variant</b>: an OSPI or QSPI version depending on the PSRAM memory of your ESP32-S3 (the Settings → About page shows a non-zero PSRAM if the variant is right). The “lilygo-t-embed” variant is only for the Lilygo T-Embed: on another device, it can damage it."
+],
+"9f569d9b4a61": [
+"Respecter la loi, partout et toujours",
+"Respect the law, everywhere and always"
 ],
 "9f5bf3f7f91c": [
 "Interdit l'émission quand le canal est occupé",
@@ -28182,6 +28610,10 @@
 "a02cc48e68dd": [
 "Ballons météo : réception et suivi à 400 - 406 MHz",
 "Weather balloons: receiving and tracking at 400 - 406 MHz"
+],
+"a02fbffa2819": [
+"Sous-marins : radio VLF et ELF, ZEVS, HWU",
+"Submarines: VLF and ELF radio, ZEVS, HWU"
 ],
 "a03462cecd54": [
 "Écrou et butée sur le tube.",
@@ -29131,6 +29563,10 @@
 "MarineTraffic, VesselFinder, AISHub",
 "MarineTraffic, VesselFinder, AISHub"
 ],
+"a58a9c454902": [
+"CBSkaner (application des utilisateurs)",
+"CBSkaner (user application)"
+],
 "a58b12bf7908": [
 "L2",
 "L2"
@@ -29259,6 +29695,10 @@
 "La base de firmware personnalisé qui a réuni les modifications OneOfEleven, le spectre de fagci et l'ensemble des fonctions radio étendues.",
 "The custom firmware base that brought together the OneOfEleven changes, fagci's spectrum and the whole set of extended radio features."
 ],
+"a630afc26906": [
+"<b>Liste des modifications</b> : publiée à part, dans le fichier EN-listofchange-OBRadio.pdf (en anglais), qui accompagne le livre. <b>Firmwares alternatifs</b> (hors famille F4HWN, compatibilités multiboot et applications) : livret à part, FrBookUVK1-K5V3-AltFw (même version que le livre).",
+"<b>List of changes</b>: published separately, in the file EN-listofchange-OBRadio.pdf, which comes with the book. <b>Alternative firmwares</b> (outside the F4HWN family, multiboot and application compatibility): separate booklet, EnBookUVK1-K5V3-AltFw (same version as the book)."
+],
 "a6322dae6eb1": [
 "1,1",
 "1.1"
@@ -29303,9 +29743,17 @@
 "Adapter une antenne au coaxial : symétrique, asymétrique, rapport d'impédance",
 "Matching an antenna to coax: balanced, unbalanced, impedance ratio"
 ],
+"a67e82555b42": [
+"Pont de mesure du ROS (return-loss bridge)",
+"SWR bridge (return-loss bridge)"
+],
 "a6814f34c24d": [
 "211, 218",
 "211, 218"
+],
+"a6880c727b98": [
+"âme et blindage",
+"core and shield"
 ],
 "a68a2f8d7db5": [
 "<b>Dipôle demi-onde</b> : deux brins de λ/4, alimentés au centre. Impédance d'environ 73 Ω en espace libre (proche de 50 Ω en « V inversé »).",
@@ -29698,6 +30146,14 @@
 "a8cf51cfc172": [
 "L, bobine",
 "L, coil"
+],
+"a8d5450e8e33": [
+"CW PRACTICE (application des utilisateurs)",
+"CW PRACTICE (user application)"
+],
+"a8f0a991448c": [
+"capacité réglée par tension",
+"voltage-controlled capacitance"
 ],
 "a8f2ef705776": [
 "BLOCK : ne reprend plus jamais, pendant cette session, la fréquence affichée ou verrouillée, puis reprend le balayage.",
@@ -30495,6 +30951,10 @@
 "Reçoit l'appel sélectif numérique VHF sur le canal marine 70 (fiche 20)",
 "Receives VHF digital selective calling on marine channel 70 (sheet 20)"
 ],
+"ad4ac9a7f2a7": [
+"Radio DIY, radio de survie, radio à fabriquer",
+"DIY radio, survival radio, radio to build"
+],
 "ad50489054dd": [
 "OFF",
 "OFF"
@@ -30735,6 +31195,10 @@
 "Le module CHIRP permet de modifier depuis l'ordinateur les canaux, les messages CW, les actions des touches latérales et d'autres réglages. CHIRP ne le fournit pas : il se charge à partir du fichier téléchargé, ce qui demande le mode développeur de CHIRP, désactivé par défaut.",
 "The CHIRP module lets you change channels, CW messages, side key actions and other settings from the computer. CHIRP does not ship it: it is loaded from the downloaded file, which needs CHIRP's developer mode, off by default."
 ],
+"aea13ccb4139": [
+"UV-K5 V3 (avec UV-K1)",
+"UV-K5 V3 (with UV-K1)"
+],
 "aea18a6d3bc5": [
 "DYNSQL coupé : l'historique se remplit, mais le balayage ne s'arrête pas.",
 "DYNSQL off: the history fills up, but the scan does not stop."
@@ -30898,6 +31362,10 @@
 "af4a8fb49c03": [
 "laiton 4-40",
 "4-40 brass"
+],
+"af4c24f95bab": [
+"Tores et bobines",
+"Toroids and coils"
 ],
 "af4cd83ce06e": [
 "<b>Tableau de référence unique.</b> Toutes les fiches de réception renvoient ici pour la taille de l'antenne : ne pas recalculer ailleurs. Longueurs en brins de fil dans l'air (coefficient 0,95 inclus) ; pour l'ILS, le dipôle est horizontal, avec deux brins égaux à la moitié de la longueur donnée. Pour les satellites météo à 137 MHz (Meteor LRPT), utilise un dipôle en V : deux brins d'environ 52 cm formant un angle de 120°, à l'horizontale. Mesure toujours : le mur, le mât et la hauteur décalent la résonance. Coupe 3 à 5 % long, puis raccourcis à l'analyseur.",
@@ -31571,6 +32039,10 @@
 "0xFF",
 "0xFF"
 ],
+"b2faec01609f": [
+"Spectre des ondes : son, radio, lumière",
+"Spectrum of waves: sound, radio, light"
+],
 "b2feadd164aa": [
 "Une trame contient en général préambule, identifiant, mesures et somme de contrôle ou CRC, que rtl_433 vérifie et indique dans le champ mic.",
 "A frame usually holds a preamble, an ID, the readings and a checksum or CRC, which rtl_433 checks and reports in the mic field."
@@ -32067,6 +32539,14 @@
 "Type de verrouillage du clavier, avec ou sans le PTT.",
 "Keypad lock type, with or without the PTT."
 ],
+"b54d3a70d155": [
+"Ampli opérationnel",
+"Operational amplifier"
+],
+"b55e45fadc10": [
+"norme américaine",
+"American standard"
+],
 "b56dabd68423": [
 "F + 1 à F + 4",
 "F + 1 to F + 4"
@@ -32139,6 +32619,10 @@
 "Canal 14",
 "Channel 14"
 ],
+"b5e18f5026de": [
+"18 fiches pour compléter le <b>Guide d'écoute radio</b> (FrOpenBookRadio).",
+"18 sheets to complete the <b>Radio Listening Guide</b> (EnOpenBookRadio)."
+],
 "b5e6aacab301": [
 "<b>ATTENTION</b> En éditant les préréglages, il est important de garder leur ordre d'origine (évite de transformer la plage 144-148 MHz en 27-50 MHz) et d'éviter que les plages se chevauchent (avec des préréglages 144-149 / 146-200 / 188-205, il y aura conflit).",
 "<b>CAUTION</b> When editing presets, it is important to keep their original order (avoid turning the 144-148 MHz range into 27-50 MHz) and to avoid ranges overlapping (with presets 144-149 / 146-200 / 188-205, there will be a conflict)."
@@ -32194,6 +32678,10 @@
 "b637fc682e96": [
 "Unités : un AL donné en « µH pour 100 spires » (anciens catalogues de poudre de fer) vaut le même nombre en nH par spire². Pour la ferrite, un AL en « mH pour 1000 spires » vaut aussi le même nombre en nH par spire².",
 "Units: an AL given in “µH per 100 turns” (old iron-powder catalogs) is the same number in nH per turn². For ferrite, an AL in “mH per 1000 turns” is also the same number in nH per turn²."
+],
+"b63b418846b3": [
+"E entrée, M masse, S sortie",
+"I input, G ground, O output"
 ],
 "b63be0db1405": [
 "tôle d'aluminium de 4 mm, 100 × 200 mm (ensemble de pliage) ;",
@@ -32531,6 +33019,10 @@
 "L'octet de commande porte le numéro de port (4 bits forts, pour un TNC à plusieurs radios) et la commande (4 bits faibles).",
 "The command byte holds the port number (high 4 bits, for a TNC with several radios) and the command (low 4 bits)."
 ],
+"b845d855a43d": [
+"UVB-76, balises à une lettre, CODAR, STANAG, Link-11",
+"UVB-76, single-letter beacons, CODAR, STANAG, Link-11"
+],
 "b845fdaff1bf": [
 "FreeBSD",
 "FreeBSD"
@@ -32574,6 +33066,10 @@
 "b86e1637de7d": [
 "REPEATER",
 "REPEATER"
+],
+"b8795fa56a43": [
+"TPMS : capteurs des pneus",
+"TPMS: tire sensors"
 ],
 "b87a5f491230": [
 "<b>Mode A</b> : iambique de type Curtis mode A, mémoire point / trait déclenchée sur front.",
@@ -32638,6 +33134,10 @@
 "b8c36238023f": [
 "Oui : un fil long et une carte son, ou une clé SDR (fiche 48)",
 "Yes: a long wire and a sound card, or an SDR dongle (sheet 48)"
+],
+"b8c751453878": [
+"Ce guide a été préparé avec soin, mais il peut contenir des <b>erreurs, des imprécisions et des oublis</b>. Les valeurs, les fréquences, les touches et les versions de firmware évoluent vite : certaines informations sont indiquées « de mémoire » ou « à vérifier », et les plans d'antennes sont théoriques. Vérifie toujours auprès des sources officielles avant de t'y fier, en particulier avant de flasher une radio ou d'émettre. Il est fourni tel quel, sans garantie, et son utilisation reste sous ta responsabilité.",
+"This guide has been prepared with care, but it may contain <b>errors, inaccuracies and omissions</b>. Values, frequencies, keys and firmware versions change fast: some information is marked “from memory” or “to be checked”, and the antenna plans are theoretical. Always check with official sources before relying on it, especially before flashing a radio or transmitting. It is provided as is, without warranty, and you use it at your own responsibility."
 ],
 "b8c941724b4b": [
 "24 924,6",
@@ -32747,6 +33247,10 @@
 "Valeurs d'impédance usuelles, qui varient avec la hauteur, le sol et les conducteurs voisins : mesure avec un analyseur (type nanoVNA) avant de t'y fier.",
 "Usual impedance values, which vary with height, ground and nearby conductors: measure with an analyzer (nanoVNA type) before relying on them."
 ],
+"b960d8968ded": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 63, DIY01 à DIY21, R01 et R02, crédits (tome 1, EnOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Pages of this annex. <b>Book</b>: sheets 1 to 63, DIY01 to DIY21, R01 and R02, credits (volume 1, EnOpenBookRadioLiteT1). <b>List of changes</b>: EN-listofchange-OBRadio.pdf."
+],
 "b96225523e3d": [
 "Séquence de phasage (phasing)",
 "Phasing sequence"
@@ -32794,6 +33298,10 @@
 "b997064fea0c": [
 "GPIO 32, 33, 27",
 "GPIO 32, 33, 27"
+],
+"b9a372acf699": [
+"FLEX RX (application des utilisateurs)",
+"FLEX RX (user application)"
 ],
 "b9b18b6a4450": [
 "Temp 433 0.4",
@@ -32963,6 +33471,10 @@
 "PDW",
 "PDW"
 ],
+"ba8f2f9d3218": [
+"Horus RX (application des utilisateurs)",
+"Horus RX (user application)"
+],
 "baa10d44c959": [
 "Travaux de fond hérités par la lignée des firmwares, dont la correction AM et les bases radio bas niveau.",
 "Groundwork inherited by the firmware lineage, including the AM fix and low-level radio basics."
@@ -33067,6 +33579,10 @@
 "fldigi",
 "fldigi"
 ],
+"bb13376e712f": [
+"Fax météo (radiofax)",
+"Weather fax (radiofax)"
+],
 "bb17f667bf0f": [
 "6. IOio (EA4CYQ)",
 "6. IOio (EA4CYQ)"
@@ -33086,6 +33602,10 @@
 "bb1ec34eef2f": [
 "NOUVEAU <b>Cascade</b> : ne dessine que les colonnes mesurées et défile pendant les réceptions. ON / OFF avec la touche 8.",
 "NEW <b>Waterfall</b>: only draws the measured columns and scrolls during receptions. ON / OFF with key 8."
+],
+"bb2186ee6bc9": [
+"chimique : respecter le +",
+"electrolytic: mind the +"
 ],
 "bb218de3140d": [
 "FM (bande II)",
@@ -33151,6 +33671,10 @@
 "14,230 MHz",
 "14.230 MHz"
 ],
+"bba0a557f5d5": [
+"LED et phototransistor isolés",
+"Isolated LED and phototransistor"
+],
 "bba1413bc7fc": [
 "<b>Courbe.</b> La fréquence passe du noir au blanc en continu, 120 lignes par minute. <b>Waterfall.</b> Deux bandes fixes à 1500 et 2300 Hz (800 Hz d'écart), un « tic-tac » régulier. Les fréquences publiées sont celles de la porteuse : écoute en USB 1,9 kHz plus bas (fiche 39).",
 "<b>Curve.</b> The frequency moves continuously from black to white, 120 lines per minute. <b>Waterfall.</b> Two fixed bands at 1500 and 2300 Hz (800 Hz apart), a regular “tick-tock”. The published frequencies are carrier frequencies: listen in USB 1.9 kHz lower (sheet 39)."
@@ -33162,6 +33686,10 @@
 "bbb1037232f8": [
 "Capacité d'une batterie",
 "Capacity of a battery"
+],
+"bbb10dd69fd9": [
+"Pile (un élément)",
+"Battery (one cell)"
 ],
 "bbb59acd844d": [
 "X-ray",
@@ -33571,6 +34099,10 @@
 "Ralph Xavier",
 "Ralph Xavier"
 ],
+"bda544ba1a6d": [
+"en parallèle",
+"in parallel"
+],
 "bdab7b6fbe74": [
 "Puissance LOW 1–5, MID ou HIGH.",
 "Power LOW 1–5, MID or HIGH."
@@ -33658,6 +34190,10 @@
 "be39e182984d": [
 "<b>Fréquence du VFO</b> : f = 1 / (2π√(L·C)), avec C = C5 + (C1 · C2) / (C1 + C2). Avec L1 de 8 µH, C1 = C2 = 100 pF (soit 50 pF en série) et C5 de 10 à 60 pF, on obtient environ 5,4 à 7,3 MHz. Les capacités parasites abaissent un peu cette plage : compare avec un récepteur de contrôle.",
 "<b>VFO frequency</b>: f = 1 / (2π√(L·C)), with C = C5 + (C1 · C2) / (C1 + C2). With L1 of 8 µH, C1 = C2 = 100 pF (50 pF in series) and C5 from 10 to 60 pF, you get about 5.4 to 7.3 MHz. Stray capacitance lowers this range a little: compare with a check receiver."
+],
+"be47f6f29e8e": [
+"diode commandée",
+"controlled diode"
 ],
 "be50ed79e053": [
 "Liste de scan du canal en cours.",
@@ -33870,6 +34406,10 @@
 "bfa664411356": [
 "3 conducteurs souples, 1 m au plus",
 "3 flexible conductors, 1 m at most"
+],
+"bfb5d489c815": [
+"diode électroluminescente",
+"light-emitting diode"
 ],
 "bfbc7467db04": [
 "<b>Antenne</b> : en FM, le fil de 75 cm (quart d'onde à 100 MHz) suffit ; en AM et en ondes courtes, une barre de ferrite ou 5 à 10 m de fil dégagé font gagner beaucoup.",
@@ -34303,6 +34843,10 @@
 "≈ 3λ/4 au total",
 "≈ 3λ/4 in total"
 ],
+"c25d26e1f194": [
+"OFDM, DSSS (étalement de spectre)",
+"OFDM, DSSS (spread spectrum)"
+],
 "c25e85433ba7": [
 "-88",
 "-88"
@@ -34603,6 +35147,10 @@
 "CW 24 890-24 915 · CW/numérique 24 915-24 929 · IBP 24 929-24 931 · tous modes 24 931-24 990",
 "CW 24,890-24,915 · CW/digital 24,915-24,929 · IBP 24,929-24,931 · all modes 24,931-24,990"
 ],
+"c42b02732d89": [
+"non polarisé",
+"non-polarized"
+],
 "c42e298e7a1c": [
 "Remplace 869,0 MHz",
 "Replaces 869.0 MHz"
@@ -34770,6 +35318,10 @@
 "c53dbf1c1f9d": [
 "Puissance de l'émetteur : High / Middle / Low.",
 "Transmitter power: High / Middle / Low."
+],
+"c53fcb33ecca": [
+"Applications overlay (une par une) : tome 3, EnOpenBookRadioLiteOverlayT3",
+"Overlay applications (one by one): volume 3, EnOpenBookRadioLiteOverlayT3"
 ],
 "c53fff22babf": [
 "36 MHz",
@@ -35191,6 +35743,10 @@
 "Rafale de 4 à 6 petites notes en une demi-seconde",
 "Burst of 4 to 6 short notes in half a second"
 ],
+"c78a99f2f328": [
+"24 fiches pour compléter le <b>Guide d'écoute radio</b> (FrOpenBookRadio).",
+"24 sheets to complete the <b>Radio Listening Guide</b> (EnOpenBookRadio)."
+],
 "c793a571f467": [
 "Messages reçus (FMessage)",
 "Messages received (FMessage)"
@@ -35246,6 +35802,10 @@
 "c806b644652b": [
 "<b>LF, MF et HF</b>",
 "<b>LF, MF and HF</b>"
+],
+"c810c4dbf1c2": [
+"fixe une tension",
+"sets a voltage"
 ],
 "c8112cf840b5": [
 "Autres antennes utiles : Yagi portative, QFH, discône",
@@ -35623,6 +36183,10 @@
 "<a href=\"#43\" color=\"#1A5FB4\"><u>43</u></a>, <a href=\"#45\" color=\"#1A5FB4\"><u>45</u></a>",
 "<a href=\"#43\" color=\"#1A5FB4\"><u>43</u></a>, <a href=\"#45\" color=\"#1A5FB4\"><u>45</u></a>"
 ],
+"ca3612c0a461": [
+"Guide d'écoute radio · Gratuit, non commercial, ne pas vendre · Licence CC BY-NC-SA 4.0",
+"Radio Listening Guide · Free, non-commercial, not for sale · CC BY-NC-SA 4.0 licence"
+],
 "ca36bd09085e": [
 "Mode d'emploi",
 "How to use this book"
@@ -35967,6 +36531,10 @@
 "lame de mètre ruban, ou ressort plat de 0,3 à 0,4 mm d'épaisseur (liaison avec les vibrateurs).",
 "tape-measure blade, or flat spring 0.3 to 0.4 mm thick (link to the radiating elements)."
 ],
+"cbd7f9823613": [
+"WRCX212 CB-40 (application des utilisateurs)",
+"WRCX212 CB-40 (user application)"
+],
 "cbd8ba2399f4": [
 "118,0 - 121,4 MHz",
 "118.0 - 121.4 MHz"
@@ -36007,6 +36575,10 @@
 "<b>Pales</b> : coupe les quatre profilés, retire les nervures de fixation sauf 0,5 mm vers la tête, découpe la patte en T et taraude M2,5. Visse une lame de ressort sur chaque pale, après avoir gratté la peinture pour le contact.",
 "<b>Blades</b>: cut the four profiles, remove the mounting ribs except 0.5 mm toward the head, cut the T-shaped tab and tap M2.5. Screw a spring blade onto each blade, after scraping off the paint for contact."
 ],
+"cc1666a6b16f": [
+"sensible à la lumière",
+"light-sensitive"
+],
 "cc17b70ff658": [
 "Épaisseur de peau δ dans l'eau de mer",
 "Skin depth δ in seawater"
@@ -36014,6 +36586,10 @@
 "cc224f3946c1": [
 "QRN",
 "QRN"
+],
+"cc2306eb88ef": [
+"Paddle, manipulateur CW à fabriquer, interface prise micro",
+"Paddle, CW key to build, microphone socket interface"
 ],
 "cc28da9b49b3": [
 "TarSat STE 260/300 : antenne satellite de campagne, pliable, pour la bande UHF 240 à 315 MHz. Fiche du guide : DIY10 (résumé, cotes recalculées, schémas redessinés).",
@@ -36166,6 +36742,10 @@
 "cce848bcd13a": [
 "Bandes radioamateur HF : les fréquences reconnues",
 "HF amateur bands: the recognized frequencies"
+],
+"ccedc168940f": [
+"Radiogoniométrie",
+"Direction finding"
 ],
 "ccf354743b05": [
 "État de la route ou de la météo",
@@ -36615,6 +37195,10 @@
 "51,8 cm à 137 MHz ; 49,1 cm à 145 MHz ; 16,4 cm à 433 MHz",
 "51.8 cm at 137 MHz; 49.1 cm at 145 MHz; 16.4 cm at 433 MHz"
 ],
+"cf4e5b0b4a17": [
+"Merci à tous ceux qui, en publiant ce qu'ils savent, rendent possible ce genre d'ouvrage. Si tu relèves une erreur ou si tu as une meilleure information, partage-la à ton tour : c'est ainsi que ce guide s'améliorera.",
+"Thanks to everyone who, by publishing what they know, makes this kind of work possible. If you spot an error or have better information, share it in turn: that is how this guide will improve."
+],
 "cf50c9d6cdf8": [
 "<a href=\"#47\" color=\"#1A5FB4\"><u>47</u></a>",
 "<a href=\"#47\" color=\"#1A5FB4\"><u>47</u></a>"
@@ -36995,6 +37579,10 @@
 "L",
 "L"
 ],
+"d166e6536e3a": [
+"Porte NON-ET (NAND)",
+"NAND gate"
+],
 "d17bb082e04f": [
 "HS",
 "HS"
@@ -37263,6 +37851,10 @@
 "2 à 3",
 "2 to 3"
 ],
+"d33ce961fd34": [
+"LM317, régulateur réglable",
+"LM317, adjustable regulator"
+],
 "d3461ba26b5d": [
 "<b>v1.4</b> (15 octobre 2026) : grand ensemble de fonctions de dechristopher (KF1BER), devenu co-mainteneur : actions CW des touches latérales « Proper Roger », RIT / XIT, délai limite d'émission en cas de manipulateur bloqué, décodage des prosignes, exercices d'indicatifs ; le verrouillage du clavier bloque aussi la manipulation CW quand le PTT est verrouillé ; F LOCK du menu caché verrouille bien l'émission en VHF ; logo de démarrage ; radio FM (F puis appui long sur 0 FM, ou une mémoire). Le firmware était au niveau de Fusion v5.9.0. Module CHIRP mis à jour le 15/10 en nr7y.k1-k5v3.chirp.v1.4a.py.",
 "<b>v1.4</b> (15 October 2026): large set of functions from dechristopher (KF1BER), who became co-maintainer: “Proper Roger” CW side-key actions, RIT / XIT, transmit timeout when the key is stuck, prosign decoding, call sign exercises; keypad lock also blocks CW keying when PTT is locked; F LOCK in the hidden menu properly locks transmission on VHF; boot logo; FM radio (F then long press on 0 FM, or a memory). The firmware was at the level of Fusion v5.9.0. CHIRP module updated on 15/10 as nr7y.k1-k5v3.chirp.v1.4a.py."
@@ -37518,6 +38110,10 @@
 "d4ca2590420d": [
 "CW 24 890-24 915 · bande étroite 24 915-24 930 · CW/phonie 24 930-24 990",
 "CW 24,890-24,915 · narrow band 24,915-24,930 · CW/phone 24,930-24,990"
+],
+"d4cf596ea7ee": [
+"TPMS EU (application des utilisateurs)",
+"TPMS EU (user application)"
 ],
 "d4d978b0b2fa": [
 "T37-2 : 20 spires",
@@ -38107,6 +38703,10 @@
 "{Lg}OpenBookRadioAIO-V7.0.PDF (poids normal ; AIO = all in one, tout en un) et {Lg}OpenBookRadioAIO-V7.0.epub (liseuses), avec les annexes et les manuels dedans ; les quatre tomes allégés {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 et LiteManT4-V7.0, chacun en PDF et en .epub ; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 pages à afficher : fiches 1, 6, 11, 12, 28, 29, 51) ; <b>tous les PDF sauf le livre en poids normal sont allégés</b>, sans « Lite » dans le nom (seul le livre allégé garde « Lite ») ; livret Overlay aussi en .epub ; livrets à part {Lg}BookUVK1-K5V3-Overlay-V… et {Lg}BookUVK1-K5V3-AltFw-V… ; fichier texte README-OBRadio.txt en 13 langues (composition du livre, noms de fichiers, découpage) ; à chaque génération, un ZIP {Lg}OpenBookRadio-V7.0.zip (livre, Lite, livrets, liste des modifications, README) et, pour le français seulement, le ZIP des sources FrOpenBookRadio-V7.0-Sources.zip ; {Lg} = Fr, En, Es… (deuxième lettre en minuscule) ; pas de date",
 "{Lg}OpenBookRadioAIO-V7.0.PDF (normal weight; AIO = all in one) and {Lg}OpenBookRadioAIO-V7.0.epub (e-readers), with the annexes and manuals inside; the four light volumes {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 and LiteManT4-V7.0, each as PDF and .epub; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (pages to put up: sheets 1, 6, 11, 12, 28, 29, 51); <b>all PDFs except the normal-weight book are light</b>, without “Lite” in the name (only the light book keeps “Lite”); Overlay booklet also as .epub; separate booklets {Lg}BookUVK1-K5V3-Overlay-V… and {Lg}BookUVK1-K5V3-AltFw-V…; text file README-OBRadio.txt in 13 languages (book contents, file names, split); at each generation, a ZIP {Lg}OpenBookRadio-V7.0.zip (book, Lite, booklets, list of changes, README) and, for French only, the sources ZIP FrOpenBookRadio-V7.0-Sources.zip; {Lg} = Fr, En, Es… (second letter lowercase); no date"
 ],
+"d7de9266df3c": [
+"Fils croisés",
+"Crossing wires"
+],
 "d7e35e3ef01e": [
 "Image en négatif",
 "Negative picture"
@@ -38355,6 +38955,10 @@
 "Se décharge toute seule : choisir « basse autodécharge »",
 "Self-discharges: choose “low self-discharge”"
 ],
+"d9605d320ead": [
+"Condensateur polarisé",
+"Polarized capacitor"
+],
 "d96adb142a1f": [
 "450",
 "450"
@@ -38559,6 +39163,10 @@
 "2 × 100 kΩ, 10 µF",
 "2 × 100 kΩ, 10 µF"
 ],
+"da5f3a70aa11": [
+"Masse châssis",
+"Chassis ground"
+],
 "da5fa8ef2bca": [
 "——",
 "——"
@@ -38730,6 +39338,10 @@
 "db2f529074ca": [
 "<b>tar1090</b> et <b>graphs1090</b> : carte web et statistiques de réception.",
 "<b>tar1090</b> and <b>graphs1090</b>: web map and reception statistics."
+],
+"db345de686ed": [
+"Câble de programmation (USB-C, double jack type Kenwood, module USB-série)",
+"Programming cable (USB-C, Kenwood-type double jack, USB-serial module)"
 ],
 "db3622e2d650": [
 "<b>Gogufw_3.6.0_chirp_module.py</b> : le module CHIRP personnalisé correspondant ;",
@@ -39078,6 +39690,10 @@
 "dd2bedcfd484": [
 "Tore pour la HF, perles pour la VHF",
 "Toroid for HF, beads for VHF"
+],
+"dd2c98c97588": [
+"ET inversé",
+"inverted AND"
 ],
 "dd2d11ccf2f6": [
 "Peak (RSSI) : autre indicateur de champ pour les signaux forts (marche le mieux au-dessus de 1 GHz).",
@@ -39619,6 +40235,10 @@
 "Rapport de position longue portée (détection par satellite)",
 "Long-range position report (satellite detection)"
 ],
+"e02ed06cb719": [
+"Manuel Brass : NR7Y et contributeurs (CC BY-NC-SA 4.0)",
+"Brass manual: NR7Y and contributors (CC BY-NC-SA 4.0)"
+],
 "e030ca99dec1": [
 "Un brin de λ/4 × 0,95 relié à l'âme d'une embase, quatre radiaux de même longueur que le brin (≈ λ/4) reliés à sa masse, inclinés à 45° vers le bas. L'antenne est <b>omnidirectionnelle</b>, de polarisation verticale, comme les fouets des radios portatives et des relais.",
 "One element of λ/4 × 0.95 connected to the center pin of a socket, four radials of the same length as the element (≈ λ/4) connected to its ground, sloping down at 45°. The antenna is <b>omnidirectional</b>, vertically polarized, like the whips of handheld radios and repeaters."
@@ -39662,6 +40282,10 @@
 "e06b9cb44131": [
 "25. Roger",
 "25. Roger"
+],
+"e070627e2ad0": [
+"86 fiches pour comprendre, écouter et identifier les signaux, avec un UV-K1 ou un UV-K5 V3, ses firmwares open source et une clé SDR.",
+"86 sheets to understand, listen to and identify signals, with a UV-K1 or a UV-K5 V3, its open-source firmwares and an SDR dongle."
 ],
 "e08c266e5070": [
 "2125 Hz (mark) / 2295 Hz (space) pour 170 Hz de décalage",
@@ -39907,6 +40531,10 @@
 "Automatic Link Establishment : des stations qui se cherchent sur plusieurs fréquences et gazouillent pour se trouver",
 "Automatic Link Establishment: stations that look for each other on several frequencies and twitter to find each other"
 ],
+"e222dd5ab4c9": [
+"DTMF, appel sélectif à touches",
+"DTMF, keypad selective calling"
+],
 "e22750c4114e": [
 "−10 Hz / +10 Hz",
 "−10 Hz / +10 Hz"
@@ -40074,6 +40702,10 @@
 "e3112e953c59": [
 "<b>Réglage</b> : mets P2 au minimum, règle le potentiomètre de R2 sur la note voulue à l'oreille avec un récepteur, puis monte P2 jusqu'à une tonalité propre. Trop de niveau sature le micro et élargit le signal : reste le plus bas possible.",
 "<b>Adjustment</b>: set P2 to minimum, set the R2 trimmer to the note you want by ear with a receiver, then raise P2 until the tone is clean. Too much level overdrives the mic and widens the signal: stay as low as possible."
+],
+"e31ca0066739": [
+"Fusion : F4HWN (Armel) et muzkr",
+"Fusion: F4HWN (Armel) and muzkr"
 ],
 "e31d972229de": [
 "Option",
@@ -40274,6 +40906,10 @@
 "e4266392bd1a": [
 "Publication 1.16.0 (6 juin 2026) : variables flood.max.unscoped et flood.max.advert, préambule plus long aux faibles SF, ACK étendus sur 6 octets (mets à jour les <b>répéteurs d'abord</b>), économies d'énergie, nouvelles cartes (T-Echo Card, T-Impulse Plus, Station G3, Heltec Mesh Node T1, nouvelles variantes XIAO S3), annonce inondée toutes les 47 h.",
 "Release 1.16.0 (6 June 2026): variables flood.max.unscoped and flood.max.advert, longer preamble at low SF, extended 6-byte ACKs (update the <b>repeaters first</b>), power savings, new boards (T-Echo Card, T-Impulse Plus, Station G3, Heltec Mesh Node T1, new XIAO S3 variants), flood advert every 47 h."
+],
+"e42aac728fb2": [
+"ANNEXE",
+"ANNEX"
 ],
 "e42c7afe6e86": [
 "200 mW e.i.r.p.",
@@ -40567,6 +41203,10 @@
 "Firmware CW de NR7Y, nommé <b>Brass</b> depuis la v2.0 (« Apex » dans les éditions précédentes de ce guide), basé sur le code v6.x de F4HWN (jusqu'à F4HWN v6.3.0), pour UV-K5 V3 et UV-K1. Fiche du guide : K15.",
 "CW firmware by NR7Y, named <b>Brass</b> since v2.0 (“Apex” in previous editions of this guide), based on F4HWN's v6.x code (up to F4HWN v6.3.0), for UV-K5 V3 and UV-K1. Guide sheet: K15."
 ],
+"e5f03eb7fc01": [
+"encoche : repère de la patte 1",
+"notch: pin 1 marker"
+],
 "e5f0e2a32cdd": [
 "Menu RxMode = FULL WATCH ou ML WATCH ; canaux prioritaires PRICH1 à PRICH4 (F + 1 à F + 4)",
 "Menu RxMode = FULL WATCH or ML WATCH; priority channels PRICH1 to PRICH4 (F + 1 to F + 4)"
@@ -40682,6 +41322,10 @@
 "e68bd208c16d": [
 "BPC (Chine)",
 "BPC (China)"
+],
+"e695e819adaa": [
+"CTCSS, DCS, sous-tons, squelch à tonalité",
+"CTCSS, DCS, subtones, tone squelch"
 ],
 "e69767118f84": [
 "•••—•—",
@@ -40843,6 +41487,10 @@
 "Branche le module <b>Mini GPS/BDS (U032)</b> ou <b>Unit GPS v1.1 (U032-V11)</b> sur le port Grove A de la Tab5 : aucun réglage, la vitesse du module est trouvée seule (9600 bauds pour l'ancien, 115 200 pour le v1.1, et d'autres vitesses courantes). Chaque position valide est envoyée à la radio tant que le câble est branché. Après un changement de module, redémarre la Tab5.",
 "Plug the <b>Mini GPS/BDS (U032)</b> module into Grove port A of the Tab5: no setting needed. Each valid position is sent to the radio as long as the cable is connected."
 ],
+"e76badcc3aad": [
+"QRN, QSB, fading, aurore, météores, EME",
+"QRN, QSB, fading, aurora, meteors, EME"
+],
 "e76bf37431ae": [
 "<a href=\"#39\" color=\"#1A5FB4\"><u>39</u></a>",
 "<a href=\"#39\" color=\"#1A5FB4\"><u>39</u></a>"
@@ -40902,6 +41550,10 @@
 "e7a8fab18762": [
 "muzkr",
 "muzkr"
+],
+"e7b5448933b7": [
+"aussi ≥1 OU, =1 XOR, 1 NON",
+"also ≥1 OR, =1 XOR, 1 NOT"
 ],
 "e7bbba4d9fe4": [
 "La radio en chiffres",
@@ -40970,6 +41622,10 @@
 "e830783eb823": [
 "Convertisseur USB",
 "USB converter"
+],
+"e8314ff90b3a": [
+"NOISE FIND (application des utilisateurs)",
+"NOISE FIND (user application)"
 ],
 "e8322bcf2d3e": [
 "FieldOps<br/>fiche K09",
@@ -41051,6 +41707,10 @@
 "Long 1 à 9",
 "Long 1 to 9"
 ],
+"e8a17965d0ea": [
+"Plan de communication, PACE, veille, réseau de secours",
+"Communication plan, PACE, watch, backup network"
+],
 "e8b08d2bf2ae": [
 "Retour guidé au firmware Quansheng d'origine pour l'UV-K1 ou l'UV-K5 V3.",
 "Guided return to the original Quansheng firmware for the UV-K1 or UV-K5 V3."
@@ -41098,6 +41758,10 @@
 "e8f93dabe8f8": [
 "Satellites UHF militaires (écoute seulement)",
 "Military UHF satellites (listening only)"
+],
+"e90003f2736b": [
+"Un livre pour tous, pensé pour les UV-K",
+"A book for everyone, designed for the UV-K"
 ],
 "e90354a0ffba": [
 "39. Tx All",
@@ -41150,6 +41814,10 @@
 "e958ceda065c": [
 "<b>Sauvegarde</b> : avant de flasher, sauvegarde le firmware d'origine pour pouvoir revenir en arrière (pages « backup » et « recovery » de la documentation). Un flash raté peut bloquer la carte : les boutons BOOT et RESET servent à la récupérer.",
 "<b>Backup</b>: before flashing, back up the original firmware so you can go back (“backup” and “recovery” pages of the documentation). A failed flash can brick the board: the BOOT and RESET buttons are used to recover it."
+],
+"e9623e11a807": [
+"Une œuvre collective",
+"A collective work"
 ],
 "e963c7759f5e": [
 "<b>2</b>",
@@ -41206,6 +41874,10 @@
 "e99cfec13d38": [
 "———",
 "———"
+],
+"e9b807353b48": [
+"“SÉCURITÉ, SÉCURITÉ, SÉCURITÉ. All stations…”",
+"“SÉCURITÉ, SÉCURITÉ, SÉCURITÉ. All stations…”"
 ],
 "e9bea4f318b5": [
 "sortie vers le coaxial 50 Ω",
@@ -41326,6 +41998,10 @@
 "ea4fa883309e": [
 "<b>Court</b> : atténuateur sur la fréquence ou le canal actuel (ATT1, puis ATT2, ATT3, et arrêt au quatrième appui). <b>Long</b> : en mode fréquence, scan des fréquences ; en mode canaux, scan des canaux (selon la liste choisie au point 24 SList ; si la liste est vide, la radio peut se figer) ; arrêt par EXIT. Pour sauter un canal ou une fréquence pendant le scan, mets-y ATT1, ATT2 ou ATT3. <b>F + court</b> : scan des sous-tons CTCSS de la fréquence actuelle ; à la fin, M règle le sous-ton trouvé en émission pour la voie VFO active.",
 "<b>Short</b>: attenuator on the current frequency or channel (ATT1, then ATT2, ATT3, and off on the fourth press). <b>Long</b>: in frequency mode, frequency scan; in channel mode, channel scan (according to the list chosen in item 24 SList; if the list is empty, the radio may freeze); stop with EXIT. To skip a channel or frequency during the scan, set ATT1, ATT2 or ATT3 on it. <b>F + short</b>: scan of the CTCSS subtones of the current frequency; at the end, M sets the subtone found for transmission on the active VFO channel."
+],
+"ea56fa59f3b7": [
+"Bobine à noyau",
+"Coil with core"
 ],
 "ea58215f4ba2": [
 "Mode audio suivant ou précédent : coupé, bips de proximité, écoute normale, écoute USB",
@@ -41567,6 +42243,10 @@
 "À l'oreille, sur le waterfall",
 "To the ear, on the waterfall"
 ],
+"ebc316e0e881": [
+"SelCall (application des utilisateurs)",
+"SelCall (user application)"
+],
 "ebc78d832074": [
 "<b>Appui court sur 4</b> : coupe les communications habituelles et le rafraîchissement de l'écran. <b>Appui long sur #</b> : mode économie d'énergie, écran éteint, seule la petite carte fonctionne.",
 "<b>Short press on 4</b>: stops the usual communications and the screen refresh. <b>Long press on #</b>: power-save mode, screen off, only the small board works."
@@ -41646,6 +42326,10 @@
 "ec10f580c839": [
 "Multi-préréglage : scan tour à tour de tous les préréglages choisis (3/9 : choix du préréglage ; 4 : ajout ou retrait du préréglage du scan, les ajoutés sont marqués fc ; 4 long : retrait de tous les préréglages du multiscan ; ▲ : lancement ; pour couper le multi-préréglage : M + ▼, ou EXIT).",
 "Multi-preset: scans all chosen presets in turn (3/9: choose the preset; 4: add or remove the preset from the scan, added ones are marked fc; long 4: remove all presets from the multiscan; ▲: start; to turn multi-preset off: M + ▼, or EXIT)."
+],
+"ec2d4fe89f01": [
+"Sous l'eau : sonar, téléphone sous-marin (UQC), modems JANUS, hydrophone",
+"Under water: sonar, underwater telephone (UQC), JANUS modems, hydrophone"
 ],
 "ec2d9ef199c7": [
 "Porte les deux palettes",
@@ -41727,6 +42411,10 @@
 "Cotes des pièces, d'après les dessins de la notice : <b>pale</b> (vibrateur) de 41,5 mm de large et de longueur DV/2 − 27 mm, patte de fixation en T de 30 mm de large (partie centrale 15 mm, épaisseurs 4,0 et 7,0 mm), trou taraudé M2,5 ; <b>rayon du réflecteur</b> de longueur DR − 40 mm, Ø 2 à 3 mm, filetage M2/M3 sur 20 mm à un bout, gorge à 1,5 mm de l'autre bout.",
 "Part dimensions, from the leaflet's drawings: <b>blade</b> (radiating element) 41.5 mm wide and DV/2 − 27 mm long, T-shaped mounting tab 30 mm wide (central part 15 mm, thicknesses 4.0 and 7.0 mm), M2.5 tapped hole; <b>reflector spoke</b> DR − 40 mm long, Ø 2 to 3 mm, M2/M3 thread over 20 mm at one end, groove 1.5 mm from the other end."
 ],
+"ec8713657c0d": [
+"ouvert sur le dessin",
+"open in the drawing"
+],
 "ec8f9176b182": [
 "CB (canal 19)",
 "CB (channel 19)"
@@ -41734,6 +42422,10 @@
 "ec9613e8cba9": [
 "Depuis l'écran normal, <b>0 long</b> ouvre le menu Bluetooth et allume le module.",
 "From the normal screen, <b>long 0</b> opens the Bluetooth menu and turns the module on."
+],
+"ec98682484a5": [
+"bobine et contact",
+"coil and contact"
 ],
 "ec9e207a7018": [
 "RXMOD fait tourner Single → Dual → Full Watch → ML Watch → Single ; les modes indisponibles sont sautés.",
@@ -42335,6 +43027,10 @@
 "Fréquence de fin du scan : on peut décaler toute la plage avec ▲/▼, ou taper la fin : appuie sur 5, choisis f end avec F et tape les MHz, *, les kHz et les Hz, puis M (en « saisie libre », la fin est corrigée selon le nombre et la taille des pas, par multiples de 16/32/64/128 ; en édition des préréglages, la fréquence exacte est gardée).",
 "Scan end frequency: you can shift the whole range with ▲/▼, or type the end: press 5, choose f end with F and type the MHz, *, the kHz and the Hz, then M (in “free entry”, the end is corrected according to the number and size of the steps, in multiples of 16/32/64/128; when editing presets, the exact frequency is kept)."
 ],
+"efe450a23a93": [
+"Ce guide est <b>gratuit</b> et à <b>but non commercial</b>. Il ne doit être ni vendu, ni revendu, ni proposé contre rémunération, sous quelque forme que ce soit. Il est publié sous la licence <b>Creative Commons BY-NC-SA 4.0</b> : tu peux le lire, le copier, le partager et l'adapter, à condition de citer sa source, de ne jamais en faire un usage commercial et de partager tes versions sous la même licence (creativecommons.org/licenses/by-nc-sa/4.0/deed.fr).",
+"This guide is <b>free</b> and <b>non-commercial</b>. It must not be sold, resold or offered for payment, in any form whatsoever. It is published under the <b>Creative Commons BY-NC-SA 4.0</b> licence: you may read, copy, share and adapt it, provided you credit its source, never make commercial use of it and share your versions under the same licence (creativecommons.org/licenses/by-nc-sa/4.0/)."
+],
 "efef92ccfe61": [
 "03 F0",
 "03 F0"
@@ -42350,6 +43046,10 @@
 "f006e2fedaf6": [
 "Météo DWD ; certaines émissions peuvent être arrêtées",
 "DWD weather; some broadcasts may have stopped"
+],
+"f0078a551d20": [
+"trait long : le +",
+"long line: the +"
 ],
 "f00e94e1ac47": [
 "4 · 8",
@@ -42791,6 +43491,10 @@
 "Manuels M01 à M04 : Sonic, GOGUFW, Apex, Falcon",
 "Manuals M01 to M04: Sonic, GOGUFW, Apex, Falcon"
 ],
+"f23d3aafee7f": [
+"Dipôle en V",
+"V dipole"
+],
 "f2405d464f80": [
 "1,5 kΩ",
 "1.5 kΩ"
@@ -42835,6 +43539,10 @@
 "<font size=\"6\">DEL</font> <font size=\"5.6\" color=\"#6B6B7B\">127</font>",
 "<font size=\"6\">DEL</font> <font size=\"5.6\" color=\"#6B6B7B\">127</font>"
 ],
+"f26d304a9778": [
+"Meshtastic : Kevin Hester et la communauté",
+"Meshtastic: Kevin Hester and the community"
+],
 "f284b53ba387": [
 "Détresse, urgence, sécurité",
 "Distress, urgency, safety"
@@ -42874,6 +43582,10 @@
 "f2b1bd660fda": [
 "Rapport de station de base (heure UTC et position)",
 "Base station report (UTC time and position)"
+],
+"f2b43145043b": [
+"varie avec la lumière",
+"varies with light"
 ],
 "f2b4d82e5d2a": [
 "<b>Régler l'horloge à la main</b> : écoute le top de la minute (WWV, CHU) ou le silence de la 59e seconde (DCF77), et ajuste l'heure du PC ou du téléphone à la seconde. Pour le FT8, ±1 s suffit.",
@@ -43034,6 +43746,10 @@
 "f3a7d3a0830c": [
 "3,8 cm",
 "3.8 cm"
+],
+"f3ab4be9d470": [
+"bipolaire, flèche entrante",
+"bipolar, arrow pointing in"
 ],
 "f3ad87488679": [
 "Signal horaire WWV (Colorado)",
@@ -43362,6 +44078,10 @@
 "f59db1fad4ae": [
 "<b>Premier essai</b> sur charge fictive ou à puissance minimale, avec un récepteur SDR pour contrôler le signal : l'application prévient qu'elle émet dès qu'un contact se ferme après l'armement.",
 "<b>First test</b> on a dummy load or at minimum power, with an SDR receiver to check the signal: the app warns that it transmits as soon as a contact closes after arming."
+],
+"f5a119e89153": [
+"accord d'un récepteur",
+"receiver tuning"
 ],
 "f5a8cf36bb31": [
 "5. Premier essai sous tension (avant le remontage)",
@@ -43695,6 +44415,10 @@
 "JA",
 "JA"
 ],
+"f7695a5d9cd4": [
+"Guide d'écoute radio",
+"Radio Listening Guide"
+],
 "f76c3b792be8": [
 "F + 7 / F + 8 / F + 9 ; Sentinel : F + 6",
 "F + 7 / F + 8 / F + 9; Sentinel: F + 6"
@@ -43722,6 +44446,10 @@
 "f782e9a039fe": [
 "Modes HF et curiosités",
 "HF modes and curiosities"
+],
+"f789d290c2bc": [
+"Alphabet phonétique, Morse",
+"Phonetic alphabet, Morse"
 ],
 "f7912bf38430": [
 "<b><font name=\"DVM\">Y</font></b> <font size=\"5.6\" color=\"#6B6B7B\">89</font>",
@@ -44083,6 +44811,10 @@
 "7078",
 "7078"
 ],
+"f9c266c96b31": [
+"Si4732 (récepteur HF)",
+"Si4732 (HF receiver)"
+],
 "f9cd1036ee1b": [
 "Mini GPS/BDS (U032)",
 "Mini GPS/BDS (U032)"
@@ -44227,6 +44959,10 @@
 "SELCAL : l'appel sélectif des avions en ondes courtes",
 "SELCAL: selective calling of aircraft on shortwave"
 ],
+"faab4b7488f4": [
+"Résistance variable",
+"Variable resistor"
+],
 "fab2ccc5fe74": [
 "Clé RTL-SDR, en mode AM (fiche 3)",
 "RTL-SDR dongle, in AM mode (sheet 3)"
@@ -44338,6 +45074,10 @@
 "fb794793d186": [
 "Valeurs de mémoire, à vérifier : plusieurs codes sont différents d'un groupe à l'autre. Le canal 9 sert de canal d'urgence par convention (fiche 28). Les ponctuations et abréviations CW (73, 88, QSL...) se trouvent plus haut.",
 "Values from memory, to be checked: several codes differ from one group to another. Channel 9 is the emergency channel by convention (sheet 28). CW punctuation and abbreviations (73, 88, QSL...) are higher up."
+],
+"fb862bafa4b6": [
+"RTTY RX (application des utilisateurs)",
+"RTTY RX (user application)"
 ],
 "fb8c966d22d5": [
 "GPS (États-Unis)",
@@ -44607,6 +45347,10 @@
 "* / F",
 "* / F"
 ],
+"fd0056a1c505": [
+"rtl_433 (capteurs 433 et 868 MHz)",
+"rtl_433 (433 and 868 MHz sensors)"
+],
 "fd00a65dd163": [
 "Radeaux, canots",
 "Life rafts, lifeboats"
@@ -44831,6 +45575,10 @@
 "RIT / XIT et d'autres actions CW rapides pour les touches latérales.",
 "RIT / XIT and other quick CW actions for the side keys."
 ],
+"fe0896edd542": [
+"le 0 V commun",
+"the common 0 V"
+],
 "fe0bd13f7966": [
 "Prochaine heure d'écoute et moyen de repli",
 "Next listening time and fallback means"
@@ -44862,6 +45610,10 @@
 "fe21f5b3a897": [
 "EXIT arrête le scan.",
 "EXIT stops the scan."
+],
+"fe220c52b55a": [
+"<b>Réception seule</b>",
+"<b>Receive only</b>"
 ],
 "fe2526f8a284": [
 "Type code",

@@ -116,7 +116,7 @@ def build(o):
     if kind == "overlay":  # couverture image (textes traduits : clés OVC_ANNEX, OVC_SUB, OVC_TAG, OVC_LIC ; repli en français)
         _t = {k[4:]: v for k, v in X.items() if k.startswith("OVC_")}
         tiny = Frame(0, 0, 10, 10, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
-        tpl = [PageTemplate(id="img", frames=[tiny], onPage=lambda c, d: covers_ov.draw(c, _t, X["VERSION"].split(" · ")[0], lang)),
+        tpl = [PageTemplate(id="img", frames=[tiny], onPage=lambda c, d: covers_ov.draw(c, _t, lib.VERSION.split(" · ")[0], lang)),
                PageTemplate(id="back", frames=[tiny], onPage=lambda c, d: covers_ov.draw_back(c, _t, lang))] + tpl
     doc.addPageTemplates(tpl)
     st = M.story()

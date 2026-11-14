@@ -74,7 +74,7 @@ def build(front=True):
             PageTemplate(id="back", frames=[tiny], onPage=extras.draw_back),
             PageTemplate(id="part_uvk", frames=[tiny], onPage=lambda c, d: extras.draw_part(c, d, "uvk")),
             PageTemplate(id="part_pro", frames=[tiny], onPage=lambda c, d: extras.draw_part(c, d, "pro")),
-            PageTemplate(id="part_man", frames=[tiny], onPage=lambda c, d: covers_ov.draw_man(c)),
+            PageTemplate(id="part_man", frames=[tiny], onPage=lambda c, d: covers_ov.draw_man(c, getattr(sys.modules["lib"], "MAN_T", None))),
         ])
     else:
         doc.addPageTemplates([PageTemplate(id="body", frames=[body], onPageEnd=draw_page)])
