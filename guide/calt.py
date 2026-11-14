@@ -36,7 +36,7 @@ def l01():
     s += [CondPageBreak(70 * mm), H("Les firmwares alternatifs")]
     s += [Tab([
         ["Firmware", "Base", "Ce qu'il fait", "Multiboot", "Applications Fusion"],
-        ["N7SIX (ApeX, ApeXLabs)", "F4HWN", "version 7.6.13 (14 novembre 2026) : spectre avec waterfall, décodage Morse sur la radio, encodage d'un texte tapé en Morse ; l'édition ApeXLabs lance des applications installées avec UV Studio (F + 7) ; Roger MDC-1200 (trois vrais paquets FFSK) ; indicateur de batterie corrigé", "oui", "oui (édition ApeXLabs, F + 7)"],
+        ["N7SIX (ApeX, ApeXLabs)", "F4HWN", "édition ApeXLabs décrite en K03 et fournie dans le Kit (Firmwares et CHIRP) ; version 7.6.13 (14 novembre 2026) : spectre avec waterfall, décodage Morse sur la radio, encodage d'un texte tapé en Morse ; l'édition ApeXLabs lance des applications installées avec UV Studio (F + 7) ; Roger MDC-1200 (trois vrais paquets FFSK) ; indicateur de batterie corrigé", "oui", "oui (édition ApeXLabs, F + 7)"],
         ["F4HWN 8K (busybin)", "F4HWN 6.3.0", "fenêtre d'application de 8 Ko au lieu de 4 Ko, pour de plus grosses applications ; outil de flashage à lui", "oui", "en partie : celles de niveau d'API 3 ou moins ; ses applications 8K ne marchent pas ailleurs"],
         ["BD1AHN", "F4HWN", "trois VFO", NSP, NSP],
         ["deltafw (qshosfw)", "F4HWN", "version 1.6.0, GPLv3, github.com/qshosfw/deltafw-k1-k5v3 : correctif AM, spectre (F + 5), interface modernisée, touches configurables, AirCopy (copie des réglages par radio), application Mémoires avec saisie T9 ; selon l'édition compilée : mot de passe à l'allumage, mémoires chiffrées, décodage Morse. Éditions Fusion (radios à mémoire étendue) et Custom ; flashage avec UVTools2", NSP, NSP],

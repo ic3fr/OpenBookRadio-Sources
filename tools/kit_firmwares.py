@@ -108,6 +108,22 @@ n = copy(tmp, d, lambda r: r in keep_c); SRC.append(("CHIRP/GOGUFW", "Gogu-Qs/GO
 tmp, rev = fetch("briand/uv-k1-k5v3-firmware-custom", ["/LICENSE", "/NOTICE", "/chirp/brass.k1-k5v3.chirp.py"])
 d = os.path.join(CH, "Brass-NR7Y"); lic(tmp, d); n = copy(os.path.join(tmp, "chirp"), d, lambda r: r.endswith(".py")); SRC.append(("CHIRP/Brass-NR7Y", "briand/uv-k1-k5v3-firmware-custom (chirp)", rev, n)); shutil.rmtree(tmp)
 
+# 5 bis. N7SIX ApeXLabs (N7SIX) : firmware et module CHIRP rangés dans le dossier archive/ du dépôt (Apache 2.0, LICENSE et NOTICE)
+#    Ajouté le 14/11/2026 (demande de l'auteur) : édition ApeXLabs = Labs (applications overlay) + waterfall ApeX de N7SIX.
+#    Le .bin est dans archive/, le module CHIRP dans Chirp/ (ou un sous-dossier de version).
+tmp, rev = fetch("N7SIX/UV-K1Series_ApeX-Edition_v7.6.0", ["/LICENSE", "/NOTICE", "/archive/n7six.ApeXLabs-k1.*", "/Chirp/n7six.ApeXLabs-k1.*", "/Chirp/*/n7six.ApeXLabs-k1.*"])
+names = os.listdir(os.path.join(tmp, "archive"))
+pys = [os.path.relpath(os.path.join(r, f), os.path.join(tmp, "Chirp")) for r, _, fs in os.walk(os.path.join(tmp, "Chirp")) for f in fs]
+keep_b = latest_only(names, r"(?P<fam>n7six\.ApeXLabs-k1)\.v(?P<v>[\d.]+)\.bin$")
+keep_p = {os.path.basename(x) for x in latest_only(pys, r"(?P<fam>n7six\.ApeXLabs-k1)\.v(?P<v>[\d.]+)\.py$")}
+d = os.path.join(FW, "N7SIX-ApeXLabs"); lic(tmp, d); n = copy(os.path.join(tmp, "archive"), d, lambda r: r in keep_b)
+SRC.append(("Firmwares/N7SIX-ApeXLabs", "N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 (archive)", rev, n))
+d = os.path.join(CH, "N7SIX-ApeXLabs"); lic(tmp, d); n = 0
+for x in pys:
+    if os.path.basename(x) in keep_p:
+        shutil.copy2(os.path.join(tmp, "Chirp", x), os.path.join(d, os.path.basename(x))); n += 1
+SRC.append(("CHIRP/N7SIX-ApeXLabs", "N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 (Chirp)", rev, n)); shutil.rmtree(tmp)
+
 # 6. quansheng_toolkit (knoinok) : l'outil Python (canaux, calibration, flash DFU), sans son dossier de firmwares
 #    (il contient des firmwares Quansheng protégés et des firmwares UV-K5 V1 / K6, hors du livre)
 tmp, rev = fetch("knoinok/quansheng_toolkit", ["/*", "!/firmwares/*.bin", "!/tests/", "!/.github/"])

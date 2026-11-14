@@ -37,6 +37,7 @@ def story():
         ["GOGUFW", "Messages texte entre radios", "Messenger en FSK, HEARD, Range Check", "K14"],
         ["Brass (ex-NR7Y CW)", "Morse", "Manipulateur iambic, entraînement, RIT / XIT", "K15"],
         ["Falcon", "Veille et spectre", "Sentinel, Full Watch, veille multiliste, messages, mode discret", "K12"],
+        ["N7SIX ApeXLabs", "Spectre avec waterfall et applications", "Labs (applications overlay) plus le waterfall de N7SIX, Morse, Roger MDC-1200", "K03"],
     ], [1.5, 1.8, 3.9, 0.7])]
     s += [H("Avant de flasher")]
     s += Bul([

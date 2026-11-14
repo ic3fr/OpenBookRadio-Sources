@@ -26,7 +26,7 @@ def story():
                "On change de firmware sans ordinateur : radio éteinte, <b>MENU</b> maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît, <b>UP / DOWN</b> pour choisir, <b>MENU</b> pour restaurer, <b>EXIT</b> pour sortir sans rien changer. "
                "<b>Ne coupe jamais l'alimentation pendant une restauration</b> : la flash interne resterait à moitié écrite. Répartition courante : Main = une Fusion sûre, un emplacement Fusion pour tous les jours, Transfer pour programmer, FieldOps pour les chasses, Labs pour les essais (fiche K11)."), Sp(2),
           Img("multiboot_map.png", width=FW * 0.85, max_h=48 * mm, caption="Organisation de la mémoire : la flash externe garde Main et 4 emplacements, chacun avec sa banque de configuration ; le choix recopie une image dans la flash interne."), Sp(3)]
-    s += Fiche("k03", 9, "K03", 'Les firmwares du guide : choisir, flasher, sauvegarder', 'Fusion, Labs, FieldOps, Transfer, GOGUFW, Brass, Sonic, Falcon, et comment les installer', 'vérifié en ligne')
+    s += Fiche("k03", 9, "K03", 'Les firmwares du guide : choisir, flasher, sauvegarder', 'Fusion, Labs, FieldOps, Transfer, GOGUFW, Brass, Sonic, Falcon, N7SIX ApeXLabs, et comment les installer', 'vérifié en ligne')
     s += [H("Les firmwares du guide"), Tab([
         ["Firmware", "Ce que c'est", "À retenir", "Vérifié"],
         ["Fusion (F4HWN)<br/>fiche K09", "Édition de référence du projet d'Armel (F4HWN) et muzkr pour UV-K1 et UV-K5 V3. Version 6.3.0 ; V7 en préparation (64 emplacements d'applications, API 4).",
@@ -45,6 +45,8 @@ def story():
          "Spectre à ~300 canaux/s avec 50 listes de scan et 50 bandes personnalisées (CHIRP), ULTRA WATCH ~600 canaux/s, historique de 200 détections, close call, pas de menu caché. Pas d'applications ; logo et calibration à gérer avec F4HWN.", "Manuel"],
         ["Falcon<br/>fiche K12", "Falcon 4K v3.2.0 (dérivé de Sonic, compatible F4HWN v7 et UV Studio). UV-K5 V3 et UV-K1. Dépôt github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, Apache 2.0.",
          "Spectre et Sentinel (LIST, BAND, RANGE), cascade et zoom, historique de 200 détections, page MESSAGES, veille Full Watch (4 canaux prioritaires) ou multiliste, mode Falcon discret, VOX, radio FM. Installation automatique en un fichier.", "Guide FR 3.2.0"],
+        ["N7SIX ApeXLabs<br/>livret AltFw", "Fork de F4HWN par N7SIX, édition ApeXLabs v7.6.13 (14 novembre 2026) = Labs (applications overlay) + waterfall ApeX. UV-K1 et UV-K5 V3. Dépôt github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0, Apache 2.0 avec NOTICE.",
+         "Waterfall en temps réel dans le spectre ; applications overlay de F4HWN (F + 7, 48 emplacements ; KISS TNC pas encore utilisable) ; décodage Morse et texte tapé envoyé en Morse ; Roger MDC-1200 (trois vraies salves FFSK, émission seulement) ; multiboot ; module CHIRP dédié. À ne pas confondre avec Brass.", "Notes de version"],
     ], [1.3, 2.4, 4, 0.8])]
     s += [H("Flasher et sauvegarder")]
     s += Bul([
