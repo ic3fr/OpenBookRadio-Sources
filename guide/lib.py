@@ -1,6 +1,11 @@
 # -*- coding: utf-8 -*-
 import re, os
 MAN = os.environ.get("OBR_MAN") == "1" or os.environ.get("OBR_DOC", "all") == "all"  # édition avec la rubrique M (manuels des firmwares)
+# Édition en tomes (V6.98 / V7, 14/11/2026) : OBR_TOMES=1 ; le fichier « all » est construit puis découpé par partie
+# (T1 livre, T2 annexe UV-K sans les applications overlay, T4 manuels ; T3 = livret Overlay). Les renvois vers un autre tome restent écrits, sans lien.
+TOMES = os.environ.get("OBR_TOMES") == "1"
+HIDE = os.environ.get("OBR_HIDE", "k1[7-9]|k2[0-2]" if os.environ.get("OBR_TOMES") == "1" else "")  # fiches absentes de ce fichier (tome 3)
+TOME_FILES = {"book": ("1", "FrOpenBookRadioLiteT1"), "uvk": ("2", "FrOpenBookRadioLiteUvkT2"), "ov": ("3", "FrOpenBookRadioLiteOverlayT3"), "man": ("4", "FrOpenBookRadioLiteManT4")}
 DOC = os.environ.get("OBR_DOC", "all")  # book : livre principal ; uvk : annexe UV-K1 / UV-K5 V3 ; pro : annexe UV-K10 Pro
 from reportlab.lib.pagesizes import A4
 from reportlab.lib import colors
@@ -56,7 +61,7 @@ CREDITS = {
     "M01": "Manuel Sonic : Robby69400 (Apache 2.0)", "M02": "Manuel GOGUFW : Gogu-Qs (Apache 2.0)",
     "M03": "Manuel Brass : NR7Y et contributeurs (CC BY-NC-SA 4.0)", "M04": "Guide Falcon 4K v3.2.0 : P-E-lab (Apache 2.0)",
 }
-PART_VER = {"book": "Livre V6.9.5", "uvk": "Annexe UV-K1 / UV-K5 V3 V6.9.5", "man": "Annexe Manuels V6.9.5", "pro": "Annexe UV-K10 Pro V1.0"}  # une version par partie
+PART_VER = {"book": "Livre V6.98", "uvk": "Annexe UV-K1 / UV-K5 V3 V6.98", "man": "Annexe Manuels V6.98", "pro": "Annexe UV-K10 Pro V1.0"}  # une version par partie
 VERSION = (PART_VER.get(DOC, "Version V6.0") if DOC != "all" else PART_VER["book"]) + (" · édition avec manuels" if MAN and DOC != "all" else "") + " · novembre 2026"
 PARTS = {"book", "uvk", "man", "pro"}  # parties présentes dans le fichier construit (build.py le règle d'après les « @partie »)
 PART_NAME = {"book": "Livre", "uvk": "Annexe UV-K1 / UV-K5 V3", "man": "Annexe Manuels", "pro": "Annexe UV-K10 Pro"}
@@ -159,6 +164,10 @@ def _key(n):
 def is_local(n):
     """La fiche n est-elle dans ce document ? Sinon, le renvoi reste écrit mais n'est pas cliquable."""
     k = _key(n)
+    if HIDE and re.fullmatch(HIDE, k):
+        return False
+    if DOC == "all" and TOMES:
+        return part_of(n) == cur_part()
     if DOC == "all":
         return part_of(n) in PARTS
     if DOC == "uvk":

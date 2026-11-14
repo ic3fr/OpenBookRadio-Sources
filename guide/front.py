@@ -159,7 +159,11 @@ _FD = dict(FICHES)
 def fiches_of(part):
     if DOC == "all" and part not in PARTS:
         return []
-    return [(c, _FD[c]) for c in PART_ORDER[part] if c in _FD]
+    out = [(c, _FD[c]) for c in PART_ORDER[part] if c in _FD]
+    if HIDE:  # tomes : les fiches du tome 3 (applications overlay) ne sont pas dans ce fichier
+        out = [(c, [it for it in items if not re.fullmatch(HIDE, str(it[0]).lower())]) for c, items in out]
+        out = [(c, items) for c, items in out if items]
+    return out
 
 
 FICHES_DOC = fiches_of("book" if DOC == "all" else DOC)
@@ -210,7 +214,9 @@ def _index(only_local, part="book"):
         ('BeiDou, EGNOS, SBAS', ['27']), ('SFI, indice K, ligne grise', ['1']),
         ('Paddle, manipulateur CW à fabriquer, interface prise micro', ['DIY18']), ('Pont de mesure du ROS (return-loss bridge)', ['DIY19']), ('Câble de programmation (USB-C, double jack type Kenwood, module USB-série)', ['DIY20']), ('Kit hors ligne, UV Studio sans Internet', ['9']), ('NBEMS, fldigi, flmsg, MT63 : formulaires d\'urgence', ['32']), ('ALE (appel automatique HF)', ['35']), ('HFDL (avions en ondes courtes)', ['17']), ('Décodeurs : logiciels par mode', ['50']), ('QRSS (Morse très lent)', ['31']), ('Packet radio, BBS, Winlink VHF', ['37']), ('Stations de nombres', ['44']), ('WSPR, balises de propagation, NCDXF', ['31']), ('Signaux horaires (DCF77, ALS162, WWV, CHU, RWM)', ['40']), ('Heure exacte sans Internet', ['40']), ('Parasites, brouillages, CPL, radars transhorizon', ['44']), ('Waterfall : reconnaître un signal à l\'œil', ['6']), ('Modulations (AM, BLU, FM, FSK, PSK, OFDM…) en images', ['6']), ('LM317, régulateur réglable', ['60']), ('Préampli HF à JFET (J310), filtre de bande', ['DIY12']), ('Fréquences QRP', ['11', '51']), ('Symboles électroniques, lire un schéma, repères R C L D Q', ['54']), ('Portes logiques (ET, OU, NON)', ['54']), ('Tables de vérité des portes logiques', ['55']), ('Binaire, hexadécimal, octal', ['55']), ('ASCII, table des caractères, CR LF', ['55']), ('UV-K10 Pro', ['P01']), ('UV-K5 V3 (avec UV-K1)', ['3', '4', 'K03', 'K09']),
     ]
-    if part == "uvk" or (DOC == "all" and not only_local):
+    if HIDE:
+        extra.append(("Applications overlay (une par une) : tome 3, " + TOME_FILES["ov"][1], ['K17']))
+    elif part == "uvk" or (DOC == "all" and not only_local):
         import c15 as _c15
         for _key, _names in zip(_c15.SHEET_KEYS, _c15._chunks()):
             for _n in _names:
@@ -275,18 +281,21 @@ def story_annex(part):
          Spacer(1, 10 * mm), _chapband(PART_ORDER[part]), Spacer(1, 10 * mm)]
     s += [H("Comment utiliser cette annexe")]
     s += Bul([
+        ("<b>Elle forme le tome " + TOME_FILES[part][0] + "</b> (" + TOME_FILES[part][1] + "), à part du livre (tome 1, " + TOME_FILES["book"][1] + "), avec sa propre numérotation de pages et sa propre version (en bas de page)."
+         + (" Les applications overlay (K17 à K22) sont dans le tome 3 (" + TOME_FILES["ov"][1] + ")." if part == "uvk" else "")) if TOMES else
         "<b>Elle fait partie du même fichier que le livre</b>, à la suite du livre, et a sa propre numérotation de pages et sa propre version (en bas de page). On peut la découper pour l'imprimer ou l'emporter seule : elle commence à sa page de titre et finit à sa 4e de couverture (tableau « Les parties de ce fichier », dans le sommaire du livre).",
         "<b>Garde le livre à côté.</b> Les fiches à numéro simple (1 à 63), les fiches DIY01 à DIY21 et les fiches R01 et R02 (réglementation) sont dans la partie Livre ; " +
         {"pro": "les fiches K01 à K24 dans l'annexe UV-K1 / UV-K5 V3 ; les manuels M01 à M07 dans l'annexe Manuels.",
          "man": "les fiches K01 à K24 (dont les fiches de chaque firmware) dans l'annexe UV-K1 / UV-K5 V3 ; la fiche P01 dans l'annexe UV-K10 Pro.",
          "uvk": "les manuels complets des firmwares (M01 à M07) dans l'annexe Manuels."}[part] if (part == "pro" or "pro" in PARTS) else {"man": "les fiches K01 à K24 (dont les fiches de chaque firmware) dans l'annexe UV-K1 / UV-K5 V3.", "uvk": "les manuels complets des firmwares (M01 à M07) dans l'annexe Manuels."}[part],
+        "Les renvois <font color='#1A5FB4'><u>soulignés en bleu</u></font> sont des liens dans ce tome ; les renvois vers un autre tome restent écrits en gris : ouvre l'autre tome à la fiche indiquée." if TOMES else
         "Les renvois <font color='#1A5FB4'><u>soulignés en bleu</u></font> sont des liens, y compris vers les autres parties. Si tu as découpé l'annexe, ceux qui pointent hors de l'annexe ne marchent plus, mais le numéro de fiche reste écrit : ouvre le livre à ce numéro.",
         "Les niveaux (pastilles), les badges et la couleur de la tranche se lisent comme dans le livre (« Comment lire une fiche », au début du livre).",
         "Mêmes règles que le livre : écouter est libre, émettre demande une licence ou une bande libre (fiche R01) ; licence CC BY-NC-SA 4.0, gratuit, ne pas vendre.",
     ])
     s += [PageBreak(), H("Sommaire de l'annexe")]
     s += _somm(lst)
-    s += [Paragraph(f"Pages de cette annexe. <b>Livre</b> : fiches 1 à 63, DIY01 à DIY21, R01 et R02, crédits (début du fichier). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).", st_f)]
+    s += [Paragraph(f"Pages de cette annexe. <b>Livre</b> : fiches 1 à 63, DIY01 à DIY21, R01 et R02, crédits ({'tome 1, ' + TOME_FILES['book'][1] if TOMES else 'début du fichier'}). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).", st_f)]
     if part == "uvk":
         s += [PageBreak(), H("Index de l'annexe")]
         s += [P("Seuls les sujets traités dans cette annexe sont repris ; l'index complet est dans le livre.", st_cap)]
@@ -298,7 +307,7 @@ def story_book():
     s = [Spacer(1, 25 * mm), Paragraph("Guide d'écoute radio", st_t), Spacer(1, 4 * mm),
          Paragraph(f"{_nb(FICHES_DOC)} fiches pour comprendre, écouter et identifier les signaux, avec un UV-K1 ou un UV-K5 V3, ses firmwares open source et une clé SDR.", st_s),
          Spacer(1, 3 * mm),
-         Paragraph("Toute radio aux caractéristiques équivalentes peut aussi servir pour l'écoute de base. Deux annexes, à la fin de ce fichier, le complètent : UV-K1 / UV-K5 V3 et Manuels (firmwares et tutoriels).", st_s),
+         Paragraph("Toute radio aux caractéristiques équivalentes peut aussi servir pour l'écoute de base. " + ("Trois autres tomes le complètent : tome 2, annexe UV-K1 / UV-K5 V3 ; tome 3, applications overlay ; tome 4, Manuels et tutoriels." if TOMES else "Deux annexes, à la fin de ce fichier, le complètent : UV-K1 / UV-K5 V3 et Manuels (firmwares et tutoriels)."), st_s),
          Spacer(1, 3 * mm),
          Spacer(1, 7 * mm)]
     t = _chapband()
@@ -309,11 +318,21 @@ def story_book():
     # sommaire
     s += [H("Sommaire")]
     s += _somm(FICHES_DOC)
-    s += [Spacer(1, 2 * mm), Paragraph("<b>Annexes</b>, à la suite du livre dans ce fichier ; chaque partie a sa propre numérotation de pages : les numéros ci-dessous sont ceux de l'annexe.", st_f), Spacer(1, 1.5 * mm)]
+    s += [Spacer(1, 2 * mm), Paragraph(("<b>Annexes</b>, dans les tomes 2 et 4 (applications overlay K17 à K22 : tome 3) ; les numéros de page ci-dessous sont ceux de chaque tome." if TOMES else "<b>Annexes</b>, à la suite du livre dans ce fichier ; chaque partie a sa propre numérotation de pages : les numéros ci-dessous sont ceux de l'annexe."), st_f), Spacer(1, 1.5 * mm)]
     s += _somm(fiches_of("uvk") + fiches_of("man") + fiches_of("pro"))
-    s += [Spacer(1, 2 * mm), H("Les parties de ce fichier")]
-    s += [P("Le fichier réunit trois parties, chacune avec sa page de titre, sa numérotation de pages et sa version. Chaque partie se termine par sa propre 4e de couverture. Pour n'en garder qu'une, découpe le PDF aux pages indiquées (par exemple avec l'option « Imprimer en PDF » de ton lecteur, pages de début à fin).", st_cap)]
-    s += _parts_table()
+    if TOMES:
+        s += [Spacer(1, 2 * mm), H("Les quatre tomes")]
+        s += [P("Le livre et ses annexes forment quatre fichiers, chacun avec sa page de titre, sa numérotation de pages, sa version et sa 4e de couverture. "
+                "Le fichier « AIO » (tout en un) les réunit tous, avec les images en tête des fiches.", st_cap)]
+        s += [Tab([["Tome", "Fichier", "Contenu", "Version"],
+                   ["<b>1</b>", TOME_FILES["book"][1], "Livre : introduction, chapitres 1 à 10, rubrique R, crédits, notes à la future IA", PART_VER["book"]],
+                   ["<b>2</b>", TOME_FILES["uvk"][1], "Annexe UV-K1 / UV-K5 V3 : fiches K01 à K16, K23 et K24", PART_VER["uvk"]],
+                   ["<b>3</b>", TOME_FILES["ov"][1], "Applications overlay : fiches K17 à K22", PART_VER["uvk"]],
+                   ["<b>4</b>", TOME_FILES["man"][1], "Manuels et tutoriels : M01 à M07", PART_VER["man"]]], [0.6, 2.8, 3.6, 1.0], bold_first=False)]
+    else:
+        s += [Spacer(1, 2 * mm), H("Les parties de ce fichier")]
+        s += [P("Le fichier réunit trois parties, chacune avec sa page de titre, sa numérotation de pages et sa version. Chaque partie se termine par sa propre 4e de couverture. Pour n'en garder qu'une, découpe le PDF aux pages indiquées (par exemple avec l'option « Imprimer en PDF » de ton lecteur, pages de début à fin).", st_cap)]
+        s += _parts_table()
     s += [Paragraph(f'<a href="#credits" color="#1A5FB4"><b>Crédits</b></a> · <a href="#credits" color="#1A5FB4">p. {pg("credits")}</a> · <a href="#futur" color="#1A5FB4"><b>Notes à la future IA</b></a> · <a href="#futur" color="#1A5FB4">p. {pg("futur")}</a>', st_f),
           Paragraph("<b>Liste des modifications</b> : publiée à part, dans le fichier EN-listofchange-OBRadio.pdf (en anglais), qui accompagne le livre. <b>Firmwares alternatifs</b> (hors famille F4HWN, compatibilités multiboot et applications) : livret à part, FrBookUVK1-K5V3-AltFw (même version que le livre).", st_f), PageBreak()]
 

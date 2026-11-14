@@ -19,8 +19,18 @@ STATE.update(pages={}, part_start={}, total=0, ch=None, num="", title="", sub=""
 
 # ------------------------------------------------------------------ story, as in build.py
 import extras, front
-story = [("PART", "book")] + extras.notice_story() + front.story()
-done_end = False
+EPART = os.environ.get("OBR_EPUB_PART", "")  # tomes (V6.98) : book, uvk ou man ; vide = tout le livre
+if EPART and EPART != "book":
+    STATE["part"] = EPART
+    story = [("PART", EPART)] + extras.notice_story() + front.story_annex(EPART)
+    for m in MODS:
+        if not m.startswith("@"):
+            story += importlib.import_module(m).story()
+    MODS = []
+    done_end = True
+else:
+    story = [("PART", "book")] + extras.notice_story() + front.story()
+    done_end = False
 def book_end():
     import credits, cfutur
     return credits.story() + cfutur.story()
