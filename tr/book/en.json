@@ -555,6 +555,10 @@
 "10 à 45 (18) ; notes de la v2.0 : jusqu'à 60",
 "10 to 45 (18); v2.0 notes: up to 60"
 ],
+"0317ecf25b66": [
+"v2.0 · 7 novembre 2026",
+"v2.0 · 7 November 2026"
+],
 "031cfc093973": [
 "Une radio à fabriquer avec quelques composants récupérables, une pile et un écouteur",
 "A radio to build from a few salvageable parts, a battery and an earpiece"
@@ -870,6 +874,10 @@
 "04dadf6922d1": [
 "10-42",
 "10-42"
+],
+"04dec9f0dc8d": [
+"pack de Dim0s (KA52M), fichiers .bin seulement",
+"Dim0s pack (KA52M), .bin files only"
 ],
 "04df41dfef81": [
 "circuit imprimé FR-4, gravé pour la prise jack stéréo",
@@ -1599,6 +1607,10 @@
 "notice traduite",
 "translated leaflet"
 ],
+"09402a45785b": [
+"V1.35.1D · dans le pack depuis le 31 octobre 2026",
+"V1.35.1D · in the pack since 31 October 2026"
+],
 "0940929ab01e": [
 "AE 92 88 8A 64 40 63",
 "AE 92 88 8A 64 40 63"
@@ -1855,6 +1867,10 @@
 "Quel est ce symbole S qui s'allume de temps en temps en haut à gauche ?",
 "What is this S symbol that lights up from time to time at the top left?"
 ],
+"0a6f84979fd1": [
+"github.com/fagci/k1-fw ; pack de Dim0s (HAWK)",
+"github.com/fagci/k1-fw; Dim0s pack (HAWK)"
+],
 "0a707c080b22": [
 "<b>⚠ Installation de la V2.0B ⚠</b>",
 "<b>⚠ Installing the V2.0B ⚠</b>"
@@ -1874,6 +1890,10 @@
 "0a884148725c": [
 "Publie sur MQTT (Home Assistant, Node-RED)",
 "Publishes to MQTT (Home Assistant, Node-RED)"
+],
+"0a937da9f659": [
+"1.7.0 · dans le pack depuis le 31 octobre 2026",
+"1.7.0 · in the pack since 31 October 2026"
 ],
 "0a93c23647da": [
 "manuel 21.08.2026, traduit",
@@ -2591,6 +2611,10 @@
 "<b>Fusible et BMS</b> : toujours, au plus près du pack. Ne contourne jamais le BMS.",
 "<b>Fuse and BMS</b>: always, as close to the pack as possible. Never bypass the BMS."
 ],
+"0eaf6505df9a": [
+"5 novembre 2026",
+"5 November 2026"
+],
 "0eb23f56a080": [
 "Le « Bloop » (1997)",
 "The “Bloop” (1997)"
@@ -3126,6 +3150,10 @@
 "1231708c3d43": [
 "M10, M20",
 "M10, M20"
+],
+"1234884f1d33": [
+"github.com/igimalek/FW-KA52-K1-K5V3 ; github.com/Dim0s/Archive",
+"github.com/igimalek/FW-KA52-K1-K5V3; github.com/Dim0s/Archive"
 ],
 "123852d53cf1": [
 "1:2 ou 1:3 en veille longue ; OFF pour les signaux brefs",
@@ -4543,6 +4571,10 @@
 "masse USB",
 "USB ground"
 ],
+"19e30e64e3df": [
+"sur F4HWN 5.8.0 · dans le pack depuis le 31 octobre 2026",
+"on F4HWN 5.8.0 · in the pack since 31 October 2026"
+],
 "19e366a69394": [
 "COMPRESS AF TX NOISE",
 "COMPRESS AF TX NOISE"
@@ -4798,6 +4830,10 @@
 "1b2e16e34cd1": [
 "9 : battement nul auto",
 "9: automatic zero beat"
+],
+"1b2e71b44928": [
+"Dates des versions publiées (tags GitHub) ; pour les fichiers qui n'existent que dans le pack de Dim0s, date de leur arrivée dans le pack. Les dépôts changent vite : relis la page du projet avant de flasher.",
+"Dates of the published versions (GitHub tags); for files that only exist in the Dim0s pack, the date they arrived in the pack. Repositories change fast: reread the project page before flashing."
 ],
 "1b30b88a099f": [
 "<b>Courbe.</b> La fréquence change 1600 fois par seconde parmi 79 canaux (échelle réduite). <b>Waterfall.</b> De petits traits éparpillés partout sur 80 MHz de large, jamais au même endroit, vers 2,4 GHz (fiche 26).",
@@ -7611,6 +7647,10 @@
 "Pression absente",
 "No pressure"
 ],
+"2a41d9234678": [
+"Version · date",
+"Version · date"
+],
 "2a49f3ebc2db": [
 "La position : le décodage CPR",
 "Position: CPR decoding"
@@ -7875,6 +7915,10 @@
 "Tout savoir sur ma UV-K1 ou ma UV-K5 V3 (annexe)",
 "Learn everything about my UV-K1 or UV-K5 V3 (annex)"
 ],
+"2c1f2ae9400b": [
+"6 novembre 2026",
+"6 November 2026"
+],
 "2c253e505cc2": [
 "18 100,15",
 "18,100.15"
@@ -7978,6 +8022,10 @@
 "2cbc91431bdc": [
 "Sauvegarde faite avec UV Studio",
 "Backup made with UV Studio"
+],
+"2cbdb34685cb": [
+"HAWK (fagci)",
+"HAWK (fagci)"
 ],
 "2cc734142bb4": [
 "Un signal étroit et fort, reçu pendant 72 s par le radiotélescope Big Ear (Ohio) et jamais revu",
@@ -8350,6 +8398,10 @@
 "2ebea1f44e5f": [
 "Jupiter (sursauts décamétriques)",
 "Jupiter (decametric bursts)"
+],
+"2ec98364ccb1": [
+"pack de Dim0s (Calypso) ; sur F4HWN 4.3.2",
+"Dim0s pack (Calypso); on F4HWN 4.3.2"
 ],
 "2ecc82f23f73": [
 "<b>CHIRP</b> : une colonne <b>Filter</b> montre le filtre large ou étroit de chaque canal, dans tous les modes ; en FM et AM, l'étroit s'affiche aussi NFM et NAM. Corrigé : un code DTMF vide ou trop court dans la radio empêchait CHIRP d'enregistrer ses réglages ; CHIRP lit maintenant un tel code comme sa valeur par défaut, comme le fait le firmware.",
@@ -8894,6 +8946,10 @@
 "32050abbdce5": [
 "Beaucoup de trames rejetées",
 "Many rejected frames"
+],
+"3208546fe2e2": [
+"github.com/armel/uv-k1-k5v3-firmware-custom ; UV Studio : armel.github.io/uvstudio",
+"github.com/armel/uv-k1-k5v3-firmware-custom; UV Studio: armel.github.io/uvstudio"
 ],
 "32096c2e0eff": [
 "C",
@@ -10339,6 +10395,10 @@
 "Long 1 – 9",
 "Long 1 – 9"
 ],
+"3a898e1e774e": [
+"Dernière version connue au jour du relevé, date de sa publication, radios prévues par l'auteur, et où la trouver. « Pack de Dim0s » : github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack, dossier du même nom. Le pack précise que tous ses firmwares sont pour l'UV-K5 V3, l'UV-K1 et les radios à chargeur d'amorçage (bootloader) 7.x ; jamais pour l'UV-K5 V1.",
+"Latest version known on the day of the check, its release date, the radios the author intends it for, and where to find it. “Dim0s pack”: github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack, folder of the same name. The pack states that all its firmwares are for the UV-K5 V3, the UV-K1 and radios with bootloader 7.x; never for the UV-K5 V1."
+],
 "3a8d29619ec9": [
 "Les lettres et la fréquence se retrouvent dans les listes en ligne (par exemple rxdx.org, à vérifier) et sur les cartes aéronautiques",
 "The letters and frequency can be found in online lists (for example rxdx.org, to be checked) and on aeronautical charts"
@@ -10346,6 +10406,10 @@
 "3a95b9c233e1": [
 "2,07 m",
 "2.07 m"
+],
+"3aa0696020ed": [
+"github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 ; pack de Dim0s (N7SIX)",
+"github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0; Dim0s pack (N7SIX)"
 ],
 "3aa47b22f312": [
 "Salve très courte (quelques millisecondes) en FSK ou en OOK, codage Manchester, environ 10 à 20 kbit/s ; identifiant du capteur sur 28 à 32 bits, pression, température, état de la pile, CRC",
@@ -10866,6 +10930,10 @@
 "3d70cb34ba44": [
 "Avec deux listes différentes : liste A → Monitor → PRICH1 → … → PRICH4 → liste B → Monitor → PRICH1 → … → PRICH4, puis on recommence. Chaque liste garde sa position.",
 "With two different lists: list A → Monitor → PRICH1 → … → PRICH4 → list B → Monitor → PRICH1 → … → PRICH4, then it starts again. Each list keeps its position."
+],
+"3d70ec3d1af8": [
+"github.com/spm81 (outil de l'auteur : spm81.github.io/Multi-UVTools) ; pack de Dim0s (Matoz)",
+"github.com/spm81 (the author's tool: spm81.github.io/Multi-UVTools); Dim0s pack (Matoz)"
 ],
 "3d758743900f": [
 "<b>Créer ou modifier un canal</b> : depuis un VFO en mode fréquence, F + MENU crée un canal avec les réglages en cours. Depuis une mémoire, F + MENU propose EDIT CH, NEW CH et DEL CH : choisis avec les flèches et valide avec MENU (DEL demande une seconde confirmation). Un nouveau canal affecté à une liste est placé après les canaux de cette liste s'il reste de la place.",
@@ -11875,6 +11943,10 @@
 "Quand la Lune est levée, surtout en 144, 432 et 1296 MHz",
 "When the Moon is up, mostly on 144, 432 and 1296 MHz"
 ],
+"42d8335d30ba": [
+"15 novembre 2026",
+"15 November 2026"
+],
 "42daa7d4aa51": [
 "<b>Une diode Schottky en série</b> : perd seulement 0,3 à 0,4 V ; si les fils sont inversés, rien ne passe et rien ne casse.",
 "<b>One Schottky diode in series</b>: loses only 0.3 to 0.4 V; if the wires are reversed, nothing passes and nothing breaks."
@@ -12086,6 +12158,10 @@
 "43f150f6d841": [
 "<b>EXIT</b> revient au spectre ; un second EXIT enregistre et quitte.",
 "<b>EXIT</b> goes back to the spectrum; a second EXIT saves and quits."
+],
+"43f35005a1d6": [
+"Calypso (OURO)",
+"Calypso (OURO)"
 ],
 "43f781803f16": [
 "Quand une autre entrée que PTT ou Side Btn est choisie, le firmware teste les entrées iambiques. S'il détecte un court-circuit, l'écran affiche key err et refuse le changement. Le test a aussi lieu au démarrage : si un manipulateur bloqué est détecté, l'écran affiche CW KEY STUCK et revient temporairement à PTT HandKey. Pour corriger : éteins la radio, relâche les touches et rallume-la.",
@@ -12414,6 +12490,10 @@
 "45eea3b557ac": [
 "Dans les entrées USB Port, le PTT sert aussi de manipulateur droit, pour envoyer un roger à la main à côté du paddle.",
 "In the USB Port inputs, PTT also acts as a straight key, to send a roger by hand alongside the paddle."
+],
+"45fa6a52464b": [
+"ancien F4HWN",
+"old F4HWN"
 ],
 "460027d06b39": [
 "8. Mode Falcon",
@@ -13843,6 +13923,10 @@
 "<b>Tester par étapes, c'est plus sûr</b> : suis strictement l'ordre « souder, tester, remonter, retester », pour trouver vite un problème.",
 "<b>Testing in stages is safer</b>: strictly follow the order “solder, test, reassemble, retest”, to find a problem quickly."
 ],
+"4d4abbbcb2f4": [
+"avril 2026 · archivés le 13 novembre 2026",
+"April 2026 · archived on 13 November 2026"
+],
 "4d5556efc707": [
 "Symboles FSK et Roger sur l'écran de la radio.",
 "FSK and Roger symbols on the radio screen."
@@ -14098,6 +14182,10 @@
 "4ef007c2ea58": [
 "Notes de version (UV-K5 V3 / UV-K1)",
 "Release notes (UV-K5 V3 / UV-K1)"
+],
+"4ef453bd8eaa": [
+"Fusion, Labs, FieldOps, Transfer",
+"Fusion, Labs, FieldOps, Transfer"
 ],
 "4ef620bbc8d8": [
 "<b>Vue directe</b> (VHF, UHF et au-dessus) : l'onde ne suit pas la Terre. La portée est limitée à l'<b>horizon radio</b>, un peu au-delà de l'horizon optique à cause de la réfraction.",
@@ -16403,6 +16491,10 @@
 "Je suis prêt",
 "I am ready"
 ],
+"5b426db64872": [
+"github.com/qshosfw/deltafw-k1-k5v3 ; pack de Dim0s (Delta)",
+"github.com/qshosfw/deltafw-k1-k5v3; Dim0s pack (Delta)"
+],
 "5b45da381161": [
 "<b>SOTDMA</b> (classe A) : chaque station choisit un créneau libre et annonce ses créneaux futurs dans le champ d'état radio. Les stations sont synchronisées sur l'heure UTC, en général via le GPS.",
 "<b>SOTDMA</b> (class A): each station picks a free slot and announces its future slots in the radio status field. Stations are synchronized to UTC, usually via GPS."
@@ -16534,6 +16626,10 @@
 "5bfdb4681290": [
 "D-STAR",
 "GMSK 4800 bit/s, AMBE (Icom, JARL)"
+],
+"5bfe58736ce9": [
+"3.6.3 · 9 novembre 2026",
+"3.6.3 · 9 November 2026"
 ],
 "5c06c20e8f19": [
 "Pluie / bruine",
@@ -16674,6 +16770,10 @@
 "5cdeca2c5b87": [
 "Raccourcis (README 3.6.0)",
 "Shortcuts (README 3.6.0)"
+],
+"5cf35abfaba8": [
+"V75 · 4 novembre 2026 (décodeur POCSAG en préparation)",
+"V75 · 4 November 2026 (POCSAG decoder in preparation)"
 ],
 "5cfc490ec301": [
 "Black Cat ALE (Mac)",
@@ -18171,6 +18271,10 @@
 "50 096",
 "50,096"
 ],
+"6595b255b077": [
+"k1-fw de fagci",
+"fagci's k1-fw"
+],
 "6598e984fd5c": [
 "<b>Décimal → binaire</b> : divise par 2, note les restes, lis-les de bas en haut. 13 : 13/2 = 6 reste 1, 6/2 = 3 reste 0, 3/2 = 1 reste 1, 1/2 = 0 reste 1 → <font name=\"DVM\">1101</font>.",
 "<b>Decimal → binary</b>: divide by 2, note the remainders, read them from bottom to top. 13: 13/2 = 6 remainder 1, 6/2 = 3 remainder 0, 3/2 = 1 remainder 1, 1/2 = 0 remainder 1 → <font name=\"DVM\">1101</font>."
@@ -18467,6 +18571,10 @@
 "Élément précédent ou suivant.",
 "Previous or next item."
 ],
+"6742efd072f1": [
+"alpha du 19 juillet 2026",
+"alpha of 19 July 2026"
+],
 "6747c2aaef8e": [
 "Mode de manipulateur et entrée fonctionnent comme un menu : rien ne change avant l'appui sur <b>M</b> (le titre porte M et une coche à gauche, au-dessus de la touche M). EXIT, la manipulation, l'émission ou 20 secondes sans appui ferment la fenêtre sans rien changer.",
 "Keyer mode and input work like a menu: nothing changes until you press <b>M</b> (the title shows M and a check mark on the left, above the M key). EXIT, keying, transmitting or 20 seconds without a key press close the window without changing anything."
@@ -18690,6 +18798,10 @@
 "6845f9b497b7": [
 "Se faire découvrir au loin, à utiliser avec parcimonie",
 "Get discovered far away; use sparingly"
+],
+"684779941664": [
+"Matoz (spm81)",
+"Matoz (spm81)"
 ],
 "6848f668b784": [
 "En parallèle sur le composant ou l'alimentation",
@@ -19246,6 +19358,10 @@
 "6b3b1868a0a2": [
 "Portée de plusieurs centaines de km. De nombreux émetteurs ont été arrêtés.",
 "Range of several hundred km. Many transmitters have been shut down."
+],
+"6b48b2851093": [
+"v2026-10-23 · 23 octobre 2026",
+"v2026-10-23 · 23 October 2026"
 ],
 "6b4fc4bdebe7": [
 "Sources : manuel F4HWN en français, pages « Analyseur de spectre » et « Scan » (armel.github.io) ; README d'egzumer (spectre de fagci, F + 5) ; Wikipédia, « Spectrum analyzer » (analyseur à balayage et analyseur FFT). Voir aussi les fiches K09 (Fusion), 3 (clé SDR) et 19 (rtl_433).",
@@ -21243,6 +21359,10 @@
 "Adresse et catégorie",
 "Address and category"
 ],
+"76b43d31236b": [
+"7 novembre 2026",
+"7 November 2026"
+],
 "76bbb840718a": [
 "Restaurer l'image sauvegardée avec le bon pilote",
 "Restore the saved image with the right driver"
@@ -22507,6 +22627,10 @@
 "Sans compter l'ordinateur ou le smartphone (fiche 3)",
 "Not counting the computer or the smartphone (sheet 3)"
 ],
+"7d27fc55be15": [
+"trois VFO : PTT émet sur le premier, FN1 sur le deuxième, FN2 sur le troisième",
+"three VFOs: PTT transmits on the first, FN1 on the second, FN2 on the third"
+],
 "7d3ed0a8c61c": [
 "<b>Courbe.</b> Une porteuse qui baisse à 15 % pendant 0,1 s (bit 0) ou 0,2 s (bit 1), au début de chaque seconde. <b>Waterfall.</b> Un trait fixe avec une coupure noire chaque seconde ; la 59e seconde n'en a pas, pour marquer la minute (fiche 12).",
 "<b>Curve.</b> A carrier that drops to 15% for 0.1 s (bit 0) or 0.2 s (bit 1), at the start of each second. <b>Waterfall.</b> A fixed line with a black gap every second; the 59th second has none, to mark the minute (sheet 12)."
@@ -23699,6 +23823,10 @@
 "CW et balises 50,000-50,100 · CW/SSB 50,100-50,400 · tous modes 50,500-51,000 · relais FM 51,1-52,0 · tous modes 52,1-54,0",
 "CW and beacons 50.000-50.100 · CW/SSB 50.100-50.400 · all modes 50.500-51.000 · FM repeaters 51.1-52.0 · all modes 52.1-54.0"
 ],
+"83b8a5875e8b": [
+"github.com/autumn1rain/karina-v3-k1 (site autumn1rain.github.io/karina-v3-k1)",
+"github.com/autumn1rain/karina-v3-k1 (website autumn1rain.github.io/karina-v3-k1)"
+],
 "83ba65ff1196": [
 "Paramètre",
 "Parameter"
@@ -23942,6 +24070,10 @@
 "850c1235cbfd": [
 "9,5 / 5,2 / 3,3",
 "9.5 / 5.2 / 3.3"
+],
+"85184f939f29": [
+"sur F4HWN 5.8.0 · dans le pack depuis le 1er novembre 2026",
+"on F4HWN 5.8.0 · in the pack since 1 November 2026"
 ],
 "851875a3d5b5": [
 "Une fois les sorties soudées aux vibrateurs, considère que le « cœur » de l'antenne s'est mis à battre, et qu'elle a commencé à « vivre » :) Mais on est encore loin de la fin.",
@@ -24318,6 +24450,10 @@
 "8796da502635": [
 "Économie d'énergie : Off, 200 ms, 500 ms, 1 s, 2 s, 5 s.",
 "Power saving: Off, 200 ms, 500 ms, 1 s, 2 s, 5 s."
+],
+"8797b4d5e59e": [
+"13 novembre 2026",
+"13 November 2026"
 ],
 "879a42c68e03": [
 "Édition expérimentale de F4HWN avec applications installables en « overlay ».",
@@ -28083,6 +28219,10 @@
 "Adverts : se faire connaître",
 "Adverts: making yourself known"
 ],
+"9d1732a1c7b1": [
+"6.3.0 b02 · 14 novembre 2026",
+"6.3.0 b02 · 14 November 2026"
+],
 "9d18d1544ba8": [
 "TNX / TKS / TU",
 "TNX / TKS / TU"
@@ -28394,6 +28534,10 @@
 "9edee36a2a45": [
 "Comment utiliser cette annexe",
 "How to use this annex"
+],
+"9ee3cd64109e": [
+"v6.3.0 · 22 octobre 2026",
+"v6.3.0 · 22 October 2026"
 ],
 "9ee9fb540917": [
 "1 : manipulateur (KEY)",
@@ -28763,6 +28907,10 @@
 "0,52 µH",
 "0.52 µH"
 ],
+"a12914a607d1": [
+"UV-K1, UV-K5 V3, testé sur UV-K1(8)",
+"UV-K1, UV-K5 V3, tested on UV-K1(8)"
+],
 "a129ea51845b": [
 "Ligne A à l'est (40° E puis 60° E), ligne B à l'ouest (10° O puis 20° O). L'Iran est exclu.",
 "Line A to the east (40° E then 60° E), line B to the west (10° W then 20° W). Iran is excluded."
@@ -28882,6 +29030,10 @@
 "a1b2b74135eb": [
 "Fréquences du dial en USB : des centres d'activité, pas des canaux réservés ; écoute autour. QRP = faible puissance (environ 5 W). CW QRP : centres d'activité du plan de bandes IARU région 1 (QRP ARCI, surtout en Amérique du Nord : 1810, 10 106 et 18 096 kHz). Hors région 1 : BLU QRP 3985, 7285, 21 385 et 28 385 kHz (région 2), PSK31 vers 7080 kHz (région 2). WSPR : le signal est 1400 à 1600 Hz au-dessus du dial ; FT8 : la plupart des stations entre 200 et 3000 Hz au-dessus.",
 "Dial frequencies in USB: centers of activity, not reserved channels; listen around them. QRP = low power (about 5 W). QRP CW: centers of activity of the IARU region 1 band plan (QRP ARCI, mainly in North America: 1810, 10,106 and 18,096 kHz). Outside region 1: QRP SSB 3985, 7285, 21,385 and 28,385 kHz (region 2), PSK31 around 7080 kHz (region 2). WSPR: the signal is 1400 to 1600 Hz above the dial; FT8: most stations between 200 and 3000 Hz above."
+],
+"a1bd42cb8770": [
+"2026.11.02 · 1er novembre 2026",
+"2026.11.02 · 1 November 2026"
 ],
 "a1bdeb027fb0": [
 "Vitesse / durée",
@@ -29498,6 +29650,10 @@
 "a4f3d3b5b298": [
 "Pour identifier le jeu : mesure la durée d'un ton et la fréquence du ton le plus aigu.",
 "To identify the set: measure the length of one tone and the frequency of the highest tone."
+],
+"a4f40bc358fc": [
+"7.5 · 13 novembre 2026 (dans le pack)",
+"7.5 · 13 November 2026 (in the pack)"
 ],
 "a4f891131a86": [
 "Au repos, A et B montrent leur fréquence d'origine. Une réception montre le canal reçu sur son VFO, puis l'affichage revient à la fin de la réception.",
@@ -30655,6 +30811,10 @@
 "2,80 µH",
 "2.80 µH"
 ],
+"abd1e53bccb5": [
+"Où le trouver",
+"Where to find it"
+],
 "abd1fbf90cd9": [
 "Canal 15",
 "Channel 15"
@@ -30950,6 +31110,10 @@
 "ad3ca2f936bd": [
 "le livre est en français ; les livrets UVK existent <b>au minimum en français, anglais et espagnol</b> (13 langues à ce jour : Fr, En, Es, De, Pl, It, Pt, Nl, Cz, Ua, Ru, Cn, Jp) et se mettent à jour ensemble",
 "the book exists in a French edition and an English edition (Fr and En); the UVK booklets exist <b>at least in French, English and Spanish</b> (13 languages so far: Fr, En, Es, De, Pl, It, Pt, Nl, Cz, Ua, Ru, Cn, Jp) and are updated together"
+],
+"ad3e424c16c4": [
+"version alpha centrée sur l'analyseur de spectre et le balayage (pré-filtre par AGC RSSI, menu de réglage des registres) ; pilote Si4732 visible dans les sources, pas encore fonctionnel selon le pack",
+"alpha version focused on the spectrum analyzer and scanning (AGC RSSI pre-filter, register settings menu); Si4732 driver visible in the sources, not yet working according to the pack"
 ],
 "ad401e863d9e": [
 "Altitude barométrique, latitude et longitude en CPR",
@@ -31394,6 +31558,10 @@
 "af57dbafa5c1": [
 "Réglages d'usine propres à chaque exemplaire",
 "Factory settings specific to each unit"
+],
+"af589b7ff1c6": [
+"1.6.0 · 19 février 2026 (1.7.1 non publiée dans le pack, 1.8.7 en préparation)",
+"1.6.0 · 19 February 2026 (unreleased 1.7.1 in the pack, 1.8.7 in preparation)"
 ],
 "af59693ff62f": [
 "-72",
@@ -32118,6 +32286,10 @@
 "b343630c95a1": [
 "<b>5. Si la source n'est pas chez toi</b> : en parler poliment au voisin, un tore de ferrite suffit souvent. En France, l'ANFR (Agence nationale des fréquences) reçoit les plaintes en brouillage.",
 "<b>5. If the source is not in your home</b>: talk politely with the neighbor, a ferrite toroid is often enough. The national frequency agency (ANFR in France, Ofcom in the UK…) handles interference complaints."
+],
+"b343ab5a0c59": [
+"12 novembre 2026",
+"12 November 2026"
 ],
 "b34ab76535a6": [
 "TxOut",
@@ -33947,6 +34119,10 @@
 "Valeurs indicatives (OACI et AESA), les règles exactes dépendent du pays et de l'exploitant. La catégorie réellement utilisable dépend à la fois de l'installation au sol, de l'équipement de l'avion et de la qualification de l'équipage.",
 "Rough values (ICAO and EASA); the exact rules depend on the country and the operator. The category actually usable depends on the ground installation, the aircraft equipment and the crew qualification."
 ],
+"bcc0e17facbd": [
+"3.2.0 · 8 novembre 2026",
+"3.2.0 · 8 November 2026"
+],
 "bcc5a065ba63": [
 "Canaux 100 à 140",
 "Channels 100 to 140"
@@ -35619,6 +35795,10 @@
 "◄ / ►",
 "◄ / ►"
 ],
+"c6e062dd2640": [
+"7.6.13 · 14 novembre 2026",
+"7.6.13 · 14 November 2026"
+],
 "c6e2c1bb1afa": [
 "Direwolf, UZ7HO SoundModem",
 "Direwolf, UZ7HO SoundModem"
@@ -35943,6 +36123,10 @@
 "<b>4.3.2. Édition des préréglages.</b> Pour changer la plage d'un préréglage, appuie sur 5 : la fenêtre de saisie de la fréquence de début s'ouvre (---------). Avec F, choisis le paramètre à changer : début (f start) et / ou fin (f end) du préréglage. Tape les MHz, le point avec *, les Hz, puis M (les changements sont perdus au redémarrage s'ils ne sont pas enregistrés par le menu supplémentaire). En plus de la fréquence, on peut changer le nombre et la taille des pas de scan. S'il faut changer le pas en plus de la fréquence, change D'ABORD le début, puis le pas, puis la fin ; ensuite, tu peux faire SAVE.",
 "<b>4.3.2. Editing the presets.</b> To change a preset's range, press 5: the start frequency entry window opens (---------). With F, choose the parameter to change: start (f start) and / or end (f end) of the preset. Type the MHz, the point with *, the Hz, then M (the changes are lost on restart if not saved through the extra menu). Besides the frequency, you can change the number and size of the scan steps. If the step must be changed as well as the frequency, change the start FIRST, then the step, then the end; after that, you can do SAVE."
 ],
+"c8b65021c77e": [
+"Versions, dates, radios et liens",
+"Versions, dates, radios and links"
+],
 "c8c0477d9811": [
 "F + 5",
 "F + 5"
@@ -36162,6 +36346,10 @@
 "c9f646e9f384": [
 "<b>Cross-mode SSB</b> : décale ta fréquence CW émise de la valeur de la tonalité (CWfreq), pour qu'elle tombe dans la bande passante d'un opérateur en BLU sur la même fréquence. Exemple : il écoute 144,200 en USB et ta tonalité est réglée à 600 Hz : en émettant sur 144,200 avec le cross-mode, ta radio émet en fait sur 144,2006 puis revient sur ,200 pour l'écouter ; il entend une note de 600 Hz. Sans cross-mode, ton signal CW est à 0 Hz de sa fréquence et le filtre audio BLU l'empêche de t'entendre. Pendant le cross-mode, l'indicateur de modulation affiche CWx. Par défaut : coupé, et il revient à coupé à chaque allumage.",
 "<b>SSB cross-mode</b>: shifts your transmitted CW frequency by the tone value (CWfreq), so it falls inside the passband of an SSB operator on the same frequency. Example: they listen on 144.200 USB and your tone is set to 600 Hz: transmitting on 144.200 with cross-mode, your radio actually transmits on 144.2006 then goes back to .200 to listen to them; they hear a 600 Hz note. Without cross-mode, your CW signal is at 0 Hz from their frequency and the SSB audio filter stops them from hearing you. During cross-mode, the modulation indicator shows CWx. Default: off, and it goes back to off at every power-on."
+],
+"ca00d034a331": [
+"UV-K1, UV-K5 V3 (version 8 Ko)",
+"UV-K1, UV-K5 V3 (8 KB version)"
 ],
 "ca0308227c9c": [
 "DTMF : appeler avec des chiffres",
@@ -36639,6 +36827,10 @@
 "13 570 - 13 870",
 "13,570 - 13,870"
 ],
+"cc4c71917d2c": [
+"pack de Dim0s (E25WOP) : compilé par Dim0s depuis les sources, l'auteur ne publie pas de fichier",
+"Dim0s pack (E25WOP): compiled by Dim0s from the sources, the author publishes no file"
+],
 "cc5aeeddbc82": [
 "commandes Répondre, Renvoyer et Supprimer ; protection contre les messages en double ;",
 "Reply, Resend and Delete commands; protection against duplicate messages;"
@@ -36914,6 +37106,10 @@
 "cd9cbd8f8112": [
 "Exemple : une batterie de 20 Wh alimente 1 W pendant 20 heures, et 5 W pendant 4 heures.",
 "Example: a 20 Wh battery powers 1 W for 20 hours, and 5 W for 4 hours."
+],
+"cd9dd79d69ca": [
+"affichage d'un seul VFO possible, spectre simple et lent, icônes de mode, FM, AM, USB ; VOX, brouilleur (voir L02) et correctif AM remis, jeu retiré ; puissance Low1 à Low5, MID, HIGH ou OFF par canal",
+"single-VFO display possible, simple and slow spectrum, mode icons, FM, AM, USB; VOX, scrambler (see L02) and AM fix restored, game removed; power Low1 to Low5, MID, HIGH or OFF per channel"
 ],
 "cd9e8a5cd2ef": [
 "Niveau d'API",
@@ -37394,6 +37590,10 @@
 "d05e744b8164": [
 "10. Menus propres à Falcon",
 "10. Falcon-specific menus"
+],
+"d061a3df3093": [
+"pack de Dim0s (PrepperRadio) ; s'installe avec le programme de l'auteur, PrepperDock",
+"Dim0s pack (PrepperRadio); installed with the author's program, PrepperDock"
 ],
 "d0637f870ca1": [
 "Trépied de la 3e variante replié.",
@@ -38635,6 +38835,10 @@
 "<font name=\"DVM\">0001</font>",
 "<font name=\"DVM\">0001</font>"
 ],
+"d786e67aa2b5": [
+"k1.iotcu.cn ; pack de Dim0s (IOTCU)",
+"k1.iotcu.cn; Dim0s pack (IOTCU)"
+],
 "d793c45a86ee": [
 "12 V",
 "12 V"
@@ -39683,6 +39887,10 @@
 "SondeMonitor",
 "SondeMonitor"
 ],
+"dd1078c5b919": [
+"décodage Morse sur la radio (application CW TX/RX, F + 7), manipulateur iambique par USB-C",
+"Morse decoding on the radio (CW TX/RX application, F + 7), iambic keyer over USB-C"
+],
 "dd116478a53a": [
 "Tweeks",
 "Tweeks"
@@ -40206,6 +40414,10 @@
 "dfbab91aab81": [
 "Durée d'émission",
 "Transmit time"
+],
+"dfc053767d92": [
+"UV-K1 et UV-K18 avec la carte IOTCU",
+"UV-K1 and UV-K18 with the IOTCU board"
 ],
 "dfc9c0853207": [
 "La radio a-t-elle du chiffrement ?",
@@ -42155,6 +42367,10 @@
 "Schéma dessiné pour ce guide. Seuls trois contacts servent : le manchon du jack 3,5 mm, la bague et le manchon du jack 2,5 mm.",
 "Diagram drawn for this guide. Only three contacts are used: the sleeve of the 3.5 mm plug, the ring and the sleeve of the 2.5 mm plug."
 ],
+"eb1473f13325": [
+"pack de Dim0s (BD1AHN) ; deux fichiers : celui de l'auteur et une version « fast-RX » refaite par Dim0s",
+"Dim0s pack (BD1AHN); two files: the author's and a “fast-RX” version reworked by Dim0s"
+],
 "eb1ce4a642ad": [
 "KN",
 "KN"
@@ -42434,6 +42650,10 @@
 "ec8f9176b182": [
 "CB (canal 19)",
 "CB (channel 19)"
+],
+"ec9165edf7b0": [
+"spectre avec cascade simple et balayage de listes (lent), FM, AM, USB, CW, BYP, RAW, appel sélectif, calculatrice, jeux",
+"spectrum with simple waterfall and list scanning (slow), FM, AM, USB, CW, BYP, RAW, selective calling, calculator, games"
 ],
 "ec9613e8cba9": [
 "Depuis l'écran normal, <b>0 long</b> ouvre le menu Bluetooth et allume le module.",
@@ -43014,6 +43234,10 @@
 "efa4f6094ecc": [
 "Porteuse continue ; l'heure est codée en modulation de phase, inaudible : il faut un décodeur. Arrêt de maintenance le mardi matin",
 "Continuous carrier; the time is coded in phase modulation, inaudible: you need a decoder. Maintenance stop on Tuesday mornings"
+],
+"efa5a216d9ee": [
+"14 novembre 2026",
+"14 November 2026"
 ],
 "efa6e44dfa01": [
 "115",
@@ -44087,6 +44311,10 @@
 "Carte de modification IOTCU (Si4732 ondes courtes, AM, BLU, FM + Bluetooth), versions V1.2B et V2.0B, qui remplace la puce radio BK1080 de l'UV-K1 ou de l'UV-K18. Fiches du guide : K06 (la modification), K16 (firmware F4HWN Si4732 IOTCU) et K24 (module Bluetooth).",
 "IOTCU modification board (Si4732 shortwave, AM, SSB, FM + Bluetooth), versions V1.2B and V2.0B, which replaces the BK1080 radio chip of the UV-K1 or UV-K18. Guide sheets: K06 (the modification), K16 (F4HWN Si4732 IOTCU firmware) and K24 (Bluetooth module)."
 ],
+"f5989674e4d4": [
+"relevé le 15 novembre 2026",
+"checked on 15 November 2026"
+],
 "f59b1fc8766e": [
 "le cuivre sert au montage",
 "the copper is used for mounting"
@@ -44547,6 +44775,10 @@
 "Deux bornes à vis M6 (rouge et noire), ou plaques à œillets",
 "Two M6 screw terminals (red and black), or ring-lug plates"
 ],
+"f813b12f4737": [
+"UV-K1 et UV-K5 V3 (un fichier pour chacune)",
+"UV-K1 and UV-K5 V3 (one file for each)"
+],
 "f8160364be45": [
 "Stations météo",
 "Weather stations"
@@ -44858,6 +45090,10 @@
 "fa002a202b6e": [
 "Unit Glass (U158, U158-B)",
 "Unit Glass (U158, U158-B)"
+],
+"fa0707633abd": [
+"6.3.0 · 22 octobre 2026 (branche v7 en préparation)",
+"6.3.0 · 22 October 2026 (v7 branch in preparation)"
 ],
 "fa09a42eab19": [
 "Valeur précédente / suivante. Sur NAME : déplace le curseur.",

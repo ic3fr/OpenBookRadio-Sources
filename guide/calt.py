@@ -12,7 +12,7 @@ OUI, NON, NSP = "oui", "non", "?"
 def l01():
     s = Fiche("l01", CH, "L01", "Quel firmware pour quoi ? Les compatibilités",
               "Tous les firmwares connus pour UV-K1 et UV-K5 V3, ce qu'ils font, et s'ils vont avec le multiboot et les applications de Fusion",
-              "relevé le 4 novembre 2026")
+              "relevé le 15 novembre 2026")
     s += [Note("Pourquoi ce livret.",
                "Le livre principal ne détaille que les firmwares de la famille <b>F4HWN</b> et ceux qui s'installent dans son <b>multiboot</b>. Il en existe beaucoup d'autres. "
                "Ce livret les recense pour <b>éviter les bêtises</b> : flasher un firmware qui efface ton multiboot, perdre tes applications, ou mettre sur ta radio un firmware fait pour une autre version de carte. "
@@ -38,16 +38,45 @@ def l01():
         ["Firmware", "Base", "Ce qu'il fait", "Multiboot", "Applications Fusion"],
         ["N7SIX (ApeX, ApeXLabs)", "F4HWN", "édition ApeXLabs décrite en K03 et fournie dans le Kit (Firmwares et CHIRP) ; version 7.6.13 (14 novembre 2026) : spectre avec waterfall, décodage Morse sur la radio, encodage d'un texte tapé en Morse ; l'édition ApeXLabs lance des applications installées avec UV Studio (F + 7) ; Roger MDC-1200 (trois vrais paquets FFSK) ; indicateur de batterie corrigé", "oui", "oui (édition ApeXLabs, F + 7)"],
         ["F4HWN 8K (busybin)", "F4HWN 6.3.0", "fenêtre d'application de 8 Ko au lieu de 4 Ko, pour de plus grosses applications ; outil de flashage à lui", "oui", "en partie : celles de niveau d'API 3 ou moins ; ses applications 8K ne marchent pas ailleurs"],
-        ["BD1AHN", "F4HWN", "trois VFO", NSP, NSP],
+        ["BD1AHN", "F4HWN 5.8.0", "trois VFO : PTT émet sur le premier, FN1 sur le deuxième, FN2 sur le troisième", NSP, NSP],
         ["deltafw (qshosfw, OpenTaiko)", "F4HWN", "version 1.6.0 (19 février 2026), GPLv3, github.com/qshosfw/deltafw-k1-k5v3, de l'organisation OpenTaiko (« firmwares libres pour radios Quansheng » ; groupe Telegram des développeurs, en anglais : t.me/quansheng_uvk5_en_dev) : correctif AM, spectre (F + 5), interface modernisée, touches configurables, AirCopy (copie des réglages par radio), application Mémoires avec saisie T9 ; selon l'édition compilée : mot de passe à l'allumage, mémoires chiffrées, décodage Morse. Éditions Fusion (radios à mémoire étendue) et Custom ; flashage avec UVTools2. Les sources prévoient aussi des éditions toutes prêtes : Default ; Pro (sans jeux ni bips, communications discrètes) ; Ham (spectre, manipulateur CW, DTMF, 1750 Hz, météo NOAA) ; Survive (urgence et survie : lampe, alarme, fonctions de secours, sans spectre ni radio FM) ; Explorer (spectre avec cascade, balayage rapide, réception large) ; Barebones (le minimum, pour la stabilité). En préparation dans le dépôt, pas encore publiée : version 1.8.7, avec la messagerie maillée Hermes (paquets AFSK 1200) dans les éditions Ham et Dev", NSP, NSP],
-        ["E25WOP", "F4HWN", "décodage Morse sur la radio, manipulateur iambique par USB-C", NSP, NSP],
+        ["E25WOP", "F4HWN 5.8.0", "décodage Morse sur la radio (application CW TX/RX, F + 7), manipulateur iambique par USB-C", NSP, NSP],
         ["Karina v3 (autumn1rain)", "mod de fagci v1.2.1", "le spectre le plus rapide (plages ou plusieurs bandes) ; module CHIRP à lui ; UV-K5 V3, UV-K1 et UV-K1(8) ; version 2026.11.02 ; manuel et guide d'installation en anglais et en russe ; Apache 2.0", "non", "non"],
         ["KA50 · KA52 (série « KA », OURO)", "lignée Robzyl (Robby69400 et Zylka, d'après ses remerciements), avec du code de F4HWN", "auteur russe OURO (igimalek, chaîne YouTube IMOUROBOROS) ; jugés dépassés par l'auteur, KA50 et KA52 sont passés dans les archives de Dim0s (github.com/Dim0s/Archive) le 13 novembre 2026 ; KA52 : sources publiques sur github.com/igimalek/FW-KA52-K1-K5V3 (en-têtes Apache 2.0 de Dual Tachyon, OneOfEleven, F4HWN, muzkr ; pas de fichier LICENSE à la racine), dernière mise à jour en avril 2026 ; spectre rapide sur plages, listes et plusieurs bandes, bandes nommées, module CHIRP", "non", "non"],
         ["KA52M « Interceptor » (K-52)", "suite de KA50 et KA52", "version 7.5 (novembre 2026), seulement en fichiers .bin (pack de Dim0s). Deux familles : 2 VFO, ou 3 VFO en deux banques (A-B-C et D-E-F, soit 6 VFO). Éditions selon la place mémoire : sans lettre (lanceur d'applications F + 0 ou F + FN2 selon l'édition), H et D (deux affichages de la radio FM), W (écran déporté « KA viewer » par USB-C ou câble Kenwood, avec les programmes UV AIR et UV AIR DROID du même auteur). Spectre qui filtre le bruit, sur plages, listes ou plusieurs bandes réglables sur la radio ; historique des fréquences captées ; FM, AM, DSB, NFM, CW ; Morse : texte tapé envoyé en CW ou manipulation au PTT, décodage par application externe ; second PTT pour le VFO inactif ; répondeur automatique qui renvoie le niveau reçu en dBm ; brouilleur (Scrambler) dans certaines éditions : voir L02. Les 12 applications « OURO » sont de nouveau dans le pack : 9 jeux, un calcul d'antenne (OUROANT), une calculatrice et un minuteur, installés avec UV AIR", "non", "non (lanceur et applications propres)"],
         ["PrepperRadio", "?", "messagerie FSK (600, 1200, 2400 bauds, FFSK) avec accusé de réception, carnet de contacts, envoi depuis un clavier d'ordinateur ; chiffrement annoncé", "non", "non"],
-        ["Calypso · HAWK · Matoz", "?", "pas de description dans le pack", "non", "non"],
+        ["Calypso (OURO)", "F4HWN 4.3.2", "affichage d'un seul VFO possible, spectre simple et lent, icônes de mode, FM, AM, USB ; VOX, brouilleur (voir L02) et correctif AM remis, jeu retiré ; puissance Low1 à Low5, MID, HIGH ou OFF par canal", "non", "non"],
+        ["HAWK (fagci)", "k1-fw de fagci", "version alpha centrée sur l'analyseur de spectre et le balayage (pré-filtre par AGC RSSI, menu de réglage des registres) ; pilote Si4732 visible dans les sources, pas encore fonctionnel selon le pack", "non", "non"],
+        ["Matoz (spm81)", "ancien F4HWN", "spectre avec cascade simple et balayage de listes (lent), FM, AM, USB, CW, BYP, RAW, appel sélectif, calculatrice, jeux", "non", "non"],
     ], [1.6, 1.0, 3.2, 1.0, 1.2])]
     s += [P("« non » pour le multiboot veut dire que le pack ne les range pas parmi les firmwares compatibles ; vérifie sur la page de chaque projet. IJV n'est pas listé : il n'est ni libre ni gratuit.", st_cap)]
+    s += [CondPageBreak(80 * mm), H("Versions, dates, radios et liens")]
+    s += [P("Dernière version connue au jour du relevé, date de sa publication, radios prévues par l'auteur, et où la trouver. "
+            "« Pack de Dim0s » : github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack, dossier du même nom. Le pack précise que tous ses firmwares "
+            "sont pour l'UV-K5 V3, l'UV-K1 et les radios à chargeur d'amorçage (bootloader) 7.x ; jamais pour l'UV-K5 V1.")]
+    s += [Tab([
+        ["Firmware", "Version · date", "Radios", "Où le trouver"],
+        ["Fusion, Labs, FieldOps, Transfer", "6.3.0 · 22 octobre 2026 (branche v7 en préparation)", "UV-K1, UV-K5 V3", "github.com/armel/uv-k1-k5v3-firmware-custom ; UV Studio : armel.github.io/uvstudio"],
+        ["GOGUFW", "3.6.3 · 9 novembre 2026", "UV-K1, UV-K5 V3", "github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger"],
+        ["Brass (NR7Y)", "v2.0 · 7 novembre 2026", "UV-K1, UV-K5 V3", "github.com/briand/uv-k1-k5v3-firmware-custom"],
+        ["F4HWN Si4732 (IOTCU)", "6.3.0 b02 · 14 novembre 2026", "UV-K1 et UV-K18 avec la carte IOTCU", "k1.iotcu.cn ; pack de Dim0s (IOTCU)"],
+        ["Sonic", "V75 · 4 novembre 2026 (décodeur POCSAG en préparation)", "UV-K1, UV-K5 V3", "github.com/Robby69400/Sonic"],
+        ["Falcon 4K", "3.2.0 · 8 novembre 2026", "UV-K1, UV-K5 V3", "github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3"],
+        ["N7SIX (ApeX, ApeXLabs)", "7.6.13 · 14 novembre 2026", "UV-K1, UV-K5 V3", "github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 ; pack de Dim0s (N7SIX)"],
+        ["F4HWN 8K (busybin)", "v6.3.0 · 22 octobre 2026", "UV-K1, UV-K5 V3 (version 8 Ko)", "github.com/busybin/uv-k1-k5v3-firmware-f4hwn-8k"],
+        ["BD1AHN", "sur F4HWN 5.8.0 · dans le pack depuis le 1er novembre 2026", "UV-K1, UV-K5 V3", "pack de Dim0s (BD1AHN) ; deux fichiers : celui de l'auteur et une version « fast-RX » refaite par Dim0s"],
+        ["deltafw", "1.6.0 · 19 février 2026 (1.7.1 non publiée dans le pack, 1.8.7 en préparation)", "UV-K1, UV-K5 V3, testé sur UV-K1(8)", "github.com/qshosfw/deltafw-k1-k5v3 ; pack de Dim0s (Delta)"],
+        ["E25WOP", "sur F4HWN 5.8.0 · dans le pack depuis le 31 octobre 2026", "UV-K1, UV-K5 V3", "pack de Dim0s (E25WOP) : compilé par Dim0s depuis les sources, l'auteur ne publie pas de fichier"],
+        ["Karina v3", "2026.11.02 · 1er novembre 2026", "UV-K1, UV-K1(8), UV-K5 V3", "github.com/autumn1rain/karina-v3-k1 (site autumn1rain.github.io/karina-v3-k1)"],
+        ["KA50 · KA52", "avril 2026 · archivés le 13 novembre 2026", "UV-K1, UV-K5 V3", "github.com/igimalek/FW-KA52-K1-K5V3 ; github.com/Dim0s/Archive"],
+        ["KA52M « Interceptor »", "7.5 · 13 novembre 2026 (dans le pack)", "UV-K1, UV-K5 V3", "pack de Dim0s (KA52M), fichiers .bin seulement"],
+        ["PrepperRadio", "v2026-10-23 · 23 octobre 2026", "UV-K1, UV-K5 V3", "pack de Dim0s (PrepperRadio) ; s'installe avec le programme de l'auteur, PrepperDock"],
+        ["Calypso (OURO)", "1.7.0 · dans le pack depuis le 31 octobre 2026", "UV-K1 et UV-K5 V3 (un fichier pour chacune)", "pack de Dim0s (Calypso) ; sur F4HWN 4.3.2"],
+        ["HAWK (fagci)", "alpha du 19 juillet 2026", "UV-K1", "github.com/fagci/k1-fw ; pack de Dim0s (HAWK)"],
+        ["Matoz", "V1.35.1D · dans le pack depuis le 31 octobre 2026", "UV-K1, UV-K5 V3", "github.com/spm81 (outil de l'auteur : spm81.github.io/Multi-UVTools) ; pack de Dim0s (Matoz)"],
+    ], [1.6, 2.0, 1.5, 3.1])]
+    s += [P("Dates des versions publiées (tags GitHub) ; pour les fichiers qui n'existent que dans le pack de Dim0s, date de leur arrivée dans le pack. "
+            "Les dépôts changent vite : relis la page du projet avant de flasher.", st_cap)]
     s += [CondPageBreak(60 * mm), H("Karina en détail")]
     s += [P("D'après le manuel anglais du projet (version 2026.11.02). Karina remplace tout le firmware : pas de multiboot, pas d'applications Fusion. Le manuel complet, traduit du russe, est la fiche M07 de l'annexe Manuels du livre.")]
     s += Bul([
