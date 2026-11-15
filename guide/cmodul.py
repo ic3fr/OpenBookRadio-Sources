@@ -171,7 +171,7 @@ MODES = [
      "Un bloc large strié, qui couvre des bandes entières ; un claquement de pic-vert très régulier en ondes courtes."),
     ("Parasites d'une alimentation à découpage", "mod_parasites.jpg",
      "Un signal carré : sa fréquence et toutes ses harmoniques sortent en même temps.",
-     "Un peigne de raies régulières qui dérivent ensemble, sur un fond de bruit : à chercher avec NOISE FIND ou un récepteur portable (fiche K22)."),
+     "Un peigne de raies régulières qui dérivent ensemble, sur un fond de bruit : à chercher avec NOISE FIND ou un récepteur portable (fiche K17)."),
     ("Balises NCDXF / IARU : tester la propagation", "mod_ncdxf.jpg",
      "Dix-huit balises dans le monde émettent à tour de rôle, dix secondes chacune, sur 14,100, 18,110, 21,150, 24,930 et 28,200 MHz : l'indicatif en Morse, puis quatre traits d'une seconde à 100 W, 10 W, 1 W et 0,1 W.",
      "Un indicatif, puis quatre traits de plus en plus faibles : si tu entends encore le dernier, la propagation est excellente vers cette balise. Ici 4U1UN (New York) puis VE8AT (Canada) (fiche 31)."),

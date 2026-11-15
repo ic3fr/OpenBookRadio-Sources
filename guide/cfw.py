@@ -22,7 +22,7 @@ def story():
         ["", "Firmware d'origine (Quansheng)", "Firmware libre (F4HWN et dérivés)"],
         ["Écoute", "FM et AM sur les bandes prévues", "Plages étendues, analyseur de spectre, modes de scan plus fins"],
         ["HF avec le Si4732", "Non", "Oui, avec le module ajouté (fiche K06) et un firmware qui le gère"],
-        ["Applications", "Non", "Édition Labs : applications overlay (fiches K11, K17 à K22)"],
+        ["Applications", "Non", "Édition Labs : applications overlay (fiches K11 et K17)"],
         ["Risque", "Aucun", "Un mauvais fichier peut bloquer la radio ; elle se récupère en général en mode DFU (fiche K03)"],
         ["Retour en arrière", "-", "Possible : UV Studio sait remettre le firmware d'origine (fiche 8)"],
     ], [1.4, 2.6, 4.0])]

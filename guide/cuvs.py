@@ -25,7 +25,7 @@ def story():
         ["Firmware Slots", "Allumée normalement", "Gère les emplacements multiboot 1 à 4 : écrire un firmware, le nommer (15 caractères), effacer le firmware ou sa configuration (fiche K02)."],
         ["Calibration", "Allumée normalement", "Sauvegarde et restauration de la calibration. À n'utiliser qu'avec la même radio."],
         ["Logo de démarrage", "Allumée normalement", "Lire, convertir et écrire l'image affichée à l'allumage."],
-        ["Apps", "Labs, allumée", "Installe et retire les applications overlay : catalogue officiel de la version, onglet Community (fiche K22) ou fichier .app ; lien vers le manuel de chaque application."],
+        ["Apps", "Labs, allumée", "Installe et retire les applications overlay : catalogue officiel de la version, onglet Community (fiche K17) ou fichier .app ; lien vers le manuel de chaque application."],
         ["External Flash", "Labs 6.1.0 ou plus", "Sauvegarde complète de la mémoire flash externe (2 Mio) et restauration ; la calibration de la radio est toujours préservée."],
         ["Factory reset", "Labs, puis DFU", "Retour guidé au firmware Quansheng d'origine pour l'UV-K1 ou l'UV-K5 V3."],
     ], [1.4, 1.5, 5.1])]

@@ -165,7 +165,7 @@ def radars():
     ], [1.9, 2.2, 1.7, 2.2])]
     s += [H("Trouver la source : la méthode")]
     s += Bul([
-        "<b>1. Écoute sur piles.</b> Une radio portative en AM, sur une fréquence libre en PO ou en ondes courtes, ou l'UV-K1 avec NOISE FIND (fiche K22). Note l'heure : un bruit qui suit le soleil, la nuit ou le chauffage donne déjà un indice.",
+        "<b>1. Écoute sur piles.</b> Une radio portative en AM, sur une fréquence libre en PO ou en ondes courtes, ou l'UV-K1 avec NOISE FIND (fiche K17). Note l'heure : un bruit qui suit le soleil, la nuit ou le chauffage donne déjà un indice.",
         "<b>2. Coupe le disjoncteur général</b> en écoutant toujours sur piles. Si le bruit disparaît, il vient de chez toi ; s'il reste, il vient du voisinage.",
         "<b>3. Chez toi</b> : remets les disjoncteurs un par un, puis débranche les appareils un par un sur le circuit coupable.",
         "<b>4. Dehors</b> : marche avec la radio portative, le bruit monte en approchant. Une antenne directive (boucle, Yagi) ou Sig Finder (fiche 45) donne la direction.",

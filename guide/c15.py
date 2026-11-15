@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Chapitre 9 : applications overlay Labs, 6 par fiche (39 à 43)."""
 from lib import *
+from reportlab.platypus import PageBreak, CondPageBreak
 from reportlab.platypus import Image as RLImage
 import c12
 
@@ -11,10 +12,10 @@ for _g, _rows in c12.GROUPS:
 
 SHEETS = [
     ("K17", "Chercher une source", ["Sig Finder", "FoxHunt", "Beacon (émission)", "Beam (émission)", "EPIRB 406", "QR Map"]),
-    ("K18", "Avions, bateaux et sondes", ["ACARS RX", "AIS RX", "ATIS RX", "ATIS DSC RX", "Sonde M10, M20, RS41", "GeoNav"]),
-    ("K19", "POCSAG, APRS et KISS", ["POCSAG RX", "APRS RX", "APRS TX (émission)", "APRS Edit", "APRS DIGI (émission)", "KISS TNC"]),
-    ("K20", "Tons, Morse et SSTV", ["ToneCall (émission)", "CW Decode", "CW Keyer (émission)", "CW USB (émission)", "SSTV (émission)", "AF Scope"]),
-    ("K21", "Mesure, utilitaires et démonstrations", ["AF Spectro", "Spectrum3D", "SystemInfo", "Flash Map", "Resistor", "Cube3D, Plasma"]),
+    ("K17", "Avions, bateaux et sondes", ["ACARS RX", "AIS RX", "ATIS RX", "ATIS DSC RX", "Sonde M10, M20, RS41", "GeoNav"]),
+    ("K17", "POCSAG, APRS et KISS", ["POCSAG RX", "APRS RX", "APRS TX (émission)", "APRS Edit", "APRS DIGI (émission)", "KISS TNC"]),
+    ("K17", "Tons, Morse et SSTV", ["ToneCall (émission)", "CW Decode", "CW Keyer (émission)", "CW USB (émission)", "SSTV (émission)", "AF Scope"]),
+    ("K17", "Mesure, utilitaires et démonstrations", ["AF Spectro", "Spectrum3D", "SystemInfo", "Flash Map", "Resistor", "Cube3D, Plasma"]),
 ]
 
 # logos des applications, repris du catalogue UV Studio (icônes SVG d'app-catalog.js, F4HWN)
@@ -28,7 +29,7 @@ ICON = {
     "Spectrum3D": ["spectrum3d"], "SystemInfo": ["systeminfo"], "Flash Map": ["flashmap"], "Resistor": ["resistor"],
     "Cube3D, Plasma": ["cube3d", "plasma"],
 }
-# applications du catalogue v6.3.0 non détaillées dans les fiches K17 à K21
+# applications du catalogue v6.3.0 non détaillées dans la fiche K17
 EXTRA = [
     ("broadcastfm", "Broadcast FM", "Écoute les stations de radio FM"),
     ("cwmem", "CW Mem (émission)", "Envoie des messages Morse enregistrés, depuis CW Keyer ou CW USB (paddle : fiche DIY18)"),
@@ -92,7 +93,7 @@ def _slug(n):
     return _re.sub(r"[^a-z0-9]+", "_", n.replace(" (émission)", "").lower()).strip("_")
 def _title(n):
     return n.replace(" (émission)", "")
-SHEET_KEYS = ["K18", "K19", "K20", "K21"]
+SHEET_KEYS = ["K17", "K17", "K17", "K17"]
 # applications des utilisateurs (dépôt fusion-community, onglet Community de UV Studio) : (id, nom, auteur, version, fonction, touches, émet ?)
 COMMUNITY = [
     ("bandscan", "BandScan", "atakusi", "1.0", "Scanner UHF « large bande » avec AM.", NOKEYS, False),
@@ -154,9 +155,9 @@ def story():
     s = []
     chunks = _chunks()
     # K17 : liste alphabétique, sans les touches
-    s += Fiche("k17", 9, "K17", "Applications overlay : liste alphabétique", "Labs, F + 7 : toutes les applications et leur fonction", "guide")
+    s += Fiche("k17", 9, "K17", "Overlay : toutes les applications", "Labs (F + 7) et applications des utilisateurs : la liste, puis un pavé par application (écran, touches, rôle)", "guide")
     s += [Note("Lecture.", "Les applications Labs sont lancées par <b>F + 7</b>, après avoir réglé le VFO de réception. Cette fiche les donne toutes, par ordre alphabétique. "
-               "Les fiches K18 à K22 présentent ensuite chacune par un pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.")]
+               "Plus bas, chacune a son pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.")]
     rows = [["", "Application", "Fonction"]] + [["", n, _DETAIL[n][0]] for n in ALL]
     t = Tab(rows, [0.7, 1.9, 5.9])
     for r, n in enumerate(ALL, 1):
@@ -173,13 +174,12 @@ def story():
                "Ces versions arriveront avec Fusion v7 ; les pavés décrivent celles du catalogue v6.3.0.")]
     s += [H("Applications des utilisateurs"),
           Note("À lire avant d'installer.", "Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. "
-               "N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 12 novembre 2026), les pavés sont à la fiche K22."),
+               "N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 12 novembre 2026) ; leurs pavés sont à la fin de cette fiche."),
           Sp(2), Tab([["Application", "Auteur", "Fonction"]] + [[c[1] + " " + c[3], c[2], c[4]] for c in COMMUNITY], [1.9, 1.3, 5.3])]
-    # K18 à K21 : pavés
+    # pavés, à la suite dans la même fiche (anciennes fiches K18 à K22 fusionnées dans K17 le 15/11/2026)
     CW = (FW - 2 * 3 * mm) / 3
     for key, names in zip(SHEET_KEYS, chunks):
-        s += Fiche(key.lower(), 9, key, "Overlay, pavés : " + _title(names[0]) + " à " + _title(names[-1]),
-                   "Écran, touches et rôle de chaque application", "guide")
+        s += [CondPageBreak(70 * mm), H("Pavés : " + _title(names[0]) + " à " + _title(names[-1]))]
         s += [Paragraph(fix("Liseré <font color='#1B9E3E'><b>vert</b></font> : l'application ne fait que recevoir. Liseré <font color='#D32F2F'><b>rouge</b></font> : elle peut émettre (indicatif radioamateur ou usage autorisé requis). "
                             "NAV = UP / DOWN (UV-K5 V3) ou LEFT / RIGHT (UV-K1) ; F puis X = F puis la touche ; EXIT quitte l'application."), _S("lg", 7, 9.5)), Spacer(1, 2.5 * mm)]
         rows = []
@@ -191,8 +191,8 @@ def story():
         tb.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 3 * mm),
                                 ("TOPPADDING", (0, 0), (-1, -1), 0), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.5 * mm)]))
         s += [tb]
-    # K22 : applications des utilisateurs
-    s += Fiche("k22", 9, "K22", "Overlay, pavés : applications des utilisateurs", "Écran, touches et rôle des applications proposées par la communauté (dépôt fusion-community)", "guide")
+    # applications des utilisateurs
+    s += [CondPageBreak(70 * mm), H("Pavés : applications des utilisateurs (dépôt fusion-community)")]
     s += [Paragraph(fix("Applications <b>non vérifiées par F4HWN</b>, publiées par leurs auteurs pour Fusion v6.3.0. Liseré <font color='#1B9E3E'><b>vert</b></font> : l'application ne fait que recevoir, d'après sa description ; "
                         "liseré <font color='#D32F2F'><b>rouge</b></font> : elle peut émettre ou on ne le sait pas. Les touches non indiquées restent à compléter."), _S("lg2", 7, 9.5)), Spacer(1, 2.5 * mm)]
     rows = []

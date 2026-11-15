@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Fiche K23 : M5Stack et K1Viewer, écran déporté de l'UV-K1 / UV-K5 V3 (Fusion v7)."""
+"""Fiche K18 : M5Stack et K1Viewer, écran déporté de l'UV-K1 / UV-K5 V3 (Fusion v7)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
 
 def story():
     s = []
-    s += Fiche("k23", 9, "K23", "M5Stack et K1Viewer : un écran déporté",
+    s += Fiche("k18", 9, "K18", "M5Stack et K1Viewer : un écran déporté",
                "Afficher et piloter la radio sur un Cardputer ou une tablette Tab5, et lui donner une position GPS",
                "branche v7, à confirmer")
     s += [Note("En bref.",

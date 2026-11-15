@@ -13,7 +13,7 @@ def fw():
               "Le récepteur ondes courtes, PO, GO et FM de la carte de modification Si4732, dans F4HWN",
               "notice IOTCU, traduite")
     s += [Note("En bref.",
-               "IOTCU (site K1WEB) vend une carte de modification pour UV-K1 et UV-K5 / K6 V3 qui ajoute un récepteur <b>Si4732</b> (fiche K06) et, selon la version, un module <b>Bluetooth</b> (fiche K24). "
+               "IOTCU (site K1WEB) vend une carte de modification pour UV-K1 et UV-K5 / K6 V3 qui ajoute un récepteur <b>Si4732</b> (fiche K06) et, selon la version, un module <b>Bluetooth</b> (fiche K19). "
                "Pour s'en servir, il faut le firmware F4HWN modifié par IOTCU, qui ajoute un mode « radio » complet : AM, BLU et FM de 0,15 à 30 MHz et de 65 à 108 MHz. "
                "Le reste de la radio (menus, touches, applications) est celui de F4HWN (fiches K09 et K10).")]
     s += [H("Les fichiers (version 6.3.0)")]
@@ -87,7 +87,7 @@ def fw():
 
 
 def bt():
-    s = Fiche("k24", 9, "K24", "Module Bluetooth de la carte Si4732",
+    s = Fiche("k19", 9, "K19", "Module Bluetooth de la carte Si4732",
               "Envoyer le son de la radio dans un casque, et programmer ou flasher sans fil (version SPP)",
               "notice IOTCU, traduite")
     s += [Note("En bref.",

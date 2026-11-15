@@ -651,6 +651,10 @@
 "Plus N est grand, plus c'est précis mais lent. NAVTEX (bit de 10 ms) impose un N court, FT8 (tons de 6,25 Hz) un N long",
 "The larger N, the more precise but the slower. NAVTEX (10 ms bit) needs a short N, FT8 (6.25 Hz tones) a long N"
 ],
+"0399614823dd": [
+"Fiches K01 à K19 · firmwares, multiboot, Fusion, applications overlay",
+"Sheets K01 to K19 · firmwares, multiboot, Fusion, overlay applications"
+],
 "03a11167ed51": [
 "noyau réglable",
 "adjustable core"
@@ -2335,6 +2339,10 @@
 "Potentiomètre",
 "Potentiometer"
 ],
+"0d3dbb875d06": [
+"Installe et retire les applications overlay : catalogue officiel de la version, onglet Community (fiche K17) ou fichier .app ; lien vers le manuel de chaque application.",
+"Installs and removes overlay apps: official catalog of the version, Community tab (sheet K17) or .app file; link to each app's manual."
+],
 "0d3e92a483c3": [
 "Échantillonnage (défaut 250 kHz) ; 1000k ou 1200k pour le wM-Bus",
 "Sample rate (default 250 kHz); 1000k or 1200k for wM-Bus"
@@ -2626,6 +2634,10 @@
 "0eb39073ae59": [
 "<a href=\"#29\" color=\"#1A5FB4\"><u>29</u></a>, <a href=\"#45\" color=\"#1A5FB4\"><u>45</u></a>",
 "<a href=\"#29\" color=\"#1A5FB4\"><u>29</u></a>, <a href=\"#45\" color=\"#1A5FB4\"><u>45</u></a>"
+],
+"0eb3957df2fc": [
+"<b>Attention.</b> Avant de flasher, regarde la <b>révision</b> de ton appareil : un programme fait pour une révision peut ne pas marcher sur une autre (c'est le cas de la Tab5 pour K1Viewer, fiche K18). Garde une copie du programme d'origine si le fabricant la fournit.",
+"<b>Warning.</b> Before flashing, check your device's <b>revision</b>: a program made for one revision may not work on another (this is the case of the Tab5 for K1Viewer, sheet K18). Keep a copy of the original program if the manufacturer provides it."
 ],
 "0ec08d659668": [
 "<b>Le signal.</b> À chaque seconde, la porteuse est à pleine puissance pendant 0,8 s (bit 0), 0,5 s (bit 1) ou 0,2 s (repère), puis tombe à 10 %. C'est l'inverse de DCF77, qui baisse au début de la seconde. <b>Waterfall.</b> Un trait fixe qui s'affaiblit à la fin de chaque seconde, plus ou moins tôt. Émetteurs de Fukushima (40 kHz) et de Saga-Fukuoka (60 kHz), pour les horloges radio-pilotées du Japon (fiche 40).",
@@ -3355,6 +3367,10 @@
 "2. Verticale λ/4",
 "2. λ/4 vertical"
 ],
+"134a320ca5e1": [
+"<b>Lecture.</b> Les applications Labs sont lancées par <b>F + 7</b>, après avoir réglé le VFO de réception. Cette fiche les donne toutes, par ordre alphabétique. Plus bas, chacune a son pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.",
+"<b>How to read it.</b> Labs applications are launched with <b>F + 7</b>, after setting the receive VFO. This sheet gives them all, in alphabetical order. Further down, each one has its card: screen, keys and role. “Transmit” applications require an amateur call sign or an authorized use."
+],
 "134df88ac9fb": [
 "Codage / format",
 "Coding / format"
@@ -3963,6 +3979,10 @@
 "Elle affiche la fréquence reçue en grand, avec les valeurs de gain du récepteur en bas : <b>LNAs</b> et <b>LNA</b> (amplificateurs faible bruit), <b>PGA</b> (amplificateur à gain programmable).",
 "It shows the received frequency in large digits, with the receiver gain values at the bottom: <b>LNAs</b> and <b>LNA</b> (low-noise amplifiers), <b>PGA</b> (programmable gain amplifier)."
 ],
+"16a5f002d85d": [
+"Annexe UV-K1 / UV-K5 V3 : fiches K01 à K16, K18 et K19",
+"UV-K1 / UV-K5 V3 annex: sheets K01 to K16, K18 and K19"
+],
 "16b1a3bec250": [
 "1 BAND",
 "1 BAND"
@@ -4006,6 +4026,10 @@
 "16f5d18c794b": [
 "À l'oreille et à l'écran",
 "By ear and on screen"
+],
+"16f9e1f8065b": [
+"<b>Lecture.</b> Les applications Labs sont lancées par <b>F + 7</b>, après avoir réglé le VFO de réception. Cette fiche les donne toutes, par ordre alphabétique. Les fiches K17 à K17 présentent ensuite chacune par un pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.",
+"<b>How to read.</b> Labs apps are started with <b>F + 7</b>, after setting the receive VFO. This sheet lists them all, in alphabetical order. Sheets K17 to K17 then show each one as a card: screen, keys and role. “TX” apps require an amateur radio callsign or authorized use."
 ],
 "16ff0473ef25": [
 "Thierry Leconte (F4ICR)",
@@ -4070,6 +4094,10 @@
 "174ebf98508f": [
 "49,1 cm",
 "49.1 cm"
+],
+"174fa7831593": [
+"Le firmware Labs propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K17), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K17) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
+"The Labs firmware offers the <b>Sonde M10, M20, RS41</b> and <b>Sonde MRZ</b> apps (sheet K17), and the community app <b>Horus RX</b> for Horus Binary amateur balloons (sheet K17): they decode the frame directly in the radio (ID, position, altitude, temperature)."
 ],
 "175145cda1bc": [
 "Multiboot (F4HWN) : plusieurs firmwares dans la même radio",
@@ -6415,6 +6443,10 @@
 "Schéma illustratif : chaque mode laisse une empreinte différente dans le plan temps / fréquence audio.",
 "Illustrative diagram: each mode leaves a different fingerprint in the time / audio frequency plane."
 ],
+"2395c278eb96": [
+"Pavés : applications des utilisateurs (dépôt fusion-community)",
+"Cards: user applications (fusion-community repository)"
+],
 "239f7b713b25": [
 "Réactances calculées à partir de l'AL : au-dessus de 10 à 20 MHz, la ferrite 43 devient surtout résistive et l'impédance réelle d'un choke est plus faible que le calcul. Elle reste bonne pour bloquer le courant parasite, mais se mesure au NanoVNA. Les fiches DIY02 et DIY06 reprennent ces valeurs : 3 / 21 spires pour le 80 m, 2 / 14 à partir du 40 m.",
 "Reactances calculated from AL: above 10 to 20 MHz, 43 ferrite becomes mostly resistive and the real impedance of a choke is lower than calculated. It still blocks stray current well, but measure it with a NanoVNA. Sheets DIY02 and DIY06 use these values: 3 / 21 turns for 80 m, 2 / 14 from 40 m up."
@@ -6826,6 +6858,10 @@
 "264220c670d1": [
 "Juliett",
 "Juliett"
+],
+"264735b069dd": [
+"<b>Elle forme le tome 2</b> (EnOpenBookRadioLiteUvkT2), à part du livre (tome 1, EnOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (K17) sont dans le tome 3 (EnOpenBookRadioLiteOverlayT3).",
+"<b>It forms volume 2</b> (EnOpenBookRadioLiteUvkT2), separate from the book (volume 1, EnOpenBookRadioLiteT1), with its own page numbering and its own version (at the foot of the page). The overlay applications (K17) are in volume 3 (EnOpenBookRadioLiteOverlayT3)."
 ],
 "264b9d07b42b": [
 "Comment un message voyage",
@@ -8339,6 +8375,10 @@
 "Rien à l'arrêt ; une salve environ toutes les minutes quand la voiture roule, et tout de suite si la pression change vite",
 "Nothing when parked; a burst about every minute while the car is moving, and immediately if the pressure changes quickly"
 ],
+"2e65d6a7820a": [
+"<b>À lire avant d'installer.</b> Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 12 novembre 2026), les pavés sont à la fiche K17.",
+"<b>Read before installing.</b> These applications come from the “fusion-community” repository (Community tab of UV Studio). They are offered by their authors and <b>are not checked by F4HWN</b>: an overlay application runs native code with full access to the radio, transmitter included. Only install those from an author you trust and only transmit where your licence allows. The list changes fast (status on 12 November 2026); the cards are in sheet K17."
+],
 "2e665e1ed0e4": [
 "Pause entre deux répétitions d'un message en mode Repeat.",
 "Pause between two repeats of a message in Repeat mode."
@@ -8406,6 +8446,10 @@
 "2eb18b6c522d": [
 "Hex",
 "Hex"
+],
+"2eb440418cbe": [
+"Carte de modification IOTCU (Si4732 ondes courtes, AM, BLU, FM + Bluetooth), versions V1.2B et V2.0B, qui remplace la puce radio BK1080 de l'UV-K1 ou de l'UV-K18. Fiches du guide : K06 (la modification), K16 (firmware F4HWN Si4732 IOTCU) et K19 (module Bluetooth).",
+"IOTCU modification board (Si4732 shortwave, AM, SSB, FM + Bluetooth), versions V1.2B and V2.0B, which replaces the BK1080 radio chip of the UV-K1 or UV-K18. Guide sheets: K06 (the modification), K16 (F4HWN Si4732 IOTCU firmware) and K19 (Bluetooth module)."
 ],
 "2eb56be3c2d9": [
 "Sources",
@@ -8998,6 +9042,10 @@
 "323b14479cae": [
 "* : ABC / abc / 123",
 "*: ABC / abc / 123"
+],
+"323b5468064c": [
+"Radio dessinée et tactile (fiche K18) ; tableau de bord",
+"Drawn touch radio (sheet K18); dashboard"
 ],
 "323b8020cac2": [
 "Manuel Apex (NR7Y CW)",
@@ -9906,6 +9954,10 @@
 "37c64d34439c": [
 "1810 - 2000 kHz",
 "1810 - 2000 kHz"
+],
+"37cb1e270b96": [
+"les fiches K01 à K19 (dont les fiches de chaque firmware) dans l'annexe UV-K1 / UV-K5 V3.",
+"sheets K01 to K19 (including the sheet for each firmware) in the UV-K1 / UV-K5 V3 Annex."
 ],
 "37cfcd471645": [
 "•—•",
@@ -11291,6 +11343,10 @@
 "Recevoir et observer l'ILS",
 "Receiving and observing ILS"
 ],
+"3f21f0a4d9f6": [
+"Fiches K01 à K19",
+"Sheets K01 to K19"
+],
 "3f240268fbc7": [
 "Voir le point 22 du manuel de Karina.",
 "See item 22 of the Karina manual."
@@ -11578,6 +11634,10 @@
 "40ea8a9891eb": [
 "<a href=\"#16\" color=\"#1A5FB4\"><u>16</u></a>, <a href=\"#17\" color=\"#1A5FB4\"><u>17</u></a>",
 "<a href=\"#16\" color=\"#1A5FB4\"><u>16</u></a>, <a href=\"#17\" color=\"#1A5FB4\"><u>17</u></a>"
+],
+"40ef5b25f7a5": [
+"L'application <b>Resistor</b> de l'édition Labs fait la conversion sur la radio (fiche K17).",
+"The <b>Resistor</b> app in the Labs edition does the conversion on the radio (sheet K17)."
 ],
 "40f1889fff58": [
 "14 080 (RTTY) · 14 230 (SSTV) · 14 300 (secours)",
@@ -14251,6 +14311,10 @@
 "MID courants",
 "Common MIDs"
 ],
+"4f1b984c5ab4": [
+"Le même câble double jack, avec un module CH340, CP210x, PL2303, FT232 ou CDC-ACM, relie aussi la radio à une tablette M5Stack Tab5 qui l'affiche et la pilote avec K1Viewer, à 38 400 bauds (fiche K18, branche v7 de Fusion).",
+"The same double-jack cable, with a CH340, CP210x, PL2303, FT232 or CDC-ACM module, also connects the radio to an M5Stack Tab5 tablet that displays and controls it with K1Viewer, at 38 400 baud (sheet K18, Fusion's v7 branch)."
+],
 "4f1c40ed94f8": [
 "Alimentations, ponts (fiche 60), protection",
 "Power supplies, bridges (sheet 60), protection"
@@ -15851,6 +15915,10 @@
 "Menu",
 "Menu"
 ],
+"58005698b918": [
+"<b>En bref.</b> <b>M5Stack</b> fabrique de petits appareils fermés autour des puces <b>ESP32</b> d'Espressif (la même famille que la fiche DIY13) : écran, boutons, batterie et prise USB-C sont déjà montés. On ajoute des modules (GPS, capteurs, écran, radio LoRa) par un câble <b>Grove</b> à 4 fils, sans soudure. C'est une bonne porte d'entrée vers l'électronique programmable : on flashe un programme tout fait, puis on apprend à écrire le sien. Avec une UV-K1 ou une UV-K5 V3, deux de ces appareils servent d'écran déporté : voir la fiche K18 de l'annexe UV-K1 / UV-K5 V3.",
+"<b>In short.</b> <b>M5Stack</b> makes small enclosed devices built around Espressif's <b>ESP32</b> chips (the same family as sheet DIY13): screen, buttons, battery and USB-C socket are already fitted. You add modules (GPS, sensors, screen, LoRa radio) with a 4-wire <b>Grove</b> cable, without soldering. It is a good way into programmable electronics: you flash a ready-made program, then learn to write your own. With a UV-K1 or a UV-K5 V3, two of these devices act as a remote screen: see sheet K18 of the UV-K1 / UV-K5 V3 Annex."
+],
 "58043f7fe629": [
 "fer à souder, colle",
 "soldering iron, glue"
@@ -16179,9 +16247,17 @@
 "10 368,200 MHz (appel SSB)",
 "10,368.200 MHz (SSB calling)"
 ],
+"59c85ba73f49": [
+"<b>À lire avant d'installer.</b> Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 4 novembre 2026), les pavés sont à la fiche K17.",
+"<b>Read before installing.</b> These apps come from the “fusion-community” repository (Community tab of UV Studio). They are offered by their authors and <b>are not checked by F4HWN</b>: an overlay app runs native code with full access to the radio, transmitter included. Only install apps from an author you trust, and only transmit where your licence allows. The list changes fast (as of 4 November 2026); the cards are on sheet K17."
+],
 "59cb9325d683": [
 "L'atelier de la radio dans le navigateur : flasher, sauvegarder, voir l'écran, installer les applications",
 "The radio's workshop in the browser: flash, back up, see the screen, install apps"
+],
+"59d0d01e06e0": [
+"rtl_433 (clé SDR, réglage par défaut sur 433,92 MHz) reconnaît une vingtaine de familles (Schrader, Toyota, Ford, Renault, Citroën…) ; sur l'UV-K1, l'application TPMS EU (fiche K17)",
+"rtl_433 (SDR dongle, default setting on 433.92 MHz) recognizes about twenty families (Schrader, Toyota, Ford, Renault, Citroën…); on the UV-K1, the TPMS EU application (sheet K17)"
 ],
 "59d8cbf525ae": [
 "-56",
@@ -16326,6 +16402,10 @@
 "5a555235c908": [
 "Roumanie",
 "Romania"
+],
+"5a5d8ceb477e": [
+"Overlay : toutes les applications",
+"Overlay: all the applications"
 ],
 "5a638a0a46ed": [
 "Europe, nuit et régional",
@@ -17043,6 +17123,10 @@
 "<b>Sans matériel</b> : des hydrophones en direct ou en archives sont en ligne (NOAA, MBARI, Ocean Networks Canada).",
 "<b>Without equipment</b>: live or archived hydrophones are online (NOAA, MBARI, Ocean Networks Canada)."
 ],
+"5e29b382228a": [
+"Applications overlay : fiche K17",
+"Overlay applications: sheet K17"
+],
 "5e31250663a0": [
 "Écoute et décodage",
 "Listening and decoding"
@@ -17311,6 +17395,10 @@
 "F : message décodé ou brut",
 "F: decoded or raw message"
 ],
+"5fcf844fea74": [
+"<b>Courbe.</b> Un signal carré : sa fréquence et toutes ses harmoniques sortent en même temps. <b>Waterfall.</b> Un peigne de raies régulières qui dérivent ensemble, sur un fond de bruit : à chercher avec NOISE FIND ou un récepteur portable (fiche K17).",
+"<b>Curve.</b> A square wave: its frequency and all its harmonics come out at the same time. <b>Waterfall.</b> A comb of regular lines drifting together, over a noise floor: to be tracked down with NOISE FIND or a portable receiver (sheet K17)."
+],
 "5fd436f39ae1": [
 "8364 kHz",
 "8364 kHz"
@@ -17462,6 +17550,10 @@
 "60c15d2052f0": [
 "Tores",
 "Toroids"
+],
+"60c9d8ed766f": [
+"<b>En bref.</b> L'application <b>CW USB</b> (fiche K17) lit un manipulateur <b>passif</b> branché sur le port USB-C de la radio : deux contacts et une masse, rien d'autre. La documentation de l'application ne donne que le tableau de câblage, <b>pas de plans mécaniques</b> : les modèles A à D viennent de projets publiés par des radioamateurs (sources en fin de fiche), le modèle E est dessiné pour ce guide, et tous les schémas sont redessinés. Un paddle sert aussi sur tout autre matériel qui attend un jack 3,5 mm stéréo (pointe = point, bague = trait, manchon = commun). Pour une radio sans cette application, le modèle E (section 3) envoie une tonalité par la prise microphone.",
+"<b>In short.</b> The <b>CW USB</b> app (sheet K17) reads a <b>passive</b> key plugged into the radio's USB-C port: two contacts and a ground, nothing else. The app's docs only give the wiring table, <b>no mechanical drawings</b>: models A to D come from projects published by radio amateurs (sources at the end of the sheet), model E is designed for this guide, and all diagrams are redrawn. A paddle also works with any other gear that expects a 3.5 mm stereo jack (tip = dot, ring = dash, sleeve = common). For a radio without this app, model E (section 3) sends a tone through the microphone socket."
 ],
 "60cc5737f1eb": [
 "les fiches K01 à K24 (dont les fiches de chaque firmware) dans l'annexe UV-K1 / UV-K5 V3.",
@@ -17718,6 +17810,10 @@
 "627aa9235416": [
 "———••",
 "———••"
+],
+"627dd808e146": [
+"La radio capte, filtre et donne le signal ou l'audio. Avec les applications Labs (fiche K17), elle décode aussi l'AIS, l'ACARS, l'APRS, le POCSAG, le SSTV et plusieurs radiosondes ; elle ne décode pas le FT8 ni l'ADS-B (1090 MHz, hors de sa plage).",
+"The radio picks up, filters and delivers the signal or the audio. With the Labs apps (sheet K17), it also decodes AIS, ACARS, APRS, POCSAG, SSTV and several radiosondes; it does not decode FT8 or ADS-B (1090 MHz, outside its range)."
 ],
 "6281a1462e29": [
 "La charge fictive : émettre sans rayonner",
@@ -18974,6 +19070,10 @@
 "69246ce42eb1": [
 "Fais un essai : sur l'UV-K1, il faut souvent raboter la base métallique de l'embase SMA ; sur l'UV-K18, parfois la rondelle crantée.",
 "Do a trial fit: on the UV-K1, you often need to file down the metal base of the SMA socket; on the UV-K18, sometimes the toothed washer."
+],
+"69281527f286": [
+"Édition Labs : applications overlay (fiches K11 et K17)",
+"Labs edition: overlay apps (sheets K11 and K17)"
 ],
 "693120229d08": [
 "6 / F puis 6 : correction du quartz",
@@ -21910,6 +22010,10 @@
 "78fa80cb4310": [
 "Récepteur HF en AM, deux dipôles (projet Radio JOVE de la NASA) ; prévisions de l'heure avec le logiciel Radio-Jupiter Pro",
 "HF receiver in AM, two dipoles (NASA's Radio JOVE project); time forecasts with the Radio-Jupiter Pro software"
+],
+"78fbb7e4cb4d": [
+"Partie de la fiche K17",
+"Part of sheet K17"
 ],
 "79019afb796e": [
 "Schéma de la modification (d'après MentalDetector, schéma du manuel d'origine). La broche 23 / PB11 est SWDIO ; son numéro diffère sur le microcontrôleur de l'UV-K5 V3 / UV-K1, mais son rôle et la pastille de soudure du fil sont les mêmes.",
@@ -26163,6 +26267,10 @@
 "Indicateur de format (×2)",
 "Format specifier (×2)"
 ],
+"9087a4053bc8": [
+"Chaque application déclare le niveau de services dont elle a besoin : 1 (v6.0.0), 2, 3 (v6.3.0), <b>4 (v7)</b>. Le niveau 4 ajoute la lecture des canaux mémoire et des listes de scan, la puissance d'émission propre à l'application et la position GPS d'un K1Viewer (fiche K18). Une application de niveau 1 à 3 marche aussi en v7 ; une application de niveau 4, comme ChannelBook, est refusée en 6.3 (« Cette app demande le niveau d'API 4 »).",
+"Each app declares the level of services it needs: 1 (v6.0.0), 2, 3 (v6.3.0), <b>4 (v7)</b>. Level 4 adds reading memory channels and scan lists, per-app transmit power and the GPS position of a K1Viewer (sheet K18). An app of level 1 to 3 also works on v7; a level 4 app, such as ChannelBook, is refused on 6.3 (“This app requires API level 4”)."
+],
 "908dded2c2db": [
 "-23",
 "-23"
@@ -26531,6 +26639,10 @@
 "Il glisse facilement : prévois une base antidérapante en caoutchouc, ou un tissu à crochets collé dessous pour le porter au genou.",
 "It slides easily: add a non-slip rubber base, or hook-and-loop fabric glued underneath to wear it on your knee."
 ],
+"92567e9332a2": [
+"Le dossier Kit du ZIP du livre (UV Studio, firmwares, applications, modules CHIRP, outils), puis les compléments : firmwares .bin : Fusion, Labs, multiboot, et ceux que tu utilises (fiches K03, K09 à K16) ; applications .app (fiche K17)",
+"UV Studio (full folder); .bin firmwares: Fusion, Labs, multiboot, and the ones you use (sheets K03, K09 to K16); .app apps (sheet K17)"
+],
 "925696e90129": [
 "Téléphone sous-marin (UQC, « Gertrude »)",
 "Underwater telephone (UQC, “Gertrude”)"
@@ -26698,6 +26810,10 @@
 "93561fd4c76f": [
 "121,5 MHz en AM : tonalité balayée descendante, en continu, pour les sauveteurs avec goniomètre",
 "121.5 MHz in AM: continuous descending swept tone, for rescuers with a direction finder"
+],
+"935c91a75f19": [
+"Applications Sonde M10, M20, RS41 (fiche K17) et GeoNav (fiche K17)",
+"Sonde M10, M20, RS41 apps (sheet K17) and GeoNav (sheet K17)"
 ],
 "935de55312eb": [
 "Si la radio ne démarre plus (écran noir, logo figé) après un flash interrompu ou un mauvais fichier, elle est en général récupérable : le programme de démarrage (bootloader) reste intact.",
@@ -27170,6 +27286,10 @@
 "95f576e5ef5a": [
 "Gain / impédance",
 "Gain / impedance"
+],
+"95f797c27ee0": [
+"Multiboot : plusieurs firmwares dans la même radio",
+"Multiboot: several firmwares in the same radio"
 ],
 "96035b737584": [
 "1 à 2 huitièmes",
@@ -28254,6 +28374,10 @@
 "9ccf687a8a5c": [
 "QRU",
 "QRU"
+],
+"9cdbba1f5c23": [
+"<a href=\"#k01\" color=\"#1A5FB4\"><u>K01</u></a> à <a href=\"#k19\" color=\"#1A5FB4\"><u>K19</u></a>",
+"<a href=\"#k01\" color=\"#1A5FB4\"><u>K01</u></a> to <a href=\"#k19\" color=\"#1A5FB4\"><u>K19</u></a>"
 ],
 "9ce3bd4224c8": [
 "OK",
@@ -30471,6 +30595,10 @@
 "Outils GOGUFW",
 "GOGUFW tools"
 ],
+"a972d791ab32": [
+"Écran et clavier déportés de la radio (fiche K18) ; petit terminal de terrain",
+"Remote screen and keypad for the radio (sheet K18); small field terminal"
+],
 "a979ef10cc6f": [
 "+",
 "+"
@@ -31599,6 +31727,10 @@
 "Ponts de diodes : du courant alternatif au continu",
 "Diode bridges: from AC to DC"
 ],
+"af481065e633": [
+"Un renvoi <font color='#1A5FB4'><u>souligné en bleu</u></font> est un lien. Les fiches K01 à K19 et les manuels M01 à M04 sont dans les <b>annexes</b>, à la fin du fichier : le livre se lit sans elles. Les pages se comptent à part dans chaque partie : en bas de page, « Annexe UV-K1 / UV-K5 V3 · Page 12 » est la page 12 de cette annexe.",
+"A cross-reference <font color='#1A5FB4'><u>underlined in blue</u></font> is a link. Sheets K01 to K19 and manuals M01 to M04 are in the <b>annexes</b>, at the end of the file: the book can be read without them. Pages are counted separately in each part: at the bottom of the page, “UV-K1 / UV-K5 V3 Annex · Page 12” is page 12 of that annex."
+],
 "af4a8fb49c03": [
 "laiton 4-40",
 "4-40 brass"
@@ -32150,6 +32282,10 @@
 "b1fcd0089429": [
 "•••",
 "•••"
+],
+"b205f3cf8648": [
+"<b>En bref.</b> IOTCU (site K1WEB) vend une carte de modification pour UV-K1 et UV-K5 / K6 V3 qui ajoute un récepteur <b>Si4732</b> (fiche K06) et, selon la version, un module <b>Bluetooth</b> (fiche K19). Pour s'en servir, il faut le firmware F4HWN modifié par IOTCU, qui ajoute un mode « radio » complet : AM, BLU et FM de 0,15 à 30 MHz et de 65 à 108 MHz. Le reste de la radio (menus, touches, applications) est celui de F4HWN (fiches K09 et K10).",
+"<b>In short.</b> IOTCU (K1WEB site) sells a modification board for the UV-K1 and UV-K5 / K6 V3 that adds a <b>Si4732</b> receiver (sheet K06) and, depending on the version, a <b>Bluetooth</b> module (sheet K19). To use it, you need the F4HWN firmware modified by IOTCU, which adds a full “radio” mode: AM, SSB and FM from 0.15 to 30 MHz and from 65 to 108 MHz. The rest of the radio (menus, keys, apps) is F4HWN's (sheets K09 and K10)."
 ],
 "b2073ad5c18c": [
 "4S7B",
@@ -32819,6 +32955,10 @@
 "<b>Four à micro-ondes</b> (≈ 2,45 GHz), <b>Zigbee, Thread et Matter</b> (canaux 11 à 26, de 2405 à 2480 MHz), caméras et interphones sans fil, drones et liaisons vidéo, claviers et souris sans fil.",
 "<b>Microwave oven</b> (≈ 2.45 GHz), <b>Zigbee, Thread and Matter</b> (channels 11 to 26, from 2405 to 2480 MHz), wireless cameras and intercoms, drones and video links, wireless keyboards and mice."
 ],
+"b58db1650c44": [
+"<b>Elle forme le tome 2</b> (FrOpenBookRadioLiteUvkT2), à part du livre (tome 1, FrOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (K17) sont dans le tome 3 (FrOpenBookRadioLiteOverlayT3).",
+"<b>It forms volume 2</b> (EnOpenBookRadioLiteUvkT2), separate from the book (volume 1, EnOpenBookRadioLiteT1), with its own page numbering and its own version (at the foot of the page). The overlay applications (K17) are in volume 3 (EnOpenBookRadioLiteOverlayT3)."
+],
 "b5912f071115": [
 "Les signaux sont en <b>3,3 V</b> : un module 5 V sur un fil de signal peut abîmer l'ESP32 (fiche 59 pour les niveaux logiques).",
 "The signals are <b>3.3 V</b>: a 5 V module on a signal wire can damage the ESP32 (sheet 59 for logic levels)."
@@ -33038,6 +33178,10 @@
 "b6b9e5c3c6fc": [
 "Radio non détectée",
 "Radio not detected"
+],
+"b6bc96420bb9": [
+"Pavés, utilisateurs",
+"Cards, users"
 ],
 "b6bceb369e0c": [
 "ECC",
@@ -33362,6 +33506,10 @@
 "b89ce208904e": [
 "CW/numérique 5351,5-5354 · tous modes 5354-5366 · signaux faibles 5366-5366,5",
 "CW/digital 5351.5-5354 · all modes 5354-5366 · weak signals 5366-5366.5"
+],
+"b8add94dd997": [
+"<b>Annexe UV-K1 / UV-K5 V3 (fiches K01 à K19)</b> : la radio, ses firmwares (Fusion, Labs, Sonic, GOGUFW, Brass, Falcon…), le menu, les applications overlay, K1Viewer et le Bluetooth.",
+"<b>UV-K1 / UV-K5 V3 annex (sheets K01 to K19)</b>: the radio, its firmwares (Fusion, Labs, Sonic, GOGUFW, Brass, Falcon…), the menu, the overlay applications, K1Viewer and Bluetooth."
 ],
 "b8b2ae553c7b": [
 "<b>Le préampli</b> : le piézo veut une entrée à très haute impédance (1 à 10 MΩ) : un transistor à effet de champ (2N3819, J201) ou un amplificateur opérationnel monté en suiveur (fiche 59), sur pile 9 V.",
@@ -34095,6 +34243,10 @@
 "33 cm",
 "33 cm"
 ],
+"bc675f0761b1": [
+"<b>1. Écoute sur piles.</b> Une radio portative en AM, sur une fréquence libre en PO ou en ondes courtes, ou l'UV-K1 avec NOISE FIND (fiche K17). Note l'heure : un bruit qui suit le soleil, la nuit ou le chauffage donne déjà un indice.",
+"<b>1. Listen on batteries.</b> A portable radio in AM, on a free frequency on MW or shortwave, or the UV-K1 with NOISE FIND (sheet K17). Note the time: a noise that follows the sun, the night or the heating already gives a clue."
+],
 "bc77012dda3a": [
 "Chuintement de données, deux canaux",
 "Data hiss, two channels"
@@ -34746,6 +34898,10 @@
 "c0454eac3f98": [
 "21,2",
 "21.2"
+],
+"c0483855301f": [
+"Voix ; messages ACARS avec l'application ACARS RX (fiche K17)",
+"Voice; ACARS messages with the ACARS RX app (sheet K17)"
 ],
 "c04cdc1cca2f": [
 "Autre projet utile : « wrc-morse-key-adapter » (GPL-3.0), adaptateur USB à Arduino pour manipulateur droit ou paddle.",
@@ -35482,6 +35638,10 @@
 "c49a1fe5f271": [
 "Emplacement et NAME",
 "Slot and NAME"
+],
+"c4a1c8e5a212": [
+"<b>À lire avant d'installer.</b> Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 12 novembre 2026) ; leurs pavés sont à la fin de cette fiche.",
+"<b>Read before installing.</b> These applications come from the “fusion-community” repository (Community tab of UV Studio). They are offered by their authors and <b>are not checked by F4HWN</b>: an overlay application runs native code with full access to the radio, transmitter included. Only install those from an author you trust and only transmit where your licence allows. The list changes fast (status on 12 November 2026); their cards are at the end of this sheet."
 ],
 "c4a26b071d1f": [
 "4 OpenStreetMap",
@@ -38567,6 +38727,10 @@
 "Seuls les sujets traités dans cette annexe sont repris ; l'index complet est dans le livre.",
 "Only the subjects covered in this annex are listed; the full index is in the book."
 ],
+"d5ca0d57e2ab": [
+"Labs (F + 7) et applications des utilisateurs : la liste, puis un pavé par application (écran, touches, rôle)",
+"Labs (F + 7) and user applications: the list, then a card for each application (screen, keys, role)"
+],
 "d5d810733df5": [
 "Mot de jargon",
 "Slang word"
@@ -39234,6 +39398,10 @@
 "d95162aa18a0": [
 "TU",
 "TU"
+],
+"d9596f3c9c0a": [
+"<b>Attention.</b> Ni UV Studio ni la radio ne vérifient qu'un firmware mis dans un emplacement sait gérer le multiboot. Si tu bascules sur un firmware sans multiboot, MENU à l'allumage ne fait plus rien : reflashe un firmware à multiboot (Fusion, par exemple) avec un outil de flashage ; il se recopie dans Main et les emplacements 1 à 4 réapparaissent, intacts.",
+"<b>Caution.</b> Neither UV Studio nor the radio checks that a firmware put in a slot can handle the multiboot. If you switch to a firmware without multiboot, MENU at power-on no longer does anything: reflash a multiboot firmware (Fusion, for example) with a flashing tool; it copies itself into Main and slots 1 to 4 reappear, intact."
 ],
 "d95d1d51d6f3": [
 "Se décharge toute seule : choisir « basse autodécharge »",
@@ -40651,6 +40819,10 @@
 "3. Station sol et centre de contrôle",
 "3. Ground station and control center"
 ],
+"e101983e8f45": [
+"<b>Annexes</b>, dans les tomes 2 et 4 (applications overlay K17 : tome 3) ; les numéros de page ci-dessous sont ceux de chaque tome.",
+"<b>Annexes</b>, in volumes 2 and 4 (overlay applications K17: volume 3); the page numbers below are those of each volume."
+],
 "e10e9572d188": [
 "Avec GPS : quelques dizaines de mètres. Sans GPS : effet Doppler, quelques km",
 "With GPS: a few tens of meters. Without GPS: Doppler effect, a few km"
@@ -40678,6 +40850,10 @@
 "e131cfef25ab": [
 "±10° jusqu'à 25 NM, ±35° jusqu'à 17 NM",
 "±10° up to 25 NM, ±35° up to 17 NM"
+],
+"e1405a55dbb6": [
+"Applications installées avec UV Studio, lancées par F + 7 : liste complète des applications : fiche K17 (ATIS RX, Sig Finder, APRS, SSTV, sondes...). Une application se compile pour une version précise du firmware.",
+"Apps installed with UV Studio, launched with F + 7: full list of apps: sheet K17 (ATIS RX, Sig Finder, APRS, SSTV, radiosondes...). An app is compiled for one specific firmware version."
 ],
 "e1472010c659": [
 "Champ",
@@ -41223,6 +41399,10 @@
 "7110 kHz (LSB) en journée, 3760 kHz la nuit, 14 300 kHz (USB)",
 "7110 kHz (LSB) by day, 3760 kHz at night, 14,300 kHz (USB)"
 ],
+"e44d39688d5b": [
+"Un renvoi <font color='#1A5FB4'><u>souligné en bleu</u></font> est un lien. Les fiches K01 à K19 et les manuels M01 à M07 sont dans les <b>annexes</b>, à la fin du fichier : le livre se lit sans elles. Les pages se comptent à part dans chaque partie : en bas de page, « Annexe UV-K1 / UV-K5 V3 · Page 12 » est la page 12 de cette annexe.",
+"A cross-reference <font color='#1A5FB4'><u>underlined in blue</u></font> is a link. Sheets K01 to K19 and manuals M01 to M07 are in the <b>annexes</b>, at the end of the file: the book can be read without them. Pages are counted separately in each part: at the bottom of the page, “UV-K1 / UV-K5 V3 Annex · Page 12” is page 12 of that annex."
+],
 "e44fa71c6803": [
 "Identification des navires par radio VHF : AIS et ATIS",
 "Identifying ships by VHF radio: AIS and ATIS"
@@ -41250,6 +41430,10 @@
 "e47d8a28ba1f": [
 "446,09375",
 "446.09375"
+],
+"e481e03ce4c2": [
+"Pavés",
+"Cards"
 ],
 "e4824b6fdc2c": [
 "Pas de balayage (en kHz) : 0,01 ; 0,05 ; 0,1 ; 0,5 ; 1,0 ; 2,0 ; 5,0 ; 6,25 ; 10,0 ; 12,5 ; 20,0 ; 25,0 ; 50,0 ; 100,0.",
@@ -41282,6 +41466,10 @@
 "e4b103a12e03": [
 "Durée d'affichage des fenêtres (en ms) ; 0 = désactivé.",
 "How long pop-up windows are shown (in ms); 0 = off."
+],
+"e4c587d4bf50": [
+"D'après la branche feature_update_v7 du dépôt, relevée le 3 novembre 2026 : à confirmer à la publication : <b>64 emplacements d'applications</b> (48 en 6.x) ; une zone de 16 Ko par emplacement de firmware pour les polices et les textes des menus ; nouvelle police Block et menu <b>SetFnt</b> (12 combinaisons de polices) ; menu <b>SetRxG</b> (porte de bruit en réception) et correction du compandeur de la BK4829 ; choix d'une application par son numéro au clavier ; reprise de l'application en cours après une extinction ; LED blanche du haut utilisée comme indicateur ; écran déporté K1Viewer sur M5Stack (fiche K18). Tous les réglages du menu : fiche K10.",
+"From the repository's feature_update_v7 branch, read on 3 November 2026, to be confirmed at release: <b>64 app slots</b> (48 in 6.x); a 16 KB area per firmware slot for fonts and menu texts; new Block font and <b>SetFnt</b> menu (12 font combinations); <b>SetRxG</b> menu (receive noise gate) and a fix for the BK4829 compander; choosing an app by its number on the keypad; resuming the running app after power-off; top white LED used as an indicator; K1Viewer remote display on M5Stack (sheet K18). All menu settings: sheet K10."
 ],
 "e4cc5f875368": [
 "LDO, alimentation VDD 2,7 à 3,6 V",
@@ -41490,6 +41678,10 @@
 "e5e1ee18861a": [
 "<b>Fenêtres de veille</b> : un exemple simple, une écoute de 10 minutes à heures fixes (par exemple 8 h, 12 h et 18 h). Hors fenêtre, on économise la batterie (fiche DIY16). Si personne ne répond, on retente à la fenêtre suivante, puis on passe au niveau d'après.",
 "<b>Listening windows</b>: a simple example, 10 minutes of listening at fixed times (for example 8:00, 12:00 and 18:00). Outside the windows, save the battery (sheet DIY16). If no one answers, try again at the next window, then move to the next level."
+],
+"e5e47ef1fa0e": [
+"<b>Annexe UV-K1 / UV-K5 V3 (fiches K01 à K19)</b> : la radio, ses firmwares (Fusion, Labs, Sonic, GOGUFW, Apex, Falcon…), le menu, les applications overlay, K1Viewer et le Bluetooth.",
+"<b>UV-K1 / UV-K5 V3 Annex (sheets K01 to K19)</b>: the radio, its firmwares (Fusion, Labs, Sonic, GOGUFW, Apex, Falcon…), the menu, the overlay apps, K1Viewer and Bluetooth."
 ],
 "e5e7b96fd21d": [
 "2 / F puis 2 : vitesse",
@@ -42262,6 +42454,10 @@
 "ea2461db1250": [
 "241 mm",
 "241 mm"
+],
+"ea27f73d2d02": [
+"<b>Ce que ça change.</b> Le Si4732-A10 (Silicon Labs) <b>n'est pas dans l'UV-K1 d'origine</b>. Une carte de modification, comme celle d'IOTCU (site K1WEB), le pose <b>à la place de la puce FM BK1080</b> (fiche K05) : la radio reçoit alors les ondes longues, moyennes et courtes de 0,15 à 30 MHz en AM et en BLU, et la FM de 65 à 108 MHz, avec une <b>antenne séparée</b> pour les ondes courtes. La carte ajoute un préamplificateur (sensibilité annoncée meilleure que 0,16 µV, soit −123 dBm), un amplificateur audio, trois filtres, un quartz compensé en température, des protections et, selon la version, un module Bluetooth (fiche K19). Il faut le firmware F4HWN Si4732 d'IOTCU (fiche K16). Le futur <b>UV-K10 Pro</b> doit avoir un Si4732 sans modification.",
+"<b>What it changes.</b> The Si4732-A10 (Silicon Labs) <b>is not in the original UV-K1</b>. A modification board, such as the IOTCU one (K1WEB site), fits it <b>in place of the BK1080 FM chip</b> (sheet K05): the radio then receives longwave, mediumwave and shortwave from 0.15 to 30 MHz in AM and SSB, and FM from 65 to 108 MHz, with a <b>separate antenna</b> for shortwave. The board adds a preamplifier (claimed sensitivity better than 0.16 µV, i.e. −123 dBm), an audio amplifier, three filters, a temperature-compensated crystal, protections and, depending on the version, a Bluetooth module (sheet K19). You need IOTCU's F4HWN Si4732 firmware (sheet K16). The upcoming <b>UV-K10 Pro</b> is expected to have a Si4732 without any modification."
 ],
 "ea29e989fb31": [
 "K1Viewer n'émet rien par lui-même : c'est la radio qui émet, avec ses réglages et dans le cadre de ta licence.",
@@ -43467,6 +43663,10 @@
 "Exemple illustratif, valeurs inventées. Les champs varient selon le capteur ; -M level ajoute le niveau de signal.",
 "Illustrative example, made-up values. Fields vary with the sensor; -M level adds the signal level."
 ],
+"f07542772163": [
+"Puces de l'UV-K",
+"The UV-K chips"
+],
 "f089b28f1a71": [
 "1000 MHz",
 "1000 MHz"
@@ -43642,6 +43842,10 @@
 "f16fb98df3f6": [
 "règle la borne de début (VFO1) et de fin (VFO2) ;",
 "set the start limit (VFO1) and end limit (VFO2);"
+],
+"f17006968433": [
+"<b>Bluetooth</b> : éteins-le quand tu ne t'en sers pas, il ajoute un sifflement et des parasites sur le Si4732 (fiche K19).",
+"<b>Bluetooth</b>: switch it off when you are not using it, it adds a whistle and noise on the Si4732 (sheet K19)."
 ],
 "f1702b468627": [
 "Messages",
@@ -46095,6 +46299,10 @@
 "Parcourt les entrées (les entrées sélectionnées sont affichées en premier).",
 "Goes through the entries (selected entries are shown first)."
 ],
+"fef0c9c46d5b": [
+"bipeurs des secours néerlandais, protocole FLEX : application communautaire FLEX RX (fiche K17)",
+"Dutch emergency services pagers, FLEX protocol: community app FLEX RX (sheet K17)"
+],
 "fef6689a7e8a": [
 "Patience ; le Morse et les modes numériques avec correction d'erreurs résistent mieux que la voix",
 "Patience; Morse and digital modes with error correction resist better than voice"
@@ -46126,6 +46334,10 @@
 "ff1af00b4b73": [
 "fldigi, MultiPSK",
 "fldigi, MultiPSK"
+],
+"ff1d81ee28ef": [
+"Configuration, calibration, logo, journaux et applications overlay (voir l'application Flash Map, fiche K17).",
+"Configuration, calibration, logo, logs and overlay apps (see the Flash Map app, sheet K17)."
 ],
 "ff22b8a37bdf": [
 "<b>Sécurité.</b> Lunettes de protection, fumées aspirées ou pièce aérée, fer toujours reposé sur son support. Avec l'étain au plomb, lave-toi les mains après et ne mange pas à l'établi.",

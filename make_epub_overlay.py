@@ -140,7 +140,7 @@ add("style.css", CSS, "text/css")
 pres = f"""<h1>Livret : les applications overlay</h1>
 <p><b>OpenBookRadio · Guide d'écoute radio</b></p>
 <p>UV-K1 · UV-K5 V3 — toutes les applications overlay de F4HWN (Labs) et de la communauté, avec leur écran, leurs touches et leur rôle.</p>
-<p>Extrait de l'annexe UV-K1 / UV-K5 V3 du « Guide d'écoute radio » (OpenBookRadio) : fiches K17 à K22. Les numéros de fiche cités renvoient au livre complet (PDF).</p>
+<p>Extrait de l'annexe UV-K1 / UV-K5 V3 du « Guide d'écoute radio » (OpenBookRadio) : fiche K17. Les numéros de fiche cités renvoient au livre complet (PDF).</p>
 <div class="note"><p><b>Réception ou émission.</b> Chaque application porte la mention <b>« Réception seule »</b> ou <b>« ÉMET : licence requise »</b>. Sur une liseuse en couleur, le cadre de l'écran est vert (réception) ou rouge (émission). Les applications qui émettent exigent un indicatif radioamateur ou un usage autorisé.</p></div>
 <p><b>Touches.</b> {rl2x(TT(c15.CAP))}</p>
 <p class="small">Version {VER} · Gratuit, non commercial, ne pas vendre · licence Creative Commons BY-NC-SA 4.0. Auteur du guide : Aymeric (ic3ric4), documentation rédigée à l'aide d'une IA. Applications et logos : F4HWN et les auteurs cités.</p>"""
@@ -148,7 +148,7 @@ if EN:
     pres = f"""<h1>Booklet: the overlay applications</h1>
 <p><b>OpenBookRadio · Radio Listening Guide</b></p>
 <p>UV-K1 · UV-K5 V3 — all the overlay applications from F4HWN (Labs) and the community, with their screen, keys and role.</p>
-<p>Taken from the UV-K1 / UV-K5 V3 annex of the “Radio Listening Guide” (OpenBookRadio): sheets K17 to K22. The sheet numbers quoted refer to the full book (PDF).</p>
+<p>Taken from the UV-K1 / UV-K5 V3 annex of the “Radio Listening Guide” (OpenBookRadio): sheet K17. The sheet numbers quoted refer to the full book (PDF).</p>
 <div class="note"><p><b>Receive or transmit.</b> Each application is marked <b>“Receive only”</b> or <b>“TRANSMITS: licence required”</b>. On a color e-reader, the screen frame is green (receive) or red (transmit). Applications that transmit require an amateur call sign or an authorized use.</p></div>
 <p><b>Keys.</b> {rl2x(TT(c15.CAP))}</p>
 <p class="small">Version {VER} · Free, non-commercial, not for sale · Creative Commons BY-NC-SA 4.0 licence. Author of the guide: Aymeric (ic3ric4), documentation written with the help of an AI. Applications and logos: F4HWN and the authors credited.</p>"""
@@ -161,7 +161,7 @@ for n in c15.ALL:
     cell = f'<img src="{img("ic", ic, IMG + f"app_{ic}.png")}" alt=""/>' if ic and os.path.exists(IMG + f"app_{ic}.png") else ""
     em = L(" <b>(émission)</b>", " <b>(transmit)</b>") if "(émission)" in n or n in c15.TX_EXTRA else ""
     rows.append(f'<tr><td class="ic">{cell}</td><td><b>{html.escape(c15._title(n))}</b>{em}</td><td>{rl2x(TT(c15._DETAIL[n][0]))}</td></tr>')
-k17 = (L("<h1>Fiche K17 · Applications overlay : liste alphabétique</h1>", "<h1>Sheet K17 · Overlay applications: alphabetical list</h1>")
+k17 = (L("<h1>Fiche K17 · Overlay : toutes les applications</h1>", "<h1>Sheet K17 · Overlay: all the applications</h1>")
        + L("<p>Les applications Labs sont lancées par <b>F + 7</b>, après avoir réglé le VFO de réception. Elles sont données ici par ordre alphabétique ; "
            "les pages suivantes présentent chacune avec son écran, ses touches et son rôle.</p>",
            "<p>Labs applications are launched with <b>F + 7</b>, after setting the receive VFO. They are listed here in alphabetical order; "
@@ -176,7 +176,7 @@ k17 += (L("<h2>Applications des utilisateurs</h2>", "<h2>User applications</h2>"
             "<div class=\"note\"><p><b>Read before installing.</b> These applications come from the “fusion-community” repository (Community tab of UV Studio). They are offered by their authors and <b>are not checked by F4HWN</b>. "
             "Only install those from an author you trust and only transmit where your licence allows.</p></div>")
         + f"<table><tr><th>Application</th><th>{L('Auteur', 'Author')}</th><th>{L('Fonction', 'Function')}</th></tr>{rows}</table>")
-add("k17.xhtml", page(L("Fiche K17", "Sheet K17"), k17), "application/xhtml+xml", sp=True, title=L("K17 · Liste alphabétique", "K17 · Alphabetical list"))
+add("k17.xhtml", page(L("Fiche K17", "Sheet K17"), k17), "application/xhtml+xml", sp=True, title=L("K17 · Toutes les applications", "K17 · All the applications"))
 
 
 def card(n, com=None):
@@ -200,12 +200,12 @@ def card(n, com=None):
             f'<p class="mode">{mode}</p><ul class="keys">{keys}</ul><p class="small">{rl2x(fn)}{by}</p></div>')
 
 
-for key, names in zip(c15.SHEET_KEYS, c15._chunks()):
-    t = L(f"Fiche {key} · Overlay : {c15._title(names[0])} à {c15._title(names[-1])}", f"Sheet {key} · Overlay: {c15._title(names[0])} to {c15._title(names[-1])}")
+for i, names in enumerate(c15._chunks(), 1):
+    t = L(f"Fiche K17 · Pavés : {c15._title(names[0])} à {c15._title(names[-1])}", f"Sheet K17 · Cards: {c15._title(names[0])} to {c15._title(names[-1])}")
     body = f"<h1>{html.escape(t)}</h1>" + "".join(card(n) for n in names)
-    add(f"{key.lower()}.xhtml", page(t, body), "application/xhtml+xml", sp=True, title=f"{key} · {c15._title(names[0])} {L('à', 'to')} {c15._title(names[-1])}")
+    add(f"k17_{i}.xhtml", page(t, body), "application/xhtml+xml", sp=True, title=f"K17 · {c15._title(names[0])} {L('à', 'to')} {c15._title(names[-1])}")
 
-body = (L("<h1>Fiche K22 · Overlay : applications des utilisateurs</h1>", "<h1>Sheet K22 · Overlay: user applications</h1>")
+body = (L("<h1>Fiche K17 · Pavés : applications des utilisateurs</h1>", "<h1>Sheet K17 · Cards: user applications</h1>")
         + L("<p>Applications <b>non vérifiées par F4HWN</b>, publiées par leurs auteurs pour Fusion v6.3.0. « Réception seule » d'après leur description ; "
             "« émission possible » quand elles peuvent émettre ou qu'on ne le sait pas. Les touches non indiquées restent à compléter.</p>",
             "<p>Applications <b>not checked by F4HWN</b>, published by their authors for Fusion v6.3.0. “Receive only” according to their description; "
@@ -213,7 +213,7 @@ body = (L("<h1>Fiche K22 · Overlay : applications des utilisateurs</h1>", "<h1>
         + "".join(card(c[1], c) for c in c15.COMMUNITY)
         + L("<p class=\"small\">Sources : dépôt github.com/armel/fusion-community et sa liste apps.json ; les auteurs gardent les droits de leur application.</p>",
             "<p class=\"small\">Sources: github.com/armel/fusion-community repository and its apps.json list; the authors keep the rights to their application.</p>"))
-add("k22.xhtml", page(L("Fiche K22", "Sheet K22"), body), "application/xhtml+xml", sp=True, title=L("K22 · Applications des utilisateurs", "K22 · User applications"))
+add("k17_u.xhtml", page(L("Fiche K17", "Sheet K17"), body), "application/xhtml+xml", sp=True, title=L("K17 · Applications des utilisateurs", "K17 · User applications"))
 
 # ---------------------------------------------------------------- 4e de couverture
 add("images/back.jpg", jpg(SCR + "covers/back_v7_sans_logos.jpg", maxw=1024, q=82), "image/jpeg")

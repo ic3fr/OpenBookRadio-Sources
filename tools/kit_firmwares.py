@@ -164,7 +164,7 @@ for root, _, files in os.walk(KIT):
             lines.append(hashlib.sha256(open(p, "rb").read()).hexdigest() + "  " + rel.replace(os.sep, "/"))
 open(os.path.join(KIT, "SHA256SUMS.txt"), "w", encoding="utf-8").write("\n".join(sorted(lines, key=lambda l: l[66:])) + "\n")
 
-FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Internet (fiches 8, 9, K03 et K09 à K21 du livre).",
+FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Internet (fiches 8, 9, K03 et K09 à K17 du livre).",
       "Seulement la version décrite par le livre, la dernière publiée à sa date de génération : les anciennes versions restent sur les dépôts des auteurs.",
       "Copiés tels que publiés par leurs auteurs, sous licence Apache 2.0 (fichiers LICENSE et NOTICE dans chaque dossier).",
       "Empreintes SHA-256 : SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt sous Linux).",
@@ -174,7 +174,7 @@ FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Intern
       "  Karina (github.com/autumn1rain/karina-v3-k1). Leurs modules CHIRP présents dans les dépôts sont dans CHIRP/.",
       "Applications des contributeurs (fusion-community) : pas de licence, donc pas redistribuées ; elles s'installent en ligne depuis UV Studio.",
       "Avant de flasher : sauvegarde la calibration (UV Studio, Calibration) et lis la fiche du firmware.", "", "Origine des fichiers :"]
-EN = ["Firmwares, applications, CHIRP modules and tools to flash without Internet (sheets 8, 9, K03 and K09 to K21 of the book).",
+EN = ["Firmwares, applications, CHIRP modules and tools to flash without Internet (sheets 8, 9, K03 and K09 to K17 of the book).",
       "Only the version described by the book, the latest one published on its generation date: older versions stay in the authors' repositories.",
       "Copied as published by their authors, under the Apache 2.0 license (LICENSE and NOTICE files in each folder).",
       "SHA-256 checksums: SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt on Linux).",

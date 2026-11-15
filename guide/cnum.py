@@ -31,7 +31,7 @@ def f37():
     s += [Tab([
         ["Usage", "Fréquence", "Remarque"],
         ["DAPNET (radioamateurs)", "439,9875 MHz", "réseau libre de messages radioamateur (Allemagne, Pays-Bas, Belgique, Suisse, et relais locaux) ; à l'écouter sans souci"],
-        ["P2000 (Pays-Bas)", "169,650 MHz", "bipeurs des secours néerlandais, protocole FLEX : application communautaire FLEX RX (fiche K22)"],
+        ["P2000 (Pays-Bas)", "169,650 MHz", "bipeurs des secours néerlandais, protocole FLEX : application communautaire FLEX RX (fiche K17)"],
         ["Messageurs professionnels", "bandes VHF (vers 146 à 170 MHz) et UHF (vers 440 à 470 MHz) selon les pays", "fréquences à relever au spectre (fiche K08) ou au waterfall ; contenu privé"],
     ], [2.2, 2.4, 3.4])]
     s += [Note("La loi.", "Les messages professionnels (secours, santé, entreprises) relèvent du secret des correspondances : on peut reconnaître le signal, mais <b>ni noter, ni garder, ni diffuser</b> le contenu. "

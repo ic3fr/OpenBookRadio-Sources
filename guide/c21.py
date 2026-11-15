@@ -51,7 +51,7 @@ def story():
         ["APRS", "Une balise envoie sa position issue d'un GPS ; avec l'application APRS Edit de l'UV-K1, on y saisit la position à la main.", "36"],
         ["Balises de détresse", "Les balises 406 MHz modernes joignent leur position GNSS au message ; Galileo en renvoie l'accusé.", "29"],
         ["Chasse à l'émetteur", "Position du récepteur et du point de mesure pour recouper une direction.", "45"],
-        ["Radiosonde et GeoNav", "L'application GeoNav calcule azimut et distance à partir de ta position « maison ».", "K20"],
+        ["Radiosonde et GeoNav", "L'application GeoNav calcule azimut et distance à partir de ta position « maison ».", "K17"],
     ], [1.6, 5.2, 0.8])]
     s += [Note("Brouillage et leurre.", "Les signaux GNSS sont minuscules : un petit brouilleur suffit à les noyer, et un faux signal peut tromper un récepteur (leurre). Zones de conflit, ports et abords de sites sensibles en subissent régulièrement. "
                 "En tant que récepteur, ne fais jamais confiance à une seule source pour la sécurité : compare avec une carte, une montre, une boussole. Il est illégal d'émettre sur ces fréquences.")]

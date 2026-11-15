@@ -20,7 +20,7 @@ def story():
         ["MIC / SP jack", "Prise casque et micro (accessoires et adaptateurs de décodage)."],
         ["USB-C", "Charge et liaison avec l'ordinateur ou le smartphone."],
     ], [2.4, 5.6]), Sp(3)]
-    s += Fiche("k02", 9, "K02", 'Multiboot (F4HWN) : plusieurs firmwares dans la même radio', 'Depuis F4HWN v6 : emplacements, mémoire flash, changement de firmware', 'doc. en ligne')
+    s += Fiche("k02", 9, "K02", 'Multiboot : plusieurs firmwares dans la même radio', 'Depuis F4HWN v6 : emplacements, mémoire flash, changement de firmware', 'doc. en ligne')
     s += [Sp(1),
           Note("Depuis la version 6 de F4HWN.", "La mémoire flash externe garde une sauvegarde « Main » (le premier firmware installé) et <b>quatre emplacements</b> pour d'autres firmwares ou éditions, chacun avec sa banque de configuration. Chaque image est vérifiée avant d'être restaurée. "
                "On change de firmware sans ordinateur : radio éteinte, <b>MENU</b> maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît, <b>UP / DOWN</b> pour choisir, <b>MENU</b> pour restaurer, <b>EXIT</b> pour sortir sans rien changer. "
@@ -49,7 +49,7 @@ def story():
         ["Fusion (F4HWN)<br/>fiche K09", "Édition de référence du projet d'Armel (F4HWN) et muzkr pour UV-K1 et UV-K5 V3. Version 6.3.0 ; V7 en préparation (64 emplacements d'applications, API 4).",
          "UV Studio (flash, calibration, Live Viewer), pilote CHIRP livré avec chaque version, spectre, APRS. Menu caché 76/77 SetNav : régler UP/DOWN ou LEFT/RIGHT selon le modèle.", "En ligne"],
         ["Labs<br/>fiche K11", "Édition expérimentale de F4HWN avec applications installables en « overlay ».",
-         "Applications installées avec UV Studio, lancées par F + 7 : liste complète des applications : fiches K17 à K22 (ATIS RX, Sig Finder, APRS, SSTV, sondes...). Une application se compile pour une version précise du firmware.", "Guide"],
+         "Applications installées avec UV Studio, lancées par F + 7 : liste complète des applications : fiche K17 (ATIS RX, Sig Finder, APRS, SSTV, sondes...). Une application se compile pour une version précise du firmware.", "Guide"],
                 ["FieldOps<br/>fiche K09", "Édition de F4HWN basée sur Fusion pour le terrain.",
          "Ajoute RescueOps, Fox Hunt (récepteur) et Beacon (balise Morse) : chasses au renard, SOTA / POTA, communications d'urgence. Se range dans un emplacement multiboot.", "En ligne"],
         ["Transfer<br/>fiche K09", "Édition de F4HWN basée sur Fusion pour cloner des radios.",
@@ -83,7 +83,7 @@ def story():
         "<b>5.</b> Si le flash échoue encore : change de câble, de port USB, de navigateur ou d'ordinateur. Restaure ensuite la calibration sauvegardée (si elle a été perdue) et le fichier de canaux CHIRP.",
         "<b>6.</b> Si la radio n'entre pas du tout en mode DFU, le bootloader est peut-être endommagé : c'est rare et il faut alors un programmateur SWD (demande de l'aide à un club ou sur les forums des projets).",
     ])
-    s += Fiche("k04", 9, "K04", "Technique de l'UV-K1 et puce radio BK4829", "Ce qu'il y a dans la radio, puis le schéma fonctionnel de la puce VHF/UHF", 'valeurs publiées')
+    s += Fiche("k04", 9, "K04", "Puces de l'UV-K", "Ce qu'il y a dans la radio, puis le schéma fonctionnel de la puce VHF/UHF", 'valeurs publiées')
     s += [H("Ce qu'il y a dedans"), Tab([
         ["Élément", "Rôle"],
         ["Microcontrôleur PY32F071 (Puya, cœur ARM Cortex-M0+)", "Exécute le firmware : écran, clavier, mémoires, dialogue avec les puces radio, applications. C'est lui que l'on reflashe (UV Studio, CHIRP pour les réglages)."],
@@ -91,7 +91,7 @@ def story():
         ["Puce FM BK1080 (Beken)", "Récepteur FM de diffusion (65 à 108 MHz, stéréo) commandé par le microcontrôleur : la radio FM du firmware. Remplacée par le Si4732 si on installe le module (fiche K06)."],
         ["Récepteur Si4732-A10 (Silicon Labs), en option", "Module à ajouter en modifiant la radio (monté d'origine sur le futur UV-K10 Pro). Récepteur FM, AM, ondes courtes et longues avec traitement numérique du signal intégré (DSP) et RDS. C'est lui qui donne la HF, avec le correctif SSB des firmwares compatibles."],
         ["Écran 1,44 pouce", "Affichage monochrome ou couleur selon la version ; le firmware y dessine spectre, waterfall et applications."],
-        ["Mémoire flash externe", "Configuration, calibration, logo, journaux et applications overlay (voir l'application Flash Map, fiche K20)."],
+        ["Mémoire flash externe", "Configuration, calibration, logo, journaux et applications overlay (voir l'application Flash Map, fiche K17)."],
         ["Alimentation", "Batterie lithium de 1400 mAh fournie, un pack de 2500 mAh existe en option. Port USB-C : charge, programmation, KISS et CW selon le firmware."],
         ["Mesures publiées", "Test du DARC (OV 38) : environ 4,0 à 4,8 W en puissance haute sur 145 et 435 MHz, sensibilité annoncée d'environ 0,07 µV pour 12 dB SINAD (valeur inhabituelle pour un portatif, souvent 0,15 à 0,2 µV : à vérifier), bande étroite 12,5 kHz."],
     ], [2.6, 5.4]), Sp(3)]
@@ -128,9 +128,9 @@ def story():
     s += [H("Quel outil pour quelle fiche"), Tab([
         ["Je veux...", "UV-K1 (firmware)", "Clé SDR (logiciel)", "Fiche"],
         ["Écouter avions, marine, radioamateur, PMR", "Direct : AM/FM selon la bande, squelch bas, mémoires", "Facultatif : spectre large avec SDR++ ou GQRX", "2, 11, 13, 14"],
-        ["Voir les avions et leurs messages", "Voix ; messages ACARS avec l'application ACARS RX (fiche K18)", "readsb ou dump1090 (ADS-B), acarsdec (ACARS), dumpvdl2", "15, 16"],
+        ["Voir les avions et leurs messages", "Voix ; messages ACARS avec l'application ACARS RX (fiche K17)", "readsb ou dump1090 (ADS-B), acarsdec (ACARS), dumpvdl2", "15, 16"],
         ["Suivre les bateaux", "ATIS RX (Labs) pour les voies navigables", "AIS-catcher ou rtl_ais, OpenCPN", "19"],
-        ["Suivre les ballons météo", "Applications Sonde M10, M20, RS41 (fiche K21) et GeoNav (fiche K20)", "radiosonde_auto_rx, SondeHub", "22"],
+        ["Suivre les ballons météo", "Applications Sonde M10, M20, RS41 (fiche K17) et GeoNav (fiche K17)", "radiosonde_auto_rx, SondeHub", "22"],
         ["Lire les capteurs sans fil", "Détection d'une salve seulement", "rtl_433", "23"],
         ["Chercher une balise ou une source", "Sig Finder (Labs), AM sur 121,5 ou 243 MHz", "Décodage de la trame 406 MHz avec dec406", "29, 45"],
         ["Identifier un signal à tons", "SigID (fiche 43), puis décodage sur smartphone", "SDR + waterfall pour voir la forme", "5, 43"],
@@ -139,7 +139,7 @@ def story():
     ], [2.2, 2.6, 2.6, 0.8])]
     s += [H("Répartition des rôles")]
     s += Bul([
-        "La radio capte, filtre et donne le signal ou l'audio. Avec les applications Labs (fiches K17 à K22), elle décode aussi l'AIS, l'ACARS, l'APRS, le POCSAG, le SSTV et plusieurs radiosondes ; elle ne décode pas le FT8 ni l'ADS-B (1090 MHz, hors de sa plage).",
+        "La radio capte, filtre et donne le signal ou l'audio. Avec les applications Labs (fiche K17), elle décode aussi l'AIS, l'ACARS, l'APRS, le POCSAG, le SSTV et plusieurs radiosondes ; elle ne décode pas le FT8 ni l'ADS-B (1090 MHz, hors de sa plage).",
         "La clé SDR numérise une large bande et décode, mais n'a ni squelch pratique ni autonomie : elle reste à la maison ou dans le sac avec un ordinateur.",
         "Le Live Viewer d'UV Studio reflète l'écran de la radio sur l'ordinateur : pratique pour capturer un relevé de Sig Finder.",
     ])

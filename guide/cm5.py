@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fiche DIY14 : M5Stack, la partie générale (ex-partie de la fiche A22). La partie K1Viewer reste en annexe UV-K (fiche K23)."""
+"""Fiche DIY14 : M5Stack, la partie générale (ex-partie de la fiche A22). La partie K1Viewer reste en annexe UV-K (fiche K18)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
@@ -13,12 +13,12 @@ def story():
                "<b>M5Stack</b> fabrique de petits appareils fermés autour des puces <b>ESP32</b> d'Espressif (la même famille que la fiche DIY13) : écran, boutons, batterie et prise USB-C sont déjà montés. "
                "On ajoute des modules (GPS, capteurs, écran, radio LoRa) par un câble <b>Grove</b> à 4 fils, sans soudure. "
                "C'est une bonne porte d'entrée vers l'électronique programmable : on flashe un programme tout fait, puis on apprend à écrire le sien. "
-               "Avec une UV-K1 ou une UV-K5 V3, deux de ces appareils servent d'écran déporté : voir la fiche K23 de l'annexe UV-K1 / UV-K5 V3.")]
+               "Avec une UV-K1 ou une UV-K5 V3, deux de ces appareils servent d'écran déporté : voir la fiche K18 de l'annexe UV-K1 / UV-K5 V3.")]
     s += [Sp(2), H("Quelques appareils utiles pour la radio")]
     s += [Tab([
         ["Appareil", "Ce que c'est", "Usage dans ce guide"],
-        ["Cardputer", "Mini-ordinateur de la taille d'une carte bancaire : écran couleur, petit clavier, batterie, ESP32-S3, lecteur de carte microSD", "Écran et clavier déportés de la radio (fiche K23) ; petit terminal de terrain"],
-        ["Tab5", "Tablette tactile de 5 pouces (ESP32-P4), port USB-A pour brancher un appareil, ports Grove", "Radio dessinée et tactile (fiche K23) ; tableau de bord"],
+        ["Cardputer", "Mini-ordinateur de la taille d'une carte bancaire : écran couleur, petit clavier, batterie, ESP32-S3, lecteur de carte microSD", "Écran et clavier déportés de la radio (fiche K18) ; petit terminal de terrain"],
+        ["Tab5", "Tablette tactile de 5 pouces (ESP32-P4), port USB-A pour brancher un appareil, ports Grove", "Radio dessinée et tactile (fiche K18) ; tableau de bord"],
         ["Mini GPS/BDS (U032)", "Module GPS et BeiDou en Grove, sortie série NMEA", "Position pour l'APRS (fiches 27 et 36)"],
         ["Unit Glass (U158, U158-B)", "Petit écran OLED transparent en Grove", "Recopie d'un écran"],
     ], [1.7, 3.7, 2.6])]
@@ -37,7 +37,7 @@ def story():
         "<b>Programmer soi-même</b> : Arduino IDE ou PlatformIO avec les bibliothèques M5Stack ; ou UIFlow, programmation par blocs, pour débuter.",
     ])
     s += [Note("Attention.",
-               "Avant de flasher, regarde la <b>révision</b> de ton appareil : un programme fait pour une révision peut ne pas marcher sur une autre (c'est le cas de la Tab5 pour K1Viewer, fiche K23). "
+               "Avant de flasher, regarde la <b>révision</b> de ton appareil : un programme fait pour une révision peut ne pas marcher sur une autre (c'est le cas de la Tab5 pour K1Viewer, fiche K18). "
                "Garde une copie du programme d'origine si le fabricant la fournit.")]
     s += [Sp(2), P("Sources : documentation M5Stack (docs.m5stack.com) et Espressif (ESP Launchpad, esptool), consultées le 4 novembre 2026. Texte écrit pour ce guide ; détails des ports à vérifier sur la page de chaque appareil.", st_cap)]
     s += [Sp(3)] + NotesBox(4)
