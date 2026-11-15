@@ -4,7 +4,7 @@ pour flasher l'UV-K1 et l'UV-K5 V3 sans Internet (fiche 9).
 Usage : python3 tools/kit_firmwares.py DOSSIER_SORTIE [fr|en]   (après tools/kit_build.py, même DOSSIER_SORTIE)
 
 Règles (à garder) :
-  - seulement des projets sous licence libre qui permet de redistribuer (ici Apache 2.0), avec leurs LICENSE et NOTICE ;
+  - seulement des projets sous licence libre qui permet de redistribuer (Apache 2.0, ou GPLv3 avec les sources jointes), avec leurs LICENSE et NOTICE ;
   - jamais les firmwares ni le logo d'usine de Quansheng (protégés), jamais de firmware pour l'UV-K5 V1 / K6 (hors du livre) ;
   - pas de version « development » ; pas les jeux du catalogue (choix du livre) ;
   - SEULEMENT la dernière version publiée au jour de la génération, celle que décrit le livre (pas les anciennes versions) ;
@@ -123,6 +123,30 @@ for x in pys:
     if os.path.basename(x) in keep_p:
         shutil.copy2(os.path.join(tmp, "Chirp", x), os.path.join(d, os.path.basename(x))); n += 1
 SRC.append(("CHIRP/N7SIX-ApeXLabs", "N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 (Chirp)", rev, n)); shutil.rmtree(tmp)
+
+# 5 ter. deltafw (qshosfw, organisation OpenTaiko), GPLv3 : ajouté le 15/11/2026 (demande de l'auteur).
+#    Les .bin ne sont publiés qu'en « Releases » GitHub (pas dans le dépôt) : les déposer à la main dans
+#    $OBR_KIT_RELEASES/deltafw/ (par défaut kit_releases/deltafw/ à côté du dépôt), tels que téléchargés.
+#    GPLv3 : on joint le texte de la licence et les sources exactes du tag publié (git archive), comme la licence le demande.
+REL = os.environ.get("OBR_KIT_RELEASES", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "..", "kit_releases"))
+tags = subprocess.run(["git", "ls-remote", "--tags", "https://github.com/qshosfw/deltafw-k1-k5v3"], capture_output=True, text=True).stdout
+vers = sorted({m for m in re.findall(r"refs/tags/v([\d.]+)$", tags, re.M)}, key=vkey)
+if vers:
+    vd = vers[-1]; d = os.path.join(FW, "deltafw")
+    rd = os.path.join(REL, "deltafw")
+    bins = [f for f in (os.listdir(rd) if os.path.isdir(rd) else []) if re.match(r"deltafw\.[a-z]+\.v" + re.escape(vd) + r"\..*\.bin$", f)]
+    if bins:
+        os.makedirs(d, exist_ok=True)
+        for f in bins: shutil.copy2(os.path.join(rd, f), os.path.join(d, f))
+        tmp = tempfile.mkdtemp()
+        subprocess.run(["git", "clone", "-q", "--depth", "1", "--branch", "v" + vd, "https://github.com/qshosfw/deltafw-k1-k5v3", tmp], check=True)
+        lic(tmp, d)
+        subprocess.run(["git", "-C", tmp, "archive", "--format=tar.gz", "--prefix=deltafw-k1-k5v3-" + vd + "/",
+                        "-o", os.path.join(d, "deltafw-k1-k5v3-" + vd + "-sources.tar.gz"), "HEAD"], check=True)
+        rev = subprocess.run(["git", "-C", tmp, "log", "-1", "--format=%h %cs"], capture_output=True, text=True).stdout.strip()
+        SRC.append(("Firmwares/deltafw", "qshosfw/deltafw-k1-k5v3 (release v" + vd + ", GPLv3, sources du tag jointes)", rev, len(bins) + 1)); shutil.rmtree(tmp)
+    else:
+        print("deltafw v" + vd + " : aucun .bin dans " + rd + " (à télécharger depuis la page Releases) ; dossier non créé")
 
 # 6. quansheng_toolkit (knoinok) : l'outil Python (canaux, calibration, flash DFU), sans son dossier de firmwares
 #    (il contient des firmwares Quansheng protégés et des firmwares UV-K5 V1 / K6, hors du livre)

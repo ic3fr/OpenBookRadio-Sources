@@ -239,6 +239,10 @@
 "394 Ω",
 "394 Ω"
 ],
+"0155a16fb2b6": [
+"deltafw détaillé : organisation OpenTaiko, éditions prêtes à compiler (dont Survive), version 1.8.7 et messagerie Hermes en préparation ; rien de neuf ailleurs (UV Studio 2.6.0, Fusion 6.3.0 ; Sonic V75, avec un décodeur POCSAG en préparation)",
+"deltafw in detail: OpenTaiko organization, ready-to-compile editions (including Survive), version 1.8.7 and Hermes messaging in preparation; nothing new elsewhere (UV Studio 2.6.0, Fusion 6.3.0; Sonic V75, with a POCSAG decoder in preparation)"
+],
 "01592d51db5a": [
 "244",
 "244"
@@ -7334,6 +7338,10 @@
 "29128619db11": [
 "Norvège",
 "Norway"
+],
+"291604dd7b10": [
+"Relevé du 15 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.",
+"Checked on 15 November 2026. These projects move fast: a firmware can change name, author or compatibility. Not all licences are stated: check before redistributing."
 ],
 "29162e3486de": [
 "Court : quitte, efface un chiffre. Long : efface la saisie, quitte DTMF, moniteur et ScnRng",
@@ -14683,6 +14691,10 @@
 "se connecte au premier casque ou à la première enceinte trouvés",
 "connects to the first headphones or speaker found"
 ],
+"520b42a63cbf": [
+"version 1.6.0 (19 février 2026), GPLv3, github.com/qshosfw/deltafw-k1-k5v3, de l'organisation OpenTaiko (« firmwares libres pour radios Quansheng » ; groupe Telegram des développeurs, en anglais : t.me/quansheng_uvk5_en_dev) : correctif AM, spectre (F + 5), interface modernisée, touches configurables, AirCopy (copie des réglages par radio), application Mémoires avec saisie T9 ; selon l'édition compilée : mot de passe à l'allumage, mémoires chiffrées, décodage Morse. Éditions Fusion (radios à mémoire étendue) et Custom ; flashage avec UVTools2. Les sources prévoient aussi des éditions toutes prêtes : Default ; Pro (sans jeux ni bips, communications discrètes) ; Ham (spectre, manipulateur CW, DTMF, 1750 Hz, météo NOAA) ; Survive (urgence et survie : lampe, alarme, fonctions de secours, sans spectre ni radio FM) ; Explorer (spectre avec cascade, balayage rapide, réception large) ; Barebones (le minimum, pour la stabilité). En préparation dans le dépôt, pas encore publiée : version 1.8.7, avec la messagerie maillée Hermes (paquets AFSK 1200) dans les éditions Ham et Dev",
+"version 1.6.0 (19 February 2026), GPLv3, github.com/qshosfw/deltafw-k1-k5v3, from the OpenTaiko organization (“open-source firmware for Quansheng radios”; developers' Telegram group, in English: t.me/quansheng_uvk5_en_dev): AM fix, spectrum (F + 5), modernized interface, configurable keys, AirCopy (copying settings by radio), Memories application with T9 entry; depending on the compiled edition: power-on password, encrypted memories, Morse decoding. Fusion editions (radios with extended memory) and Custom; flashing with UVTools2. The sources also provide ready-made editions: Default; Pro (no games or beeps, discreet communications); Ham (spectrum, CW keyer, DTMF, 1750 Hz, NOAA weather); Survive (emergency and survival: flashlight, alarm, rescue functions, no spectrum or FM radio); Explorer (spectrum with waterfall, fast scanning, wide reception); Barebones (the minimum, for stability). In preparation in the repository, not yet released: version 1.8.7, with the Hermes mesh messaging (AFSK 1200 packets) in the Ham and Dev editions"
+],
 "521867242206": [
 "<b>Faux glides</b> : le glide rayonne aussi des lobes parasites au-dessus de la vraie pente (vers 6° et 9°). On intercepte donc le glide par en dessous.",
 "<b>False glides</b>: the glide also radiates spurious lobes above the true slope (around 6° and 9°). So you intercept the glide from below."
@@ -18962,6 +18974,10 @@
 "69fbfe62ceb7": [
 "Les dimensions des directeurs et la longueur totale du boom depuis les vibrateurs sont indiquées sur le schéma du début du document. Les parties s'assemblent entre elles et avec la tête de la TarSat STE-300 par un connecteur rapide :",
 "The dimensions of the directors and the total length of the boom from the radiating elements are shown in the diagram at the start of the document. The parts fit together and onto the head of the TarSat STE-300 with a quick connector:"
+],
+"69fd0891d0f5": [
+"deltafw (qshosfw, OpenTaiko)",
+"deltafw (qshosfw, OpenTaiko)"
 ],
 "6a009498bf3c": [
 "Lancer",

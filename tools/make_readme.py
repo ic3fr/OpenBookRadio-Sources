@@ -367,7 +367,7 @@ for lg in ORDER:
             f"- {F('LiteT1')} + .epub{c}{t['t1']}",
             f"- {F('LiteUvkT2')} + .epub{c}{t['t2']}",
             f"- {F('LiteOverlayT3')} + .epub{c}{t['t3']}",
-            f"- {F('LiteManT4')} + .epub{c}{t['t4']}",
+            f"- {F('LiteManT4')} + .epub{c}{t['t4'].replace(', in French.', ', in English.') if LG == 'En' else t['t4']}",
             t["vol_note"], "",
             t["split_t"], t["split"], "",
             t["other_t"],
