@@ -799,6 +799,10 @@
 "Messages chiffrés à des agents, connus depuis la guerre froide ; on peut les écouter, mais pas les déchiffrer. Le site Priyom en tient la liste",
 "Encrypted messages to agents, known since the Cold War; you can listen to them, but not decipher them. The Priyom site keeps the list"
 ],
+"0467535d5588": [
+"ses applications Falcon (F + 5)",
+"its Falcon applications (F + 5)"
+],
 "046f920ac9b5": [
 "Coupe le bruit quand il n'y a pas de signal. Ouvert pour écouter un signal faible ou une salve numérique ; fermé pour une veille. Si un sous-ton CTCSS / DCS est programmé en réception, la radio reste muette pour les autres stations : désactive-le pour tout entendre (fiche 10).",
 "Mutes the noise when there is no signal. Open to hear a weak signal or a digital burst; closed for monitoring. If a CTCSS / DCS sub-tone is set for receiving, the radio stays silent for other stations: turn it off to hear everything (sheet 10)."
@@ -3803,6 +3807,10 @@
 "Supprime le message : fenêtre DELETE?, MENU confirme, EXIT annule. Fonctionne aussi sur un message ouvert.",
 "Deletes the message: DELETE? window, MENU confirms, EXIT cancels. Also works on an open message."
 ],
+"15e627ee965a": [
+"oui : à mettre dans un emplacement libre avec UV Studio, puis l'installation se termine seule au démarrage",
+"yes: put it in a free slot with UV Studio, then the installation finishes by itself at startup"
+],
 "15e73db01ac5": [
 "Numéro",
 "Number"
@@ -6247,6 +6255,10 @@
 "44 / 40",
 "44 / 40"
 ],
+"22b05bbbfddb": [
+"non vérifié",
+"not checked"
+],
 "22b5e9a03f3c": [
 "14,2 MHz : 306 / 14,2 = 21,5 m de périmètre",
 "14.2 MHz: 306 / 14.2 = 21.5 m perimeter"
@@ -6722,6 +6734,10 @@
 "25929a665077": [
 "4 : conserve les pages à tonalité seule (FM large, 10 pages)",
 "4: keep tone-only pages (wide FM, 10 pages)"
+],
+"25960cb24e9b": [
+"selon l'édition",
+"depending on the edition"
 ],
 "259686ec9409": [
 "GMSK, BT = 0,4, écart de fréquence de ±2,4 kHz",
@@ -10079,6 +10095,10 @@
 "Étalonnage de la batterie.",
 "Battery calibration."
 ],
+"38badb420723": [
+"oui (F + 7, depuis v2.0)",
+"yes (F + 7, since v2.0)"
+],
 "38c331c034fb": [
 "10 m et 15 m selon la propagation",
 "10 m and 15 m depending on propagation"
@@ -12059,6 +12079,10 @@
 "4. Lis la radio : <b>Radio → Download from radio</b>. Choisis le fabricant <b>Quansheng</b>, le modèle <b>UV-K1 & UV-K5 V3 (F4HWN Fusion)</b> avec la variante <b>Brass</b>, puis ton port série. Chaque version du firmware publie un module CHIRP du même numéro, à côté du fichier du firmware : prends celui de la version qui tourne dans ta radio.",
 "4. Read the radio: <b>Radio → Download from radio</b>. Choose the vendor <b>Quansheng</b>, the model <b>UV-K1 & UV-K5 V3 (F4HWN Fusion)</b> with the <b>Brass</b> variant, then your serial port. Each firmware version publishes a CHIRP module with the same number, next to the firmware file: take the one for the version running in your radio."
 ],
+"435956472474": [
+"Ni UV Studio ni la radio ne vérifient qu'un firmware mis dans un emplacement sait gérer le multiboot. Si tu bascules sur un firmware sans multiboot, MENU à l'allumage ne fait plus rien : reflashe un firmware à multiboot (Fusion, par exemple) avec un outil de flashage ; il se recopie dans Main et les emplacements 1 à 4 réapparaissent, intacts.",
+"Neither UV Studio nor the radio checks that a firmware put in a slot can handle the multiboot. If you switch to a firmware without multiboot, MENU at power-on no longer does anything: reflash a multiboot firmware (Fusion, for example) with a flashing tool; it copies itself into Main and slots 1 to 4 reappear, intact."
+],
 "435b9c3e6f9e": [
 "902 - 928 MHz",
 "902 - 928 MHz"
@@ -12743,6 +12767,10 @@
 "Ampèremètre",
 "Ammeter"
 ],
+"472487bc6e6e": [
+"oui avec les fichiers « MB »",
+"yes with the “MB” files"
+],
 "47263c646307": [
 "Cascade",
 "Waterfall"
@@ -13250,6 +13278,10 @@
 "49f36767f5a0": [
 "WWV (Colorado) et WWVH (Hawaï)",
 "WWV (Colorado) and WWVH (Hawaii)"
+],
+"49fca4943b17": [
+"oui : une seule image, pour le flashage direct et pour un emplacement",
+"yes: a single image, for direct flashing and for a slot"
 ],
 "4a022d00d0d8": [
 "Long 7 en SINGLE ou DUAL : 3 éclairs verts. Le rétroéclairage et la lampe s'éteignent.",
@@ -18403,6 +18435,10 @@
 "MFSK / FT8 : huit tonalités",
 "MFSK / FT8: eight tones"
 ],
+"66592195ed9f": [
+"Brass v2.0 (ex-NR7Y CW)",
+"Brass v2.0 (formerly NR7Y CW)"
+],
 "666e2b8c84b9": [
 "400 MHz à 1.4 GHz",
 "400 MHz to 1.4 GHz"
@@ -19126,6 +19162,10 @@
 "6a1e8e73d27e": [
 "CHIRP : programmer les canaux de la radio",
 "CHIRP: programming the radio's channels"
+],
+"6a2223b2e775": [
+"oui (depuis v2.0)",
+"yes (since v2.0)"
 ],
 "6a25bdb56b89": [
 "Réglage manuel du seuil de FERMETURE du silencieux par le RSSI.",
@@ -20394,6 +20434,10 @@
 "71250f43e223": [
 "imprimante 3D (on peut aussi commander les pièces d'après les plans, fichiers *.stl).",
 "3D printer (you can also order the parts from the plans, *.stl files)."
+],
+"71286f1d5f2e": [
+"Les firmwares qui vont dans le multiboot",
+"The firmwares that go into the multiboot"
 ],
 "712959df207b": [
 "Pourquoi ça marche",
@@ -22559,6 +22603,10 @@
 "129,125 / 130,025 / 130,425 / 130,450 MHz",
 "129.125 / 130.025 / 130.425 / 130.450 MHz"
 ],
+"7cd0a1531f37": [
+"oui (F + 7)",
+"yes (F + 7)"
+],
 "7cd0dced1b10": [
 "Trame HDLC, codage NRZI, insertion de bits (bit stuffing)",
 "HDLC frame, NRZI coding, bit stuffing"
@@ -24447,6 +24495,10 @@
 "−100 Hz / +100 Hz",
 "−100 Hz / +100 Hz"
 ],
+"8793ba7f371d": [
+"Attention.",
+"Caution."
+],
 "8796da502635": [
 "Économie d'énergie : Off, 200 ms, 500 ms, 1 s, 2 s, 5 s.",
 "Power saving: Off, 200 ms, 500 ms, 1 s, 2 s, 5 s."
@@ -25362,6 +25414,10 @@
 "8c54ddd557c0": [
 "Une cible typique de Sig Finder, la sirène ELT sur 121,5 MHz : porteuse et bandes latérales qui glissent (simulation, fiche 6).",
 "A typical Sig Finder target, the ELT siren on 121.5 MHz: carrier and sidebands sliding (simulation, sheet 6)."
+],
+"8c6501a2e391": [
+"livret AltFw",
+"AltFw booklet"
 ],
 "8c650967b602": [
 "<b>La loi ne change pas hors ligne.</b> Un kit complet ne donne aucun droit nouveau : sans licence, on écoute ; on n'émet que sur les bandes libres avec une radio conforme, ou en cas de détresse (fiches R01 et 28).",
@@ -29603,6 +29659,10 @@
 "<a href=\"#k12\" color=\"#1A5FB4\"><u>K12</u></a>",
 "<a href=\"#k12\" color=\"#1A5FB4\"><u>K12</u></a>"
 ],
+"a4bad5d6389e": [
+"oui : c'est lui qui le fournit",
+"yes: it provides it"
+],
 "a4c1d0441ce7": [
 "CB",
 "CB"
@@ -33030,6 +33090,10 @@
 "b6fa7372b2ff": [
 "Décoder",
 "Decoding"
+],
+"b704c3bc0675": [
+"oui depuis v2.0 ; changer de banque (SetCfg) redémarre la radio",
+"yes since v2.0; changing bank (SetCfg) restarts the radio"
 ],
 "b704d2edf5f0": [
 "Station de nombres",
@@ -40375,6 +40439,10 @@
 "*",
 "*"
 ],
+"df6ea60a0853": [
+"<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. Détails, versions et liens : livret des firmwares alternatifs (FrBookUVK1-K5V3-AltFw).",
+"<b>Do not go into the multiboot</b>: Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK and Matoz. They <b>replace the whole firmware</b>, multiboot included: the slots stay in memory, but you can no longer choose them until you reflash a multiboot firmware. <b>Not checked</b>: BD1AHN, deltafw, E25WOP. Details, versions and links: alternative firmware booklet (EnBookUVK1-K5V3-AltFw)."
+],
 "df77cdaefc86": [
 "Robot 72",
 "Robot 72"
@@ -42766,6 +42834,10 @@
 "ed0893ee4f37": [
 "Cycle du rétroéclairage forcé",
 "Forced backlight cycle"
+],
+"ed10ff92ecbc": [
+"en partie (API 3 ou moins)",
+"partly (API 3 or lower)"
 ],
 "ed143de79f95": [
 "Préréglage de travail chargé par défaut (0, 1, 2). Chaque préréglage a ses propres calibrations et sa propre configuration ! Au premier chargement de chaque préréglage, fais un effacement complet (mise en marche en tenant PTT + EXIT), puis charge les calibrations et la configuration (si besoin) et règle tous les points nécessaires. Pour changer vite de préréglage : allume la radio en tenant la touche 0 / 1 / 2.",

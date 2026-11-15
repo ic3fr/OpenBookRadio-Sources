@@ -28,7 +28,7 @@ def l01():
         ["Fusion, FieldOps, Transfer (F4HWN)", "la référence : spectre, Full Watch, APRS… (fiche K09)", "oui (c'est lui qui le fournit)", "Labs : oui ; Fusion : selon l'édition"],
         ["Labs (F4HWN)", "édition des applications overlay (fiche K11)", "oui", "oui"],
         ["GOGUFW (Gogu-Qs)", "Messenger, HEARD, Range Check (fiche K14)", "oui", "oui (API 3 officielle + extension GOGU)"],
-        ["Brass (NR7Y)", "CW complète, manipulateur iambique, paddle (fiche K15)", NSP, NSP],
+        ["Brass (NR7Y)", "CW complète, manipulateur iambique, paddle (fiche K15)", "oui (depuis v2.0)", "oui (F + 7, depuis v2.0)"],
         ["F4HWN Si4732 (IOTCU)", "récepteur Si4732 de la carte IOTCU (fiche K16)", "oui (version MB)", NSP],
         ["Sonic (Robby69400)", "spectre, Ultra Watch, 4000 canaux (fiche K13)", "oui", "non (pas d'applications overlay)"],
         ["Falcon 4K", "Sentinel, Full Watch, cascade et zoom du spectre (fiche K12)", "oui", "oui (jusqu'à 64 applications)"],

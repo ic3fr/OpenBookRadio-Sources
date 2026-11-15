@@ -25,7 +25,24 @@ def story():
           Note("Depuis la version 6 de F4HWN.", "La mémoire flash externe garde une sauvegarde « Main » (le premier firmware installé) et <b>quatre emplacements</b> pour d'autres firmwares ou éditions, chacun avec sa banque de configuration. Chaque image est vérifiée avant d'être restaurée. "
                "On change de firmware sans ordinateur : radio éteinte, <b>MENU</b> maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît, <b>UP / DOWN</b> pour choisir, <b>MENU</b> pour restaurer, <b>EXIT</b> pour sortir sans rien changer. "
                "<b>Ne coupe jamais l'alimentation pendant une restauration</b> : la flash interne resterait à moitié écrite. Répartition courante : Main = une Fusion sûre, un emplacement Fusion pour tous les jours, Transfer pour programmer, FieldOps pour les chasses, Labs pour les essais (fiche K11)."), Sp(2),
-          Img("multiboot_map.png", width=FW * 0.85, max_h=48 * mm, caption="Organisation de la mémoire : la flash externe garde Main et 4 emplacements, chacun avec sa banque de configuration ; le choix recopie une image dans la flash interne."), Sp(3)]
+          Img("multiboot_map.png", width=FW * 0.85, max_h=48 * mm, caption="Organisation de la mémoire : la flash externe garde Main et 4 emplacements, chacun avec sa banque de configuration ; le choix recopie une image dans la flash interne."), Sp(2)]
+    s += [H("Les firmwares qui vont dans le multiboot"), Tab([
+        ["Firmware", "Multiboot", "Applications overlay", "Fiche"],
+        ["Fusion, FieldOps, Transfer (F4HWN)", "oui : c'est lui qui le fournit", "selon l'édition", "K03, K09"],
+        ["Labs (F4HWN)", "oui", "oui (F + 7)", "K11"],
+        ["GOGUFW 3.6.3", "oui : une seule image, pour le flashage direct et pour un emplacement", "oui (F + 7)", "K14"],
+        ["Brass v2.0 (ex-NR7Y CW)", "oui depuis v2.0 ; changer de banque (SetCfg) redémarre la radio", "oui (F + 7)", "K15, M03"],
+        ["F4HWN Si4732 (IOTCU)", "oui avec les fichiers « MB »", "non vérifié", "K16"],
+        ["Sonic V75", "oui", "non", "K13"],
+        ["Falcon 3.2.0", "oui : à mettre dans un emplacement libre avec UV Studio, puis l'installation se termine seule au démarrage", "ses applications Falcon (F + 5)", "K12, M04"],
+        ["N7SIX ApeXLabs 7.6.13", "oui", "oui (F + 7)", "livret AltFw"],
+        ["F4HWN 8K (busybin)", "oui", "en partie (API 3 ou moins)", "livret AltFw"],
+    ], [2.2, 3.0, 1.6, 1.2]), Sp(1),
+        P("<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : "
+          "les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. "
+          "Détails, versions et liens : livret des firmwares alternatifs (FrBookUVK1-K5V3-AltFw)."),
+        Note("Attention.", "Ni UV Studio ni la radio ne vérifient qu'un firmware mis dans un emplacement sait gérer le multiboot. Si tu bascules sur un firmware sans multiboot, "
+             "MENU à l'allumage ne fait plus rien : reflashe un firmware à multiboot (Fusion, par exemple) avec un outil de flashage ; il se recopie dans Main et les emplacements 1 à 4 réapparaissent, intacts."), Sp(3)]
     s += Fiche("k03", 9, "K03", 'Les firmwares du guide : choisir, flasher, sauvegarder', 'Fusion, Labs, FieldOps, Transfer, GOGUFW, Brass, Sonic, Falcon, N7SIX ApeXLabs, et comment les installer', 'vérifié en ligne')
     s += [H("Les firmwares du guide"), Tab([
         ["Firmware", "Ce que c'est", "À retenir", "Vérifié"],
