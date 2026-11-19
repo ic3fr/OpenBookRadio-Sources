@@ -11,7 +11,7 @@ def story():
     s += [Note("En bref.",
                "Un tore est un anneau de poudre de fer (cœurs « T », peints) ou de ferrite (cœurs « FT », gris). On y enroule du fil émaillé pour faire une bobine, "
                "un transformateur ou un choke. Chaque tore a une valeur <b>AL</b> donnée par le fabricant : elle suffit pour calculer le nombre de spires. "
-               "Les valeurs de cette fiche sont calculées à partir des AL publiés et des règles usuelles ; elles se vérifient toujours au NanoVNA (fiche 1), "
+               "Les valeurs de cette fiche sont calculées à partir des AL publiés et des règles usuelles ; elles se vérifient toujours au NanoVNA (fiche 64), "
                "car la tolérance d'un tore atteint ±20 % en ferrite.")]
     s += [Sp(2), Img("tores_codes.png", width=FW, max_h=60 * mm,
                      caption="Une spire compte à chaque passage du fil dans le trou. Couleurs des cœurs en poudre de fer et plage de fréquence usuelle de chaque mélange.")]

@@ -1279,6 +1279,10 @@
 "-15",
 "-15"
 ],
+"0742d163b9f4": [
+"2. Choisir l'affichage",
+"2. Choose the display"
+],
 "074cf30d5df0": [
 "7047,5",
 "7047.5"
@@ -1415,6 +1419,10 @@
 "L'analyse du rythme (DEMON) compte les pales et les tours : elle reconnaît le navire",
 "Rhythm analysis (DEMON) counts the blades and revolutions: it identifies the ship"
 ],
+"080c8f27e227": [
+"Filtres, câbles, chokes, atténuateurs",
+"Filters, cables, chokes, attenuators"
+],
 "080d4cb3041b": [
 "Mode / remarque",
 "Mode / note"
@@ -1450,6 +1458,10 @@
 "082b8d3a9e64": [
 "LCD couleur piloté par un ST7789 ou un GC9307 selon les lots",
 "Color LCD driven by an ST7789 or a GC9307 depending on the batch"
+],
+"0831da7e75d5": [
+"<b>La courbe bouge quand tu touches le câble</b> : du courant circule sur la gaine. Ajoute un choke au point d'alimentation (fiche DIY02).",
+"<b>The curve moves when you touch the cable</b>: current is flowing on the outside of the coax. Add a choke at the feed point (sheet DIY02)."
 ],
 "083270ee41b6": [
 "Non écoutable",
@@ -1854,6 +1866,10 @@
 "0a4f5130c6ab": [
 "GSMd",
 "GSMd"
+],
+"0a52402b1179": [
+"Appréciation",
+"Rating"
 ],
 "0a53e5a7f3be": [
 "Manipulateur iambic, entraînement, RIT / XIT",
@@ -2279,6 +2295,10 @@
 "6. Messages",
 "6. Messages"
 ],
+"0ce45cb052af": [
+"<b>Facteur de vélocité</b> : laisse le bout du câble ouvert et cherche la plus basse fréquence où l'impédance tombe au minimum (point à gauche de l'abaque) : le câble fait alors λ/4. Facteur = 4 × longueur (m) × fréquence (MHz) / 300. Exemple : 2,00 m de RG58 donnent un minimum vers 24,7 MHz, soit 4 × 2 × 24,7 / 300 = 0,66.",
+"<b>Velocity factor</b>: leave the far end of the cable open and look for the lowest frequency where the impedance drops to its minimum (point on the left of the chart): the cable is then λ/4 long. Factor = 4 × length (m) × frequency (MHz) / 300. Example: 2.00 m of RG58 gives a minimum around 24.7 MHz, so 4 × 2 × 24.7 / 300 = 0.66."
+],
 "0cf1a32a098b": [
 "Un petit module récepteur DCF77 (quelques euros) branché sur un Arduino ou un ESP32 donne l'heure sans aucun réseau (chapitre 10).",
 "A small DCF77 receiver module (a few euros) connected to an Arduino or an ESP32 gives the time without any network (chapter 10)."
@@ -2566,6 +2586,10 @@
 "0e5cc6cacccb": [
 "ZCZC B1 B2 B3 B4 (texte) NNNN : B1 = lettre de la station ; B2 = type (A avis nautiques, B météo - avis de coup de vent, C glaces, D SAR et piraterie, E prévisions météo, F pilotage, L avis supplémentaires, Z rien à diffuser) ; B3B4 = numéro de série 00 à 99 (00 = urgent)",
 "ZCZC B1 B2 B3 B4 (text) NNNN: B1 = station letter; B2 = type (A navigational warnings, B meteorological - gale warnings, C ice reports, D SAR and piracy, E weather forecasts, F pilot service, L additional warnings, Z nothing to broadcast); B3B4 = serial number 00 to 99 (00 = urgent)"
+],
+"0e613d2fb626": [
+"3. Lire le résultat",
+"3. Read the result"
 ],
 "0e70a53c5097": [
 "4 · 5 · 6",
@@ -3126,6 +3150,10 @@
 "11db06e78e24": [
 "L2 (VF 0,66)",
 "L2 (VF 0.66)"
+],
+"11eaf404b8bb": [
+"Sert à",
+"Used for"
 ],
 "11f1fb51012a": [
 "Alerte numérique MF (fiche 20)",
@@ -4275,6 +4303,10 @@
 "Aucun : texte tracé en pixels",
 "None: text drawn in pixels"
 ],
+"18374c130219": [
+"Perte de retour (S11)",
+"Return loss (S11)"
+],
 "183a13b9e154": [
 "Advert Zero Hop",
 "Advert Zero Hop"
@@ -5287,6 +5319,10 @@
 "3622,5 · 7795 · 13 988,5",
 "3622.5 · 7795 · 13,988.5"
 ],
+"1d1a98a692b4": [
+"1. Régler la plage, puis calibrer",
+"1. Set the range, then calibrate"
+],
 "1d29a7a18a30": [
 "UV-K5 V3 : résistances à retirer (à gauche) et fils à ajouter (à droite). Photos du manuel d'origine.",
 "UV-K5 V3: resistors to remove (left) and wires to add (right). Photos from the original manual."
@@ -5366,6 +5402,10 @@
 "1d78601e8695": [
 "Supprime l'entrée (un canal déjà enregistré n'est pas touché).",
 "Deletes the entry (a channel already saved is not touched)."
+],
+"1d79fd601ba3": [
+"<b>Au bout du câble</b> : visse les étalons à l'endroit où se branchera l'antenne, pas sur l'appareil. Le câble fait alors partie du calibrage et disparaît de la mesure.",
+"<b>At the end of the cable</b>: screw the standards on where the antenna will be connected, not on the instrument. The cable then becomes part of the calibration and disappears from the measurement."
 ],
 "1d7f4a0ea978": [
 "Modes, bande passante, squelch, gain et branchement audio",
@@ -5870,6 +5910,10 @@
 "203e8efd6f48": [
 "Achetés sur AliExpress (liens dans la notice d'origine) : insert fileté de trépied ; rayons du réflecteur, rayons M3 ; ressorts 1,2 × 6 × 25 mm (durs) ; ressorts 0,8 × 6 × 25 mm (souples) ; vis M4 × 35 ; vis M4 × 40 ; écrous M4 ; écrous M3 ; vis M2,5.",
 "Bought on AliExpress (links in the original leaflet): threaded tripod insert; reflector spokes, M3 spokes; springs 1.2 × 6 × 25 mm (stiff); springs 0.8 × 6 × 25 mm (soft); M4 × 35 screws; M4 × 40 screws; M4 nuts; M3 nuts; M2.5 screws."
+],
+"2043b39ae897": [
+"Sur ordinateur : NanoVNA-Saver",
+"On a computer: NanoVNA-Saver"
 ],
 "204d1bfdd0ca": [
 "Tore FT140-43 ; fil émaillé ou câble torsadé ; boîtier ; deux bornes ou SO-239",
@@ -6807,6 +6851,10 @@
 "Fils les plus courts possibles, masse commune",
 "Wires as short as possible, common ground"
 ],
+"25dffaf2b3f6": [
+"<b>Enregistre</b> : SAVE 0 à 4 (selon le firmware) ; note dans les notes personnelles quelle mémoire correspond à quelle bande.",
+"<b>Save</b>: SAVE 0 to 4 (depending on the firmware); write down in the personal notes which memory goes with which band."
+],
 "25e62c7dbc39": [
 "<b>Émission</b> : ce montage fait émettre la radio dès que la clé est appuyée. Réserve-le à une charge fictive pour les essais, puis à une fréquence et une puissance permises par ton indicatif.",
 "<b>Transmitting</b>: this circuit makes the radio transmit as soon as the key is pressed. Keep it on a dummy load for tests, then on a frequency and power allowed by your callsign."
@@ -7391,6 +7439,10 @@
 "Illisible, téléphone-moi",
 "Unreadable, phone me"
 ],
+"28cfb21dcc8e": [
+"Coupe par petits pas et remesure : un millimètre compte en VHF et en UHF.",
+"Cut in small steps and measure again: a millimetre counts on VHF and UHF."
+],
 "28d929aed700": [
 "rtl_433 -f 868.3M -S unknown",
 "rtl_433 -f 868.3M -S unknown"
@@ -7815,6 +7867,10 @@
 "Transfer<br/>fiche K09",
 "Transfer<br/>sheet K09"
 ],
+"2b20287b776e": [
+"L'appareil",
+"The instrument"
+],
 "2b237f46dc0b": [
 "L (m) = 71,25 / f (MHz)",
 "L (m) = 71.25 / f (MHz)"
@@ -7934,6 +7990,10 @@
 "2bdf795d48aa": [
 "<b>La loi.</b> Comme pour l'ACARS, écouter est toléré, mais le contenu des messages relève du secret des correspondances : ne publie ni ne partage ce que tu décodes, à part les positions déjà publiques.",
 "<b>The law.</b> As with ACARS, listening is tolerated, but the content of the messages is covered by the secrecy of correspondence: do not publish or share what you decode, apart from positions that are already public."
+],
+"2bf1beb16990": [
+"Libres : celui d'origine et des variantes plus complètes (par exemple celui de DiSlord pour les modèles H et H4), mises à jour par USB",
+"Free: the original one and more complete variants (for example DiSlord's for the H and H4 models), updated over USB"
 ],
 "2bf1e319e7ea": [
 "555 mm",
@@ -8098,6 +8158,10 @@
 "2cd9a57ca1bb": [
 "Boîtier plastique ou bois, avec papier isolant entre les cellules",
 "Plastic or wooden case, with insulating paper between the cells"
+],
+"2cdc789bc9ef": [
+"Perte de retour en dB : plus le creux est profond, mieux c'est",
+"Return loss in dB: the deeper the dip, the better"
 ],
 "2cf7e502de67": [
 "Remet le décalage à zéro.",
@@ -8475,6 +8539,10 @@
 "Verte",
 "Green"
 ],
+"2ed2a256f686": [
+"LOGMAG sur S21",
+"LOGMAG on S21"
+],
 "2edcab0ef7ae": [
 "Cette annexe ne se lit pas seule : elle renvoie au livre pour les bases (ondes, antennes, réglages, loi, bandes, modes) sans les répéter.",
 "This annex is not read on its own: it refers to the book for the basics (waves, antennas, settings, law, bands, modes) without repeating them."
@@ -8742,6 +8810,10 @@
 "3077ba2ace52": [
 "Encodeur rotatif avec bouton, boutons BOOT et RESET (à vérifier : certains lots ne les ont pas soudés)",
 "Rotary encoder with button, BOOT and RESET buttons (to be checked: some batches do not have them soldered)"
+],
+"307f0ce7cca7": [
+"<b>Précautions.</b> <b>Ne branche jamais</b> le NanoVNA sur une antenne ou une ligne reliée à un émetteur, ni à la sortie d'une radio : quelques milliwatts suffisent à détruire ses entrées ; pour mesurer un émetteur, il faut un atténuateur de puissance adapté, et ce n'est pas le rôle de cet appareil. <b>Électricité statique</b> : une antenne extérieure ou un long fil se chargent ; décharge-les (court-circuit de l'âme à la tresse, ou à la terre) avant de les brancher. Pas de tension continue sur les voies. Serre les SMA à la main, sans forcer. Les copies de mauvaise qualité existent : vérifie ton appareil avec une charge 50 Ω connue.",
+"<b>Precautions.</b> <b>Never connect</b> the NanoVNA to an antenna or line connected to a transmitter, nor to a radio's output: a few milliwatts are enough to destroy its inputs; measuring a transmitter needs a suitable power attenuator, and it is not what this instrument is for. <b>Static electricity</b>: an outdoor antenna or a long wire builds up charge; discharge it (short the centre conductor to the braid, or to earth) before connecting it. No DC voltage on the ports. Tighten the SMA connectors by hand, without forcing. Poor-quality copies exist: check your unit with a known 50 Ω load."
 ],
 "307f85807a1f": [
 "697 Hz",
@@ -11243,6 +11315,10 @@
 "Alpha (RSDN-20)",
 "Alpha (RSDN-20)"
 ],
+"3ebd26f396e2": [
+"R et X séparés",
+"R and X separately"
+],
 "3ebff613a1d1": [
 "Tous modes 220-222 · signaux faibles 222,000-222,150 · relais FM 222,250-223,380 (entrée) et 223,850-225,000 (sortie)",
 "All modes 220-222 · weak signals 222.000-222.150 · FM repeaters 222.250-223.380 (input) and 223.850-225.000 (output)"
@@ -11579,6 +11655,10 @@
 "Falcon 4K v3.2.0-OA pour Quansheng UV-K5 (V3) et UV-K1, dérivé de Sonic et compatible avec F4HWN v7 et UV Studio. Fiche du guide : K12.",
 "Falcon 4K v3.2.0-OA for Quansheng UV-K5 (V3) and UV-K1, derived from Sonic and compatible with F4HWN v7 and UV Studio. Guide sheet: K12."
 ],
+"409fd977aac4": [
+"Étalons OPEN, SHORT et LOAD (50 Ω) en SMA, deux câbles courts, un raccord SMA femelle-femelle (THRU)",
+"OPEN, SHORT and LOAD (50 Ω) standards in SMA, two short cables, an SMA female-female adapter (THRU)"
+],
 "40a256600d01": [
 "Bleue (en plus)",
 "Blue (in addition)"
@@ -11662,6 +11742,10 @@
 "410832c34574": [
 "On se déplace vers la source",
 "You move toward the source"
+],
+"410fbcfcaa2a": [
+"5. Mesurer un câble coaxial",
+"5. Measure a coaxial cable"
 ],
 "411272d2fbcd": [
 "Types de messages (type code)",
@@ -13051,6 +13135,10 @@
 "Notion",
 "Concept"
 ],
+"486ec1302390": [
+"Calibrer, régler une antenne, mesurer un câble, un filtre, un choke ou une bobine, et lire l'abaque de Smith",
+"Calibrating, tuning an antenna, measuring a cable, a filter, a choke or a coil, and reading the Smith chart"
+],
 "4877bfd74708": [
 "100 Ω + 100 Ω = 200 Ω",
 "100 Ω + 100 Ω = 200 Ω"
@@ -13150,6 +13238,10 @@
 "48fb326dcf5e": [
 "Canal 3",
 "Channel 3"
+],
+"4901e4244a21": [
+"<b>Un bon ROS ne dit pas tout</b> : il ne dit rien du gain ni du rayonnement. Une charge fictive de 50 Ω donne un ROS parfait et ne rayonne rien.",
+"<b>A good SWR is not everything</b>: it says nothing about gain or radiation. A 50 Ω dummy load gives a perfect SWR and radiates nothing."
 ],
 "490e626f8fe0": [
 "1200 baud",
@@ -14367,6 +14459,10 @@
 "Décodeur VDL Mode 2",
 "VDL Mode 2 decoder"
 ],
+"4f608b1856c3": [
+"4. Régler une antenne",
+"4. Tune an antenna"
+],
 "4f60a18dc469": [
 "144,100 (appel DX) · 144,800 (APRS) · 145,825 (APRS satellite)",
 "144.100 (DX calling) · 144.800 (APRS) · 145.825 (satellite APRS)"
@@ -14522,6 +14618,10 @@
 "503b889d18bd": [
 "FT8",
 "FT8"
+],
+"503cc883d90b": [
+"Reçoit seulement : mesure la transmission S21 de CH0 vers CH1 (filtre, atténuateur, câble, choke)",
+"Receives only: measures transmission S21 from CH0 to CH1 (filter, attenuator, cable, choke)"
 ],
 "5044bb67d6f1": [
 "<b>Sites de lancement de Météo-France</b> : Trappes (Yvelines), Brest-Guipavas, Bordeaux-Mérignac, Nîmes-Courbessac et Ajaccio (carte de la fiche 1). D'autres sites (Nancy, Lyon, Nice) apparaissent sur certaines listes : vérifie sur SondeHub s'ils lancent encore. Les observations sont faites à 00 et 12 UTC : les ballons partent environ une heure avant.",
@@ -16239,6 +16339,10 @@
 "Emplacement du condensateur (cadre rouge).",
 "Capacitor location (red frame)."
 ],
+"59ba60d78d88": [
+"Impédance complète R + jX, avec L ou C au marqueur",
+"Full impedance R + jX, with L or C at the marker"
+],
 "59c256d38b67": [
 "Suivi sur SondeHub Amateur (habhub est arrêté depuis 2022) (fiches 33 et 36).",
 "Tracking on SondeHub Amateur (habhub shut down in 2022) (sheets 33 and 36)."
@@ -16851,6 +16955,10 @@
 "QSL",
 "QSL"
 ],
+"5c898957e00b": [
+"<b>En bref.</b> Un <b>pont</b> compare l'antenne à une résistance de 50 Ω. Si l'antenne fait exactement 50 Ω, le pont est <b>équilibré</b> et le multimètre lit 0 V. Plus l'antenne s'éloigne de 50 Ω, plus la tension monte. On s'en sert pour <b>régler la longueur</b> d'une antenne (fiches DIY01 à DIY10) : on coupe, on mesure, on recommence. Le pont ne remplace pas un NanoVNA (fiche 64) : il ne dit pas si l'antenne est trop longue ou trop courte, seulement si elle est bien réglée.",
+"<b>In short.</b> A <b>bridge</b> compares the antenna with a 50 Ω resistor. If the antenna is exactly 50 Ω, the bridge is <b>balanced</b> and the multimeter reads 0 V. The further the antenna is from 50 Ω, the higher the voltage. You use it to <b>adjust the length</b> of an antenna (sheets DIY01 to DIY10): cut, measure, repeat. The bridge does not replace a NanoVNA (sheet 64): it does not tell you whether the antenna is too long or too short, only whether it is well tuned."
+],
 "5cbd8fe4b245": [
 "ROS 2 : 11 % ; ROS 3 : 25 %",
 "SWR 2: 11 %; SWR 3: 25 %"
@@ -17195,6 +17303,10 @@
 "Menu des apps.",
 "Apps menu."
 ],
+"5e8922482537": [
+"fiches 1 à 64 (numérotées à la suite, sans bis ni ter depuis la V7) ; R01… réglementation ; DIY01… ; K01… annexe UV-K ; P01… future annexe UV-K10 Pro ; M01… manuels. Une nouvelle fiche prend sa place dans son chapitre ; si on renumérote, tous les renvois « fiche X » suivent",
+"sheets 1 to 64 (numbered in sequence, without “bis” or “ter” since V7); R01… regulations; DIY01…; K01… UV-K annex; P01… future UV-K10 Pro annex; M01… manuals. A new sheet takes its place in its chapter; if sheets are renumbered, all “sheet X” cross-references follow"
+],
 "5e961d80767b": [
 "ON pour noter la durée d'un message",
 "ON to note how long a message lasts"
@@ -17487,6 +17599,10 @@
 "156",
 "156"
 ],
+"6056b7375914": [
+"Notes personnelles (mémoires de calibrage, plages par bande, mesures de tes antennes)",
+"Personal notes (calibration memories, ranges per band, measurements of your antennas)"
+],
 "605cdc03cf0f": [
 "Non gardé",
 "Not kept"
@@ -17635,6 +17751,10 @@
 "Oscillateur VFO",
 "VFO oscillator"
 ],
+"61314ca48361": [
+"à corriger : la radio peut réduire sa puissance ou chauffer",
+"to be corrected: the radio may reduce its power or overheat"
+],
 "613aec30d276": [
 "Licences",
 "Licences"
@@ -17726,6 +17846,10 @@
 "619ac7ae30dd": [
 "Envoie des appels sélectifs séquentiels ZVEI ou CCIR modifiables (fiche 34)",
 "Sends editable ZVEI or CCIR sequential selective calls (sheet 34)"
+],
+"61a383d0108c": [
+"<b>Plage d'abord</b> : STIMULUS, START et STOP (ou CENTER et SPAN). Le calibrage ne vaut que pour cette plage : change-la, recalibre (ou rappelle un calibrage enregistré).",
+"<b>Range first</b>: STIMULUS, START and STOP (or CENTER and SPAN). The calibration is only valid for that range: change it, recalibrate (or recall a saved calibration)."
 ],
 "61a5514395cb": [
 "<b>Lire le résultat</b> : un ROS inférieur à 2 (S11 sous −9,5 dB) est acceptable, inférieur à 1,5 très bon. Un bon ROS ne dit rien du gain ni du rayonnement : une charge fictive de 50 Ω donne un ROS parfait.",
@@ -18358,6 +18482,10 @@
 "656ae010367c": [
 "Pendant le scan de l'Historique : l'arrête et reste sur la page. Sinon : retour au scanner, ou au VFO.",
 "During the History scan: stops it and stays on the page. Otherwise: back to the scanner, or to the VFO."
+],
+"656b161375bb": [
+"<b>Circuit LC, quartz</b> : le creux ou le pic de résonance donne la fréquence, sa largeur donne le facteur de qualité (fiche 53).",
+"<b>LC circuit, crystal</b>: the resonance dip or peak gives the frequency, its width gives the quality factor (sheet 53)."
 ],
 "656f9b5b2ec7": [
 "gaine thermorétractable Ø 3, Ø 5-6, Ø 8, Ø 12-15 ;",
@@ -20251,6 +20379,10 @@
 "fiches 1 à 63 (numérotées à la suite, sans bis ni ter depuis la V7) ; R01… réglementation ; DIY01… ; K01… annexe UV-K ; P01… future annexe UV-K10 Pro ; M01… manuels. Une nouvelle fiche prend sa place dans son chapitre ; si on renumérote, tous les renvois « fiche X » suivent",
 "sheets 1 to 63 (numbered in sequence, without “bis” or “ter” since V7); R01… regulations; DIY01…; K01… UV-K annex; P01… future UV-K10 Pro annex; M01… manuals. A new sheet takes its place in its chapter; if sheets are renumbered, all “sheet X” cross-references follow"
 ],
+"6f84d0be4c40": [
+"Comprendre pourquoi une antenne est mal adaptée",
+"Understand why an antenna is poorly matched"
+],
 "6f8511e040d9": [
 "~0 dBi, 36 Ω",
 "~0 dBi, 36 Ω"
@@ -21035,6 +21167,10 @@
 "-78",
 "-78"
 ],
+"742769c89497": [
+"Monte la partie « à cristal » de la radio AM de la fiche DIY11 : antenne, bobine, condensateur variable, diode et écouteur. Tourne lentement le condensateur : chaque station n'apparaît que sur une petite plage, c'est la courbe de résonance. Avec un NanoVNA (fiche 64), on voit aussi le creux ou le pic de résonance d'un circuit LC et sa largeur.",
+"Build the “crystal” part of the AM radio on sheet DIY11: antenna, coil, variable capacitor, diode and earphone. Turn the capacitor slowly: each station appears only over a small range, that is the resonance curve. With a NanoVNA (sheet 64), you can also see the resonance dip or peak of an LC circuit and its width."
+],
 "74287a08adfa": [
 "Riv1",
 "Riv1"
@@ -21390,6 +21526,10 @@
 "75cbe403f1bf": [
 "Référence des touches · 1. Touches principales du VFO",
 "Key reference · 1. Main VFO keys"
+],
+"75cfc001bf60": [
+"Balaie large (par exemple 100 à 200 MHz pour une antenne 2 m), repère le creux de S11, puis resserre la plage autour.",
+"Sweep wide (for example 100 to 200 MHz for a 2 m antenna), find the S11 dip, then narrow the range around it."
 ],
 "75d8f18964a9": [
 "2. Retirer <b>R70</b> déconnecte la pointe (tip) de la prise TRS du +3,3 V : sans cela, l'entrée point ne se lirait pas correctement. Conséquence : plus de +3,3 V pour un micro externe.",
@@ -22158,6 +22298,10 @@
 "79ec0c7fe739": [
 "PCS",
 "PCS"
+],
+"79ec2b02e9a5": [
+"Le ROS directement",
+"The SWR directly"
 ],
 "79ee2927db74": [
 "AFC SPEED",
@@ -23499,6 +23643,10 @@
 "Récepteur Si4732-A10 (Silicon Labs), en option",
 "Si4732-A10 receiver (Silicon Labs), optional"
 ],
+"810d9a185467": [
+"<b>Pour S21 en plus</b> : ISOLN (une charge 50 Ω sur chaque voie, ou CH1 seul en charge), puis THRU (les deux câbles reliés par le raccord), puis DONE.",
+"<b>For S21 as well</b>: ISOLN (a 50 Ω load on each port, or on CH1 alone), then THRU (both cables joined by the adapter), then DONE."
+],
 "8115830ac5d2": [
 "Tube de cuivre (ou fil rigide)",
 "Copper tube (or stiff wire)"
@@ -23726,6 +23874,10 @@
 "82466899d4d4": [
 "Trépied intégré de la 3e variante, détaché (déplié en position de service).",
 "Built-in tripod of the 3rd variant, detached (unfolded in the working position)."
+],
+"824f3c85967c": [
+"Repérer X = 0 (résonance), mesurer une bobine",
+"Find X = 0 (resonance), measure a coil"
 ],
 "8252b9fe3441": [
 "Appui long sur * / F + *",
@@ -25223,6 +25375,10 @@
 "Lire une valeur, choisir la puissance, séries normalisées et composants montés en surface",
 "Read a value, choose the power rating, standard series and surface-mount parts"
 ],
+"8aaa975c7b0c": [
+"Phase et retard de groupe",
+"Phase and group delay"
+],
 "8aaf4e6f51b9": [
 "Satellites UHF militaires, polarisation circulaire",
 "Military UHF satellites, circular polarization"
@@ -25590,6 +25746,10 @@
 "8cca5617fd43": [
 "Une antenne directive de 3 éléments en 2 m et 7 en 70 cm sur un seul boom d'environ 1 m, tenue à la main (type « Arrow »). Gain d'environ 7 à 10 dBi",
 "A directional antenna with 3 elements on 2 m and 7 on 70 cm on a single boom of about 1 m, hand-held (“Arrow” type). Gain about 7 to 10 dBi"
+],
+"8ccec04c579d": [
+"<b>Défaut ou longueur inconnue</b> : la fonction TDR (dans certains firmwares et dans NanoVNA-Saver) indique à quelle distance se trouve une coupure ou un court-circuit.",
+"<b>Fault or unknown length</b>: the TDR function (in some firmwares and in NanoVNA-Saver) shows how far away a break or a short circuit is."
 ],
 "8ccf08ab3c2c": [
 "Fréquences assignées d'après le programme mondial de la NOAA (Worldwide Marine Radiofacsimile Broadcast Schedules, 7 mars 2025). En USB, règle la radio 1,9 kHz plus bas (fréquence de la porteuse). Horaires et fréquences changent : consulte les programmes officiels (DWD, NOAA, UK Met Office, JMA). Basses fréquences surtout la nuit, hautes le jour.",
@@ -26475,6 +26635,10 @@
 "Alimentation : deux câbles RG58 de 19,3 et 38,9 cm. La différence de 19,6 cm fait un quart d'onde dans le câble et décale les dipôles de 90°. Les quatre âmes sont soudées, puis deux câbles TV 75 Ω de 23,44 cm en parallèle ramènent vers le connecteur SO-239.",
 "Feed: two RG58 cables of 19.3 and 38.9 cm. The 19.6 cm difference is a quarter wave in the cable and shifts the dipoles by 90°. The four center conductors are soldered, then two 23.44 cm 75 Ω TV cables in parallel lead back to the SO-239 connector."
 ],
+"915dada3ae4e": [
+"<b>Abaque de Smith</b> : le centre vaut 50 Ω ; l'axe horizontal est la résistance pure (0 Ω à gauche, infini à droite) ; la moitié haute est inductive (X positif), la moitié basse capacitive (X négatif). La courbe coupe l'axe horizontal à la résonance.",
+"<b>Smith chart</b>: the centre is 50 Ω; the horizontal axis is pure resistance (0 Ω on the left, infinity on the right); the upper half is inductive (positive X), the lower half capacitive (negative X). The curve crosses the horizontal axis at resonance."
+],
 "915f641e24d6": [
 "Discône",
 "Discone"
@@ -26542,6 +26706,10 @@
 "91d625b389bd": [
 "HFDL sur le waterfall (simulation, fiche 6) : des salves PSK d'environ 2,4 kHz autour de 1440 Hz.",
 "HFDL on the waterfall (simulation, sheet 6): PSK bursts about 2.4 kHz wide around 1440 Hz."
+],
+"91d90c3a7de2": [
+"Trouver la résonance d'une antenne",
+"Find an antenna's resonance"
 ],
 "91dcf73d9398": [
 "Le câble passe par le trou carré du haut.",
@@ -29639,9 +29807,17 @@
 "<b>Mode radio</b> : appuie sur <b>F + 0</b> pour entrer dans la fonction radio.",
 "<b>Radio mode</b>: press <b>F + 0</b> to enter the radio function."
 ],
+"a40a4781bdf1": [
+"Mesure l'antenne à sa place, dégagée, loin de ton corps et des objets métalliques : elle se décale dès qu'on l'approche.",
+"Measure the antenna in its place, in the clear, away from your body and metal objects: it shifts as soon as anything comes near."
+],
 "a40b682515ff": [
 "Dans la liste des canaux d'une liste (EDIT LST) : met le canal dans Monitor / l'ouvre pour le gérer.",
 "In the channel list of a list (EDIT LST): puts the channel in Monitor / opens it for management."
+],
+"a41091f9a1d0": [
+"Selon le modèle, de quelques dizaines de kHz à 0,9, 1,5, 3 GHz ou plus ; au-dessus de 300 MHz, les modèles d'origine mesurent sur des harmoniques et la précision baisse",
+"Depending on the model, from a few tens of kHz to 0.9, 1.5, 3 GHz or more; above 300 MHz, the original models measure on harmonics and accuracy drops"
 ],
 "a41b5c8ae085": [
 "Les nœuds partagent leur position sur la carte du réseau si un module GNSS est présent.",
@@ -31335,6 +31511,10 @@
 "ROS (SWR)",
 "SWR"
 ],
+"ad56fd2ef13a": [
+"Logiciel libre (Windows, macOS, Linux), relié en USB : grands graphiques, plus de points de mesure, calibrage depuis l'ordinateur, superposition de plusieurs courbes (avant et après une coupe), export en fichiers Touchstone (.s1p, .s2p) que d'autres logiciels savent lire, et TDR.",
+"Free software (Windows, macOS, Linux), connected over USB: large graphs, more measurement points, calibration from the computer, several curves overlaid (before and after a cut), export to Touchstone files (.s1p, .s2p) that other programs can read, and TDR."
+],
 "ad60bf702eb0": [
 "* : écoute (MON)",
 "*: monitor (MON)"
@@ -31558,6 +31738,10 @@
 "ae821c25d57d": [
 "Poids (sans câble)",
 "Weight (without cable)"
+],
+"ae8c2293a62b": [
+"Abaque de Smith, facteur de vélocité, mesure de câble",
+"Smith chart, velocity factor, cable measurement"
 ],
 "ae9c15cdecbe": [
 "Le module CHIRP permet de modifier depuis l'ordinateur les canaux, les messages CW, les actions des touches latérales et d'autres réglages. CHIRP ne le fournit pas : il se charge à partir du fichier téléchargé, ce qui demande le mode développeur de CHIRP, désactivé par défaut.",
@@ -31874,6 +32058,10 @@
 "afdfd0d1a2f3": [
 "-36",
 "-36"
+],
+"afe34fb5973a": [
+"<b>Pertes</b> : avec un calibrage THRU, branche le câble entre CH0 et CH1 et lis S21 en dB. Sans CH1 : bout ouvert, la perte du câble vaut la moitié de la perte de retour lue.",
+"<b>Losses</b>: with a THRU calibration, connect the cable between CH0 and CH1 and read S21 in dB. Without CH1: far end open, the cable loss is half the return loss you read."
 ],
 "afe61a0dbdc0": [
 "Écran de détail de la fréquence en cours ou de la dernière reçue.",
@@ -32311,6 +32499,10 @@
 "518, 490, 4209,5 kHz",
 "518, 490, 4209.5 kHz"
 ],
+"b226bf6ef72b": [
+"<b>Chapitre 9 : Aller plus loin</b> : l'électronique pratique (fiches 52 à 64). Les montages du DIY y renvoient pour approfondir.",
+"<b>Chapter 9: Going further</b>: practical electronics (sheets 52 to 64). The DIY projects refer to it for more depth."
+],
 "b229aaf90b04": [
 "4 096",
 "4,096"
@@ -32378,6 +32570,10 @@
 "b2add0fcb65b": [
 "Q0",
 "Q0"
+],
+"b2b6060597d3": [
+"Les <b>marqueurs</b> (MARKER) donnent la valeur exacte à une fréquence ; MARKER, SEARCH, MINIMUM place le marqueur au fond du creux.",
+"The <b>markers</b> (MARKER) give the exact value at one frequency; MARKER, SEARCH, MINIMUM puts the marker at the bottom of the dip."
 ],
 "b2c2fed934e3": [
 "<b>Par USB</b> : depuis Chrome ou un navigateur compatible Web Serial (pas Firefox ni Safari), avec l'outil esptool-js ; ou avec le Flash Download Tool sous Windows (puce ESP32-S3) ; ou avec esptool en ligne de commande.",
@@ -32478,6 +32674,10 @@
 "b33b108a00ea": [
 "Image écrite avec un autre pilote",
 "Image written with another driver"
+],
+"b3432fb0ce58": [
+"Ce qu'on lit",
+"What you read"
 ],
 "b343630c95a1": [
 "<b>5. Si la source n'est pas chez toi</b> : en parler poliment au voisin, un tore de ferrite suffit souvent. En France, l'ANFR (Agence nationale des fréquences) reçoit les plaintes en brouillage.",
@@ -33138,6 +33338,10 @@
 "b67a965fb686": [
 "Commandent la remontée d'un instrument scientifique posé au fond",
 "Order a scientific instrument resting on the seabed to come back up"
+],
+"b67e6bdeee02": [
+"Format (DISPLAY, FORMAT)",
+"Format (DISPLAY, FORMAT)"
 ],
 "b6858caa4fe5": [
 "Le firmware de référence : touches, spectre, UV Studio",
@@ -34023,6 +34227,10 @@
 "0 : écoute",
 "0: listen"
 ],
+"bb5408312f40": [
+"LOGMAG sur S11",
+"LOGMAG on S11"
+],
 "bb546ab12b55": [
 "1 fois : réglages · 2 fois : aide des appuis courts · 3 fois : aide des appuis longs",
 "once: settings · twice: help for short presses · three times: help for long presses"
@@ -34191,6 +34399,10 @@
 "Radio libre : PMR446, CB, LPD433, LoRa",
 "Licence-free radio: PMR446, CB, LPD433, LoRa"
 ],
+"bc140e7c5aec": [
+"Émet le signal de mesure et mesure la réflexion S11 : antenne, charge, bobine, câble ouvert ou en court-circuit",
+"Sends the test signal and measures reflection S11: antenna, load, coil, open or shorted cable"
+],
 "bc146f1e231c": [
 "2. Tiens <b>M</b> (la touche MENU) et allume la radio.",
 "2. Hold <b>M</b> (the MENU key) and switch the radio on."
@@ -34346,6 +34558,10 @@
 "bcc9a9ab73f8": [
 "Reçoit, décode et parcourt les paquets APRS sur le VFO de réception (fiche 36)",
 "Receives, decodes and browses APRS packets on the receive VFO (sheet 36)"
+],
+"bcce5a074f06": [
+"<b>Filtre</b> : calibrage complet, filtre entre CH0 et CH1, S21 en LOGMAG. Lis la bande passante à −3 dB et l'atténuation hors bande (fiches 53 et 58).",
+"<b>Filter</b>: full calibration, filter between CH0 and CH1, S21 in LOGMAG. Read the −3 dB bandwidth and the out-of-band attenuation (sheets 53 and 58)."
 ],
 "bcd1229c8429": [
 "Site communautaire qui agrège les messages reçus par des volontaires",
@@ -34799,6 +35015,10 @@
 "bloc de 25 kHz, + 16,667 kHz",
 "25 kHz block, + 16.667 kHz"
 ],
+"bf8da7971668": [
+"<b>Bobine ou condensateur</b> : composant sur CH0, à une fréquence basse devant sa résonance ; le marqueur en abaque de Smith affiche L ou C. Pour l'AL d'un tore : 10 spires, AL = L (nH) / 100 (fiche 58).",
+"<b>Coil or capacitor</b>: component on CH0, at a frequency well below its resonance; the marker on the Smith chart shows L or C. For the AL of a toroid: 10 turns, AL = L (nH) / 100 (sheet 58)."
+],
 "bf9e2058a386": [
 "Code CB (codes 10 et jargon)",
 "CB code (10 codes and slang)"
@@ -34914,6 +35134,10 @@
 "c055ba4108b7": [
 "en BLU : USB / LSB",
 "in SSB: USB / LSB"
+],
+"c072cf72e103": [
+"<b>Couper un quart d'onde ou une ligne d'adaptation</b> : longueur = 75 × facteur / fréquence (MHz). Coupe un peu long, mesure, raccourcis.",
+"<b>Cutting a quarter-wave stub or a matching line</b>: length = 75 × factor / frequency (MHz). Cut a little long, measure, shorten."
 ],
 "c07e530bea1c": [
 "Un éclair émet surtout des ondes très basses, de l'ordre du kHz : c'est du son, mais sous forme d'onde radio. Une partie remonte le long des lignes du champ magnétique terrestre jusqu'à l'autre hémisphère ; d'autres sons naissent dans la magnétosphère elle-même. Il suffit de transformer l'onde en son : l'antenne va directement à l'entrée d'une carte son.",
@@ -35387,6 +35611,10 @@
 "<a href=\"#20\" color=\"#1A5FB4\"><u>20</u></a>, <a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a>, <a href=\"#33\" color=\"#1A5FB4\"><u>33</u></a>, <a href=\"#51\" color=\"#1A5FB4\"><u>51</u></a>",
 "<a href=\"#20\" color=\"#1A5FB4\"><u>20</u></a>, <a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a>, <a href=\"#33\" color=\"#1A5FB4\"><u>33</u></a>, <a href=\"#51\" color=\"#1A5FB4\"><u>51</u></a>"
 ],
+"c3186b66af0e": [
+"<b>Règle de trois</b> : nouvelle longueur = longueur actuelle × fréquence mesurée / fréquence voulue. Exemple : brins de 51 cm qui résonnent à 140 MHz, pour 145 MHz : 51 × 140 / 145 = 49,2 cm.",
+"<b>Rule of three</b>: new length = current length × measured frequency / wanted frequency. Example: 51 cm elements resonating at 140 MHz, for 145 MHz: 51 × 140 / 145 = 49.2 cm."
+],
 "c3197bdf958c": [
 "Temp 433",
 "Temp 433"
@@ -35814,6 +36042,10 @@
 "c5847570217a": [
 "1N4007 (1 A, 1000 V), 1N5408 (3 A)",
 "1N4007 (1 A, 1000 V), 1N5408 (3 A)"
+],
+"c58c698153e5": [
+"Gain ou perte en dB entre CH0 et CH1",
+"Gain or loss in dB between CH0 and CH1"
 ],
 "c59527761a5d": [
 "En cas de problème d'installation, installe d'abord le firmware N7SIX pour remettre la mémoire à zéro.",
@@ -37411,6 +37643,10 @@
 "Son",
 "Sound"
 ],
+"ce01eb30bb43": [
+"Accessoires livrés",
+"Supplied accessories"
+],
 "ce09862ef3e2": [
 "Les firmwares du guide",
 "The firmwares in this guide"
@@ -38091,6 +38327,10 @@
 "Dans la façon la plus « avancée », on fait tout de même, mais au lieu d'enrouler le fil aux points de jonction avec les rayons, on y écarte les brins pour faire un passage, qu'on enfile sur le rayon.",
 "In the most “advanced” way, you do the same, but instead of winding the wire at the junction points with the spokes, you spread the strands there to make a passage, which you slide onto the spoke."
 ],
+"d20ba5a9a536": [
+"Utiliser le NanoVNA",
+"Using the NanoVNA"
+],
 "d20d0328ab4a": [
 "Lissage",
 "Smoothing"
@@ -38335,6 +38575,10 @@
 "Les formulaires : message général ICS-213, radiogramme ARRL, modèles à soi ; vérifie que le message reçu est complet",
 "The forms: ICS-213 general message, ARRL radiogram, your own templates; checks that the received message is complete"
 ],
+"d36f91a89109": [
+"<b>En bref.</b> Un tore est un anneau de poudre de fer (cœurs « T », peints) ou de ferrite (cœurs « FT », gris). On y enroule du fil émaillé pour faire une bobine, un transformateur ou un choke. Chaque tore a une valeur <b>AL</b> donnée par le fabricant : elle suffit pour calculer le nombre de spires. Les valeurs de cette fiche sont calculées à partir des AL publiés et des règles usuelles ; elles se vérifient toujours au NanoVNA (fiche 64), car la tolérance d'un tore atteint ±20 % en ferrite.",
+"<b>In short.</b> A toroid is a ring of iron powder (“T” cores, painted) or ferrite (“FT” cores, gray). You wind enameled wire on it to make a coil, a transformer or a choke. Each toroid has an <b>AL</b> value given by the maker: it is all you need to work out the number of turns. The values on this sheet are calculated from the published AL values and the usual rules; always check them with a NanoVNA (sheet 64), because the tolerance of a toroid can reach ±20% for ferrite."
+],
 "d374d1f64e14": [
 "868 MHz",
 "868 MHz"
@@ -38502,6 +38746,10 @@
 "d4887a7bfbaf": [
 "Les firmwares modifiés se flashent : UV-K5, K5(8), K5+ avec k5prog-win (version 1.26 conseillée) ; UV-K5+ (avec port Type-C) avec k5tools.",
 "Modified firmwares are flashed: UV-K5, K5(8), K5+ with k5prog-win (version 1.26 recommended); UV-K5+ (with Type-C port) with k5tools."
+],
+"d48ab1388aeb": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (début du fichier). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Pages of this annex. <b>Book</b>: sheets 1 to 64, DIY01 to DIY21, R01 and R02, credits (start of the file). <b>List of changes</b>: EN-listofchange-OBRadio.pdf."
 ],
 "d49006c59229": [
 "QRX",
@@ -39463,6 +39711,10 @@
 "<font size=\"6\">BS</font> <font size=\"5.6\" color=\"#6B6B7B\">8</font>",
 "<font size=\"6\">BS</font> <font size=\"5.6\" color=\"#6B6B7B\">8</font>"
 ],
+"d99757355f03": [
+"Longueur électrique d'un câble, filtres",
+"Electrical length of a cable, filters"
+],
 "d998f0883ddb": [
 "Ce qu'on entend",
 "What you hear"
@@ -39958,6 +40210,10 @@
 "dc4a905e1f5e": [
 "Plusieurs sections superposées ; 5/8 λ = 178 / f",
 "Several stacked sections; 5/8 λ = 178 / f"
+],
+"dc537b03960f": [
+"6. Filtres, chokes, bobines et condensateurs",
+"6. Filters, chokes, coils and capacitors"
 ],
 "dc557f1e81d8": [
 "29. LNA_hi",
@@ -40859,6 +41115,10 @@
 "Champ",
 "Field"
 ],
+"e14c0ecf3d6e": [
+"<b>Vérifie</b> : rebranche LOAD, l'abaque doit montrer un point au centre et le ROS 1,0 ; avec SHORT, un point à gauche ; avec OPEN, un point à droite.",
+"<b>Check</b>: reconnect LOAD, the chart must show a dot in the centre and SWR 1.0; with SHORT, a dot on the left; with OPEN, a dot on the right."
+],
 "e154a928b45d": [
 "Beacon (émission)",
 "Beacon (TX)"
@@ -40918,6 +41178,10 @@
 "e18c18c0e748": [
 "Le pont (à gauche) et les tensions (à droite) : 12 V alternatifs, puis le pont (crête moins 1,4 V), puis le lissage par 4700 µF avec 1 A tiré : il reste environ 2 V d'ondulation.",
 "The bridge (left) and the voltages (right): 12 V AC, then the bridge (peak minus 1.4 V), then smoothing by 4700 µF with 1 A drawn: about 2 V of ripple remains."
+],
+"e1974a68e2f0": [
+"Décapeur thermique, perceuse et forets de 1 mm, NanoVNA (fiche 64)",
+"Heat gun, drill and 1 mm bits, NanoVNA (sheet 64)"
 ],
 "e199a58f5fa8": [
 "518 kHz (anglais, international) ; 490 kHz (langue nationale) ; 4209,5 kHz (HF, transmissions complémentaires)",
@@ -41951,6 +42215,10 @@
 "Foxtrot",
 "Foxtrot"
 ],
+"e737ff0a9339": [
+"<b>Mesurer son antenne : le NanoVNA.</b> Le <b>NanoVNA</b>, petit analyseur de réseau portable et peu cher, trace en quelques secondes la courbe d'adaptation d'une antenne : fréquence de résonance, ROS et impédance. On coupe, on mesure, on corrige. Calibrage, réglage d'une antenne, mesure d'un câble, d'un filtre ou d'un choke, abaque de Smith et précautions : <b>fiche 64</b>.",
+"<b>Measuring your antenna: the NanoVNA.</b> The <b>NanoVNA</b>, a small, cheap, portable network analyser, plots an antenna's matching curve in a few seconds: resonant frequency, SWR and impedance. Cut, measure, correct. Calibration, tuning an antenna, measuring a cable, a filter or a choke, the Smith chart and precautions: <b>sheet 64</b>."
+],
 "e738c7d89afb": [
 "Echo",
 "Echo"
@@ -42735,6 +43003,10 @@
 "Cycle de 450 ms : un bloc de 210 ms (3 caractères), puis 240 ms de silence pendant lesquels l'autre station répond par un signal de 70 ms",
 "450 ms cycle: a 210 ms block (3 characters), then 240 ms of silence during which the other station answers with a 70 ms signal"
 ],
+"ebb538ead482": [
+"<b>Pour S11</b> : CAL, RESET, CALIBRATE, puis OPEN (rien ou l'étalon ouvert), SHORT (court-circuit), LOAD (50 Ω), chacun suivi de son bouton.",
+"<b>For S11</b>: CAL, RESET, CALIBRATE, then OPEN (nothing or the open standard), SHORT (short circuit), LOAD (50 Ω), each followed by its button."
+],
 "ebb9daa6f4f8": [
 "À l'oreille, sur le waterfall",
 "To the ear, on the waterfall"
@@ -42835,6 +43107,10 @@
 "2 à 4 ; 0 pour les signaux très faibles",
 "2 to 4; 0 for very weak signals"
 ],
+"ec3675759b0e": [
+"Régler une antenne, comparer à la radio",
+"Tune an antenna, compare with the radio"
+],
 "ec38baf6bdc5": [
 "<b>Fréquences pour s'entraîner</b> : CW autour de 7030 kHz, BLU (LSB) autour de 7090 kHz, FT8 sur 7074 kHz (fiche 11).",
 "<b>Frequencies to practice on</b>: CW around 7030 kHz, SSB (LSB) around 7090 kHz, FT8 on 7074 kHz (sheet 11)."
@@ -42870,6 +43146,10 @@
 "ec5ed6f8dadd": [
 "Position au sol",
 "Surface position"
+],
+"ec620b3b4721": [
+"<b>Choke de gaine</b> : branche le choke en série entre CH0 et CH1 (l'âme d'un côté, la tresse de l'autre, ou une seule spire de fil) et lis l'atténuation A en dB. Impédance du choke ≈ 100 × (10<super>A/20</super> − 1) Ω : 20 dB donnent environ 900 Ω. Vise au moins 1000 Ω sur toute la bande.",
+"<b>Common-mode choke</b>: connect the choke in series between CH0 and CH1 (centre conductor on one side, braid on the other, or a single wire through it) and read the attenuation A in dB. Choke impedance ≈ 100 × (10<super>A/20</super> − 1) Ω: 20 dB gives about 900 Ω. Aim for at least 1000 Ω over the whole band."
 ],
 "ec6472de3478": [
 "10 %",
@@ -43222,6 +43502,10 @@
 "ee3f999623e5": [
 "CLIENT_MUTE",
 "CLIENT_MUTE"
+],
+"ee430972114c": [
+"<b>En bref.</b> Cette fiche décrit une radio à <b>composants discrets</b> (transistors, diodes, bobines) qui reçoit l'AM, les <b>ondes courtes</b> et la <b>BLU</b> (USB / LSB, SSB) ou le <b>CW</b>. La BLU et le CW se reçoivent par <b>conversion directe</b> : un oscillateur local (VFO) tombe presque sur la fréquence du signal, le mélange donne directement le son. La <b>FM</b> n'est pas traitée en discret (détection et filtres FI trop délicats pour un montage sans mesures) : utilise la radio de la fiche DIY13. Les valeurs sont des exemples à régler avec un récepteur de contrôle et, si possible, un NanoVNA (fiche 64) ou un fréquencemètre.",
+"<b>In short.</b> This sheet describes a radio built from <b>discrete components</b> (transistors, diodes, coils) that receives AM, <b>shortwave</b> and <b>SSB</b> (USB / LSB) or <b>CW</b>. SSB and CW are received by <b>direct conversion</b>: a local oscillator (VFO) sits almost on the signal frequency, and mixing gives the sound directly. <b>FM</b> is not covered with discrete parts (detection and IF filters are too tricky for a build without test gear): use the radio in sheet DIY13. The values are examples, to be adjusted with a check receiver and, if possible, a NanoVNA (sheet 64) or a frequency counter."
 ],
 "ee592d662668": [
 "Réglages d'usine de la partie radio, propres à chaque exemplaire",
@@ -43578,6 +43862,10 @@
 "f01b859b32a7": [
 "44,0 / 87,9 / 132 cm",
 "44.0 / 87.9 / 132 cm"
+],
+"f01cd91eaeff": [
+"<b>Résonance juste mais ROS élevé</b> : c'est l'impédance qui ne va pas (R loin de 50 Ω sur l'abaque). Change l'angle des radiaux ou des brins, ou ajoute une adaptation (balun, unun, fiche DIY02).",
+"<b>Right resonance but high SWR</b>: the impedance is wrong (R far from 50 Ω on the chart). Change the angle of the radials or elements, or add matching (balun, unun, sheet DIY02)."
 ],
 "f01f8f1c15d8": [
 "41. F_Corr",
@@ -45127,6 +45415,10 @@
 "Lumières alignées sur l'axe, avant le seuil",
 "Lights lined up on the centerline, before the threshold"
 ],
+"f87320bf2e6c": [
+"<b>En bref.</b> Le <b>NanoVNA</b> est un petit analyseur de réseau vectoriel (VNA) portable, peu cher, avec écran tactile et batterie. Il envoie un signal très faible, balaie une plage de fréquences et mesure ce qui revient (<b>S11</b>, réflexion) et ce qui passe (<b>S21</b>, transmission). C'est l'outil des fiches d'antennes (DIY01 à DIY10), des baluns et chokes (DIY02), des tores (fiche 58) et des circuits accordés (fiche 53) : on coupe, on mesure, on corrige.",
+"<b>In short.</b> The <b>NanoVNA</b> is a small, cheap, portable vector network analyser (VNA) with a touch screen and a battery. It sends a very weak signal, sweeps a range of frequencies and measures what comes back (<b>S11</b>, reflection) and what passes through (<b>S21</b>, transmission). It is the tool for the antenna sheets (DIY01 to DIY10), baluns and chokes (DIY02), toroids (sheet 58) and tuned circuits (sheet 53): cut, measure, correct."
+],
 "f877b6ccb357": [
 "Fil de λ/2 sur la bande basse, unun 49:1, multi-bande (harmoniques)",
 "λ/2 wire on the lowest band, 49:1 unun, multi-band (harmonics)"
@@ -45918,6 +46210,10 @@
 "fd1b66ecdf73": [
 "Variantes décrites ici avec nos propres mots, d'après les principes classiques du récepteur à conversion directe. Pour aller plus loin : qrpedia.com (rubriques Receivers et RX front ends) et <i>Experimental Methods in RF Design</i> (ARRL).",
 "Variants described here in our own words, based on the classic principles of the direct-conversion receiver. To go further: qrpedia.com (Receivers and RX front ends sections) and <i>Experimental Methods in RF Design</i> (ARRL)."
+],
+"fd1c5138f2cb": [
+"<b>Résonance trop basse</b> : l'antenne est trop longue, raccourcis. <b>Trop haute</b> : trop courte, rallonge (ou prévois-la un peu longue au départ).",
+"<b>Resonance too low</b>: the antenna is too long, shorten it. <b>Too high</b>: too short, lengthen it (or make it a little long to start with)."
 ],
 "fd3227588eaf": [
 "Données de flotte",

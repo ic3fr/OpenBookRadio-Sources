@@ -13,7 +13,7 @@ def story():
     s += [Note("En bref.",
                "Un <b>pont</b> compare l'antenne à une résistance de 50 Ω. Si l'antenne fait exactement 50 Ω, le pont est <b>équilibré</b> et le multimètre lit 0 V. "
                "Plus l'antenne s'éloigne de 50 Ω, plus la tension monte. On s'en sert pour <b>régler la longueur</b> d'une antenne (fiches DIY01 à DIY10) : on coupe, on mesure, on recommence. "
-               "Le pont ne remplace pas un NanoVNA (fiche 1) : il ne dit pas si l'antenne est trop longue ou trop courte, seulement si elle est bien réglée.")]
+               "Le pont ne remplace pas un NanoVNA (fiche 64) : il ne dit pas si l'antenne est trop longue ou trop courte, seulement si elle est bien réglée.")]
     s += [Sp(2), Img("pont_ros.png", width=FW * 0.92, max_h=80 * mm,
                      caption="Schéma dessiné pour ce guide. R1 et R3 forment un diviseur par deux ; R2 et l'antenne aussi. Tant que l'antenne fait 50 Ω, B et C sont à la même tension.")]
     s += [H("Le matériel")]

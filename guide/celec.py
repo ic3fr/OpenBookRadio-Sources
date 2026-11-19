@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Chapitre 9 « Aller plus loin » : électronique pratique (fiches 52 à 63)."""
+"""Chapitre 9 « Aller plus loin » : électronique pratique (fiches 52 à 64)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 import importlib
@@ -75,7 +75,7 @@ def f39():
     ])
     s += [H("Petite expérience")]
     s += [P("Monte la partie « à cristal » de la radio AM de la fiche DIY11 : antenne, bobine, condensateur variable, diode et écouteur. Tourne lentement le condensateur : chaque station n'apparaît que sur une petite plage, "
-            "c'est la courbe de résonance. Avec un NanoVNA (fiche 1), on voit aussi le creux ou le pic de résonance d'un circuit LC et sa largeur.")]
+            "c'est la courbe de résonance. Avec un NanoVNA (fiche 64), on voit aussi le creux ou le pic de résonance d'un circuit LC et sa largeur.")]
     return s
 
 
@@ -253,12 +253,12 @@ def f45():
     s += [H("Autres mesures utiles")]
     s += [Tab([
         ["Mesure", "Outil", "Fiche"],
-        ["Adaptation d'une antenne (ROS, impédance)", "NanoVNA", "1"],
+        ["Adaptation d'une antenne (ROS, impédance)", "NanoVNA", "64"],
         ["Fréquence d'un oscillateur", "Récepteur de contrôle, clé SDR, fréquencemètre", "3, DIY12"],
         ["Propreté d'une émission", "Clé SDR à distance ou derrière un fort atténuateur, jamais branchée directement", "3"],
         ["Forme d'un signal audio", "Oscilloscope, ou application AF Scope / AF Spectro de la radio", "K17"],
         ["Capacité d'une batterie", "Chargeur-testeur, wattmètre USB", "DIY16, DIY17"],
-        ["Valeur AL d'un tore inconnu", "10 spires, mesure de L au NanoVNA : AL = L (nH) / 100", "58"],
+        ["Valeur AL d'un tore inconnu", "10 spires, mesure de L au NanoVNA : AL = L (nH) / 100", "58, 64"],
     ], [2.6, 4.4, 1.0])]
     return s
 
@@ -297,7 +297,7 @@ def f46():
         ["Fournitures", "Étain de 0,8 mm avec flux, flux en stylo, tresse et pompe à dessouder, gaine thermorétractable"],
         ["Outils à main", "Pince coupante, pince à dénuder, pince plate, tournevis de précision, cutter"],
         ["Contrôle", "Multimètre (fiche 61), loupe ou lampe-loupe, troisième main"],
-        ["Pour aller plus loin", "Décapeur thermique, perceuse et forets de 1 mm, NanoVNA (fiche 1)"],
+        ["Pour aller plus loin", "Décapeur thermique, perceuse et forets de 1 mm, NanoVNA (fiche 64)"],
     ], [2.0, 6.0])]
     s += [Note("Sécurité.", "Lunettes de protection, fumées aspirées ou pièce aérée, fer toujours reposé sur son support. Avec l'étain au plomb, lave-toi les mains après et ne mange pas à l'établi.")]
     return s
@@ -332,6 +332,92 @@ def f47():
     return s
 
 
+def f48():
+    s = Fiche("64", CH, "64", "Utiliser le NanoVNA", "Calibrer, régler une antenne, mesurer un câble, un filtre, un choke ou une bobine, et lire l'abaque de Smith", "pratique")
+    s += [Note("En bref.", "Le <b>NanoVNA</b> est un petit analyseur de réseau vectoriel (VNA) portable, peu cher, avec écran tactile et batterie. Il envoie un signal très faible, "
+               "balaie une plage de fréquences et mesure ce qui revient (<b>S11</b>, réflexion) et ce qui passe (<b>S21</b>, transmission). C'est l'outil des fiches d'antennes "
+               "(DIY01 à DIY10), des baluns et chokes (DIY02), des tores (fiche 58) et des circuits accordés (fiche 53) : on coupe, on mesure, on corrige."),
+          Sp(2),
+          Img("nanovna_setup.png", width=FW, max_h=70 * mm, caption="Montage de mesure (à gauche) et abaque de Smith (à droite) : plus la courbe passe près du centre (50 Ω), mieux l'antenne est adaptée.")]
+    s += [H("L'appareil")]
+    s += [Tab([
+        ["Élément", "Rôle"],
+        ["Voie CH0 (PORT 1)", "Émet le signal de mesure et mesure la réflexion S11 : antenne, charge, bobine, câble ouvert ou en court-circuit"],
+        ["Voie CH1 (PORT 2)", "Reçoit seulement : mesure la transmission S21 de CH0 vers CH1 (filtre, atténuateur, câble, choke)"],
+        ["Plage", "Selon le modèle, de quelques dizaines de kHz à 0,9, 1,5, 3 GHz ou plus ; au-dessus de 300 MHz, les modèles d'origine mesurent sur des harmoniques et la précision baisse"],
+        ["Accessoires livrés", "Étalons OPEN, SHORT et LOAD (50 Ω) en SMA, deux câbles courts, un raccord SMA femelle-femelle (THRU)"],
+        ["Firmware", "Libres : celui d'origine et des variantes plus complètes (par exemple celui de DiSlord pour les modèles H et H4), mises à jour par USB"],
+    ], [2.2, 5.8])]
+    s += [H("1. Régler la plage, puis calibrer")]
+    s += Bul([
+        "<b>Plage d'abord</b> : STIMULUS, START et STOP (ou CENTER et SPAN). Le calibrage ne vaut que pour cette plage : change-la, recalibre (ou rappelle un calibrage enregistré).",
+        "<b>Au bout du câble</b> : visse les étalons à l'endroit où se branchera l'antenne, pas sur l'appareil. Le câble fait alors partie du calibrage et disparaît de la mesure.",
+        "<b>Pour S11</b> : CAL, RESET, CALIBRATE, puis OPEN (rien ou l'étalon ouvert), SHORT (court-circuit), LOAD (50 Ω), chacun suivi de son bouton.",
+        "<b>Pour S21 en plus</b> : ISOLN (une charge 50 Ω sur chaque voie, ou CH1 seul en charge), puis THRU (les deux câbles reliés par le raccord), puis DONE.",
+        "<b>Enregistre</b> : SAVE 0 à 4 (selon le firmware) ; note dans les notes personnelles quelle mémoire correspond à quelle bande.",
+        "<b>Vérifie</b> : rebranche LOAD, l'abaque doit montrer un point au centre et le ROS 1,0 ; avec SHORT, un point à gauche ; avec OPEN, un point à droite.",
+    ])
+    s += [H("2. Choisir l'affichage")]
+    s += [Tab([
+        ["Format (DISPLAY, FORMAT)", "Ce qu'on lit", "Sert à"],
+        ["LOGMAG sur S11", "Perte de retour en dB : plus le creux est profond, mieux c'est", "Trouver la résonance d'une antenne"],
+        ["SWR", "Le ROS directement", "Régler une antenne, comparer à la radio"],
+        ["SMITH", "Impédance complète R + jX, avec L ou C au marqueur", "Comprendre pourquoi une antenne est mal adaptée"],
+        ["RESISTANCE, REACTANCE", "R et X séparés", "Repérer X = 0 (résonance), mesurer une bobine"],
+        ["LOGMAG sur S21", "Gain ou perte en dB entre CH0 et CH1", "Filtres, câbles, chokes, atténuateurs"],
+        ["PHASE, DELAY", "Phase et retard de groupe", "Longueur électrique d'un câble, filtres"],
+    ], [2.2, 3.2, 2.6])]
+    s += [P("Les <b>marqueurs</b> (MARKER) donnent la valeur exacte à une fréquence ; MARKER, SEARCH, MINIMUM place le marqueur au fond du creux.", st_cap)]
+    s += [H("3. Lire le résultat")]
+    s += [Tab([
+        ["Perte de retour (S11)", "ROS", "Puissance réfléchie", "Appréciation"],
+        ["−20 dB", "1,22", "1 %", "excellent"],
+        ["−14 dB", "1,50", "4 %", "très bon"],
+        ["−9,5 dB", "2,0", "11 %", "acceptable"],
+        ["−6 dB", "3,0", "25 %", "à corriger : la radio peut réduire sa puissance ou chauffer"],
+    ], [2.0, 1.2, 2.0, 2.8])]
+    s += Bul([
+        "<b>Abaque de Smith</b> : le centre vaut 50 Ω ; l'axe horizontal est la résistance pure (0 Ω à gauche, infini à droite) ; la moitié haute est inductive (X positif), la moitié basse capacitive (X négatif). La courbe coupe l'axe horizontal à la résonance.",
+        "<b>Un bon ROS ne dit pas tout</b> : il ne dit rien du gain ni du rayonnement. Une charge fictive de 50 Ω donne un ROS parfait et ne rayonne rien.",
+    ])
+    s += [Img("nanovna_s11.png", width=FW, max_h=64 * mm)]
+    s += [CondPageBreak(60 * mm), H("4. Régler une antenne")]
+    s += Bul([
+        "Balaie large (par exemple 100 à 200 MHz pour une antenne 2 m), repère le creux de S11, puis resserre la plage autour.",
+        "<b>Résonance trop basse</b> : l'antenne est trop longue, raccourcis. <b>Trop haute</b> : trop courte, rallonge (ou prévois-la un peu longue au départ).",
+        "<b>Règle de trois</b> : nouvelle longueur = longueur actuelle × fréquence mesurée / fréquence voulue. Exemple : brins de 51 cm qui résonnent à 140 MHz, pour 145 MHz : 51 × 140 / 145 = 49,2 cm.",
+        "Coupe par petits pas et remesure : un millimètre compte en VHF et en UHF.",
+        "<b>Résonance juste mais ROS élevé</b> : c'est l'impédance qui ne va pas (R loin de 50 Ω sur l'abaque). Change l'angle des radiaux ou des brins, ou ajoute une adaptation (balun, unun, fiche DIY02).",
+        "<b>La courbe bouge quand tu touches le câble</b> : du courant circule sur la gaine. Ajoute un choke au point d'alimentation (fiche DIY02).",
+        "Mesure l'antenne à sa place, dégagée, loin de ton corps et des objets métalliques : elle se décale dès qu'on l'approche.",
+    ])
+    s += [H("5. Mesurer un câble coaxial")]
+    s += Bul([
+        "<b>Facteur de vélocité</b> : laisse le bout du câble ouvert et cherche la plus basse fréquence où l'impédance tombe au minimum (point à gauche de l'abaque) : le câble fait alors λ/4. "
+        "Facteur = 4 × longueur (m) × fréquence (MHz) / 300. Exemple : 2,00 m de RG58 donnent un minimum vers 24,7 MHz, soit 4 × 2 × 24,7 / 300 = 0,66.",
+        "<b>Couper un quart d'onde ou une ligne d'adaptation</b> : longueur = 75 × facteur / fréquence (MHz). Coupe un peu long, mesure, raccourcis.",
+        "<b>Pertes</b> : avec un calibrage THRU, branche le câble entre CH0 et CH1 et lis S21 en dB. Sans CH1 : bout ouvert, la perte du câble vaut la moitié de la perte de retour lue.",
+        "<b>Défaut ou longueur inconnue</b> : la fonction TDR (dans certains firmwares et dans NanoVNA-Saver) indique à quelle distance se trouve une coupure ou un court-circuit.",
+    ])
+    s += [H("6. Filtres, chokes, bobines et condensateurs")]
+    s += Bul([
+        "<b>Filtre</b> : calibrage complet, filtre entre CH0 et CH1, S21 en LOGMAG. Lis la bande passante à −3 dB et l'atténuation hors bande (fiches 53 et 58).",
+        "<b>Choke de gaine</b> : branche le choke en série entre CH0 et CH1 (l'âme d'un côté, la tresse de l'autre, ou une seule spire de fil) et lis l'atténuation A en dB. "
+        "Impédance du choke ≈ 100 × (10<super>A/20</super> − 1) Ω : 20 dB donnent environ 900 Ω. Vise au moins 1000 Ω sur toute la bande.",
+        "<b>Bobine ou condensateur</b> : composant sur CH0, à une fréquence basse devant sa résonance ; le marqueur en abaque de Smith affiche L ou C. Pour l'AL d'un tore : 10 spires, AL = L (nH) / 100 (fiche 58).",
+        "<b>Circuit LC, quartz</b> : le creux ou le pic de résonance donne la fréquence, sa largeur donne le facteur de qualité (fiche 53).",
+    ])
+    s += [H("Sur ordinateur : NanoVNA-Saver")]
+    s += [P("Logiciel libre (Windows, macOS, Linux), relié en USB : grands graphiques, plus de points de mesure, calibrage depuis l'ordinateur, superposition de plusieurs courbes "
+            "(avant et après une coupe), export en fichiers Touchstone (.s1p, .s2p) que d'autres logiciels savent lire, et TDR.")]
+    s += [Note("Précautions.", "<b>Ne branche jamais</b> le NanoVNA sur une antenne ou une ligne reliée à un émetteur, ni à la sortie d'une radio : quelques milliwatts suffisent à détruire ses entrées ; "
+               "pour mesurer un émetteur, il faut un atténuateur de puissance adapté, et ce n'est pas le rôle de cet appareil. <b>Électricité statique</b> : une antenne extérieure "
+               "ou un long fil se chargent ; décharge-les (court-circuit de l'âme à la tresse, ou à la terre) avant de les brancher. Pas de tension continue sur les voies. "
+               "Serre les SMA à la main, sans forcer. Les copies de mauvaise qualité existent : vérifie ton appareil avec une charge 50 Ω connue.")]
+    s += [Sp(2)] + NotesBox(3, "Notes personnelles (mémoires de calibrage, plages par bande, mesures de tes antennes)")
+    return s
+
+
 def story():
     import c_tores
     importlib.reload(c_tores)
@@ -347,6 +433,6 @@ def story():
     for f in (f40, f41):
         s += f()
     s += c_tores.story()
-    for f in (f43, f44, f45, f46, f47):
+    for f in (f43, f44, f45, f46, f47, f48):
         s += f()
     return s

@@ -138,20 +138,9 @@ def story():
     ])
 
     # ------------------------------------------------------------------ FICHE 2
-    s += [CondPageBreak(100 * mm), H("Mesurer son antenne : le NanoVNA"),
-          Note("En bref.", "Le <b>NanoVNA</b> est un petit analyseur de réseau vectoriel portable, peu cher. Branché sur l'antenne, il trace en quelques secondes sa <b>courbe d'adaptation</b> sur une plage de fréquences : on voit où elle résonne, quel est son ROS et son impédance, sans émettre de puissance. "
-               "C'est l'outil des fiches d'antennes (fiches DIY01 à DIY10) et des baluns (fiche DIY02) : on coupe, on mesure, on corrige."),
-          Sp(2),
-          Img("nanovna_setup.png", width=FW, max_h=70 * mm, caption="Montage de mesure (à gauche) et abaque de Smith (à droite) : plus la courbe passe près du centre (50 Ω), mieux l'antenne est adaptée."),
-          Img("nanovna_s11.png", width=FW, max_h=64 * mm)]
-    s += Bul([
-        "<b>Ce qu'il mesure</b> : sur la voie CH0, le coefficient de réflexion S11 (perte de retour en dB, ROS, impédance R + jX, abaque de Smith) ; entre CH0 et CH1, la transmission S21 (filtres, atténuateurs, câbles). La plage dépend du modèle (de quelques dizaines de kHz à 1,5 GHz sur les modèles courants NanoVNA-H et H4, davantage sur les versions plus chères).",
-        "<b>Calibrage</b> : avant chaque série de mesures, calibre sur la plage utilisée avec OPEN (rien), SHORT (court-circuit) et LOAD (50 Ω), <b>au bout du câble</b> que tu emploies. Change de plage ou de câble : recalibre.",
-        "<b>Régler une antenne</b> : balaie large, repère le creux de S11 (le ROS le plus bas), puis raccourcis les brins pour monter en fréquence ou rallonge-les pour descendre. Un millimètre compte en VHF et UHF.",
-        "<b>Lire le résultat</b> : un ROS inférieur à 2 (S11 sous −9,5 dB) est acceptable, inférieur à 1,5 très bon. Un bon ROS ne dit rien du gain ni du rayonnement : une charge fictive de 50 Ω donne un ROS parfait.",
-        "<b>Précautions</b> : écarte l'antenne des objets et de ton corps pendant la mesure ; ajoute un choke (fiche DIY02) si la courbe change quand tu touches le câble ; ne branche jamais le NanoVNA sur une antenne reliée à un émetteur en marche.",
-        "<b>Logiciels</b> : NanoVNA-Saver sur ordinateur permet de sauvegarder les courbes, de les superposer et d'exporter les fichiers.",
-    ])
+    s += [Sp(2), Note("Mesurer son antenne : le NanoVNA.", "Le <b>NanoVNA</b>, petit analyseur de réseau portable et peu cher, trace en quelques secondes la courbe d'adaptation d'une antenne : "
+               "fréquence de résonance, ROS et impédance. On coupe, on mesure, on corrige. Calibrage, réglage d'une antenne, mesure d'un câble, d'un filtre ou d'un choke, "
+               "abaque de Smith et précautions : <b>fiche 64</b>.")]
     s += [P("Pour approfondir : la résonance d'un circuit et d'une antenne (fiche 53), les décibels et la puissance (fiche 52).", st_cap)]
     s += Fiche("2", 0, "2", "Réglages d'écoute", "Modes, bande passante, squelch, gain et branchement audio", "valeurs de mémoire")
     s += [H("Les réglages qui font la différence"), Tab([

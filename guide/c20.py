@@ -59,7 +59,7 @@ def story():
                "Cette fiche décrit une radio à <b>composants discrets</b> (transistors, diodes, bobines) qui reçoit l'AM, les <b>ondes courtes</b> et la <b>BLU</b> (USB / LSB, SSB) ou le <b>CW</b>. "
                "La BLU et le CW se reçoivent par <b>conversion directe</b> : un oscillateur local (VFO) tombe presque sur la fréquence du signal, le mélange donne directement le son. "
                "La <b>FM</b> n'est pas traitée en discret (détection et filtres FI trop délicats pour un montage sans mesures) : utilise la radio de la fiche DIY13. "
-               "Les valeurs sont des exemples à régler avec un récepteur de contrôle et, si possible, un NanoVNA ou un fréquencemètre (fiche 1).")]
+               "Les valeurs sont des exemples à régler avec un récepteur de contrôle et, si possible, un NanoVNA (fiche 64) ou un fréquencemètre.")]
     s += [Sp(3), H("Architecture générale"), Img("multi_blocs.png", width=FW * 0.8, max_h=70 * mm, caption="Une seule antenne, trois voies : AM, ondes courtes en conversion directe, FM par module séparé.")]
     s += [H("Voie ① : AM"), P("C'est la radio de la fiche DIY11, avec une bobine et un condensateur variable adaptés aux ondes moyennes. Elle sert de premier étage de contrôle : si l'AM marche, l'amplificateur audio est bon.")]
     s += [H("Voie ② : ondes courtes, BLU et CW"), Img("vfo_schema.png", width=FW * 0.6, max_h=66 * mm, caption="Oscillateur Colpitts à JFET : L1 et C5 fixent la fréquence ; C1 et C2 donnent la réaction.")]
