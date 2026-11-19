@@ -265,3 +265,11 @@
 - K11, K02, K03, AltFw, cnum (POCSAG Scan 2.1F), crédits mis à jour. FR : 1575 renvois, 0 faux, 0 cassés ; EN : 1577, 0 faux, 0 cassés.
 - Les zips V7.0 déjà envoyés ont un kit Falcon incohérent (bins 3.x) : à régénérer avec les nouvelles langues.
 - 19/11 : UV Studio 2.7.0 (18/11 au soir : édition Service au catalogue, réorganisation des applis sans perte de réglages, ChannelBook dans Tools) : fiche 8, K07, kit. Kit UV Studio au tag uvstudio-v2.7.0. Régénération des zips V7.0 FR et EN (kit Falcon 4.0.0).
+
+## 19/11/2026 — Version portugaise V7.0
+- Traduction portugaise (portugais d'Europe, tutoiement) terminée : 61 lots, textes Falcon 4.0.0, UV Studio 2.7.0 et livret AltFw ; mots identiques en anglais mais à traduire en portugais repris un par un.
+- Chaîne ouverte au portugais : `bash tools/build_release_v7.sh V7.0 SORTIE --lg pt`, puis `tools/kit_build.py SORTIE pt` et `tools/kit_firmwares.py SORTIE pt`.
+- Images : pas encore d'images portugaises, ce sont les images anglaises (imgs_en_all). Kit : CSV des fréquences et LEIA-ME en portugais ; VSISA et DIY13Pgm gardent leur LISEZMOI français.
+- Couvertures : cover_img_pt.png (OBR_COVER_IMG=1 tools/covers_all.py Pt …) et covers/cover_epub_overlay_pt.png, dans le dossier de travail.
+- Liens : AIO 1575 vérifiés, 0 faux, 0 cassé ; T1 1004 ; T2 34 ; T4 14. Aucune mise à jour de firmware, d'application ou d'UV Studio depuis la génération Fr / En.
+- Couverture des livrets anglais (tr/en.py) remise à jour pour la V7 ; le zip En déjà envoyé a encore l'ancienne phrase (« V4.0, sheets A17 to A21b ») en page 2 du T3.
