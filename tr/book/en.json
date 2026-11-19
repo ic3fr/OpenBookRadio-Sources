@@ -9667,6 +9667,10 @@
 "DF",
 "DF"
 ],
+"3332f64284f4": [
+"<b>F4HWN v7.0.0</b> (18 novembre) : deux éditions seulement, Fusion (avec les applications overlay, 64 emplacements, 49 applications) et Service (AirCopy, Beam, sauvegarde de la flash, retour au firmware d'usine) ; Labs, FieldOps et Transfer arrêtées ; flash uniquement avec UV Studio à jour (2.7.0), ressources comprises. Sonic V76 et V77 SPOC (balayage POCSAG). IOTCU 7.0.0 b00. Pack de Dim0s : dossier F4HWN v7.0.0 avec les applications officielles et 22 applications des utilisateurs. Falcon 4.0.0 (19 novembre : SKIP MEM, POCSAG Scan, API niveau 4, nouvelle mémoire externe). Rien de neuf pour GOGUFW, Brass, N7SIX, F4HWN 8K, deltafw, Karina, HAWK",
+"<b>F4HWN v7.0.0</b> (18 November): only two editions, Fusion (with the overlay apps, 64 slots, 49 apps) and Service (AirCopy, Beam, flash backup, return to the factory firmware); Labs, FieldOps and Transfer discontinued; flashing only with an up-to-date UV Studio (2.7.0), resources included. Sonic V76 and V77 SPOC (POCSAG scan). IOTCU 7.0.0 b00. Dim0s pack: F4HWN v7.0.0 folder with the official apps and 22 user apps. Falcon 4.0.0 (19 November: SKIP MEM, POCSAG Scan, API level 4, new external memory). Nothing new for GOGUFW, Brass, N7SIX, F4HWN 8K, deltafw, Karina, HAWK"
+],
 "33452a4cd3fb": [
 "Sous-ton du signal reçu (s'il y en a un).",
 "Subtone of the received signal (if there is one)."
