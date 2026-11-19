@@ -319,6 +319,10 @@
 "<b>Créer ou modifier une bande.</b> En mode BAND du Spectre ou de la Sentinelle, Long MENU dans la sélection propose EDIT BND, NEW BND et DEL BND. Les mêmes actions s'ouvrent avec F + MENU sur les mémoires 4067 à 4096, qui contiennent les 30 définitions de bandes.",
 "<b>Creating or editing a band.</b> In BAND mode of the Spectrum or the Sentinel, Long MENU in the selection offers EDIT BND, NEW BND and DEL BND. The same actions open with F + MENU on memories 4067 to 4096, which hold the 30 band definitions."
 ],
+"01cb3f879dfa": [
+"Tchéquie",
+"Czechia"
+],
 "01cd76f022db": [
 "Saint-Martin",
 "Saint-Martin"
@@ -6007,6 +6011,10 @@
 "C1, C2",
 "C1, C2"
 ],
+"20607c466a6c": [
+"Stations de lancement autour de la France",
+"Launch stations around France"
+],
 "2064cb643caa": [
 "SQL",
 "SQL"
@@ -7622,6 +7630,10 @@
 "293a6081d95b": [
 "Crédits",
 "Credits"
+],
+"2940c9da5c29": [
+"Sources courantes : bulletin du SWPC de la NOAA (SFI, K, rayons X et échelle R), sites de propagation radioamateur (affichage du SFI, de K et de la ligne grise). Les valeurs sont celles de la journée et changent en quelques heures.",
+"Usual sources: NOAA SWPC bulletin (SFI, K, X-rays and R scale), amateur radio propagation sites (showing SFI, K and the grey line). The values are those of the day and change within a few hours."
 ],
 "2942a866e4ca": [
 "560 Ω parcourus par 18 mA : 0,018² × 560 = 0,18 W ; une résistance de 1/4 W suffit juste, 1/2 W est plus sûre",
@@ -12195,6 +12207,10 @@
 "44,0 cm",
 "44.0 cm"
 ],
+"428725925451": [
+"AFSK 1200 bd, GMSK 9600 bd, parfois LoRa ou CW : gr-satellites, SatDump ; le réseau <b>SatNOGS</b> (network.satnogs.org : plus de 4000 stations bénévoles inscrites, près de 500 actives) publie les passages et, pour chaque observation, l'audio, le waterfall et les trames décodées : on y retrouve un passage manqué, et on peut y inscrire sa propre station de réception",
+"AFSK 1200 bd, GMSK 9600 bd, sometimes LoRa or CW: gr-satellites, SatDump; the <b>SatNOGS</b> network (network.satnogs.org: more than 4000 registered volunteer stations, nearly 500 active) publishes the passes and, for each observation, the audio, the waterfall and the decoded frames: you can find a missed pass there, and register your own receiving station"
+],
 "42946dba5824": [
 "NONE, VOLTAGE, PERCENT",
 "NONE, VOLTAGE, PERCENT"
@@ -12282,6 +12298,10 @@
 "42d8335d30ba": [
 "15 novembre 2026",
 "15 November 2026"
+],
+"42d874e5ddae": [
+"<b>KiwiSDR</b> : de 0 à 30 MHz, environ 845 récepteurs publics dont 413 en Europe (relevé de juillet 2026). Carte de tous les récepteurs : <b>rx.linkfanel.net</b> (liste officielle : kiwisdr.com/public). Chaque récepteur n'a que quelques places : la carte montre s'il est libre, occupé ou plein, et la séance peut être limitée dans le temps.",
+"<b>KiwiSDR</b>: 0 to 30 MHz, about 845 public receivers, 413 of them in Europe (survey of July 2026). Map of all the receivers: <b>rx.linkfanel.net</b> (official list: kiwisdr.com/public). Each receiver has only a few slots: the map shows whether it is free, in use or full, and the session may be time-limited."
 ],
 "42d8dc54e015": [
 "Jeu de réflexion : pousser les caisses sur leurs cases",
@@ -14510,6 +14530,10 @@
 "4e7bbeef879f": [
 "SetNFM",
 "SetNFM"
+],
+"4e7ca07b2e78": [
+"<b>Choisir le récepteur</b> : loin de toi pour une station lointaine, près de toi pour une station proche bien propre.",
+"<b>Choosing the receiver</b>: far from you for a distant station, close to you for a clean nearby station."
 ],
 "4e7e54e19191": [
 "La compatibilité du Cardputer Adv n'est pas annoncée par l'auteur tant qu'elle n'a pas été vérifiée sur un vrai appareil.",
@@ -17094,6 +17118,10 @@
 "5bfe58736ce9": [
 "3.6.3 · 9 novembre 2026",
 "3.6.3 · 9 November 2026"
+],
+"5c016a8a14d3": [
+"Écouter avec le récepteur d'un autre : KiwiSDR et WebSDR",
+"Listening with someone else's receiver: KiwiSDR and WebSDR"
 ],
 "5c06c20e8f19": [
 "Pluie / bruine",
@@ -22131,6 +22159,10 @@
 "<font name=\"DVM\">E</font>",
 "<font name=\"DVM\">E</font>"
 ],
+"774493b0357f": [
+"R1 ou plus : HF basses coupées de jour, quelques minutes à une heure ; dès R3, toutes les bandes de jour. Bande muette d'un coup en journée : souvent une éruption, pas une panne",
+"R1 or more: low HF bands cut by day, a few minutes to an hour; from R3, all daytime bands. A band that suddenly goes silent in daytime: often a flare, not a fault"
+],
 "774c1c7fb55d": [
 "Fil de 5 à 30 m, piquet de terre",
 "5 to 30 m of wire, ground stake"
@@ -22394,6 +22426,10 @@
 "7879011745c6": [
 "Jack 3,5 mm",
 "3.5 mm jack"
+],
+"7889c21b83cd": [
+"Toute l'année, surtout tôt le matin et aux maximums des essaims (à un jour près, calendrier IMO) : Quadrantides 3-4/1, Lyrides 22/4, Êta Aquarides 6/5, Perséides 12-13/8, Orionides 21/10, Léonides 17/11, Géminides 14/12",
+"All year round, especially early in the morning and at the peaks of the showers (within a day, IMO calendar): Quadrantids 3-4/1, Lyrids 22/4, Eta Aquariids 6/5, Perseids 12-13/8, Orionids 21/10, Leonids 17/11, Geminids 14/12"
 ],
 "788ea6dc36b2": [
 "868,1 / 868,3 / 868,5 MHz",
@@ -26759,6 +26795,10 @@
 "<b>Le bon modèle</b> : UV-K1 ou UV-K5 V3 (fiche 3). Un firmware de ce guide sur une autre version peut rendre la radio inutilisable.",
 "<b>The right model</b>: UV-K1 or UV-K5 V3 (sheet 3). A firmware from this guide on another version can make the radio unusable."
 ],
+"900c43412b04": [
+"<b>WebSDR</b> : même idée, souvent sur plusieurs bandes à la fois ; le plus connu est celui de l'université de Twente, aux Pays-Bas (websdr.org pour la liste).",
+"<b>WebSDR</b>: the same idea, often on several bands at once; the best known is the one at the University of Twente, in the Netherlands (websdr.org for the list)."
+],
 "900c79080308": [
 "touche latérale 1 · touche latérale 2",
 "side key 1 · side key 2"
@@ -27310,6 +27350,10 @@
 "92af38b3be9e": [
 "11 / 13",
 "11 / 13"
+],
+"92b7a6397cc2": [
+"Éruptions (rayons X)",
+"Flares (X-rays)"
 ],
 "92b882370bdb": [
 "<b>Émettre</b> en WSPR demande une licence radioamateur ; 200 mW suffisent souvent pour être entendu sur un continent.",
@@ -28006,6 +28050,10 @@
 "969a5a911899": [
 "ACARS (fiche 16)",
 "ACARS (sheet 16)"
+],
+"96ab2f7a728e": [
+"Carte des sondes en vol d'après SondeHub (montée, descente ou plafond, par la vitesse verticale) et annuaire de 61 stations de lancement avec leurs heures ; la page d'une station donne la sonde la plus proche, sa distance et sa direction : liveearthviewer.com/balloons",
+"Map of the sondes in flight from SondeHub (rising, falling or floating, from the vertical speed) and a directory of 61 launch stations with their times; a station's page gives the nearest sonde, its distance and its direction: liveearthviewer.com/balloons"
 ],
 "96ae0d6c4e3d": [
 "<a href=\"#12\" color=\"#1A5FB4\"><u>12</u></a>, <a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a>",
@@ -29635,6 +29683,10 @@
 "<b>Découplage</b> : un 100 nF au plus près de chaque circuit intégré, plus 10 à 100 µF sur l'alimentation, évite les ronflements et les oscillations.",
 "<b>Decoupling</b>: a 100 nF as close as possible to each integrated circuit, plus 10 to 100 µF on the supply, prevents hum and oscillation."
 ],
+"a06f68c9f00c": [
+"Classes C, M, X (satellites GOES) ; échelle R de la NOAA : R1 = M1, R3 = X1",
+"Classes C, M, X (GOES satellites); NOAA R scale: R1 = M1, R3 = X1"
+],
 "a08007d8f3e0": [
 "Zone de transition jour-nuit autour de la Terre (le terminateur)",
 "Day-night transition zone around the Earth (the terminator)"
@@ -30322,6 +30374,10 @@
 "a43281bf0899": [
 "Le spectre applique un seuil en dBm en plus de la détection relative ; Sentinel n'utilise que la détection relative. Chaque mode garde ses réglages et ses sélections. Pense à appuyer sur 7 pour garder tes réglages.",
 "The spectrum applies a dBm threshold on top of relative detection; Sentinel only uses relative detection. Each mode keeps its own settings and selections. Remember to press 7 to keep your settings."
+],
+"a436a8a3b349": [
+"<b>Limite</b> : il faut Internet, et le réseau d'un autre. En cas de panne générale, il ne reste que ta propre installation : c'est elle qu'il faut préparer.",
+"<b>Limit</b>: you need the Internet, and somebody else's network. In a general outage, only your own station is left: that is the one to prepare."
 ],
 "a438c8afda9e": [
 "époxy deux composants ou polyuréthane de coulée",
@@ -38395,6 +38451,10 @@
 "Nouveautés 1.4",
 "New in 1.4"
 ],
+"cf16050ec740": [
+"D'après l'annuaire des stations de SondeHub repris par liveearthviewer.com/balloons (lu le 14 juillet 2026) : c'est une sélection, pas la liste complète (les autres sites de Météo-France et Payerne n'y sont pas). Les heures sont celles de l'observation : le ballon part environ une heure avant.",
+"From the SondeHub station directory as used by liveearthviewer.com/balloons (read on 14 July 2026): it is a selection, not the full list (the other Météo-France sites and Payerne are not in it). The times are those of the observation: the balloon leaves about one hour earlier."
+],
 "cf1c85adba54": [
 "Position",
 "Position"
@@ -42875,6 +42935,10 @@
 "Changement de la valeur du registre",
 "Changing the register value"
 ],
+"e77117469a19": [
+"<b>À quoi ça sert</b> : savoir si une bande est ouverte (avec le SFI et l'indice K de la fiche 1) ; comparer avec ta réception : si un récepteur proche entend la station et pas toi, c'est ton antenne ou le bruit chez toi (« Bruit permanent » plus haut) ; écouter loin ; envoyer l'audio vers un décodeur sur l'ordinateur (fiche 50).",
+"<b>What it is for</b>: knowing whether a band is open (with the SFI and K index of sheet 1); comparing with your own reception: if a nearby receiver hears the station and you do not, it is your antenna or the noise at your place (“Constant noise” above); listening far away; sending the audio to a decoder on the computer (sheet 50)."
+],
 "e779bd49a105": [
 "Régler la réception",
 "Setting up reception"
@@ -42906,6 +42970,10 @@
 "e79beecda1ce": [
 "DP (USB D+)",
 "DP (USB D+)"
+],
+"e79f96115a0a": [
+"<b>Le principe</b> : des radioamateurs laissent un récepteur SDR branché sur Internet. Depuis un navigateur, tu choisis la fréquence, le mode (AM, BLU, CW, FM) et la largeur de filtre, et tu vois le waterfall : c'est leur antenne, pas la tienne.",
+"<b>The principle</b>: radio amateurs leave an SDR receiver connected to the Internet. From a browser, you choose the frequency, the mode (AM, SSB, CW, FM) and the filter width, and you see the waterfall: it is their antenna, not yours."
 ],
 "e7a13f620d22": [
 "Données continues, signal étroit, sans silence",

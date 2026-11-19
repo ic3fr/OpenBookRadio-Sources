@@ -46,9 +46,10 @@ def story():
         ["Repère", "Ce que c'est", "Comment l'utiliser"],
         ["SFI (flux solaire)", "Mesure à 10,7 cm de l'activité du Soleil, publiée chaque jour (NOAA SWPC)", "Autour de 70 : bandes hautes fermées. De 100 à 150 : 15 m et 12 m ouvrent. Au-dessus de 150 : 10 m souvent ouverte. Ordre de grandeur de mémoire"],
         ["Indice K (et A)", "Agitation du champ magnétique terrestre, de 0 à 9 (A est la moyenne du jour)", "K de 0 à 2 : calme, HF stable. K de 3 à 4 : agité. K de 5 ou plus : orage géomagnétique, HF dégradée, coupures aux hautes latitudes, aurores"],
+        ["Éruptions (rayons X)", "Classes C, M, X (satellites GOES) ; échelle R de la NOAA : R1 = M1, R3 = X1", "R1 ou plus : HF basses coupées de jour, quelques minutes à une heure ; dès R3, toutes les bandes de jour. Bande muette d'un coup en journée : souvent une éruption, pas une panne"],
         ["Ligne grise", "Zone de transition jour-nuit autour de la Terre (le terminateur)", "Au lever et au coucher du Soleil, l'absorption de la couche D est faible alors que la F réfléchit encore : les liaisons longue distance sur 160 à 40 m sont à leur meilleur le long de cette ligne. Cartes en ligne de la ligne grise sur de nombreux sites radioamateur"],
     ], [1.3, 2.7, 4.0]), Sp(2),
-        P("Sources courantes : bulletin du SWPC de la NOAA, sites de propagation radioamateur (affichage du SFI, de K et de la ligne grise). Les valeurs sont celles de la journée et changent en quelques heures.", st_cap)]
+        P("Sources courantes : bulletin du SWPC de la NOAA (SFI, K, rayons X et échelle R), sites de propagation radioamateur (affichage du SFI, de K et de la ligne grise). Les valeurs sont celles de la journée et changent en quelques heures.", st_cap)]
     s += [H("Ce que la propagation fait entendre"), Tab([
         ["Phénomène", "Ce qu'on entend et voit", "Quand et où", "Comment faire"],
         ["QRN : parasites d'orage", "Des claquements secs et des crépitements ; sur le waterfall, des traits horizontaux fins sur toute la largeur", "Surtout l'été, le soir et la nuit, sur les basses fréquences (PO, 160 à 40 m) ; un orage s'entend à plus de 1000 km",
@@ -56,7 +57,7 @@ def story():
         ["QSB : fading", "Le signal monte et descend lentement (secondes à minutes)", "HF, au lever et au coucher du Soleil, et sur les longues distances", "Patience ; le Morse et les modes numériques avec correction d'erreurs résistent mieux que la voix"],
         ["Fading sélectif", "Des « trous » qui traversent la bande passante ; en AM, la porteuse disparaît et la voix devient métallique, déformée", "Ondes courtes et PO la nuit, quand deux chemins (deux sauts) se mélangent",
          "En AM, écouter en BLU sur une seule bande latérale (ECSS) ou avec la détection synchrone ; le DRM et l'OFDM le corrigent tout seuls (fiche 30)"],
-        ["Échos de météores", "Des « pings » de quelques dixièmes de seconde, parfois des traînées de plusieurs secondes, sur une fréquence qu'on n'entend pas autrement", "Toute l'année, surtout tôt le matin, et pendant les essaims : Quadrantides (début janvier), Perséides (mi-août), Géminides (mi-décembre)",
+        ["Échos de météores", "Des « pings » de quelques dixièmes de seconde, parfois des traînées de plusieurs secondes, sur une fréquence qu'on n'entend pas autrement", "Toute l'année, surtout tôt le matin et aux maximums des essaims (à un jour près, calendrier IMO) : Quadrantides 3-4/1, Lyrides 22/4, Êta Aquarides 6/5, Perséides 12-13/8, Orionides 21/10, Léonides 17/11, Géminides 14/12",
          "Écouter le radar français <b>GRAVES</b> sur 143,050 MHz, en USB sur 143,049 MHz : chaque météore donne un bip vers 1 kHz ; ou les liaisons MSK144 des radioamateurs (fiche 30)"],
         ["Propagation aurorale", "Les signaux VHF deviennent rauques, soufflés, comme chuchotés ; le Morse « bourdonne » (on le note « Au »)", "Lors des orages magnétiques (indice K de 5 ou plus), surtout dans le nord de l'Europe, sur 50 et 144 MHz",
          "Tourner l'antenne vers le nord ; la voix est à peine compréhensible, le Morse passe"],
@@ -178,6 +179,15 @@ def story():
         ["Rien ne se décode", "Niveau audio, bande latérale, fréquence de dial, horloge (pour FT8), correction de dérive du SDR. Ces causes sont plus fréquentes qu'un défaut du décodeur."],
         ["Signaux fantômes", "Surcharge du récepteur : réduire le gain, ajouter un filtre, changer d'emplacement"],
     ], [2, 5.4])]
+    s += [CondPageBreak(55 * mm), H("Écouter avec le récepteur d'un autre : KiwiSDR et WebSDR")]
+    s += Bul([
+        "<b>Le principe</b> : des radioamateurs laissent un récepteur SDR branché sur Internet. Depuis un navigateur, tu choisis la fréquence, le mode (AM, BLU, CW, FM) et la largeur de filtre, et tu vois le waterfall : c'est leur antenne, pas la tienne.",
+        "<b>KiwiSDR</b> : de 0 à 30 MHz, environ 845 récepteurs publics dont 413 en Europe (relevé de juillet 2026). Carte de tous les récepteurs : <b>rx.linkfanel.net</b> (liste officielle : kiwisdr.com/public). Chaque récepteur n'a que quelques places : la carte montre s'il est libre, occupé ou plein, et la séance peut être limitée dans le temps.",
+        "<b>WebSDR</b> : même idée, souvent sur plusieurs bandes à la fois ; le plus connu est celui de l'université de Twente, aux Pays-Bas (websdr.org pour la liste).",
+        "<b>À quoi ça sert</b> : savoir si une bande est ouverte (avec le SFI et l'indice K de la fiche 1) ; comparer avec ta réception : si un récepteur proche entend la station et pas toi, c'est ton antenne ou le bruit chez toi (« Bruit permanent » plus haut) ; écouter loin ; envoyer l'audio vers un décodeur sur l'ordinateur (fiche 50).",
+        "<b>Choisir le récepteur</b> : loin de toi pour une station lointaine, près de toi pour une station proche bien propre.",
+        "<b>Limite</b> : il faut Internet, et le réseau d'un autre. En cas de panne générale, il ne reste que ta propre installation : c'est elle qu'il faut préparer.",
+    ])
 
     # ------------------------------------------------------------------ FICHE 3
     s += Fiche("3", 0, "3", "Matériel", "Choisir son récepteur : UV-K1 ou UV-K5 V3, module Si4732, ATS Mini, clé SDR", "valeurs usuelles")

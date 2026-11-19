@@ -65,6 +65,24 @@ def story():
         "<b>Pays voisins</b> : en Allemagne (Idar-Oberstein et d'autres sites), en Suisse (Payerne), au Royaume-Uni (Herstmonceux), en Espagne et en Italie : une sonde de ces sites peut passer au-dessus de la France.",
         "<b>Vérifier</b> : le tracker SondeHub (plus bas dans cette fiche) affiche les sites actifs et la <b>trajectoire prévue</b> des sondes déjà lancées ; la liste des sites change d'une année à l'autre.",
     ])
+    s += [H("Stations de lancement autour de la France"), Tab([
+        ["Station", "Pays", "Lancements (heure UTC)"],
+        ["Trappes (Paris)", "France", "00 et 12"],
+        ["Camborne", "Royaume-Uni", "00 et 12"],
+        ["Castor Bay (Belfast)", "Royaume-Uni", "00"],
+        ["Valentia", "Irlande", "00 et 12"],
+        ["De Bilt", "Pays-Bas", "00"],
+        ["Essen", "Allemagne", "00 et 12"],
+        ["Munich", "Allemagne", "00 et 12"],
+        ["Lindenberg", "Allemagne", "00, 06, 12 et 18"],
+        ["Prague (Libuš)", "Tchéquie", "00, 06 et 12"],
+        ["Udine", "Italie", "00 et 12"],
+        ["A Coruña", "Espagne", "00 et 12"],
+        ["Madrid", "Espagne", "00 et 12"],
+        ["Casablanca", "Maroc", "00"],
+    ], [2.6, 2.0, 3.4]), Sp(1),
+        P("D'après l'annuaire des stations de SondeHub repris par liveearthviewer.com/balloons (lu le 14 juillet 2026) : c'est une sélection, pas la liste complète (les autres sites de Météo-France et Payerne n'y sont pas). "
+          "Les heures sont celles de l'observation : le ballon part environ une heure avant.", st_cap)]
     s += [H("Avec l'UV-K1 / UV-K5 V3")]
     s += Bul([
         "Fusion (F4HWN v7) propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K17), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K17) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
@@ -76,6 +94,7 @@ def story():
     s += [H("Suivre et récupérer"), Tab([
         ["Outil", "Usage"],
         ["SondeHub Tracker", "Carte en direct de toutes les sondes reçues : tracker.sondehub.org"],
+        ["LiveEarthViewer (Balloons)", "Carte des sondes en vol d'après SondeHub (montée, descente ou plafond, par la vitesse verticale) et annuaire de 61 stations de lancement avec leurs heures ; la page d'une station donne la sonde la plus proche, sa distance et sa direction : liveearthviewer.com/balloons"],
         ["APRS-IS", "Positions consultables sur radiosondy.info et wettersonde.net"],
         ["ChaseMapper", "Suivi sur le terrain, en voiture, pour aller chercher la sonde"],
         ["Interface web auto_rx", "État de la station, vols passés, Skew-T"],
