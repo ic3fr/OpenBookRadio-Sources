@@ -56,7 +56,7 @@ def story():
         "<b>Appel sélectif</b> : tu composes l'identifiant d'une radio ; seule celle qui porte cet identifiant réagit (sonnerie, réponse). Les autres l'entendent, mais ne font rien.",
         "<b>Identifiant d'émission (PTT ID)</b> : la radio envoie automatiquement son identifiant au début ou à la fin de chaque émission.",
         "<b>Commande à distance</b> : certains relais ou balises répondent à des codes DTMF (allumer une fonction, par exemple). Un code capté peut être rejoué par n'importe qui : ne l'utilise jamais pour une commande sensible.",
-        "<b>Tonalité 1750 Hz</b> : un ton bref (environ 0,5 à 1 s) au début de l'émission ouvre encore certains relais européens ; sur l'UV-K1, PTT + SK2 (fiche K09).",
+        "<b>Tonalité 1750 Hz</b> : un ton bref (environ 0,5 à 1 s) au début de l'émission ouvre encore certains relais européens ; sur l'UV-K1, PTT + SK2 (fiche K08).",
         "<b>À ne pas confondre avec le Selcall CCIR</b> (fiche 34) : le Selcall envoie les tons un par un, le DTMF deux à la fois.",
     ])
 

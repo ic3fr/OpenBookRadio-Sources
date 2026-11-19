@@ -44,16 +44,16 @@ def story():
     s = []
 
     # ---------------------------------------------------------------- 28 Fusion
-    s += Fiche("k09", 9, "K09", "Firmware Fusion (F4HWN)", "Le firmware de référence et son édition Service : installer la v7, touches, copier une radio", "vérifié en ligne")
+    s += Fiche("k08", 9, "K08", "Firmware Fusion (F4HWN)", "Le firmware de référence et son édition Service : installer la v7, touches, copier une radio", "vérifié en ligne")
     s += ident([
         ["Origine", "Projet d'Armel (F4HWN) et muzkr pour UV-K1 et UV-K5 V3."],
         ["Dépôt", "github.com/armel/uv-k1-k5v3-firmware-custom (pilote CHIRP : github.com/armel/uv-k5-chirp-driver)"],
         ["Outils", "UV Studio (flash, calibration, Live Viewer), pilote CHIRP livré avec chaque version."],
-        ["Points forts", "Spectre F + 5 (fiche K08), APRS, applications overlay (F + 7, fiche K11), menu caché 76 / 77 (SetNav). C'est la base de GOGUFW, Brass et Falcon."],
-        ["Éditions (depuis la v7.0.0)", "<b>Fusion</b> : l'édition de tous les jours, recommandée : fonctions radio, RescueOps et <b>applications overlay</b> lancées par F + 7 (fiche K11, liste en K17). Fox Hunt, Beacon, Broadcast FM et Beam y sont des applications à installer. <b>Service</b> : l'édition de maintenance et de copie : <b>AirCopy</b> (copie des canaux et des réglages d'une radio à l'autre, par radio ou par câble), <b>Beam</b> (envoi d'un canal ou d'un VFO), sauvegarde et restauration de la flash externe, retour au firmware d'usine avec UV Studio ; elle n'a pas de lanceur d'applications. Les éditions Labs, FieldOps et Transfer de la v6 n'existent plus : Labs est devenue Fusion, Transfer est devenue Service."],
+        ["Points forts", "Spectre F + 5 (fiche K07), APRS, applications overlay (F + 7, fiche K10), menu caché 76 / 77 (SetNav). C'est la base de GOGUFW, Brass et Falcon."],
+        ["Éditions (depuis la v7.0.0)", "<b>Fusion</b> : l'édition de tous les jours, recommandée : fonctions radio, RescueOps et <b>applications overlay</b> lancées par F + 7 (fiche K10, liste en K16). Fox Hunt, Beacon, Broadcast FM et Beam y sont des applications à installer. <b>Service</b> : l'édition de maintenance et de copie : <b>AirCopy</b> (copie des canaux et des réglages d'une radio à l'autre, par radio ou par câble), <b>Beam</b> (envoi d'un canal ou d'un VFO), sauvegarde et restauration de la flash externe, retour au firmware d'usine avec UV Studio ; elle n'a pas de lanceur d'applications. Les éditions Labs, FieldOps et Transfer de la v6 n'existent plus : Labs est devenue Fusion, Transfer est devenue Service."],
         ["Multiboot (depuis la v6.0.0)", "La flash externe garde une sauvegarde « Main » du premier firmware installé et <b>quatre emplacements</b> de firmware, chacun avec sa banque de configuration (menu SetCfg). Arrêt de la radio, MENU maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît : UP / DOWN choisit, MENU restaure, EXIT quitte sans changer. En v7, chaque emplacement a aussi sa zone de 16 Ko pour les polices, les textes des menus et les QR codes (fiche K02). <b>Ne coupe jamais l'alimentation pendant une restauration.</b>"],
         ["Version", "<b>7.0.0</b> (18 novembre 2026), en deux éditions : fichiers f4hwn.fusion.v7.0.0.bin et f4hwn.service.v7.0.0.bin, pilote CHIRP de la v7, 49 applications .app et le fichier calibration.dat produit par UV Studio. Vérifie la dernière version avant de flasher."],
-        ["Nouveautés v7", "<b>64 emplacements d'applications</b> (48 en 6.x) et choix d'une application par son numéro ; police Block et menu <b>SetFnt</b> (12 combinaisons de polices) ; menu <b>SetRxG</b> (porte de bruit en réception, badge COMPND quand le compandeur la force) ; correction du compandeur de la BK4829 ; reprise de l'application ouverte après une extinction ; neuf nouvelles applications (fiche K17) ; écran déporté K1Viewer sur M5Stack (fiche K18). Tous les réglages du menu : fiche K10."],
+        ["Nouveautés v7", "<b>64 emplacements d'applications</b> (48 en 6.x) et choix d'une application par son numéro ; police Block et menu <b>SetFnt</b> (12 combinaisons de polices) ; menu <b>SetRxG</b> (porte de bruit en réception, badge COMPND quand le compandeur la force) ; correction du compandeur de la BK4829 ; reprise de l'application ouverte après une extinction ; neuf nouvelles applications (fiche K16) ; écran déporté K1Viewer sur M5Stack (fiche K17). Tous les réglages du menu : fiche K09."],
         ["Installer la v7", "<b>Uniquement avec UV Studio à jour</b> (fiche 8) : il écrit le firmware, redémarre la radio, puis écrit les <b>ressources</b> (polices, textes des menus, QR codes). Garde le câble branché jusqu'à la confirmation. Si cette étape est coupée, rallume la radio normalement, choisis le même .bin dans UV Studio et lance <b>Install firmware assets</b> : sans ressources, textes et caractères restent vides. Depuis une Fusion 5.x ou 6.x : sauvegarde les canaux et la calibration, puis flashe. Depuis le firmware d'usine ou une version plus ancienne : exporte les canaux en CSV (pilote CHIRP du firmware installé), sauvegarde la calibration, flashe, puis allume en tenant <b>PTT + touche latérale 1</b> et lance <b>RESET ALL</b> dans le menu caché ; recharge les canaux avec le pilote CHIRP de la v7, collés dans une image fraîchement lue de la radio. Réinstalle ensuite les applications de la même version."],
     ])
     s += [Sp(3), Note("Lire les tableaux.", LEGEND)]
@@ -78,19 +78,19 @@ def story():
     s += _cmenu.story()
 
     # ---------------------------------------------------------------- 29 Fusion : applications overlay (ancienne édition Labs)
-    s += Fiche("k11", 9, "K11", "Fusion (F4HWN) : applications overlay", "Lanceur F + 7 et applications installées avec UV Studio", "vérifié en ligne")
+    s += Fiche("k10", 9, "K10", "Fusion (F4HWN) : applications overlay", "Lanceur F + 7 et applications installées avec UV Studio", "vérifié en ligne")
     s += ident([
         ["Origine", "Plateforme d'applications de F4HWN, apparue en v6.0.0 dans l'édition expérimentale Labs et intégrée à <b>Fusion</b> depuis la v7.0.0 (18 novembre 2026) : les applications sont rangées en flash externe et chargées dans 4 Ko de RAM au lancement. L'édition Service n'a pas de lanceur."],
         ["Dépôt", "github.com/armel/uv-k1-k5v3-firmware-custom (même dépôt que Fusion)"],
         ["Lancement", "Règle d'abord le VFO de réception (modulation, fréquence). <b>F + 7</b> ouvre le lanceur : tape le numéro affiché de l'emplacement (un deuxième chiffre dans la seconde pour un numéro à deux chiffres), ou choisis avec NAV puis M. EXIT revient en arrière et rend le VFO d'avant."],
         ["Reprise", "À l'extinction, l'application ouverte est gardée et revient au prochain allumage (son état est noté en flash externe environ deux secondes après un changement). <b>EXIT maintenu à l'allumage</b> : démarrage sur l'écran principal."],
         ["Installation", "Avec UV Studio (fiche 8), radio allumée sous Fusion : page Apps, onglet Catalog (recherche et catégories), Install ; ou un fichier .app local. 64 emplacements, que UV Studio range, renumérote et vide. <b>Les applications sont liées à la version du firmware</b> : après une mise à jour, réinstalle celles de la même version (49 applications officielles avec la v7.0.0)."],
-        ["Niveau d'API", "Chaque application déclare le niveau de services dont elle a besoin : 1 (v6.0.0), 2, 3 (v6.3.0), <b>4 (v7.0.0)</b>. Le niveau 4 ajoute la lecture des 1024 canaux mémoire et des 24 listes de scan, le choix d'une mémoire en quittant, la puissance d'émission propre à l'application, la position GPS d'un K1Viewer (fiche K18) et les touches latérales. Même si une ancienne application se lance, prends celle qui est publiée avec ton firmware."],
+        ["Niveau d'API", "Chaque application déclare le niveau de services dont elle a besoin : 1 (v6.0.0), 2, 3 (v6.3.0), <b>4 (v7.0.0)</b>. Le niveau 4 ajoute la lecture des 1024 canaux mémoire et des 24 listes de scan, le choix d'une mémoire en quittant, la puissance d'émission propre à l'application, la position GPS d'un K1Viewer (fiche K17) et les touches latérales. Même si une ancienne application se lance, prends celle qui est publiée avec ton firmware."],
         ["Touches communes", "<b>NAV</b> = UP / DOWN sur UV-K5 V3, LEFT / RIGHT sur UV-K1. <b>F puis X</b> = F puis la touche, en général l'action inverse. <b>EXIT</b> quitte toutes les applications."],
         ["Émission", "Les applications marquées « émission » envoient un signal : indicatif radioamateur ou usage autorisé obligatoire."],
     ])
     import c15 as _c15
-    _rows = [["Partie de la fiche K17", "Applications"], ["Liste", "Liste alphabétique de toutes les applications et de leur fonction"]]
+    _rows = [["Partie de la fiche K16", "Applications"], ["Liste", "Liste alphabétique de toutes les applications et de leur fonction"]]
     _rows.append(["Applications overlay", "Un pavé par application, par ordre alphabétique : " + ", ".join(_c15._title(n) for _ch in _c15._chunks() for n in _ch)])
     _rows.append(["Applications des utilisateurs", "Liste, puis un pavé par application : " + ", ".join(c[1] for c in _c15.COMMUNITY)])
     s += [H("Où trouver chaque application"), Tab(_rows, [1.6, 6.4]), Sp(2),
@@ -98,7 +98,7 @@ def story():
     s += notes(5)
 
     # ---------------------------------------------------------------- 30 Falcon
-    s += Fiche("k12", 9, "K12", "Firmware Falcon", "Spectre, cascade et zoom, Sentinel, Full Watch, veille multiliste, messages, radio FM", "guide utilisateur 3.2.0")
+    s += Fiche("k11", 9, "K11", "Firmware Falcon", "Spectre, cascade et zoom, Sentinel, Full Watch, veille multiliste, messages, radio FM", "guide utilisateur 3.2.0")
     s += ident([
         ["Dépôt", "github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3 , auteur P-E-lab, licence Apache 2.0, sources complètes, attributions dans le fichier NOTICE. Dossiers firmware (fichiers .bin 1K et 4K), chirp (modules CHIRP) et docs (guide utilisateur en français, anglais et espagnol)."],
         ["Version", "<b>Falcon 4K v3.2.0</b> (fichiers Falcon4K_v3.2.0-OA.bin et Falcon1K_v3.2.0-OA.bin, modules CHIRP falcon4k / falcon1k.chirp.v3.2.0.py). UV-K5 V3 et UV-K1. Dérivé de Sonic, compatible F4HWN v7 et UV Studio. Nouveautés 3.2.0 : cascade (touche 8) et zoom (touche 4) dans le spectre, raccourci VFO BAND SCAN, grille 8,33 kHz exacte, liste noire SK2 dans les scans VFO, USB reconnecté au démarrage, contraste 10 par défaut, FCatch 1.7. Depuis la 3.1.1, la page MESSAGES de l'historique remplace le journal RX / TX."],
@@ -126,7 +126,7 @@ def story():
     s += notes(5)
 
     # ---------------------------------------------------------------- 31 Sonic
-    s += Fiche("k13", 9, "K13", "Firmware Sonic (Robby69400)", "Spectre rapide, ULTRA WATCH, historique et close call", "manuel")
+    s += Fiche("k12", 9, "K12", "Firmware Sonic (Robby69400)", "Spectre rapide, ULTRA WATCH, historique et close call", "manuel")
     s += ident([
         ["Origine", "Fork de F4HWN avec du code de NTOIVOLA, egzumer et Dual Tachyon. Versions Sonic 1K et 4K. UV-K1 (USB-C) et versions RS232."],
         ["Dépôt", "github.com/Robby69400/Sonic (fichiers dans le dossier .DOWNLOAD_HERE : f4hwn.sonic1k / sonic4k, pilotes CHIRP 1024 et 4096 canaux, manuel)"],
@@ -142,7 +142,7 @@ def story():
     s += [P("Source : manuel Sonic V72 et README du dépôt (firmware V76 et V77 SPOC, vérifié le 19 novembre 2026).", st_cap)]
 
     # ---------------------------------------------------------------- 32 GOGUFW
-    s += Fiche("k14", 9, "K14", "Firmware GOGUFW", "Messenger FSK entre radios, HEARD, Range Check", "vérifié en ligne (README 3.6.3)")
+    s += Fiche("k13", 9, "K13", "Firmware GOGUFW", "Messenger FSK entre radios, HEARD, Range Check", "vérifié en ligne (README 3.6.3)")
     s += ident([
         ["Origine", "Fork de F4HWN 6.3.0, avec une partie des services et corrections de F4HWN 7.0, pour UV-K1 et UV-K5 V3 (PY32F071 et BK4829 seulement). Version stable : <b>3.6.3</b> (9 novembre 2026)."],
         ["Dépôt", "github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger (release v3.6.3) ; manuel traduit : fiche M02"],
@@ -168,8 +168,8 @@ def story():
     ], [2.6, 5.4])]
     s += [Sp(3)] + notes(7)
 
-    # ---------------------------------------------------------------- K15 Brass (ex-NR7Y CW, ex-« Apex »)
-    s += Fiche("k15", 9, "K15", "Firmware Brass (ex-NR7Y CW)", "Firmware Morse : manipulateur iambic, Code Practice, RIT / XIT, multiboot", "doc. v2.0 en ligne")
+    # ---------------------------------------------------------------- K14 Brass (ex-NR7Y CW, ex-« Apex »)
+    s += Fiche("k14", 9, "K14", "Firmware Brass (ex-NR7Y CW)", "Firmware Morse : manipulateur iambic, Code Practice, RIT / XIT, multiboot", "doc. v2.0 en ligne")
     s += ident([
         ["Origine", "Firmware CW (Morse) de NR7Y, nommé <b>Brass</b> depuis la v2.0 (appelé « Apex » dans les éditions précédentes de ce guide). Basé sur le code v6.x de F4HWN, jusqu'à F4HWN v6.3.0. UV-K1 et UV-K5 V3."],
         ["Dépôt", "github.com/briand/uv-k1-k5v3-firmware-custom (doc. : briand.github.io/cw-firmware-docs, traduite dans la fiche M03)"],

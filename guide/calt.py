@@ -20,17 +20,17 @@ def l01():
     s += [Sp(2), H("Les deux questions à se poser")]
     s += Bul([
         "<b>Multiboot</b> : le firmware peut-il s'installer dans un emplacement du multiboot de F4HWN (MENU maintenu à l'allumage, fiche K02 du livre), à côté de Fusion ? Si c'est « non », il <b>remplace</b> tout le firmware de la radio, multiboot compris.",
-        "<b>Applications Fusion</b> : peut-il lancer les applications overlay installées avec UV Studio (fiche K11 du livre) ? Si c'est « non », elles restent dans la mémoire mais ne servent pas tant que ce firmware tourne.",
+        "<b>Applications Fusion</b> : peut-il lancer les applications overlay installées avec UV Studio (fiche K10 du livre) ? Si c'est « non », elles restent dans la mémoire mais ne servent pas tant que ce firmware tourne.",
     ])
     s += [CondPageBreak(60 * mm), H("Dans le livre principal")]
     s += [Tab([
         ["Firmware", "Ce qu'il fait", "Multiboot", "Applications Fusion"],
-        ["Fusion et Service (F4HWN v7)", "la référence : spectre, Full Watch, APRS, applications overlay (fiches K09 et K11) ; Service pour copier une radio (AirCopy) et entretenir la flash", "oui (c'est lui qui le fournit)", "Fusion : oui ; Service : non"],
-        ["GOGUFW (Gogu-Qs)", "Messenger, HEARD, Range Check (fiche K14)", "oui", "oui (API 3 officielle + extension GOGU)"],
-        ["Brass (NR7Y)", "CW complète, manipulateur iambique, paddle (fiche K15)", "oui (depuis v2.0)", "oui (F + 7, depuis v2.0)"],
-        ["F4HWN Si4732 (IOTCU)", "récepteur Si4732 de la carte IOTCU (fiche K16)", "oui (version MB)", NSP],
-        ["Sonic (Robby69400)", "spectre, Ultra Watch, 4000 canaux (fiche K13) ; V77 SPOC : balayage et décodage POCSAG", "oui", "non (pas d'applications overlay)"],
-        ["Falcon 4K", "Sentinel, Full Watch, cascade et zoom du spectre (fiche K12)", "oui", "oui (jusqu'à 64 applications)"],
+        ["Fusion et Service (F4HWN v7)", "la référence : spectre, Full Watch, APRS, applications overlay (fiches K08 et K10) ; Service pour copier une radio (AirCopy) et entretenir la flash", "oui (c'est lui qui le fournit)", "Fusion : oui ; Service : non"],
+        ["GOGUFW (Gogu-Qs)", "Messenger, HEARD, Range Check (fiche K13)", "oui", "oui (API 3 officielle + extension GOGU)"],
+        ["Brass (NR7Y)", "CW complète, manipulateur iambique, paddle (fiche K14)", "oui (depuis v2.0)", "oui (F + 7, depuis v2.0)"],
+        ["F4HWN Si4732 (IOTCU)", "récepteur Si4732 de la carte IOTCU (fiche K15)", "oui (version MB)", NSP],
+        ["Sonic (Robby69400)", "spectre, Ultra Watch, 4000 canaux (fiche K12) ; V77 SPOC : balayage et décodage POCSAG", "oui", "non (pas d'applications overlay)"],
+        ["Falcon 4K", "Sentinel, Full Watch, cascade et zoom du spectre (fiche K11)", "oui", "oui (jusqu'à 64 applications)"],
     ], [2.3, 2.9, 1.3, 1.5])]
     s += [CondPageBreak(70 * mm), H("Les firmwares alternatifs")]
     s += [Tab([

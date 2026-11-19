@@ -84,7 +84,7 @@ def story():
         "<b>Appels</b> : « CQ » appel général ; « QRZ ? » qui m'appelle ; réseaux de secours sur 3760 et 7110 kHz (région 1) et 14 300 kHz (monde).",
         "<b>Indicatifs, rapports RST, abréviations CW et code Q</b> : fiche 51. Modes numériques : fiche 30.",
         "<b>Puissance</b> : selon la classe de licence et la bande, avec des limites plus basses en secondaire (2200 m, 630 m, 60 m). À vérifier dans la décision ARCEP.",
-        "<b>Émission</b> : elle exige un indicatif (examen ANFR). Pour écouter, l'UV-K1 couvre le VHF/UHF en FM et la HF avec son Si4732 (fiche K06).",
+        "<b>Émission</b> : elle exige un indicatif (examen ANFR). Pour écouter, l'UV-K1 couvre le VHF/UHF en FM et la HF avec son Si4732 (fiche K05).",
     ])
 
     # ------------------------------------------------------------------ FICHE 12

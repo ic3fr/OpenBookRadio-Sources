@@ -10,7 +10,7 @@ def story():
                "Adaptateur USB-C vers jack pour l'app CW USB, paddles à construire et montage par la prise micro",
                "schémas redessinés, à valider")
     s += [Note("En bref.",
-               "L'application <b>CW USB</b> (fiche K17) lit un manipulateur <b>passif</b> branché sur le port USB-C de la radio : deux contacts et une masse, rien d'autre. "
+               "L'application <b>CW USB</b> (fiche K16) lit un manipulateur <b>passif</b> branché sur le port USB-C de la radio : deux contacts et une masse, rien d'autre. "
                "La documentation de l'application ne donne que le tableau de câblage, <b>pas de plans mécaniques</b> : les modèles A à D viennent de projets publiés par des radioamateurs (sources en fin de fiche), le modèle E est dessiné pour ce guide, et tous les schémas sont redessinés. "
                "Un paddle sert aussi sur tout autre matériel qui attend un jack 3,5 mm stéréo (pointe = point, bague = trait, manchon = commun). Pour une radio sans cette application, le modèle E (section 3) envoie une tonalité par la prise microphone.")]
 

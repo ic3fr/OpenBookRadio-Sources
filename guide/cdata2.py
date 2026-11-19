@@ -32,7 +32,7 @@ def wspr():
     ], [0.66] * 12), P("En kHz. Mêmes valeurs que les listes par défaut de WSJT-X et que la fiche 11.", st_cap)]
     s += [H("Écouter le WSPR")]
     s += Bul([
-        "<b>Récepteur</b> en USB sur la fréquence du dial : SDR, récepteur ondes courtes, ou UV-K1 avec le Si4732 (fiche K06). Volume modéré, sans saturation.",
+        "<b>Récepteur</b> en USB sur la fréquence du dial : SDR, récepteur ondes courtes, ou UV-K1 avec le Si4732 (fiche K05). Volume modéré, sans saturation.",
         "<b>Logiciel</b> : WSJT-X en mode WSPR, l'audio du récepteur sur l'entrée du PC. Le décodage se fait à la fin de chaque créneau de deux minutes.",
         "<b>Horloge à la seconde</b> : par Internet (NTP), par GPS, ou à la main avec un signal horaire (fiche 40).",
         "<b>Avec Internet</b>, les écoutes partent sur wsprnet.org et dessinent une carte mondiale. <b>Sans Internet</b>, WSJT-X garde ses décodages dans un journal (ALL_WSPR.TXT) : indicatif, locator, rapport signal/bruit, de quoi tracer sa propre carte.",
@@ -105,7 +105,7 @@ def horaires():
     ])
     s += [H("Écoute avec ce que tu as")]
     s += Bul([
-        "<b>Ondes courtes (WWV, CHU, RWM)</b> : UV-K1 avec le Si4732 (fiche K06) ou tout récepteur ondes courtes, en AM. Essaie 10 et 15 MHz le jour, 5 et 7,850 MHz la nuit.",
+        "<b>Ondes courtes (WWV, CHU, RWM)</b> : UV-K1 avec le Si4732 (fiche K05) ou tout récepteur ondes courtes, en AM. Essaie 10 et 15 MHz le jour, 5 et 7,850 MHz la nuit.",
         "<b>Ondes longues</b> : le Si4732 descend jusqu'à environ 150 kHz, il reçoit donc ALS162 mais pas DCF77 ni MSF. Pour 60 et 77,5 kHz : une clé SDR en échantillonnage direct (fiche 3), une boucle ou un fil long, ou le module DCF77.",
         "<b>Régler l'horloge à la main</b> : écoute le top de la minute (WWV, CHU) ou le silence de la 59e seconde (DCF77), et ajuste l'heure du PC ou du téléphone à la seconde. Pour le FT8, ±1 s suffit.",
         "Le décalage du trajet est faible : environ 20 ms pour 6000 km, sans importance pour le FT8.",
@@ -165,7 +165,7 @@ def radars():
     ], [1.9, 2.2, 1.7, 2.2])]
     s += [H("Trouver la source : la méthode")]
     s += Bul([
-        "<b>1. Écoute sur piles.</b> Une radio portative en AM, sur une fréquence libre en PO ou en ondes courtes, ou l'UV-K1 avec NOISE FIND (fiche K17). Note l'heure : un bruit qui suit le soleil, la nuit ou le chauffage donne déjà un indice.",
+        "<b>1. Écoute sur piles.</b> Une radio portative en AM, sur une fréquence libre en PO ou en ondes courtes, ou l'UV-K1 avec NOISE FIND (fiche K16). Note l'heure : un bruit qui suit le soleil, la nuit ou le chauffage donne déjà un indice.",
         "<b>2. Coupe le disjoncteur général</b> en écoutant toujours sur piles. Si le bruit disparaît, il vient de chez toi ; s'il reste, il vient du voisinage.",
         "<b>3. Chez toi</b> : remets les disjoncteurs un par un, puis débranche les appareils un par un sur le circuit coupable.",
         "<b>4. Dehors</b> : marche avec la radio portative, le bruit monte en approchant. Une antenne directive (boucle, Yagi) ou Sig Finder (fiche 45) donne la direction.",

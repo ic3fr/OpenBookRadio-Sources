@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Fiche K18 : M5Stack et K1Viewer, écran déporté de l'UV-K1 / UV-K5 V3 (Fusion v7.0.0)."""
+"""Fiche K17 : M5Stack et K1Viewer, écran déporté de l'UV-K1 / UV-K5 V3 (Fusion v7.0.0)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
 
 def story():
     s = []
-    s += Fiche("k18", 9, "K18", "M5Stack et K1Viewer : un écran déporté",
+    s += Fiche("k17", 9, "K17", "M5Stack et K1Viewer : un écran déporté",
                "Afficher et piloter la radio sur un Cardputer ou une tablette Tab5, et lui donner une position GPS",
                "vérifié en ligne (v7.0.0)")
     s += [Note("En bref.",
@@ -54,7 +54,7 @@ def story():
     s += [CondPageBreak(50 * mm), H("La position GPS vers la radio")]
     s += Bul([
         "Branche le module <b>Mini GPS/BDS (U032)</b> ou <b>Unit GPS v1.1 (U032-V11)</b> sur le port Grove A de la Tab5 : aucun réglage, la vitesse du module est trouvée seule (9600 bauds pour l'ancien, 115 200 pour le v1.1, et d'autres vitesses courantes). Chaque position valide est envoyée à la radio tant que le câble est branché. Après un changement de module, redémarre la Tab5.",
-        "La radio garde la position 15 secondes en mémoire vive (service <b>gps_position</b> de l'API 4, fiche K11) : <b>APRS TX</b> l'utilise à chaque émission, <b>GeoNav</b> s'en sert comme position « maison » (fiches 36 et 22).",
+        "La radio garde la position 15 secondes en mémoire vive (service <b>gps_position</b> de l'API 4, fiche K10) : <b>APRS TX</b> l'utilise à chaque émission, <b>GeoNav</b> s'en sert comme position « maison » (fiches 36 et 22).",
         "Sans réception GPS, les deux applications reprennent la position enregistrée dans <b>APRS Edit</b>, qui n'est jamais écrasée.",
         "Le premier calage du module peut demander une vue dégagée du ciel.",
     ])

@@ -15,7 +15,7 @@ S=ParagraphStyle("s",fontName="DV",fontSize=12,leading=17,textColor=colors.HexCo
 def cover():
     return [Spacer(1,1),NextPageTemplate("body"),PageBreak(),Spacer(1,60*mm),Paragraph("OpenBookRadio",S),Spacer(1,4*mm),Paragraph("Livret : les applications overlay",T),Spacer(1,6*mm),
             Paragraph("UV-K1 · UV-K5 V3 — toutes les applications overlay de F4HWN Fusion v7 et de la communauté, avec leur écran, leurs touches et leur rôle.",S),Spacer(1,8*mm),
-            Paragraph("Extrait de l'annexe UV-K1 / UV-K5 V3 du « Guide d'écoute radio » (OpenBookRadio) : fiche K17. Les numéros de fiche cités renvoient au livre complet. "
+            Paragraph("Extrait de l'annexe UV-K1 / UV-K5 V3 du « Guide d'écoute radio » (OpenBookRadio) : fiche K16. Les numéros de fiche cités renvoient au livre complet. "
                       "Cadre vert : réception seule ; cadre rouge : l'application peut émettre (licence nécessaire).",S),Spacer(1,4*mm),
             Paragraph("Gratuit, non commercial, ne pas vendre · licence Creative Commons BY-NC-SA 4.0.",S),PageBreak()]
 def build(out):

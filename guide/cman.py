@@ -2,7 +2,7 @@
 """Annexe Manuels (partie 3 du livre intégré depuis le 5/11/2026, avec sa page de titre et sa numérotation) : manuels d'origine des firmwares, traduits en français.
 M01 Sonic (manuel V72), M02 GOGUFW (README 3.6.3), M03 Brass, ex-NR7Y CW (documentation v2.0), M04 Falcon (guide FR v3.2.0, cman_falcon.py),
 M05 notice de l antenne TarSat STE (cman_tarsat.py), M06 tutoriel de la carte IOTCU Si4732 + Bluetooth (cman_iotcu.py), M07 manuel Karina (cman_karina.py).
-Les firmwares de F4HWN (Fusion, Service) ne sont pas repris : fiches K09 et K11."""
+Les firmwares de F4HWN (Fusion, Service) ne sont pas repris : fiches K08 et K10."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
@@ -25,7 +25,7 @@ def m01():
               "Manuel d'origine du firmware Sonic, traduit : touches, spectre, Ultra Watch, Close Call, menus, CHIRP",
               "manuel V72, traduit")
     s += head([
-        ["Firmware", "Sonic, de Robby69400 : fork du firmware F4HWN, avec du code de NTOIVOLA, EGZUMER et DUAL TACHYON. Fiche du guide : K13."],
+        ["Firmware", "Sonic, de Robby69400 : fork du firmware F4HWN, avec du code de NTOIVOLA, EGZUMER et DUAL TACHYON. Fiche du guide : K12."],
         ["Manuel", "« Sonic Firmware manual V72 » (fichier Sonic Manual V72.docx du dossier DOWNLOAD_HERE). Firmware disponible au moment de la traduction : V73."],
         ["Dépôt", "github.com/Robby69400/Sonic · Telegram t.me/SonicFw · YouTube @robby_69400"],
         ["Licence", "Apache 2.0 (dépôt du projet). Remerciements de l'auteur à la « Sonic Team » : Zylka, Kolyan, Toni, Yves, François et Adam."],
@@ -287,7 +287,7 @@ def m02():
               "Manuel d'origine du firmware GOGUFW, traduit : Messenger, HEARD, Range Check, RF Log Lite, CALLTX, FM, multiboot",
               "README 3.6.3, traduit")
     s += head([
-        ["Firmware", "GOGUFW 3.6.3, de Gogu-Qs, pour Quansheng UV-K1 / UV-K5 V3, basé sur F4HWN 6.3.0 avec une partie des services et corrections de F4HWN 7.0. Fiche du guide : K14."],
+        ["Firmware", "GOGUFW 3.6.3, de Gogu-Qs, pour Quansheng UV-K1 / UV-K5 V3, basé sur F4HWN 6.3.0 avec une partie des services et corrections de F4HWN 7.0. Fiche du guide : K13."],
         ["Manuel", "README du dépôt (version 3.6.3 du 9 novembre 2026, consulté le 12 novembre 2026) et notes de version du CHANGELOG. Les compteurs du dépôt (vues, téléchargements, étoiles) ne sont pas repris."],
         ["Dépôt", "github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger · historique complet : CHANGELOG.md"],
         ["Licence", "Apache 2.0 pour le firmware ; les composants tiers gardent leur licence (Arm CMSIS et CherryUSB : Apache 2.0 ; printf de mpaland : MIT)."],
@@ -521,7 +521,7 @@ def m03():
               "Manuel d'origine du firmware CW Brass (ex-NR7Y), traduit : flasher, écran, menus CW, Code Practice, paddle, F4HWN",
               "documentation v2.0, traduite")
     s += head([
-        ["Firmware", "Firmware CW de NR7Y, nommé <b>Brass</b> depuis la v2.0 (« Apex » dans les éditions précédentes de ce guide), basé sur le code v6.x de F4HWN (jusqu'à F4HWN v6.3.0), pour UV-K5 V3 et UV-K1. Fiche du guide : K15."],
+        ["Firmware", "Firmware CW de NR7Y, nommé <b>Brass</b> depuis la v2.0 (« Apex » dans les éditions précédentes de ce guide), basé sur le code v6.x de F4HWN (jusqu'à F4HWN v6.3.0), pour UV-K5 V3 et UV-K1. Fiche du guide : K14."],
         ["Manuel", "« CW Firmware Docs », manuel compagnon (dépôt mis à jour le 11 novembre 2026), pour le firmware Brass v2.0. Seules les parties UV-K5 V3 et UV-K1 sont reprises ; les pages « F4HWN Functions » et « Release notes » sont traduites en fin de fiche. Les menus du manuel donnent encore 10 à 45 mots par minute et 450 à 800 Hz ; les notes de la v2.0 annoncent 60 mots par minute et 400 à 900 Hz."],
         ["Sources", "Documentation : briand.github.io/cw-firmware-docs (dépôt github.com/briand/cw-firmware-docs). Firmware : github.com/briand/uv-k1-k5v3-firmware-custom"],
         ["Licence", "Documentation : CC BY-NC-SA 4.0, © 2026 NR7Y et contributeurs (même licence que ce livre). Firmware : Apache 2.0. Schéma de modification d'origine : MentalDetector."],

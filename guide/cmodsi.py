@@ -1,19 +1,19 @@
 # -*- coding: utf-8 -*-
-"""Fiche K06 : récepteur Si4732, la carte de modification IOTCU pas à pas.
+"""Fiche K05 : récepteur Si4732, la carte de modification IOTCU pas à pas.
 Sources : tutoriel IOTCU « V1.2B : installation de la carte Bluetooth et ondes courtes » (fourni par l'auteur, traduit),
 site k1.iotcu.cn, fiche technique Si4732 (Silicon Labs)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
 
-def k06():
+def k05():
     s = []
-    s += Fiche("k06", 9, "K06", "Récepteur Si4732 : la modification", "La carte IOTCU pas à pas : dessouder le BK1080, souder la carte, tester, poser l'antenne ondes courtes", "tutoriel IOTCU, traduit")
+    s += Fiche("k05", 9, "K05", "Récepteur Si4732 : la modification", "La carte IOTCU pas à pas : dessouder le BK1080, souder la carte, tester, poser l'antenne ondes courtes", "tutoriel IOTCU, traduit")
     s += [Note("Ce que ça change.",
-               "Le Si4732-A10 (Silicon Labs) <b>n'est pas dans l'UV-K1 d'origine</b>. Une carte de modification, comme celle d'IOTCU (site K1WEB), le pose <b>à la place de la puce FM BK1080</b> (fiche K05) : "
+               "Le Si4732-A10 (Silicon Labs) <b>n'est pas dans l'UV-K1 d'origine</b>. Une carte de modification, comme celle d'IOTCU (site K1WEB), le pose <b>à la place de la puce FM BK1080</b> (fiche K04) : "
                "la radio reçoit alors les ondes longues, moyennes et courtes de 0,15 à 30 MHz en AM et en BLU, et la FM de 65 à 108 MHz, avec une <b>antenne séparée</b> pour les ondes courtes. "
-               "La carte ajoute un préamplificateur (sensibilité annoncée meilleure que 0,16 µV, soit −123 dBm), un amplificateur audio, trois filtres, un quartz compensé en température, des protections et, selon la version, un module Bluetooth (fiche K19). "
-               "Il faut le firmware F4HWN Si4732 d'IOTCU (fiche K16). Le futur <b>UV-K10 Pro</b> doit avoir un Si4732 sans modification.")]
+               "La carte ajoute un préamplificateur (sensibilité annoncée meilleure que 0,16 µV, soit −123 dBm), un amplificateur audio, trois filtres, un quartz compensé en température, des protections et, selon la version, un module Bluetooth (fiche K18). "
+               "Il faut le firmware F4HWN Si4732 d'IOTCU (fiche K15), ou Fusion avec l'application des utilisateurs HF Receiver (fiches K15 et K16). Le futur <b>UV-K10 Pro</b> doit avoir un Si4732 sans modification.")]
     s += [Note("Avant de commencer.",
                "C'est une modification de <b>soudure fine</b> : il faut un fer à souder, idéalement une station à air chaud, des pinces fines, une perceuse et de la patience. Une erreur peut abîmer la radio pour de bon. "
                "Retire la batterie, travaille sur une table propre et bien éclairée, et <b>flashe d'abord le firmware Si4732</b> (sans lui, impossible de tester). "
@@ -46,7 +46,7 @@ def k06():
         "Remets la batterie et la nappe, boîtier ouvert, et allume. <b>F + 0</b> ouvre la radio Si4732.",
         "<b>FM</b> : accorde une station locale (5, la fréquence, M), puis touche la broche centrale de la prise d'antenne VHF/UHF avec une pince métallique : le grésillement doit changer.",
         "<b>AM</b> (touche 0) : touche avec la pince la broche centrale de la petite prise IPEX de la carte (antenne ondes courtes) : un grésillement doit apparaître.",
-        "Si l'un des deux tests reste muet, <b>arrête</b> : prends des photos nettes des soudures et cherche l'erreur avant d'aller plus loin. Si la radio dit que le Si4732 n'a pas pu se charger, éteins et rallume ; s'il reste muet, vérifie le modèle de radio choisi dans le menu caché (fiche K16).",
+        "Si l'un des deux tests reste muet, <b>arrête</b> : prends des photos nettes des soudures et cherche l'erreur avant d'aller plus loin. Si la radio dit que le Si4732 n'a pas pu se charger, éteins et rallume ; s'il reste muet, vérifie le modèle de radio choisi dans le menu caché (fiche K15).",
     ])
     s += [H("Poser l'antenne ondes courtes")]
     s += Bul([
@@ -67,7 +67,7 @@ def k06():
         "<b>Meilleur son</b> : le tutoriel conseille de souder un condensateur de 1 nF (boîtier 0603, marquage 102) en parallèle sur la résistance qu'il indique.",
         "<b>Tic-tic régulier en ondes courtes</b> : ce sont des parasites internes (échanges du microcontrôleur, écran). Touche 4 : affichage figé ; # long : écran éteint, seule la carte travaille. "
         "En option, un blindage (feuille de cuivre ou d'aluminium) au-dessus du préamplificateur de la carte, <b>relié à la masse</b>.",
-        "<b>Bluetooth</b> : éteins-le quand tu ne t'en sers pas, il ajoute un sifflement et des parasites sur le Si4732 (fiche K19).",
+        "<b>Bluetooth</b> : éteins-le quand tu ne t'en sers pas, il ajoute un sifflement et des parasites sur le Si4732 (fiche K18).",
         "<b>Antenne</b> : une antenne télescopique sur SMA suffit pour la radiodiffusion ; pour la BLU radioamateur, un long fil dehors fait beaucoup mieux (chapitre 10 du livre, fiches DIY01 à DIY10).",
     ])
     s += [Sp(3),

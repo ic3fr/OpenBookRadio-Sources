@@ -16,7 +16,7 @@ def m04():
               "Guide utilisateur Falcon 4K v3.2.0, version française d'origine : référence des touches et guide détaillé",
               "guide FR v3.2.0")
     s += [H("Ce guide"), Tab([["Point", "Détail"],
-        ["Firmware", "Falcon 4K v3.2.0-OA pour Quansheng UV-K5 (V3) et UV-K1, dérivé de Sonic et compatible avec F4HWN v7 et UV Studio. Fiche du guide : K12."],
+        ["Firmware", "Falcon 4K v3.2.0-OA pour Quansheng UV-K5 (V3) et UV-K1, dérivé de Sonic et compatible avec F4HWN v7 et UV Studio. Fiche du guide : K11."],
         ["Guide", "« Falcon 4K v3.2.0 — Guide FR, référence des touches + guide détaillé », 12 pages, en français dans le dépôt (versions anglaise et espagnole aussi). Repris tel quel ; seule la mise en page change."],
         ["Dépôt", "github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3 : firmwares, modules CHIRP, guides, sources des applications Falcon."],
         ["Licence", "Apache 2.0 (fichiers LICENSE et NOTICE du dépôt). Falcon dérive de Sonic (Robby69400 et contributeurs) et reprend des travaux d'Armel F4HWN, Dual Tachyon, egzumer et nToivola ; ce n'est pas une version officielle des projets Sonic ou F4HWN."]],

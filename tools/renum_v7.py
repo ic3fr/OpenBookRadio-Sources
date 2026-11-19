@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Renumérotation V7 (12/11/2026) : plus de bis, ter ni b.
 Fiches 1 à 49 (avec 5 bis, 7 bis, 14 bis, 26 bis, 26 ter, 28 bis, 32 bis, 35 bis, 38 bis, 41 bis, 41 ter) -> 1 à 60, à la suite ;
-K21b -> K22, K22 -> K23, K23 -> K24. Les fiches R, DIY, M, P et L ne changent pas.
+K21b -> K22 -> K23 -> K24. Les fiches R, DIY, M, P et L ne changent pas.
 Usage : python3 tools/renum_v7.py FICHIER.py [...]   (réécrit les fichiers ; --dry pour voir les changements)
 Le texte des chaînes Python est transformé :
   - après « fiche(s) / sheet(s) » : chaque numéro de la liste (« fiches 9, 26 et 26 bis ») ;

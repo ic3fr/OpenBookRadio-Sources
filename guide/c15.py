@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Annexe UV-K, fiche K17 : applications overlay de Fusion v7 (ancienne édition Labs) et applications des utilisateurs."""
+"""Annexe UV-K, fiche K16 : applications overlay de Fusion v7 (ancienne édition Labs) et applications des utilisateurs."""
 from lib import *
 from reportlab.platypus import PageBreak, CondPageBreak
 from reportlab.platypus import Image as RLImage
@@ -11,11 +11,11 @@ for _g, _rows in c12.GROUPS:
         APPS[r[0]] = r
 
 SHEETS = [
-    ("K17", "Chercher une source", ["Sig Finder", "FoxHunt", "Beacon (émission)", "Beam (émission)", "EPIRB 406", "QR Map"]),
-    ("K17", "Avions, bateaux et sondes", ["ACARS RX", "AIS RX", "ATIS RX", "ATIS DSC RX", "Sonde M10, M20, RS41", "GeoNav"]),
-    ("K17", "POCSAG, APRS et KISS", ["POCSAG RX", "APRS RX", "APRS TX (émission)", "APRS Edit", "APRS DIGI (émission)", "KISS TNC"]),
-    ("K17", "Tons, Morse et SSTV", ["ToneCall (émission)", "CW Decode", "CW Keyer (émission)", "CW USB (émission)", "SSTV (émission)", "AF Scope"]),
-    ("K17", "Mesure, utilitaires et démonstrations", ["AF Spectro", "Spectrum3D", "SystemInfo", "Flash Map", "Resistor", "Cube3D, Plasma"]),
+    ("K16", "Chercher une source", ["Sig Finder", "FoxHunt", "Beacon (émission)", "Beam (émission)", "EPIRB 406", "QR Map"]),
+    ("K16", "Avions, bateaux et sondes", ["ACARS RX", "AIS RX", "ATIS RX", "ATIS DSC RX", "Sonde M10, M20, RS41", "GeoNav"]),
+    ("K16", "POCSAG, APRS et KISS", ["POCSAG RX", "APRS RX", "APRS TX (émission)", "APRS Edit", "APRS DIGI (émission)", "KISS TNC"]),
+    ("K16", "Tons, Morse et SSTV", ["ToneCall (émission)", "CW Decode", "CW Keyer (émission)", "CW USB (émission)", "SSTV (émission)", "AF Scope"]),
+    ("K16", "Mesure, utilitaires et démonstrations", ["AF Spectro", "Spectrum3D", "SystemInfo", "Flash Map", "Resistor", "Cube3D, Plasma"]),
 ]
 
 # logos des applications, repris du catalogue UV Studio (icônes SVG d'app-catalog.js, F4HWN)
@@ -29,7 +29,7 @@ ICON = {
     "Spectrum3D": ["spectrum3d"], "SystemInfo": ["systeminfo"], "Flash Map": ["flashmap"], "Resistor": ["resistor"],
     "Cube3D, Plasma": ["cube3d", "plasma"],
 }
-# applications du catalogue v7.0.0 non détaillées dans la fiche K17
+# applications du catalogue v7.0.0 non détaillées dans la fiche K16
 EXTRA = [
     ("broadcastfm", "Broadcast FM", "Écoute les stations de radio FM"),
     ("cwmem", "CW Mem (émission)", "Envoie des messages Morse enregistrés, depuis CW Keyer ou CW USB (paddle : fiche DIY18)"),
@@ -87,7 +87,7 @@ for _need in ("Broadcast FM",):
                       "0 à 9 : saisir la fréquence ou le canal · NAV : accorder · * : recherche manuelle · MENU : enregistrer ou supprimer · F puis 1 : changer de bande · F puis 3 : VFO ou mémoires · F puis * : recherche automatique · EXIT : quitter")
 ALL = sorted(set(ALL), key=lambda n: n.replace(" (émission)", "").casefold())
 CARDS_ORDER = [n for n in ALL]
-# jeux et démonstrations du catalogue v7 : dans la liste de K17, sans pavé
+# jeux et démonstrations du catalogue v7 : dans la liste de K16, sans pavé
 # règle de l'auteur (19/11/2026, permanente) : jamais de jeux dans le livre ; les deux démonstrations graphiques restent dans la liste, sans pavé
 GAMES = [("Cube3D", "Démonstration graphique : un cube en 3D qui tourne en temps réel"), ("Plasma", "Démonstration graphique : effet plasma animé")]
 _ICON_ID.setdefault("Cube3D", "cube3d"); _ICON_ID.setdefault("Plasma", "plasma")
@@ -98,7 +98,7 @@ def _slug(n):
     return _re.sub(r"[^a-z0-9]+", "_", n.replace(" (émission)", "").lower()).strip("_")
 def _title(n):
     return n.replace(" (émission)", "")
-SHEET_KEYS = ["K17", "K17", "K17", "K17"]
+SHEET_KEYS = ["K16", "K16", "K16", "K16"]
 # applications des utilisateurs (dépôt fusion-community, onglet Community de UV Studio) : (id, nom, auteur, version, fonction, touches, émet ?)
 COMMUNITY = [
     ("bandscan", "BandScan", "atakusi", "1.0", "Scanner UHF « large bande » avec AM.", NOKEYS, False),
@@ -117,10 +117,10 @@ COMMUNITY = [
      "4 : préparer un passage · NAV : accord (correction gardée) · 1 / 3 : RIT · 0 : remise à zéro · 8 : « c'est le point le plus proche » · 9 : battement nul auto · * : pas · F : approche / éloignement · MENU : saisir F0 et la vitesse", False),
     ("selcall", "SelCall", "Nosen92", "1.0", "Décode les appels sélectifs CCIR à 5 tons (3 à 10 chiffres, ton de répétition E) et garde un petit historique ; l'audio reçu passe en FM étroite. Écrite pour Labs 6.0.0 à 6.3.0 (API 1), pas encore republiée pour la v7. Apache 2.0.", "3 : moniteur on/off · MENU : efface l'historique · EXIT : quitter", False),
     ("tpmseu", "TPMS EU", "M3COL", "0.3", "Liste en direct les capteurs de pression des pneus (Ford, Toyota, Schrader MRXGG4) sur 433,92 MHz (ou 315 MHz) : modèle, identifiant, pression, température, signal. Réception seule. Source : github.com/swooningfish/uv-k1-k5v3_tpmsrx.", "1 : haut-parleur · 2 : bande 315 / 433,92 MHz · * : FSK / OOK / AUTO · 0 : rétroéclairage", False),
-    ("hfreceiver", "HF Receiver", "Kosta", "1.2.4", "Reprend l'application radio FM pour piloter le récepteur Si4732 ajouté par modification (fiches K06 et K16) : AM et ondes courtes. Sur une radio non modifiée, elle affiche un code d'erreur.", NOKEYS, False),
+    ("hfreceiver", "HF Receiver", "Kosta", "1.2.4", "Reprend l'application radio FM pour piloter le récepteur Si4732 ajouté par modification (fiches K05 et K15) : AM et ondes courtes. Sur une radio non modifiée, elle affiche un code d'erreur.", NOKEYS, False),
     ("marinevhf", "Marine VHF", "Nosen92", "1.3", "Canaux de la VHF marine par leur numéro, avec double veille sur le canal 16 (fiche 19). Écrite pour Fusion v7.0.0 (API 4).", NOKEYS, None),
     ("subghzread", "SubGHz Read", "Alex", "0.1", "Lecteur, en réception seule, des télécommandes de portail, sonnettes et capteurs, à la manière d'un Flipper : plus de 35 protocoles reconnus par leur nom, les signaux inconnus affichés en hexadécimal (PWM, PPM, Manchester) (fiche 23). Écrite pour Fusion v7.0.0.", NOKEYS, False),
-    ("cwqsotrainer", "CW QSO Trainer", "anthony m7taw", "0.2", "Entraînement au contact (QSO) en Morse avec ton manipulateur : écoute la station, puis réponds en suivant le texte affiché. Annoncée pour Brass (fiche K15).", "MENU : vérifier · * : effacer · 1 : réécouter", None),
+    ("cwqsotrainer", "CW QSO Trainer", "anthony m7taw", "0.2", "Entraînement au contact (QSO) en Morse avec ton manipulateur : écoute la station, puis réponds en suivant le texte affiché. Annoncée pour Brass (fiche K14).", "MENU : vérifier · * : effacer · 1 : réécouter", None),
     ("tpmseu2", "TPMS EU2", "M3COL", "0.3", "Capteurs de pression des pneus Vauxhall, Opel, Saab, et BMW / Mini à capteur Schrader, sur 433,92 MHz. Réception seule.", "MENU : réglages · 0 : rétroéclairage", False),
     ("tpmsna", "TPMS NA, TPMS NA2", "M3COL", "0.3", "Variantes pour l'Amérique du Nord, sur 315 MHz (hors région 1) : Ford, Toyota, Schrader MRXGG4 (NA) ; Chevrolet et autres GM, Subaru, Nissan et Infiniti (NA2). Réception seule.", "2 : bande · * : FSK / OOK · 0 : rétroéclairage", False),
 ]
@@ -171,9 +171,9 @@ NEW_V7 = ("<b>Neuf nouvelles applications</b> : ChannelBook, CW Mem, CW Mem Edit
 def story():
     s = []
     chunks = _chunks()
-    # K17 : liste alphabétique, sans les touches
-    s += Fiche("k17", 9, "K17", "Overlay : toutes les applications", "Fusion (F + 7) et applications des utilisateurs : la liste, puis un pavé par application (écran, touches, rôle)", "guide")
-    s += [Note("Lecture.", "Depuis la v7, les applications sont dans <b>Fusion</b> : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception (fiche K11). Prends toujours celles qui sont publiées avec ta version du firmware. Cette fiche les donne toutes par ordre alphabétique, sans les jeux. "
+    # K16 : liste alphabétique, sans les touches
+    s += Fiche("k16", 9, "K16", "Overlay : toutes les applications", "Fusion (F + 7) et applications des utilisateurs : la liste, puis un pavé par application (écran, touches, rôle)", "guide")
+    s += [Note("Lecture.", "Depuis la v7, les applications sont dans <b>Fusion</b> : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception (fiche K10). Prends toujours celles qui sont publiées avec ta version du firmware. Cette fiche les donne toutes par ordre alphabétique, sans les jeux. "
                "Plus bas, chaque application radio ou outil a son pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.")]
     s += [Note("Nouveautés de la v7 (18 novembre 2026).", NEW_V7)]
     rows = [["", "Application", "Fonction"]] + [["", n, f] for n, f in LIST]
@@ -189,7 +189,7 @@ def story():
           Note("À lire avant d'installer.", "Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. "
                "N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 19 novembre 2026) ; la plupart ont été publiées pour la v6.3.0 : vérifie dans UV Studio qu'elles sont proposées pour ta version ; leurs pavés sont à la fin de cette fiche."),
           Sp(2), Tab([["Application", "Auteur", "Fonction"]] + [[c[1] + " " + c[3], c[2], c[4]] for c in COMMUNITY], [1.9, 1.3, 5.3])]
-    # pavés, à la suite dans la même fiche (anciennes fiches K18 à K22 fusionnées dans K17 le 15/11/2026)
+    # pavés, à la suite dans la même fiche (anciennes fiches K17 à K22 fusionnées dans K16 le 15/11/2026)
     CW = (FW - 2 * 3 * mm) / 3
     # tous les pavés à la suite, sans titre par groupe (demande de l'auteur, 19/11/2026) : une seule légende au début
     s += [CondPageBreak(70 * mm), H("Applications overlay")]

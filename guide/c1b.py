@@ -4,7 +4,7 @@ from lib import *
 
 def body():
     s = []
-    s += Fiche("k11", 9, "K11", "Antennes à fabriquer", "Huit plans : dipôle en V, verticale, J-pole, fil demi-onde, puis quatre antennes pour satellites", "plans calculés, à régler")
+    s += Fiche("k10", 9, "K10", "Antennes à fabriquer", "Huit plans : dipôle en V, verticale, J-pole, fil demi-onde, puis quatre antennes pour satellites", "plans calculés, à régler")
     s += [Note("Avant de commencer.",
                "Les longueurs viennent de la formule de la fiche 1 (λ = 299,79 / f en m, avec f en MHz) et du coefficient 0,95 pour un conducteur dans l'air. Elles sont <b>théoriques</b> : coupe 3 à 5 % trop long, puis raccourcis par petites étapes en regardant le ROS à l'analyseur (type nanoVNA) ou, sans appareil, en écoutant une balise ou un signal connu. Ces antennes servent à <b>écouter</b> ; pour émettre, il faut être radioamateur sur sa bande et avoir l'autorisation correspondante.")]
     s += [H("Quelle antenne choisir"), Tab([

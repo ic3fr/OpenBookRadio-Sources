@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fiche K10 : menu de la radio (Fusion F4HWN), tous les réglages par catégorie.
+"""Fiche K09 : menu de la radio (Fusion F4HWN), tous les réglages par catégorie.
 D'après le manuel F4HWN (page Menu, v6) et la liste des menus de la v7.0.0 (ui/menu_list.def, ui/menu.c)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
@@ -13,14 +13,14 @@ def cat(title, rows):
 
 def story():
     s = []
-    s += Fiche("k10", 9, "K10", "Menu de la radio : tous les réglages",
+    s += Fiche("k09", 9, "K09", "Menu de la radio : tous les réglages",
                "Fusion (F4HWN) et ses éditions : chaque réglage, ses valeurs et le réglage conseillé pour l'écoute",
                "manuel F4HWN + v7.0.0")
     s += [Note("Ouvrir et parcourir le menu.",
                "<b>M</b> ouvre le menu sur la liste des <b>catégories</b> (Channels, Scan, Keys, Power, Display, Timers, Audio, Radio, DTMF, puis All). "
                "UP / DOWN choisit (LEFT / RIGHT sur UV-K1 selon SetNav), <b>M</b> ouvre la catégorie puis le réglage, <b>M</b> valide, <b>EXIT</b> remonte. "
                "La catégorie <b>All</b> garde l'ordre numéroté d'origine : sur l'écran des catégories, taper le numéro d'un réglage y mène directement. "
-               "L'édition Service, GOGUFW et Brass reprennent ce menu et y ajoutent leurs propres réglages (fiches K09, K14 et K15). Sonic et Falcon ont un menu à eux (fiches K13 et K12).")]
+               "L'édition Service, GOGUFW et Brass reprennent ce menu et y ajoutent leurs propres réglages (fiches K08, K13 et K14). Sonic et Falcon ont un menu à eux (fiches K12 et K11).")]
     s += [P("La colonne « Pour l'écoute » donne un point de départ, pas une règle. Les réglages notés <b>v7</b> sont apparus avec la version 7.0.0 (18 novembre 2026).", st_cap)]
 
     s += cat("Channels : le canal ou le VFO en cours", [

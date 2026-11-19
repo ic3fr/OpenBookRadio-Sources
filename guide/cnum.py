@@ -31,8 +31,8 @@ def f37():
     s += [Tab([
         ["Usage", "Fréquence", "Remarque"],
         ["DAPNET (radioamateurs)", "439,9875 MHz", "réseau libre de messages radioamateur (Allemagne, Pays-Bas, Belgique, Suisse, et relais locaux) ; à l'écouter sans souci"],
-        ["P2000 (Pays-Bas)", "169,650 MHz", "bipeurs des secours néerlandais, protocole FLEX : application communautaire FLEX RX (fiche K17)"],
-        ["Messageurs professionnels", "bandes VHF (vers 146 à 170 MHz) et UHF (vers 440 à 470 MHz) selon les pays", "fréquences à relever au spectre (fiche K08) ou au waterfall ; contenu privé"],
+        ["P2000 (Pays-Bas)", "169,650 MHz", "bipeurs des secours néerlandais, protocole FLEX : application communautaire FLEX RX (fiche K16)"],
+        ["Messageurs professionnels", "bandes VHF (vers 146 à 170 MHz) et UHF (vers 440 à 470 MHz) selon les pays", "fréquences à relever au spectre (fiche K07) ou au waterfall ; contenu privé"],
     ], [2.2, 2.4, 3.4])]
     s += [Note("La loi.", "Les messages professionnels (secours, santé, entreprises) relèvent du secret des correspondances : on peut reconnaître le signal, mais <b>ni noter, ni garder, ni diffuser</b> le contenu. "
                          "Pour s'exercer à décoder, DAPNET et un messageur qu'on possède soi-même sont les bons terrains (voir « Respecter la loi », au début du livre).")]
@@ -40,8 +40,8 @@ def f37():
     s += [CondPageBreak(60 * mm), H("Décoder")]
     s += [Tab([
         ["Outil", "Comment"],
-        ["UV-K1 / UV-K5 V3 : application <b>POCSAG RX</b>", "Fusion, F + 7 (fiches K11 et K17) : 512 et 1200 bauds, 10 pages gardées, vue compacte, détails et statistiques, option pour garder les pages à tonalité seule. VFO en <b>FM large</b> sur la fréquence."],
-        ["UV-K1 / UV-K5 V3 : firmware <b>Sonic V77 SPOC</b>", "Variante de Sonic qui balaie jusqu'à 20 canaux d'une liste nommée POCSAG et décode dès qu'une porteuse apparaît (fiche K13). L'application des utilisateurs <b>FLEX RX</b> lit le protocole FLEX (fiche K17)."],
+        ["UV-K1 / UV-K5 V3 : application <b>POCSAG RX</b>", "Fusion, F + 7 (fiches K10 et K16) : 512 et 1200 bauds, 10 pages gardées, vue compacte, détails et statistiques, option pour garder les pages à tonalité seule. VFO en <b>FM large</b> sur la fréquence."],
+        ["UV-K1 / UV-K5 V3 : firmware <b>Sonic V77 SPOC</b>", "Variante de Sonic qui balaie jusqu'à 20 canaux d'une liste nommée POCSAG et décode dès qu'une porteuse apparaît (fiche K12). L'application des utilisateurs <b>FLEX RX</b> lit le protocole FLEX (fiche K16)."],
         ["Clé SDR + multimon-ng", "rtl_fm -f 439.9875M -M fm -s 22050 - | multimon-ng -t raw -a POCSAG512 -a POCSAG1200 -a POCSAG2400 -f alpha /dev/stdin"],
         ["Clé SDR + PC", "SDR++ ou SDR# en NFM, sortie audio vers PDW (Windows) ou multimon-ng ; gain audio modéré, pas de filtre"],
     ], [2.6, 5.4])]

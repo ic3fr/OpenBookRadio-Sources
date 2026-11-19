@@ -33,7 +33,7 @@ def hfdl():
     s += [H("Écouter et décoder")]
     s += Bul([
         "<b>Avec une clé SDR</b> (échantillonnage direct ou convertisseur HF, fiche 3) : <b>dumphfdl</b> (Linux) décode plusieurs fréquences à la fois et affiche les positions.",
-        "<b>Avec un récepteur HF</b> en USB (UV-K1 avec le Si4732, fiche K06) : une seule fréquence à la fois ; l'audio va vers un décodeur sur ordinateur (PC-HFDL sous Windows).",
+        "<b>Avec un récepteur HF</b> en USB (UV-K1 avec le Si4732, fiche K05) : une seule fréquence à la fois ; l'audio va vers un décodeur sur ordinateur (PC-HFDL sous Windows).",
         "<b>Où chercher</b> : les bandes aéronautiques HF (vers 5,5 · 6,6 · 8,9 · 10,0 · 11,3 · 13,3 · 17,9 MHz). La nuit, les basses fréquences ; le jour, les hautes.",
         "<b>À l'oreille</b> : un chuintement de modem qui part et revient, plus large qu'un signal BLU. Sur le waterfall, il ressemble à un petit radar, en plus étroit (fiche 44).",
     ])
@@ -113,7 +113,7 @@ def ale():
     s += Bul([
         "<b>À l'oreille</b> : un gazouillis rapide et aigu d'une à deux secondes, qui peut se répéter sur plusieurs fréquences voisines.",
         "<b>Sur le waterfall</b> : un bloc de 2 kHz fait de petits points, en rafales (fiche 6).",
-        "<b>Récepteur</b> en USB : UV-K1 avec le Si4732 (fiche K06), récepteur HF ou SDR. L'audio va vers un décodeur.",
+        "<b>Récepteur</b> en USB : UV-K1 avec le Si4732 (fiche K05), récepteur HF ou SDR. L'audio va vers un décodeur.",
         "<b>Décodeurs</b> : PC-ALE, MARS-ALE et MultiPSK (Windows), Black Cat ALE (Windows, Mac, iOS), Sigmira ; ils affichent les adresses des stations qui s'appellent.",
         "<b>Radioamateurs</b> (réseau HFLink) : exemples de canaux en USB, 3596 · 7102 · 14 109 · 28 146 kHz (liste de la région 2, à vérifier pour l'Europe sur hflink.com).",
     ])

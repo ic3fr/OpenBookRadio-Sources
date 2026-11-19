@@ -85,7 +85,7 @@ def story():
           "Les heures sont celles de l'observation : le ballon part environ une heure avant.", st_cap)]
     s += [H("Avec l'UV-K1 / UV-K5 V3")]
     s += Bul([
-        "Fusion (F4HWN v7) propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K17), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K17) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
+        "Fusion (F4HWN v7) propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K16), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K16) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
         "Sans application, la radio sert à entendre la sonde : FM étroite, fréquence relevée sur SondeHub, signal de type « sifflement » à bande étroite. Le décodage complet se fait avec la clé SDR et auto_rx.",
     ])
     s += [H("La télémétrie"), Img("p37_1.png", width=FW * 0.9), Sp(3),
@@ -171,7 +171,7 @@ def story():
         ["Signal", "Salve très courte (quelques millisecondes) en FSK ou en OOK, codage Manchester, environ 10 à 20 kbit/s ; identifiant du capteur sur 28 à 32 bits, pression, température, état de la pile, CRC"],
         ["Rythme", "Rien à l'arrêt ; une salve environ toutes les minutes quand la voiture roule, et tout de suite si la pression change vite"],
         ["Sur le waterfall", "Des points brefs, souvent en double ou en triple, un peu partout autour de 433,92 MHz ; une voiture qui passe en laisse quatre groupes (une par roue)"],
-        ["Décoder", "rtl_433 (clé SDR, réglage par défaut sur 433,92 MHz) reconnaît une vingtaine de familles (Schrader, Toyota, Ford, Renault, Citroën…) ; sur l'UV-K1, l'application TPMS EU (fiche K17)"],
+        ["Décoder", "rtl_433 (clé SDR, réglage par défaut sur 433,92 MHz) reconnaît une vingtaine de familles (Schrader, Toyota, Ford, Renault, Citroën…) ; sur l'UV-K1, l'application TPMS EU (fiche K16)"],
     ], [1.4, 6.6]), Sp(2),
         Note("Vie privée.", "L'identifiant d'un capteur ne change jamais : il permettrait de suivre une voiture. Écouter pour comprendre est sans risque ; ne garde ni ne publie les identifiants des voitures des autres.")]
     s += [H("Commandes utiles"), Tab([

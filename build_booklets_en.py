@@ -29,7 +29,7 @@ def intro():
         return [Spacer(1, 1), NextPageTemplate("body"), PageBreak(), Spacer(1, 60 * mm), Paragraph("OpenBookRadio", S), Spacer(1, 4 * mm),
                 Paragraph("Booklet: overlay applications", T), Spacer(1, 6 * mm),
                 Paragraph("UV-K1 · UV-K5 V3 — all the overlay applications from F4HWN Fusion v7 and from the community, with their screen, keys and role.", S), Spacer(1, 8 * mm),
-                Paragraph("Taken from the UV-K1 / UV-K5 V3 annex of the “Radio Listening Guide” (OpenBookRadio): sheets K17 to K21b. The sheet numbers quoted refer to the full book. "
+                Paragraph("Taken from the UV-K1 / UV-K5 V3 annex of the “Radio Listening Guide” (OpenBookRadio): sheets K16 to K21b. The sheet numbers quoted refer to the full book. "
                           "Green frame: receive only; red frame: the application can transmit (licence required).", S), Spacer(1, 4 * mm),
                 Paragraph("Free, non-commercial, not for sale · Creative Commons BY-NC-SA 4.0 licence.", S), PageBreak()]
     return [Spacer(1, 60 * mm), Paragraph("OpenBookRadio", S), Spacer(1, 4 * mm), Paragraph("Booklet: alternative firmwares", T), Spacer(1, 6 * mm),

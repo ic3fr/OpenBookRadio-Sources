@@ -17,7 +17,7 @@ def body():
         ["4 FC", "F + : copie de fréquence et CTCSS ; enregistrer avec M", "Long : change le pas (enregistré dans le canal en mode mémoire). F + : canal prioritaire PRICH4"],
         ["5 NOAA", "Long : en mémoire, cycle de liste de scan (OFF, 1 à 24, ALL) ; en fréquence, plage de scan. F + : analyseur de spectre", "Long : largeur de bande large / étroite (la FM étroite suit SetNFM). F + : menu des applications"],
         ["6 H/M/L", "F + : puissance du canal", "Long : puissance (LOW 1 à 5, MID, HIGH). F + : Sentinel (LIST / BAND / RANGE)"],
-        ["7 VOX", "Long : VOX on/off. F + : lanceur d'applications overlay (fiche K11)", "Long : mode Falcon discret. F + : spectre LIST"],
+        ["7 VOX", "Long : VOX on/off. F + : lanceur d'applications overlay (fiche K10)", "Long : mode Falcon discret. F + : spectre LIST"],
         ["8 R", "Long : reverse (TX sur la fréquence RX). F + : rétroéclairage manuel on/off", "Long : squelch 1 à 9. F + : spectre BAND"],
         ["9 Call", "Long : canal d'appel. F + : fin du rétroéclairage manuel", "Long : rétroéclairage. F + : spectre RANGE"],
         ["0 FM", "F + : radio FM broadcast", "Long : modulation FM, AM, USB. F + : radio FM broadcast"],
@@ -81,5 +81,5 @@ def body():
         ["8 R", "Cross-mode SSB : émission décalée de la tonalité (CWfreq)"],
     ], [2, 6])]
     s += [Sp(3), Note("À compléter.",
-                      "GOGUFW : raccourcis dans la fiche K14. Fusion : les touches détaillées du spectre ne sont pas reprises ici. Les touches des applications dépendent de la version de l'application installée. Sources : wiki F4HWN (Button functions), guide utilisateur Falcon (à vérifier sur la 3.0), manuel Sonic V72, documentation NR7Y CW.")]
+                      "GOGUFW : raccourcis dans la fiche K13. Fusion : les touches détaillées du spectre ne sont pas reprises ici. Les touches des applications dépendent de la version de l'application installée. Sources : wiki F4HWN (Button functions), guide utilisateur Falcon (à vérifier sur la 3.0), manuel Sonic V72, documentation NR7Y CW.")]
     return s

@@ -9,13 +9,13 @@ SRC = ("Source : notice d'IOTCU « F4HWN Si4732 : firmware ondes courtes et note
 
 
 def fw():
-    s = Fiche("k16", 9, "K16", "Firmware F4HWN Si4732 (IOTCU)",
+    s = Fiche("k15", 9, "K15", "Firmware F4HWN Si4732 (IOTCU)",
               "Le récepteur ondes courtes, PO, GO et FM de la carte de modification Si4732, dans F4HWN",
               "notice IOTCU, traduite")
     s += [Note("En bref.",
-               "IOTCU (site K1WEB) vend une carte de modification pour UV-K1 et UV-K5 / K6 V3 qui ajoute un récepteur <b>Si4732</b> (fiche K06) et, selon la version, un module <b>Bluetooth</b> (fiche K19). "
+               "IOTCU (site K1WEB) vend une carte de modification pour UV-K1 et UV-K5 / K6 V3 qui ajoute un récepteur <b>Si4732</b> (fiche K05) et, selon la version, un module <b>Bluetooth</b> (fiche K18). "
                "Pour s'en servir, il faut le firmware F4HWN modifié par IOTCU, qui ajoute un mode « radio » complet : AM, BLU et FM de 0,15 à 30 MHz et de 65 à 108 MHz. "
-               "Le reste de la radio (menus, touches, applications) est celui de F4HWN (fiches K09 et K10).")]
+               "Le reste de la radio (menus, touches, applications) est celui de F4HWN (fiches K08 et K09).")]
     s += [H("Les fichiers (relevés sur la 6.3.0)")]
     s += [Tab([
         ["Fichier", "Pour qui"],
@@ -25,10 +25,11 @@ def fw():
         ["SPP", "version qui gère le port série Bluetooth (module Bluetooth V2.0B)"],
     ], [1.6, 6.4])]
     s += Bul([
-        "Fondé sur F4HWN : la page de téléchargement de k1.iotcu.cn propose maintenant la <b>7.0.0 b00</b> (relevée le 19 novembre 2026), qui suit Fusion v7 ; la liste des fichiers ci-dessus est celle de la 6.3.0 b02 (14 novembre 2026) : vérifie les noms sur la page. Il existe une version normale et une version multiboot. UV Studio sert à l'installer, ressources comprises en v7 (fiches 8 et K09).",
+        "Fondé sur F4HWN : la page de téléchargement de k1.iotcu.cn propose maintenant la <b>7.0.0 b00</b> (relevée le 19 novembre 2026), qui suit Fusion v7 ; la liste des fichiers ci-dessus est celle de la 6.3.0 b02 (14 novembre 2026) : vérifie les noms sur la page. Il existe une version normale et une version multiboot. UV Studio sert à l'installer, ressources comprises en v7 (fiches 8 et K08).",
         "<b>Première installation</b> : allume la radio en maintenant <b>PTT + touche latérale 1</b> (menu caché), fais une remise à zéro complète et choisis le <b>bon modèle de radio (K1 ou K6)</b>. Sans cela, le Si4732 ne fonctionne pas.",
         "Depuis une version 5.x, la mise à jour <b>efface les canaux de la radio Si4732</b> : ils sont rangés ailleurs en mémoire. Note-les avant.",
         "Si la radio affiche que le Si4732 ou le Bluetooth n'a pas pu se charger, éteins-la et rallume-la : le module se charge à l'allumage et rate parfois.",
+        "<b>Application overlay pour le Si4732</b> : <b>HF Receiver</b> (Kosta, version 1.2.4, application des utilisateurs, fiche K16) reprend l'application radio FM de F4HWN pour piloter le Si4732 d'une radio modifiée : AM et ondes courtes depuis Fusion, sans le firmware d'IOTCU. Sur une radio non modifiée, elle affiche un code d'erreur. Elle a été publiée pour F4HWN v6.3.0 : vérifie dans UV Studio qu'elle est proposée pour ta version.",
     ])
     s += [Note("Attention à l'antenne.",
                "Le Si4732 a <b>sa propre antenne</b> pour les ondes courtes, moyennes et longues ; la FM utilise l'antenne VHF/UHF de la radio. "
@@ -87,12 +88,12 @@ def fw():
 
 
 def bt():
-    s = Fiche("k19", 9, "K19", "Module Bluetooth de la carte Si4732",
+    s = Fiche("k18", 9, "K18", "Module Bluetooth de la carte Si4732",
               "Envoyer le son de la radio dans un casque, et programmer ou flasher sans fil (version SPP)",
               "notice IOTCU, traduite")
     s += [Note("En bref.",
                "La carte de modification IOTCU peut porter un module <b>Bluetooth</b>. Il envoie vers un casque ou une enceinte tout ce que tu entends : la radio VHF/UHF comme le récepteur Si4732. "
-               "La version <b>V2.0B</b> ajoute un <b>port série SPP</b> : avec un téléphone ou un ordinateur, on programme et on flashe la radio sans câble (firmware « SPP », fiche K16). "
+               "La version <b>V2.0B</b> ajoute un <b>port série SPP</b> : avec un téléphone ou un ordinateur, on programme et on flashe la radio sans câble (firmware « SPP », fiche K15). "
                "Les anciennes versions V9.1B et V1.2B n'ont que l'audio.")]
     s += [H("Ce qui passe par le Bluetooth")]
     s += Bul([

@@ -26,7 +26,7 @@ def story():
         ["Firmware Slots", "Allumée normalement", "Gère les emplacements multiboot 1 à 4 : écrire un firmware, le nommer (15 caractères), effacer le firmware ou sa configuration (fiche K02)."],
         ["Calibration", "Allumée normalement", "Sauvegarde et restauration de la calibration. À n'utiliser qu'avec la même radio."],
         ["Logo de démarrage", "Allumée normalement", "Lire, convertir et écrire l'image affichée à l'allumage."],
-        ["Apps", "Fusion, allumée", "Installe, met à jour, range, renumérote et retire les applications overlay dans les 64 emplacements : vue Installed et vue Catalog (recherche, catégories Radio & signals, Tools, Games, Demos, Other ; catalogue de la version choisi tout seul), onglet Community (fiche K17) ou fichier .app ; lien vers le manuel de chaque application."],
+        ["Apps", "Fusion, allumée", "Installe, met à jour, range, renumérote et retire les applications overlay dans les 64 emplacements : vue Installed et vue Catalog (recherche, catégories Radio & signals, Tools, Games, Demos, Other ; catalogue de la version choisi tout seul), onglet Community (fiche K16) ou fichier .app ; lien vers le manuel de chaque application."],
         ["External Flash", "Service, allumée", "Sauvegarde complète de la mémoire flash externe (2 Mio) et restauration ; la calibration de la radio est toujours préservée."],
         ["Factory reset", "Service, puis DFU", "Retour guidé au firmware Quansheng d'origine pour l'UV-K1 ou l'UV-K5 V3."],
     ], [1.4, 1.5, 5.1])]
@@ -48,7 +48,7 @@ def story():
         "Les pavés d'applications affichent un lien vers le manuel de l'application.",
         "Flash Map (application) montre aussi les registres de sécurité de la flash.",
         "<b>Avec la v7</b> (même numéro 2.6.0, mis à jour le 18 novembre 2026) : UV Studio gère <b>64 emplacements d'applications</b> (48 avant), installe les ressources du firmware (polices, textes des menus) après l'image, "
-        "et contrôle le <b>niveau d'API</b> de chaque application (niveau 4 pour la V7 : fiche K11). Une application trop récente pour le firmware est refusée avec un message.",
+        "et contrôle le <b>niveau d'API</b> de chaque application (niveau 4 pour la V7 : fiche K10). Une application trop récente pour le firmware est refusée avec un message.",
     ])
     s += [H("Si ça ne marche pas")]
     s += [Tab([

@@ -63,7 +63,7 @@ def story():
     ])
     s += [H("Écouter avec l'UV-K1 / UV-K5 V3 et la clé SDR")]
     s += Bul([
-        "<b>UV-K1</b> : inutile. La modulation LoRa (chirps) ne se démodule pas en FM ou AM ; la radio ne montre qu'une activité. GOGUFW Messenger (fiche K14) est l'équivalent pour les radios, en FSK.",
+        "<b>UV-K1</b> : inutile. La modulation LoRa (chirps) ne se démodule pas en FM ou AM ; la radio ne montre qu'une activité. GOGUFW Messenger (fiche K13) est l'équivalent pour les radios, en FSK.",
         "<b>Clé RTL-SDR</b> : un waterfall centré sur 869,5 MHz (SDR++ ou GQRX) montre les paquets sous forme de petits traits inclinés. Ils ne se décodent pas avec rtl_433 (fiche 23) ; on les lit avec un nœud Meshtastic.",
     ])
     s += [Note("Légalité.", "Ce sont des émissions : la sous-bande 869,4 - 869,65 MHz impose 10 % de cycle d'émission et 500 mW e.r.p. (27 dBm) ; gain d'antenne et pertes de câble comptent. Un indicatif radioamateur ne donne aucun droit supplémentaire sur cette bande ; les messages chiffrés ne sont pas admis sur les bandes radioamateur. Vérifie les règles de ton régulateur.")]

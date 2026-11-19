@@ -65,6 +65,8 @@ def no_game(rel):
 
 
 SRC = []   # (dossier du kit, dépôt, révision, nombre de fichiers)
+# fichiers publiés seulement dans les « Releases » GitHub, déposés à la main : $OBR_KIT_RELEASES (par défaut kit_releases/ à côté du dépôt)
+REL = os.environ.get("OBR_KIT_RELEASES", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "..", "kit_releases"))
 FW = os.path.join(KIT, "Firmwares"); AP = os.path.join(KIT, "Apps"); CH = os.path.join(KIT, "CHIRP"); OU = os.path.join(KIT, "Outils")
 
 # 1. F4HWN : éditions de la dernière version (v7 : Fusion et Service ; v6 : Fusion, Labs, FieldOps, Transfer) ; applications de cette version
@@ -78,6 +80,16 @@ SRC.append(("Firmwares/F4HWN", "armel/uv-k1-k5v3-firmware-custom (archive, v" + 
 d = os.path.join(AP, "F4HWN"); lic(tmp, d)
 n = copy(os.path.join(tmp, "archive", "apps", "v" + vmax), d, lambda r: r.endswith(".app") and no_game(r))
 SRC.append(("Apps/F4HWN", "armel/uv-k1-k5v3-firmware-custom (archive/apps/v" + vmax + ", sans les jeux)", rev, n)); shutil.rmtree(tmp)
+
+# 1 bis. pilote CHIRP de F4HWN (GPLv2 ou plus, publié seulement en Release) : kit_releases/f4hwn/f4hwn.chirp.v<version>.py (19/11/2026)
+rf = os.path.join(REL, "f4hwn"); pf = "f4hwn.chirp.v" + vmax + ".py"
+if os.path.exists(os.path.join(rf, pf)):
+    d = os.path.join(CH, "F4HWN"); os.makedirs(d, exist_ok=True)
+    for f in (pf, "COPYING-GPL3.txt"):
+        if os.path.exists(os.path.join(rf, f)): shutil.copy2(os.path.join(rf, f), os.path.join(d, f))
+    SRC.append(("CHIRP/F4HWN", "armel/uv-k1-k5v3-firmware-custom (release v" + vmax + ", " + pf + ", GPLv2 ou plus)", "release", 1))
+else:
+    print("pilote CHIRP F4HWN v" + vmax + " absent de " + rf)
 
 # 2. Sonic (Robby69400) : version actuelle, modules CHIRP, versions précédentes
 tmp, rev = fetch("Robby69400/Sonic", ["/LICENSE", "/NOTICE", "/.DOWNLOAD_HERE/", "/flash.py"])
@@ -128,13 +140,12 @@ SRC.append(("CHIRP/N7SIX-ApeXLabs", "N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 (Chir
 #    Les .bin ne sont publiés qu'en « Releases » GitHub (pas dans le dépôt) : les déposer à la main dans
 #    $OBR_KIT_RELEASES/deltafw/ (par défaut kit_releases/deltafw/ à côté du dépôt), tels que téléchargés.
 #    GPLv3 : on joint le texte de la licence et les sources exactes du tag publié (git archive), comme la licence le demande.
-REL = os.environ.get("OBR_KIT_RELEASES", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "..", "kit_releases"))
 tags = subprocess.run(["git", "ls-remote", "--tags", "https://github.com/qshosfw/deltafw-k1-k5v3"], capture_output=True, text=True).stdout
 vers = sorted({m for m in re.findall(r"refs/tags/v([\d.]+)$", tags, re.M)}, key=vkey)
 if vers:
     vd = vers[-1]; d = os.path.join(FW, "deltafw")
     rd = os.path.join(REL, "deltafw")
-    bins = [f for f in (os.listdir(rd) if os.path.isdir(rd) else []) if re.match(r"deltafw\.[a-z]+\.v" + re.escape(vd) + r"\..*\.bin$", f)]
+    bins = [f for f in (os.listdir(rd) if os.path.isdir(rd) else []) if re.match(r"deltafw\.[a-z]+\.v" + re.escape(vd) + r"(\..*)?\.bin$", f)]
     if bins:
         os.makedirs(d, exist_ok=True)
         for f in bins: shutil.copy2(os.path.join(rd, f), os.path.join(d, f))
@@ -144,7 +155,7 @@ if vers:
         subprocess.run(["git", "-C", tmp, "archive", "--format=tar.gz", "--prefix=deltafw-k1-k5v3-" + vd + "/",
                         "-o", os.path.join(d, "deltafw-k1-k5v3-" + vd + "-sources.tar.gz"), "HEAD"], check=True)
         rev = subprocess.run(["git", "-C", tmp, "log", "-1", "--format=%h %cs"], capture_output=True, text=True).stdout.strip()
-        SRC.append(("Firmwares/deltafw", "qshosfw/deltafw-k1-k5v3 (release v" + vd + ", GPLv3, sources du tag jointes)", rev, len(bins) + 1)); shutil.rmtree(tmp)
+        SRC.append(("Firmwares/deltafw", "qshosfw/deltafw-k1-k5v3 (v" + vd + ", fichier .bin repris du pack de Dim0s, GPLv3, sources du tag jointes)", rev, len(bins) + 1)); shutil.rmtree(tmp)
     else:
         print("deltafw v" + vd + " : aucun .bin dans " + rd + " (à télécharger depuis la page Releases) ; dossier non créé")
 
@@ -164,9 +175,9 @@ for root, _, files in os.walk(KIT):
             lines.append(hashlib.sha256(open(p, "rb").read()).hexdigest() + "  " + rel.replace(os.sep, "/"))
 open(os.path.join(KIT, "SHA256SUMS.txt"), "w", encoding="utf-8").write("\n".join(sorted(lines, key=lambda l: l[66:])) + "\n")
 
-FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Internet (fiches 8, 9, K03 et K09 à K17 du livre).",
+FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Internet (fiches 8, 9, K03 et K08 à K16 du livre).",
       "Seulement la version décrite par le livre, la dernière publiée à sa date de génération : les anciennes versions restent sur les dépôts des auteurs.",
-      "Copiés tels que publiés par leurs auteurs, sous licence Apache 2.0 (fichiers LICENSE et NOTICE dans chaque dossier).",
+      "Copiés tels que publiés par leurs auteurs, sous licence Apache 2.0 (fichiers LICENSE et NOTICE dans chaque dossier), ou sous GPL avec le texte de la licence (deltafw avec les sources du tag, pilote CHIRP de F4HWN). Le .bin de deltafw vient du pack de Dim0s.",
       "Empreintes SHA-256 : SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt sous Linux).",
       "Non inclus : firmwares et logo d'usine de Quansheng (protégés), firmwares UV-K5 V1 / K6, versions de développement, jeux.",
       "Publiés seulement dans les Releases GitHub, à télécharger quand Internet marche et à ranger ici :",
@@ -174,9 +185,9 @@ FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Intern
       "  Karina (github.com/autumn1rain/karina-v3-k1). Leurs modules CHIRP présents dans les dépôts sont dans CHIRP/.",
       "Applications des contributeurs (fusion-community) : pas de licence, donc pas redistribuées ; elles s'installent en ligne depuis UV Studio.",
       "Avant de flasher : sauvegarde la calibration (UV Studio, Calibration) et lis la fiche du firmware.", "", "Origine des fichiers :"]
-EN = ["Firmwares, applications, CHIRP modules and tools to flash without Internet (sheets 8, 9, K03 and K09 to K17 of the book).",
+EN = ["Firmwares, applications, CHIRP modules and tools to flash without Internet (sheets 8, 9, K03 and K08 to K16 of the book).",
       "Only the version described by the book, the latest one published on its generation date: older versions stay in the authors' repositories.",
-      "Copied as published by their authors, under the Apache 2.0 license (LICENSE and NOTICE files in each folder).",
+      "Copied as published by their authors, under the Apache 2.0 license (LICENSE and NOTICE files in each folder), or under the GPL with the licence text (deltafw with the sources of the tag, F4HWN CHIRP driver). The deltafw .bin comes from the Dim0s pack.",
       "SHA-256 checksums: SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt on Linux).",
       "Not included: Quansheng factory firmwares and logo (protected), UV-K5 V1 / K6 firmwares, development builds, games.",
       "Published only in GitHub Releases, to download while Internet works and to store here:",

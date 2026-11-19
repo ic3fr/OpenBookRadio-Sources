@@ -4,7 +4,7 @@ MAN = os.environ.get("OBR_MAN") == "1" or os.environ.get("OBR_DOC", "all") == "a
 # Édition en tomes (V6.98 / V7, 14/11/2026) : OBR_TOMES=1 ; le fichier « all » est construit puis découpé par partie
 # (T1 livre, T2 annexe UV-K sans les applications overlay, T4 manuels ; T3 = livret Overlay). Les renvois vers un autre tome restent écrits, sans lien.
 TOMES = os.environ.get("OBR_TOMES") == "1"
-HIDE = os.environ.get("OBR_HIDE", "k17" if os.environ.get("OBR_TOMES") == "1" else "")  # fiches absentes de ce fichier (tome 3)
+HIDE = os.environ.get("OBR_HIDE", "k16" if os.environ.get("OBR_TOMES") == "1" else "")  # fiches absentes de ce fichier (tome 3)
 TOME_FILES = {"book": ("1", "FrOpenBookRadioLiteT1"), "uvk": ("2", "FrOpenBookRadioLiteUvkT2"), "ov": ("3", "FrOpenBookRadioLiteOverlayT3"), "man": ("4", "FrOpenBookRadioLiteManT4")}
 DOC = os.environ.get("OBR_DOC", "all")  # book : livre principal ; uvk : annexe UV-K1 / UV-K5 V3 ; pro : annexe UV-K10 Pro
 from reportlab.lib.pagesizes import A4
@@ -53,13 +53,13 @@ CREDITS = {
     "30": "KISS : Mike Chepponis (K3MC), Phil Karn (KA9Q)",
     "31": "SSTV : Copthorne Macdonald",
     "K02": "Multiboot : " + _F, "K03": "Fusion, Service, UV Studio : " + _F,
-    "K09": "Fusion : " + _F + " et muzkr", "K11": "Applications de Fusion : " + _F,
-    "K13": "Sonic : Robby69400", "K14": "GOGUFW : Gogu-Qs", "K15": "Brass : NR7Y",
-    "K17": "Applications de Fusion : " + _F + " et contributeurs",
+    "K08": "Fusion : " + _F + " et muzkr", "K10": "Applications de Fusion : " + _F,
+    "K12": "Sonic : Robby69400", "K13": "GOGUFW : Gogu-Qs", "K14": "Brass : NR7Y",
+    "K16": "Applications de Fusion : " + _F + " et contributeurs",
     "M01": "Manuel Sonic : Robby69400 (Apache 2.0)", "M02": "Manuel GOGUFW : Gogu-Qs (Apache 2.0)",
     "M03": "Manuel Brass : NR7Y et contributeurs (CC BY-NC-SA 4.0)", "M04": "Guide Falcon 4K v3.2.0 : P-E-lab (Apache 2.0)",
 }
-PART_VER = {"book": "Livre V6.99", "uvk": "Annexe UV-K1 / UV-K5 V3 V6.99", "man": "Annexe Manuels V6.99", "pro": "Annexe UV-K10 Pro V1.0"}  # une version par partie
+PART_VER = {"book": "Livre V7.0", "uvk": "Annexe UV-K1 / UV-K5 V3 V7.0", "man": "Annexe Manuels V7.0", "pro": "Annexe UV-K10 Pro V1.0"}  # une version par partie
 VERSION = (PART_VER.get(DOC, "Version V6.0") if DOC != "all" else PART_VER["book"]) + (" · édition avec manuels" if MAN and DOC != "all" else "") + " · novembre 2026"
 PARTS = {"book", "uvk", "man", "pro"}  # parties présentes dans le fichier construit (build.py le règle d'après les « @partie »)
 PART_NAME = {"book": "Livre", "uvk": "Annexe UV-K1 / UV-K5 V3", "man": "Annexe Manuels", "pro": "Annexe UV-K10 Pro"}
@@ -176,7 +176,7 @@ def is_local(n):
 
 
 def link(n, text=None):
-    """Lien interne cliquable vers la fiche n (clé : 17, 28, k17...) ; renvoi vers un autre fichier : texte en italique gris."""
+    """Lien interne cliquable vers la fiche n (clé : 17, 28, k16...) ; renvoi vers un autre fichier : texte en italique gris."""
     if not is_local(n):
         return f'<font color="#5F6B76"><i>{text or n}</i></font>'
     return f'<a href="#{_key(n)}" color="{_LINK_COL}"><u>{text or n}</u></a>'

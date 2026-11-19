@@ -45,7 +45,7 @@ def story():
 
     s += [CondPageBreak(60 * mm), H("Pilotes : pourquoi un firmware a le sien")]
     s += [P("CHIRP connaît la structure de la mémoire de chaque radio par un <b>pilote</b> (un fichier Python). Or un firmware modifié, comme Fusion ou GOGUFW, <b>ajoute ou déplace des réglages</b> dans la mémoire : le pilote standard ne les voit pas ou les lit mal. "
-            "Les projets livrent donc <b>leur propre pilote</b> avec chaque version (fiches K03, K09, K14) : prends celui de l'archive du firmware que tu as flashé, pas un ancien.")]
+            "Les projets livrent donc <b>leur propre pilote</b> avec chaque version (fiches K03, K08, K13) : prends celui de l'archive du firmware que tu as flashé, pas un ancien.")]
     s += [H("Mode développeur et chargement d'un pilote Python")]
     s += [Note("À lire d'abord.", "Un pilote chargé est un <b>programme Python exécuté sur ton ordinateur</b>. Ne charge que des fichiers venant du dépôt officiel du firmware (fiche K03). Un fichier inconnu peut faire n'importe quoi sur ta machine.")]
     s += Bul([

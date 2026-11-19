@@ -7,7 +7,7 @@ GROUPS = [('Chercher une source, une balise', [['Sig Finder', "Aide à la radiog
 
 def story():
     s = []
-    s += Fiche("k09", 8, "K09", "UV-K1 : touches et applications overlay", "Fonctions des touches selon le firmware, puis liste et touches des applications overlay (sans les jeux)", "vérifié en ligne")
+    s += Fiche("k08", 8, "K08", "UV-K1 : touches et applications overlay", "Fonctions des touches selon le firmware, puis liste et touches des applications overlay (sans les jeux)", "vérifié en ligne")
     s += c10.body()
     s += [PageBreak(), H("Applications overlay (Fusion)")]
     s += [Note("Lecture.",

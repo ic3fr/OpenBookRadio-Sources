@@ -100,7 +100,7 @@ def story():
     s += [H("Écoute et décodage")]
     s += Bul([
         "À l'oreille : deux notes qui alternent sans arrêt, environ 6 caractères par seconde à 45,45 bd, sans pause entre les paquets (contrairement à l'APRS).",
-        "UV-K1 (Si4732) : LSB sur 14,080 - 14,100 MHz, audio vers fldigi (PC), MMTTY ou 2Tone (Windows). Voir fiche K06.",
+        "UV-K1 (Si4732) : LSB sur 14,080 - 14,100 MHz, audio vers fldigi (PC), MMTTY ou 2Tone (Windows). Voir fiche K05.",
         "Texte brouillé : essaie « Reverse », puis vérifie la vitesse (45,45 ou 50 bd) et le décalage (170 ou 450 Hz). CQ type : « CQ CQ DE F4ABC F4ABC K ».",
     ])
 
@@ -420,7 +420,7 @@ def story():
         ["Signal", "Où et comment", "Ce qu'on voit et entend", "Décodage"],
         ["CubeSat (télémétrie)", "Segment satellite radioamateur 435 - 438 MHz (parfois 145,8 - 146 MHz), au passage du satellite (5 à 12 min)", "Salves courtes de données toutes les quelques secondes ; la fréquence glisse de +10 à -10 kHz (Doppler) pendant le passage", "AFSK 1200 bd, GMSK 9600 bd, parfois LoRa ou CW : gr-satellites, SatDump ; le réseau <b>SatNOGS</b> (network.satnogs.org : plus de 4000 stations bénévoles inscrites, près de 500 actives) publie les passages et, pour chaque observation, l'audio, le waterfall et les trames décodées : on y retrouve un passage manqué, et on peut y inscrire sa propre station de réception"],
         ["ISS (station spatiale)", "Voix 145,800 MHz FM (descente) ; APRS 145,825 MHz ; SSTV lors d'événements (fiche 38)", "Une FM forte quand l'ISS est haute, qui dérive de ±3,5 kHz avec le Doppler ; contacts ARISS avec des écoles", "Aucun pour la voix ; APRS et SSTV comme sur Terre (fiches 36 et 38)"],
-        ["Effet Doppler", "Tout satellite en orbite basse : la fréquence reçue baisse pendant le passage", "Une courbe en « S » sur le waterfall : haute à l'approche, juste au point le plus proche, basse en s'éloignant", "Corriger l'accord à la main par pas de 5 kHz en UHF, ou avec un logiciel (Gpredict) ; l'application Doppler de l'UV-K1 le fait toute seule (fiche K17)"],
+        ["Effet Doppler", "Tout satellite en orbite basse : la fréquence reçue baisse pendant le passage", "Une courbe en « S » sur le waterfall : haute à l'approche, juste au point le plus proche, basse en s'éloignant", "Corriger l'accord à la main par pas de 5 kHz en UHF, ou avec un logiciel (Gpredict) ; l'application Doppler de l'UV-K1 le fait toute seule (fiche K16)"],
         ["Spoutnik 1 (1957)", "20,005 et 40,002 MHz ; il s'est tu au bout de 21 jours", "Des bips d'environ 0,3 s, en alternance sur les deux fréquences", "Historique : on l'entend aujourd'hui en enregistrement, ou par les répliques radioamateur lancées pour les anniversaires"],
         ["Bips Quindar (Apollo)", "Dans la voix des liaisons NASA des années 1960 et 1970", "Une tonalité de 2525 Hz (250 ms) au début de chaque phrase du contrôle au sol, 2475 Hz à la fin", "Historique : elles commandaient l'émetteur à distance ; on les entend dans les archives et les films"],
     ], [1.3, 2.3, 2.3, 2.1])]

@@ -168,7 +168,7 @@ def story():
         "<b>Par le micro</b> : en l'absence de câble, le micro du smartphone placé près du haut-parleur suffit pour les modes lents, dans une pièce calme.",
         "<b>Bruit local</b> : alimentations à découpage, chargeurs, écrans et LED rayonnent du bruit. Éloigner l'antenne et le récepteur, ajouter des ferrites sur les câbles.",
         "<b>Antenne</b> : la plus grande amélioration vient presque toujours de l'antenne, dehors et dégagée (fiche 1).",
-        "<b>Matériel</b> : choix du récepteur et clé SDR : fiche 3 ; l'UV-K1, ses firmwares et ses puces : fiches K01 à K15.",
+        "<b>Matériel</b> : choix du récepteur et clé SDR : fiche 3 ; l'UV-K1, ses firmwares et ses puces : fiches K01 à K14.",
     ])
     s += [H("Dépannage rapide"), Tab([
         ["Symptôme", "Pistes"],

@@ -6,14 +6,14 @@ from reportlab.platypus import CondPageBreak
 
 def story():
     s = []
-    s += Fiche("k08", 9, "K08", "Analyseur de spectre (F + 5)",
+    s += Fiche("k07", 9, "K07", "Analyseur de spectre (F + 5)",
                "Le spectre du firmware de base : principe, lecture de l'écran, touches, réglages et bons usages",
                "manuel F4HWN, vérifié en ligne")
     s += [Note("En bref.",
                "<b>F + 5</b> ouvre l'analyseur de spectre : la radio balaye une fenêtre de fréquences autour de celle du VFO et dessine une barre par fréquence. "
                "Une barre qui monte au-dessus du seuil, c'est un émetteur actif : la radio s'arrête dessus et le fait entendre. "
                "Cette fonction existe depuis les premiers firmwares libres de l'UV-K5 : elle a été écrite par <b>fagci</b> (Mikhail), reprise par egzumer, puis largement retravaillée par F4HWN dans Fusion. "
-               "Elle est donc présente dans Fusion et dans les firmwares qui en dérivent (GOGUFW, Brass). Sonic et Falcon ont leurs propres spectres (fiches K12 et K13).")]
+               "Elle est donc présente dans Fusion et dans les firmwares qui en dérivent (GOGUFW, Brass). Sonic et Falcon ont leurs propres spectres (fiches K11 et K12).")]
 
     s += [Sp(3), H("1. Comment ça marche")]
     s += [P("La radio n'a <b>qu'un seul récepteur</b>. Pour dessiner le spectre, elle fait comme un analyseur de spectre « à balayage » de laboratoire : "
@@ -104,6 +104,6 @@ def story():
         "<b>Écouter seulement</b> : le spectre n'émet jamais. PTT ouvre la surveillance détaillée, sans émission.",
     ])
     s += [Sp(2), P("Sources : manuel F4HWN en français, pages « Analyseur de spectre » et « Scan » (armel.github.io) ; README d'egzumer (spectre de fagci, F + 5) ; "
-                   "Wikipédia, « Spectrum analyzer » (analyseur à balayage et analyseur FFT). Voir aussi les fiches K09 (Fusion), 3 (clé SDR) et 19 (rtl_433).", st_cap)]
+                   "Wikipédia, « Spectrum analyzer » (analyseur à balayage et analyseur FFT). Voir aussi les fiches K08 (Fusion), 3 (clé SDR) et 19 (rtl_433).", st_cap)]
     s += [Sp(3)] + NotesBox(5)
     return s

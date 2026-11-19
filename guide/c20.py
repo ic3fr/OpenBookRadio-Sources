@@ -110,7 +110,7 @@ def story():
     s += Fiche("diy13", 10, "DIY13", "Radio FM / AM / OC avec Si4732 et ESP32", "Un récepteur compact à écran : câblage, bibliothèque, antennes et réglages", BADGE)
     s += [Note("En bref.",
                "Le <b>Si4732</b> est un récepteur radio presque complet dans une puce : FM, ondes longues, moyennes et courtes, avec RDS. Un <b>ESP32</b> (ou un Arduino) le commande par le bus I2C et pilote un écran et un encodeur. "
-               "C'est la voie la plus simple pour une radio FM / AM / OC fiable, et c'est la même puce que le module ajouté à l'UV-K1 (fiche K06). Elle ne reçoit pas les signaux VHF aviation ni le numérique : pour cela, voir les fiches 3 et 14.")]
+               "C'est la voie la plus simple pour une radio FM / AM / OC fiable, et c'est la même puce que le module ajouté à l'UV-K1 (fiche K05). Elle ne reçoit pas les signaux VHF aviation ni le numérique : pour cela, voir les fiches 3 et 14.")]
     s += [Sp(3), H("Câblage"), Img("esp_cablage.png", width=FW, max_h=112 * mm, caption="Schéma dessiné pour ce guide : découplage au plus près du Si4732, rappels I2C, audio par deux condensateurs de 1 µF. Les numéros de broches sont ceux du programme du kit ; ils se changent en tête du programme.")]
     s += [Note("Deux corrections par rapport au schéma d'origine.",
                "L'audio ne passe <b>pas</b> par le convertisseur de l'ESP32 : le Si4732 produit lui-même du son analogique sur ses sorties LOUT et ROUT, qui vont à l'amplificateur par deux condensateurs de 1 µF. "
@@ -203,7 +203,7 @@ def story():
     s += [H("À retenir pour ce guide")]
     s += Bul([
         "L'ATS Mini est un récepteur, pas un émetteur : il rejoint la fiche DIY13 comme montage DIY, sans soudure.",
-        "Pour de l'écoute HF avec l'UV-K1, le même Si4732 existe en module à ajouter (fiche K06).",
+        "Pour de l'écoute HF avec l'UV-K1, le même Si4732 existe en module à ajouter (fiche K05).",
         "Une longue antenne filaire (5 à 10 m) améliore beaucoup les ondes courtes ; une antenne FM télescopique suffit pour la bande FM.",
     ])
 
@@ -240,5 +240,5 @@ def story():
         "Un firmware se change comme une radio se règle : essaie, et reviens au précédent si l'interface ne te convient pas.",
     ])
     s += [Note("Pourquoi ici, avec les radios à fabriquer ?",
-               "C'est la même puce que la fiche DIY13, mais déjà montée, blindée et alimentée : un bon point de départ pour écouter les ondes courtes et la BLU, et pour comprendre ce qu'un module Si4732 sait faire avant de modifier une UV-K1 (fiche K06). Pour la BLU et les ondes courtes, une bonne antenne compte davantage que le firmware (fiche 1).")]
+               "C'est la même puce que la fiche DIY13, mais déjà montée, blindée et alimentée : un bon point de départ pour écouter les ondes courtes et la BLU, et pour comprendre ce qu'un module Si4732 sait faire avant de modifier une UV-K1 (fiche K05). Pour la BLU et les ondes courtes, une bonne antenne compte davantage que le firmware (fiche 1).")]
     return s

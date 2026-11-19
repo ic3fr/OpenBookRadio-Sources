@@ -336,7 +336,7 @@ def story():
         ["Fréquences", "190 à 535 kHz en général (en Europe surtout 255 à 526,5 kHz) ; quelques-unes au-dessus de 1600 kHz près des côtes"],
         ["Signal", "Porteuse continue ; identification de 2 ou 3 lettres en Morse, par une tonalité de 400 ou 1020 Hz modulée en AM (classe A2A), répétée toutes les 10 à 30 s"],
         ["Sur le waterfall", "Un trait fixe (la porteuse) avec, de chaque côté, deux petits traits qui s'allument au rythme du Morse, à ±400 ou ±1020 Hz"],
-        ["Écouter", "AM, ou BLU / CW un peu à côté de la porteuse pour entendre le Morse en bip ; UV-K1 avec le Si4732 (fiche K06, ondes longues), clé SDR en échantillonnage direct (fiche 3), boucle ou fil long"],
+        ["Écouter", "AM, ou BLU / CW un peu à côté de la porteuse pour entendre le Morse en bip ; UV-K1 avec le Si4732 (fiche K05, ondes longues), clé SDR en échantillonnage direct (fiche 3), boucle ou fil long"],
         ["Identifier", "Les lettres et la fréquence se retrouvent dans les listes en ligne (par exemple rxdx.org, à vérifier) et sur les cartes aéronautiques"],
     ], [1.4, 6.6]), Sp(2),
         P("Portée : de 50 à plusieurs centaines de kilomètres, bien plus la nuit en hiver, quand l'onde de ciel revient (fiche 1).", st_cap)]

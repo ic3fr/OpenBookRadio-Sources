@@ -116,30 +116,30 @@ add("style.css", CSS, "text/css")
 pres = f"""<h1>Booklet: overlay applications</h1>
 <p><b>OpenBookRadio · Radio Listening Guide</b></p>
 <p>UV-K1 · UV-K5 V3 — all the overlay applications from F4HWN Fusion v7 and from the community, with their screen, keys and role.</p>
-<p>Taken from the UV-K1 / UV-K5 V3 annex of the “Radio Listening Guide” (OpenBookRadio): sheets K17 to K22. The sheet numbers quoted refer to the full book (PDF).</p>
+<p>Taken from the UV-K1 / UV-K5 V3 annex of the “Radio Listening Guide” (OpenBookRadio): sheets K16 to K22. The sheet numbers quoted refer to the full book (PDF).</p>
 <div class="note"><p><b>Receive or transmit.</b> Each application is marked <b>“Receive only”</b> or <b>“TRANSMITS: licence required”</b>. On a color e-reader, the screen frame is green (receive) or red (transmit). Applications that transmit require an amateur radio callsign or an authorized use.</p></div>
 <p><b>Keys.</b> {rl2x(c15.CAP)}</p>
 <p class="small">Version {VER} · Free, non-commercial, not for sale · Creative Commons BY-NC-SA 4.0 licence. Author of the guide: Aymeric (ic3ric4), documentation written with the help of an AI. Applications and logos: F4HWN and the authors credited.</p>"""
 add("presentation.xhtml", page("Introduction", pres), "application/xhtml+xml", sp=True, title="Introduction")
 
-# ---------------------------------------------------------------- K17 liste
+# ---------------------------------------------------------------- K16 liste
 rows = []
 for n, _fn in c15.LIST:
     ic = c15._ICON_ID.get(n)
     cell = f'<img src="{img("ic", ic, IMG + f"app_{ic}.png")}" alt=""/>' if ic and os.path.exists(IMG + f"app_{ic}.png") else ""
     em = " <b>(TX)</b>" if ("(TX)" not in n) and n in c15.TX_EXTRA else ""
     rows.append(f'<tr><td class="ic">{cell}</td><td><b>{html.escape(c15._title(n))}</b>{em}</td><td>{rl2x(_fn)}</td></tr>')
-k17 = ("<h1>Sheet K17 · Overlay apps: alphabetical list</h1>"
+k16 = ("<h1>Sheet K16 · Overlay apps: alphabetical list</h1>"
        "<p>Since v7, the apps are part of Fusion: they are started with <b>F + 7</b>, after setting the receive VFO. They are listed here in alphabetical order; "
        "the following pages show each one with its screen, keys and role.</p>"
        '<table><tr><th></th><th>App</th><th>Function</th></tr>' + "".join(rows) + "</table>"
        "<p class=\"small\">The official v7.0.0 apps, without the games (Sonde M10, M20 and RS41 are three apps on one line). The two graphics demos have no page of their own. Logos: UV Studio app catalog (F4HWN).</p>")
 rows = "".join(f"<tr><td><b>{html.escape(c[1])}</b> {c[3]}</td><td>{html.escape(c[2])}</td><td>{rl2x(c[4])}</td></tr>" for c in c15.COMMUNITY)
-k17 += ("<h2>User apps</h2>"
+k16 += ("<h2>User apps</h2>"
         "<div class=\"note\"><p><b>Read before installing.</b> These apps come from the “fusion-community” repository (Community tab of UV Studio). They are offered by their authors and <b>are not checked by F4HWN</b>. "
         "Only install those from an author you trust, and only transmit where your licence allows it.</p></div>"
         f"<table><tr><th>App</th><th>Author</th><th>Function</th></tr>{rows}</table>")
-add("k17.xhtml", page("Sheet K17", k17), "application/xhtml+xml", sp=True, title="K17 · Alphabetical list")
+add("k16.xhtml", page("Sheet K16", k16), "application/xhtml+xml", sp=True, title="K16 · Alphabetical list")
 
 
 def card(n, com=None):
@@ -182,7 +182,7 @@ add("back.xhtml", page("Back cover", '<div class="cover"><img src="images/back.j
 
 # ---------------------------------------------------------------- navigation (EPUB 3) et NCX (EPUB 2)
 nav = "<nav epub:type=\"toc\" id=\"toc\"><h1>Contents</h1><ol>" + "".join(f'<li><a href="{h}">{html.escape(t)}</a></li>' for h, t in toc) + "</ol></nav>"
-nav += '<nav epub:type="landmarks" hidden="hidden"><ol><li><a epub:type="cover" href="cover.xhtml">Cover</a></li><li><a epub:type="bodymatter" href="k17.xhtml">Start</a></li></ol></nav>'
+nav += '<nav epub:type="landmarks" hidden="hidden"><ol><li><a epub:type="cover" href="cover.xhtml">Cover</a></li><li><a epub:type="bodymatter" href="k16.xhtml">Start</a></li></ol></nav>'
 add("nav.xhtml", page("Contents", nav), "application/xhtml+xml", props="nav")
 TITLE = "OpenBookRadio · Booklet: overlay applications (UV-K1 · UV-K5 V3)"
 ncx = ('<?xml version="1.0" encoding="utf-8"?>\n<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">'
