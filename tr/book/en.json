@@ -75,6 +75,10 @@
 "Puissance max.",
 "Max. power"
 ],
+"005a3801a915": [
+"Gravé à part, il n'est pas effacé par un flash : c'est lui qui répond en mode DFU (PTT maintenu à l'allumage, fiche 8). En dernier recours, un programmateur SWD réécrit la puce (fiche K03)",
+"Stored separately, it is not erased by flashing: it is the one that answers in DFU mode (PTT held at power-on, sheet 8). As a last resort, an SWD programmer rewrites the chip (sheet K03)"
+],
 "005a88555815": [
 "DR",
 "DR"
@@ -755,6 +759,10 @@
 "1 nF à 10 µF",
 "1 nF to 10 µF"
 ],
+"03ff2c850131": [
+"<b>Ce que ça change.</b> Le Si4732-A10 (Silicon Labs) <b>n'est pas dans l'UV-K1 d'origine</b>. Une carte de modification, comme celle d'IOTCU (site K1WEB), le pose <b>à la place de la puce FM BK1080</b> (fiche K04) : la radio reçoit alors les ondes longues, moyennes et courtes de 0,15 à 30 MHz en AM et en BLU, et la FM de 65 à 108 MHz, avec une <b>antenne séparée</b> pour les ondes courtes. La carte ajoute un préamplificateur (sensibilité annoncée meilleure que 0,16 µV, soit −123 dBm), un amplificateur audio, trois filtres, un quartz compensé en température, des protections et, selon la version, un module Bluetooth (fiche K18). Il faut le firmware F4HWN Si4732 d'IOTCU (fiche K15), ou Fusion avec l'application des utilisateurs HF Receiver (fiches K15 et K16). Le futur <b>UV-K10 Pro</b> doit avoir un Si4732 sans modification.",
+"<b>What it changes.</b> The Si4732-A10 (Silicon Labs) <b>is not in the original UV-K1</b>. A modification board, such as the one from IOTCU (K1WEB site), fits it <b>in place of the BK1080 FM chip</b> (sheet K04): the radio then receives long, medium and short waves from 0.15 to 30 MHz in AM and SSB, and FM from 65 to 108 MHz, with a <b>separate antenna</b> for shortwave. The board adds a preamplifier (announced sensitivity better than 0.16 µV, i.e. −123 dBm), an audio amplifier, three filters, a temperature-compensated crystal, protections and, depending on the version, a Bluetooth module (sheet K18). It needs IOTCU's F4HWN Si4732 firmware (sheet K15), or Fusion with the user application HF Receiver (sheets K15 and K16). The future <b>UV-K10 Pro</b> should have a Si4732 without modification."
+],
 "040437bfc636": [
 "limes aiguilles de profil triangulaire et rectangulaire ;",
 "needle files with triangular and rectangular profiles;"
@@ -1146,6 +1154,10 @@
 "065f8e41a20c": [
 "263",
 "263"
+],
+"06660953fc92": [
+"La BK4829 (VHF/UHF) et la BK1080 ou le Si4732 (FM, AM, ondes courtes) par des bus série, l'écran, le clavier, les LED, le haut-parleur, et le port USB-C (programmation, KISS, CW selon le firmware)",
+"The BK4829 (VHF/UHF) and the BK1080 or the Si4732 (FM, AM, shortwave) over serial buses, the screen, the keypad, the LEDs, the loudspeaker, and the USB-C port (programming, KISS, CW depending on the firmware)"
 ],
 "066cb7aecaaa": [
 "PROPER ROGER",
@@ -2146,6 +2158,10 @@
 "0b93d2dcb59f": [
 "Où sont les signaux",
 "Where the signals are"
+],
+"0b95a11a4c11": [
+"Le microcontrôleur PY32F071 : le cerveau de la radio",
+"The PY32F071 microcontroller: the brain of the radio"
 ],
 "0bb18642b70b": [
 "Usage",
@@ -4886,6 +4902,10 @@
 "1a760bf8226e": [
 "Les décibels",
 "Decibels"
+],
+"1a774dc70b12": [
+"Tout ce que fait la radio passe par lui : il lit le clavier, dessine l'écran, garde les mémoires et règle les puces radio. Le firmware, c'est le programme qu'il exécute.",
+"Everything the radio does goes through it: it reads the keypad, draws the screen, keeps the memories and sets the radio chips. The firmware is the program it runs."
 ],
 "1a78e95e8d96": [
 "-73",
@@ -13499,6 +13519,10 @@
 "170 Hz (radioamateur) ; 425 / 450 Hz ; 850 Hz (commercial, militaire)",
 "170 Hz (radio amateur); 425 / 450 Hz; 850 Hz (commercial, military)"
 ],
+"483bd8f8d482": [
+"Valeurs de la famille PY32F07x de Puya et des notes de version de F4HWN v7.0.0. La fréquence d'horloge n'est pas reprise : les sources publiées ne s'accordent pas.",
+"Values from Puya's PY32F07x family and from the F4HWN v7.0.0 release notes. The clock frequency is not given: the published sources disagree."
+],
 "48444d02a4fa": [
 "Sans Internet ni GPS, l'heure UTC à la seconde arrive par les ondes longues et courtes",
 "Without the Internet or GPS, UTC time to the second arrives on long waves and shortwave"
@@ -16179,6 +16203,10 @@
 "APRSdroid",
 "APRSdroid"
 ],
+"564899053434": [
+"La puce FM BK1080 : schéma fonctionnel",
+"The BK1080 FM chip: block diagram"
+],
 "56497d4b3111": [
 "<b>Long</b> : capture de fréquence en arrière-plan (x s'affiche) ; DW s'active automatiquement. À la détection d'une activité, la fréquence capturée est copiée (temporairement) dans la mémoire vive du VFO2 ; toute manipulation du VFO2 la fait disparaître ; on la retrouve dans le menu Loot. Avec Roger = 3 (conseillé aussi : SQL = 3, SAVE = 1:3), la fonction marche en « capture lointaine », qui consomme plus de batterie et peut ralentir la radio. <b>F + court</b> : ajout ou retrait du canal actif dans les listes de scan (seulement 1 et 2) ; après F + 1, la radio passe d'elle-même au canal suivant vers le haut où la même opération est possible (au suivant à retirer si l'on retire, au suivant à ajouter si l'on ajoute) ; le symbole du repère 10 apparaît ou disparaît. Avec la liste 3 active, aucun ajout ni retrait ! <b>F + très long</b> : balise automatique FM (RXTX s'affiche ; la radio répond à un appel par un « bip ») ; pendant l'émission, n'importe quelle touche arrête la balise ; W/N = 12,5 conseillé. <b>F + très long une seconde fois</b> : balise avec écoute du fond. La durée dépend du point 19 TxTime : 1 min = 10 s de balise, 2 min = 20 s… 9 min = 90 s, 10 min = 100 s. Optimal : txfilt = 1, mic = 4, ste = on. Sortie de la balise par EXIT.",
 "<b>Long</b>: background frequency capture (x is shown); DW turns on automatically. When activity is detected, the captured frequency is copied (temporarily) into VFO2's RAM; any handling of VFO2 makes it disappear; it can be found again in the Loot menu. With Roger = 3 (also recommended: SQL = 3, SAVE = 1:3), the function works in “long-range capture”, which uses more battery and can slow the radio down. <b>F + short</b>: adds or removes the active channel in the scan lists (1 and 2 only); after F + 1, the radio moves by itself to the next channel up where the same operation is possible (to the next one to remove if removing, to the next one to add if adding); the symbol of marker 10 appears or disappears. With list 3 active, no adding or removing! <b>F + very long</b>: automatic FM beacon (RXTX is shown; the radio answers a call with a “beep”); during transmission, any key stops the beacon; W/N = 12.5 recommended. <b>F + very long a second time</b>: beacon with background listening. The duration depends on item 19 TxTime: 1 min = 10 s of beacon, 2 min = 20 s… 9 min = 90 s, 10 min = 100 s. Optimal: txfilt = 1, mic = 4, ste = on. Leave the beacon with EXIT."
@@ -18482,6 +18510,10 @@
 "6297d9e94153": [
 "Le secteur est dangereux : multimètre de catégorie CAT II ou III, pointes en bon état",
 "Mains is dangerous: CAT II or III multimeter, probes in good condition"
+],
+"629b1b074018": [
+"L'électronique de l'UV-K",
+"The electronics of the UV-K"
 ],
 "629f9ae1721d": [
 "Pour un SDR sans TCXO, à régler sur un signal connu. Indispensable pour les modes étroits (radiosondes, FT8).",
@@ -21426,6 +21458,10 @@
 "71da31873971": [
 "<b>Résistance d'une LED</b> : R = (Ualim - ULED) / I. Sur 5 V, LED rouge à 10 mA : (5 - 2) / 0,010 = 300 Ω, prends 330 Ω.",
 "<b>LED resistor</b>: R = (Usupply - ULED) / I. On 5 V, red LED at 10 mA: (5 - 2) / 0.010 = 300 Ω, take 330 Ω."
+],
+"71dc927fbcac": [
+"Programme de démarrage",
+"Boot program"
 ],
 "71df5bcc2d80": [
 "M ou Entrée",
@@ -27847,6 +27883,10 @@
 "<b>Long</b> : bascule entre le mode fréquence (VFO) et le mode canaux (MR). <b>F + court</b> : (en MR) passage en VFO avec copie de la fréquence actuelle de MR vers VFO ; en VFO, F + court 3 → passage en MR. <b>F + très long</b> : balise automatique AM (RXTX ; la radio répond à un appel par un signal en modulation d'amplitude) ; n'importe quelle touche l'arrête pendant l'émission. Sortie par EXIT.",
 "<b>Long</b>: switches between frequency mode (VFO) and channel mode (MR). <b>F + short</b>: (in MR) switch to VFO, copying the current MR frequency to VFO; in VFO, F + short 3 → switch to MR. <b>F + very long</b>: automatic AM beacon (RXTX; the radio answers a call with an amplitude-modulated signal); any key stops it during transmission. Leave with EXIT."
 ],
+"939ddc1df198": [
+"Une puce de 2 Mo à côté (25Q16) : réglages, calibration, logo, journaux, applications overlay, emplacements du multiboot et, en v7, ressources des firmwares (fiche K02)",
+"A 2 MB chip next to it (25Q16): settings, calibration, logo, logs, overlay applications, multiboot slots and, in v7, the firmware resources (sheet K02)"
+],
 "939e3a90191f": [
 "Spectre et Sentinel (LIST, BAND, RANGE), historique de 200 détections, journal RX / TX de 512 entrées, veille Full Watch (4 canaux prioritaires) ou multiliste, mode Falcon discret, VOX, radio FM. Installation automatique en un fichier.",
 "Spectrum and Sentinel (LIST, BAND, RANGE), history of 200 detections, RX / TX log of 512 entries, Full Watch monitoring (4 priority channels) or multi-list, discreet Falcon mode, VOX, FM radio. Automatic one-file install."
@@ -30551,6 +30591,10 @@
 "Claquement régulier de « pic-vert », souffle haché",
 "Regular “woodpecker” tapping, chopped hiss"
 ],
+"a34702cba43f": [
+"Ce qu'il y a dans la radio : le microcontrôleur, la puce VHF/UHF BK4829 et la puce FM BK1080",
+"What is inside the radio: the microcontroller, the BK4829 VHF/UHF chip and the BK1080 FM chip"
+],
 "a34783b37f2d": [
 "Montage 1 : alimentation 12 V réglable pour la station",
 "Circuit 1: adjustable 12 V supply for the station"
@@ -31178,6 +31222,10 @@
 "a6322dae6eb1": [
 "1,1",
 "1.1"
+],
+"a6391c35ad2c": [
+"128 Ko : c'est là qu'est écrit le firmware (F4HWN v7 en occupe environ 90 % des 118 Ko qui lui sont réservés). Flasher, c'est réécrire cette mémoire",
+"128 KB: this is where the firmware is written (F4HWN v7 uses about 90% of the 118 KB set aside for it). Flashing means rewriting this memory"
 ],
 "a63a3b73d4b8": [
 "FM d'une sous-porteuse audio, transmise en USB",
@@ -31822,6 +31870,10 @@
 "aa143a95adf2": [
 "Brins rayonnants",
 "Radiating elements"
+],
+"aa25591dd5b5": [
+"16 Ko seulement, pour tout ce que la radio calcule en marche. Les applications overlay y ont une fenêtre de 4 Ko : d'où leur taille limite (fiche K10)",
+"Only 16 KB, for everything the radio computes while running. Overlay applications get a 4 KB window in it: hence their size limit (sheet K10)"
 ],
 "aa2c07b1664b": [
 "Lance le Code Practice Oscillator.",
@@ -34827,6 +34879,10 @@
 "Le site du livre et les pages des projets",
 "The book's site and the project pages"
 ],
+"b903d1b2115e": [
+"Radio Listening Guide · Sheet K04: L'électronique de l'UV-K",
+"Radio Listening Guide · Sheet K04: The electronics of the UV-K"
+],
 "b903ea6300ff": [
 "516",
 "516"
@@ -35586,6 +35642,10 @@
 "bcaf442ff227": [
 "Transfert fiable d'une station à une autre, avec accusé de réception",
 "Reliable transfer from one station to another, with acknowledgment"
+],
+"bcb40276daa5": [
+"Mémoire vive (RAM)",
+"Random-access memory (RAM)"
 ],
 "bcb88bc40fc5": [
 "Falcon (en plus de Fusion)",
@@ -36462,6 +36522,10 @@
 "c1b13a89757f": [
 "24. SList",
 "24. SList"
+],
+"c1ba0be75b83": [
+"Mémoire flash interne",
+"Internal flash memory"
 ],
 "c1bc8f529c4b": [
 "Aviation civile : tours, approches, centres, ATIS",
@@ -39726,6 +39790,10 @@
 "d374d1f64e14": [
 "868 MHz",
 "868 MHz"
+],
+"d374d9f82a46": [
+"Puya PY32F071, un petit processeur à cœur ARM Cortex-M0+ (32 bits), avec sa mémoire et ses périphériques dans une seule puce",
+"Puya PY32F071, a small processor with an ARM Cortex-M0+ core (32 bits), with its memory and peripherals in a single chip"
 ],
 "d377d9145d43": [
 "Montgolfières, ballons et sondes",
@@ -45226,6 +45294,10 @@
 "f03e5122d4f5": [
 "Blanc",
 "White"
+],
+"f0407193d401": [
+"<b>Firmwares et applications, déjà dans le ZIP</b> : dossier <b>Kit</b> à côté du livre : <b>Firmwares</b> (F4HWN Fusion et Service v7.0.0, Sonic, Falcon, N7SIX ApeXLabs, deltafw), <b>Apps</b> (applications F4HWN sans les jeux, et applications Falcon), <b>CHIRP</b> (pilotes de F4HWN v7.0.0, Sonic, Falcon, GOGUFW, Brass et N7SIX ApeXLabs) et <b>Outils</b> (quansheng_toolkit, flash.py de Sonic), sous licence Apache 2.0, ou GPL avec le texte de la licence et les sources (deltafw, pilote CHIRP de F4HWN), avec les empreintes SHA-256, <b>dans la version décrite par ce livre</b> (la dernière publiée à sa date de génération) ; les anciennes versions restent sur les dépôts des auteurs. Restent à télécharger avant la panne, car publiés seulement dans les « Releases » de leurs dépôts : les fichiers .bin de GOGUFW, de Brass et de Karina. Les applications des contributeurs (onglet Community) n'ont pas de licence : elles ne sont pas dans le ZIP.",
+"<b>Firmwares and applications, already in the ZIP</b>: <b>Kit</b> folder next to the book: <b>Firmwares</b> (F4HWN Fusion and Service v7.0.0, Sonic, Falcon, N7SIX ApeXLabs, deltafw), <b>Apps</b> (F4HWN applications without the games, and Falcon applications), <b>CHIRP</b> (drivers for F4HWN v7.0.0, Sonic, Falcon, GOGUFW, Brass and N7SIX ApeXLabs) and <b>Tools</b> (quansheng_toolkit, Sonic's flash.py), under the Apache 2.0 licence, or the GPL with the licence text and the sources (deltafw, F4HWN CHIRP driver), with SHA-256 fingerprints, <b>in the version described by this book</b> (the latest published at its generation date); older versions remain on the authors' repositories. Still to download before an outage, because they are only published in the “Releases” of their repositories: the .bin files of GOGUFW, Brass and Karina. The contributors' applications (Community tab) have no licence: they are not in the ZIP."
 ],
 "f04393b982f3": [
 "WSPR : le principe",
