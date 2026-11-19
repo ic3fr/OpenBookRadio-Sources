@@ -264,3 +264,4 @@
 - M04 refait d'après le guide officiel Falcon 4K v4.0.0 (FR), FSnake exclu (pas de jeux). EN repris du guide officiel anglais.
 - K11, K02, K03, AltFw, cnum (POCSAG Scan 2.1F), crédits mis à jour. FR : 1575 renvois, 0 faux, 0 cassés ; EN : 1577, 0 faux, 0 cassés.
 - Les zips V7.0 déjà envoyés ont un kit Falcon incohérent (bins 3.x) : à régénérer avec les nouvelles langues.
+- 19/11 : UV Studio 2.7.0 (18/11 au soir : édition Service au catalogue, réorganisation des applis sans perte de réglages, ChannelBook dans Tools) : fiche 8, K07, kit. Kit UV Studio au tag uvstudio-v2.7.0. Régénération des zips V7.0 FR et EN (kit Falcon 4.0.0).

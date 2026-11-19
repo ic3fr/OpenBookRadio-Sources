@@ -3295,6 +3295,10 @@
 "Réception, modèles et suivi : fiche 22.",
 "Reception, models and tracking: sheet 22."
 ],
+"1204056aa2d9": [
+"Source : manuel F4HWN (armel.github.io/manual, page UV Studio) et UV Studio 2.7.0, vérifiés le 6 novembre 2026. Les outils évoluent avec chaque version : le panneau Help de l'application donne les raccourcis à jour.",
+"Source: F4HWN manual (armel.github.io/manual, UV Studio page) and UV Studio 2.7.0, checked on 6 November 2026. The tools change with each version: the app's Help panel gives the current shortcuts."
+],
 "120e344499af": [
 "450 à 800 Hz par pas de 50 Hz (600 Hz) ; notes de la v2.0 : 400 à 900 Hz",
 "450 to 800 Hz in 50 Hz steps (600 Hz); v2.0 notes: 400 to 900 Hz"
@@ -8394,6 +8398,10 @@
 "2c2bcfbcad94": [
 "Lampe (modes ON, SOS, BEACON réglés dans le menu LIGHT).",
 "Flashlight (ON, SOS, BEACON modes set in the LIGHT menu)."
+],
+"2c2cc3ca4ca1": [
+"<b>Déjà dans le ZIP du livre</b> : dossier <b>Kit/UVStudio</b>, UV Studio 2.7.0 de F4HWN, avec sa licence Apache 2.0 (fichiers LICENSE et NOTICE) : tu peux le copier et le donner. Seuls les firmwares et le logo d'usine de Quansheng (dossier assets/factory), qui ne sont pas libres, en sont retirés : la remise en état d'usine (Factory reset) demande la version en ligne. Pour une version plus récente : le dossier <b>uvstudio</b> du dépôt github.com/armel/armel.github.io (bouton Code, puis Download ZIP, et garder seulement ce dossier), ou la page armel.github.io/uvstudio.",
+"<b>Get it</b>: the <b>uvstudio</b> folder of the github.com/armel/armel.github.io repository (Code button, then Download ZIP, and keep only that folder). Apache 2.0 licence: you can copy it and give it away."
 ],
 "2c36f951a7a8": [
 "Mauvaise bande latérale (USB / LSB) ou réglage de fréquence décalé : accorder finement",
@@ -13507,6 +13515,10 @@
 "UV Studio (flash, calibration, Live Viewer), pilote CHIRP livré avec chaque version.",
 "UV Studio (flash, calibration, Live Viewer), CHIRP driver shipped with each release."
 ],
+"47334054c066": [
+"Source : manuel F4HWN (armel.github.io/manual, page UV Studio) et UV Studio 2.7.0, vérifiés le 19 novembre 2026 (wiki F4HWN, page UV Studio, et notes de version 7.0.0). Les outils évoluent avec chaque version : le panneau Help de l'application donne les raccourcis à jour.",
+"Source: F4HWN manual (armel.github.io/manual, UV Studio page) and UV Studio 2.7.0, checked on 19 November 2026 (F4HWN wiki, UV Studio page, and 7.0.0 release notes). The tools change with each version: the application's Help panel gives the up-to-date shortcuts."
+],
 "4734510f616d": [
 "Modulation FM, AM, USB, CW (le squelch s'ouvre en USB et CW) ; F puis long 0 : application radio FM (si installée)",
 "FM, AM, USB, CW modulation (the squelch opens in USB and CW); F then long 0: FM radio application (if installed)"
@@ -16834,6 +16846,10 @@
 "589c648306b9": [
 "<b>1. Quelle largeur ?</b> Mesure-la avec le curseur du logiciel. Moins de 100 Hz : CW, PSK31, FT8, WSPR. 2 à 3 kHz : BLU, RTTY, SSTV, fax, données HF. 6 à 12,5 kHz : AM, FM étroite, DMR et voix numérique, POCSAG. Plus de 100 kHz : radio FM, DAB+, Wi-Fi, Bluetooth.",
 "<b>1. How wide?</b> Measure it with the software cursor. Less than 100 Hz: CW, PSK31, FT8, WSPR. 2 to 3 kHz: SSB, RTTY, SSTV, fax, HF data. 6 to 12.5 kHz: AM, narrow FM, DMR and digital voice, POCSAG. More than 100 kHz: FM radio, DAB+, Wi-Fi, Bluetooth."
+],
+"58a49295defd": [
+"<b>En bref.</b> <b>UV Studio</b> est l'application web de F4HWN pour l'UV-K1 et l'UV-K5 V3 : <b>armel.github.io/uvstudio</b>. Elle parle directement à la radio par le câble USB (fonction Web Serial du navigateur) : rien à installer, pas de compte, les données restent sur ton ordinateur. Elle complète CHIRP (fiche 7) : CHIRP gère les canaux, UV Studio gère le programme de la radio, sa calibration et ses applications. Version décrite : <b>2.7.0</b>.",
+"<b>In short.</b> <b>UV Studio</b> is F4HWN's web app for the UV-K1 and UV-K5 V3: <b>armel.github.io/uvstudio</b>. It talks directly to the radio over the USB cable (the browser's Web Serial feature): nothing to install, no account, the data stays on your computer. It complements CHIRP (sheet 7): CHIRP handles the channels, UV Studio handles the radio's program, its calibration and its apps. Version described: <b>2.7.0</b>."
 ],
 "58b69313034b": [
 "UHF",
@@ -24234,6 +24250,10 @@
 "7ece2a64e3a5": [
 "Menu.",
 "Menu."
+],
+"7ecf4b578750": [
+"<b>Avec la v7</b> (depuis le 18 novembre 2026) : UV Studio gère <b>64 emplacements d'applications</b> (48 avant), installe les ressources du firmware (polices, textes des menus) après l'image, et contrôle le <b>niveau d'API</b> de chaque application (niveau 4 pour la V7 : fiche K10). Une application trop récente pour le firmware est refusée avec un message.",
+"<b>With v7</b> (since 18 November 2026): UV Studio manages <b>64 application slots</b> (48 before), installs the firmware resources (fonts, menu texts) after the image, and checks the <b>API level</b> of each application (level 4 for V7: sheet K10). An application too recent for the firmware is refused with a message."
 ],
 "7ededb007ace": [
 "Fusion (F4HWN v7) propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K16), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K16) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
@@ -31651,6 +31671,10 @@
 "CW 21 000-21 070 · bande étroite 21 070-21 150 · CW/phonie 21 150-21 450",
 "CW 21,000-21,070 · narrow band 21,070-21,150 · CW/phone 21,150-21,450"
 ],
+"a6db4e72211c": [
+"<b>2.7.0</b> (18 novembre 2026, pour la v7) : l'édition <b>Service</b> entre dans le catalogue de Flash Firmware ; dans Apps, une application déplacée d'un emplacement à l'autre garde ses réglages (avec Fusion 7.0.0) ; ChannelBook est rangée dans Tools.",
+"<b>2.7.0</b> (18 November 2026, for v7): the <b>Service</b> edition joins the Flash Firmware catalogue; in Apps, an app moved from one slot to another keeps its settings (with Fusion 7.0.0); ChannelBook is filed under Tools."
+],
 "a6e0ace1b338": [
 "F + 0 ; neuf favoris, appui long 1 à 9 pour enregistrer",
 "F + 0; nine favorites, long press 1 to 9 to save"
@@ -32686,6 +32710,10 @@
 "ac8e96ff97a3": [
 "Le multimètre",
 "The multimeter"
+],
+"ac931ac3ccd5": [
+"Nouveautés des versions 2.4.0 à 2.7.0",
+"What is new in versions 2.4.0 to 2.7.0"
 ],
 "ac957fc8b216": [
 "4 : front",
@@ -41287,6 +41315,10 @@
 "TU",
 "TU"
 ],
+"d958de402a08": [
+"<b>UV Studio</b> (armel.github.io/uvstudio, version 2.7.0, à jour pour la v7, fiche 8), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
+"<b>UV Studio</b> (armel.github.io/uvstudio, version 2.7.0, up to date for v7, sheet 8), in Chrome, Edge, Brave, Opera or Firefox 151 and later, on a computer: flashing in DFU mode, calibration backup, Live Viewer (the radio's screen on the computer), Apps page for the applications."
+],
 "d9596f3c9c0a": [
 "<b>Attention.</b> Ni UV Studio ni la radio ne vérifient qu'un firmware mis dans un emplacement sait gérer le multiboot. Si tu bascules sur un firmware sans multiboot, MENU à l'allumage ne fait plus rien : reflashe un firmware à multiboot (Fusion, par exemple) avec un outil de flashage ; il se recopie dans Main et les emplacements 1 à 4 réapparaissent, intacts.",
 "<b>Caution.</b> Neither UV Studio nor the radio checks that a firmware put in a slot can handle the multiboot. If you switch to a firmware without multiboot, MENU at power-on no longer does anything: reflash a multiboot firmware (Fusion, for example) with a flashing tool; it copies itself into Main and slots 1 to 4 reappear, intact."
@@ -43410,6 +43442,10 @@
 "e4516cd4bd37": [
 "Ronflement régulier : filtre secteur (M puis 8) ; bruit de l'écran : 4, ou # long pour tout éteindre.",
 "Steady hum: mains filter (M then 8); screen noise: 4, or long # to switch everything off."
+],
+"e455d0f456c1": [
+"<b>Avec la v7</b> (depuis le 18 novembre 2026) : UV Studio gère <b>64 emplacements d'applications</b> (48 avant), installe les ressources du firmware (polices, textes des menus) après l'image, et contrôle le <b>niveau d'API</b> de chaque application (niveau 4 pour la V7 : fiche K11). Une application trop récente pour le firmware est refusée avec un message.",
+"<b>With v7</b> (since 18 November 2026): UV Studio manages <b>64 application slots</b> (48 before), installs the firmware resources (fonts, menu texts) after the image, and checks the <b>API level</b> of each application (level 4 for V7: sheet K11). An application too recent for the firmware is refused with a message."
 ],
 "e466b9932216": [
 "Canal 2",

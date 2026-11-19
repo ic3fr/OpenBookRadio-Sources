@@ -3,12 +3,12 @@
 Usage : python3 tools/kit_build.py DOSSIER_SORTIE [fr|en] [TAG_UVSTUDIO]
   - Kit/VSISA/     : l'identificateur de modes radio VSISA (kit/VSISA/)
   - Kit/DIY13Pgm/  : le programme de la radio DIY13 (kit/DIY13Pgm/, ou kit/DIY13Pgm_<lg>/ pour une autre langue)
-  - Kit/UVStudio/   : dossier uvstudio du dépôt github.com/armel/armel.github.io au tag demandé (par défaut uvstudio-v2.6.0),
+  - Kit/UVStudio/   : dossier uvstudio du dépôt github.com/armel/armel.github.io au tag demandé (par défaut uvstudio-v2.7.0),
                       copié avec ses fichiers LICENSE (Apache 2.0) et NOTICE, SANS le dossier assets/factory (firmwares d'usine et logo de Quansheng, protégés).
   - Kit/LISEZMOI.txt (ou README.txt en anglais)."""
 import os, sys, shutil, subprocess, tempfile
 
-OUT = sys.argv[1]; LG = sys.argv[2] if len(sys.argv) > 2 else "fr"; TAG = sys.argv[3] if len(sys.argv) > 3 else "uvstudio-v2.6.0"
+OUT = sys.argv[1]; LG = sys.argv[2] if len(sys.argv) > 2 else "fr"; TAG = sys.argv[3] if len(sys.argv) > 3 else "uvstudio-v2.7.0"
 SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KIT = os.path.join(OUT, "Kit"); shutil.rmtree(KIT, ignore_errors=True); os.makedirs(KIT)
 
