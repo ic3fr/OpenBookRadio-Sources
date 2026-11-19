@@ -201,7 +201,7 @@ def new(href, title, level=1, head_html=""):
     global cur
     cur = [href, title, level, [head_html] if head_html else []]
     sections.append(cur)
-new("front.xhtml", {"en": "Read this first", "fr": "À lire avant de commencer"}.get(LANG, "Start"), 1)
+new("front.xhtml", {"en": "Read this first", "fr": "À lire avant de commencer", "pt": "Ler antes de começar"}.get(LANG, "Start"), 1)
 for f in story:
     if isinstance(f, tuple) and f and f[0] == "PART":
         part = f[1]
@@ -215,16 +215,16 @@ for f in story:
                 m = e[1]
                 href = f"s_{m.key}.xhtml"
                 KEYFILE[m.key] = href
-                lab = {"en": "Sheet", "fr": "Fiche"}.get(LANG, "Sheet")
+                lab = {"en": "Sheet", "fr": "Fiche", "pt": "Ficha"}.get(LANG, "Sheet")
                 hh = (f'<p class="chap">{x(chlab(m.ch))}</p><h1 id="{m.key}">{lab} {x(m.num)} · {x(m.title)}</h1>'
                       f'<p class="sub">{x(m.sub)}</p>' + (f'<p class="badge">{x(m.badge)}</p>' if m.badge else ""))
                 new(href, f"{lab} {m.num} · {m.title}", 2, hh)
             elif e[0] == "FUTUR":
                 KEYFILE["futur"] = "futur.xhtml"
-                new("futur.xhtml", {"en": "Notes to the future AI", "fr": "Notes à la future IA"}.get(LANG, "Notes"), 1, '<span id="futur"></span>')
+                new("futur.xhtml", {"en": "Notes to the future AI", "fr": "Notes à la future IA", "pt": "Notas para a futura IA"}.get(LANG, "Notes"), 1, '<span id="futur"></span>')
             elif e[0] == "CREDITS":
                 KEYFILE["credits"] = "credits.xhtml"
-                new("credits.xhtml", {"en": "Credits", "fr": "Crédits"}.get(LANG, "Credits"), 1, '<span id="credits"></span>')
+                new("credits.xhtml", {"en": "Credits", "fr": "Crédits", "pt": "Créditos"}.get(LANG, "Credits"), 1, '<span id="credits"></span>')
             continue
         cur[3].append(e)
 
@@ -281,7 +281,7 @@ def navlist():
     elif len(out) > 1: out.append("</li>")
     out.append("</ol>")
     return "".join(out)
-CT = {"en": "Contents", "fr": "Sommaire"}.get(LANG, "Contents")
+CT = {"en": "Contents", "fr": "Sommaire", "pt": "Sumário"}.get(LANG, "Contents")
 nav = f'<nav epub:type="toc" id="toc"><h1>{CT}</h1>{navlist()}</nav>'
 nav += '<nav epub:type="landmarks" hidden="hidden"><ol><li><a epub:type="cover" href="cover.xhtml">Cover</a></li></ol></nav>'
 add("nav.xhtml", page(CT, nav, wrap=False), "application/xhtml+xml", props="nav", sp=False)

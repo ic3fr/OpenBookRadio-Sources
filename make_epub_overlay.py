@@ -3,7 +3,7 @@
 EPUB 3 avec table NCX (EPUB 2) en plus ; XHTML et CSS simples, sans script ni police intégrée ;
 couleurs doublées d'un texte (lisible en noir et blanc) ; images en niveaux de gris JPEG pour l'encre électronique.
 Usage : python3 make_epub_overlay.py SORTIE.epub [VERSION]"""
-import sys, os, re, io, zipfile, uuid, datetime, html
+import sys, os, re, io, zipfile, uuid, datetime, html, json
 SCR = "/tmp/claude-0/-home-claude/c286c674-8a19-5d80-a5e6-63610786f621/scratchpad/"
 sys.path.insert(0, SCR + "guide")
 import lib
@@ -16,7 +16,7 @@ OUT = sys.argv[1]
 VER = sys.argv[2] if len(sys.argv) > 2 else "V7.0"
 IMG = SCR + "imgs/"
 LANG = os.environ.get("OBR_TR", "") or "fr"   # OBR_TR=en : textes pris dans tr/book/en.json (livret anglais)
-EN = LANG == "en"
+EN = LANG != "fr"   # traduit (anglais, portugais…) : textes du livre traduit, images anglaises
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
 import tr_book as _TB
 _BOOK = _TB.load(LANG) if EN else {}
@@ -34,8 +34,19 @@ def TT(t):
     return t
 
 
+_LMISS = set()
+_LX = {}   # textes propres à l'EPUB overlay, par langue (tr/book/epub_ov_<lg>.json : {français: traduction})
+if LANG not in ("fr", "en") and os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tr", "book", "epub_ov_%s.json" % LANG)):
+    _LX = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tr", "book", "epub_ov_%s.json" % LANG), encoding="utf-8"))
+
+
 def L(fr, en):
-    return en if EN else fr
+    if LANG == "fr": return fr
+    if LANG == "en": return en
+    if fr in _LX: return _LX[fr]
+    v = _BOOK.get(_TB.key(fr)) or _BOOK.get(_TB.key(re.sub(r"<[^>]+>", "", fr)))
+    if v: return v[1]
+    _LMISS.add(fr); return en
 
 
 if EN:
@@ -144,7 +155,15 @@ pres = f"""<h1>Livret : les applications overlay</h1>
 <div class="note"><p><b>Réception ou émission.</b> Chaque application porte la mention <b>« Réception seule »</b> ou <b>« ÉMET : licence requise »</b>. Sur une liseuse en couleur, le cadre de l'écran est vert (réception) ou rouge (émission). Les applications qui émettent exigent un indicatif radioamateur ou un usage autorisé.</p></div>
 <p><b>Touches.</b> {rl2x(TT(c15.CAP))}</p>
 <p class="small">Version {VER} · Gratuit, non commercial, ne pas vendre · licence Creative Commons BY-NC-SA 4.0. Auteur du guide : Aymeric (ic3ric4), documentation rédigée à l'aide d'une IA. Applications et logos : F4HWN et les auteurs cités.</p>"""
-if EN:
+if LANG == "pt":
+    pres = f"""<h1>Livrete: as aplicações overlay</h1>
+<p><b>OpenBookRadio · Guia de escuta de rádio</b></p>
+<p>UV-K1 · UV-K5 V3 — todas as aplicações overlay do F4HWN Fusion v7 e da comunidade, com o seu ecrã, as suas teclas e a sua função.</p>
+<p>Extrato do anexo UV-K1 / UV-K5 V3 do «Guia de escuta de rádio» (OpenBookRadio): ficha K16. Os números de ficha citados remetem para o livro completo (PDF).</p>
+<div class="note"><p><b>Receção ou emissão.</b> Cada aplicação tem a menção <b>«Só receção»</b> ou <b>«EMITE: licença necessária»</b>. Num leitor a cores, o quadro do ecrã é verde (receção) ou vermelho (emissão). As aplicações que emitem exigem um indicativo de radioamador ou um uso autorizado.</p></div>
+<p><b>Teclas.</b> {rl2x(TT(c15.CAP))}</p>
+<p class="small">Versão {VER} · Gratuito, não comercial, não vender · licença Creative Commons BY-NC-SA 4.0. Autor do guia: Aymeric (ic3ric4), documentação redigida com a ajuda de uma IA. Aplicações e logótipos: F4HWN e os autores citados.</p>"""
+elif EN:
     pres = f"""<h1>Booklet: the overlay applications</h1>
 <p><b>OpenBookRadio · Radio Listening Guide</b></p>
 <p>UV-K1 · UV-K5 V3 — all the overlay applications from F4HWN Fusion v7 and the community, with their screen, keys and role.</p>
@@ -267,3 +286,4 @@ with zipfile.ZipFile(OUT, "w") as z:
     for h, d in files.items():
         z.writestr("OEBPS/" + h, d, compress_type=zipfile.ZIP_DEFLATED if not h.endswith(".jpg") else zipfile.ZIP_STORED)
 print("ok", OUT, len(files), "fichiers", sum(len(d) for d in files.values()) // 1024, "Ko")
+if _LMISS and os.environ.get("OBR_LMISS"): json.dump(sorted(_LMISS), open(os.environ["OBR_LMISS"], "w"), ensure_ascii=False, indent=0)

@@ -19,9 +19,18 @@ for name in ("VSISA", "DIY13Pgm"):
         src = os.path.join(SRC, "kit", name)
     shutil.copytree(src, os.path.join(KIT, name))
 # fréquences et bandes du livre, en CSV (format CHIRP pour les canaux)
-fq = os.path.join(KIT, "Frequences" if LG == "fr" else "Frequencies")
+fq = os.path.join(KIT, {"fr": "Frequences", "pt": "Frequencias"}.get(LG, "Frequencies"))
 subprocess.run([sys.executable, os.path.join(SRC, "gen", "gen_freq_csv.py"), fq, LG], check=True, stdout=subprocess.DEVNULL)
-open(os.path.join(fq, "LISEZMOI.txt" if LG == "fr" else "README.txt"), "w", encoding="utf-8").write({
+open(os.path.join(fq, {"fr": "LISEZMOI.txt", "pt": "LEIA-ME.txt"}.get(LG, "README.txt")), "w", encoding="utf-8").write({
+    "pt": "Frequências e bandas do Guia de escuta de rádio, em CSV (fichas 7, 9 e seguintes).\n\n"
+          "OBR_Frequencias_VHF-UHF_CHIRP.csv: canais de 18 a 1300 MHz, a gama do UV-K1 e do UV-K5 V3.\n"
+          "OBR_Frequencias_HF_CHIRP.csv: canais abaixo de 18 MHz, para um recetor HF (UV-K1 com Si4732, ATS Mini, SDR).\n"
+          "OBR_Bandas.csv: bandas com início e fim (MHz), modulação, passo, uso e ficha do livro.\n\n"
+          "No CHIRP: File > Open o ficheiro CSV, seleciona as linhas desejadas, copia-as e cola-as na imagem do teu rádio\n"
+          "(lida primeiro com Radio > Download from radio). Ou File > Import, diretamente na imagem aberta.\n"
+          "Nome: 10 caracteres no máximo. Todos os canais estão em Duplex «off»: a emissão está bloqueada (guia de escuta).\n"
+          "Uma linha em USB, LSB ou CW só funciona se o rádio ou o seu firmware souber fazer esse modo.\n"
+          "Verifica as regras do teu país: as bandas e os canais mudam conforme a região.\n",
     "fr": "Fréquences et bandes du Guide d'écoute radio, en CSV (fiches 7, 9 et suivantes).\n\n"
           "OBR_Frequences_VHF-UHF_CHIRP.csv : canaux de 18 à 1300 MHz, la plage de l'UV-K1 et de l'UV-K5 V3.\n"
           "OBR_Frequences_HF_CHIRP.csv : canaux sous 18 MHz, pour un récepteur HF (UV-K1 avec Si4732, ATS Mini, SDR).\n"
@@ -53,7 +62,20 @@ shutil.rmtree(tmp, ignore_errors=True)
 ver = TAG.replace("uvstudio-v", "")
 assert os.path.exists(os.path.join(uvs, "LICENSE")) and os.path.exists(os.path.join(uvs, "NOTICE")), "LICENSE ou NOTICE manquant"
 
-TXT = {"fr": ("LISEZMOI.txt",
+TXT = {"pt": ("LEIA-ME.txt",
+              "Kit offline do Guia de escuta de rádio (OpenBookRadio) - ficha 9 do livro\n\n"
+              f"UVStudio/: UV Studio {ver} do F4HWN (Armel Fauveau), cópia da pasta uvstudio\n"
+              "  do repositório github.com/armel/armel.github.io, sob licença Apache 2.0 (ficheiros LICENSE e NOTICE).\n"
+              "  Retirado do kit: a pasta assets/factory (firmwares de fábrica e logótipo da Quansheng, que não são livres);\n"
+              "  a função Factory reset pede por isso a versão online, armel.github.io/uvstudio.\n"
+              "  Para o abrir sem Internet: duplo clique em UVStudio/index.html, no Chrome, Edge, Brave, Opera ou Chromium.\n"
+              "  Sem rede: ecrã em direto, teclado, registo RF, gravação de um ficheiro .bin, posições multiboot,\n"
+              "  aplicações .app, calibração, logótipo. Os catálogos online e o Factory reset pedem Internet.\n"
+              "  Última versão online: armel.github.io/uvstudio\n\n"
+              "VSISA/: o identificador de modos de rádio do livro (uma página HTML, sem Internet), com o seu LISEZMOI (em francês).\n"
+              "DIY13Pgm/: o programa do rádio Si4732 da ficha DIY13 (Arduino IDE), com o seu LISEZMOI (em francês).\n"
+              "Estes dois programas foram escritos para o livro (licença CC BY-NC-SA 4.0).\n"),
+       "fr": ("LISEZMOI.txt",
               "Kit hors ligne du Guide d'écoute radio (OpenBookRadio) - fiche 9 du livre\n\n"
               f"UVStudio/ : UV Studio {ver} de F4HWN (Armel Fauveau), copie du dossier uvstudio\n"
               "  du dépôt github.com/armel/armel.github.io, sous licence Apache 2.0 (fichiers LICENSE et NOTICE).\n"

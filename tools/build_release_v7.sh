@@ -1,6 +1,6 @@
 #!/bin/bash
 # Génère tous les fichiers d'une version au format V7 (AIO + quatre tomes Lite), en français ou en anglais.
-# Usage : bash tools/build_release_v7.sh V6.98 DOSSIER_DE_SORTIE [--sans-kit] [--lg en]
+# Usage : bash tools/build_release_v7.sh V6.98 DOSSIER_DE_SORTIE [--sans-kit] [--lg en|pt]
 # À lancer depuis la racine du dépôt OpenBookRadio-Sources. Le dossier Kit se fait à part (tools/kit_build.py).
 # Anglais : textes du livre dans tr/book/en.json (tools/tr_book.py), livrets par build_tr.py, EPUB avec OBR_TR=en.
 set -e -o pipefail
@@ -14,12 +14,18 @@ mkdir -p "$OUT"; OUT="$(cd "$OUT" && pwd)"; cd "$ROOT"
 MODS="c1 c2 c3 c4 c5 c17 c19 c21 c6 c7 c8 cnum c9 celec c16 c20 c23 c26 cpaddle cpont ccable c22 @uvk c24 cspectre c14 c15 ck1view @man cman"
 MODS_T="${MODS/ c15/}"
 BOOK="${MODS%% @uvk*}"
-if [ "$LG" = en ]; then L=En; TITLE="OpenBookRadio"; TOMEW="volume"; export OBR_TR=en; else L=Fr; TITLE="OpenBookRadio"; TOMEW="tome"; unset OBR_TR; fi
+TITLE="OpenBookRadio"
+case "$LG" in
+  fr) L=Fr; TOMEW="tome"; unset OBR_TR;;
+  en) L=En; TOMEW="volume"; export OBR_TR=en;;
+  pt) L=Pt; TOMEW="tomo"; export OBR_TR=pt;;
+  *) echo "Langue non prise en charge : $LG"; exit 1;;
+esac
 W="$OUT/_tmp"; mkdir -p "$W"
 
 book() {  # book SORTIE.pdf MODULES… (variables OBR_* passées par l'appelant)
   local out="$1"; shift
-  if [ "$LG" = en ]; then OBR_TR_MODS="$*" python3 tools/tr_book.py build en "$out" | tail -2 | cut -c1-90
+  if [ "$LG" != fr ]; then OBR_TR_MODS="$*" python3 tools/tr_book.py build "$LG" "$out" | tail -2 | cut -c1-90
   else OBR_DOC=all python3 guide/build.py "$out" "$@" | tail -1 | cut -c1-70; fi
 }
 
@@ -34,7 +40,7 @@ import sys
 from pypdf import PdfReader, PdfWriter
 r = PdfReader(sys.argv[1]); starts = []
 for o in r.outline:
-    if not isinstance(o, list) and (o.title.startswith("PARTIE ·") or o.title.startswith("PART ·")):
+    if not isinstance(o, list) and (o.title.startswith(("PARTIE ·", "PART ·", "PARTE ·"))):
         starts.append(r.get_destination_page_number(o))
 starts = sorted(set(starts)); assert len(starts) == 3, starts
 ends = starts[1:] + [len(r.pages)]
@@ -47,7 +53,7 @@ python3 reduce_pdf.py "$W/t2.pdf" "$OUT/${L}OpenBookRadioLiteUvkT2-$VER.PDF"
 python3 reduce_pdf.py "$W/t4.pdf" "$OUT/${L}OpenBookRadioLiteManT4-$VER.PDF"
 
 echo "3/9 Tome 3 : applications overlay (PDF et EPUB)"
-if [ "$LG" = en ]; then python3 build_tr.py en overlay "$OUT/${L}OpenBookRadioLiteOverlayT3-$VER.PDF" "$VER" | head -1
+if [ "$LG" != fr ]; then python3 build_tr.py "$LG" overlay "$OUT/${L}OpenBookRadioLiteOverlayT3-$VER.PDF" "$VER" | sed -n 1p
 else python3 build_apps.py "$OUT/${L}OpenBookRadioLiteOverlayT3-$VER.PDF" "Version $VER" >/dev/null; fi
 python3 make_epub_overlay.py "$OUT/${L}OpenBookRadioLiteOverlayT3-$VER.epub" "$VER" >/dev/null
 
@@ -66,7 +72,7 @@ python3 tools/essential_print.py "$OUT/${L}OpenBookRadioLiteT1-$VER.PDF" "$OUT/$
 
 echo "6/9 Poster A3 et livret AltFw"
 python3 tools/poster_a3.py "$OUT/${L}OpenBookRadioPosterA3-$VER.PDF" "$LG" "$VER" >/dev/null
-if [ "$LG" = en ]; then python3 build_tr.py en alt "$OUT/${L}BookUVK1-K5V3-AltFw-$VER.PDF" "$VER" | head -1
+if [ "$LG" != fr ]; then python3 build_tr.py "$LG" alt "$OUT/${L}BookUVK1-K5V3-AltFw-$VER.PDF" "$VER" | sed -n 1p
 else python3 build_alt.py "$OUT/${L}BookUVK1-K5V3-AltFw-$VER.PDF" "Version $VER" >/dev/null; fi
 
 echo "7/9 Liste des modifications et README"

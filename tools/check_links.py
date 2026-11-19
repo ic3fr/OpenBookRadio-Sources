@@ -8,10 +8,10 @@ pl = pdfplumber.open(PDF)
 head, foot = {}, {}
 for i, pg in enumerate(pl.pages):
     top = pg.crop((0, 0, pg.width, 60)).extract_text() or ""
-    m = re.search(r"(?:Fiche|Sheet) ([0-9A-Za-z]+(?: bis| ter)?) ·", top)
+    m = re.search(r"(?:Fiche|Sheet|Ficha) ([0-9A-Za-z]+(?: bis| ter)?) ·", top)
     head[i] = m.group(1) if m else None
     bot = pg.crop((0, pg.height - 45, pg.width, pg.height)).extract_text() or ""
-    mm_ = re.search(r"Page (\d+)", bot); foot[i] = int(mm_.group(1)) if mm_ else None
+    mm_ = re.search(r"(?:Page|Página) (\d+)", bot); foot[i] = int(mm_.group(1)) if mm_ else None
 NUM = re.compile(r"\b(DIY\d{2}|[KMRP]\d{2}b?|\d{1,2}(?: bis| ter)?)\b")
 bad, ok, broken, other = [], 0, [], collections.Counter()
 for i, pg in enumerate(pk.pages):

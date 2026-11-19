@@ -12,9 +12,14 @@ import csv, os, sys
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."; LG = sys.argv[2] if len(sys.argv) > 2 else "fr"
 os.makedirs(OUT, exist_ok=True)
-FR = LG == "fr"
-E = "écoute" if FR else "listen"
-F = "fiche" if FR else "sheet"
+FR = LG == "fr"; PT = LG == "pt"
+E = "écoute" if FR else "escuta" if PT else "listen"
+F = "fiche" if FR else "ficha" if PT else "sheet"
+_PTD = {}
+if PT:   # traduction portugaise des commentaires et des bandes (tr/book/kit_freq_pt.json : {français: portugais})
+    import json as _json
+    _PTD = _json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tr", "book", "kit_freq_pt.json"), encoding="utf-8"))
+def _pt(fr, en): return _PTD.get(fr, en)
 
 # (nom 10 car., fréquence MHz, mode CHIRP, pas kHz, commentaire FR, commentaire EN, fiche)
 CH = []
@@ -150,15 +155,16 @@ def write_chirp(path, rows):
         for i, (n, f, m, st, cfr, cen, fi) in enumerate(sorted(rows, key=lambda r: r[1]), 1):
             name = strip(n).upper()
             assert len(name) <= 10, name
-            pl = ("fiches" if FR else "sheets") if ("," in fi) else F
-            com = (cfr if FR else cen) + f" · {pl} {fi} · {E}"
+            pl = ("fiches" if FR else "fichas" if PT else "sheets") if ("," in fi) else F
+            com = (cfr if FR else _pt(cfr, cen) if PT else cen) + f" · {pl} {fi} · {E}"
             w.writerow([i, name, f"{f:.6f}", "off", "0.000000", "", "88.5", "88.5", "023", "NN", "023", "Tone->Tone", m, f"{st:g}", "", "1.0W", com, "", "", "", ""])
     return len(rows)
 
 
 VU = [r for r in CH if r[1] >= 18]; HFR = HF + [r for r in CH if r[1] < 18]
-n1 = write_chirp(os.path.join(OUT, "OBR_Frequences_VHF-UHF_CHIRP.csv" if FR else "OBR_Frequencies_VHF-UHF_CHIRP.csv"), VU)
-n2 = write_chirp(os.path.join(OUT, "OBR_Frequences_HF_CHIRP.csv" if FR else "OBR_Frequencies_HF_CHIRP.csv"), HFR)
+_FQ = "OBR_Frequences" if FR else "OBR_Frequencias" if PT else "OBR_Frequencies"
+n1 = write_chirp(os.path.join(OUT, _FQ + "_VHF-UHF_CHIRP.csv"), VU)
+n2 = write_chirp(os.path.join(OUT, _FQ + "_HF_CHIRP.csv"), HFR)
 
 # --- Bandes (début et fin)
 # (nom FR, nom EN, début MHz, fin MHz, modulation, pas kHz, usage FR, usage EN, fiche)
@@ -200,9 +206,9 @@ b("GPS L1 / Galileo E1", "GPS L1 / Galileo E1", 1575.42, 1575.42, "BPSK / BOC", 
 b("Inmarsat-C", "Inmarsat-C", 1537.0, 1545.0, "BPSK", 0, "Alertes maritimes SafetyNET", "SafetyNET maritime alerts", "28, 42")
 b("Iridium", "Iridium", 1616.0, 1626.5, "QPSK", 0, "Voix, SMS, ACARS", "Voice, SMS, ACARS", "42")
 b("Wi-Fi et Bluetooth 2,4 GHz", "Wi-Fi and Bluetooth 2.4 GHz", 2400.0, 2483.5, "OFDM / GFSK", 0, "Bande ISM", "ISM band", "26")
-with open(os.path.join(OUT, "OBR_Bandes.csv" if FR else "OBR_Bands.csv"), "w", newline="", encoding="utf-8") as fh:
+with open(os.path.join(OUT, "OBR_Bandes.csv" if FR else "OBR_Bandas.csv" if PT else "OBR_Bands.csv"), "w", newline="", encoding="utf-8") as fh:
     w = csv.writer(fh)
-    w.writerow(["Nom", "Debut_MHz", "Fin_MHz", "Modulation", "Pas_kHz", "Usage", "Fiche"] if FR else ["Name", "Start_MHz", "End_MHz", "Modulation", "Step_kHz", "Use", "Sheet"])
+    w.writerow(["Nom", "Debut_MHz", "Fin_MHz", "Modulation", "Pas_kHz", "Usage", "Fiche"] if FR else ["Nome", "Inicio_MHz", "Fim_MHz", "Modulacao", "Passo_kHz", "Uso", "Ficha"] if PT else ["Name", "Start_MHz", "End_MHz", "Modulation", "Step_kHz", "Use", "Sheet"])
     for nf, ne, d, f, m, st, uf, ue, fi in sorted(B, key=lambda r: r[2]):
-        w.writerow([nf if FR else ne, f"{d:.6f}", f"{f:.6f}", m, f"{st:g}", uf if FR else ue, fi])
+        w.writerow([nf if FR else _pt(nf, ne) if PT else ne, f"{d:.6f}", f"{f:.6f}", m, f"{st:g}", uf if FR else _pt(uf, ue) if PT else ue, fi])
 print("ok", OUT, n1, "canaux VHF-UHF,", n2, "canaux HF,", len(B), "bandes")

@@ -348,6 +348,7 @@ T["Jp"] = dict(H="日本語", what="本の構成",
   n_langs="本はフランス語版と英語版があり、他の言語は準備中です。小冊子は少なくともフランス語、英語、スペイン語であります。",
   n_radios="対象機種：UV-K1 と UV-K5 V3 のみ（UV-K5 V1 は対象外）。")
 
+PT_LANGS = "O livro existe em francês, em inglês e em português; outras línguas estão em preparação. Os livretos existem pelo menos em francês, inglês, espanhol e português."
 ORDER = ["En", "Fr", "Es", "De", "Pl", "It", "Pt", "Nl", "Cz", "Ua", "Ru", "Cn", "Jp"]
 SEP = "=" * 62
 out = ["OpenBookRadio - Guide d'écoute radio",
@@ -367,7 +368,7 @@ for lg in ORDER:
             f"- {F('LiteT1')} + .epub{c}{t['t1']}",
             f"- {F('LiteUvkT2')} + .epub{c}{t['t2']}",
             f"- {F('LiteOverlayT3')} + .epub{c}{t['t3']}",
-            f"- {F('LiteManT4')} + .epub{c}{t['t4'].replace(', in French.', ', in English.') if LG == 'En' else t['t4']}",
+            f"- {F('LiteManT4')} + .epub{c}{t['t4'].replace(', in French.', ', in English.') if LG == 'En' == lg else t['t4'].replace(', em francês.', ', em português.') if LG == 'Pt' == lg else t['t4']}",
             t["vol_note"], "",
             t["split_t"], t["split"], "",
             t["other_t"],
@@ -378,7 +379,7 @@ for lg in ORDER:
             f"- README-OBRadio.txt{c}{t['readme']}",
             *([] if NOKIT else [f"- Kit/{c}{kit}"]), "",
             t["names_t"],
-            "- " + t["n_lg"], "- " + t["n_aio"], "- " + t["n_ver"].replace("{V}", VER), "- " + t["n_langs"], "- " + t["n_radios"], "", ""]
+            "- " + t["n_lg"], "- " + t["n_aio"], "- " + t["n_ver"].replace("{V}", VER), "- " + (PT_LANGS if LG == "Pt" == lg else t["n_langs"]), "- " + t["n_radios"], "", ""]
 out += [SEP, "OpenBookRadio · ic3ric4 (ic3fr) · CC BY-NC-SA 4.0", "Gratuit, non commercial, ne pas vendre · Free, non-commercial, not for sale", "Bonne écoute, et 73 !", SEP, ""]
 open(OUT, "w", encoding="utf-8").write("\n".join(out))
 print("ok", OUT, len(out), "lignes")

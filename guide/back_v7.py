@@ -30,6 +30,15 @@ T = {
                outils="Claude · ChatGPT · GitHub",
                os_="OPEN SOURCE", os2="SHARING · LEARNING · INNOVATION · COMMUNITY",
                devise=["Knowledge is stronger", "when it is shared."]),
+    "pt": dict(t1="JUNTOS,", t2="VAMOS MAIS LONGE",
+               p=["Este livro não é um fim, mas o início de uma aventura", "que continua graças a vocês.", "",
+                  "A rádio, a tecnologia, a curiosidade e o espírito de entreajuda", "unem-nos. Graças ao open source, cada um pode",
+                  "aprender, partilhar, contribuir e inovar.", "",
+                  "Sejam apaixonados por rádio, programadores,", "construtores ou simplesmente curiosos, fazem parte", "desta grande comunidade."],
+               merci=["OBRIGADO A TODOS OS COLABORADORES,", "DE ONTEM, DE HOJE E DE AMANHÃ."],
+               outils="Claude · ChatGPT · GitHub",
+               os_="OPEN SOURCE", os2="PARTILHA · APRENDIZAGEM · INOVAÇÃO · COMUNIDADE",
+               devise=["O saber é mais forte", "quando é partilhado."]),
 }
 
 

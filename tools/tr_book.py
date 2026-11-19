@@ -181,7 +181,8 @@ def _ui(lib, lg):
         exec(fsrc, lib.__dict__)
         msrc = inspect.getsource(lib.Marker).replace('f"Fiche {self.num}', 'f"%s {self.num}' % U["outline_sheet"]).replace('("Annexe", "Livret")', '("%s", "%s")' % (U["kind"]["Annexe"], U["kind"]["Livret"]))
         exec(msrc, lib.__dict__)
-    tdir = os.path.join(ROOT, "imgs_en_all" if lg == "en" else "imgs_" + lg)
+    tdir = os.path.join(ROOT, "imgs_" + lg)
+    if lg == "en" or not os.path.isdir(tdir): tdir = os.path.join(ROOT, "imgs_en_all")   # pas d'images traduites : images anglaises
     if os.path.isdir(tdir):   # dossier d'images mêlé : traduites d'abord, sinon françaises
         mix = tempfile.mkdtemp(prefix="imgs_" + lg + "_")
         for base in (lib.IMG, tdir + "/"):
@@ -212,9 +213,10 @@ def install(lib, lg, miss):
         v = d.get(key(t))
         if v: USED.add(key(t))
         if v: return re.sub(r"\bFr(OpenBookRadio|BookUVK)", code + r"\1", v[1])
-        if lg == "en" and not re.search(r"[A-Za-zÀ-ÿ]{2,}", re.sub(r"<[^>]+>|\b(?:à|et|K\d\d|M\d\d|DIY\d\d|R\d\d)\b", "", t)):
+        if lg in SHEETW and not re.search(r"[A-Za-zÀ-ÿ]{2,}", re.sub(r"<[^>]+>|\b(?:à|et|K\d\d|M\d\d|DIY\d\d|R\d\d)\b", "", t)):
             # renvois et plages calculés (« 1 à 222 », « K01 à K24 ») : seuls « à » et « et » changent
-            return re.sub(r"(?<=[\s>\d]) à (?=[\s<\w])", " to ", re.sub(r"(?<=[\s>\d]) et (?=[\s<\w])", " and ", t))
+            W = SHEETW[lg]
+            return re.sub(r"(?<=[\s>\d]) à (?=[\s<\w])", f" {W[4]} ", re.sub(r"(?<=[\s>\d]) et (?=[\s<\w])", f" {W[3]} ", t))
         return DIRECT[0](t) if DIRECT else (miss.append(t) or t)
     lib.fix = lambda t: of(tr(t))
     oi = lib.Marker.__init__
@@ -226,12 +228,16 @@ def install(lib, lg, miss):
         lib.MAN_T = {"ANNEX": "ANNEX", "T1": "MANUALS", "T2": "FIRMWARES", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
                      "SUB2": "TUTORIALS: TARSAT ANTENNA · IOTCU SI4732 BOARD", "TAG": "The original manuals and tutorials, in English",
                      "LIC2": "use with the book Radio Listening Guide · Free, not for sale · CC BY-NC-SA 4.0"}
+    if lg == "pt":
+        lib.MAN_T = {"ANNEX": "ANEXO", "T1": "MANUAIS", "T2": "FIRMWARES", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
+                     "SUB2": "TUTORIAIS: ANTENA TARSAT · PLACA IOTCU SI4732", "TAG": "Os manuais e tutoriais originais, em português",
+                     "LIC2": "a usar com o livro Guia de escuta de rádio · Gratuito, proibida a venda · CC BY-NC-SA 4.0"}
     DIRECT.append(_hook_direct(d, lg, code, miss))
     return tr
 
 
 FRW = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|des|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ton|ta|tes|pas)\b", re.I)
-SHEETW = {"en": ("Sheet", "sheet", "sheets", "and", "to")}
+SHEETW = {"en": ("Sheet", "sheet", "sheets", "and", "to"), "pt": ("Ficha", "ficha", "fichas", "e", "a")}
 
 
 def _hook_direct(d, lg, code, miss):
@@ -240,6 +246,8 @@ def _hook_direct(d, lg, code, miss):
     from reportlab.platypus import paragraph as _pp
     from reportlab.pdfgen import canvas as _cv
     W = SHEETW.get(lg)
+    _nl = lambda t: re.sub(r"</?(?:a|u)\b[^>]*>", "", t)
+    VALS = {_nl(v[1]) for v in d.values()}   # textes déjà traduits (repassés par Paragraph, liens ajoutés) : rien à chercher
     def look(t):
         v = d.get(key(t))
         if v: USED.add(key(t))
@@ -249,6 +257,11 @@ def _hook_direct(d, lg, code, miss):
             return t
         v = look(t)
         if v: return v
+        if _nl(re.sub(r"\b%s(OpenBookRadio|BookUVK)" % code, r"Fr\1", t)) in VALS: return t
+        if SUBS and lg != "en":   # formes composées (« <b>Auteur</b>, version 1.3. ») : remplacements d'abord
+            u = t
+            for a, b in SUBS: u = u.replace(a, b)
+            if u != t and not FRW.search(re.sub(r"<[^>]+>", " ", u)): return u
         if not FRW.search(re.sub(r"<[^>]+>", " ", t)):
             return t
         if W:

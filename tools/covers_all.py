@@ -68,6 +68,7 @@ def front(c):
     ctr(c, H * 0.135, t["TAG2"][0], "DV", 10.5, col=colors.HexColor("#DCE6F5"), cs=1)
     ctr(c, H * 0.115, t["TAG2"][1], "DV", 10.5, col=colors.HexColor("#DCE6F5"), cs=1)
     covers_ov._book(c, t["DIG"])
+    if os.environ.get("OBR_COVER_IMG"): return   # image de fond de la couverture du livre (extras.draw_cover ajoute pastille et modèles)
     # pastille orange « UV-K » en haut à droite et modèles en bas (comme extras.draw_cover)
     cx, cy, r = W - 23 * mm, H - 23 * mm, 14.5 * mm
     c.setFillColor(colors.Color(0, 0, 0, alpha=0.35)); c.circle(cx + 1.2 * mm, cy - 1.6 * mm, r, stroke=0, fill=1)
