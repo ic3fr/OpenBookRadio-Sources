@@ -201,14 +201,14 @@ def card(n, com=None):
 
 
 for i, names in enumerate(c15._chunks(), 1):
-    t = L(f"Fiche K17 · Pavés : {c15._title(names[0])} à {c15._title(names[-1])}", f"Sheet K17 · Cards: {c15._title(names[0])} to {c15._title(names[-1])}")
-    body = f"<h1>{html.escape(t)}</h1>" + "".join(card(n) for n in names)
+    t = L("Fiche K17 · Applications overlay", "Sheet K17 · Overlay applications")
+    body = (f"<h1>{html.escape(t)}</h1>" if i == 1 else "") + "".join(card(n) for n in names)
     add(f"k17_{i}.xhtml", page(t, body), "application/xhtml+xml", sp=True, title=f"K17 · {c15._title(names[0])} {L('à', 'to')} {c15._title(names[-1])}")
 
-body = (L("<h1>Fiche K17 · Pavés : applications des utilisateurs</h1>", "<h1>Sheet K17 · Cards: user applications</h1>")
-        + L("<p>Applications <b>non vérifiées par F4HWN</b>, publiées par leurs auteurs pour Fusion v6.3.0. « Réception seule » d'après leur description ; "
+body = (L("<h1>Fiche K17 · Applications des utilisateurs</h1>", "<h1>Sheet K17 · User applications</h1>")
+        + L("<p>Applications <b>non vérifiées par F4HWN</b>, publiées par leurs auteurs pour Fusion v6.3.0 ou v7.0.0 selon l'application. « Réception seule » d'après leur description ; "
             "« émission possible » quand elles peuvent émettre ou qu'on ne le sait pas. Les touches non indiquées restent à compléter.</p>",
-            "<p>Applications <b>not checked by F4HWN</b>, published by their authors for Fusion v6.3.0. “Receive only” according to their description; "
+            "<p>Applications <b>not checked by F4HWN</b>, published by their authors for Fusion v6.3.0 or v7.0.0 depending on the application. “Receive only” according to their description; "
             "“may transmit” when they can transmit or it is not known. Keys not shown are still to be completed.</p>")
         + "".join(card(c[1], c) for c in c15.COMMUNITY)
         + L("<p class=\"small\">Sources : dépôt github.com/armel/fusion-community et sa liste apps.json ; les auteurs gardent les droits de leur application.</p>",

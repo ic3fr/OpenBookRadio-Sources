@@ -91,9 +91,8 @@ def story():
     ])
     import c15 as _c15
     _rows = [["Partie de la fiche K17", "Applications"], ["Liste", "Liste alphabétique de toutes les applications et de leur fonction"]]
-    for _k, _names in zip(_c15.SHEET_KEYS, _c15._chunks()):
-        _rows.append(["Pavés", ", ".join(_c15._title(n) for n in _names)])
-    _rows.append(["Pavés, utilisateurs", "Applications des utilisateurs : " + ", ".join(c[1] for c in _c15.COMMUNITY)])
+    _rows.append(["Applications overlay", "Un pavé par application, par ordre alphabétique : " + ", ".join(_c15._title(n) for _ch in _c15._chunks() for n in _ch)])
+    _rows.append(["Applications des utilisateurs", "Liste, puis un pavé par application : " + ", ".join(c[1] for c in _c15.COMMUNITY)])
     s += [H("Où trouver chaque application"), Tab(_rows, [1.6, 6.4]), Sp(2),
         P("Les jeux ne sont pas repris. Les touches dépendent de la version de l'application installée.", st_cap), Sp(3)]
     s += notes(5)

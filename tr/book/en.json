@@ -13743,6 +13743,10 @@
 "Coût",
 "Cost"
 ],
+"4a4dd2d1dbde": [
+"Un pavé par application, par ordre alphabétique : ACARS RX, AF Scope, AF Spectro, AIS RX, APRS DIGI, APRS Edit, APRS RX, APRS TX, ATIS DSC RX, ATIS RX, Beacon, Beam, Broadcast FM, ChannelBook, CW Decode, CW Keyer, CW Mem, CW Mem Edit, CW QSO Auto, CW Trainer, CW USB, EPIRB 406, Flash Map, FoxHunt, GeoNav, KISS TNC, POCSAG RX, QR Map, Resistor, Scan 406, Sig Finder, Sonde M10, M20, RS41, Sonde MRZ, Spectrum3D, SSTV, SystemInfo, ToneCall",
+"One card per application, in alphabetical order: ACARS RX, AF Scope, AF Spectro, AIS RX, APRS DIGI, APRS Edit, APRS RX, APRS TX, ATIS DSC RX, ATIS RX, Beacon, Beam, Broadcast FM, ChannelBook, CW Decode, CW Keyer, CW Mem, CW Mem Edit, CW QSO Auto, CW Trainer, CW USB, EPIRB 406, Flash Map, FoxHunt, GeoNav, KISS TNC, POCSAG RX, QR Map, Resistor, Scan 406, Sig Finder, Sonde M10, M20, RS41, Sonde MRZ, Spectrum3D, SSTV, SystemInfo, ToneCall"
+],
 "4a53065f9cf9": [
 "2. Résistance de base",
 "2. Base resistor"
@@ -15278,6 +15282,10 @@
 "525e8024a9e4": [
 "10-24",
 "10-24"
+],
+"52624f70cbc0": [
+"Liste, puis un pavé par application : BandScan, FLEX RX, Horus RX, CW Tx Rx (émission), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2",
+"List, then one card per application: BandScan, FLEX RX, Horus RX, CW Tx Rx (transmit), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2"
 ],
 "5264a8350ecf": [
 "136,000 kHz (WSPR)",
@@ -19998,6 +20006,10 @@
 "6ba0c806f553": [
 "Ce livre (version normale et Lite), ses annexes UV-K1 / UV-K5 V3 et Manuels, les livrets UVK1-K5V3, les manuels des firmwares, tes listes de fréquences locales, les fiches techniques des composants",
 "This book (normal and Lite versions), its UV-K1 / UV-K5 V3 and Manuals annexes, the UVK1-K5V3 booklets, the firmware manuals, your local frequency lists, the component datasheets"
+],
+"6ba447a800f2": [
+"Applications des utilisateurs (dépôt fusion-community)",
+"User applications (fusion-community repository)"
 ],
 "6ba472bf7ff7": [
 "-79",

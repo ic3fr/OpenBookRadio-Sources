@@ -191,21 +191,22 @@ def story():
           Sp(2), Tab([["Application", "Auteur", "Fonction"]] + [[c[1] + " " + c[3], c[2], c[4]] for c in COMMUNITY], [1.9, 1.3, 5.3])]
     # pavés, à la suite dans la même fiche (anciennes fiches K18 à K22 fusionnées dans K17 le 15/11/2026)
     CW = (FW - 2 * 3 * mm) / 3
-    for key, names in zip(SHEET_KEYS, chunks):
-        s += [CondPageBreak(70 * mm), H("Pavés : " + _title(names[0]) + " à " + _title(names[-1]))]
-        s += [Paragraph(fix("Liseré <font color='#1B9E3E'><b>vert</b></font> : l'application ne fait que recevoir. Liseré <font color='#D32F2F'><b>rouge</b></font> : elle peut émettre (indicatif radioamateur ou usage autorisé requis). "
-                            "NAV = UP / DOWN (UV-K5 V3) ou LEFT / RIGHT (UV-K1) ; F puis X = F puis la touche ; EXIT quitte l'application."), _S("lg", 7, 9.5)), Spacer(1, 2.5 * mm)]
-        rows = []
-        for i in range(0, len(names), 3):
-            row = [_card(n, CW) for n in names[i:i + 3]]
-            row += [""] * (3 - len(row))
-            rows.append(row)
-        tb = Table(rows, colWidths=[CW] * 3, hAlign="LEFT")
-        tb.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 3 * mm),
-                                ("TOPPADDING", (0, 0), (-1, -1), 0), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.5 * mm)]))
-        s += [tb]
+    # tous les pavés à la suite, sans titre par groupe (demande de l'auteur, 19/11/2026) : une seule légende au début
+    s += [CondPageBreak(70 * mm), H("Applications overlay")]
+    s += [Paragraph(fix("Liseré <font color='#1B9E3E'><b>vert</b></font> : l'application ne fait que recevoir. Liseré <font color='#D32F2F'><b>rouge</b></font> : elle peut émettre (indicatif radioamateur ou usage autorisé requis). "
+                        "NAV = UP / DOWN (UV-K5 V3) ou LEFT / RIGHT (UV-K1) ; F puis X = F puis la touche ; EXIT quitte l'application."), _S("lg", 7, 9.5)), Spacer(1, 2.5 * mm)]
+    names = [n for ch in chunks for n in ch]
+    rows = []
+    for i in range(0, len(names), 3):
+        row = [_card(n, CW) for n in names[i:i + 3]]
+        row += [""] * (3 - len(row))
+        rows.append(row)
+    tb = Table(rows, colWidths=[CW] * 3, hAlign="LEFT")
+    tb.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 3 * mm),
+                            ("TOPPADDING", (0, 0), (-1, -1), 0), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.5 * mm)]))
+    s += [tb]
     # applications des utilisateurs
-    s += [CondPageBreak(70 * mm), H("Pavés : applications des utilisateurs (dépôt fusion-community)")]
+    s += [CondPageBreak(70 * mm), H("Applications des utilisateurs (dépôt fusion-community)")]
     s += [Paragraph(fix("Applications <b>non vérifiées par F4HWN</b>, publiées par leurs auteurs pour Fusion v6.3.0 ou v7.0.0 selon l'application. Liseré <font color='#1B9E3E'><b>vert</b></font> : l'application ne fait que recevoir, d'après sa description ; "
                         "liseré <font color='#D32F2F'><b>rouge</b></font> : elle peut émettre ou on ne le sait pas. Les touches non indiquées restent à compléter."), _S("lg2", 7, 9.5)), Spacer(1, 2.5 * mm)]
     rows = []
