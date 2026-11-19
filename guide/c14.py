@@ -98,12 +98,12 @@ def story():
     s += notes(5)
 
     # ---------------------------------------------------------------- 30 Falcon
-    s += Fiche("k11", 9, "K11", "Firmware Falcon", "Spectre, cascade et zoom, Sentinel, Full Watch, veille multiliste, messages, radio FM", "guide utilisateur 3.2.0")
+    s += Fiche("k11", 9, "K11", "Firmware Falcon", "Spectre, cascade et zoom, SKIP MEM, Sentinel, Full Watch, veille multiliste, messages et POCSAG, radio FM", "guide utilisateur 4.0.0")
     s += ident([
-        ["Dépôt", "github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3 , auteur P-E-lab, licence Apache 2.0, sources complètes, attributions dans le fichier NOTICE. Dossiers firmware (fichiers .bin 1K et 4K), chirp (modules CHIRP) et docs (guide utilisateur en français, anglais et espagnol)."],
-        ["Version", "<b>Falcon 4K v3.2.0</b> (fichiers Falcon4K_v3.2.0-OA.bin et Falcon1K_v3.2.0-OA.bin, modules CHIRP falcon4k / falcon1k.chirp.v3.2.0.py). UV-K5 V3 et UV-K1. Dérivé de Sonic, compatible F4HWN v7 et UV Studio. Nouveautés 3.2.0 : cascade (touche 8) et zoom (touche 4) dans le spectre, raccourci VFO BAND SCAN, grille 8,33 kHz exacte, liste noire SK2 dans les scans VFO, USB reconnecté au démarrage, contraste 10 par défaut, FCatch 1.7. Depuis la 3.1.1, la page MESSAGES de l'historique remplace le journal RX / TX."],
+        ["Dépôt", "github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3 , auteur P-E-lab, licence Apache 2.0, sources complètes, attributions dans le fichier NOTICE. Dossiers firmware (fichiers .bin 1K et 4K), chirp (modules CHIRP) et docs (guide utilisateur en français, anglais, espagnol et russe)."],
+        ["Version", "<b>Falcon 4K v4.0.0</b> (19 novembre 2026 ; fichiers f4hwn.falcon-4k.v4.0.0.bin et f4hwn.falcon-1k.v4.0.0.bin, modules CHIRP falcon4k / falcon1k.chirp.v4.0.0.py). UV-K5 V3 et UV-K1. Dérivé de Sonic, compatible F4HWN v7 (API niveau 4) et UV Studio. Nouveautés 4.0.0 : <b>SKIP MEM</b> (touche 7 du spectre et de Sentinel, en BAND et RANGE : saute les fréquences déjà en mémoire, tolérance SKIPMEM TOL) ; raccourci <b>SPECTRE VFO</b> (±800 kHz autour du VFO) ; processeur en sommeil entre deux tâches (autonomie) ; page <b>POCSAG</b> dans l'historique ; 30 listes de scan ; menus NoiLvOf, MaxRX, RxHold, ScanPS (scans VFO) et PopTim ; SetRxA séparé en SetRxF (FM) et SetRxA (AM). <b>Attention</b> : la V4 change l'organisation de la mémoire externe : tous les Falcon d'un même multiboot passent en V4 ensemble, et POCSAG Scan, FCatch, FKeys et FMessage se mettent à jour avec elle."],
         ["Installation", "Emplacement principal : flashe le fichier avec UV Studio en mode DFU, puis attends la fin de l'installation automatique après le redémarrage. Emplacement multiboot : démarre sur F4HWN, supprime l'ancien emplacement Falcon s'il existe, installe Falcon sur un emplacement libre, éteins, démarre sur Falcon et attends la fin de l'installation. Testé avec l'organisation mémoire de F4HWN 7.0.0 : une future mise à jour qui la change pourrait gêner le multiboot ou les applications en ligne d'UV Studio."],
-        ["Applications fournies", "FGuide (touches de Falcon), FSystemInfos (informations système), FCatch 1.7 (capture des émetteurs proches, historique sauvegardé), FMessage et FMessageOption (messagerie entre radios, à installer ensemble), FMorse (Morse à la lampe ou par radio), FirstAid (premiers secours ERC 2025, métronome de RCP), FSurvival (survie, balise SOS à la lampe), FSnake (jeu). Elles se lancent par F + 5 dans Falcon."],
+        ["Applications fournies", "FGuide (touches de Falcon), FSystemInfos (informations système), FCatch 1.7 (capture des émetteurs proches, historique sauvegardé), <b>POCSAG Scan 2.1F</b> (messages de bipeurs à 1200 et 512 bauds sur une liste mémoire nommée POCSAG, journal dans l'historique, fiche 46), <b>FKeys</b> (réattribue les appuis longs et les touches F + du VFO), FMessage et FMessageOption (messagerie entre radios, à installer ensemble), FMorse (Morse à la lampe ou par radio), FirstAid (premiers secours ERC 2025, métronome de RCP), FSurvival (survie, balise SOS à la lampe). Elles se lancent par F + 5 dans Falcon."],
         ["Points forts", "Spectre et Sentinel (LIST, BAND, RANGE), cascade et zoom, historique de 200 détections, page MESSAGES (32 derniers messages FMessage), veille Full Watch (A, B et 4 canaux prioritaires) et Multilist Watch, mode Falcon discret, VOX, radio FM. Guide utilisateur complet (version française d'origine) : fiche M04."],
     ])
     s += [H("Pour écouter"), Tab([
@@ -113,7 +113,8 @@ def story():
         ["Scanner entre deux fréquences libres (VFO A et B)", "Appui long sur * quand A et B sont libres"],
         ["Surveiller une fréquence (groupe Monitor)", "F + EXIT sur un canal mémoire (jusqu'à 50)"],
         ["Veille Full Watch ou multiliste", "Menu RxMode = FULL WATCH ou ML WATCH ; canaux prioritaires PRICH1 à PRICH4 (F + 1 à F + 4)"],
-        ["Messages reçus (FMessage)", "Dans l'historique (9 dans le scanner, ou action HISTORY), touche * ; ou action MESSAGES"],
+        ["Messages reçus (FMessage) et pages POCSAG", "Dans l'historique (9 dans le scanner, ou action HISTORY), touche * (MESSAGES, puis POCSAG) ; ou action MESSAGES"],
+        ["Ne voir que l'activité inconnue", "Touche 7 dans le spectre ou Sentinel (BAND, RANGE) : SKIP MEM"],
         ["Scanner une bande depuis le VFO", "Action BAND SCAN sur F1, F2 ou M long"],
         ["Seuil de squelch en dBm", "Menus SQLSCN et SQLHYS, ou F + gauche / droite"],
         ["Radio FM broadcast", "F + 0 ; neuf favoris, appui long 1 à 9 pour enregistrer"],
@@ -122,7 +123,7 @@ def story():
     s += [H("Pavé numérique et commandes"), Tab(keys(PAVE, 2, "Falcon : appui long, puis F +"), [1.0, 7.0]), Sp(3),
           Tab(keys(CMD, 2, "Falcon (en plus de Fusion)"), [1.2, 6.8])]
     s += [H("Dans le spectre et Sentinel"), Tab(SPEC, [1.6, 6.4]), Sp(2),
-          P("Dans le spectre et Sentinel, 9 ouvre l'historique, SK1 verrouille ou ouvre l'audio, SK2 met la fréquence en liste noire. Touches relevées dans le guide utilisateur de Falcon 4K v3.2.0 (fiche M04).", st_cap), Sp(3)]
+          P("Dans le spectre et Sentinel, 9 ouvre l'historique, SK1 verrouille ou ouvre l'audio, SK2 met la fréquence en liste noire. Touches relevées dans le guide utilisateur de Falcon 4K v4.0.0 (fiche M04).", st_cap), Sp(3)]
     s += notes(5)
 
     # ---------------------------------------------------------------- 31 Sonic

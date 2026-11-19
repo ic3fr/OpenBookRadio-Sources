@@ -259,3 +259,8 @@
 - Méthode : tr/work/used_v7.json = clés des textes réellement utilisés (construction anglaise avec OBR_TR_USED). 11 242 textes, dont 2 971 identiques (nombres, codes : copiés tels quels) ; 8 271 à traduire (737 000 caractères) en 61 lots de ~12 000 caractères (lots refaits à l'identique depuis used_v7.json + en.json, ordre des clés, seuil 12 000). Traductions par lot : tr/work/pt/lNNN.json ({index: texte}), fusion par tr/work/merge.py dans tr/book/pt.json.
 - Portugais européen, tutoiement comme en français ; « fiche » = « ficha » ; termes radio gardés (squelch, waterfall, BLU, VFO) ; spécificités françaises gardées (CROSS, ANFR, REF).
 - À faire avant de générer : tr_book (SHEETW, MAN_T, « à »/« et » pour pt et nl, REFWORDS « blad/bladen »), images (imgs_en_all par défaut), covers, essential_print, poster, README, livrets (build_tr pt/nl), check_links (« Ficha », « Blad »).
+
+## 19/11/2026 — Falcon 4.0.0
+- M04 refait d'après le guide officiel Falcon 4K v4.0.0 (FR), FSnake exclu (pas de jeux). EN repris du guide officiel anglais.
+- K11, K02, K03, AltFw, cnum (POCSAG Scan 2.1F), crédits mis à jour. FR : 1575 renvois, 0 faux, 0 cassés ; EN : 1577, 0 faux, 0 cassés.
+- Les zips V7.0 déjà envoyés ont un kit Falcon incohérent (bins 3.x) : à régénérer avec les nouvelles langues.

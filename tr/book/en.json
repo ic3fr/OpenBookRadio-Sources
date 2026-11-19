@@ -207,6 +207,10 @@
 "Largeur de bande",
 "Bandwidth"
 ],
+"011875e71c5d": [
+"API des apps niveau 4, compatible F4HWN v7 : lecture des mémoires et des listes, puissance d'émission propre à l'app, touches latérales.",
+"App API level 4, compatible with F4HWN v7: memories and lists, the app’s own TX power, side keys."
+],
 "01264e39da0d": [
 "Balises de détresse (fiche 29)",
 "Distress beacons (sheet 29)"
@@ -515,6 +519,10 @@
 "1,2 cm",
 "1.2 cm"
 ],
+"02e7d36c6683": [
+"AM AUDIO retiré des paramètres du Spectre et de la Sentinelle : c'est un réglage général, valable partout.",
+"AM AUDIO removed from the Spectrum and Sentinel parameters: it is a general setting, used everywhere."
+],
 "02ed60613bbe": [
 "518 kHz, 490 kHz, 4209,5 kHz (fiche 20)",
 "518 kHz, 490 kHz, 4209.5 kHz (sheet 20)"
@@ -570,6 +578,10 @@
 "0317ecf25b66": [
 "v2.0 · 7 novembre 2026",
 "v2.0 · 7 November 2026"
+],
+"0317f763c2f3": [
+"<b>Ce que CHIRP ne touche pas.</b> CHIRP ne lit ni n'écrit les slots de firmware, les apps (installées avec UV Studio ou les outils Falcon) ni leurs réglages, la page MESSAGES ni l'historique. Une image CHIRP n'est pas une sauvegarde complète de la radio.",
+"<b>What CHIRP does not reach.</b> CHIRP does not read or write the firmware slots, the apps (installed with UV Studio or the Falcon tools) or their settings, the MESSAGES page or the history. A CHIRP image is not a full backup of the radio."
 ],
 "031cfc093973": [
 "Une radio à fabriquer avec quelques composants récupérables, une pile et un écouteur",
@@ -1011,6 +1023,10 @@
 "Interface LVGL, spectre et waterfall, commande par HTTP et Bluetooth, interface web sur la radio",
 "LVGL interface, spectrum and waterfall, control over HTTP and Bluetooth, web interface on the radio"
 ],
+"058f2f6ba98b": [
+"Chaque utilisateur choisit dans FMessOption une sonnerie d'appel parmi 17 mélodies, et un indicatif de deux lettres. PTT dans FMessage joue cette mélodie sur les ondes : les autres reconnaissent qui appelle.",
+"Each user chooses a call sound in FMessOption, among 17 melodies, and a two-letter callsign. PTT in FMessage plays that melody over the air, so the others recognise who is calling."
+],
 "0591b1dc1ff2": [
 "<b>Emplacement multiboot</b> : démarre sur F4HWN (ou un firmware multiboot compatible UV Studio), supprime l'ancien emplacement Falcon s'il existe, installe Falcon sur un emplacement libre (ou le même), éteins, démarre sur Falcon et attends la fin de l'installation automatique.",
 "<b>Multiboot slot</b>: boot into F4HWN (or a UV Studio compatible multiboot firmware), delete the old Falcon slot if there is one, install Falcon in a free slot (or the same one), turn off, boot into Falcon and wait for the automatic installation to finish."
@@ -1162,6 +1178,10 @@
 "066cb7aecaaa": [
 "PROPER ROGER",
 "PROPER ROGER"
+],
+"068e869ab8cd": [
+"Radio prêtée à quelqu'un : seul PTT fonctionne, les réglages ne peuvent donc pas être changés par erreur.",
+"Radio lent to someone else: only PTT works, so the settings cannot be changed by mistake."
 ],
 "06928ae000e9": [
 "Câblage sûr : 100 nF sur l'entrée, 10 µF sur la sortie, 10 µF entre la broche ADJ et la masse (moins d'ondulation) ; une diode 1N4002 de la sortie vers l'entrée protège le régulateur quand on coupe l'alimentation.",
@@ -2559,6 +2579,10 @@
 "Firmware",
 "Firmware"
 ],
+"0dc74efeb4df": [
+"Le mode Falcon rend l'écran et les touches silencieux. Le rétroéclairage reste éteint, les touches ne font rien sauf PTT, et les LED indiquent la réception et l'émission. La radio continue de recevoir et d'émettre normalement (touches : référence des touches, section 8).",
+"Falcon mode keeps the screen and the keys quiet. The backlight stays off, the keys do nothing except PTT, and the LEDs show reception and transmission. The radio keeps receiving and transmitting as usual (keys: Key reference, section 8)."
+],
 "0dcf3c5bbdeb": [
 "Ce guide s'adresse à tous les curieux de radio : l'essentiel vaut pour n'importe quel récepteur, et une simple clé SDR suffit pour explorer une bonne partie des fiches. Il a pourtant été écrit pour les <b>UV-K de Quansheng</b> (UV-K1 et UV-K5 V3). Bon marché et solides, ces radios deviennent, avec leurs firmwares libres, de vrais outils d'écoute : l'idéal pour débuter.",
 "This guide is for everyone curious about radio: the essentials apply to any receiver, and a simple SDR dongle is enough to explore a good part of the sheets. It was nevertheless written for the <b>Quansheng UV-K</b> radios (UV-K1 and UV-K5 V3). Cheap and sturdy, these radios become, with their free firmwares, real listening tools: ideal for getting started."
@@ -2586,6 +2610,10 @@
 "0de7f57bd4db": [
 "1540",
 "1540"
+],
+"0decddd92392": [
+"7. MESSAGES et POCSAG",
+"7. MESSAGES and POCSAG"
 ],
 "0ded07a1c421": [
 "Infrastructure : relaie les paquets",
@@ -3255,6 +3283,10 @@
 "F4ABC-9",
 "F4ABC-9"
 ],
+"11fcbe64a103": [
+"Spectre et Sentinel (LIST, BAND, RANGE), cascade, zoom et SKIP MEM, historique de 200 détections, pages MESSAGES et POCSAG, veille Full Watch (4 canaux prioritaires) ou multiliste, mode Falcon discret, VOX, radio FM. Installation automatique en un fichier.",
+"Spectrum and Sentinel (LIST, BAND, RANGE), waterfall, zoom and SKIP MEM, history of 200 detections, MESSAGES and POCSAG pages, Full Watch (4 priority channels) or multi-list watch, discreet Falcon mode, VOX, FM radio. Automatic installation from one file."
+],
 "12013e505c3c": [
 "Enregistre la station dans ce favori (remplace le précédent).",
 "Saves the station in that favorite (replaces the previous one)."
@@ -3855,6 +3887,10 @@
 "<b>⚠ Deux versions de la carte.</b> Pour la version A, la carte de modification existe en <b>V1.2B</b> et en <b>V2.0B</b> : regarde le numéro imprimé sur la petite carte pour suivre les bonnes étapes.",
 "<b>⚠ Two board versions.</b> For version A, the modification board exists as <b>V1.2B</b> and <b>V2.0B</b>: look at the number printed on the small board to follow the right steps."
 ],
+"1562dc88258c": [
+"Décode 1200 et 512 bauds.",
+"Decodes 1200 and 512 bauds."
+],
 "156a214506d7": [
 "SDRangel, SDR++",
 "SDRangel, SDR++"
@@ -3879,6 +3915,10 @@
 "Balun 4:1",
 "4:1 balun"
 ],
+"1584950d6a3a": [
+"Le mode est conservé après extinction.",
+"The mode is kept after power-off."
+],
 "1595222c78d5": [
 "QSA",
 "QSA"
@@ -3902,6 +3942,10 @@
 "15a8c1f29ed2": [
 "Fréquence réelle (porteuse)",
 "Actual frequency (carrier)"
+],
+"15b4914ccaf4": [
+"oui : tous les Falcon d'une même radio passent en V4 ensemble ; à mettre dans un emplacement libre avec UV Studio, puis l'installation se termine seule au démarrage",
+"yes: all the Falcon firmwares of one radio move to V4 together; put it in a free slot with UV Studio, then the installation finishes on its own at startup"
 ],
 "15b6425d00ae": [
 "Direwolf",
@@ -4455,6 +4499,10 @@
 "2064 Ω",
 "2064 Ω"
 ],
+"1848b68ae99a": [
+"SKIP MEM on / off (BAND, RANGE) : saute les fréquences enregistrées en mémoire ; SM s'affiche tant qu'il est actif.",
+"SKIP MEM on / off (BAND, RANGE): skips the frequencies stored in memory; SM is shown while it is on."
+],
 "184b4c54a96a": [
 "Manchester, 112 ou 144 bits, BCH",
 "Manchester, 112 or 144 bits, BCH"
@@ -4478,6 +4526,10 @@
 "1870c9578b9f": [
 "Sonic (Robby69400)<br/>fiche K12",
 "Sonic (Robby69400)<br/>sheet K12"
+],
+"1877a84e5f9a": [
+"Usages : un SOS lumineux la nuit, un signal sur un canal quand on ne peut pas parler, l'entraînement au Morse, de courts signaux convenus (OK, STOP, NO).",
+"Uses: an SOS light signal at night, a signal on a channel when speaking is not possible, Morse practice, short agreed signals (OK, STOP, NO)."
 ],
 "187cbb663ab9": [
 "7 bits du code VIS (poids faible d'abord)",
@@ -4510,6 +4562,10 @@
 "18a6a412cadf": [
 "<b>Avec Internet</b>, les écoutes partent sur wsprnet.org et dessinent une carte mondiale. <b>Sans Internet</b>, WSJT-X garde ses décodages dans un journal (ALL_WSPR.TXT) : indicatif, locator, rapport signal/bruit, de quoi tracer sa propre carte.",
 "<b>With the Internet</b>, the spots go to wsprnet.org and draw a world map. <b>Without the Internet</b>, WSJT-X keeps its decodes in a log (ALL_WSPR.TXT): call sign, locator, signal-to-noise report, enough to draw your own map."
+],
+"18a7f7d37f60": [
+"Ouvre la page MESSAGES ; * à nouveau ouvre la page POCSAG, puis revient à l'Historique. Le scan et le récepteur sont en pause sur ces pages.",
+"Opens the MESSAGES page; * again opens the POCSAG page, then returns to the History. The scan and the receiver pause on these pages."
 ],
 "18a7fcc8c928": [
 "Efface le chiffre en attente ; sinon quitte sans enregistrer.",
@@ -5299,6 +5355,10 @@
 "DVB-T / DVB-T2 selon les multiplex, MPEG-4 (H.264)",
 "DVB-T / DVB-T2 depending on the multiplex, MPEG-4 (H.264)"
 ],
+"1c3e515ffa8d": [
+"Guide utilisateur Falcon 4K v4.0.0, version française d'origine : référence des touches et guide détaillé",
+"Falcon 4K v4.0.0 user guide, official English version: key reference and detailed guide"
+],
 "1c4163b3caa1": [
 "Long MENU",
 "Long MENU"
@@ -5310,6 +5370,10 @@
 "1c4cb40c497e": [
 "AM, 90 Hz et 150 Hz, 20 % chacun sur l'axe",
 "AM, 90 Hz and 150 Hz, 20 % each on the centerline"
+],
+"1c52cde7161d": [
+"<b>Créer ou modifier une liste.</b> En mode LIST du Spectre ou de la Sentinelle, MENU ouvre la sélection ; Long MENU propose EDIT LST, NEW LST et DEL LST. NEW demande un numéro libre de 1 à 30 et un nom de 6 caractères au plus. Changer le numéro d'une liste y déplace ses canaux sans changer leurs fréquences. DEL LST supprime la liste et ses canaux, après confirmation. Dans EDIT LST, Long 4 met un canal dans Monitor ou l'en retire, Long MENU l'ouvre pour le gérer.",
+"<b>Create or edit a list.</b> In Spectrum or Sentinel LIST mode, MENU opens the selection; Long MENU offers EDIT LST, NEW LST and DEL LST. NEW asks for a free number from 1 to 30 and a name of up to 6 characters. Changing a list’s number moves its channels to it without changing their frequencies. DEL LST deletes the list and its channels, after confirmation. In EDIT LST, Long 4 puts a channel in Monitor or removes it, Long MENU opens it to manage it."
 ],
 "1c56574a35a8": [
 "~50 mots/min",
@@ -5799,6 +5863,10 @@
 "Colliers, gaine thermo, silicone",
 "Cable ties, heat-shrink, silicone"
 ],
+"1e86cf1a2062": [
+"9. Éditeurs de canaux, de listes et de bandes",
+"9. Channel, list and band editors"
+],
 "1e945ece31fb": [
 "Les radios UV-K n'ont pas été conçues pour recevoir directement un paddle dans la prise 3,5 mm, mais avec une petite modification et le firmware, elles peuvent lire directement les contacts du paddle. Il faut ouvrir la radio (très facile sur ces modèles) et souder un peu. La modification est réversible en théorie, mais elle demande de retirer deux toutes petites résistances CMS, qui disparaîtront dès qu'elles seront dessoudées. On retire deux résistances et on ajoute deux fils ; leur position diffère un peu selon le modèle.",
 "UV-K radios were not designed to take a paddle directly in the 3.5 mm jack, but with a small modification and the firmware, they can read the paddle contacts directly. You have to open the radio (very easy on these models) and do a little soldering. The modification is reversible in theory, but it means removing two tiny SMD resistors, which will vanish as soon as they are unsoldered. You remove two resistors and add two wires; their positions differ a little between models."
@@ -5866,6 +5934,10 @@
 "1f010745d72e": [
 "<a href=\"#diy11\" color=\"#1A5FB4\"><u>DIY11</u></a>",
 "<a href=\"#diy11\" color=\"#1A5FB4\"><u>DIY11</u></a>"
+],
+"1f093184a79f": [
+"Le résultat va dans une mémoire ou dans le VFO. Un historique garde les captures précédentes, et une source peut être bloquée.",
+"The result goes into a memory or the VFO. A history keeps the previous catches, and a source can be blocked."
 ],
 "1f094b9af504": [
 "Régulateur fixe 5 V, 12 V",
@@ -6615,6 +6687,10 @@
 "1 Mio",
 "1 MiB"
 ],
+"231b2791852b": [
+"<b>Listes de scan.</b> Falcon a 30 listes. Leurs noms (6 caractères) se règlent dans Settings > Scan Lists et apparaissent ensuite dans le choix Scanlists des canaux sous la forme « NOM [n] ». Un canal appartient à une seule liste. Default Scan Lists (SList) choisit les listes utilisées par le scan des mémoires. Les listes se créent et se modifient aussi sur la radio (9. Éditeurs de canaux, de listes et de bandes).",
+"<b>Scan lists.</b> Falcon has 30 lists. Their names (6 characters) are set in Settings > Scan Lists and then appear in the Scanlists choice of the channels as “NAME [n]”. A channel belongs to one list at most. Default Scan Lists (SList) chooses the lists the memory scan uses. Lists can also be created and edited on the radio (9. Channel, list and band editors)."
+],
 "2325b8b7727c": [
 "Butée et écrou (1 de chaque)",
 "Stop and nut (1 of each)"
@@ -6927,6 +7003,10 @@
 "<b>Tores</b> : ceux des alimentations de PC sont souvent jaunes et blancs (poudre de fer de mélange 26) : bons pour filtrer le continu et le secteur, médiocres en HF. Les tores gris ou noirs sans couleur sont en ferrite. Mesure l'AL avec 10 spires (fiches 58 et 61).",
 "<b>Toroids</b>: those in PC power supplies are often yellow and white (mix 26 iron powder): good for filtering DC and mains, poor on HF. Gray or black uncolored toroids are ferrite. Measure the AL with 10 turns (sheets 58 and 61)."
 ],
+"24febc87ba31": [
+"Utile quand parler est difficile (bruit, silence nécessaire) ou quand l'information doit rester écrite : un point de rendez-vous, une position, une fréquence. Les messages sont gardés dans l'historique MESSAGES.",
+"Useful when speaking is difficult (noise, silence required) or when the information must stay written: a meeting point, a position, a frequency. Messages are kept in the MESSAGES history."
+],
 "2501e72084b2": [
 "le point marque la soudure",
 "the dot marks the joint"
@@ -7131,6 +7211,10 @@
 "Chine",
 "China"
 ],
+"26653cfe79c2": [
+"FMessOption règle aussi le son d'un message reçu.",
+"FMessOption also sets the sound of a received message."
+],
 "26660d26a614": [
 "Labs (F4HWN)",
 "Labs (F4HWN)"
@@ -7186,6 +7270,10 @@
 "269468f8e007": [
 "16,0 cm",
 "16.0 cm"
+],
+"26a171700de3": [
+"Le guide d'origine présente aussi le jeu FSnake : il n'est pas repris ici (le livre ne parle pas des jeux).",
+"The original guide also presents the FSnake game: it is not included here (the book does not cover games)."
 ],
 "26a8ddf89af5": [
 "C1 = C5",
@@ -7434,6 +7522,10 @@
 "27d962f22af6": [
 "RS41-SG, RS41-SGP, RS41-SGM ; RS92-SGP, RS92-NGP",
 "RS41-SG, RS41-SGP, RS41-SGM; RS92-SGP, RS92-NGP"
+],
+"27e788a661bd": [
+"Le guide des touches dans la radio, écran par écran. Utile sans le manuel, ou quand on prête la radio.",
+"The key guide inside the radio, screen by screen. Useful without the manual, or when lending the radio."
 ],
 "27ee52fbe9b2": [
 "En radio",
@@ -7763,6 +7855,10 @@
 "réservation de 4 096 octets ; valeurs en cours et maximales affichées par SystemInfo.app",
 "4,096-byte reservation; current and peak values shown by SystemInfo.app"
 ],
+"2956926b7de3": [
+"Menu DISPLAY : PopTim règle la durée des popups du Spectre, de la Sentinelle et des scans VFO (de OFF à 10 s).",
+"DISPLAY menu: PopTim sets the popup duration of Spectrum, Sentinel and the VFO scans (OFF to 10 s)."
+],
 "2959d107b74d": [
 "Fréquence occupée",
 "Frequency in use"
@@ -7814,6 +7910,14 @@
 "2997dc23f84e": [
 "Hélice d'un navire",
 "Ship's propeller"
+],
+"299c3ca438a0": [
+"Page POCSAG dans l'Historique : * fait défiler HISTORIQUE → MESSAGES → POCSAG.",
+"POCSAG page in the History: * goes HISTORY → MESSAGES → POCSAG."
+],
+"29a4496a1842": [
+"Messages reçus (FMessage) et pages POCSAG",
+"Received messages (FMessage) and POCSAG pages"
 ],
 "29a60f13cfc9": [
 "Voir le point 14 du manuel de Karina.",
@@ -7879,6 +7983,10 @@
 "Sources courantes : bulletin du SWPC de la NOAA, sites de propagation radioamateur (affichage du SFI, de K et de la ligne grise). Les valeurs sont celles de la journée et changent en quelques heures.",
 "Common sources: NOAA SWPC bulletin, amateur radio propagation sites (showing SFI, K and the grey line). Values are for the current day and change within a few hours."
 ],
+"29e0c4522d17": [
+"<b>Falcon 4K v4.0.0</b> (19 novembre 2026 ; fichiers f4hwn.falcon-4k.v4.0.0.bin et f4hwn.falcon-1k.v4.0.0.bin, modules CHIRP falcon4k / falcon1k.chirp.v4.0.0.py). UV-K5 V3 et UV-K1. Dérivé de Sonic, compatible F4HWN v7 (API niveau 4) et UV Studio. Nouveautés 4.0.0 : <b>SKIP MEM</b> (touche 7 du spectre et de Sentinel, en BAND et RANGE : saute les fréquences déjà en mémoire, tolérance SKIPMEM TOL) ; raccourci <b>SPECTRE VFO</b> (±800 kHz autour du VFO) ; processeur en sommeil entre deux tâches (autonomie) ; page <b>POCSAG</b> dans l'historique ; 30 listes de scan ; menus NoiLvOf, MaxRX, RxHold, ScanPS (scans VFO) et PopTim ; SetRxA séparé en SetRxF (FM) et SetRxA (AM). <b>Attention</b> : la V4 change l'organisation de la mémoire externe : tous les Falcon d'un même multiboot passent en V4 ensemble, et POCSAG Scan, FCatch, FKeys et FMessage se mettent à jour avec elle.",
+"<b>Falcon 4K v4.0.0</b> (19 November 2026; files f4hwn.falcon-4k.v4.0.0.bin and f4hwn.falcon-1k.v4.0.0.bin, CHIRP modules falcon4k / falcon1k.chirp.v4.0.0.py). UV-K5 V3 and UV-K1. Derived from Sonic, compatible with F4HWN v7 (API level 4) and UV Studio. New in 4.0.0: <b>SKIP MEM</b> (key 7 in Spectrum and Sentinel, in BAND and RANGE: skips the frequencies already in memory, SKIPMEM TOL tolerance); <b>SPECTRE VFO</b> shortcut (±800 kHz around the VFO); processor asleep between tasks (battery life); <b>POCSAG</b> page in the history; 30 scan lists; NoiLvOf, MaxRX, RxHold, ScanPS (VFO scans) and PopTim menus; SetRxA split into SetRxF (FM) and SetRxA (AM). <b>Caution</b>: V4 changes the layout of the external memory: all the Falcon firmwares of one multiboot move to V4 together, and POCSAG Scan, FCatch, FKeys and FMessage are updated with it."
+],
 "29e20294f3dd": [
 "300, 600, 1200 ou 1800 bit/s selon la qualité de la liaison",
 "300, 600, 1200 or 1800 bit/s depending on the link quality"
@@ -7942,6 +8050,10 @@
 "2a1d7ea1910f": [
 "readsb / dump1090 (via WSL), Virtual Radar Server",
 "readsb / dump1090 (via WSL), Virtual Radar Server"
+],
+"2a22a2f879b6": [
+"github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3 , auteur P-E-lab, licence Apache 2.0, sources complètes, attributions dans le fichier NOTICE. Dossiers firmware (fichiers .bin 1K et 4K), chirp (modules CHIRP) et docs (guide utilisateur en français, anglais, espagnol et russe).",
+"github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, author P-E-lab, Apache 2.0 licence, full sources, credits in the NOTICE file. Folders firmware (1K and 4K .bin files), chirp (CHIRP modules) and docs (user guide in French, English, Spanish and Russian)."
 ],
 "2a2535bcba29": [
 "Si tu décodes une vraie détresse (format 112), note le MMSI, la position et l'heure, puis préviens le CROSS (196) ou le 112 si aucun accusé de réception n'est entendu (fiche 28).",
@@ -8107,6 +8219,10 @@
 "L (m) = 71,25 / f (MHz)",
 "L (m) = 71.25 / f (MHz)"
 ],
+"2b2716a4de5e": [
+"Menu SCAN, réglages des scans VFO, désormais indépendants du Spectre : NoiLvOf (niveau de bruit qui ferme la réception) ; MaxRX (durée maximale d'écoute d'une émission avant de reprendre le scan) ; RxHold (temps passé sur la fréquence après la fin du signal) ; ScanPS (sommeil du récepteur entre deux passages).",
+"SCAN menu, VFO scan settings, now independent from Spectrum: NoiLvOf (noise level that closes the reception); MaxRX (longest listening to one transmission before the scan resumes); RxHold (time spent on the frequency after the signal ends); ScanPS (receiver sleep between two passes)."
+],
 "2b2744e92742": [
 "2 + 2",
 "2 + 2"
@@ -8166,6 +8282,10 @@
 "2b71154623bb": [
 "Des clics réguliers, un par seconde, qui s'accélèrent en grincement près d'une proie ; des « codas » rythmées entre individus",
 "Regular clicks, one per second, speeding up into a creak near prey; rhythmic “codas” between individuals"
+],
+"2b731caa49a0": [
+"<b>POCSAG Scan</b> : messages de bipeurs (1200 / 512 bauds) sur la liste mémoire POCSAG, journal dans l'Historique (Falcon 4.0)",
+"<b>POCSAG Scan</b>: pager messages (1200 / 512 bauds) on the POCSAG memory list, journal in the History (Falcon 4.0)"
 ],
 "2b81989d2f28": [
 "Risque",
@@ -8723,6 +8843,10 @@
 "<b>Cellules lithium</b> : tension au repos d'au moins 2,5 V, capacité mesurée au chargeur-testeur, aucune déformation (fiche DIY17).",
 "<b>Lithium cells</b>: resting voltage of at least 2.5 V, capacity measured with a charger-tester, no deformation (sheet DIY17)."
 ],
+"2e741da7a10b": [
+"Changelog 4.0.0 (depuis la 3.2.0)",
+"4.0.0 Changelog (since 3.2.0)"
+],
 "2e7441cce3db": [
 "Montgolfière (équipe au sol)",
 "Hot-air balloon (ground crew)"
@@ -9218,6 +9342,10 @@
 "312c5290da0a": [
 "Débit et écart",
 "Rate and shift"
+],
+"312d5bccee0c": [
+"<b>À savoir.</b> Falcon v4.0.0 est testé avec l'architecture mémoire de F4HWN 7.0.0. Une future mise à jour de F4HWN qui la modifierait pourrait perturber le multiboot ou les apps en ligne d'UV Studio.",
+"<b>Good to know.</b> Falcon v4.0.0 is tested with the F4HWN 7.0.0 memory layout. A future F4HWN update that changes it could disturb multiboot or the UV Studio online apps."
 ],
 "313384a07c94": [
 "Pendant le balayage de l'historique : l'arrête et reste sur la page. Sinon : retour au scanner ou au VFO.",
@@ -9843,6 +9971,10 @@
 "<b>Pour lire un schéma.</b> Deux fils qui se croisent ne sont reliés que s'il y a un <b>point</b>. Les flèches des diodes et des transistors montrent le sens conventionnel du courant (du + vers le −). Le <b>+</b> d'une alimentation est souvent en haut du dessin et la masse en bas. Les valeurs s'écrivent à côté du repère, souvent avec la lettre à la place de la virgule : 4k7 = 4,7 kΩ, 2R2 = 2,2 Ω, 100n = 100 nF (fiches 56 et 57). Les brochages réels (ordre des pattes d'un transistor, d'un régulateur) ne se lisent pas sur le symbole : vérifie la fiche technique du composant (fiche 59).",
 "<b>Reading a schematic.</b> Two wires that cross are only connected if there is a <b>dot</b>. The arrows of diodes and transistors show the conventional direction of current (from + to −). The <b>+</b> of a supply is often at the top of the drawing and ground at the bottom. Values are written next to the designator, often with the letter in place of the decimal point: 4k7 = 4.7 kΩ, 2R2 = 2.2 Ω, 100n = 100 nF (sheets 56 and 57). Real pinouts (pin order of a transistor, of a regulator) cannot be read on the symbol: check the component's datasheet (sheet 59)."
 ],
+"3539314f053b": [
+"Canal de groupe à faible volume : un bref flash vert montre que quelqu'un émet. Pendant que vous émettez, la LED rouge s'allume 1 s au plus.",
+"Group channel at low volume: a short green flash shows that someone is transmitting. While you transmit, the red LED lights for 1 s at most."
+],
 "353d785833db": [
 "Voltmètre",
 "Voltmeter"
@@ -10115,6 +10247,10 @@
 "869,5 MHz",
 "869.5 MHz"
 ],
+"3699c4057d9b": [
+"Liste ou bande précédente / suivante, même pendant une réception. En RANGE : décale toute la plage de sa propre largeur. En zoom : décale la fenêtre zoomée de sa propre largeur.",
+"Previous / next list or band, also during a reception. In RANGE: shifts the whole range by its own width. In zoom: shifts the zoomed window by its own width."
+],
 "369b4cc98d4c": [
 "Quelques dizaines de mètres ; le mode « longue portée » du Bluetooth 5 va plus loin",
 "A few tens of meters; the Bluetooth 5 “long range” mode goes further"
@@ -10255,6 +10391,10 @@
 "—•——•",
 "—•——•"
 ],
+"374020549544": [
+"Sources : norme UIT-R M.584, documentation POCSAG de Wavecom, page DAPNET (Wikipédia), application POCSAG RX de Fusion (F4HWN), firmware Sonic V77 SPOC, guide utilisateur de Falcon 4.0.0.",
+"Sources: ITU-R M.584 standard, Wavecom POCSAG documentation, DAPNET page (Wikipedia), POCSAG RX application of Fusion (F4HWN), Sonic V77 SPOC firmware, Falcon 4.0.0 user guide."
+],
 "37442ce21d25": [
 "Diode Schottky (1N5711, BAT43) ou germanium (1N34A)",
 "Schottky diode (1N5711, BAT43) or germanium (1N34A)"
@@ -10278,6 +10418,10 @@
 "3757995e3f59": [
 "Persistance : probabilité d'émettre quand le canal est libre, (P + 1) / 256",
 "Persistence: probability of transmitting when the channel is clear, (P + 1) / 256"
+],
+"37579a2a620d": [
+"<b>Réglages.</b> Les autres groupes de réglages (Basic, Advanced, Programmable Keys, Unlock, Calibration) reprennent les menus de la radio, y compris les entrées Falcon décrites en 11. Entrées de menu propres à Falcon. Ne modifiez les valeurs de calibration que si vous savez ce qu'elles font.",
+"<b>Settings.</b> The other settings groups (Basic, Advanced, Programmable Keys, Unlock, Calibration) carry the radio menus, including the Falcon entries described in 11. Falcon-specific menu entries. Change the calibration values only if you know what they do."
 ],
 "3758ec48ee05": [
 "Valeur / type",
@@ -10386,6 +10530,10 @@
 "37fecd6ce940": [
 "SELCAL : appel sélectif des avions en ondes courtes",
 "SELCAL: selective calling of aircraft on shortwave"
+],
+"380154e46b93": [
+"7. Messages et POCSAG",
+"7. Messages and POCSAG"
 ],
 "380de23f50c5": [
 "<b>Avant d'émettre.</b> <b>Retire ou replie l'antenne ondes courtes</b> loin de l'antenne VHF/UHF : debout à côté d'elle, elle dérègle le ROS, et la puissance réfléchie peut griller l'étage d'émission.",
@@ -10867,6 +11015,10 @@
 "Long 1 – 9",
 "Long 1 – 9"
 ],
+"3a895b55f781": [
+"La page MESSAGES garde les messages reçus par FMessage (voir la référence des touches, section 7), dans la zone de mémoire externe que F4HWN v7 laisse libre. Installez FMessage et FMessageOption pour envoyer et recevoir des messages ; le raccourci FMESSAGE ouvre l'app depuis le VFO. Le journal POCSAG garde les pages reçues par POCSAG Scan : jusqu'à 512 caractères par page, environ 49 pages de 512 caractères, 250 de 80 ou 340 de 50 ; les plus anciennes sont effacées en premier.",
+"The MESSAGES page keeps the messages received by FMessage (see the Key reference, section 7), in the external flash area that F4HWN v7 leaves free. Install FMessage and FMessageOption to send and receive messages; the FMESSAGE shortcut opens the app from the VFO. The POCSAG journal keeps the pages received by POCSAG Scan: up to 512 characters per page, about 49 pages of 512 characters, 250 of 80 or 340 of 50; the oldest are removed first."
+],
 "3a898e1e774e": [
 "Dernière version connue au jour du relevé, date de sa publication, radios prévues par l'auteur, et où la trouver. « Pack de Dim0s » : github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack, dossier du même nom. Le pack précise que tous ses firmwares sont pour l'UV-K5 V3, l'UV-K1 et les radios à chargeur d'amorçage (bootloader) 7.x ; jamais pour l'UV-K5 V1.",
 "Latest version known on the day of the check, its release date, the radios the author intends it for, and where to find it. “Dim0s pack”: github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack, folder of the same name. The pack states that all its firmwares are for the UV-K5 V3, the UV-K1 and radios with bootloader 7.x; never for the UV-K5 V1."
@@ -11151,6 +11303,10 @@
 "Le programme du microcontrôleur : menus, spectre, applications, fonctions",
 "The microcontroller's program: menus, spectrum, apps, functions"
 ],
+"3c32b68c3319": [
+"Fiches de survie : eau, feu, abri, froid et chaleur, foudre, signalisation, se perdre, animaux, et fréquences radio utiles.",
+"Survival cards: water, fire, shelter, cold and heat, lightning, signalling, getting lost, animals, and useful radio frequencies."
+],
 "3c3395e76c52": [
 "90 × 80 × 420 mm",
 "90 × 80 × 420 mm"
@@ -11251,6 +11407,10 @@
 "189 mm",
 "189 mm"
 ],
+"3cafe02f8e28": [
+"30 listes (noms de 6 caractères) et 30 bandes (8 caractères) dans les mémoires 4067 à 4096.",
+"30 lists (6-character names) and 30 bands (8 characters) in memories 4067 to 4096."
+],
 "3cb3b049813d": [
 "Tutoriel IOTCU : carte Si4732 et Bluetooth",
 "IOTCU tutorial: Si4732 and Bluetooth board"
@@ -11326,6 +11486,10 @@
 "3cf3d79d5698": [
 "Modèle A : Iacopo Giangrandi, « A CW iambic paddle made with PCB boards », giangrandi.org (2013).",
 "Model A: Iacopo Giangrandi, “A CW iambic paddle made with PCB boards”, giangrandi.org (2013)."
+],
+"3cf968fd1137": [
+"La V4 change l'organisation de la mémoire externe. Sur une même radio, tous les Falcon installés en multiboot doivent passer en V4 ensemble ; un Falcon 3.x dans un autre slot perdrait ses modules. Les apps POCSAG Scan, FCatch, FKeys et FMessage doivent être mises à jour avec la V4 : leurs anciennes versions perdent leurs fonctions propres à Falcon, et POCSAG Scan 2.1F ne fonctionne qu'en V4. Les canaux et réglages sont conservés ; utiliser les pilotes CHIRP 4.0.0.",
+"V4 changes the layout of the external memory. On one radio, all the Falcon firmwares installed in multiboot must move to V4 together; a Falcon 3.x in another slot would lose its modules. The POCSAG Scan, FCatch, FKeys and FMessage apps must be updated with V4: their older versions lose their Falcon functions, and POCSAG Scan 2.1F only works on V4. Channels and settings are kept; use the CHIRP 4.0.0 drivers."
 ],
 "3cf9ee3b23f0": [
 "Balise 406 MHz : salve BPSK",
@@ -12635,6 +12799,10 @@
 "<b>Courbe.</b> Chaque touche du clavier envoie une tonalité grave (697 à 941 Hz) et une aiguë (1209 à 1633 Hz) en même temps. <b>Waterfall.</b> Des paires de points alignés sur huit colonnes fixes ; le « bip-bip » des numéros de téléphone et des commandes de relais (fiche 10).",
 "<b>Curve.</b> Each key of the keypad sends a low tone (697 to 941 Hz) and a high one (1209 to 1633 Hz) at the same time. <b>Waterfall.</b> Pairs of dots aligned on eight fixed columns; the “beep-beep” of phone numbers and repeater commands (sheet 10)."
 ],
+"43968fc6180e": [
+"Lisibles sans réseau téléphonique : les gestes principaux et ce qu'il faut dire en appelant les secours.",
+"Readable without a phone signal: the main steps and what to say when calling for help."
+],
 "43970500d4ce": [
 "<b>Filtre passe-bas</b> vers 3 kHz après le mélangeur : il coupe la somme des fréquences et tout ce qui n'est pas du son.",
 "<b>Low-pass filter</b> around 3 kHz after the mixer: it removes the sum frequency and everything that is not sound."
@@ -12883,6 +13051,10 @@
 "141,3",
 "141.3"
 ],
+"44dbd5530d86": [
+"Fiches de premiers secours en anglais, français, espagnol et polonais : arrêt cardiaque, hémorragie, étouffement, brûlures, AVC, allergie, numéros d'urgence.",
+"First-aid cards in EN, FR, ES and PL: cardiac arrest, bleeding, choking, burns, stroke, allergy, emergency numbers."
+],
 "44e25458105c": [
 "Durée d'un ton",
 "Tone length"
@@ -13026,6 +13198,10 @@
 "45d4c1d1abd4": [
 "Un exemple décodé",
 "A decoded example"
+],
+"45d7c6b59808": [
+"FGuide (touches de Falcon), FSystemInfos (informations système), FCatch 1.7 (capture des émetteurs proches, historique sauvegardé), <b>POCSAG Scan 2.1F</b> (messages de bipeurs à 1200 et 512 bauds sur une liste mémoire nommée POCSAG, journal dans l'historique, fiche 46), <b>FKeys</b> (réattribue les appuis longs et les touches F + du VFO), FMessage et FMessageOption (messagerie entre radios, à installer ensemble), FMorse (Morse à la lampe ou par radio), FirstAid (premiers secours ERC 2025, métronome de RCP), FSurvival (survie, balise SOS à la lampe). Elles se lancent par F + 5 dans Falcon.",
+"FGuide (Falcon keys), FSystemInfos (system information), FCatch 1.7 (catches nearby transmitters, saved history), <b>POCSAG Scan 2.1F</b> (pager messages at 1200 and 512 baud on a memory list named POCSAG, journal in the history, sheet 46), <b>FKeys</b> (reassigns the long presses and F + keys of the VFO), FMessage and FMessageOption (messaging between radios, install both), FMorse (Morse by light or radio), FirstAid (ERC 2025 first aid, CPR metronome), FSurvival (survival, SOS torch beacon). They are launched with F + 5 in Falcon."
 ],
 "45df7a37aed6": [
 "Même principe que la turnstile d'I6IBE (deux dipôles croisés alimentés à 90°, un réflecteur derrière), mais pensée pour le sac : quatre <b>pales repliables</b> sur une tête imprimée en 3D, un <b>réflecteur parapluie</b> à huit rayons, un boom court et un petit trépied intégré. Pliée, elle tient dans un étui de 9 × 8 × 42 cm ; dépliée, elle mesure environ 60 × 60 × 42 cm, pour près de 300 g sans câble. Il faut 20 s pour la déplier et 40 s pour la replier.",
@@ -13827,6 +14003,10 @@
 "Polarisé : inversé ou en surtension, il peut gonfler ou éclater",
 "Polarized: reversed or over-voltage, it can swell or burst"
 ],
+"49d726655fc8": [
+"Dans le spectre et Sentinel, 9 ouvre l'historique, SK1 verrouille ou ouvre l'audio, SK2 met la fréquence en liste noire. Touches relevées dans le guide utilisateur de Falcon 4K v4.0.0 (fiche M04).",
+"In Spectrum and Sentinel, 9 opens the history, SK1 locks or opens the audio, SK2 blacklists the frequency. Keys taken from the Falcon 4K v4.0.0 user guide (sheet M04)."
+],
 "49d9c30d5499": [
 "HF Receiver (application des utilisateurs)",
 "HF Receiver (user application)"
@@ -14402,6 +14582,10 @@
 "4c70cc359cf4": [
 "2. Ce qu'il faut mettre sur la clé",
 "2. What to put on the stick"
+],
+"4c7a33b8f2d1": [
+"<b>Monitor.</b> Un canal dont Scanlists vaut Monitor fait partie du groupe Monitor au lieu d'une liste (50 fréquences au plus). Les copies faites sur la radio avec F + EXIT apparaissent dans CHIRP comme de tels canaux. Les emplacements de bandes ne peuvent pas être mis en Monitor. Le groupe est scanné quand MONITOR CH est activé dans les paramètres du scanner.",
+"<b>Monitor.</b> A channel whose Scanlists is set to Monitor belongs to the Monitor group instead of a list (50 frequencies at most). The copies made on the radio with F + EXIT appear in CHIRP as such channels. Band slots cannot be put in Monitor. The group is scanned when MONITOR CH is on in the scanner parameters."
 ],
 "4c7aff96c23c": [
 "Fusion · Release · ARM GNU Embedded",
@@ -14991,6 +15175,10 @@
 "60 kHz",
 "60 kHz"
 ],
+"4fbfd726482a": [
+"Ouvre la liste des bandes, puis scanne la bande choisie sur le VFO actif (guide détaillé, section 5).",
+"Opens the band list, then scans the chosen band on the active VFO (Detailed guide, section 5)."
+],
 "4fc6e7f740ab": [
 "Native",
 "Native"
@@ -15022,6 +15210,10 @@
 "4feaa2a7050e": [
 "1. Lance CHIRP et choisis <b>File → Load Module</b>.",
 "1. Start CHIRP and choose <b>File → Load Module</b>."
+],
+"4ff252e89e8b": [
+"« Falcon 4K v4.0.0 — Guide FR, référence des touches + guide détaillé », 14 pages, en français dans le dépôt (versions anglaise, espagnole et russe aussi). Repris tel quel ; seule la mise en page change, et le jeu FSnake n'est pas repris (le livre ne parle pas des jeux).",
+"“Falcon 4K v4.0.0 — Guide EN, key reference + detailed guide”, 14 pages, the official English version in the repository (French, Spanish and Russian versions also exist). Reproduced as is; only the layout changes, and the FSnake game is not included (the book does not cover games)."
 ],
 "4ffcce85c942": [
 "Le PTT utilise toujours le VFO choisi et ses réglages d'émission, jamais le canal reçu temporairement.",
@@ -16179,6 +16371,10 @@
 "CW 21 000-21 070 · numérique 21 070-21 149 · phonie 21 151-21 450",
 "CW 21,000-21,070 · digital 21,070-21,149 · phone 21,151-21,450"
 ],
+"5622b9da07dc": [
+"11. Entrées de menu propres à Falcon",
+"11. Falcon-specific menu entries"
+],
 "5623d014b99f": [
 "GPL (Armel F4HWN)",
 "GPL (Armel F4HWN)"
@@ -16847,6 +17043,10 @@
 "<b>3.3. Touches latérales.</b>",
 "<b>3.3. Side keys.</b>"
 ],
+"59a8007a8697": [
+"Reçoit les messages de bipeurs sur les canaux d'une liste mémoire qui doit s'appeler POCSAG (à créer avec CHIRP ou sur la radio, avec les fréquences des bipeurs) : bipeurs de secours là où ils sont publics, réseau radioamateur DAPNET, bipeurs sur site.",
+"Receives pager messages on the channels of a memory list that must be named POCSAG (create it with CHIRP or on the radio, and put the pager frequencies in it): rescue paging where it is public, DAPNET amateur paging, on-site paging."
+],
 "59aa3ee97f93": [
 "Emplacement du condensateur (cadre rouge).",
 "Capacitor location (red frame)."
@@ -16970,6 +17170,10 @@
 "5a2a14283f77": [
 "Deux brins de λ/4 × 0,95, écartés de 120°, à l'horizontale, vue dégagée vers le ciel. Le point d'alimentation est au centre, sur un support isolant.",
 "Two elements of λ/4 × 0.95, 120° apart, horizontal, with a clear view of the sky. The feed point is in the center, on an insulating mount."
+],
+"5a2a8fef6c1f": [
+"Falcon 4K v4.0.0 (19 novembre 2026) pour Quansheng UV-K5 (V3) et UV-K1, dérivé de Sonic et compatible avec F4HWN v7 et UV Studio. Fiche du guide : K11.",
+"Falcon 4K v4.0.0 (19 November 2026) for Quansheng UV-K5 (V3) and UV-K1, derived from Sonic and compatible with F4HWN v7 and UV Studio. Sheet in this guide: K11."
 ],
 "5a2e55f3f2a8": [
 "LNAs",
@@ -17159,6 +17363,10 @@
 "144,800 MHz, FM",
 "144.800 MHz, FM"
 ],
+"5aee7aa7977c": [
+"Spectre BAND / RANGE : zoom autour de la dernière réception de la session (sinon NO SIGNAL YET), de ±800 à ±50 kHz en boucle. EXIT sort du zoom. SPECTRE VFO : autour de la fréquence du VFO jusqu'à la première réception.",
+"Spectrum BAND / RANGE: zoom around the last reception of the session (NO SIGNAL YET otherwise), ±800 to ±50 kHz in a loop. EXIT leaves the zoom. SPECTRE VFO: around the VFO frequency until the first reception."
+],
 "5aef8ffafa9f": [
 "<b>Le signal.</b> Une modulation de phase π/4-DQPSK à 18 000 symboles par seconde, quatre voies partagées dans le temps, sur des canaux de 25 kHz. <b>Waterfall.</b> Un bloc plein aux flancs arrondis, présent en permanence près d'un relais ; un souffle rauque. Chiffré : on ne peut pas l'écouter (fiche 47).",
 "<b>The signal.</b> π/4-DQPSK phase modulation at 18 000 symbols per second, four time-shared channels, on 25 kHz channels. <b>Waterfall.</b> A full block with rounded sides, always present near a base station; a rough hiss. Encrypted: you cannot listen to it (sheet 47)."
@@ -17286,6 +17494,10 @@
 "5b8d28588511": [
 "ats-mini-pro (sirruf)",
 "ats-mini-pro (sirruf)"
+],
+"5ba18a6f7881": [
+"SetRxA séparé en SetRxF (audio FM) et SetRxA (audio AM) ; SetRxG, la porte de bruit, ne change pas.",
+"SetRxA split into SetRxF (FM audio) and SetRxA (AM audio); SetRxG, the noise gate, is unchanged."
 ],
 "5ba2caeadfea": [
 "La radio émet-elle sur la bande CB ? Peut-on parler avec les routiers ?",
@@ -18247,6 +18459,10 @@
 "<b>Garder des preuves pour le dépannage</b> : en cas de problème, des photos nettes et des vidéos sont le seul moyen d'un diagnostic à distance.",
 "<b>Keep evidence for troubleshooting</b>: if there is a problem, sharp photos and videos are the only means of remote diagnosis."
 ],
+"60ebfc6bb6d2": [
+"Affiche et change les raccourcis des touches (appuis longs et touches F+), pour avoir les fonctions les plus utilisées à portée d'un appui.",
+"Shows and changes the key shortcuts (long presses and F+ keys), to put the functions you use most one press away."
+],
 "60ef7467e0cd": [
 "Essaie N à la place de I, ou l'inverse",
 "Try N instead of I, or the other way round"
@@ -18322,6 +18538,10 @@
 "614614950709": [
 "× 0,01",
 "× 0.01"
+],
+"614924a41012": [
+"Ne voir que l'activité inconnue",
+"Show only unknown activity"
 ],
 "615143a09bcb": [
 "Rétroéclairage ON / OFF. ON : suit BLTime et s'allume en réception et à l'appui des touches. OFF : reste éteint jusqu'à un nouvel appui sur 2 ou la réouverture du scan.",
@@ -18426,6 +18646,10 @@
 "61d603e1579e": [
 "HFDL (HF)",
 "HFDL (HF)"
+],
+"61e691eb3543": [
+"Les messages reçus par l'app FMessage sont enregistrés automatiquement en mémoire externe. La page liste les 32 plus récents, du plus récent au plus ancien : numéro, indicatif de l'expéditeur et début du texte. Une ligne pointillée marque chaque nouvelle session FMessage. Le raccourci F1/F2/M long MESSAGES ouvre cette page directement depuis le VFO. Pas de scan, pas d'écoute et pas de LED sur cette page. La page POCSAG liste les pages écrites par POCSAG Scan (jusqu'à 512 caractères), gardées après extinction : nom du canal, âge et début du texte ; les mêmes touches s'appliquent.",
+"Messages received by the FMessage app are saved automatically in external flash. The page lists the 32 newest, newest first: number, sender’s callsign and the start of the text. A dotted line marks each new FMessage session. The F1/F2/M long MESSAGES shortcut opens this page directly from the VFO. No scan, no listening and no LED on this page. The POCSAG page lists the pages written by POCSAG Scan (up to 512 characters), kept after power-off: channel name, age and start of the text; the same keys apply."
 ],
 "61e7c9beabb1": [
 "<b>UV-K1</b> : inutile. La modulation LoRa (chirps) ne se démodule pas en FM ou AM ; la radio ne montre qu'une activité. GOGUFW Messenger (fiche K13) est l'équivalent pour les radios, en FSK.",
@@ -18887,6 +19111,10 @@
 "Fréquences des passerelles : liste dans Winlink Express",
 "Gateway frequencies: list in Winlink Express"
 ],
+"647fc48664c2": [
+"<b>Canaux.</b> Les mémoires 1 à 4066 sont les canaux sur Falcon 4K, 1 à 994 sur Falcon 1K. Noms : 8 caractères. Modes FM, NFM, AM, NAM et USB ; tonalités Tone, TSQL, DTCS et Cross. Les propriétés Extra d'un canal contiennent BusyCL, FreqRev, Compander et Scanlists, la liste du canal : OFF, une liste de 1 à 30, ou Monitor.",
+"<b>Channels.</b> Memories 1 to 4066 are channels on Falcon 4K, 1 to 994 on Falcon 1K. Names: 8 characters. Modes FM, NFM, AM, NAM and USB; tones Tone, TSQL, DTCS and Cross. The Extra properties of a channel hold BusyCL, FreqRev, Compander and Scanlists, the list the channel belongs to: OFF, a list from 1 to 30, or Monitor."
+],
 "648429e67b97": [
 "3. Le matériel qui va avec",
 "3. The hardware that goes with it"
@@ -19126,6 +19354,10 @@
 "65a317c5560a": [
 "<font size=\"6\">RS</font> <font size=\"5.6\" color=\"#6B6B7B\">30</font>",
 "<font size=\"6\">RS</font> <font size=\"5.6\" color=\"#6B6B7B\">30</font>"
+],
+"65a417319b78": [
+"Versions du firmware et des apps, état et capacité de la batterie.",
+"Firmware and app versions, battery state and capacity."
 ],
 "65a49008424a": [
 "21 285",
@@ -19859,6 +20091,10 @@
 "Les fréquences repères FT8, FT4 et WSPR sont presque les mêmes dans le monde entier (tableau de la fiche 11) ; exception notable : PSK31 sur 40 m se trouve vers 7070 kHz en régions 2 et 3.",
 "The FT8, FT4 and WSPR reference frequencies are almost the same worldwide (table in sheet 11); notable exception: PSK31 on 40 m is around 7070 kHz in regions 2 and 3."
 ],
+"697a7a14ed88": [
+"FCatch 1.7 : EXIT ramène au menu Apps.",
+"FCatch 1.7: EXIT returns to the Apps menu."
+],
 "697ba25add8d": [
 "Choisis une entrée USB Port dans CWkin. Si D+ et D− sont inversés à cause de couleurs non standard, choisis simplement le mode Reversed. Les fonctions USB intégrées (port série…) ne marchent pas tant que la radio est en CW avec une entrée USB Port ; elles reviennent en quittant ce mode. Le port série de la prise casque continue de fonctionner.",
 "Choose a USB Port input in CWkin. If D+ and D− are swapped because of non-standard colors, just choose the Reversed mode. The built-in USB functions (serial port…) do not work while the radio is in CW with a USB Port input; they come back when you leave that mode. The serial port on the headset jack keeps working."
@@ -20462,6 +20698,10 @@
 "6c9bd93077bf": [
 "5. Balayer une plage précise (ScnRng)",
 "5. Sweeping a precise range (ScnRng)"
+],
+"6c9c808ae978": [
+"<b>Avant d'écrire dans la radio.</b> Commencez toujours par lire la radio et enregistrez l'image (.img) comme sauvegarde, puis modifiez-la et écrivez-la. N'écrivez qu'une image lue sur la même radio, avec la même édition et la même version de Falcon. CHIRP dialogue avec le firmware en cours : sur une radio multiboot, démarrez Falcon depuis le menu de démarrage avant de la brancher.",
+"<b>Before writing to the radio.</b> Always start with a download from the radio and save it (.img) as a backup, then edit it and upload it. Only upload an image downloaded from the same radio with the same Falcon edition and version. CHIRP talks to the firmware that is running: on a multiboot radio, start Falcon from the boot menu before connecting."
 ],
 "6c9ea053d00c": [
 "162,16 m",
@@ -21067,6 +21307,10 @@
 "<b>Depuis la version 6 de F4HWN.</b> La mémoire flash externe garde une sauvegarde « Main » (le premier firmware installé) et <b>quatre emplacements</b> pour d'autres firmwares ou éditions, chacun avec sa banque de configuration. Chaque image est vérifiée avant d'être restaurée. On change de firmware sans ordinateur : radio éteinte, <b>MENU</b> maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît, <b>UP / DOWN</b> pour choisir, <b>MENU</b> pour restaurer, <b>EXIT</b> pour sortir sans rien changer. <b>Ne coupe jamais l'alimentation pendant une restauration</b> : la flash interne resterait à moitié écrite. Répartition courante : Main = une Fusion sûre, un emplacement Fusion pour tous les jours, Transfer pour programmer, FieldOps pour les chasses, Labs pour les essais (fiche K10).",
 "<b>Since F4HWN version 6.</b> The external flash memory keeps a “Main” backup (the first firmware installed) and <b>four slots</b> for other firmwares or editions, each with its own configuration bank. Each image is checked before it is restored. You switch firmware without a computer: radio off, hold <b>MENU</b> while switching on, release when the multiboot screen appears, <b>UP / DOWN</b> to choose, <b>MENU</b> to restore, <b>EXIT</b> to leave without changing anything. <b>Never cut the power during a restore</b>: the internal flash would be left half-written. A common layout: Main = a safe Fusion, one Fusion slot for everyday use, Transfer for programming, FieldOps for fox hunts, Labs for testing (sheet K10)."
 ],
+"6fae625b4620": [
+"SKIP MEM : dans le Spectre et la Sentinelle en BAND et RANGE (pas en LIST), la touche 7 saute les fréquences déjà en mémoire, pour ne voir que l'activité inconnue. La tolérance se règle dans les paramètres du scanner (Long MENU, SKIPMEM TOL) : ±0, 1, 2,5, 5, 6,25 (par défaut), 12,5 ou 25 kHz.",
+"SKIP MEM: in Spectrum and Sentinel BAND and RANGE (not in LIST), key 7 skips the frequencies already in memory, to show only unknown activity. The tolerance is set in the scanner parameters (Long MENU, SKIPMEM TOL): ±0, 1, 2.5, 5, 6.25 (default), 12.5 or 25 kHz."
+],
 "6fb0d8ee6fa9": [
 "<b>Dans quelle région suis-je ?</b> Une île ou un territoire suit sa position, pas son pays : la France métropolitaine est en région 1, mais la Guadeloupe, la Martinique, la Guyane et Saint-Pierre-et-Miquelon sont en région 2, et la Nouvelle-Calédonie, la Polynésie française et Wallis-et-Futuna en région 3. La Réunion et Mayotte sont en région 1.",
 "<b>Which region am I in?</b> An island or territory follows its position, not its country: mainland France is in region 1, but Guadeloupe, Martinique, French Guiana and Saint-Pierre-et-Miquelon are in region 2, and New Caledonia, French Polynesia and Wallis and Futuna in region 3. Réunion and Mayotte are in region 1."
@@ -21094,6 +21338,10 @@
 "6fc5a9820c8a": [
 "Ondes courtes, marines militaires",
 "Shortwave, military navies"
+],
+"6fc784d6635f": [
+"Scans VFO : niveau de bruit qui ferme la réception, durée maximale d'écoute, maintien après le signal, sommeil du récepteur entre deux passages.",
+"VFO scans: noise level that closes the reception, longest listening, hold after the signal, receiver sleep between passes."
 ],
 "6fc91007b3e3": [
 "0,38 µH",
@@ -21206,6 +21454,10 @@
 "7059b54b50b3": [
 "Pas d'identification propre",
 "No identification of its own"
+],
+"70657b3eb474": [
+"POCSAG Scan 2.1F (nouvelle) : scan d'une liste mémoire qui doit s'appeler POCSAG, 1200 et 512 bauds ; messages jusqu'à 512 caractères, gardés dans le journal ; touche 5 HOLD, puis touche 0 pour le canal suivant ; nom du canal en capsule ; 4 lignes de texte ; 1, 2 et 3 pour naviguer dans les messages ; 7 haut-parleur, 9 vide la liste ; âge affiché en minutes ; Falcon 4.0 obligatoire.",
+"POCSAG Scan 2.1F (new): scans a memory list that must be named POCSAG, 1200 and 512 bauds; messages up to 512 characters, kept in the journal; key 5 HOLD, then key 0 for the next channel; channel name in a capsule; 4 text rows; 1, 2, 3 to navigate through the messages; 7 speaker, 9 clears the list; age shown in minutes; requires Falcon 4.0."
 ],
 "706c00ab9477": [
 "<b>En bref.</b> L'UV-K1 et l'UV-K5 V3 se programment d'abord par leur <b>prise USB-C</b> : il suffit d'un câble USB-C qui transporte les <b>données</b>. Le câble <b>double jack</b> (type Kenwood, sur la prise micro / haut-parleur) est le plan B : prise USB-C abîmée, logiciel qui ne parle qu'au port série, ou câble USB-C introuvable. Il se fabrique avec un petit module USB-série réglé en <b>3,3 V</b>, deux fiches jack et trois fils.",
@@ -21482,6 +21734,10 @@
 "71fdffba4998": [
 "Visualiser un signal",
 "Visualizing a signal"
+],
+"71fef4f99543": [
+"Durée des popups du Spectre, de la Sentinelle et des scans VFO (de OFF à 10 s).",
+"Popup duration of Spectrum, Sentinel and the VFO scans (OFF to 10 s)."
 ],
 "71fef9950033": [
 "<b>Créer ou modifier une bande</b> : en mode BAND du spectre ou de Sentinel, Long MENU dans la sélection propose EDIT BND, NEW BND et DEL BND. Les mêmes actions s'ouvrent avec F + MENU sur les mémoires 4067 à 4096, qui contiennent les 30 définitions de bandes.",
@@ -22055,9 +22311,17 @@
 "Sources : wiki F4HWN (Button functions, AirCopy) et notes de version 7.0.0 (18 novembre 2026).",
 "Sources: F4HWN wiki (Button functions, AirCopy) and 7.0.0 release notes (18 November 2026)."
 ],
+"751270189e30": [
+"Spectre, cascade et zoom, SKIP MEM, Sentinel, Full Watch, veille multiliste, messages et POCSAG, radio FM",
+"Spectrum, waterfall and zoom, SKIP MEM, Sentinel, Full Watch, multi-list watch, messages and POCSAG, FM radio"
+],
 "7516f1744253": [
 "VHF et UHF en AM et FM selon la plage du firmware ; HF avec le Si4732 (UV-K1 modifié) en AM et BLU. La FM ne s'écoute que sur la partie VHF/UHF. Les sons de données passent par câble audio ou micro vers un décodeur (fiche 3).",
 "VHF and UHF in AM and FM depending on the firmware range; HF with the Si4732 (modified UV-K1) in AM and SSB. FM can only be heard on the VHF/UHF part. Data sounds go through an audio cable or a microphone to a decoder (sheet 3)."
+],
+"75198ab8f24c": [
+"Le Spectre applique un seuil en dBm en plus de la détection relative ; la Sentinelle n'utilise que la détection relative. Chaque mode garde ses propres réglages et ses propres sélections. Les réglages sont enregistrés automatiquement.",
+"Spectrum applies a dBm threshold on top of relative detection; Sentinel uses relative detection only. Each mode keeps its own settings and its own selections. The settings are saved automatically."
 ],
 "751e9bb9eddf": [
 "CW 50,000-50,100 (balises 50,020-50,080) · CW/SSB/numérique 50,100-50,500 · tous modes 50,5-54,0",
@@ -22094,6 +22358,10 @@
 "75464c3463ae": [
 "Les firmwares du guide : choisir, flasher, sauvegarder",
 "The firmwares in this guide: choose, flash, back up"
+],
+"7548976c87cc": [
+"<b>Charger le pilote.</b> Dans CHIRP, activez Help > Developer Mode, redémarrez CHIRP, puis File > Load Module et choisissez le fichier du pilote. Ensuite Radio > Download From Radio : marque Quansheng, modèle UV-K1 / UV-K5 V3 Falcon 4K v4.0.0 (ou Falcon 1K). Le module est à recharger à chaque lancement de CHIRP.",
+"<b>Load the driver.</b> In CHIRP, turn on Help > Developer Mode, restart CHIRP, then File > Load Module and choose the driver file. Then Radio > Download From Radio: vendor Quansheng, model UV-K1 / UV-K5 V3 Falcon 4K v4.0.0 (or Falcon 1K). The module has to be loaded again each time CHIRP is started."
 ],
 "7548ab52c3d1": [
 "Power",
@@ -22358,6 +22626,10 @@
 "76c61484cc71": [
 "1. Câblage de l'adaptateur USB-C vers jack 3,5 mm",
 "1. Wiring the USB-C to 3.5 mm jack adapter"
+],
+"76c62a62a367": [
+"<b>Emplacements des bandes.</b> Les mémoires 4067 à 4096 sur Falcon 4K, 995 à 1024 sur Falcon 1K, ne sont pas des canaux : elles contiennent les 30 bandes utilisées par Spectre, Sentinelle et BAND SCAN. Dans CHIRP, la fréquence est le début de la bande (FSTART), Extra > Band stop (MHz) en est la fin (FSTOP), le nom est celui de la bande, et le pas, le mode et la largeur de bande sont ceux du scan de la bande. Leur Scanlists ne peut pas être modifié. N'utilisez pas ces emplacements pour des canaux.",
+"<b>Band slots.</b> Memories 4067 to 4096 on Falcon 4K, 995 to 1024 on Falcon 1K, are not channels: they hold the 30 bands used by Spectrum, Sentinel and BAND SCAN. In CHIRP, the frequency is the band start (FSTART), Extra > Band stop (MHz) is the band end (FSTOP), the name is the band name, and the step, mode and bandwidth are those used to scan the band. Their Scanlists cannot be changed. Do not use these slots for channels."
 ],
 "76c67e89e66c": [
 "Messages à transmettre",
@@ -22742,6 +23014,10 @@
 "786ab25f1c86": [
 "Volume + / −",
 "Volume + / −"
+],
+"786be2c3a2fe": [
+"Touche 7 dans le spectre ou Sentinel (BAND, RANGE) : SKIP MEM",
+"Key 7 in Spectrum or Sentinel (BAND, RANGE): SKIP MEM"
 ],
 "786f53f2a112": [
 "<b>Écoute partielle</b> : beaucoup d'échanges utilisent le saut de fréquence (HAVE QUICK) ou le chiffrement : on entend des salves, un souffle ou rien.",
@@ -23175,6 +23451,10 @@
 "GOGUFW 3.6.3, de Gogu-Qs, pour Quansheng UV-K1 / UV-K5 V3, basé sur F4HWN 6.3.0 avec une partie des services et corrections de F4HWN 7.0. Fiche du guide : K13.",
 "GOGUFW 3.6.3, by Gogu-Qs, for Quansheng UV-K1 / UV-K5 V3, based on F4HWN 6.3.0 with part of the services and fixes of F4HWN 7.0. Guide sheet: K13."
 ],
+"7accd0bb5329": [
+"Falcon 4K v4.0.0 (19 novembre 2026, dérivé de Sonic, compatible F4HWN v7 et UV Studio). UV-K5 V3 et UV-K1. Dépôt github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, Apache 2.0.",
+"Falcon 4K v4.0.0 (19 November 2026, derived from Sonic, compatible with F4HWN v7 and UV Studio). UV-K5 V3 and UV-K1. Repository github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, Apache 2.0."
+],
 "7ad3d1592174": [
 "Pause (=)",
 "Break (=)"
@@ -23418,6 +23698,10 @@
 "7bd8a46a5182": [
 "Trempe la face du disque et le bas du tube dans le caoutchouc liquide (deux ou trois couches).",
 "Dip the face of the disc and the bottom of the tube in liquid rubber (two or three coats)."
+],
+"7be02954a3df": [
+"Toutes les apps Falcon recompilées pour l'API niveau 4.",
+"All Falcon apps rebuilt for API level 4."
 ],
 "7be334e006b3": [
 "4. Avec les doigts ou un outil non métallique, pousse vers l'intérieur et vers le haut le coin inférieur gauche du cadre plastique de l'écran pour libérer l'ergot qui traverse la carte. Ce coin se soulève ; en remuant légèrement le cadre, l'ergot du coin supérieur droit se libère aussi, et l'écran se rabat doucement par-dessus le haut de la carte.",
@@ -24123,6 +24407,10 @@
 "Choisis le catalogue de la version du firmware installé ; réinstalle les applications après une mise à jour",
 "Choose the catalog for the installed firmware version; reinstall apps after an update"
 ],
+"7fdcafe6ceb7": [
+"Batterie : avec le rétroéclairage éteint en permanence, la radio tient plus longtemps lors d'un long événement, d'une randonnée de plusieurs jours ou dans un kit de secours.",
+"Battery: with the backlight off for good, the radio lasts longer on a long event, a multi-day hike or in an emergency kit."
+],
 "7fe46738a2fc": [
 "Idem, version plus performante",
 "Same, higher-performance version"
@@ -24787,6 +25075,10 @@
 "Nouveau menu CWrtyp : ce qu'envoie PROPER ROGER : Normal (R), Stutter (E E R) ou Skipping (E S R). Même réglage dans CHIRP (contribution de dechristopher).",
 "New CWrtyp menu: what PROPER ROGER sends: Normal (R), Stutter (E E R) or Skipping (E S R). Same setting in CHIRP (contributed by dechristopher)."
 ],
+"832f16e85af0": [
+"<b>Compatibilité</b>",
+"<b>Compatibility</b>"
+],
 "83304fd4dae9": [
 "Pour chaque bande : nom de la bande, fréquences de début et de fin (par le décalage), modulation et pas.",
 "For each band: band name, start and end frequencies (through the offset), modulation and step."
@@ -25131,6 +25423,10 @@
 "CODAR (radars des courants marins)",
 "CODAR (ocean current radars)"
 ],
+"8502d3ac7146": [
+"Discrétion : la nuit ou quand la radio ne doit pas se voir (chasse, observation de la faune, airsoft, recherche de nuit). L'écran ne s'allume pas et la lampe ne peut pas s'allumer par erreur.",
+"Discretion: at night or when the radio must not be seen (hunting, wildlife watching, airsoft, night search). The screen does not light up and the flashlight cannot be switched on by mistake."
+],
 "8507b5a4f982": [
 "Sources : README de tools/m5stack/cardputer-k1viewer et tools/m5stack/tab5-k1viewer, dépôt github.com/armel/uv-k1-k5v3-firmware-custom, étiquette v7.0.0 (18 novembre 2026 ; Tab5 K1Viewer 1.2.5).",
 "Sources: READMEs of tools/m5stack/cardputer-k1viewer and tools/m5stack/tab5-k1viewer, github.com/armel/uv-k1-k5v3-firmware-custom repository, tag v7.0.0 (18 November 2026; Tab5 K1Viewer 1.2.5)."
@@ -25334,6 +25630,10 @@
 "85fc644488df": [
 "Les trois premiers chiffres (MID) donnent le pays",
 "The first three digits (MID) give the country"
+],
+"860e56a201d9": [
+"5. Spectre et Sentinelle",
+"5. Spectrum and Sentinel"
 ],
 "860f110085e7": [
 "Utilise le module CHIRP de la même version que le firmware. Les modules récents vérifient la radio avant l'envoi et refusent d'écrire dans une radio qui tourne avec un firmware plus ancien, car cela brouillerait ses réglages de canaux CW et USB. Si CHIRP dit que le firmware de la radio est trop ancien, flashe d'abord le nouveau firmware, puis envoie. Une image enregistrée avec un ancien firmware s'ouvre encore et est convertie au chargement.",
@@ -27642,6 +27942,10 @@
 "9233a9af8029": [
 "Technique",
 "Width"
+],
+"923ee2574647": [
+"Ouvre le Spectre sur ±800 kHz autour de la fréquence du VFO, au pas de 25 kHz ; la plage enregistrée revient ensuite.",
+"Opens Spectrum ±800 kHz around the VFO frequency, 25 kHz steps; the saved range comes back afterwards."
 ],
 "923fe6ca7479": [
 "ToneCall",
@@ -30031,6 +30335,10 @@
 "F Lock",
 "F Lock"
 ],
+"9ff71867b179": [
+"Usages : rejoindre un groupe dont on ne connaît pas le canal, copier une fréquence depuis une autre radio, vérifier la fréquence qu'utilise un PMR, une télécommande ou un babyphone.",
+"Uses: join a group whose channel you do not know, copy a frequency from another radio, check which frequency a PMR, a remote control or a baby monitor uses."
+],
 "9ffa002e5113": [
 "Trafic d'urgence",
 "Emergency traffic"
@@ -30434,6 +30742,10 @@
 "a23a6cddcc09": [
 "4. Souder la carte de modification (selon la version A ou B)",
 "4. Soldering the modification board (according to version A or B)"
+],
+"a23bcc23a92f": [
+"Dans les paramètres du scanner : saute les fréquences en mémoire en BAND et RANGE (touche 7), tolérance de ±0 à 25 kHz.",
+"In the scanner parameters: skips the memory frequencies in BAND and RANGE (key 7), tolerance ±0 to 25 kHz."
 ],
 "a255608b4f64": [
 "CLIENT_BASE",
@@ -31499,6 +31811,10 @@
 "POCSAG et FLEX : bipeurs",
 "POCSAG and FLEX: pagers"
 ],
+"a7ec7c47c6e7": [
+"<b>FKeys</b> : réattribue les touches longues et F+ de l'écran VFO",
+"<b>FKeys</b>: reassigns the long and F+ keys of the VFO screen"
+],
 "a7ee38bb7be4": [
 "K",
 "K"
@@ -32303,6 +32619,10 @@
 "Réception RX, émission TX.",
 "RX reception, TX transmission."
 ],
+"ac3bba6dee75": [
+"Écran détaillé de la fréquence · LIST / BAND / RANGE · SKIP MEM (saute les fréquences en mémoire, v4.0.0)",
+"Frequency detail screen · LIST / BAND / RANGE · SKIP MEM (skips the frequencies in memory, v4.0.0)"
+],
 "ac414d7dc9d9": [
 "EI",
 "EI"
@@ -32418,6 +32738,10 @@
 "ace17e480781": [
 "Transmission",
 "Transmission"
+],
+"ace4b25b263c": [
+"CTCSS / DCS numérotés dans le menu.",
+"CTCSS / DCS numbered in the menu."
 ],
 "acea91667ede": [
 "Où le prendre (avant la panne)",
@@ -33891,6 +34215,10 @@
 "Restitue le son et sépare les voies gauche et droite.",
 "Recovers the sound and splits the left and right channels."
 ],
+"b3cabe3c5f23": [
+"Passe à la page MESSAGES, puis à la page POCSAG.",
+"Switches to the MESSAGES page, then to the POCSAG page."
+],
 "b3d44e8afc0e": [
 "44. n.Open",
 "44. n.Open"
@@ -34218,6 +34546,10 @@
 "b56f11913dd8": [
 "Recharger avec le soleil",
 "Recharging with the sun"
+],
+"b5723d07fd12": [
+"Falcon se programme avec CHIRP (chirp-next) grâce à son propre pilote, un par édition : falcon4k.chirp.v4.0.0.py pour Falcon 4K, falcon1k.chirp.v4.0.0.py pour Falcon 1K. Les deux éditions ne rangent pas leurs canaux au même endroit : chaque pilote vérifie la version annoncée par la radio et refuse l'autre édition.",
+"Falcon is programmed with CHIRP (chirp-next) through its own driver, one for each edition: falcon4k.chirp.v4.0.0.py for Falcon 4K, falcon1k.chirp.v4.0.0.py for Falcon 1K. The two editions do not keep their channels at the same place: each driver checks the version the radio announces and refuses the other edition."
 ],
 "b575e87a0092": [
 "11. Scrambl",
@@ -37295,6 +37627,10 @@
 "Source : manuel Sonic V72 et README du dépôt (firmware V75, vérifié le 4 novembre 2026).",
 "Source: Sonic V72 manual and repository README (firmware V75, checked on 4 November 2026)."
 ],
+"c6093a09fcc4": [
+"Un message contient jusqu'à 512 caractères. Le journal POCSAG garde environ 49 messages de 512 caractères, 250 de 80 ou 340 de 50 ; quand il est plein, les plus anciens sont effacés en premier.",
+"A message holds up to 512 characters. The POCSAG journal holds about 49 messages of 512 characters, 250 of 80 or 340 of 50; when it is full, the oldest are removed first."
+],
 "c6119f5e07d8": [
 "<b>Puissance</b> : selon la classe de licence et la bande, avec des limites plus basses en secondaire (2200 m, 630 m, 60 m). À vérifier dans la décision ARCEP.",
 "<b>Power</b>: depends on licence class and band, with lower limits on secondary bands (2200 m, 630 m, 60 m). Check the ARCEP (French telecom regulator) decision."
@@ -37379,6 +37715,10 @@
 "Chaque VFO fonctionne en mode fréquence (fréquence libre) ou en mode mémoire. Long 3 passe de l'un à l'autre en gardant l'état mémorisé ; Long 1 copie exactement le canal affiché en mode fréquence, avec ses réglages. En DUAL, FULL WATCH et ML WATCH, Long 2 change le VFO actif (A ou B). La saisie directe à six chiffres marche dans les deux dispositions. 5, 50 et 500 sont validés comme 5, 50 et 500 MHz ; * insère la virgule pour les fréquences à quatre chiffres de MHz (1000 * 0). En mode mémoire, les flèches parcourent les canaux groupés par liste, sans renuméroter la mémoire.",
 "Each VFO works in frequency mode (free frequency) or memory mode. Long 3 switches between them, keeping the stored state; Long 1 copies the displayed channel exactly into frequency mode, with its settings. In DUAL, FULL WATCH and ML WATCH, Long 2 changes the active VFO (A or B). Direct six-digit entry works in both layouts. 5, 50 and 500 are confirmed as 5, 50 and 500 MHz; * inserts the decimal point for frequencies with four MHz digits (1000 * 0). In memory mode, the arrows step through the channels grouped by list, without renumbering the memory."
 ],
+"c69f2c8286e9": [
+"Pilotes CHIRP 4.0.0 (Falcon 4K et Falcon 1K).",
+"CHIRP drivers 4.0.0 (Falcon 4K and Falcon 1K)."
+],
 "c6a0ddab4fc9": [
 "Verrouillage de fréquence (FL), puis écoute (Monitor), puis retour au mode normal. FL verrouille la fréquence et ouvre l'écoute à la réception ; Monitor garde la fréquence verrouillée et l'écoute ouverte.",
 "Frequency lock (FL), then Monitor, then back to normal mode. FL locks the frequency and opens audio on reception; Monitor keeps the frequency locked and the audio open."
@@ -37414,6 +37754,10 @@
 "c6d5d4bf9a4f": [
 "◄ / ►",
 "◄ / ►"
+],
+"c6da79e1047f": [
+"6. Historique et listes noires",
+"6. History and blacklists"
 ],
 "c6e062dd2640": [
 "7.6.13 · 14 novembre 2026",
@@ -37610,6 +37954,10 @@
 "c7f035b1675d": [
 "2 : efface",
 "2: clear"
+],
+"c7f06673a57d": [
+"Courts messages texte entre radios Falcon, par les ondes, sans téléphone ni réseau.",
+"Short text messages between Falcon radios over the air, without a phone or network."
 ],
 "c7f251b3286b": [
 "869,4 - 869,65 MHz (canal étroit)",
@@ -37810,6 +38158,10 @@
 "c92247d9c97b": [
 "Avant de mettre à jour",
 "Before updating"
+],
+"c927a65860b1": [
+"Balaie les canaux d'une liste mémoire nommée POCSAG, 1200 et 512 bauds, messages jusqu'à 512 caractères, gardés dans la page POCSAG de l'historique (touche *) ; 5 : HOLD, 0 : canal suivant, 7 : haut-parleur (fiches K11 et M04).",
+"Scans the channels of a memory list named POCSAG, 1200 and 512 baud, messages up to 512 characters, kept in the POCSAG page of the history (key *); 5: HOLD, 0: next channel, 7: speaker (sheets K11 and M04)."
 ],
 "c9299efa5714": [
 "••••",
@@ -38571,6 +38923,10 @@
 "28.00000 – 29.20000",
 "28.00000 – 29.20000"
 ],
+"cce0166ff215": [
+"Radio dans une poche ou sur un harnais : les touches appuyées par erreur ne changent rien ; seul PTT fonctionne.",
+"Radio in a pocket or on a harness: keys pressed by accident change nothing; only PTT works."
+],
 "cce1b07ccaca": [
 "122,5 bd, ~2,5 car./s",
 "122.5 Bd, ~2.5 char./s"
@@ -38626,6 +38982,10 @@
 "cd0e91a93ff2": [
 "<b>Page Journal</b> (* court dans l'historique) : 512 entrées permanentes, qui enregistrent les événements RX et TX en VFO, scan VFO, Full Watch et Multilist Watch, avec les noms des mémoires. Même zone mémoire et même format que le RF Log de F4HWN : les entrées se lisent dans les deux firmwares et s'extraient dans UV Studio en démarrant sur F4HWN.",
 "<b>Journal page</b> (short * in the history): 512 permanent entries, which log RX and TX events in VFO, VFO scan, Full Watch and Multilist Watch, with the memory names. Same memory area and same format as the F4HWN RF Log: entries can be read in both firmwares and extracted in UV Studio by booting into F4HWN."
+],
+"cd103aeb5236": [
+"Pour la randonnée, le bivouac et les kits de secours.",
+"For hiking, bivouacs and emergency kits."
 ],
 "cd25f1dbebf7": [
 "<b><font name=\"DVM\">O</font></b> <font size=\"5.6\" color=\"#6B6B7B\">79</font>",
@@ -38710,6 +39070,10 @@
 "cd6a7b876852": [
 "Canada",
 "Canada"
+],
+"cd6ab9dfcd8a": [
+"Guide écrit pour Falcon 4K v4.0.0 à partir du Falcon USER GUIDE et du code du firmware. À utiliser comme aide-mémoire : vérifiez toujours le comportement sur votre radio.",
+"Guide written for Falcon 4K v4.0.0 from the Falcon USER GUIDE and the firmware code. Use it as a quick reference: always check the behavior on your radio."
 ],
 "cd6d91089c7e": [
 "311",
@@ -38906,6 +39270,10 @@
 "ce6f00afaebd": [
 "Bande 700 MHz libérée en 2019 pour la téléphonie mobile.",
 "700 MHz band freed in 2019 for mobile phones."
+],
+"ce76620564fb": [
+"Chaque message est aussi enregistré dans le journal POCSAG, lu dans l'historique et gardé après extinction.",
+"Each message is also stored in the POCSAG journal, read in the history and kept after power-off."
 ],
 "ce7a86b36a67": [
 "Guide 3.0.0",
@@ -39455,6 +39823,10 @@
 "Porte NON-ET (NAND)",
 "NAND gate"
 ],
+"d1736a7793f7": [
+"Profil audio de réception en FM / en AM (SetRxA suivait avant la modulation du VFO). AM AUDIO n'est plus dans les paramètres du scanner.",
+"Receive audio profile in FM / in AM (SetRxA used to follow the VFO’s modulation). AM AUDIO is no longer in the scanner parameters."
+],
 "d17bb082e04f": [
 "HS",
 "HS"
@@ -39474,6 +39846,10 @@
 "d1aa58c7d7ec": [
 "Quelle version ?",
 "Which version?"
+],
+"d1adc5ed7db9": [
+"<b>Réglages des scans VFO</b> (menu SCAN) : NoiLvOf est le niveau de bruit qui ferme une réception ; MaxRX la durée maximale d'écoute d'une émission avant de reprendre le scan ; RxHold le temps passé sur la fréquence après la fin du signal ; ScanPS le sommeil du récepteur entre deux passages. PopTim (menu DISPLAY) règle la durée des popups du Spectre, de la Sentinelle et des scans VFO.",
+"<b>VFO scan settings</b> (SCAN menu): NoiLvOf is the noise level that closes a reception; MaxRX the longest listening to one transmission before the scan resumes; RxHold the time spent on the frequency after the signal ends; ScanPS the receiver sleep between two passes. PopTim (DISPLAY menu) sets the popup duration of Spectrum, Sentinel and the VFO scans."
 ],
 "d1b143e6a3fc": [
 "<b><font name=\"DVM\">Q</font></b> <font size=\"5.6\" color=\"#6B6B7B\">81</font>",
@@ -39550,6 +39926,10 @@
 "d22908463c59": [
 "Transistor courant, très peu cher",
 "Common, very cheap transistor"
+],
+"d232aa8c56ef": [
+"FKeys (nouvelle) : réattribue les appuis longs et les touches F+ de l'écran VFO, en partant de préréglages (FALCON, F4HWN, SONIC) ou en mode personnalisé. Chaque touche se choisit dans la liste des fonctions ; la table est enregistrée à la sortie de l'app.",
+"FKeys (new): reassigns the long presses and F+ keys of the VFO screen, from presets (FALCON, F4HWN, SONIC) or custom. Each key is picked in the function list; the table is saved when leaving the app."
 ],
 "d238ec767546": [
 "TV historique VHF",
@@ -40162,6 +40542,10 @@
 "d58495146cb1": [
 "80 m",
 "80 m"
+],
+"d585da0e8fa1": [
+"Spectre : CTCSS / DCS reçu affiché sous le nom ; corrigé : changement de liste, de bande ou de plage pendant une réception ; chaque liste ou bande retrouve sa modulation d'origine après un changement ; corrigé : lecture du niveau en dBm en réception.",
+"Spectrum: received CTCSS / DCS shown under the name; fixed: list, band or range change during a reception; each list or band returns to its original modulation after a change; fixed: dBm level read on RX."
 ],
 "d58888ce410c": [
 "<b>En bref.</b> <b>M5Stack</b> fabrique de petits appareils fermés autour des puces <b>ESP32</b> d'Espressif (la même famille que la fiche DIY13) : écran, boutons, batterie et prise USB-C sont déjà montés. On ajoute des modules (GPS, capteurs, écran, radio LoRa) par un câble <b>Grove</b> à 4 fils, sans soudure. C'est une bonne porte d'entrée vers l'électronique programmable : on flashe un programme tout fait, puis on apprend à écrire le sien. Avec une UV-K1 ou une UV-K5 V3, deux de ces appareils servent d'écran déporté : voir la fiche K23 de l'annexe UV-K1 / UV-K5 V3.",
@@ -41063,6 +41447,10 @@
 "183 mm",
 "183 mm"
 ],
+"da191e7714c7": [
+"SPECTRE VFO : un raccourci ouvre le Spectre sur ±800 kHz autour de la fréquence du VFO, au pas de 25 kHz. Le zoom (touche 4) se centre sur le VFO tant qu'il n'y a pas eu de réception.",
+"SPECTRE VFO: a shortcut opens Spectrum ±800 kHz around the VFO frequency, 25 kHz steps. The zoom (key 4) centres on the VFO until the first reception."
+],
 "da1a8ce16b5e": [
 "<b>À ne pas confondre avec le Selcall CCIR</b> (fiche 34) : le Selcall envoie les tons un par un, le DTMF deux à la fois.",
 "<b>Not to be confused with CCIR Selcall</b> (sheet 34): Selcall sends tones one at a time, DTMF two at a time."
@@ -41179,6 +41567,10 @@
 "5,98 m",
 "5.98 m"
 ],
+"da7e04f71cde": [
+"Sommeil du processeur : entre deux tâches, le processeur s'endort au lieu de tourner à vide, pour une meilleure autonomie.",
+"CPU sleep: between two tasks the processor sleeps instead of running idle, for longer battery life."
+],
 "da8035bc6961": [
 "Radioamateur",
 "Radio amateur"
@@ -41287,6 +41679,10 @@
 "472 - 479 kHz",
 "472 - 479 kHz"
 ],
+"db0cac9cdf16": [
+"Deux canaux en DUAL : Long 2 change le canal d'émission sans regarder l'écran. Un flash rouge indique le VFO A, deux le VFO B.",
+"Two channels in DUAL: Long 2 changes the TX channel without looking at the screen. One red flash means VFO A, two mean VFO B."
+],
 "db0f33d837c2": [
 "5. Où regarder",
 "5. Where to look"
@@ -41346,6 +41742,10 @@
 "db379519338d": [
 "Pré-accentuation FM",
 "FM pre-emphasis"
+],
+"db3d896a9356": [
+"<b>Slot principal</b> : flasher f4hwn.falcon-4k.v4.0.0.bin (Falcon 1K : f4hwn.falcon-1k.v4.0.0.bin) avec UV Studio en mode DFU, puis attendre la fin de l'installation automatique après le redémarrage.",
+"<b>Main slot</b>: flash f4hwn.falcon-4k.v4.0.0.bin (Falcon 1K: f4hwn.falcon-1k.v4.0.0.bin) with UV Studio in DFU mode, then wait for the automatic install to finish after the reboot."
 ],
 "db479a7ad5e0": [
 "5 : inverse",
@@ -41722,6 +42122,10 @@
 "dd4190994ba1": [
 "Ce qu'il y a dedans",
 "What is inside"
+],
+"dd48653b97c8": [
+"Spectre BAND / RANGE : zoom autour de la dernière réception (±800 à ±50 kHz) · cascade on/off",
+"Spectrum BAND / RANGE: zoom around the last reception (±800 to ±50 kHz) · waterfall on/off"
 ],
 "dd4ae943e37b": [
 "D'origine, « sortie de la boîte », la radio marche bien et fait ce qu'on attend d'elle. Les firmwares modifiés ajoutent des fonctions : réglages plus fins (professionnels), scan plus rapide, scan avec affichage graphique (analyseur de spectre), etc.",
@@ -42306,6 +42710,10 @@
 "e070627e2ad0": [
 "86 fiches pour comprendre, écouter et identifier les signaux, avec un UV-K1 ou un UV-K5 V3, ses firmwares open source et une clé SDR.",
 "86 sheets to understand, listen to and identify signals, with a UV-K1 or a UV-K5 V3, its open-source firmwares and an SDR dongle."
+],
+"e086f76859b1": [
+"Page des paramètres du scanner (F (#) pour l'aide), avec SKIP MEM et SKIPMEM TOL (±0 à 25 kHz).",
+"Scanner parameters page (F (#) for help), with SKIP MEM and SKIPMEM TOL (±0 to 25 kHz)."
 ],
 "e08c266e5070": [
 "2125 Hz (mark) / 2295 Hz (space) pour 170 Hz de décalage",
@@ -43266,6 +43674,10 @@
 "e5e1ee18861a": [
 "<b>Fenêtres de veille</b> : un exemple simple, une écoute de 10 minutes à heures fixes (par exemple 8 h, 12 h et 18 h). Hors fenêtre, on économise la batterie (fiche DIY16). Si personne ne répond, on retente à la fenêtre suivante, puis on passe au niveau d'après.",
 "<b>Listening windows</b>: a simple example, 10 minutes of listening at fixed times (for example 8:00, 12:00 and 18:00). Outside the windows, save the battery (sheet DIY16). If no one answers, try again at the next window, then move to the next level."
+],
+"e5e221e33f34": [
+"Dans l'historique (9 dans le scanner, ou action HISTORY), touche * (MESSAGES, puis POCSAG) ; ou action MESSAGES",
+"In the history (9 in the scanner, or HISTORY action), key * (MESSAGES, then POCSAG); or MESSAGES action"
 ],
 "e5e47ef1fa0e": [
 "<b>Annexe UV-K1 / UV-K5 V3 (fiches K01 à K19)</b> : la radio, ses firmwares (Fusion, Labs, Sonic, GOGUFW, Apex, Falcon…), le menu, les applications overlay, K1Viewer et le Bluetooth.",
@@ -46323,6 +46735,10 @@
 "accord d'un récepteur",
 "receiver tuning"
 ],
+"f5a1d328ba5a": [
+"Un message contient jusqu'à 64 caractères. La page MESSAGES de l'historique affiche les 32 messages les plus récents, gardés après extinction.",
+"A message holds up to 64 characters. The MESSAGES page of the history shows the 32 most recent messages, kept after power-off."
+],
 "f5a8cf36bb31": [
 "5. Premier essai sous tension (avant le remontage)",
 "5. First power-on test (before reassembly)"
@@ -46899,6 +47315,10 @@
 "2 (F puis 2) : twist 2200 Hz",
 "2 (F then 2): 2200 Hz twist"
 ],
+"f8a143f6f065": [
+"<b>Radio FM.</b> Settings > FM Broadcast Receiver contient les neuf favoris de la radio FM (Ch 1 à 9, 87,5 à 108 MHz) et la liste des stations FM avec leurs noms. Ils sont séparés des canaux de la radio.",
+"<b>FM radio.</b> Settings > FM Broadcast Receiver holds the nine favorites of the FM radio (Ch 1 to 9, 87.5 to 108 MHz) and the list of FM stations with their names. These are separate from the radio channels."
+],
 "f8a1cc359859": [
 "Recherche et sauvetage aéronautique",
 "Aeronautical search and rescue"
@@ -46950,6 +47370,10 @@
 "f8efaeaa054f": [
 "RTTY RX",
 "RTTY RX"
+],
+"f8f8a2f77e1a": [
+"Pour vérifier la radio avant de partir, et savoir quoi indiquer en demandant de l'aide.",
+"To check the radio before going out, and to know what to quote when asking for help."
 ],
 "f8f9319ffbba": [
 "Reprend l'application radio FM pour piloter le récepteur Si4732 ajouté par modification (fiches K05 et K15) : AM et ondes courtes. Sur une radio non modifiée, elle affiche un code d'erreur. <b>Kosta</b>, version 1.2.4.",
@@ -47018,6 +47442,10 @@
 "f96a56a1f152": [
 "Mode fréquence : le titre affiche le nom de la mémoire de cette fréquence, ou « CH-0012 » sans nom, à la place de VFO A/B.",
 "Frequency mode: the title shows the name of the memory for that frequency, or “CH-0012” without a name, instead of VFO A/B."
+],
+"f96eb074756a": [
+"Envoie du Morse avec la lampe ou en tonalité radio.",
+"Sends Morse code with the flashlight or as a radio tone."
 ],
 "f9728f33bd15": [
 "Dans le spectre / ULTRA WATCH",
@@ -47271,6 +47699,10 @@
 "<b>Tonalité 1750 Hz</b> : un ton bref (environ 0,5 à 1 s) au début de l'émission ouvre encore certains relais européens ; sur l'UV-K1, PTT + SK2 (fiche K08).",
 "<b>1750 Hz tone</b>: a short tone (about 0.5 to 1 s) at the start of a transmission still opens some European repeaters; on the UV-K1, PTT + SK2 (sheet K08)."
 ],
+"fad8b7670128": [
+"Un message peut se répéter automatiquement.",
+"A message can repeat automatically."
+],
 "fad97778c7df": [
 "107,2",
 "107.2"
@@ -47366,6 +47798,10 @@
 "fb99ac2b3303": [
 "2. Pose les nouveaux fils aux endroits des photos : le fil 1 relie la troisième goutte de soudure du bord gauche à la quatrième goutte du centre-droit, en partant de la prise casque ; le fil 2 relie la plus haute des quatre gouttes de soudure de la prise casque à la troisième pastille dorée du bord inférieur droit de la carte.",
 "2. Fit the new wires where shown in the photos: wire 1 links the third solder blob on the left edge to the fourth blob in the center-right, counting from the headset jack; wire 2 links the highest of the four solder blobs of the headset jack to the third gold pad on the bottom right edge of the board."
+],
+"fb9b77fc6067": [
+"Trouve la fréquence d'un émetteur proche sans la connaître à l'avance.",
+"Finds the frequency of a nearby transmitter without knowing it in advance."
 ],
 "fb9f8f40024f": [
 "F1Shrt",

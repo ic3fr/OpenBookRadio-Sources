@@ -60,7 +60,7 @@ def l01():
         ["Brass (NR7Y)", "v2.0 · 7 novembre 2026", "UV-K1, UV-K5 V3", "github.com/briand/uv-k1-k5v3-firmware-custom"],
         ["F4HWN Si4732 (IOTCU)", "7.0.0 b00 · vue le 19 novembre 2026 (6.3.0 b02 du 14 novembre dans le pack)", "UV-K1 et UV-K18 avec la carte IOTCU", "k1.iotcu.cn ; pack de Dim0s (IOTCU)"],
         ["Sonic", "V76 · 15 novembre 2026 ; V77 SPOC (POCSAG) · 18 novembre 2026 (décodeur FLEX en préparation)", "UV-K1, UV-K5 V3", "github.com/Robby69400/Sonic"],
-        ["Falcon 4K", "3.2.0 · 8 novembre 2026", "UV-K1, UV-K5 V3", "github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3"],
+        ["Falcon 4K", "4.0.0 · 19 novembre 2026", "UV-K1, UV-K5 V3", "github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3"],
         ["N7SIX (ApeX, ApeXLabs)", "7.6.13 · 14 novembre 2026", "UV-K1, UV-K5 V3", "github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 ; pack de Dim0s (N7SIX)"],
         ["F4HWN 8K (busybin)", "v6.3.0 · 22 octobre 2026", "UV-K1, UV-K5 V3 (version 8 Ko)", "github.com/busybin/uv-k1-k5v3-firmware-f4hwn-8k"],
         ["BD1AHN", "sur F4HWN 5.8.0 · dans le pack depuis le 1er novembre 2026", "UV-K1, UV-K5 V3", "pack de Dim0s (BD1AHN) ; deux fichiers : celui de l'auteur et une version « fast-RX » refaite par Dim0s"],
@@ -98,7 +98,7 @@ def l01():
         ["13 novembre 2026", "KA52M (« K-52 ») détaillé : version 7.5, éditions 2 VFO et 3 VFO, sans lettre, H, D et W ; les applications OURO sont revenues dans le pack ; dépôt des sources de KA52 (igimalek)"],
         ["14 novembre 2026", "N7SIX 7.6.13 : l'édition ApeXLabs lance les applications de Fusion (F + 7) ; KA50 et KA52 archivés, KA52M reste ; liste des applications OURO ; firmware IOTCU 6.3.0 b02 dans le pack"],
         ["15 novembre 2026", "deltafw détaillé : organisation OpenTaiko, éditions prêtes à compiler (dont Survive), version 1.8.7 et messagerie Hermes en préparation ; rien de neuf ailleurs (UV Studio 2.6.0, Fusion 6.3.0 ; Sonic V75, avec un décodeur POCSAG en préparation)"],
-        ["19 novembre 2026", "<b>F4HWN v7.0.0</b> (18 novembre) : deux éditions seulement, Fusion (avec les applications overlay, 64 emplacements, 49 applications) et Service (AirCopy, Beam, sauvegarde de la flash, retour au firmware d'usine) ; Labs, FieldOps et Transfer arrêtées ; flash uniquement avec UV Studio à jour, ressources comprises. Sonic V76 et V77 SPOC (balayage POCSAG). IOTCU 7.0.0 b00. Pack de Dim0s : dossier F4HWN v7.0.0 avec les applications officielles et 22 applications des utilisateurs. Rien de neuf pour GOGUFW, Brass, Falcon (guide revu le 17 novembre), N7SIX, F4HWN 8K, deltafw, Karina, HAWK"],
+        ["19 novembre 2026", "<b>F4HWN v7.0.0</b> (18 novembre) : deux éditions seulement, Fusion (avec les applications overlay, 64 emplacements, 49 applications) et Service (AirCopy, Beam, sauvegarde de la flash, retour au firmware d'usine) ; Labs, FieldOps et Transfer arrêtées ; flash uniquement avec UV Studio à jour, ressources comprises. Sonic V76 et V77 SPOC (balayage POCSAG). IOTCU 7.0.0 b00. Pack de Dim0s : dossier F4HWN v7.0.0 avec les applications officielles et 22 applications des utilisateurs. Falcon 4.0.0 (19 novembre : SKIP MEM, POCSAG Scan, API niveau 4, nouvelle mémoire externe). Rien de neuf pour GOGUFW, Brass, N7SIX, F4HWN 8K, deltafw, Karina, HAWK"],
     ], [2.0, 6.0])]
     return s
 

@@ -41,6 +41,7 @@ def f37():
     s += [Tab([
         ["Outil", "Comment"],
         ["UV-K1 / UV-K5 V3 : application <b>POCSAG RX</b>", "Fusion, F + 7 (fiches K10 et K16) : 512 et 1200 bauds, 10 pages gardées, vue compacte, détails et statistiques, option pour garder les pages à tonalité seule. VFO en <b>FM large</b> sur la fréquence."],
+        ["UV-K1 / UV-K5 V3 : <b>Falcon 4.0.0</b>, application POCSAG Scan", "Balaie les canaux d'une liste mémoire nommée POCSAG, 1200 et 512 bauds, messages jusqu'à 512 caractères, gardés dans la page POCSAG de l'historique (touche *) ; 5 : HOLD, 0 : canal suivant, 7 : haut-parleur (fiches K11 et M04)."],
         ["UV-K1 / UV-K5 V3 : firmware <b>Sonic V77 SPOC</b>", "Variante de Sonic qui balaie jusqu'à 20 canaux d'une liste nommée POCSAG et décode dès qu'une porteuse apparaît (fiche K12). L'application des utilisateurs <b>FLEX RX</b> lit le protocole FLEX (fiche K16)."],
         ["Clé SDR + multimon-ng", "rtl_fm -f 439.9875M -M fm -s 22050 - | multimon-ng -t raw -a POCSAG512 -a POCSAG1200 -a POCSAG2400 -f alpha /dev/stdin"],
         ["Clé SDR + PC", "SDR++ ou SDR# en NFM, sortie audio vers PDW (Windows) ou multimon-ng ; gain audio modéré, pas de filtre"],
@@ -51,7 +52,7 @@ def f37():
         "<b>Message illisible</b> : choisis le bon type (-f numeric, -f alpha ou auto) ; un message numérique affiché en alpha donne des symboles.",
         "<b>Signal faible</b> : un pic de bruit casse un mot de 32 bits, mais le code BCH corrige 2 bits par mot ; une antenne extérieure aide beaucoup.",
     ])
-    s += [Sp(2), P("Sources : norme UIT-R M.584, documentation POCSAG de Wavecom, page DAPNET (Wikipédia), application POCSAG RX de Fusion (F4HWN), firmware Sonic V77 SPOC.", st_cap)]
+    s += [Sp(2), P("Sources : norme UIT-R M.584, documentation POCSAG de Wavecom, page DAPNET (Wikipédia), application POCSAG RX de Fusion (F4HWN), firmware Sonic V77 SPOC, guide utilisateur de Falcon 4.0.0.", st_cap)]
     s += [Sp(3)] + NotesBox(4)
     return s
 
