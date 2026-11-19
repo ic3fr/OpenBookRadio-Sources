@@ -197,6 +197,9 @@ def _ui(lib, lg):
 LGCODE = {"en": "En", "es": "Es", "de": "De", "nl": "Nl", "cs": "Cz", "pt": "Pt", "it": "It", "pl": "Pl", "ru": "Ru", "uk": "Ua", "zh": "Cn", "ja": "Jp"}
 
 
+USED = set()   # clés trouvées pendant une construction (OBR_TR_USED=fichier : liste écrite à la fin)
+
+
 def install(lib, lg, miss):
     """Crochets de traduction (livre PDF et EPUB) : habillage, textes, titres de fiches, renvois, noms des fichiers."""
     d = load(lg)
@@ -207,6 +210,7 @@ def install(lib, lg, miss):
     def tr(t):
         if not isinstance(t, str) or not t.strip(): return t
         v = d.get(key(t))
+        if v: USED.add(key(t))
         if v: return re.sub(r"\bFr(OpenBookRadio|BookUVK)", code + r"\1", v[1])
         if lg == "en" and not re.search(r"[A-Za-zÀ-ÿ]{2,}", re.sub(r"<[^>]+>|\b(?:à|et|K\d\d|M\d\d|DIY\d\d|R\d\d)\b", "", t)):
             # renvois et plages calculés (« 1 à 222 », « K01 à K24 ») : seuls « à » et « et » changent
@@ -238,6 +242,7 @@ def _hook_direct(d, lg, code, miss):
     W = SHEETW.get(lg)
     def look(t):
         v = d.get(key(t))
+        if v: USED.add(key(t))
         return re.sub(r"\bFr(OpenBookRadio|BookUVK)", code + r"\1", v[1]) if v else None
     def trp(t):
         if not isinstance(t, str) or not t.strip():
@@ -288,6 +293,8 @@ def build(lg, out):
     _run_build("guide", out, mods, lambda lib: install(lib, lg, miss))
     m = sorted(set(miss))
     json.dump(m, open(out + ".manquants.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    if os.environ.get("OBR_TR_USED"):
+        json.dump(sorted(USED), open(os.environ["OBR_TR_USED"], "w"), indent=0)
     print(len(m), "textes encore en français (liste :", out + ".manquants.json)")
 
 
