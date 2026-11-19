@@ -26,7 +26,7 @@
 "24": "GSM-Telefon nahe einem Lautsprecher",
 "25": "Öffnet das Hauptmenü. Während einer Eingabe: bestätigt die Frequenz.",
 "26": "MID + 6 Ziffern",
-"27": "5 Firmware-Handbücher (Sonic, GOGUFW, Brass, Falcon, Karina) und 2 Anleitungen (TarSat-Antenne, IOTCU-Platine Si4732), ins Französische übersetzt, zur Ergänzung des <b>Hörfunk-Leitfadens</b> (FrOpenBookRadio).",
+"27": "5 Firmware-Handbücher (Sonic, GOGUFW, Brass, Falcon, Karina) und 2 Anleitungen (TarSat-Antenne, IOTCU-Platine Si4732), ins Deutsche übersetzt, zur Ergänzung des <b>Hörfunk-Leitfadens</b> (DeOpenBookRadio).",
 "28": "<b>Overlay-API</b>: Umstellung auf die offizielle API 4 von F4HWN, die nur Dienste hinzufügt; Auswahl eines Speichers wird beim Schließen der App gefahrlos übernommen; GPS-Position „nicht verfügbar“, solange keine echte Position geliefert wird, damit die Apps ihre gespeicherte Position nehmen.",
 "29": "Kanal 3",
 "30": "<b>Ein gutes SWR sagt nicht alles</b>: Es sagt nichts über Gewinn oder Abstrahlung. Eine 50-Ω-Dummy-Load ergibt ein perfektes SWR und strahlt nichts ab.",
