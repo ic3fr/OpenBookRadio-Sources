@@ -95,7 +95,7 @@ def story():
         _rows.append(["Pavés", ", ".join(_c15._title(n) for n in _names)])
     _rows.append(["Pavés, utilisateurs", "Applications des utilisateurs : " + ", ".join(c[1] for c in _c15.COMMUNITY)])
     s += [H("Où trouver chaque application"), Tab(_rows, [1.6, 6.4]), Sp(2),
-        P("Les jeux n'ont pas de pavé (ils sont dans la liste de K17). Les touches dépendent de la version de l'application installée.", st_cap), Sp(3)]
+        P("Les jeux ne sont pas repris. Les touches dépendent de la version de l'application installée.", st_cap), Sp(3)]
     s += notes(5)
 
     # ---------------------------------------------------------------- 30 Falcon

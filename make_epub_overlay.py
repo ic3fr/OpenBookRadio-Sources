@@ -167,8 +167,8 @@ k17 = (L("<h1>Fiche K17 · Overlay : toutes les applications</h1>", "<h1>Sheet K
            "<p>Since v7, the applications are part of Fusion: they are launched with <b>F + 7</b>, after setting the receive VFO. They are listed here in alphabetical order; "
            "the following pages present each one with its screen, keys and role.</p>")
        + '<table><tr><th></th><th>Application</th><th>' + L("Fonction", "Function") + '</th></tr>' + "".join(rows) + "</table>"
-       + L("<p class=\"small\">Les 49 applications officielles de la v7.0.0 (Sonde M10, M20 et RS41 sont trois applications réunies sur une ligne). Les jeux et les démonstrations graphiques n'ont pas de page. Logos : catalogue d'applications d'UV Studio (F4HWN).</p>",
-           "<p class=\"small\">The 49 official applications of v7.0.0 (Sonde M10, M20 and RS41 are three applications on one line). Games and graphic demos have no page of their own. Logos: UV Studio application catalog (F4HWN).</p>"))
+       + L("<p class=\"small\">Les applications officielles de la v7.0.0, sans les jeux (Sonde M10, M20 et RS41 sont trois applications réunies sur une ligne). Les deux démonstrations graphiques n'ont pas de page. Logos : catalogue d'applications d'UV Studio (F4HWN).</p>",
+           "<p class=\"small\">The official v7.0.0 applications, without the games (Sonde M10, M20 and RS41 are three applications on one line). The two graphic demos have no page of their own. Logos: UV Studio application catalog (F4HWN).</p>"))
 rows = "".join(f"<tr><td><b>{html.escape(c[1])}</b> {c[3]}</td><td>{html.escape(c[2])}</td><td>{rl2x(TT(c[4]))}</td></tr>" for c in c15.COMMUNITY)
 k17 += (L("<h2>Applications des utilisateurs</h2>", "<h2>User applications</h2>")
         + L("<div class=\"note\"><p><b>À lire avant d'installer.</b> Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b>. "

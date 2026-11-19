@@ -133,7 +133,7 @@ k17 = ("<h1>Sheet K17 · Overlay apps: alphabetical list</h1>"
        "<p>Since v7, the apps are part of Fusion: they are started with <b>F + 7</b>, after setting the receive VFO. They are listed here in alphabetical order; "
        "the following pages show each one with its screen, keys and role.</p>"
        '<table><tr><th></th><th>App</th><th>Function</th></tr>' + "".join(rows) + "</table>"
-       "<p class=\"small\">The 49 official v7.0.0 apps (Sonde M10, M20 and RS41 are three apps on one line). Games and graphics demos have no page of their own. Logos: UV Studio app catalog (F4HWN).</p>")
+       "<p class=\"small\">The official v7.0.0 apps, without the games (Sonde M10, M20 and RS41 are three apps on one line). The two graphics demos have no page of their own. Logos: UV Studio app catalog (F4HWN).</p>")
 rows = "".join(f"<tr><td><b>{html.escape(c[1])}</b> {c[3]}</td><td>{html.escape(c[2])}</td><td>{rl2x(c[4])}</td></tr>" for c in c15.COMMUNITY)
 k17 += ("<h2>User apps</h2>"
         "<div class=\"note\"><p><b>Read before installing.</b> These apps come from the “fusion-community” repository (Community tab of UV Studio). They are offered by their authors and <b>are not checked by F4HWN</b>. "

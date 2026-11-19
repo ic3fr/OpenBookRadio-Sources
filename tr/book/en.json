@@ -19267,6 +19267,10 @@
 "<b>Long</b> : liste des fréquences Loot. Dans le menu Loot : 4 ajoute ou retire la fréquence de la liste noire (Lock) jusqu'à l'arrêt ; 0 (long) efface la liste noire du Loot et la liste ATT ; M envoie la fréquence vers la voie VFO active (en MR, s'il existe un canal de cette fréquence, on passe sur ce canal) ; mise en mémoire depuis le VFO : point 13 Mem_ch. La liste Loot s'efface à l'arrêt de la radio. <b>F + long</b> : capture de fréquence, enregistrement par M. Par défaut, les filtres UHF/VHF sont coupés, comme dans les firmwares d'origine, et seuls les signaux locaux forts, ou les radios toutes proches, sont détectés. Pour augmenter la portée et la stabilité de la capture, choisis le filtre voulu avec 1 (VHF) ou 2 (UHF). En capture, la fréquence et le sous-ton « sautent » à l'écran (balayage) jusqu'à la capture ; une fois la fréquence trouvée, la valeur s'arrête. <b>F + très long</b> : mode PTT-Holder (garde l'émission jusqu'au prochain appui sur PTT) ; mise en émission directe par PTT + FN1 ensemble ; sortie du mode par un nouvel appui sur PTT.",
 "<b>Long</b>: Loot frequency list. In the Loot menu: 4 adds or removes the frequency from the blacklist (Lock) until power-off; 0 (long) clears the Loot blacklist and the ATT list; M sends the frequency to the active VFO channel (in MR, if there is a channel with that frequency, you switch to that channel); saving to memory from the VFO: item 13 Mem_ch. The Loot list is cleared when the radio is switched off. <b>F + long</b>: frequency capture, saved with M. By default, the UHF/VHF filters are off, as in the original firmwares, and only strong local signals, or radios very close by, are detected. To increase the range and stability of the capture, choose the desired filter with 1 (VHF) or 2 (UHF). During capture, the frequency and subtone “jump” on screen (sweeping) until captured; once the frequency is found, the value stops. <b>F + very long</b>: PTT-Holder mode (holds transmission until the next press on PTT); direct switch to transmit with PTT + FN1 together; leave the mode with another press on PTT."
 ],
+"680a8e06278b": [
+"<b>Lecture.</b> Depuis la v7, les applications sont dans <b>Fusion</b> : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception (fiche K11). Prends toujours celles qui sont publiées avec ta version du firmware. Cette fiche les donne toutes par ordre alphabétique, sans les jeux. Plus bas, chaque application radio ou outil a son pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.",
+"<b>Reading.</b> Since v7, the applications are part of <b>Fusion</b>: they are launched with <b>F + 7</b>, after setting the receive VFO (sheet K11). Always take the ones published with your firmware version. This sheet gives them all in alphabetical order, without the games. Further down, each radio or tool application has its card: screen, keys and role. “Transmit” applications require an amateur radio callsign or an authorised use."
+],
 "680d7a57c0b1": [
 "Décodeur ACARS par satellite (Inmarsat)",
 "Satellite ACARS decoder (Inmarsat)"
@@ -42054,6 +42058,10 @@
 "e33307f315c0": [
 "Schéma fonctionnel du Beken BK1080 (récepteur FM 65 à 108 MHz), tel que fourni.",
 "Block diagram of the Beken BK1080 (65 to 108 MHz FM receiver), as supplied."
+],
+"e3375a1f54d2": [
+"Les applications officielles de la v7.0.0, sans les jeux (Sonde M10, M20 et RS41 sont trois applications réunies sur une ligne). Les deux démonstrations graphiques n'ont pas de pavé. Logos : catalogue d'applications d'UV Studio (F4HWN).",
+"The official v7.0.0 applications, without the games (Sonde M10, M20 and RS41 are three applications on one line). The two graphic demos have no card. Logos: UV Studio application catalogue (F4HWN)."
 ],
 "e33783a137a0": [
 "Alimentation sur batterie",

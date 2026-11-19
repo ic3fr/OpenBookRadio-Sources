@@ -88,10 +88,8 @@ for _need in ("Broadcast FM",):
 ALL = sorted(set(ALL), key=lambda n: n.replace(" (émission)", "").casefold())
 CARDS_ORDER = [n for n in ALL]
 # jeux et démonstrations du catalogue v7 : dans la liste de K17, sans pavé
-GAMES = [("Breakout", "Jeu de casse-briques"), ("Cube3D", "Démonstration graphique : un cube en 3D qui tourne en temps réel"),
-         ("Hell Maze", "Jeu de labyrinthe"), ("Minesweeper", "Jeu du démineur"), ("Plasma", "Démonstration graphique : effet plasma animé"),
-         ("Rapid Roll", "Jeu : garder la balle sur les plateformes qui montent"), ("Snake", "Jeu du serpent"), ("Sokoban", "Jeu de réflexion : pousser les caisses sur leurs cases"),
-         ("Space Impact", "Jeu de tir spatial"), ("Tetris", "Jeu de blocs qui tombent")]
+# règle de l'auteur (19/11/2026, permanente) : jamais de jeux dans le livre ; les deux démonstrations graphiques restent dans la liste, sans pavé
+GAMES = [("Cube3D", "Démonstration graphique : un cube en 3D qui tourne en temps réel"), ("Plasma", "Démonstration graphique : effet plasma animé")]
 _ICON_ID.setdefault("Cube3D", "cube3d"); _ICON_ID.setdefault("Plasma", "plasma")
 LIST = sorted([(n, _DETAIL[n][0]) for n in ALL] + GAMES, key=lambda x: x[0].replace(" (émission)", "").casefold())
 SCREEN = {}
@@ -175,7 +173,7 @@ def story():
     chunks = _chunks()
     # K17 : liste alphabétique, sans les touches
     s += Fiche("k17", 9, "K17", "Overlay : toutes les applications", "Fusion (F + 7) et applications des utilisateurs : la liste, puis un pavé par application (écran, touches, rôle)", "guide")
-    s += [Note("Lecture.", "Depuis la v7, les applications sont dans <b>Fusion</b> : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception (fiche K11). Prends toujours celles qui sont publiées avec ta version du firmware. Cette fiche les donne toutes, par ordre alphabétique, jeux compris. "
+    s += [Note("Lecture.", "Depuis la v7, les applications sont dans <b>Fusion</b> : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception (fiche K11). Prends toujours celles qui sont publiées avec ta version du firmware. Cette fiche les donne toutes par ordre alphabétique, sans les jeux. "
                "Plus bas, chaque application radio ou outil a son pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.")]
     s += [Note("Nouveautés de la v7 (18 novembre 2026).", NEW_V7)]
     rows = [["", "Application", "Fonction"]] + [["", n, f] for n, f in LIST]
@@ -185,9 +183,9 @@ def story():
         if ic:
             t._cellvalues[r][0] = RLImage(IMG + f"app_{ic}.png", width=6 * mm, height=6 * mm)
     t.setStyle(TableStyle([("VALIGN", (0, 1), (-1, -1), "MIDDLE")]))
-    s += [Sp(2), t, Sp(2), P("Les 49 applications officielles de la v7.0.0 (Sonde M10, M20 et RS41 sont trois applications réunies sur une ligne). Les jeux et les démonstrations graphiques n'ont pas de pavé. "
+    s += [Sp(2), t, Sp(2), P("Les applications officielles de la v7.0.0, sans les jeux (Sonde M10, M20 et RS41 sont trois applications réunies sur une ligne). Les deux démonstrations graphiques n'ont pas de pavé. "
                              "Logos : catalogue d'applications d'UV Studio (F4HWN).", st_cap)]
-    s += [H("Applications des utilisateurs"),
+    s += [PageBreak(), H("Applications des utilisateurs"),
           Note("À lire avant d'installer.", "Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. "
                "N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 19 novembre 2026) ; la plupart ont été publiées pour la v6.3.0 : vérifie dans UV Studio qu'elles sont proposées pour ta version ; leurs pavés sont à la fin de cette fiche."),
           Sp(2), Tab([["Application", "Auteur", "Fonction"]] + [[c[1] + " " + c[3], c[2], c[4]] for c in COMMUNITY], [1.9, 1.3, 5.3])]
