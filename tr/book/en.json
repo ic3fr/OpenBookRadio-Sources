@@ -7423,6 +7423,10 @@
 "Avec 2 spires : 95 Ω seulement, trop peu",
 "With 2 turns: only 95 Ω, too little"
 ],
+"2862d587f891": [
+"Démonstration graphique : un cube en 3D qui tourne en temps réel",
+"Graphic demo: a 3D cube rotating in real time"
+],
 "28645d7ba704": [
 "L'historique garde jusqu'à 200 détections du scanner : fréquence, code reçu, liste noire, durée et nombre de réceptions. Les réceptions VFO en SINGLE, DUAL ou FULL WATCH n'y sont pas ajoutées : elles vont dans le Journal. SK2 bascule la liste noire, Long MENU crée un canal prérempli, Long 1 envoie l'entrée au VFO.",
 "The history keeps up to 200 scanner detections: frequency, received code, blacklist, duration and number of receptions. VFO receptions in SINGLE, DUAL or FULL WATCH are not added to it: they go to the Journal. SK2 toggles the blacklist, Long MENU creates a pre-filled channel, Long 1 sends the entry to the VFO."
@@ -8378,6 +8382,10 @@
 "2d65157f82c9": [
 "Fusion, Labs, FieldOps, Transfer, GOGUFW, Apex, Sonic, Falcon, et comment les installer",
 "Fusion, Labs, FieldOps, Transfer, GOGUFW, Apex, Sonic, Falcon, and how to install them"
+],
+"2d6685fbb503": [
+"Les 49 applications officielles de la v7.0.0 (Sonde M10, M20 et RS41 sont trois applications réunies sur une ligne). Les jeux et les démonstrations graphiques n'ont pas de pavé. Logos : catalogue d'applications d'UV Studio (F4HWN).",
+"The 49 official applications of v7.0.0 (Sonde M10, M20 and RS41 are three applications on one line). Games and graphic demos have no card. Logos: UV Studio application catalogue (F4HWN)."
 ],
 "2d675a0aec19": [
 "Convient pour",
@@ -11243,6 +11251,10 @@
 "Canal d'urgence par convention (fiche 28). Veille non garantie.",
 "Emergency channel by convention (sheet 28). Monitoring not guaranteed."
 ],
+"3d8f186bdf23": [
+"Jeu du démineur",
+"Minesweeper game"
+],
 "3d9fba43ab61": [
 "F puis 0 / FM long",
 "F then 0 / FM long"
@@ -11706,6 +11718,10 @@
 "3fbb840b608c": [
 "choisis le VFO1 du haut comme actif ;",
 "choose the upper VFO1 as active;"
+],
+"3fbe07cb2d05": [
+"Démonstration graphique : effet plasma animé",
+"Graphic demo: animated plasma effect"
 ],
 "3fc3217a1d42": [
 "Émet sur le VFO radio (jamais sur la station FM), puis l'écoute FM reprend.",
@@ -12266,6 +12282,10 @@
 "42d8335d30ba": [
 "15 novembre 2026",
 "15 November 2026"
+],
+"42d8dc54e015": [
+"Jeu de réflexion : pousser les caisses sur leurs cases",
+"Puzzle game: push the crates onto their squares"
 ],
 "42daa7d4aa51": [
 "<b>Une diode Schottky en série</b> : perd seulement 0,3 à 0,4 V ; si les fils sont inversés, rien ne passe et rien ne casse.",
@@ -13855,6 +13875,10 @@
 "10 à 45 (18)",
 "10 to 45 (18)"
 ],
+"4b1241bef0c0": [
+"Jeu du serpent",
+"Snake game"
+],
 "4b198104c401": [
 "La boucle de coaxial est la plus simple : 5 à 10 spires de Ø 15 cm à la sortie du point d'alimentation (comme sur le dipôle en V de la fiche DIY03). Elle convient surtout au haut de la HF et à la VHF ; en UHF, préfère des ferrites (mélange 61) ou un balun à manchon.",
 "The coax loop is the simplest: 5 to 10 turns of Ø 15 cm at the output of the feed point (as on the V dipole of sheet DIY03). It mainly suits the upper HF and VHF; on UHF, prefer ferrites (mix 61) or a sleeve balun."
@@ -14530,6 +14554,10 @@
 "4eb1132034cb": [
 "Spectre en plage (RANGE) · en listes · en bandes",
 "Spectrum by range (RANGE) · by lists · by bands"
+],
+"4ebb8e0e7da7": [
+"Jeu de tir spatial",
+"Space shooter game"
 ],
 "4ec78878e6a0": [
 "Dix-huit balises réparties sur la planète émettent à tour de rôle sur <b>cinq fréquences</b> : 14,100 · 18,110 · 21,150 · 24,930 · 28,200 MHz. Chaque balise parle <b>10 secondes</b> toutes les <b>3 minutes</b> : son indicatif en Morse à 22 mots par minute, puis <b>quatre traits</b> d'une seconde à 100 W, 10 W, 1 W et 0,1 W. Le nombre de traits entendus mesure la qualité de la propagation : les quatre, la bande est grande ouverte. D'une fréquence à la suivante, la même balise passe 10 secondes plus tard.",
@@ -15458,6 +15486,10 @@
 "53e164d0ef51": [
 "GPIO 25",
 "GPIO 25"
+],
+"53e9f006296b": [
+"Jeu : garder la balle sur les plateformes qui montent",
+"Game: keep the ball on the rising platforms"
 ],
 "53ee8647f014": [
 "AndFlmsg (MT63, Olivia…)",
@@ -23387,6 +23419,10 @@
 "BernieMad",
 "BernieMad"
 ],
+"7dfeb5a70cd9": [
+"Jeu de blocs qui tombent",
+"Falling-blocks game"
+],
 "7dffb65d1e44": [
 "Pilotes : pourquoi un firmware a le sien",
 "Drivers: why a firmware has its own"
@@ -24898,6 +24934,10 @@
 "86179315ca0f": [
 "51,8 cm ; 52 cm",
 "51.8 cm; 52 cm"
+],
+"861d20bbebb5": [
+"Les jeux n'ont pas de pavé (ils sont dans la liste de K17). Les touches dépendent de la version de l'application installée.",
+"Games have no card (they are in the K17 list). The keys depend on the version of the installed application."
 ],
 "8622ea4db923": [
 "Décalage d'émission et direction OFF, + ou −.",
@@ -26691,6 +26731,10 @@
 "Tropicale",
 "Tropical"
 ],
+"8fe53402e6e1": [
+"Jeu de labyrinthe",
+"Maze game"
+],
 "8fe72c0fe5ea": [
 "L'Historique garde jusqu'à 200 détections du scanner : fréquence, code reçu, liste noire, durée et nombre de réceptions. Les réceptions du VFO en SINGLE, DUAL ou FULL WATCH n'y sont pas ajoutées. SK2 bascule la liste noire, Long MENU crée un canal prérempli, Long 1 envoie l'entrée au VFO.",
 "The History keeps up to 200 scanner detections: frequency, received code, blacklist, duration and number of receptions. VFO receptions in SINGLE, DUAL or FULL WATCH are not added. SK2 toggles the blacklist, Long MENU creates a prefilled channel, Long 1 sends the entry to the VFO."
@@ -27918,6 +27962,10 @@
 "9667e8ea5791": [
 "H1",
 "H1"
+],
+"9668d1e6fb5c": [
+"Jeu de casse-briques",
+"Brick-breaker game"
 ],
 "967a0bd38434": [
 "<b>4</b> : fige l'affichage, pour supprimer un bruit régulier venu de l'écran. <b>#</b> long : économie d'énergie, écran éteint et plus aucun échange interne (le bruit le plus faible) ; n'importe quelle touche longue réveille.",
@@ -32218,6 +32266,10 @@
 "aeb194ef51b7": [
 "TxDCS",
 "TxDCS"
+],
+"aeb514c3c2eb": [
+"<b>Lecture.</b> Depuis la v7, les applications sont dans <b>Fusion</b> : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception (fiche K11). Prends toujours celles qui sont publiées avec ta version du firmware. Cette fiche les donne toutes, par ordre alphabétique, jeux compris. Plus bas, chaque application radio ou outil a son pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.",
+"<b>Reading.</b> Since v7, the applications are part of <b>Fusion</b>: they are launched with <b>F + 7</b>, after setting the receive VFO (sheet K11). Always take the ones published with your firmware version. This sheet gives them all, in alphabetical order, games included. Further down, each radio or tool application has its card: screen, keys and role. “Transmit” applications require an amateur radio callsign or an authorised use."
 ],
 "aebc1afa4769": [
 "XNOR",

@@ -87,6 +87,13 @@ for _need in ("Broadcast FM",):
                       "0 à 9 : saisir la fréquence ou le canal · NAV : accorder · * : recherche manuelle · MENU : enregistrer ou supprimer · F puis 1 : changer de bande · F puis 3 : VFO ou mémoires · F puis * : recherche automatique · EXIT : quitter")
 ALL = sorted(set(ALL), key=lambda n: n.replace(" (émission)", "").casefold())
 CARDS_ORDER = [n for n in ALL]
+# jeux et démonstrations du catalogue v7 : dans la liste de K17, sans pavé
+GAMES = [("Breakout", "Jeu de casse-briques"), ("Cube3D", "Démonstration graphique : un cube en 3D qui tourne en temps réel"),
+         ("Hell Maze", "Jeu de labyrinthe"), ("Minesweeper", "Jeu du démineur"), ("Plasma", "Démonstration graphique : effet plasma animé"),
+         ("Rapid Roll", "Jeu : garder la balle sur les plateformes qui montent"), ("Snake", "Jeu du serpent"), ("Sokoban", "Jeu de réflexion : pousser les caisses sur leurs cases"),
+         ("Space Impact", "Jeu de tir spatial"), ("Tetris", "Jeu de blocs qui tombent")]
+_ICON_ID.setdefault("Cube3D", "cube3d"); _ICON_ID.setdefault("Plasma", "plasma")
+LIST = sorted([(n, _DETAIL[n][0]) for n in ALL] + GAMES, key=lambda x: x[0].replace(" (émission)", "").casefold())
 SCREEN = {}
 import re as _re
 def _slug(n):
@@ -157,27 +164,29 @@ def _card(n, CW, com=None):
     return c
 
 
+NEW_V7 = ("<b>Neuf nouvelles applications</b> : ChannelBook, CW Mem, CW Mem Edit, CW QSO Auto, CW Trainer, GeoNav, QR Map, Scan 406 et Sonde MRZ (49 en tout). "
+               "<b>Beacon</b> et <b>FoxHunt</b>, qui étaient des fonctions de l'édition FieldOps, sont maintenant des applications de Fusion ; elles émettent au choix en F2A (porteuse modulée par une tonalité) ou en A1A (porteuse manipulée, Morse pur), avec une correction du quartz (XTAL, en ppm), "
+               "et Beacon ne démarre plus tout seul sur une activité PTT ou série de la prise accessoires. <b>Sig Finder</b> : touche 7, sortie série sur l'USB-C des mesures pour un ordinateur (un câble USB branché peut monter le bruit jusqu'à 15 dB). "
+               "<b>EPIRB 406</b> : la lampe clignote après un décodage jusqu'à l'appui sur une touche. <b>Spectrum3D</b> : son et persistance corrigés. Plusieurs applications sont près de la limite de 4 Ko.")
+
+
 def story():
     s = []
     chunks = _chunks()
     # K17 : liste alphabétique, sans les touches
     s += Fiche("k17", 9, "K17", "Overlay : toutes les applications", "Fusion (F + 7) et applications des utilisateurs : la liste, puis un pavé par application (écran, touches, rôle)", "guide")
-    s += [Note("Lecture.", "Depuis la v7, les applications sont dans <b>Fusion</b> : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception (fiche K11). Prends toujours celles qui sont publiées avec ta version du firmware. Cette fiche les donne toutes, par ordre alphabétique. "
-               "Plus bas, chacune a son pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.")]
-    rows = [["", "Application", "Fonction"]] + [["", n, _DETAIL[n][0]] for n in ALL]
+    s += [Note("Lecture.", "Depuis la v7, les applications sont dans <b>Fusion</b> : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception (fiche K11). Prends toujours celles qui sont publiées avec ta version du firmware. Cette fiche les donne toutes, par ordre alphabétique, jeux compris. "
+               "Plus bas, chaque application radio ou outil a son pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.")]
+    s += [Note("Nouveautés de la v7 (18 novembre 2026).", NEW_V7)]
+    rows = [["", "Application", "Fonction"]] + [["", n, f] for n, f in LIST]
     t = Tab(rows, [0.7, 1.9, 5.9])
-    for r, n in enumerate(ALL, 1):
+    for r, (n, _f) in enumerate(LIST, 1):
         ic = _ICON_ID.get(n)
         if ic:
             t._cellvalues[r][0] = RLImage(IMG + f"app_{ic}.png", width=6 * mm, height=6 * mm)
     t.setStyle(TableStyle([("VALIGN", (0, 1), (-1, -1), "MIDDLE")]))
-    s += [Sp(2), t, Sp(2), P("Le catalogue compte aussi des jeux (Breakout, Hell Maze, Minesweeper, Rapid Roll, Snake, Sokoban, Space Impact, Tetris) et des démonstrations graphiques (Cube3D, Plasma), non décrits ici. "
+    s += [Sp(2), t, Sp(2), P("Les 49 applications officielles de la v7.0.0 (Sonde M10, M20 et RS41 sont trois applications réunies sur une ligne). Les jeux et les démonstrations graphiques n'ont pas de pavé. "
                              "Logos : catalogue d'applications d'UV Studio (F4HWN).", st_cap)]
-    s += [Note("Nouveautés de la v7 (18 novembre 2026).",
-               "<b>Neuf nouvelles applications</b> : ChannelBook, CW Mem, CW Mem Edit, CW QSO Auto, CW Trainer, GeoNav, QR Map, Scan 406 et Sonde MRZ (49 en tout). "
-               "<b>Beacon</b> et <b>FoxHunt</b>, qui étaient des fonctions de l'édition FieldOps, sont maintenant des applications de Fusion ; elles émettent au choix en F2A (porteuse modulée par une tonalité) ou en A1A (porteuse manipulée, Morse pur), avec une correction du quartz (XTAL, en ppm), "
-               "et Beacon ne démarre plus tout seul sur une activité PTT ou série de la prise accessoires. <b>Sig Finder</b> : touche 7, sortie série sur l'USB-C des mesures pour un ordinateur (un câble USB branché peut monter le bruit jusqu'à 15 dB). "
-               "<b>EPIRB 406</b> : la lampe clignote après un décodage jusqu'à l'appui sur une touche. <b>Spectrum3D</b> : son et persistance corrigés. Plusieurs applications sont près de la limite de 4 Ko.")]
     s += [H("Applications des utilisateurs"),
           Note("À lire avant d'installer.", "Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. "
                "N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 19 novembre 2026) ; la plupart ont été publiées pour la v6.3.0 : vérifie dans UV Studio qu'elles sont proposées pour ta version ; leurs pavés sont à la fin de cette fiche."),

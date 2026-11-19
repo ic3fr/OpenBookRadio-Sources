@@ -124,16 +124,16 @@ add("presentation.xhtml", page("Introduction", pres), "application/xhtml+xml", s
 
 # ---------------------------------------------------------------- K17 liste
 rows = []
-for n in c15.ALL:
+for n, _fn in c15.LIST:
     ic = c15._ICON_ID.get(n)
     cell = f'<img src="{img("ic", ic, IMG + f"app_{ic}.png")}" alt=""/>' if ic and os.path.exists(IMG + f"app_{ic}.png") else ""
     em = " <b>(TX)</b>" if ("(TX)" not in n) and n in c15.TX_EXTRA else ""
-    rows.append(f'<tr><td class="ic">{cell}</td><td><b>{html.escape(c15._title(n))}</b>{em}</td><td>{rl2x(c15._DETAIL[n][0])}</td></tr>')
+    rows.append(f'<tr><td class="ic">{cell}</td><td><b>{html.escape(c15._title(n))}</b>{em}</td><td>{rl2x(_fn)}</td></tr>')
 k17 = ("<h1>Sheet K17 · Overlay apps: alphabetical list</h1>"
        "<p>Since v7, the apps are part of Fusion: they are started with <b>F + 7</b>, after setting the receive VFO. They are listed here in alphabetical order; "
        "the following pages show each one with its screen, keys and role.</p>"
        '<table><tr><th></th><th>App</th><th>Function</th></tr>' + "".join(rows) + "</table>"
-       "<p class=\"small\">The catalog also has games (Breakout, Hell Maze, Minesweeper, Rapid Roll, Snake, Sokoban, Space Impact, Tetris) and graphics demos (Cube3D, Plasma), not described here. Logos: UV Studio app catalog (F4HWN).</p>")
+       "<p class=\"small\">The 49 official v7.0.0 apps (Sonde M10, M20 and RS41 are three apps on one line). Games and graphics demos have no page of their own. Logos: UV Studio app catalog (F4HWN).</p>")
 rows = "".join(f"<tr><td><b>{html.escape(c[1])}</b> {c[3]}</td><td>{html.escape(c[2])}</td><td>{rl2x(c[4])}</td></tr>" for c in c15.COMMUNITY)
 k17 += ("<h2>User apps</h2>"
         "<div class=\"note\"><p><b>Read before installing.</b> These apps come from the “fusion-community” repository (Community tab of UV Studio). They are offered by their authors and <b>are not checked by F4HWN</b>. "
