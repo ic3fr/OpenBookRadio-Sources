@@ -244,3 +244,8 @@
 ## 19/11/2026 soir · liveearthviewer.com (demande de l'auteur)
 - K17 : jeux retirés de la liste (règle permanente), démonstrations gardées ; « Applications des utilisateurs » sur une nouvelle page.
 - Ajouts : fiche 2 « Écouter avec le récepteur d'un autre : KiwiSDR et WebSDR » ; fiche 1 : ligne « Éruptions (rayons X) » (échelle R de la NOAA) et calendrier des essaims de météores (IMO) ; fiche 42 : SatNOGS détaillé ; fiche 22 : tableau « Stations de lancement autour de la France » (annuaire SondeHub via liveearthviewer.com/balloons) et ligne LiveEarthViewer dans « Suivre et récupérer ». Page 20 garde le lien NanoVNA.
+
+## À faire à la release V7 (demandé le 19/11/2026, après l'AIO V6.99)
+- Fusionner la fiche K05 (puce FM Beken BK1080) dans la K04, et trouver un autre titre que « Puces de l'UV-K » (proposés : « L'électronique de l'UV-K », « Composants de l'UV-K », « Circuits de l'UV-K »). Renuméroter K06 à K19 → K05 à K18, renvois, index, anglais.
+- K02 (page 238 de l'AIO V6.99) : revoir le schéma multiboot_map.png pour montrer la zone de ressources de 16 Ko de chaque emplacement (v7 : polices, textes des menus, QR codes), à côté de la banque de configuration.
+- À chaque relevé : si une application overlay pour le Si4732 existe, la citer dans la fiche du firmware modifié Si4732 (K16) et dans K06. Déjà trouvée : HF Receiver 1.2.4 (Kosta, fusion-community), qui reprend l'application FM pour piloter le Si4732 (code d'erreur sur une radio non modifiée) ; elle n'est citée qu'en K17 pour l'instant.
