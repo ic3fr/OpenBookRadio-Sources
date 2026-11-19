@@ -6,7 +6,7 @@ def body():
     s = []
     s += [H("Touches de l'UV-K1 / UV-K5 V3 selon le firmware")]
     s += [Note("Comment lire.",
-               "<b>Long</b> = appui long ; <b>F +</b> = touche F (ou F #) puis la touche. Fusion est la base : Labs en est une édition expérimentale, GOGUFW et NR7Y CW en dérivent, Falcon en reprend la logique avec ses ajouts. "
+               "<b>Long</b> = appui long ; <b>F +</b> = touche F (ou F #) puis la touche. Fusion est la base (avec les applications overlay depuis la v7) : GOGUFW et Brass en dérivent, Falcon en reprend la logique avec ses ajouts. "
                "Les actions des touches latérales SK1 et SK2 et de « M Long » sont programmables dans le menu (F1Shrt, F1Long, F2Shrt, F2Long, M Long) : les valeurs ci-dessous sont celles de la documentation. Une flèche UP / DOWN s'appelle LEFT / RIGHT sur UV-K1 selon le réglage SetNav (menu caché 76 / 77)."),
           Sp(3)]
     s += [H("Pavé numérique"), Tab([
@@ -17,7 +17,7 @@ def body():
         ["4 FC", "F + : copie de fréquence et CTCSS ; enregistrer avec M", "Long : change le pas (enregistré dans le canal en mode mémoire). F + : canal prioritaire PRICH4"],
         ["5 NOAA", "Long : en mémoire, cycle de liste de scan (OFF, 1 à 24, ALL) ; en fréquence, plage de scan. F + : analyseur de spectre", "Long : largeur de bande large / étroite (la FM étroite suit SetNFM). F + : menu des applications"],
         ["6 H/M/L", "F + : puissance du canal", "Long : puissance (LOW 1 à 5, MID, HIGH). F + : Sentinel (LIST / BAND / RANGE)"],
-        ["7 VOX", "Long : VOX on/off. F + : Labs : lanceur d'applications", "Long : mode Falcon discret. F + : spectre LIST"],
+        ["7 VOX", "Long : VOX on/off. F + : lanceur d'applications overlay (fiche K11)", "Long : mode Falcon discret. F + : spectre LIST"],
         ["8 R", "Long : reverse (TX sur la fréquence RX). F + : rétroéclairage manuel on/off", "Long : squelch 1 à 9. F + : spectre BAND"],
         ["9 Call", "Long : canal d'appel. F + : fin du rétroéclairage manuel", "Long : rétroéclairage. F + : spectre RANGE"],
         ["0 FM", "F + : radio FM broadcast", "Long : modulation FM, AM, USB. F + : radio FM broadcast"],
@@ -46,7 +46,7 @@ def body():
         ["PTT · EXIT", "Émet selon l'option PTT (CHANNEL ou LAST RX) · retour au VFO"],
         ["MENU · long MENU", "Sélections de listes ou bandes · page des paramètres"],
     ], [1.6, 6.4])]
-    s += [H("Sonic V75 : touches différentes"), Tab([
+    s += [H("Sonic V76 : touches différentes"), Tab([
         ["Écran principal (L = appui long)", "Action"],
         ["L0 · L1 · L2", "MR : copie le canal vers le VFO · squelch plus fort · largeur de bande"],
         ["L3 · L4 · L5", "Modulation AM / FM / USB · puissance L / M / H · pas"],
@@ -67,7 +67,7 @@ def body():
         ["Dans l'historique", "1 : scanne l'historique · 2 : enregistre sur un canal libre · 3 : supprime · 5 : menu · 6 : close call · 8 : sauvegarde en flash"],
     ], [2.6, 5.4]), Sp(2),
         P("Sonic : réinitialisation complète en allumant avec PTT + SK2 maintenus (écran d'avertissement, tenir 4 secondes). LED rouge en émission, verte en réception, jaune clignotante pendant un scan ou un close call.", st_cap)]
-    s += [H("Labs : applications (F + 7)"), Tab([
+    s += [H("Fusion : applications (F + 7)"), Tab([
         ["Application", "Touches principales"],
         ["Sig Finder (fiche 45)", "1 : FOLLOW / SWEEP · 2 : mode audio · 3 : atténuation · 4 : atténuation auto · 5 : vitesse de décroissance · M : remise à zéro · maintenir F : verrouille · EXIT : quitte"],
         ["ATIS RX (fiche 19)", "UP / LEFT et DOWN / RIGHT : station plus récente / plus ancienne · 1 : haut-parleur · 2 : efface · EXIT : quitte"],
@@ -81,5 +81,5 @@ def body():
         ["8 R", "Cross-mode SSB : émission décalée de la tonalité (CWfreq)"],
     ], [2, 6])]
     s += [Sp(3), Note("À compléter.",
-                      "GOGUFW : raccourcis dans la fiche K14. Fusion : les touches détaillées du spectre ne sont pas reprises ici. Les touches de Labs dépendent de la version de l'application installée. Sources : wiki F4HWN (Button functions), guide utilisateur Falcon (à vérifier sur la 3.0), manuel Sonic V72, documentation NR7Y CW.")]
+                      "GOGUFW : raccourcis dans la fiche K14. Fusion : les touches détaillées du spectre ne sont pas reprises ici. Les touches des applications dépendent de la version de l'application installée. Sources : wiki F4HWN (Button functions), guide utilisateur Falcon (à vérifier sur la 3.0), manuel Sonic V72, documentation NR7Y CW.")]
     return s

@@ -21,13 +21,14 @@ def story():
         ["Outil", "Radio dans quel état", "Ce qu'il fait"],
         ["Live Viewer", "Allumée normalement", "Affiche l'écran de la radio (128 × 64) sur l'ordinateur, avec un clavier virtuel UV-K1 ou UV-K5 V3 ; capture d'écran. Il ne peut pas faire émettre la radio."],
         ["Journal RF", "Allumée normalement", "Sessions de réception et d'émission en direct (fréquence, durée, niveau, batterie) ; export des 512 dernières activités en CSV."],
-        ["Flash Firmware", "Mode DFU", "Installe un firmware du catalogue (éditions stables F4HWN ; plus de version de développement ni de firmware d'origine depuis la 2.6.0) ou un fichier .bin ; propose le pilote CHIRP de la version."],
+        ["Flash Firmware", "Mode DFU", "Installe un firmware du catalogue (éditions stables F4HWN) ou un fichier .bin, puis, en v7, reconnecte la radio en mode normal et écrit ses <b>ressources</b> (polices, textes des menus, QR codes) après avoir vérifié qu'elles vont avec l'image ; propose le pilote CHIRP de la version. Ne débranche rien avant la fin des deux étapes."],
+        ["Install firmware assets", "Allumée normalement", "Réécrit seulement les ressources d'un firmware v7 si l'étape a été coupée : choisis le même .bin. Sans elles, textes et caractères restent vides."],
         ["Firmware Slots", "Allumée normalement", "Gère les emplacements multiboot 1 à 4 : écrire un firmware, le nommer (15 caractères), effacer le firmware ou sa configuration (fiche K02)."],
         ["Calibration", "Allumée normalement", "Sauvegarde et restauration de la calibration. À n'utiliser qu'avec la même radio."],
         ["Logo de démarrage", "Allumée normalement", "Lire, convertir et écrire l'image affichée à l'allumage."],
-        ["Apps", "Labs, allumée", "Installe et retire les applications overlay : catalogue officiel de la version, onglet Community (fiche K17) ou fichier .app ; lien vers le manuel de chaque application."],
-        ["External Flash", "Labs 6.1.0 ou plus", "Sauvegarde complète de la mémoire flash externe (2 Mio) et restauration ; la calibration de la radio est toujours préservée."],
-        ["Factory reset", "Labs, puis DFU", "Retour guidé au firmware Quansheng d'origine pour l'UV-K1 ou l'UV-K5 V3."],
+        ["Apps", "Fusion, allumée", "Installe, met à jour, range, renumérote et retire les applications overlay dans les 64 emplacements : vue Installed et vue Catalog (recherche, catégories Radio & signals, Tools, Games, Demos, Other ; catalogue de la version choisi tout seul), onglet Community (fiche K17) ou fichier .app ; lien vers le manuel de chaque application."],
+        ["External Flash", "Service, allumée", "Sauvegarde complète de la mémoire flash externe (2 Mio) et restauration ; la calibration de la radio est toujours préservée."],
+        ["Factory reset", "Service, puis DFU", "Retour guidé au firmware Quansheng d'origine pour l'UV-K1 ou l'UV-K5 V3."],
     ], [1.4, 1.5, 5.1])]
     s += [H("Entrer en mode DFU (pour flasher)")]
     s += [P("Radio éteinte, <b>maintiens PTT</b> et allume-la sans relâcher ; relâche PTT, puis branche (ou rebranche) le câble. L'écran reste noir : c'est normal. "
@@ -41,12 +42,12 @@ def story():
     ], [2.0, 3.4, 2.6])]
     s += [H("Nouveautés des versions 2.4.0 à 2.6.0")]
     s += Bul([
-        "<b>2.6.0</b> : le catalogue de Flash Firmware ne propose plus que les éditions stables F4HWN. La version de développement et le firmware Quansheng d'origine en sont retirés : pour revenir au firmware d'usine, passe par <b>Factory reset</b> (Labs).",
+        "<b>2.6.0</b> : le catalogue de Flash Firmware ne propose plus que les éditions stables F4HWN. La version de développement et le firmware Quansheng d'origine en sont retirés : pour revenir au firmware d'usine, passe par <b>Factory reset</b> (édition Service en v7).",
         "<b>2.5.0</b> : après un flash, UV Studio attend que la radio redémarre et la retrouve tout seul. Si le navigateur demande « Sélectionner la radio », choisis son port USB (absente de la liste : débranche et rebranche le câble). Si elle ne répond pas, éteins-la puis rallume-la normalement, sans PTT.",
         "Un firmware <b>v7</b> ne peut s'installer dans un emplacement multiboot que si le firmware principal est déjà en 7.0 ou plus : UV Studio le bloque et le signale.",
         "Les pavés d'applications affichent un lien vers le manuel de l'application.",
         "Flash Map (application) montre aussi les registres de sécurité de la flash.",
-        "UV Studio est déjà prêt pour la V7 : il gère <b>64 emplacements d'applications</b> avec un firmware 7.0 ou plus (48 avant), installe la zone de données du firmware (polices, textes des menus) avec l'image, "
+        "<b>Avec la v7</b> (même numéro 2.6.0, mis à jour le 18 novembre 2026) : UV Studio gère <b>64 emplacements d'applications</b> (48 avant), installe les ressources du firmware (polices, textes des menus) après l'image, "
         "et contrôle le <b>niveau d'API</b> de chaque application (niveau 4 pour la V7 : fiche K11). Une application trop récente pour le firmware est refusée avec un message.",
     ])
     s += [H("Si ça ne marche pas")]
@@ -56,9 +57,10 @@ def story():
         ["Le flash ne démarre pas", "La radio doit être en mode DFU (écran noir), pas allumée normalement"],
         ["Les autres outils ne répondent pas", "Ils demandent la radio allumée normalement, pas en DFU"],
         ["Après un flash, « Sélectionner la radio »", "Clique et choisis le port USB de la radio ; si elle ne répond pas, éteins-la et rallume-la normalement (sans PTT)"],
-        ["Une application refuse de s'installer", "Choisis le catalogue de la version du firmware installé ; réinstalle les applications après une mise à jour"],
+        ["Une application refuse de s'installer", "La radio doit être sous Fusion (pas Service) ; choisis le catalogue de la version du firmware installé ; réinstalle les applications après une mise à jour"],
+        ["Après un flash v7, menus vides ou caractères manquants", "Les ressources n'ont pas été écrites : radio allumée normalement, même .bin, Install firmware assets"],
     ], [2.4, 5.6])]
-    s += [P("Source : manuel F4HWN (armel.github.io/manual, page UV Studio) et UV Studio 2.6.0, vérifiés le 6 novembre 2026. Les outils évoluent avec chaque version : le panneau Help de l'application donne les raccourcis à jour.", st_cap)]
+    s += [P("Source : manuel F4HWN (armel.github.io/manual, page UV Studio) et UV Studio 2.6.0, vérifiés le 19 novembre 2026 (wiki F4HWN, page UV Studio, et notes de version 7.0.0). Les outils évoluent avec chaque version : le panneau Help de l'application donne les raccourcis à jour.", st_cap)]
     import ckit as _ckit
     s += _ckit.story()
     return s

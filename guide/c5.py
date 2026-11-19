@@ -67,7 +67,7 @@ def story():
     ])
     s += [H("Avec l'UV-K1 / UV-K5 V3")]
     s += Bul([
-        "Le firmware Labs propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K17), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K17) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
+        "Fusion (F4HWN v7) propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K17), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K17) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
         "Sans application, la radio sert à entendre la sonde : FM étroite, fréquence relevée sur SondeHub, signal de type « sifflement » à bande étroite. Le décodage complet se fait avec la clé SDR et auto_rx.",
     ])
     s += [H("La télémétrie"), Img("p37_1.png", width=FW * 0.9), Sp(3),

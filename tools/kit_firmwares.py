@@ -67,12 +67,12 @@ def no_game(rel):
 SRC = []   # (dossier du kit, dépôt, révision, nombre de fichiers)
 FW = os.path.join(KIT, "Firmwares"); AP = os.path.join(KIT, "Apps"); CH = os.path.join(KIT, "CHIRP"); OU = os.path.join(KIT, "Outils")
 
-# 1. F4HWN : Fusion, Labs, FieldOps, Transfer, SA818, toutes versions publiées ; applications de chaque version
+# 1. F4HWN : éditions de la dernière version (v7 : Fusion et Service ; v6 : Fusion, Labs, FieldOps, Transfer) ; applications de cette version
 tmp, rev = fetch("armel/uv-k1-k5v3-firmware-custom", ["/LICENSE", "/NOTICE", "/archive/*.bin", "/archive/*.png", "/archive/apps/"])
 d = os.path.join(FW, "F4HWN"); lic(tmp, d)
 arch = [f for f in os.listdir(os.path.join(tmp, "archive")) if f.endswith(".bin") and "quansheng" not in f and "development" not in f]
 vmax = max((re.search(r"v(\d+\.\d+\.\d+)\.bin$", f).group(1) for f in arch if re.search(r"v\d+\.\d+\.\d+\.bin$", f)), key=vkey)
-keep_f = {f for f in arch if f.endswith("v" + vmax + ".bin")}   # Fusion, Labs, FieldOps, Transfer de la dernière version
+keep_f = {f for f in arch if f.endswith("v" + vmax + ".bin")}   # toutes les éditions de la dernière version (v7.0.0 : Fusion et Service)
 n = copy(os.path.join(tmp, "archive"), d, lambda r: r in keep_f)
 SRC.append(("Firmwares/F4HWN", "armel/uv-k1-k5v3-firmware-custom (archive, v" + vmax + ")", rev, n))
 d = os.path.join(AP, "F4HWN"); lic(tmp, d)

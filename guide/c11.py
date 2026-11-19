@@ -4,10 +4,10 @@ from lib import *
 
 def story():
     s = []
-    s += Fiche("32", 7, "32", "Applications overlay : touches", "Pense-bête des touches de chaque application, d'après le wiki F4HWN Labs", "vérifié en ligne")
+    s += Fiche("32", 7, "32", "Applications overlay : touches", "Pense-bête des touches de chaque application, d'après le wiki F4HWN", "vérifié en ligne")
     s += [Note("Lecture.",
                "Lancer une application : <b>F + 7</b>, après avoir réglé le VFO de réception (modulation et fréquence). <b>NAV</b> = UP / DOWN sur UV-K5 V3, LEFT / RIGHT sur UV-K1. <b>F puis X</b> = appuyer sur F puis sur la touche : en général l'action inverse. "
-               "<b>EXIT</b> quitte toutes les applications. Beaucoup demandent le firmware 6.3.0 ou plus (Labs) et la version d'application correspondante, installée avec UV Studio. Seules les touches documentées sont listées : les autres n'ont pas d'action connue."),
+               "<b>EXIT</b> quitte toutes les applications. Elles demandent Fusion v7 et la version d'application publiée avec elle, installée avec UV Studio. Seules les touches documentées sont listées : les autres n'ont pas d'action connue."),
           Sp(3)]
 
     def T(title, rows):
@@ -29,7 +29,7 @@ def story():
         ["POCSAG RX", "NAV : défile, puis page suivante · * : vue compacte · 1 : audio brut · 2 : efface · 3 : détails ou statistiques · 4 : conserve les pages à tonalité seule (FM large, 10 pages)"],
     ])
     s += T("Radiosondes", [
-        ["Sonde M10, M20, RS41", "1 : haut-parleur · 2 (F puis 2) : +5 / -5 kHz, ±50 kHz · 3 (F puis 3) : atténuation suivante / précédente · 4 : retour à la fréquence du VFO · 5 : bip de décodage · 7 : position en QR code (QR Map, version 0.8 de la branche v7) · EXIT : restaure le VFO. M10 : trames standard 0x9F seulement ; RS41 : ni température, ni humidité, ni pression, et signal propre nécessaire (pas de correction d'erreurs) ; la version 0.8 décode aussi les RS41 à carte RSM415 (firmware 20701), lancées par exemple à Sofia depuis avril 2026"],
+        ["Sonde M10, M20, RS41", "1 : haut-parleur · 2 (F puis 2) : +5 / -5 kHz, ±50 kHz · 3 (F puis 3) : atténuation suivante / précédente · 4 : retour à la fréquence du VFO · 5 : bip de décodage · 7 : position en QR code (QR Map, depuis la v7) · EXIT : restaure le VFO. M10 : trames standard 0x9F seulement ; RS41 : ni température, ni humidité, ni pression, et signal propre nécessaire (pas de correction d'erreurs) ; la version 0.8 décode aussi les RS41 à carte RSM415 (firmware 20701), lancées par exemple à Sofia depuis avril 2026"],
         ["GeoNav", "M dans une application de sonde (M10, M20 ou RS41) ouvre GeoNav ; EXIT revient à la sonde. Position « maison » prise dans APRS Edit. La réception est en pause pendant GeoNav"],
     ])
     s += T("APRS et KISS", [

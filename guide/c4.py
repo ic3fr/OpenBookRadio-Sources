@@ -87,8 +87,8 @@ def story():
               ["Contenu", "Position, route, vitesse, données du navire", "Identité seule (indicatif ou MMSI codé)"],
           ], [1.2, 3, 3.8]), Sp(2),
           P("La rafale est bâtie sur la signalisation DSC, mais sur le canal vocal. Les chiffres de modulation proviennent de sources générales (encyclopédie) et non de la documentation de l'application : à vérifier.", st_cap)]
-    s += [H("ATIS RX sur UV-K1 / UV-K5 V3 (édition Labs)"),
-          P("L'application ATIS RX du firmware expérimental Labs décode cette rafale directement sur la radio. Installe la version correspondant au firmware avec UV Studio (fiche K03), puis lance-la par <b>F + 7</b>. Choisis d'abord un canal de travail des voies navigables, en FM."),
+    s += [H("ATIS RX sur UV-K1 / UV-K5 V3 (application de Fusion)"),
+          P("L'application ATIS RX de Fusion (F4HWN v7) décode cette rafale directement sur la radio. Installe la version correspondant au firmware avec UV Studio (fiche K03), puis lance-la par <b>F + 7</b>. Choisis d'abord un canal de travail des voies navigables, en FM."),
           Sp(3), Tab([
               ["Élément", "Détail"],
               ["Décodage", "Identité à dix chiffres ; indicatif et pays reconstitués quand c'est possible. L'identité décodée fait foi, la reconstitution est un confort"],

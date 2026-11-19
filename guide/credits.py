@@ -5,9 +5,9 @@ from lib import *
 from reportlab.platypus import PageBreak, Flowable
 
 PROJETS = [
-    ("Firmwares Fusion, Labs, Multiboot", "Armel (F4HWN) et muzkr"),
+    ("Firmwares Fusion, Service, Multiboot, K1Viewer", "Armel (F4HWN) et muzkr"),
     ("Firmwares Sonic, GOGUFW, Brass", "Robby69400 ; Gogu-Qs ; NR7Y"),
-    ("Applications des utilisateurs (Labs)", "atakusi, SP6HAX, DO7OO, Maciekbac, WRCX212"),
+    ("Applications des utilisateurs (fusion-community)", "atakusi, SP6HAX, DO7OO, Maciekbac, WRCX212, Bob Strijk, Alex, BernieMad, Claudiu Panga, MBHG, Nosen92, M3COL, Kosta, anthony m7taw"),
     ("CHIRP", "Dan Smith (KK7DS)"),
     ("acarsdec", "Thierry Leconte (F4ICR)"),
     ("Radiosondes : auto_rx et SondeHub", "Mark Jessop (VK5QI)"),

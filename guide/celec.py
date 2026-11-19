@@ -92,7 +92,7 @@ def f40():
         "<b>4 anneaux</b> : deux chiffres, le multiplicateur, la tolérance. Jaune, violet, rouge, or = 47 × 100 = <b>4,7 kΩ</b> à 5 %. Marron, noir, orange, or = <b>10 kΩ</b>.",
         "<b>5 anneaux</b> (résistances à 1 %) : trois chiffres puis le multiplicateur. Marron, noir, noir, rouge, marron = 100 × 100 = <b>10 kΩ</b> à 1 %.",
         "<b>Dans quel sens lire ?</b> L'anneau de tolérance (or, argent ou marron) est un peu à l'écart des autres. En cas de doute, mesure au multimètre (fiche 61).",
-        "L'application <b>Resistor</b> de l'édition Labs fait la conversion sur la radio (fiche K17).",
+        "L'application <b>Resistor</b> de Fusion fait la conversion sur la radio (fiche K17).",
     ])
     s += [H("Séries normalisées, puissance et marquage")]
     s += [Tab([

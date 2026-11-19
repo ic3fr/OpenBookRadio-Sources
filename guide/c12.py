@@ -9,9 +9,9 @@ def story():
     s = []
     s += Fiche("k09", 8, "K09", "UV-K1 : touches et applications overlay", "Fonctions des touches selon le firmware, puis liste et touches des applications overlay (sans les jeux)", "vérifié en ligne")
     s += c10.body()
-    s += [PageBreak(), H("Applications overlay (Labs)")]
+    s += [PageBreak(), H("Applications overlay (Fusion)")]
     s += [Note("Lecture.",
-               "L'édition Labs de F4HWN se lance avec <b>F + 7</b> et ouvre des applications installées par UV Studio (fiche 3). Règle d'abord le VFO de réception (modulation, fréquence), puis lance l'application. Elles demandent en général le firmware 6.3.0 ou plus et la version d'application qui correspond. "
+               "Le lanceur d'applications de Fusion (F4HWN v7) s'ouvre avec <b>F + 7</b> et ouvre des applications installées par UV Studio (fiche 3). Règle d'abord le VFO de réception (modulation, fréquence), puis lance l'application. Elles demandent la version d'application publiée avec le firmware. "
                "<b>NAV</b> = UP / DOWN sur UV-K5 V3, LEFT / RIGHT sur UV-K1. <b>F puis X</b> = F puis la touche, en général l'action inverse. <b>EXIT</b> quitte toutes les applications. "
                "Les applications marquées « émission » envoient un signal : indicatif radioamateur ou usage autorisé obligatoire. Seules les touches documentées sont listées. Les jeux ne sont pas repris."),
           Sp(3)]

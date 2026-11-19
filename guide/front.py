@@ -16,7 +16,7 @@ FICHES = [
     (6, [('30', '30', 'Modes DATA HF'), ('31', '31', 'WSPR et balises de propagation'), ('32', '32', "NBEMS : messages et formulaires d'urgence sans Internet"), ('33', '33', 'RTTY'), ('34', '34', 'Selcall CCIR'), ('35', '35', "ALE : l'appel automatique en ondes courtes"), ('36', '36', 'APRS'), ('37', '37', 'KISS TNC'), ('38', '38', 'SSTV'), ('39', '39', 'Fax météo'), ('40', '40', 'Signaux horaires : l\'heure exacte par radio'), ('41', '41', 'Images dans le waterfall'), ('42', '42', 'Satcom'), ('43', '43', 'SigID'), ('44', '44', 'Radars, sondeurs et parasites'), ('45', '45', 'Sig Finder'), ('46', '46', 'POCSAG : les messageurs'), ('47', '47', 'Voix numérique : DMR, D-STAR, Fusion, M17…'), ('48', '48', "Communiquer sous l'eau"), ('49', '49', 'Radioastronomie et radio naturelle VLF'), ('50', '50', 'Décodeurs : quel logiciel pour quel mode')]),
     (7, [('51', '51', 'Morse, alphabet, codes Q et CB, préfixes')]),
     (11, [('52', '52', 'Formules de base'), ('53', '53', 'Circuits RLC : la résonance'), ('54', '54', 'Symboles électroniques : lire un schéma'), ('55', '55', 'Logique et numération : binaire, hexadécimal, ASCII'), ('56', '56', 'Résistances'), ('57', '57', 'Condensateurs'), ('58', '58', 'Tores et bobines'), ('59', '59', 'Diodes et transistors'), ('60', '60', 'Ponts de diodes'), ('61', '61', 'Mesurer'), ('62', '62', 'Souder et outils'), ('63', '63', 'Récupérer des composants'), ('64', '64', 'Utiliser le NanoVNA')]),
-    (9, [('k01', 'K01', "Commandes extérieures de l'UV-K1"), ('k02', 'K02', 'Multiboot : plusieurs firmwares dans la même radio'), ('k03', 'K03', 'Les firmwares du guide : choisir, flasher, sauvegarder'), ('k04', 'K04', "Puces de l'UV-K"), ('k05', 'K05', 'Puce FM Beken BK1080'), ('k06', 'K06', 'Récepteur Si4732 : la modification'), ('k07', 'K07', 'Quel outil pour quelle fiche'), ('k08', 'K08', 'Analyseur de spectre (F + 5)'), ('k09', 'K09', 'Firmware Fusion (F4HWN)'), ('k10', 'K10', 'Menu de la radio : tous les réglages'), ('k11', 'K11', 'Firmware Labs (F4HWN) : applications overlay'), ('k12', 'K12', 'Firmware Falcon'), ('k13', 'K13', 'Firmware Sonic (Robby69400)'), ('k14', 'K14', 'Firmware GOGUFW'), ('k15', 'K15', 'Firmware Brass / NR7Y CW'), ('k16', 'K16', 'Firmware F4HWN Si4732 (IOTCU)'), ('k17', 'K17', 'Overlay : toutes les applications'), ('k18', 'K18', 'M5Stack et K1Viewer : un écran déporté'), ('k19', 'K19', 'Module Bluetooth de la carte Si4732')]),
+    (9, [('k01', 'K01', "Commandes extérieures de l'UV-K1"), ('k02', 'K02', 'Multiboot : plusieurs firmwares dans la même radio'), ('k03', 'K03', 'Les firmwares du guide : choisir, flasher, sauvegarder'), ('k04', 'K04', "Puces de l'UV-K"), ('k05', 'K05', 'Puce FM Beken BK1080'), ('k06', 'K06', 'Récepteur Si4732 : la modification'), ('k07', 'K07', 'Quel outil pour quelle fiche'), ('k08', 'K08', 'Analyseur de spectre (F + 5)'), ('k09', 'K09', 'Firmware Fusion (F4HWN)'), ('k10', 'K10', 'Menu de la radio : tous les réglages'), ('k11', 'K11', 'Fusion (F4HWN) : applications overlay'), ('k12', 'K12', 'Firmware Falcon'), ('k13', 'K13', 'Firmware Sonic (Robby69400)'), ('k14', 'K14', 'Firmware GOGUFW'), ('k15', 'K15', 'Firmware Brass / NR7Y CW'), ('k16', 'K16', 'Firmware F4HWN Si4732 (IOTCU)'), ('k17', 'K17', 'Overlay : toutes les applications'), ('k18', 'K18', 'M5Stack et K1Viewer : un écran déporté'), ('k19', 'K19', 'Module Bluetooth de la carte Si4732')]),
     (12, [('p01', 'P01', 'UV-K10 Pro : première annexe, à compléter')]),
     (10, [('diy01', 'DIY01', "Antennes à fabriquer : vue d'ensemble"), ('diy02', 'DIY02', 'Baluns et ununs'), ('diy03', 'DIY03', 'Dipôle en V'), ('diy04', 'DIY04', "Verticale quart d'onde"), ('diy05', 'DIY05', 'J-pole'), ('diy06', 'DIY06', 'Fil demi-onde (EFHW)'), ('diy07', 'DIY07', 'CJU (boucle et tige)'), ('diy08', 'DIY08', 'IOio (EA4CYQ)'), ('diy09', 'DIY09', "SATCOM d'EA1HBX"), ('diy10', 'DIY10', 'Turnstiles I6IBE et TarSat STE'), ('diy11', 'DIY11', 'Radio AM de survie : diode et transistor'), ('diy12', 'DIY12', 'Radio multibande : AM, ondes courtes, BLU et CW'), ('diy13', 'DIY13', 'Radio FM / AM / OC avec Si4732 et ESP32'), ('diy14', 'DIY14', "M5Stack : des modules ESP32 prêts à l'emploi"), ('diy15', 'DIY15', 'ATS Mini (V4) : récepteur Si4732 et firmwares'), ('diy16', 'DIY16', 'Alimentation autonome : batteries et solaire'), ('diy17', 'DIY17', 'Batterie 12 V avec des cellules 18650'), ('diy18', 'DIY18', 'Paddle CW à fabriquer'), ('diy19', 'DIY19', 'Pont de mesure du ROS'), ('diy20', 'DIY20', 'Câble de programmation pour UV-K1 et UV-K5 V3'), ('diy21', 'DIY21', 'Hydrophone à fabriquer')]),
 ]
@@ -66,7 +66,7 @@ INDEX = [
     ('MeshCore', ['25']),
     ('LoRa', ['24', '25', '13']),
     ("Touches de l'UV-K1 et de l'UV-K5 V3 par firmware", ['K09', 'K12', 'K13', 'K15']),
-    ('Applications overlay Labs (liste, pavés)', ['K11', 'K17']),
+    ('Applications overlay de Fusion (lanceur F + 7, liste, pavés)', ['K11', 'K17']), ('AirCopy, Beam : copier une radio (édition Service)', ['K09']), ('F4HWN v7 : installer, ressources, RESET ALL', ['K09', '8']),
     ('KISS, TNC', ['37']),
     ('Antennes : tailles à utiliser', ['1']),
     ('Radio DIY, radio de survie, radio à fabriquer', ['DIY11', 'DIY12', 'DIY13', 'DIY15']),
@@ -87,7 +87,7 @@ INDEX = [
     ('DSC', ['20']),
     ('FT8, FT4, PSK31', ['30']),
     ('Fax météo (radiofax)', ['39']),
-    ('Firmwares (Fusion, Labs, Brass, Falcon, Sonic, GOGUFW)', ['K03']),
+    ('Firmwares (Fusion, Service, Brass, Falcon, Sonic, GOGUFW)', ['K03']),
     ('ILS', ['18']),
     ('Indicatifs radioamateur', ['51']),
     ('Images dans le spectre', ['41']),
@@ -358,14 +358,14 @@ def story_book():
         "<b>Chapitre 10 : DIY, antennes, radios, énergie (fiches DIY01 à DIY21)</b> : ce qu'on peut fabriquer, de l'antenne à la batterie, et les modules M5Stack (fiche DIY14).",
         "<b>Rubrique R : Réglementation et émission (fiches R01 et R02)</b>, après le chapitre 10. <b>Elle dépend du pays</b> : licences, bandes libres, puissances et procédures changent d'un pays à l'autre ; elle décrit la France. Chacun est libre de la garder ou de la remplacer par celle de son pays ; les autres fiches n'en dépendent pas.",
         "Puis les <b>Crédits</b> et les <b>Notes à la future IA</b>, qui ferment la partie Livre.",
-        "<b>Annexe UV-K1 / UV-K5 V3 (fiches K01 à K19)</b> : la radio, ses firmwares (Fusion, Labs, Sonic, GOGUFW, Brass, Falcon…), le menu, les applications overlay, K1Viewer et le Bluetooth.",
+        "<b>Annexe UV-K1 / UV-K5 V3 (fiches K01 à K19)</b> : la radio, ses firmwares (Fusion, Service, Sonic, GOGUFW, Brass, Falcon…), le menu, les applications overlay, K1Viewer et le Bluetooth.",
         "<b>Annexe Manuels (M01 à M07)</b> : les manuels d'origine de Sonic, GOGUFW, Brass, Falcon et Karina, la notice de l'antenne TarSat et le tutoriel IOTCU, traduits en français.",
         "<b>Annexe UV-K10 Pro</b> : à venir. Elle rejoindra ce fichier comme quatrième partie si des firmwares open source sortent pour cette radio.",
         "Les annexes ne se lisent pas sans le livre : elles y renvoient pour les bases. Le livre, lui, se lit seul.",
     ])
     s += [H("Deux outils pour tout le guide")]
     s += Bul([
-        "<b>UV-K1 et UV-K5 V3</b> et leurs firmwares open source (Fusion, Labs, Brass, Falcon, Sonic, GOGUFW) : écoute VHF/UHF, HF avec le Si4732, applications embarquées. Voir la fiche 3 et l'annexe UV-K1 / UV-K5 V3 (fiches K01 à K16).",
+        "<b>UV-K1 et UV-K5 V3</b> et leurs firmwares open source (Fusion, Service, Brass, Falcon, Sonic, GOGUFW) : écoute VHF/UHF, HF avec le Si4732, applications embarquées. Voir la fiche 3 et l'annexe UV-K1 / UV-K5 V3 (fiches K01 à K19).",
         "<b>Clé RTL-SDR</b> : tout ce qui demande un décodage (ADS-B, ACARS, AIS, radiosondes, rtl_433, satellites). Voir les fiches 3, 15, 16, 19, 22, 23 et 42.",
     ])
     s += [H("Par où commencer")]

@@ -12,7 +12,7 @@ OUI, NON, NSP = "oui", "non", "?"
 def l01():
     s = Fiche("l01", CH, "L01", "Quel firmware pour quoi ? Les compatibilités",
               "Tous les firmwares connus pour UV-K1 et UV-K5 V3, ce qu'ils font, et s'ils vont avec le multiboot et les applications de Fusion",
-              "relevé le 15 novembre 2026")
+              "relevé le 19 novembre 2026")
     s += [Note("Pourquoi ce livret.",
                "Le livre principal ne détaille que les firmwares de la famille <b>F4HWN</b> et ceux qui s'installent dans son <b>multiboot</b>. Il en existe beaucoup d'autres. "
                "Ce livret les recense pour <b>éviter les bêtises</b> : flasher un firmware qui efface ton multiboot, perdre tes applications, ou mettre sur ta radio un firmware fait pour une autre version de carte. "
@@ -25,12 +25,11 @@ def l01():
     s += [CondPageBreak(60 * mm), H("Dans le livre principal")]
     s += [Tab([
         ["Firmware", "Ce qu'il fait", "Multiboot", "Applications Fusion"],
-        ["Fusion, FieldOps, Transfer (F4HWN)", "la référence : spectre, Full Watch, APRS… (fiche K09)", "oui (c'est lui qui le fournit)", "Labs : oui ; Fusion : selon l'édition"],
-        ["Labs (F4HWN)", "édition des applications overlay (fiche K11)", "oui", "oui"],
+        ["Fusion et Service (F4HWN v7)", "la référence : spectre, Full Watch, APRS, applications overlay (fiches K09 et K11) ; Service pour copier une radio (AirCopy) et entretenir la flash", "oui (c'est lui qui le fournit)", "Fusion : oui ; Service : non"],
         ["GOGUFW (Gogu-Qs)", "Messenger, HEARD, Range Check (fiche K14)", "oui", "oui (API 3 officielle + extension GOGU)"],
         ["Brass (NR7Y)", "CW complète, manipulateur iambique, paddle (fiche K15)", "oui (depuis v2.0)", "oui (F + 7, depuis v2.0)"],
         ["F4HWN Si4732 (IOTCU)", "récepteur Si4732 de la carte IOTCU (fiche K16)", "oui (version MB)", NSP],
-        ["Sonic (Robby69400)", "spectre, Ultra Watch, 4000 canaux (fiche K13)", "oui", "non (pas d'applications overlay)"],
+        ["Sonic (Robby69400)", "spectre, Ultra Watch, 4000 canaux (fiche K13) ; V77 SPOC : balayage et décodage POCSAG", "oui", "non (pas d'applications overlay)"],
         ["Falcon 4K", "Sentinel, Full Watch, cascade et zoom du spectre (fiche K12)", "oui", "oui (jusqu'à 64 applications)"],
     ], [2.3, 2.9, 1.3, 1.5])]
     s += [CondPageBreak(70 * mm), H("Les firmwares alternatifs")]
@@ -56,11 +55,11 @@ def l01():
             "sont pour l'UV-K5 V3, l'UV-K1 et les radios à chargeur d'amorçage (bootloader) 7.x ; jamais pour l'UV-K5 V1.")]
     s += [Tab([
         ["Firmware", "Version · date", "Radios", "Où le trouver"],
-        ["Fusion, Labs, FieldOps, Transfer", "6.3.0 · 22 octobre 2026 (branche v7 en préparation)", "UV-K1, UV-K5 V3", "github.com/armel/uv-k1-k5v3-firmware-custom ; UV Studio : armel.github.io/uvstudio"],
+        ["Fusion, Service (F4HWN)", "7.0.0 · 18 novembre 2026 (Labs, FieldOps et Transfer arrêtées)", "UV-K1, UV-K5 V3", "github.com/armel/uv-k1-k5v3-firmware-custom ; UV Studio : armel.github.io/uvstudio"],
         ["GOGUFW", "3.6.3 · 9 novembre 2026", "UV-K1, UV-K5 V3", "github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger"],
         ["Brass (NR7Y)", "v2.0 · 7 novembre 2026", "UV-K1, UV-K5 V3", "github.com/briand/uv-k1-k5v3-firmware-custom"],
-        ["F4HWN Si4732 (IOTCU)", "6.3.0 b02 · 14 novembre 2026", "UV-K1 et UV-K18 avec la carte IOTCU", "k1.iotcu.cn ; pack de Dim0s (IOTCU)"],
-        ["Sonic", "V75 · 4 novembre 2026 (décodeur POCSAG en préparation)", "UV-K1, UV-K5 V3", "github.com/Robby69400/Sonic"],
+        ["F4HWN Si4732 (IOTCU)", "7.0.0 b00 · vue le 19 novembre 2026 (6.3.0 b02 du 14 novembre dans le pack)", "UV-K1 et UV-K18 avec la carte IOTCU", "k1.iotcu.cn ; pack de Dim0s (IOTCU)"],
+        ["Sonic", "V76 · 15 novembre 2026 ; V77 SPOC (POCSAG) · 18 novembre 2026 (décodeur FLEX en préparation)", "UV-K1, UV-K5 V3", "github.com/Robby69400/Sonic"],
         ["Falcon 4K", "3.2.0 · 8 novembre 2026", "UV-K1, UV-K5 V3", "github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3"],
         ["N7SIX (ApeX, ApeXLabs)", "7.6.13 · 14 novembre 2026", "UV-K1, UV-K5 V3", "github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 ; pack de Dim0s (N7SIX)"],
         ["F4HWN 8K (busybin)", "v6.3.0 · 22 octobre 2026", "UV-K1, UV-K5 V3 (version 8 Ko)", "github.com/busybin/uv-k1-k5v3-firmware-f4hwn-8k"],
@@ -99,6 +98,7 @@ def l01():
         ["13 novembre 2026", "KA52M (« K-52 ») détaillé : version 7.5, éditions 2 VFO et 3 VFO, sans lettre, H, D et W ; les applications OURO sont revenues dans le pack ; dépôt des sources de KA52 (igimalek)"],
         ["14 novembre 2026", "N7SIX 7.6.13 : l'édition ApeXLabs lance les applications de Fusion (F + 7) ; KA50 et KA52 archivés, KA52M reste ; liste des applications OURO ; firmware IOTCU 6.3.0 b02 dans le pack"],
         ["15 novembre 2026", "deltafw détaillé : organisation OpenTaiko, éditions prêtes à compiler (dont Survive), version 1.8.7 et messagerie Hermes en préparation ; rien de neuf ailleurs (UV Studio 2.6.0, Fusion 6.3.0 ; Sonic V75, avec un décodeur POCSAG en préparation)"],
+        ["19 novembre 2026", "<b>F4HWN v7.0.0</b> (18 novembre) : deux éditions seulement, Fusion (avec les applications overlay, 64 emplacements, 49 applications) et Service (AirCopy, Beam, sauvegarde de la flash, retour au firmware d'usine) ; Labs, FieldOps et Transfer arrêtées ; flash uniquement avec UV Studio à jour, ressources comprises. Sonic V76 et V77 SPOC (balayage POCSAG). IOTCU 7.0.0 b00. Pack de Dim0s : dossier F4HWN v7.0.0 avec les applications officielles et 22 applications des utilisateurs. Rien de neuf pour GOGUFW, Brass, Falcon (guide revu le 17 novembre), N7SIX, F4HWN 8K, deltafw, Karina, HAWK"],
     ], [2.0, 6.0])]
     return s
 
@@ -139,7 +139,7 @@ def l02():
         ["F4HWN 8K", "github.com/busybin/uv-k1-k5v3-firmware-f4hwn-8k et son outil busybin.github.io/uvstudio-8k-flasher"],
         ["Discussion d'origine (en russe)", "forum 4PDA, sujet 1071343"],
     ], [3.2, 4.8])]
-    s += [Sp(2), P("Relevé du 15 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
+    s += [Sp(2), P("Relevé du 19 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
     s += [Sp(3)] + NotesBox(5)
     return s
 

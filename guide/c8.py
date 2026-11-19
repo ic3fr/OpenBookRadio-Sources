@@ -10,7 +10,7 @@ def story():
     s += Fiche("43", 6, "43", "SigID", "Identifier un signal radio par ses tons (UV-K1, UV-K5 V3)", V)
     s += [Note("En bref.",
                "SigID est une petite application pour l'UV-K1 qui identifie le type de signal reçu (CW, RTTY, NAVTEX, FT8) et l'affiche. Elle ne décode pas le contenu : une fois le mode connu, le décodage se fait sur smartphone ou PC. "
-               "Elle part de la base de l'application SelCall CCIR (overlay Labs F4HWN v6.0.0), qui mesure l'énergie de quelques tons avec l'algorithme de Goertzel sur l'audio échantillonné à 8 kHz. Contrainte principale : 4 Ko maximum une fois compilée."),
+               "Elle part de la base de l'application SelCall CCIR (overlay F4HWN, écrite pour Labs v6.0.0), qui mesure l'énergie de quelques tons avec l'algorithme de Goertzel sur l'audio échantillonné à 8 kHz. Contrainte principale : 4 Ko maximum une fois compilée."),
           Sp(4), Kpi([("4 Ko", "taille maximale"), ("8 kHz", "échantillonnage audio"), ("4 modes", "CW, RTTY, NAVTEX, FT8"), ("Goertzel", "analyse de quelques tons")])]
     s += [H("Quatre signatures à reconnaître"), Img("p54_0.png", width=FW * 0.95),
           P("Schéma illustratif : chaque mode laisse une empreinte différente dans le plan temps / fréquence audio.", st_cap)]
@@ -53,9 +53,9 @@ def story():
     # ------------------------------------------------------------- FICHE 45
     import cdata2
     s += cdata2.radars()
-    s += Fiche("45", 6, "45", "Sig Finder", "Radiogoniométrie sur UV-K1 / UV-K5 V3 (édition Labs)", V)
+    s += Fiche("45", 6, "45", "Sig Finder", "Radiogoniométrie sur UV-K1 / UV-K5 V3 (application de Fusion)", V)
     s += [Note("En bref.",
-               "Sig Finder est une application de l'édition Labs qui aide à trouver la direction d'une porteuse : balise d'une chasse au renard, brouilleur, ou radioralliement à 121,5 / 243 MHz d'une balise de détresse. Son indication principale n'est pas le niveau absolu mais le nombre de dB sous le niveau le plus fort récent. "
+               "Sig Finder est une application overlay de Fusion (F4HWN v7, fiche K11) qui aide à trouver la direction d'une porteuse : balise d'une chasse au renard, brouilleur, ou radioralliement à 121,5 / 243 MHz d'une balise de détresse. Son indication principale n'est pas le niveau absolu mais le nombre de dB sous le niveau le plus fort récent. "
                "Elle reconnaît aussi la tonalité balayée vers le bas d'un radioralliement et affiche ELT. Réception seule."),
           Sp(4), Kpi([("dB sous le pic", "indication principale"), ("2 modes", "FOLLOW et SWEEP"), ("121,5 / 243", "MHz, radioralliement"), ("F + 7", "lancement")])]
     s += [H("Principe : se rapprocher par comparaison"), Img("p57_0.png", width=FW * 0.95),

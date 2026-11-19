@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Chapitre 9 : applications overlay Labs, 6 par fiche (39 à 43)."""
+"""Annexe UV-K, fiche K17 : applications overlay de Fusion v7 (ancienne édition Labs) et applications des utilisateurs."""
 from lib import *
 from reportlab.platypus import PageBreak, CondPageBreak
 from reportlab.platypus import Image as RLImage
@@ -29,14 +29,14 @@ ICON = {
     "Spectrum3D": ["spectrum3d"], "SystemInfo": ["systeminfo"], "Flash Map": ["flashmap"], "Resistor": ["resistor"],
     "Cube3D, Plasma": ["cube3d", "plasma"],
 }
-# applications du catalogue v6.3.0 non détaillées dans la fiche K17
+# applications du catalogue v7.0.0 non détaillées dans la fiche K17
 EXTRA = [
     ("broadcastfm", "Broadcast FM", "Écoute les stations de radio FM"),
     ("cwmem", "CW Mem (émission)", "Envoie des messages Morse enregistrés, depuis CW Keyer ou CW USB (paddle : fiche DIY18)"),
     ("cwmemedit", "CW Mem Edit", "Modifie l'indicatif et les messages utilisés par CW Mem"),
     ("cwqsoauto", "CW QSO Auto (émission)", "Envoie et répète automatiquement 16 messages Morse personnalisables pour les contacts CW"),
     ("cwtrainer", "CW Trainer", "Apprend et fait pratiquer le Morse : manipulation libre avec décodage en direct, exercices de copie et d'écoute-répétition"),
-    ("scan406", "Scan 406", "Balaie les onze canaux Cospas-Sarsat 406 MHz et passe les salves de balises de première génération à EPIRB 406 (fiche 29). Version 1.9 (branche v7) : seuil qui suit le bruit de plus près, plus de blocage sur le bruit ; une balise proche, qui déborde sur tous les canaux, est rattachée à son vrai canal ; une porteuse continue est traitée comme un brouillage ; la touche 1 ajoute la veille de la sirène des balises ELT ou PLB sur 121,500 et 121,375 MHz (exercices), avec passage à Sig Finder. Un filtre coupe-bande FM (88-108 MHz) entre l'antenne et la radio aide beaucoup sur 121 MHz"),
+    ("scan406", "Scan 406", "Balaie les onze canaux Cospas-Sarsat 406 MHz et passe les salves de balises de première génération à EPIRB 406 (fiche 29). Version 1.9 (v7) : seuil qui suit le bruit de plus près, plus de blocage sur le bruit ; une balise proche, qui déborde sur tous les canaux, est rattachée à son vrai canal ; une porteuse continue est traitée comme un brouillage ; la touche 1 ajoute la veille de la sirène des balises ELT ou PLB sur 121,500 et 121,375 MHz (exercices), avec passage à Sig Finder. Un filtre coupe-bande FM (88-108 MHz) entre l'antenne et la radio aide beaucoup sur 121 MHz"),
     ("sondemrz", "Sonde MRZ", "Décode les radiosondes MRZ-N1 / MP3-H1 : identifiant, position, altitude, température, humidité, vitesse et cap (fiche 22)"),
 ]
 
@@ -105,13 +105,19 @@ COMMUNITY = [
     ("messenger", "MESSENGER", "Claudiu Panga", "1.8", "Envoie et reçoit de courts messages par modem FSK. Annoncée pour un firmware « ReFleX v6.3.0 » (non identifié).", "MENU : écrire / envoyer · 0 : espace · * : ABC / abc / 123 · F : effacer · EXIT : quitter", True),
     ("noisefind", "NOISE FIND", "Claudiu Panga", "1.7", "Chasse aux parasites : le bip s'accélère et monte en approchant de la source ; surveille 8 fréquences fixes, sans accord. Annoncée pour « ReFleX v6.3.0 ».", NOKEYS, False),
     ("rttyrx", "RTTY RX", "Alex", "0.1", "Décode le RTTY (ASCII ou Baudot, 45 à 300 bauds, shift automatique), avec la télémétrie UKHAS des ballons et le passage de la position à QR Map (fiche 22).", NOKEYS, False),
-    ("temp433", "Temp 433", "Maciekbac", "0.4", "Lit les capteurs sans fil de température et d'humidité sur 433 MHz (Nexus, inFactory, Rubicson, Bresser, Auriol et autres).", NOKEYS, False),
+    ("temp433", "Temp 433", "Maciekbac", "0.5", "Lit les capteurs sans fil de température et d'humidité sur 433 MHz (Nexus, inFactory, Rubicson, Bresser, Auriol et autres) ; réception seule (fiche 23).", "1 : haut-parleur · 2 : efface · 3 : sensibilité · 4 : °C / °F · 5 : AUTO / VFO · MENU : détails", False),
     ("wrcx212cb40", "WRCX212 CB-40", "WRCX212", "0.3", "Récepteur CB expérimental de 40 canaux en AM, FM et BLU, avec balayage et squelch ; émission bloquée.", "M : mode · 5 : scan · * : écoute (MON)", False),
     ("cwpractice", "CW PRACTICE", "Claudiu Panga", "1.2", "Entraînement simple au Morse : la lettre et son code s'affichent en grand. Annoncée pour « ReFleX v6.3.0 ».", "MENU : mode · EXIT : quitter", False),
-    ("doppler", "Doppler", "MBHG", "0.3", "Suit le décalage Doppler d'un satellite (ISS…) ou d'un avion et recentre l'accord tout seul pendant le passage, à partir de l'heure de lever, de la durée, de l'élévation maximale et de l'altitude (fiche 38). Réception seule ; accord à ±2 MHz du VFO. Source et licence : github.com/MarcBoettinger/uv-k1-k5v3_Doppler.",
+    ("doppler", "Doppler", "MBHG", "1.0", "Suit le décalage Doppler d'un satellite (ISS…) ou d'un avion et recentre l'accord tout seul pendant le passage, à partir de l'heure de lever, de la durée, de l'élévation maximale et de l'altitude (fiche 38). Réception seule ; accord à ±2 MHz du VFO. Source et licence : github.com/MarcBoettinger/uv-k1-k5v3_Doppler.",
      "4 : préparer un passage · NAV : accord (correction gardée) · 1 / 3 : RIT · 0 : remise à zéro · 8 : « c'est le point le plus proche » · 9 : battement nul auto · * : pas · F : approche / éloignement · MENU : saisir F0 et la vitesse", False),
-    ("selcall", "SelCall", "Nosen92", "1.0", "Décode les appels sélectifs CCIR à 5 tons (3 à 10 chiffres, ton de répétition E) et garde un petit historique ; l'audio reçu passe en FM étroite. Testée sur UV-K1 avec Labs 6.0.0. Apache 2.0.", "3 : moniteur on/off · MENU : efface l'historique · EXIT : quitter", False),
+    ("selcall", "SelCall", "Nosen92", "1.0", "Décode les appels sélectifs CCIR à 5 tons (3 à 10 chiffres, ton de répétition E) et garde un petit historique ; l'audio reçu passe en FM étroite. Écrite pour Labs 6.0.0 à 6.3.0 (API 1), pas encore republiée pour la v7. Apache 2.0.", "3 : moniteur on/off · MENU : efface l'historique · EXIT : quitter", False),
     ("tpmseu", "TPMS EU", "M3COL", "0.3", "Liste en direct les capteurs de pression des pneus (Ford, Toyota, Schrader MRXGG4) sur 433,92 MHz (ou 315 MHz) : modèle, identifiant, pression, température, signal. Réception seule. Source : github.com/swooningfish/uv-k1-k5v3_tpmsrx.", "1 : haut-parleur · 2 : bande 315 / 433,92 MHz · * : FSK / OOK / AUTO · 0 : rétroéclairage", False),
+    ("hfreceiver", "HF Receiver", "Kosta", "1.2.4", "Reprend l'application radio FM pour piloter le récepteur Si4732 ajouté par modification (fiches K06 et K16) : AM et ondes courtes. Sur une radio non modifiée, elle affiche un code d'erreur.", NOKEYS, False),
+    ("marinevhf", "Marine VHF", "Nosen92", "1.3", "Canaux de la VHF marine par leur numéro, avec double veille sur le canal 16 (fiche 19). Écrite pour Fusion v7.0.0 (API 4).", NOKEYS, None),
+    ("subghzread", "SubGHz Read", "Alex", "0.1", "Lecteur, en réception seule, des télécommandes de portail, sonnettes et capteurs, à la manière d'un Flipper : plus de 35 protocoles reconnus par leur nom, les signaux inconnus affichés en hexadécimal (PWM, PPM, Manchester) (fiche 23). Écrite pour Fusion v7.0.0.", NOKEYS, False),
+    ("cwqsotrainer", "CW QSO Trainer", "anthony m7taw", "0.2", "Entraînement au contact (QSO) en Morse avec ton manipulateur : écoute la station, puis réponds en suivant le texte affiché. Annoncée pour Brass (fiche K15).", "MENU : vérifier · * : effacer · 1 : réécouter", None),
+    ("tpmseu2", "TPMS EU2", "M3COL", "0.3", "Capteurs de pression des pneus Vauxhall, Opel, Saab, et BMW / Mini à capteur Schrader, sur 433,92 MHz. Réception seule.", "MENU : réglages · 0 : rétroéclairage", False),
+    ("tpmsna", "TPMS NA, TPMS NA2", "M3COL", "0.3", "Variantes pour l'Amérique du Nord, sur 315 MHz (hors région 1) : Ford, Toyota, Schrader MRXGG4 (NA) ; Chevrolet et autres GM, Subaru, Nissan et Infiniti (NA2). Réception seule.", "2 : bande · * : FSK / OOK · 0 : rétroéclairage", False),
 ]
 
 
@@ -155,8 +161,8 @@ def story():
     s = []
     chunks = _chunks()
     # K17 : liste alphabétique, sans les touches
-    s += Fiche("k17", 9, "K17", "Overlay : toutes les applications", "Labs (F + 7) et applications des utilisateurs : la liste, puis un pavé par application (écran, touches, rôle)", "guide")
-    s += [Note("Lecture.", "Les applications Labs sont lancées par <b>F + 7</b>, après avoir réglé le VFO de réception. Cette fiche les donne toutes, par ordre alphabétique. "
+    s += Fiche("k17", 9, "K17", "Overlay : toutes les applications", "Fusion (F + 7) et applications des utilisateurs : la liste, puis un pavé par application (écran, touches, rôle)", "guide")
+    s += [Note("Lecture.", "Depuis la v7, les applications sont dans <b>Fusion</b> : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception (fiche K11). Prends toujours celles qui sont publiées avec ta version du firmware. Cette fiche les donne toutes, par ordre alphabétique. "
                "Plus bas, chacune a son pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.")]
     rows = [["", "Application", "Fonction"]] + [["", n, _DETAIL[n][0]] for n in ALL]
     t = Tab(rows, [0.7, 1.9, 5.9])
@@ -167,14 +173,14 @@ def story():
     t.setStyle(TableStyle([("VALIGN", (0, 1), (-1, -1), "MIDDLE")]))
     s += [Sp(2), t, Sp(2), P("Le catalogue compte aussi des jeux (Breakout, Hell Maze, Minesweeper, Rapid Roll, Snake, Sokoban, Space Impact, Tetris) et des démonstrations graphiques (Cube3D, Plasma), non décrits ici. "
                              "Logos : catalogue d'applications d'UV Studio (F4HWN).", st_cap)]
-    s += [Note("Déjà dans la branche v7 (pas encore publiée).",
-               "Relevé du 12 novembre 2026 : <b>Beacon 1.5</b> et <b>FoxHunt 1.3</b> émettent au choix en F2A (porteuse modulée par une tonalité) ou en A1A (porteuse manipulée, Morse pur), avec une correction du quartz (XTAL, en ppm) ; "
-               "<b>Sig Finder 2.1</b> : touche 7, sortie série sur l'USB-C des mesures (une ligne SF,… par tour de boucle) pour un ordinateur ; un câble USB branché peut monter le bruit jusqu'à 15 dB ; "
-               "<b>EPIRB 406 3.6</b> : la lampe clignote après un décodage jusqu'à l'appui sur une touche ; <b>Scan 406 1.9</b> : seuil plus près du bruit ; <b>Spectrum3D</b> : son, visualisation et réglage du haut-parleur corrigés. "
-               "Ces versions arriveront avec Fusion v7 ; les pavés décrivent celles du catalogue v6.3.0.")]
+    s += [Note("Nouveautés de la v7 (18 novembre 2026).",
+               "<b>Neuf nouvelles applications</b> : ChannelBook, CW Mem, CW Mem Edit, CW QSO Auto, CW Trainer, GeoNav, QR Map, Scan 406 et Sonde MRZ (49 en tout). "
+               "<b>Beacon</b> et <b>FoxHunt</b>, qui étaient des fonctions de l'édition FieldOps, sont maintenant des applications de Fusion ; elles émettent au choix en F2A (porteuse modulée par une tonalité) ou en A1A (porteuse manipulée, Morse pur), avec une correction du quartz (XTAL, en ppm), "
+               "et Beacon ne démarre plus tout seul sur une activité PTT ou série de la prise accessoires. <b>Sig Finder</b> : touche 7, sortie série sur l'USB-C des mesures pour un ordinateur (un câble USB branché peut monter le bruit jusqu'à 15 dB). "
+               "<b>EPIRB 406</b> : la lampe clignote après un décodage jusqu'à l'appui sur une touche. <b>Spectrum3D</b> : son et persistance corrigés. Plusieurs applications sont près de la limite de 4 Ko.")]
     s += [H("Applications des utilisateurs"),
           Note("À lire avant d'installer.", "Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. "
-               "N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 12 novembre 2026) ; leurs pavés sont à la fin de cette fiche."),
+               "N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 19 novembre 2026) ; la plupart ont été publiées pour la v6.3.0 : vérifie dans UV Studio qu'elles sont proposées pour ta version ; leurs pavés sont à la fin de cette fiche."),
           Sp(2), Tab([["Application", "Auteur", "Fonction"]] + [[c[1] + " " + c[3], c[2], c[4]] for c in COMMUNITY], [1.9, 1.3, 5.3])]
     # pavés, à la suite dans la même fiche (anciennes fiches K18 à K22 fusionnées dans K17 le 15/11/2026)
     CW = (FW - 2 * 3 * mm) / 3
@@ -193,7 +199,7 @@ def story():
         s += [tb]
     # applications des utilisateurs
     s += [CondPageBreak(70 * mm), H("Pavés : applications des utilisateurs (dépôt fusion-community)")]
-    s += [Paragraph(fix("Applications <b>non vérifiées par F4HWN</b>, publiées par leurs auteurs pour Fusion v6.3.0. Liseré <font color='#1B9E3E'><b>vert</b></font> : l'application ne fait que recevoir, d'après sa description ; "
+    s += [Paragraph(fix("Applications <b>non vérifiées par F4HWN</b>, publiées par leurs auteurs pour Fusion v6.3.0 ou v7.0.0 selon l'application. Liseré <font color='#1B9E3E'><b>vert</b></font> : l'application ne fait que recevoir, d'après sa description ; "
                         "liseré <font color='#D32F2F'><b>rouge</b></font> : elle peut émettre ou on ne le sait pas. Les touches non indiquées restent à compléter."), _S("lg2", 7, 9.5)), Spacer(1, 2.5 * mm)]
     rows = []
     for i in range(0, len(COMMUNITY), 3):

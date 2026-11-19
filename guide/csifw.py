@@ -16,7 +16,7 @@ def fw():
                "IOTCU (site K1WEB) vend une carte de modification pour UV-K1 et UV-K5 / K6 V3 qui ajoute un récepteur <b>Si4732</b> (fiche K06) et, selon la version, un module <b>Bluetooth</b> (fiche K19). "
                "Pour s'en servir, il faut le firmware F4HWN modifié par IOTCU, qui ajoute un mode « radio » complet : AM, BLU et FM de 0,15 à 30 MHz et de 65 à 108 MHz. "
                "Le reste de la radio (menus, touches, applications) est celui de F4HWN (fiches K09 et K10).")]
-    s += [H("Les fichiers (version 6.3.0)")]
+    s += [H("Les fichiers (relevés sur la 6.3.0)")]
     s += [Tab([
         ["Fichier", "Pour qui"],
         ["CN", "F4HWN d'origine traduit en chinois, sans Si4732"],
@@ -25,7 +25,7 @@ def fw():
         ["SPP", "version qui gère le port série Bluetooth (module Bluetooth V2.0B)"],
     ], [1.6, 6.4])]
     s += Bul([
-        "Fondé sur <b>F4HWN 6.3.0</b> (dernière révision : 6.3.0 b02, 14 novembre 2026) ; il existe une version normale et une version multiboot. UV Studio sert à l'installer (fiche 8).",
+        "Fondé sur F4HWN : la page de téléchargement de k1.iotcu.cn propose maintenant la <b>7.0.0 b00</b> (relevée le 19 novembre 2026), qui suit Fusion v7 ; la liste des fichiers ci-dessus est celle de la 6.3.0 b02 (14 novembre 2026) : vérifie les noms sur la page. Il existe une version normale et une version multiboot. UV Studio sert à l'installer, ressources comprises en v7 (fiches 8 et K09).",
         "<b>Première installation</b> : allume la radio en maintenant <b>PTT + touche latérale 1</b> (menu caché), fais une remise à zéro complète et choisis le <b>bon modèle de radio (K1 ou K6)</b>. Sans cela, le Si4732 ne fonctionne pas.",
         "Depuis une version 5.x, la mise à jour <b>efface les canaux de la radio Si4732</b> : ils sont rangés ailleurs en mémoire. Note-les avant.",
         "Si la radio affiche que le Si4732 ou le Bluetooth n'a pas pu se charger, éteins-la et rallume-la : le module se charge à l'allumage et rate parfois.",

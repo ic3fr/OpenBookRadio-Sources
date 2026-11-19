@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Fiche K10 : menu de la radio (Fusion F4HWN), tous les réglages par catégorie.
-D'après le manuel F4HWN (page Menu, v6) et la liste des menus de la branche v7 (ui/menu_list.def, ui/menu.c)."""
+D'après le manuel F4HWN (page Menu, v6) et la liste des menus de la v7.0.0 (ui/menu_list.def, ui/menu.c)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
@@ -15,13 +15,13 @@ def story():
     s = []
     s += Fiche("k10", 9, "K10", "Menu de la radio : tous les réglages",
                "Fusion (F4HWN) et ses éditions : chaque réglage, ses valeurs et le réglage conseillé pour l'écoute",
-               "manuel F4HWN + branche v7")
+               "manuel F4HWN + v7.0.0")
     s += [Note("Ouvrir et parcourir le menu.",
                "<b>M</b> ouvre le menu sur la liste des <b>catégories</b> (Channels, Scan, Keys, Power, Display, Timers, Audio, Radio, DTMF, puis All). "
                "UP / DOWN choisit (LEFT / RIGHT sur UV-K1 selon SetNav), <b>M</b> ouvre la catégorie puis le réglage, <b>M</b> valide, <b>EXIT</b> remonte. "
                "La catégorie <b>All</b> garde l'ordre numéroté d'origine : sur l'écran des catégories, taper le numéro d'un réglage y mène directement. "
-               "Labs, FieldOps, Transfer, GOGUFW et Brass reprennent ce menu et y ajoutent leurs propres réglages (fiches K11, K14 et K15). Sonic et Falcon ont un menu à eux (fiches K13 et K12).")]
-    s += [P("La colonne « Pour l'écoute » donne un point de départ, pas une règle. Les réglages notés <b>v7</b> sont ceux de la version en préparation (branche publique du dépôt, 3 novembre 2026).", st_cap)]
+               "L'édition Service, GOGUFW et Brass reprennent ce menu et y ajoutent leurs propres réglages (fiches K09, K14 et K15). Sonic et Falcon ont un menu à eux (fiches K13 et K12).")]
+    s += [P("La colonne « Pour l'écoute » donne un point de départ, pas une règle. Les réglages notés <b>v7</b> sont apparus avec la version 7.0.0 (18 novembre 2026).", st_cap)]
 
     s += cat("Channels : le canal ou le VFO en cours", [
         ["Step", "Pas de fréquence (UP / DOWN avancent de ce pas)", "0,01 à 500 kHz", "12,5 (PMR, marine) · 25 ou 8,33 (aviation) · 9 ou 10 (PO)"],
@@ -49,7 +49,7 @@ def story():
     s += cat("Keys : touches et verrouillage", [
         ["F1Shrt, F1Long, F2Shrt, F2Long, M Long", "Action des touches latérales (court, long) et de M long", "liste d'actions (MONITOR, SCAN, lampe, spectre…)", "MONITOR sur une touche : ouvrir le squelch"],
         ["KeyLck · SetLck", "Verrouillage automatique · ce qui est verrouillé", "OFF, 15 s à 10 min · KEYS, + ACTIONS, + PTT", "KEYS + PTT pour une radio d'écoute"],
-        ["SetKey", "Touche qui lance RescueOps à l'allumage (FieldOps)", "MENU, UP, DOWN, EXIT…", "—"],
+        ["SetKey", "Touche qui lance RescueOps à l'allumage (Fusion)", "MENU, UP, DOWN, EXIT…", "—"],
         ["SetPTT", "Comportement du PTT", "CLASSIC (tenir) / ONEPUSH (appui, appui)", "—"],
         ["1 Call", "Canal d'appel rappelé par 9 Call", "un canal", "ta fréquence d'écoute favorite"],
     ])
@@ -101,6 +101,6 @@ def story():
                ["BatCal · BatTyp", "Étalonnage de la tension · type de batterie (calcul du %)", "valeur · 1600, 2200, 3500 mAh K5 ; 1400, 2500 mAh K1", "compare avec un multimètre"],
                ["SetNav", "Sens de navigation", "LEFT / RIGHT (UV-K1) ou UP / DOWN (UV-K5)", "selon ta radio"],
                ["Reset", "Remise à zéro", "VFO (canaux seulement) ou ALL (tout)", "sauvegarde d'abord"]], W4)]
-    s += [Sp(2), P("Sources : manuel F4HWN en français (page « Menu », armel.github.io/manual) et liste des menus de la branche feature_update_v7 du dépôt github.com/armel/uv-k1-k5v3-firmware-custom (3 novembre 2026). "
+    s += [Sp(2), P("Sources : manuel F4HWN en français (page « Menu », armel.github.io/manual) et liste des menus de l'étiquette v7.0.0 du dépôt github.com/armel/uv-k1-k5v3-firmware-custom (18 novembre 2026). "
                    "Certains réglages n'existent que dans certaines éditions ou versions : s'il manque sur ta radio, c'est normal.", st_cap)]
     return s

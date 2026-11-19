@@ -24,16 +24,15 @@ def story():
     s += [Sp(1),
           Note("Depuis la version 6 de F4HWN.", "La mémoire flash externe garde une sauvegarde « Main » (le premier firmware installé) et <b>quatre emplacements</b> pour d'autres firmwares ou éditions, chacun avec sa banque de configuration. Chaque image est vérifiée avant d'être restaurée. "
                "On change de firmware sans ordinateur : radio éteinte, <b>MENU</b> maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît, <b>UP / DOWN</b> pour choisir, <b>MENU</b> pour restaurer, <b>EXIT</b> pour sortir sans rien changer. "
-               "<b>Ne coupe jamais l'alimentation pendant une restauration</b> : la flash interne resterait à moitié écrite. Répartition courante : Main = une Fusion sûre, un emplacement Fusion pour tous les jours, Transfer pour programmer, FieldOps pour les chasses, Labs pour les essais (fiche K11)."), Sp(2),
+               "<b>Ne coupe jamais l'alimentation pendant une restauration</b> : la flash interne resterait à moitié écrite. Répartition courante : Main = une Fusion sûre, un emplacement Fusion pour tous les jours, un emplacement Service pour copier des radios et sauvegarder la flash (fiche K09), les autres pour essayer un firmware de la communauté (Sonic, Falcon…). <b>Depuis la v7</b>, chaque emplacement a aussi sa zone de ressources de 16 Ko (polices, textes des menus, QR codes), écrite par UV Studio avec le firmware ; un firmware v7 ne s'installe dans un emplacement que si le firmware principal est déjà en v7 (fiche 8)."), Sp(2),
           Img("multiboot_map.png", width=FW * 0.85, max_h=48 * mm, caption="Organisation de la mémoire : la flash externe garde Main et 4 emplacements, chacun avec sa banque de configuration ; le choix recopie une image dans la flash interne."), Sp(2)]
     s += [H("Les firmwares qui vont dans le multiboot"), Tab([
         ["Firmware", "Multiboot", "Applications overlay", "Fiche"],
-        ["Fusion, FieldOps, Transfer (F4HWN)", "oui : c'est lui qui le fournit", "selon l'édition", "K03, K09"],
-        ["Labs (F4HWN)", "oui", "oui (F + 7)", "K11"],
+        ["Fusion et Service (F4HWN v7)", "oui : c'est lui qui le fournit", "Fusion : oui (F + 7) ; Service : non", "K09, K11"],
         ["GOGUFW 3.6.3", "oui : une seule image, pour le flashage direct et pour un emplacement", "oui (F + 7)", "K14"],
         ["Brass v2.0 (ex-NR7Y CW)", "oui depuis v2.0 ; changer de banque (SetCfg) redémarre la radio", "oui (F + 7)", "K15, M03"],
         ["F4HWN Si4732 (IOTCU)", "oui avec les fichiers « MB »", "non vérifié", "K16"],
-        ["Sonic V75", "oui", "non", "K13"],
+        ["Sonic V76 (et V77 SPOC)", "oui", "non", "K13"],
         ["Falcon 3.2.0", "oui : à mettre dans un emplacement libre avec UV Studio, puis l'installation se termine seule au démarrage", "ses applications Falcon (F + 5)", "K12, M04"],
         ["N7SIX ApeXLabs 7.6.13", "oui", "oui (F + 7)", "livret AltFw"],
         ["F4HWN 8K (busybin)", "oui", "en partie (API 3 ou moins)", "livret AltFw"],
@@ -43,31 +42,27 @@ def story():
           "Détails, versions et liens : livret des firmwares alternatifs (FrBookUVK1-K5V3-AltFw)."),
         Note("Attention.", "Ni UV Studio ni la radio ne vérifient qu'un firmware mis dans un emplacement sait gérer le multiboot. Si tu bascules sur un firmware sans multiboot, "
              "MENU à l'allumage ne fait plus rien : reflashe un firmware à multiboot (Fusion, par exemple) avec un outil de flashage ; il se recopie dans Main et les emplacements 1 à 4 réapparaissent, intacts."), Sp(3)]
-    s += Fiche("k03", 9, "K03", 'Les firmwares du guide : choisir, flasher, sauvegarder', 'Fusion, Labs, FieldOps, Transfer, GOGUFW, Brass, Sonic, Falcon, N7SIX ApeXLabs, et comment les installer', 'vérifié en ligne')
+    s += Fiche("k03", 9, "K03", 'Les firmwares du guide : choisir, flasher, sauvegarder', 'Fusion, Service, GOGUFW, Brass, Sonic, Falcon, N7SIX ApeXLabs, et comment les installer', 'vérifié en ligne')
     s += [H("Les firmwares du guide"), Tab([
         ["Firmware", "Ce que c'est", "À retenir", "Vérifié"],
-        ["Fusion (F4HWN)<br/>fiche K09", "Édition de référence du projet d'Armel (F4HWN) et muzkr pour UV-K1 et UV-K5 V3. Version 6.3.0 ; V7 en préparation (64 emplacements d'applications, API 4).",
-         "UV Studio (flash, calibration, Live Viewer), pilote CHIRP livré avec chaque version, spectre, APRS. Menu caché 76/77 SetNav : régler UP/DOWN ou LEFT/RIGHT selon le modèle.", "En ligne"],
-        ["Labs<br/>fiche K11", "Édition expérimentale de F4HWN avec applications installables en « overlay ».",
-         "Applications installées avec UV Studio, lancées par F + 7 : liste complète des applications : fiche K17 (ATIS RX, Sig Finder, APRS, SSTV, sondes...). Une application se compile pour une version précise du firmware.", "Guide"],
-                ["FieldOps<br/>fiche K09", "Édition de F4HWN basée sur Fusion pour le terrain.",
-         "Ajoute RescueOps, Fox Hunt (récepteur) et Beacon (balise Morse) : chasses au renard, SOTA / POTA, communications d'urgence. Se range dans un emplacement multiboot.", "En ligne"],
-        ["Transfer<br/>fiche K09", "Édition de F4HWN basée sur Fusion pour cloner des radios.",
-         "Ajoute AirCopy (transfert de banques par radio), Beam (transfert d'un canal), clonage par câble et copie complète de la flash. Utile pour un club.", "En ligne"],
-["GOGUFW<br/>fiche K14", "Fork de F4HWN 6.3.0 (avec une partie de F4HWN 7.0), version stable 3.6.3. UV-K1 et UV-K5 V3 seulement.",
+        ["Fusion (F4HWN)<br/>fiches K09 et K11", "Édition de tous les jours du projet d'Armel (F4HWN) et muzkr pour UV-K1 et UV-K5 V3. Version 7.0.0 (18 novembre 2026) : elle contient maintenant les applications overlay (64 emplacements, API 4).",
+         "Se flashe uniquement avec UV Studio à jour (firmware puis ressources), pilote CHIRP livré avec chaque version, spectre, APRS, RescueOps. Applications lancées par F + 7 : liste complète en K17 (ATIS RX, Sig Finder, APRS, SSTV, sondes...). Menu caché 76/77 SetNav : régler UP/DOWN ou LEFT/RIGHT selon le modèle.", "En ligne"],
+        ["Service (F4HWN)<br/>fiche K09", "Deuxième édition de la v7 : maintenance et copie (remplace Transfer).",
+         "AirCopy (copie des canaux et réglages d'une radio à l'autre, par radio ou par câble ; PTT + touche latérale 2 à l'allumage), Beam (envoi d'un canal), sauvegarde et restauration de la flash externe, retour au firmware d'usine avec UV Studio. Pas d'applications. Utile pour un club.", "En ligne"],
+        ["GOGUFW<br/>fiche K14", "Fork de F4HWN 6.3.0 (avec une partie de F4HWN 7.0), version stable 3.6.3. UV-K1 et UV-K5 V3 seulement.",
          "Messenger : messages texte en FSK entre radios GOGUFW. Aussi HEARD, Range Check, CALLTX et spectre jusqu'à 1024 échantillons, ACARS RX et APRS en applications. 48 emplacements d'applications, API 4. Module CHIRP dédié, image « multiboot ».", "En ligne"],
         ["Brass (ex-NR7Y CW)<br/>fiche K15", "Firmware CW (Morse) de NR7Y, nommé Brass depuis la v2.0, basé sur le code v6.x de F4HWN : multiboot et applications overlay. UV-K1 et UV-K5 V3, version 2.0.",
          "Manipulateur iambic automatique (modes A, B, Ultimatic, Bug), paddle sur PTT / Side1 ou externe, macros enregistrées, mode Code Practice, RIT / XIT, décodage CW affiché. Long 0 : FM, AM, USB, CW ; long 5 : oscillateur d'entraînement ; long 7 : break-in.", "Doc. en ligne"],
-        ["Sonic (Robby69400)<br/>fiche K13", "Fork de F4HWN avec du code de NTOIVOLA, egzumer et Dual Tachyon. Versions Sonic 1K et 4K. UV-K1 (USB-C) et versions RS232. Version V75. Dépôt : github.com/Robby69400/Sonic.",
+        ["Sonic (Robby69400)<br/>fiche K13", "Fork de F4HWN avec du code de NTOIVOLA, egzumer et Dual Tachyon. Versions Sonic 1K et 4K. UV-K1 (USB-C) et versions RS232. Version V76 (15 novembre 2026), et V77 SPOC : variante dont le spectre est remplacé par un balayage POCSAG avec décodeur (18 novembre 2026). Dépôt : github.com/Robby69400/Sonic.",
          "Spectre à ~300 canaux/s avec 50 listes de scan et 50 bandes personnalisées (CHIRP), ULTRA WATCH ~600 canaux/s, historique de 200 détections, close call, pas de menu caché. Pas d'applications ; logo et calibration à gérer avec F4HWN.", "Manuel"],
         ["Falcon<br/>fiche K12", "Falcon 4K v3.2.0 (dérivé de Sonic, compatible F4HWN v7 et UV Studio). UV-K5 V3 et UV-K1. Dépôt github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, Apache 2.0.",
          "Spectre et Sentinel (LIST, BAND, RANGE), cascade et zoom, historique de 200 détections, page MESSAGES, veille Full Watch (4 canaux prioritaires) ou multiliste, mode Falcon discret, VOX, radio FM. Installation automatique en un fichier.", "Guide FR 3.2.0"],
-        ["N7SIX ApeXLabs<br/>livret AltFw", "Fork de F4HWN par N7SIX, édition ApeXLabs v7.6.13 (14 novembre 2026) = Labs (applications overlay) + waterfall ApeX. UV-K1 et UV-K5 V3. Dépôt github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0, Apache 2.0 avec NOTICE.",
+        ["N7SIX ApeXLabs<br/>livret AltFw", "Fork de F4HWN par N7SIX, édition ApeXLabs v7.6.13 (14 novembre 2026) = applications overlay de F4HWN (celles de la v6) + waterfall ApeX. UV-K1 et UV-K5 V3. Dépôt github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0, Apache 2.0 avec NOTICE.",
          "Waterfall en temps réel dans le spectre ; applications overlay de F4HWN (F + 7, 48 emplacements ; KISS TNC pas encore utilisable) ; décodage Morse et texte tapé envoyé en Morse ; Roger MDC-1200 (trois vraies salves FFSK, émission seulement) ; multiboot ; module CHIRP dédié. À ne pas confondre avec Brass.", "Notes de version"],
     ], [1.3, 2.4, 4, 0.8])]
     s += [H("Flasher et sauvegarder")]
     s += Bul([
-        "<b>UV Studio</b> (armel.github.io/uvstudio, version 2.6.0, fiche 8), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
+        "<b>UV Studio</b> (armel.github.io/uvstudio, version 2.6.0, à jour pour la v7, fiche 8), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
         "<b>Sauvegarde de la calibration tout de suite après le premier flash.</b> Elle est propre à ta radio et se restaure avant de revenir au firmware d'origine.",
         "<b>CHIRP</b> (fiche 7) : utilise le pilote livré avec la version flashée (pilote GOGUFW pour GOGUFW). Un pilote d'une autre version lit mal les réglages.",
         "<b>quansheng_toolkit</b> (libre, Apache 2.0) : lecture et écriture des canaux, calibration et flash DFU avec liste de firmwares compatibles.",
@@ -129,22 +124,22 @@ def story():
         ["Je veux...", "UV-K1 (firmware)", "Clé SDR (logiciel)", "Fiche"],
         ["Écouter avions, marine, radioamateur, PMR", "Direct : AM/FM selon la bande, squelch bas, mémoires", "Facultatif : spectre large avec SDR++ ou GQRX", "2, 11, 13, 14"],
         ["Voir les avions et leurs messages", "Voix ; messages ACARS avec l'application ACARS RX (fiche K17)", "readsb ou dump1090 (ADS-B), acarsdec (ACARS), dumpvdl2", "15, 16"],
-        ["Suivre les bateaux", "ATIS RX (Labs) pour les voies navigables", "AIS-catcher ou rtl_ais, OpenCPN", "19"],
+        ["Suivre les bateaux", "ATIS RX (application Fusion, fiche K17) pour les voies navigables", "AIS-catcher ou rtl_ais, OpenCPN", "19"],
         ["Suivre les ballons météo", "Applications Sonde M10, M20, RS41 (fiche K17) et GeoNav (fiche K17)", "radiosonde_auto_rx, SondeHub", "22"],
         ["Lire les capteurs sans fil", "Détection d'une salve seulement", "rtl_433", "23"],
-        ["Chercher une balise ou une source", "Sig Finder (Labs), AM sur 121,5 ou 243 MHz", "Décodage de la trame 406 MHz avec dec406", "29, 45"],
+        ["Chercher une balise ou une source", "Sig Finder ou Scan 406 (applications Fusion), AM sur 121,5 ou 243 MHz", "Décodage de la trame 406 MHz avec dec406", "29, 45"],
         ["Identifier un signal à tons", "SigID (fiche 43), puis décodage sur smartphone", "SDR + waterfall pour voir la forme", "5, 43"],
         ["Décoder FT8, RTTY, SSTV, fax, APRS", "Si4732 en USB, audio vers PC ou smartphone", "Décodeur sur l'ordinateur (fldigi, WSJT-X, Direwolf)", "30 à 39"],
         ["Écrire à une autre radio sans Internet", "GOGUFW Messenger, entre radios GOGUFW", "Sans objet", "K14"],
     ], [2.2, 2.6, 2.6, 0.8])]
     s += [H("Répartition des rôles")]
     s += Bul([
-        "La radio capte, filtre et donne le signal ou l'audio. Avec les applications Labs (fiche K17), elle décode aussi l'AIS, l'ACARS, l'APRS, le POCSAG, le SSTV et plusieurs radiosondes ; elle ne décode pas le FT8 ni l'ADS-B (1090 MHz, hors de sa plage).",
+        "La radio capte, filtre et donne le signal ou l'audio. Avec les applications overlay de Fusion (fiche K17), elle décode aussi l'AIS, l'ACARS, l'APRS, le POCSAG, le SSTV et plusieurs radiosondes ; elle ne décode pas le FT8 ni l'ADS-B (1090 MHz, hors de sa plage).",
         "La clé SDR numérise une large bande et décode, mais n'a ni squelch pratique ni autonomie : elle reste à la maison ou dans le sac avec un ordinateur.",
         "Le Live Viewer d'UV Studio reflète l'écran de la radio sur l'ordinateur : pratique pour capturer un relevé de Sig Finder.",
     ])
     s += [Sp(4), Note("À savoir.", "Les messages de GOGUFW Messenger sont des émissions : ils exigent un indicatif ou un usage autorisé sur la fréquence choisie. "
-                      "Informations sur Fusion et GOGUFW relues en ligne ; Sonic d'après son manuel ; Falcon d'après son guide utilisateur ; applications Labs reprises du guide. Brass d'après la documentation NR7Y CW en ligne.")]
+                      "Informations sur Fusion et GOGUFW relues en ligne ; Sonic d'après son manuel ; Falcon d'après son guide utilisateur ; applications de Fusion d'après les notes de version 7.0.0. Brass d'après la documentation NR7Y CW en ligne.")]
 
     # ------------------------------------------------------------------ FICHE 5
     return s

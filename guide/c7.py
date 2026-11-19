@@ -264,7 +264,7 @@ def story():
     ])
     s += [H("Avec l'UV-K1 / UV-K5 V3")]
     s += Bul([
-        "La radio n'a pas de TNC intégré (hors applications Labs). Pour l'APRS, branche sa sortie audio sur un TNC : un boîtier, ou Direwolf sur un ordinateur (fiche 3).",
+        "La radio n'a pas de TNC intégré (hors applications KISS TNC et APRS de Fusion). Pour l'APRS, branche sa sortie audio sur un TNC : un boîtier, ou Direwolf sur un ordinateur (fiche 3).",
         "Réglage : 144,800 MHz en FM étroite, squelch bas, volume moyen. Un volume trop fort sature l'entrée du TNC.",
         "Pour émettre, le TNC doit commander le PTT : câble adapté ou VOX, et un indicatif radioamateur. Écouter seulement : un téléphone avec APRSdroid et un Mobilinkd sur la sortie casque suffit.",
     ])

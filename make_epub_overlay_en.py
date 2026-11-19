@@ -115,7 +115,7 @@ add("style.css", CSS, "text/css")
 # ---------------------------------------------------------------- présentation
 pres = f"""<h1>Booklet: overlay applications</h1>
 <p><b>OpenBookRadio · Radio Listening Guide</b></p>
-<p>UV-K1 · UV-K5 V3 — all the overlay applications from F4HWN (Labs) and from the community, with their screen, keys and role.</p>
+<p>UV-K1 · UV-K5 V3 — all the overlay applications from F4HWN Fusion v7 and from the community, with their screen, keys and role.</p>
 <p>Taken from the UV-K1 / UV-K5 V3 annex of the “Radio Listening Guide” (OpenBookRadio): sheets K17 to K22. The sheet numbers quoted refer to the full book (PDF).</p>
 <div class="note"><p><b>Receive or transmit.</b> Each application is marked <b>“Receive only”</b> or <b>“TRANSMITS: licence required”</b>. On a color e-reader, the screen frame is green (receive) or red (transmit). Applications that transmit require an amateur radio callsign or an authorized use.</p></div>
 <p><b>Keys.</b> {rl2x(c15.CAP)}</p>
@@ -130,7 +130,7 @@ for n in c15.ALL:
     em = " <b>(TX)</b>" if ("(TX)" not in n) and n in c15.TX_EXTRA else ""
     rows.append(f'<tr><td class="ic">{cell}</td><td><b>{html.escape(c15._title(n))}</b>{em}</td><td>{rl2x(c15._DETAIL[n][0])}</td></tr>')
 k17 = ("<h1>Sheet K17 · Overlay apps: alphabetical list</h1>"
-       "<p>Labs apps are started with <b>F + 7</b>, after setting the receive VFO. They are listed here in alphabetical order; "
+       "<p>Since v7, the apps are part of Fusion: they are started with <b>F + 7</b>, after setting the receive VFO. They are listed here in alphabetical order; "
        "the following pages show each one with its screen, keys and role.</p>"
        '<table><tr><th></th><th>App</th><th>Function</th></tr>' + "".join(rows) + "</table>"
        "<p class=\"small\">The catalog also has games (Breakout, Hell Maze, Minesweeper, Rapid Roll, Snake, Sokoban, Space Impact, Tetris) and graphics demos (Cube3D, Plasma), not described here. Logos: UV Studio app catalog (F4HWN).</p>")
@@ -203,7 +203,7 @@ opf = f"""<?xml version="1.0" encoding="utf-8"?>
 <dc:creator>Aymeric (ic3ric4)</dc:creator>
 <dc:publisher>OpenBookRadio</dc:publisher>
 <dc:rights>Creative Commons BY-NC-SA 4.0 · free, non-commercial, not for sale</dc:rights>
-<dc:description>All the overlay applications of the Quansheng UV-K1 and UV-K5 V3 radios (F4HWN Labs and community): screen, keys and role. Version {VER}.</dc:description>
+<dc:description>All the overlay applications of the Quansheng UV-K1 and UV-K5 V3 radios (F4HWN Fusion v7 and community): screen, keys and role. Version {VER}.</dc:description>
 <meta property="dcterms:modified">{NOW}</meta>
 <meta name="cover" content="{cover_id}"/>
 </metadata>

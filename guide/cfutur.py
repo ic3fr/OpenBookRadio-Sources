@@ -55,13 +55,13 @@ def story():
     ], [1.8, 6.2])]
     s += [H("4. À chaque nouvelle version")]
     s += Bul([
-        "Relever les nouveautés de <b>UV Studio</b>, des firmwares (Fusion, Labs, multiboot, et ceux de la communauté : Sonic, GOGUFW, Brass, Falcon…) et des <b>applications overlay</b>, officielles et communautaires.",
+        "Relever les nouveautés de <b>UV Studio</b>, des firmwares (Fusion, Service, multiboot, et ceux de la communauté : Sonic, GOGUFW, Brass, Falcon…) et des <b>applications overlay</b>, officielles et communautaires.",
         "Vérifier liens, touches et captures ; retirer les « à confirmer » devenus sûrs.",
         "Le livre ne garde que la version en cours de chaque firmware. Le <b>livret AltFw</b> est le suivi de tous les firmwares existants : ce qu'ils font, leur historique et leurs anciennes versions. Chercher sur le web à chaque version pour l'enrichir (nouveaux firmwares, nouvelles versions, dépôts, compatibilités).",
         "Ajouter une ligne en haut de la liste des modifications, et retraduire dans les livrets tout ce qui a changé.",
     ])
     s += [H("5. Où regarder")]
-    s += [P("Firmware F4HWN (Fusion, Labs, multiboot) : github.com/armel/uv-k1-k5v3-firmware-custom · applications de la communauté : github.com/armel/fusion-community · "
+    s += [P("Firmware F4HWN (Fusion, Service, multiboot) : github.com/armel/uv-k1-k5v3-firmware-custom · applications de la communauté : github.com/armel/fusion-community · "
             "firmwares alternatifs : github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack · carte Si4732 et Bluetooth : k1.iotcu.cn · fréquences QRP (centres d'activité, régions IARU) : qrpedia.com/reference/qrp-frequencies.html.")]
     s += [Sp(3), P("Bonne écoute, et 73 !", st_cap)]
     return s

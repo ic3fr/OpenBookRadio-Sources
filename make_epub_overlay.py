@@ -139,7 +139,7 @@ add("style.css", CSS, "text/css")
 # ---------------------------------------------------------------- présentation
 pres = f"""<h1>Livret : les applications overlay</h1>
 <p><b>OpenBookRadio · Guide d'écoute radio</b></p>
-<p>UV-K1 · UV-K5 V3 — toutes les applications overlay de F4HWN (Labs) et de la communauté, avec leur écran, leurs touches et leur rôle.</p>
+<p>UV-K1 · UV-K5 V3 — toutes les applications overlay de F4HWN Fusion v7 et de la communauté, avec leur écran, leurs touches et leur rôle.</p>
 <p>Extrait de l'annexe UV-K1 / UV-K5 V3 du « Guide d'écoute radio » (OpenBookRadio) : fiche K17. Les numéros de fiche cités renvoient au livre complet (PDF).</p>
 <div class="note"><p><b>Réception ou émission.</b> Chaque application porte la mention <b>« Réception seule »</b> ou <b>« ÉMET : licence requise »</b>. Sur une liseuse en couleur, le cadre de l'écran est vert (réception) ou rouge (émission). Les applications qui émettent exigent un indicatif radioamateur ou un usage autorisé.</p></div>
 <p><b>Touches.</b> {rl2x(TT(c15.CAP))}</p>
@@ -147,7 +147,7 @@ pres = f"""<h1>Livret : les applications overlay</h1>
 if EN:
     pres = f"""<h1>Booklet: the overlay applications</h1>
 <p><b>OpenBookRadio · Radio Listening Guide</b></p>
-<p>UV-K1 · UV-K5 V3 — all the overlay applications from F4HWN (Labs) and the community, with their screen, keys and role.</p>
+<p>UV-K1 · UV-K5 V3 — all the overlay applications from F4HWN Fusion v7 and the community, with their screen, keys and role.</p>
 <p>Taken from the UV-K1 / UV-K5 V3 annex of the “Radio Listening Guide” (OpenBookRadio): sheet K17. The sheet numbers quoted refer to the full book (PDF).</p>
 <div class="note"><p><b>Receive or transmit.</b> Each application is marked <b>“Receive only”</b> or <b>“TRANSMITS: licence required”</b>. On a color e-reader, the screen frame is green (receive) or red (transmit). Applications that transmit require an amateur call sign or an authorized use.</p></div>
 <p><b>Keys.</b> {rl2x(TT(c15.CAP))}</p>
@@ -162,9 +162,9 @@ for n in c15.ALL:
     em = L(" <b>(émission)</b>", " <b>(transmit)</b>") if "(émission)" in n or n in c15.TX_EXTRA else ""
     rows.append(f'<tr><td class="ic">{cell}</td><td><b>{html.escape(c15._title(n))}</b>{em}</td><td>{rl2x(TT(c15._DETAIL[n][0]))}</td></tr>')
 k17 = (L("<h1>Fiche K17 · Overlay : toutes les applications</h1>", "<h1>Sheet K17 · Overlay: all the applications</h1>")
-       + L("<p>Les applications Labs sont lancées par <b>F + 7</b>, après avoir réglé le VFO de réception. Elles sont données ici par ordre alphabétique ; "
+       + L("<p>Depuis la v7, les applications sont dans Fusion : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception. Elles sont données ici par ordre alphabétique ; "
            "les pages suivantes présentent chacune avec son écran, ses touches et son rôle.</p>",
-           "<p>Labs applications are launched with <b>F + 7</b>, after setting the receive VFO. They are listed here in alphabetical order; "
+           "<p>Since v7, the applications are part of Fusion: they are launched with <b>F + 7</b>, after setting the receive VFO. They are listed here in alphabetical order; "
            "the following pages present each one with its screen, keys and role.</p>")
        + '<table><tr><th></th><th>Application</th><th>' + L("Fonction", "Function") + '</th></tr>' + "".join(rows) + "</table>"
        + L("<p class=\"small\">Le catalogue compte aussi des jeux (Breakout, Hell Maze, Minesweeper, Rapid Roll, Snake, Sokoban, Space Impact, Tetris) et des démonstrations graphiques (Cube3D, Plasma), non décrits ici. Logos : catalogue d'applications d'UV Studio (F4HWN).</p>",
@@ -244,7 +244,7 @@ opf = f"""<?xml version="1.0" encoding="utf-8"?>
 <dc:creator>Aymeric (ic3ric4)</dc:creator>
 <dc:publisher>OpenBookRadio</dc:publisher>
 <dc:rights>Creative Commons BY-NC-SA 4.0 · {L("gratuit, non commercial, ne pas vendre", "free, non-commercial, not for sale")}</dc:rights>
-<dc:description>{L("Toutes les applications overlay des radios Quansheng UV-K1 et UV-K5 V3 (F4HWN Labs et communauté) : écran, touches et rôle.", "All the overlay applications of the Quansheng UV-K1 and UV-K5 V3 radios (F4HWN Labs and community): screen, keys and role.")} Version {VER}.</dc:description>
+<dc:description>{L("Toutes les applications overlay des radios Quansheng UV-K1 et UV-K5 V3 (F4HWN Fusion v7 et communauté) : écran, touches et rôle.", "All the overlay applications of the Quansheng UV-K1 and UV-K5 V3 radios (F4HWN Fusion v7 and community): screen, keys and role.")} Version {VER}.</dc:description>
 <meta property="dcterms:modified">{NOW}</meta>
 <meta name="cover" content="{cover_id}"/>
 </metadata>

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fiche K18 : M5Stack et K1Viewer, écran déporté de l'UV-K1 / UV-K5 V3 (Fusion v7)."""
+"""Fiche K18 : M5Stack et K1Viewer, écran déporté de l'UV-K1 / UV-K5 V3 (Fusion v7.0.0)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
@@ -8,11 +8,11 @@ def story():
     s = []
     s += Fiche("k18", 9, "K18", "M5Stack et K1Viewer : un écran déporté",
                "Afficher et piloter la radio sur un Cardputer ou une tablette Tab5, et lui donner une position GPS",
-               "branche v7, à confirmer")
+               "vérifié en ligne (v7.0.0)")
     s += [Note("En bref.",
                "<b>M5Stack</b> fabrique de petits appareils prêts à l'emploi autour des puces ESP32 (présentation générale, connecteur Grove et flashage : fiche DIY14 du livre). "
                "Avec le programme <b>K1Viewer</b> de F4HWN, deux d'entre eux deviennent l'écran et le clavier déportés d'une UV-K1 ou d'une UV-K5 V3, reliés par un simple câble USB. "
-               "La radio doit tourner sur <b>Fusion v7</b> : au 3 novembre 2026, K1Viewer et cette version sont dans la branche de travail du dépôt, pas encore publiés.")]
+               "La radio doit tourner sur <b>Fusion v7</b> (publiée le 18 novembre 2026, avec K1Viewer dans le dossier tools/m5stack du dépôt).")]
 
     s += [Sp(3), H("Les deux appareils")]
     s += [Tab([
@@ -21,14 +21,14 @@ def story():
         ["Ce qu'il montre", "L'écran de la radio sur toute la largeur, avec une ligne d'état", "Une UV-K1 complète dessinée : écran, LED RX / TX, lampe, clavier tactile ; en paysage, grand écran avec ou sans clavier (rotation automatique)"],
         ["Liaison à la radio", "Câble USB-C vers USB-C (de données)", "Câble USB-A vers USB-C (de données) sur la prise USB-C de la radio, <b>ou</b> câble de programmation à double jack type Kenwood sur la prise accessoires (fiche DIY20 du livre), à 38 400 bauds, avec un convertisseur CH340 / CH341, CP210x, PL2303, FT231 / FT232 ou CDC-ACM. Toujours sur le port USB-A de la Tab5, pas sur son port USB-C de programmation"],
         ["Options", "Écran OLED Unit Glass (U158) ou Glass2 (U158-B) en Grove, qui recopie l'écran de la radio", "Module Mini GPS/BDS (U032) ou Unit GPS v1.1 (U032-V11) sur le port Grove A : position envoyée à la radio"],
-        ["Licence", "GPL-3.0 ou plus (Armel F4HWN)", "GPL (Armel F4HWN)"],
+        ["Licence", "GPL-3.0 ou plus (Armel F4HWN)", "GPL-3.0 ou plus (Armel F4HWN), version 1.2.5 avec la v7.0.0"],
     ], [1.5, 3.2, 3.3])]
     s += [Img("k1viewer_tab5.png", width=FW * 0.32, max_h=78 * mm,
               caption="L'UV-K1 dessinée par K1Viewer sur la Tab5 : l'écran est celui de la radio en direct, les touches sont tactiles (image du projet, F4HWN).")]
 
     s += [CondPageBreak(60 * mm), H("Installer K1Viewer")]
     s += Bul([
-        "1. Récupère l'image prête à flasher dans la branche v7 du dépôt (dossier tools/m5stack), ou compile-la avec le script build-local.sh fourni.",
+        "1. Compile l'image avec le script build-local.sh du dossier tools/m5stack du dépôt (étiquette v7.0.0) : il installe seul ses outils au premier lancement (Internet nécessaire) et écrit un fichier .bin prêt à flasher (Tab5 : dist/tab5-k1viewer-esp32p4-rev1.bin).",
         "2. Mets l'appareil en mode de téléchargement. <b>Cardputer</b> : interrupteur sur OFF, maintiens <b>G0</b>, branche le câble USB-C à l'ordinateur, relâche G0. "
         "<b>Tab5</b> : branche le câble, maintiens <b>Reset</b> environ 2 secondes, relâche quand la LED verte interne clignote vite.",
         "3. Ouvre <b>ESP Launchpad</b> (espressif.github.io/esp-launchpad) dans Chrome ou Edge, onglet <b>DIY</b>, puis <b>Connect</b> et choisis le port.",
@@ -60,14 +60,13 @@ def story():
     ])
     s += [H("Bon à savoir")]
     s += Bul([
-        "En attendant la radio, la Tab5 affiche alternativement les deux façons de la brancher (câble USB-C ou câble à double jack) et la version de K1Viewer (1.2.1 au 7 novembre 2026).",
+        "En attendant la radio, la Tab5 affiche alternativement les deux façons de la brancher (câble USB-C ou câble à double jack) et la version de K1Viewer (1.2.5 avec la v7.0.0).",
         "Pendant la liaison, la Tab5 baisse son rétroéclairage à 10 % quand la radio se met en veille profonde, et le remonte à son réveil.",
         "La lampe dessinée suit la vraie lampe de la radio, clignotement et SOS compris.",
         "La compatibilité du Cardputer Adv n'est pas annoncée par l'auteur tant qu'elle n'a pas été vérifiée sur un vrai appareil.",
         "K1Viewer n'émet rien par lui-même : c'est la radio qui émet, avec ses réglages et dans le cadre de ta licence.",
     ])
-    s += [Sp(2), P("Sources : README de tools/m5stack/cardputer-k1viewer et tools/m5stack/tab5-k1viewer, branche feature_update_v7 du dépôt github.com/armel/uv-k1-k5v3-firmware-custom (3 novembre 2026 ; Tab5 revue le 7 novembre 2026, version 1.2.1). "
-                   "Ce qui dépend de la V7 est à vérifier à sa publication.", st_cap)]
+    s += [Sp(2), P("Sources : README de tools/m5stack/cardputer-k1viewer et tools/m5stack/tab5-k1viewer, dépôt github.com/armel/uv-k1-k5v3-firmware-custom, étiquette v7.0.0 (18 novembre 2026 ; Tab5 K1Viewer 1.2.5).", st_cap)]
     s += [Sp(3)] + NotesBox(4)
     import csifw as _csifw
     s += _csifw.bt()

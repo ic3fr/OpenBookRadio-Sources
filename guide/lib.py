@@ -52,10 +52,10 @@ CREDITS = {
     "29": "APRS : Bob Bruninga (WB4APR)",
     "30": "KISS : Mike Chepponis (K3MC), Phil Karn (KA9Q)",
     "31": "SSTV : Copthorne Macdonald",
-    "K02": "Multiboot : " + _F, "K03": "Fusion, Labs, UV Studio : " + _F,
-    "K09": "Fusion : " + _F + " et muzkr", "K11": "Labs : " + _F,
+    "K02": "Multiboot : " + _F, "K03": "Fusion, Service, UV Studio : " + _F,
+    "K09": "Fusion : " + _F + " et muzkr", "K11": "Applications de Fusion : " + _F,
     "K13": "Sonic : Robby69400", "K14": "GOGUFW : Gogu-Qs", "K15": "Brass : NR7Y",
-    "K17": "Applications Labs : " + _F + " et contributeurs",
+    "K17": "Applications de Fusion : " + _F + " et contributeurs",
     "M01": "Manuel Sonic : Robby69400 (Apache 2.0)", "M02": "Manuel GOGUFW : Gogu-Qs (Apache 2.0)",
     "M03": "Manuel Brass : NR7Y et contributeurs (CC BY-NC-SA 4.0)", "M04": "Guide Falcon 4K v3.2.0 : P-E-lab (Apache 2.0)",
 }

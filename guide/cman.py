@@ -2,7 +2,7 @@
 """Annexe Manuels (partie 3 du livre intégré depuis le 5/11/2026, avec sa page de titre et sa numérotation) : manuels d'origine des firmwares, traduits en français.
 M01 Sonic (manuel V72), M02 GOGUFW (README 3.6.3), M03 Brass, ex-NR7Y CW (documentation v2.0), M04 Falcon (guide FR v3.2.0, cman_falcon.py),
 M05 notice de l antenne TarSat STE (cman_tarsat.py), M06 tutoriel de la carte IOTCU Si4732 + Bluetooth (cman_iotcu.py), M07 manuel Karina (cman_karina.py).
-Les firmwares de F4HWN (Fusion, Labs) ne sont pas repris : fiches K09 et K11."""
+Les firmwares de F4HWN (Fusion, Service) ne sont pas repris : fiches K09 et K11."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 

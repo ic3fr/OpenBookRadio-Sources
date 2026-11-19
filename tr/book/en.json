@@ -631,6 +631,10 @@
 "<b>Câble</b> : pertes en hausse avec la fréquence et la longueur (ordre de grandeur : RG58 ~15 dB / 100 m à 145 MHz, ~30 dB / 100 m à 435 MHz ; RG213 environ 2 fois moins). Garde le câble court en UHF.",
 "<b>Cable</b>: losses rise with frequency and length (rough values: RG58 ~15 dB / 100 m at 145 MHz, ~30 dB / 100 m at 435 MHz; RG213 about half). Keep the cable short in UHF."
 ],
+"037a64b6f7a7": [
+"ATIS RX (application Fusion, fiche K17) pour les voies navigables",
+"ATIS RX (Fusion application, sheet K17) for inland waterways"
+],
 "037c70e8b052": [
 "Canal 12",
 "Channel 12"
@@ -1387,6 +1391,10 @@
 "-83",
 "-83"
 ],
+"07e149bdf8ae": [
+"SubGHz Read (application des utilisateurs)",
+"SubGHz Read (user application)"
+],
 "07ed4a294031": [
 "QSSTV",
 "QSSTV"
@@ -1619,6 +1627,10 @@
 "VHF marine, AIS, 2 m",
 "Marine VHF, AIS, 2 m"
 ],
+"091ebf82ab69": [
+"Les ressources n'ont pas été écrites : radio allumée normalement, même .bin, Install firmware assets",
+"The resources were not written: radio switched on normally, same .bin, Install firmware assets"
+],
 "0925dae4728f": [
 "00011",
 "00011"
@@ -1646,6 +1658,10 @@
 "095f836fd836": [
 "<b>Le signal.</b> L'onde de choc d'une éjection de masse coronale fait émettre le plasma de plus en plus bas, lentement, souvent en deux bandes (la fondamentale et son double). <b>Waterfall.</b> Deux bandes de bruit parallèles qui descendent doucement pendant plusieurs minutes. À comparer avec les sursauts de type III, beaucoup plus rapides (fiche 49).",
 "<b>The signal.</b> The shock wave of a coronal mass ejection makes the plasma emit lower and lower, slowly, often in two bands (the fundamental and its double). <b>Waterfall.</b> Two parallel noise bands going down gently for several minutes. Compare with type III bursts, which are much faster (sheet 49)."
+],
+"09659126f332": [
+"L'application <b>Resistor</b> de Fusion fait la conversion sur la radio (fiche K17).",
+"The <b>Resistor</b> application of Fusion does the conversion on the radio (sheet K17)."
 ],
 "096fe607a219": [
 "Ton ou code différent de celui de l'émetteur",
@@ -1802,6 +1818,10 @@
 "09ffce442c51": [
 "R3",
 "R3"
+],
+"0a0654c461c9": [
+"La radio n'a pas de TNC intégré (hors applications KISS TNC et APRS de Fusion). Pour l'APRS, branche sa sortie audio sur un TNC : un boîtier, ou Direwolf sur un ordinateur (fiche 3).",
+"The radio has no built-in TNC (apart from Fusion's KISS TNC and APRS applications). For APRS, connect its audio output to a TNC: a box, or Direwolf on a computer (sheet 3)."
 ],
 "0a09d018aef3": [
 "Potentiomètres",
@@ -1990,6 +2010,10 @@
 "0ae302fdaee2": [
 "github.com/pu2clr/SI4735",
 "github.com/pu2clr/SI4735"
+],
+"0ae34b84a56c": [
+"La colonne « Pour l'écoute » donne un point de départ, pas une règle. Les réglages notés <b>v7</b> sont apparus avec la version 7.0.0 (18 novembre 2026).",
+"The “For listening” column gives a starting point, not a rule. Settings marked <b>v7</b> appeared with version 7.0.0 (18 November 2026)."
 ],
 "0ae7af01bb68": [
 "<b>Slot multiboot</b> : démarrer sur F4HWN (ou un firmware multiboot compatible UV Studio), supprimer l'ancien slot Falcon s'il y en a un, installer Falcon sur un slot libre (ou le même), éteindre, démarrer sur Falcon et attendre la fin de l'installation automatique.",
@@ -2675,6 +2699,10 @@
 "-65",
 "-65"
 ],
+"0ecf1825bfeb": [
+"Fusion, allumée",
+"Fusion, switched on"
+],
 "0ed54864865c": [
 "InvAudio",
 "InvAudio"
@@ -3295,6 +3323,10 @@
 "Falcon 3.2.0 (cascade et zoom du spectre, VFO BAND SCAN ; guide français d'origine en fiche M04) ; GOGUFW 3.6.3 (ACARS RX et APRS, spectre jusqu'à 1024 échantillons) ; Brass v2.0 (ex-NR7Y CW) ; deltafw 1.6.0 (dépôt qshosfw, GPLv3) ; Karina inchangé (2026.11.02)",
 "Falcon 3.2.0 (spectrum waterfall and zoom, VFO BAND SCAN; user guide in sheet M04); GOGUFW 3.6.3 (ACARS RX and APRS, spectrum up to 1024 samples); Brass v2.0 (formerly NR7Y CW); deltafw 1.6.0 (qshosfw repository, GPLv3); Karina unchanged (2026.11.02)"
 ],
+"12b0d5db6318": [
+"Applications des utilisateurs (fusion-community)",
+"User applications (fusion-community)"
+],
 "12b17893d51d": [
 "Approches et centres en route (Reims, Brest, Paris, Bordeaux, Marseille) : les avions en croisière",
 "Approaches and en-route centers (Reims, Brest, Paris, Bordeaux, Marseille): aircraft in cruise"
@@ -3302,6 +3334,10 @@
 "12b768db50e8": [
 "valeurs usuelles, à contrôler",
 "usual values, to be checked"
+],
+"12b8cdbef2ba": [
+"Pavés : ACARS RX à ATIS RX",
+"Cards: ACARS RX to ATIS RX"
 ],
 "12bb05a22d6a": [
 "Voix étouffée ou déformée en SSB",
@@ -3371,6 +3407,10 @@
 "PSK-500R, PSK-250R, PSK-125R",
 "PSK-500R, PSK-250R, PSK-125R"
 ],
+"132ce135f43b": [
+"Spectre F + 5 (fiche K08), APRS, applications overlay (F + 7, fiche K11), menu caché 76 / 77 (SetNav). C'est la base de GOGUFW, Brass et Falcon.",
+"Spectrum F + 5 (sheet K08), APRS, overlay applications (F + 7, sheet K11), hidden menu 76 / 77 (SetNav). It is the base of GOGUFW, Brass and Falcon."
+],
 "132cff89c07e": [
 "3413 · 5505 · 8957 · 13264",
 "3413 · 5505 · 8957 · 13264"
@@ -3386,6 +3426,10 @@
 "1339b99c0c93": [
 "FM (avec RDS), AM, LSB et USB (le correctif BLU se charge dans la puce)",
 "FM (with RDS), AM, LSB and USB (the SSB patch is loaded into the chip)"
+],
+"133f51f6b328": [
+"<b>En bref.</b> SigID est une petite application pour l'UV-K1 qui identifie le type de signal reçu (CW, RTTY, NAVTEX, FT8) et l'affiche. Elle ne décode pas le contenu : une fois le mode connu, le décodage se fait sur smartphone ou PC. Elle part de la base de l'application SelCall CCIR (overlay F4HWN, écrite pour Labs v6.0.0), qui mesure l'énergie de quelques tons avec l'algorithme de Goertzel sur l'audio échantillonné à 8 kHz. Contrainte principale : 4 Ko maximum une fois compilée.",
+"<b>In short.</b> SigID is a small application for the UV-K1 that identifies the type of signal received (CW, RTTY, NAVTEX, FT8) and displays it. It does not decode the content: once the mode is known, decoding is done on a smartphone or PC. It starts from the base of the SelCall CCIR application (F4HWN overlay, written for Labs v6.0.0), which measures the energy of a few tones with the Goertzel algorithm on audio sampled at 8 kHz. Main constraint: 4 KB maximum once compiled."
 ],
 "1342fc6deb92": [
 "{ \"time\":\"2026-10-14 07:12:03\", \"model\":\"Bresser-6in1\", \"id\":12345678, \"channel\":0,",
@@ -3442,6 +3486,10 @@
 "138951ff5132": [
 "Valeur de la puissance USER",
 "Value of the USER power"
+],
+"139038208cf2": [
+"<b>UV Studio</b> (armel.github.io/uvstudio, version 2.6.0, à jour pour la v7, fiche 8), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
+"<b>UV Studio</b> (armel.github.io/uvstudio, version 2.6.0, up to date for v7, sheet 8), in Chrome, Edge, Brave, Opera or Firefox 151 and later, on a computer: flashing in DFU mode, calibration backup, Live Viewer (the radio's screen on the computer), Apps page for the applications."
 ],
 "139530ba1284": [
 "Mode du manipulateur iambique, quand une entrée paddle est choisie dans CWkin (détail ci-dessous).",
@@ -3506,6 +3554,10 @@
 "1405df66cbe2": [
 "base",
 "base"
+],
+"1416e747599e": [
+"TPMS EU2 (application des utilisateurs)",
+"TPMS EU2 (user application)"
 ],
 "141a0926e695": [
 "<b>Le signal.</b> La porteuse est coupée au début de chaque seconde pendant 0,1, 0,2 ou 0,3 s selon les bits, et pendant 0,5 s pour marquer la minute. <b>Waterfall.</b> Un trait fixe avec des trous noirs complets chaque seconde, plus longs qu'avec DCF77 (fiche 40).",
@@ -3875,6 +3927,10 @@
 "<b>Gain</b> : une antenne n'ajoute pas de puissance, elle concentre le rayonnement. On l'exprime en dBi (par rapport à une source isotrope) ou en dBd (par rapport à un dipôle). +3 dB = puissance × 2 ; +6 dB = portée × 2 en espace libre.",
 "<b>Gain</b>: an antenna adds no power, it concentrates the radiation. It is given in dBi (compared with an isotropic source) or in dBd (compared with a dipole). +3 dB = power × 2; +6 dB = range × 2 in free space."
 ],
+"15fa729541e5": [
+"Relever les nouveautés de <b>UV Studio</b>, des firmwares (Fusion, Service, multiboot, et ceux de la communauté : Sonic, GOGUFW, Brass, Falcon…) et des <b>applications overlay</b>, officielles et communautaires.",
+"Check what is new in <b>UV Studio</b>, the firmwares (Fusion, Service, multiboot, and the community ones: Sonic, GOGUFW, Brass, Falcon…) and the <b>overlay applications</b>, official and community."
+],
 "160433945381": [
 "un octet (0 à 255, 00 à FF)",
 "a byte (0 to 255, 00 to FF)"
@@ -4119,6 +4175,10 @@
 "Pas à pas",
 "Step by step"
 ],
+"1747d9d89aa2": [
+"La flash externe garde une sauvegarde « Main » du premier firmware installé et <b>quatre emplacements</b> de firmware, chacun avec sa banque de configuration (menu SetCfg). Arrêt de la radio, MENU maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît : UP / DOWN choisit, MENU restaure, EXIT quitte sans changer. En v7, chaque emplacement a aussi sa zone de 16 Ko pour les polices, les textes des menus et les QR codes (fiche K02). <b>Ne coupe jamais l'alimentation pendant une restauration.</b>",
+"The external flash keeps a “Main” backup of the first firmware installed and <b>four firmware slots</b>, each with its configuration bank (SetCfg menu). Radio off, hold MENU while switching on, release when the multiboot screen appears: UP / DOWN chooses, MENU restores, EXIT leaves without changing. In v7, each slot also has its 16 KB area for fonts, menu texts and QR codes (sheet K02). <b>Never cut the power during a restore.</b>"
+],
 "174ebf98508f": [
 "49,1 cm",
 "49.1 cm"
@@ -4246,6 +4306,10 @@
 "17ea04710cd9": [
 "3 : moniteur on/off",
 "3: monitor on/off"
+],
+"17f4f4099f91": [
+"Sources : manuel F4HWN en français (page « Menu », armel.github.io/manual) et liste des menus de l'étiquette v7.0.0 du dépôt github.com/armel/uv-k1-k5v3-firmware-custom (18 novembre 2026). Certains réglages n'existent que dans certaines éditions ou versions : s'il manque sur ta radio, c'est normal.",
+"Sources: F4HWN manual in French (“Menu” page, armel.github.io/manual) and the menu list of tag v7.0.0 of the github.com/armel/uv-k1-k5v3-firmware-custom repository (18 November 2026). Some settings only exist in certain editions or versions: if one is missing on your radio, that is normal."
 ],
 "17fd915583a1": [
 "Enroulement côté 50 Ω : X ≥ 4 × 50 = 200 Ω à la fréquence la plus basse",
@@ -4767,6 +4831,10 @@
 "-73",
 "-73"
 ],
+"1a7c43237d0f": [
+"AirCopy, Beam, sauvegarde de la flash externe, retour au firmware d'origine ; pas d'applications",
+"AirCopy, Beam, external flash backup, return to the original firmware; no applications"
+],
 "1a7c99945f25": [
 "Calcule P = R × I² (fiche 52) et prends au moins le double : 1/4 W pour les petits signaux, 1 à 5 W pour une charge fictive ou une alimentation",
 "Work out P = R × I² (sheet 52) and take at least double: 1/4 W for small signals, 1 to 5 W for a dummy load or a power supply"
@@ -4942,6 +5010,10 @@
 "1b58481ca0f8": [
 "7X",
 "7X"
+],
+"1b5e8576162e": [
+"AirCopy, Beam : copier une radio (édition Service)",
+"AirCopy, Beam: copying a radio (Service edition)"
 ],
 "1b5ee1d2a2b9": [
 "1275",
@@ -5414,6 +5486,10 @@
 "1d828519a4d0": [
 "VDL Mode 2",
 "VDL Mode 2"
+],
+"1d85c43c9bda": [
+"<b>En bref.</b> Sig Finder est une application overlay de Fusion (F4HWN v7, fiche K11) qui aide à trouver la direction d'une porteuse : balise d'une chasse au renard, brouilleur, ou radioralliement à 121,5 / 243 MHz d'une balise de détresse. Son indication principale n'est pas le niveau absolu mais le nombre de dB sous le niveau le plus fort récent. Elle reconnaît aussi la tonalité balayée vers le bas d'un radioralliement et affiche ELT. Réception seule.",
+"<b>In short.</b> Sig Finder is a Fusion overlay application (F4HWN v7, sheet K11) that helps find the direction of a carrier: a fox-hunt beacon, a jammer, or the 121.5 / 243 MHz homing signal of a distress beacon. Its main indication is not the absolute level but the number of dB below the recent strongest level. It also recognises the downward-swept tone of a homing signal and shows ELT. Receive only."
 ],
 "1d8608a1b688": [
 "Dispositif",
@@ -6263,6 +6339,10 @@
 "14 070,15",
 "14,070.15"
 ],
+"22617377adc1": [
+"Entraînement au contact (QSO) en Morse avec ton manipulateur : écoute la station, puis réponds en suivant le texte affiché. Annoncée pour Brass (fiche K15). <b>anthony m7taw</b>, version 0.2.",
+"Practice a Morse contact (QSO) with your key: listen to the station, then answer following the text on screen. Announced for Brass (sheet K15). <b>anthony m7taw</b>, version 0.2."
+],
 "2269bccfcfac": [
 "Utile aux hautes latitudes ; souvent combiné au GPS",
 "Useful at high latitudes; often combined with GPS"
@@ -6450,6 +6530,10 @@
 "233a9982ff67": [
 "Radionavigation : des bips en séquence, sans message",
 "Radio navigation: beeps in sequence, no message"
+],
+"23443965fe2a": [
+"Édition Service : copier une radio (AirCopy)",
+"Service edition: copying a radio (AirCopy)"
 ],
 "23506730ffcf": [
 "Le Soleil, Jupiter, la Voie lactée, l'hydrogène, les pulsars, et les sifflements de la magnétosphère : ce qu'un amateur peut capter",
@@ -6655,9 +6739,17 @@
 "<b>ROS</b> : moins de 1,5 est très bon, 2 est acceptable. En réception, un ROS élevé révèle surtout un défaut (contact, longueur, câble).",
 "<b>SWR</b>: below 1.5 is very good, 2 is acceptable. When receiving, a high SWR mostly shows a fault (contact, length, cable)."
 ],
+"2495dc6907dd": [
+"Pavés : CW USB à Scan 406",
+"Cards: CW USB to Scan 406"
+],
 "24ac4ea05ca6": [
 "ON sur les canaux d'écoute seule",
 "ON on receive-only channels"
+],
+"24af3f7419f2": [
+"Touche qui lance RescueOps à l'allumage (Fusion)",
+"Key that starts RescueOps at power-on (Fusion)"
 ],
 "24b302f5a735": [
 "U1",
@@ -6986,6 +7078,10 @@
 "26a8ddf89af5": [
 "C1 = C5",
 "C1 = C5"
+],
+"26ba4281a424": [
+"Variantes pour l'Amérique du Nord, sur 315 MHz (hors région 1) : Ford, Toyota, Schrader MRXGG4 (NA) ; Chevrolet et autres GM, Subaru, Nissan et Infiniti (NA2). Réception seule.",
+"North American variants, on 315 MHz (outside region 1): Ford, Toyota, Schrader MRXGG4 (NA); Chevrolet and other GM, Subaru, Nissan and Infiniti (NA2). Receive only."
 ],
 "26c19af0b334": [
 "1 + 1",
@@ -7827,6 +7923,10 @@
 "Allocations proches de la région 1 en HF, plus larges en VHF (2 m : 144 - 148 MHz).",
 "Allocations close to region 1 on HF, wider on VHF (2 m: 144 - 148 MHz)."
 ],
+"2ac2554f40b8": [
+"Décode les appels sélectifs CCIR à 5 tons (3 à 10 chiffres, ton de répétition E) et garde un petit historique ; l'audio reçu passe en FM étroite. Écrite pour Labs 6.0.0 à 6.3.0 (API 1), pas encore republiée pour la v7. Apache 2.0. <b>Nosen92</b>, version 1.0.",
+"Decodes 5-tone CCIR selective calls (3 to 10 digits, repeat tone E) and keeps a small history; the received audio goes to narrow FM. Written for Labs 6.0.0 to 6.3.0 (API 1), not yet republished for v7. Apache 2.0. <b>Nosen92</b>, version 1.0."
+],
 "2ad96cc16e62": [
 "1747",
 "1747"
@@ -7990,6 +8090,10 @@
 "2bdf795d48aa": [
 "<b>La loi.</b> Comme pour l'ACARS, écouter est toléré, mais le contenu des messages relève du secret des correspondances : ne publie ni ne partage ce que tu décodes, à part les positions déjà publiques.",
 "<b>The law.</b> As with ACARS, listening is tolerated, but the content of the messages is covered by the secrecy of correspondence: do not publish or share what you decode, apart from positions that are already public."
+],
+"2bef2a8335a0": [
+"<b>UV-K1 et UV-K5 V3</b> et leurs firmwares open source (Fusion, Service, Brass, Falcon, Sonic, GOGUFW) : écoute VHF/UHF, HF avec le Si4732, applications embarquées. Voir la fiche 3 et l'annexe UV-K1 / UV-K5 V3 (fiches K01 à K19).",
+"<b>UV-K1 and UV-K5 V3</b> and their open-source firmwares (Fusion, Service, Brass, Falcon, Sonic, GOGUFW): VHF/UHF listening, HF with the Si4732, built-in applications. See sheet 3 and the UV-K1 / UV-K5 V3 annex (sheets K01 to K19)."
 ],
 "2bf1beb16990": [
 "Libres : celui d'origine et des variantes plus complètes (par exemple celui de DiSlord pour les modèles H et H4), mises à jour par USB",
@@ -8223,6 +8327,10 @@
 "051",
 "051"
 ],
+"2d32be6947f6": [
+"Applications overlay de Fusion (lanceur F + 7, liste, pavés)",
+"Fusion overlay applications (F + 7 launcher, list, cards)"
+],
 "2d3fbcffe8a4": [
 "510",
 "510"
@@ -8247,6 +8355,10 @@
 "Régulateur",
 "Regulator"
 ],
+"2d5a3bb4c0f6": [
+"Lecteur, en réception seule, des télécommandes de portail, sonnettes et capteurs, à la manière d'un Flipper : plus de 35 protocoles reconnus par leur nom, les signaux inconnus affichés en hexadécimal (PWM, PPM, Manchester) (fiche 23). Écrite pour Fusion v7.0.0. <b>Alex</b>, version 0.1.",
+"Receive-only reader, Flipper style, for gate remotes, doorbells and sensors: more than 35 protocols recognised by name, unknown signals shown in hexadecimal (PWM, PPM, Manchester) (sheet 23). Written for Fusion v7.0.0. <b>Alex</b>, version 0.1."
+],
 "2d5e22973c65": [
 "jusqu'à 12 A",
 "up to 12 A"
@@ -8270,6 +8382,10 @@
 "2d675a0aec19": [
 "Convient pour",
 "Suits"
+],
+"2d6c3c2733bb": [
+"<b>Les versions avancent vite</b> : ce guide décrit la dernière version publiée au moment de son édition (Fusion 7.0.0 du 18 novembre 2026). UV Studio propose toujours les versions à jour.",
+"<b>Versions move fast</b>: this guide describes the latest version published when it was produced (Fusion 7.0.0 of 18 November 2026). UV Studio always offers the up-to-date versions."
 ],
 "2d80b8c692d9": [
 "Envoie le code DTMF de début ou de fin d'émission",
@@ -8430,6 +8546,10 @@
 "2e435b6644f8": [
 "Liste non exhaustive : l'usage varie selon les compagnies.",
 "Not a complete list: usage varies between airlines."
+],
+"2e4bdad9f3ee": [
+"<b>En bref.</b> <b>F + 5</b> ouvre l'analyseur de spectre : la radio balaye une fenêtre de fréquences autour de celle du VFO et dessine une barre par fréquence. Une barre qui monte au-dessus du seuil, c'est un émetteur actif : la radio s'arrête dessus et le fait entendre. Cette fonction existe depuis les premiers firmwares libres de l'UV-K5 : elle a été écrite par <b>fagci</b> (Mikhail), reprise par egzumer, puis largement retravaillée par F4HWN dans Fusion. Elle est donc présente dans Fusion et dans les firmwares qui en dérivent (GOGUFW, Brass). Sonic et Falcon ont leurs propres spectres (fiches K12 et K13).",
+"<b>In short.</b> <b>F + 5</b> opens the spectrum analyser: the radio sweeps a window of frequencies around the VFO frequency and draws one bar per frequency. A bar that rises above the threshold is an active transmitter: the radio stops on it and lets you hear it. This function has existed since the first free firmwares of the UV-K5: it was written by <b>fagci</b> (Mikhail), taken up by egzumer, then largely reworked by F4HWN in Fusion. It is therefore in Fusion and in the firmwares derived from it (GOGUFW, Brass). Sonic and Falcon have their own spectrums (sheets K12 and K13)."
 ],
 "2e5051815a2f": [
 "Reprise après un signal",
@@ -8923,6 +9043,10 @@
 "144,390 MHz",
 "144.390 MHz"
 ],
+"31224eedff73": [
+"Installe, met à jour, range, renumérote et retire les applications overlay dans les 64 emplacements : vue Installed et vue Catalog (recherche, catégories Radio & signals, Tools, Games, Demos, Other ; catalogue de la version choisi tout seul), onglet Community (fiche K17) ou fichier .app ; lien vers le manuel de chaque application.",
+"Installs, updates, orders, renumbers and removes overlay applications in the 64 slots: Installed view and Catalog view (search, categories Radio & signals, Tools, Games, Demos, Other; catalogue of the version chosen automatically), Community tab (sheet K17) or .app file; link to each application's manual."
+],
 "3126fb700096": [
 "Soleil : sursauts de type III",
 "Sun: type III bursts"
@@ -9247,6 +9371,10 @@
 "rien",
 "nothing"
 ],
+"334d002dd749": [
+"Le firmware de référence et son édition Service : installer la v7, touches, copier une radio",
+"The reference firmware and its Service edition: installing v7, keys, copying a radio"
+],
 "3353781be34f": [
 "Gaine thermo Ø 3 à 15 mm, étain, flux",
 "Heat-shrink tubing Ø 3 to 15 mm, solder, flux"
@@ -9266,6 +9394,10 @@
 "335e35db7d43": [
 "Le signal est 1400 à 1600 Hz au-dessus de la fréquence du dial, en USB",
 "The signal is 1400 to 1600 Hz above the dial frequency, in USB"
+],
+"335e9594ebbc": [
+"spectre, Ultra Watch, 4000 canaux (fiche K13) ; V77 SPOC : balayage et décodage POCSAG",
+"spectrum, Ultra Watch, 4000 channels (sheet K13); V77 SPOC: POCSAG scan and decoding"
 ],
 "33669b0a667e": [
 "Enregistre l'historique en mémoire flash.",
@@ -9811,6 +9943,10 @@
 "Quelques dizaines de mètres ; le mode « longue portée » du Bluetooth 5 va plus loin",
 "A few tens of meters; the Bluetooth 5 “long range” mode goes further"
 ],
+"369ebf0fe7cc": [
+"<b>La version compte</b> : les applications overlay et le pilote CHIRP se font pour une version précise. Vérifie la version installée (écran de démarrage, application SystemInfo) et prends le pilote et les applications de cette version. La v7 se flashe uniquement avec UV Studio à jour (fiche K09).",
+"<b>The version matters</b>: overlay applications and the CHIRP driver are made for a precise version. Check the installed version (start screen, SystemInfo application) and take the driver and applications of that version. v7 can only be flashed with an up-to-date UV Studio (sheet K09)."
+],
 "36c45882c2ad": [
 "50 - 52 MHz en général (50 - 54 MHz dans certains pays)",
 "50 - 52 MHz in general (50 - 54 MHz in some countries)"
@@ -9878,6 +10014,10 @@
 "370a9a90d7c6": [
 "<b>Le signal.</b> Le premier satellite artificiel émettait des bips d'environ 0,3 s sur 20,005 et 40,002 MHz, en alternance, pendant trois semaines. <b>Waterfall.</b> Un trait coupé régulièrement : « bip… bip… », le son écouté dans le monde entier en octobre 1957 (reconstitution) (fiche 42).",
 "<b>The signal.</b> The first artificial satellite sent beeps of about 0.3 s on 20.005 and 40.002 MHz, alternately, for three weeks. <b>Waterfall.</b> A regularly broken line: “beep… beep…”, the sound heard all over the world in October 1957 (reconstruction) (sheet 42)."
+],
+"370c7a9d0d9f": [
+"<b>Depuis la version 6 de F4HWN.</b> La mémoire flash externe garde une sauvegarde « Main » (le premier firmware installé) et <b>quatre emplacements</b> pour d'autres firmwares ou éditions, chacun avec sa banque de configuration. Chaque image est vérifiée avant d'être restaurée. On change de firmware sans ordinateur : radio éteinte, <b>MENU</b> maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît, <b>UP / DOWN</b> pour choisir, <b>MENU</b> pour restaurer, <b>EXIT</b> pour sortir sans rien changer. <b>Ne coupe jamais l'alimentation pendant une restauration</b> : la flash interne resterait à moitié écrite. Répartition courante : Main = une Fusion sûre, un emplacement Fusion pour tous les jours, un emplacement Service pour copier des radios et sauvegarder la flash (fiche K09), les autres pour essayer un firmware de la communauté (Sonic, Falcon…). <b>Depuis la v7</b>, chaque emplacement a aussi sa zone de ressources de 16 Ko (polices, textes des menus, QR codes), écrite par UV Studio avec le firmware ; un firmware v7 ne s'installe dans un emplacement que si le firmware principal est déjà en v7 (fiche 8).",
+"<b>Since F4HWN version 6.</b> The external flash memory keeps a “Main” backup (the first firmware installed) and <b>four slots</b> for other firmwares or editions, each with its configuration bank. Each image is checked before it is restored. You change firmware without a computer: radio off, hold <b>MENU</b> while switching on, release when the multiboot screen appears, <b>UP / DOWN</b> to choose, <b>MENU</b> to restore, <b>EXIT</b> to leave without changing anything. <b>Never cut the power during a restore</b>: the internal flash would be left half written. A common layout: Main = a safe Fusion, one Fusion slot for every day, one Service slot to copy radios and back up the flash (sheet K09), the others to try a community firmware (Sonic, Falcon…). <b>Since v7</b>, each slot also has its 16 KB resource area (fonts, menu texts, QR codes), written by UV Studio with the firmware; a v7 firmware can only be installed in a slot if the main firmware is already v7 (sheet 8)."
 ],
 "370f09318e35": [
 "Réglage et essai",
@@ -10318,6 +10458,10 @@
 "39329c9a1132": [
 "Sens de navigation",
 "Navigation direction"
+],
+"39361197bf73": [
+"Applications <b>non vérifiées par F4HWN</b>, publiées par leurs auteurs pour Fusion v6.3.0 ou v7.0.0 selon l'application. Liseré <font color='#1B9E3E'><b>vert</b></font> : l'application ne fait que recevoir, d'après sa description ; liseré <font color='#D32F2F'><b>rouge</b></font> : elle peut émettre ou on ne le sait pas. Les touches non indiquées restent à compléter.",
+"Applications <b>not checked by F4HWN</b>, published by their authors for Fusion v6.3.0 or v7.0.0 depending on the application. <font color='#1B9E3E'><b>Green</b></font> border: the application only receives, according to its description; <font color='#D32F2F'><b>red</b></font> border: it can transmit or we do not know. Keys not given are still to be completed."
 ],
 "393bf3decf20": [
 "Afficheur de tension et de température",
@@ -11591,6 +11735,10 @@
 "La page consultée donnait la 2.8.0 en alpha et la 2.8.1 comme dernière publication, sans date : vérifie la version stable avant de flasher.",
 "The page consulted listed 2.8.0 as alpha and 2.8.1 as the latest release, with no date: check the stable version before flashing."
 ],
+"4001ac4b672e": [
+"<b>Beam</b> : envoie un seul canal ou le VFO à une radio compatible ; l'action se met sur une touche (menu des touches).",
+"<b>Beam</b>: sends a single channel or the VFO to a compatible radio; the action is assigned to a key (key menu)."
+],
 "400515b706fd": [
 "10-10",
 "10-10"
@@ -12007,6 +12155,10 @@
 "Effacement d'une mémoire.",
 "Deleting a memory."
 ],
+"425ef7162dfd": [
+"la référence : spectre, Full Watch, APRS, applications overlay (fiches K09 et K11) ; Service pour copier une radio (AirCopy) et entretenir la flash",
+"the reference: spectrum, Full Watch, APRS, overlay applications (sheets K09 and K11); Service to copy a radio (AirCopy) and maintain the flash"
+],
 "426095a2d020": [
 "Plus avec l'écran allumé et le haut-parleur fort ; à mesurer sur ta radio",
 "More with the screen on and the speaker loud; measure it on your radio"
@@ -12050,6 +12202,10 @@
 "42a0f1a5c96b": [
 "6,72 m",
 "6.72 m"
+],
+"42a41c60615a": [
+"Lecteur, en réception seule, des télécommandes de portail, sonnettes et capteurs, à la manière d'un Flipper : plus de 35 protocoles reconnus par leur nom, les signaux inconnus affichés en hexadécimal (PWM, PPM, Manchester) (fiche 23). Écrite pour Fusion v7.0.0.",
+"Receive-only reader, Flipper style, for gate remotes, doorbells and sensors: more than 35 protocols recognised by name, unknown signals shown in hexadecimal (PWM, PPM, Manchester) (sheet 23). Written for Fusion v7.0.0."
 ],
 "42a7f9947eeb": [
 "<b><font name=\"DVM\">X</font></b> <font size=\"5.6\" color=\"#6B6B7B\">88</font>",
@@ -12839,6 +12995,10 @@
 "Désactivés par défaut",
 "Disabled by default"
 ],
+"46e2e51eed0c": [
+"Décode les appels sélectifs CCIR à 5 tons (3 à 10 chiffres, ton de répétition E) et garde un petit historique ; l'audio reçu passe en FM étroite. Écrite pour Labs 6.0.0 à 6.3.0 (API 1), pas encore republiée pour la v7. Apache 2.0.",
+"Decodes 5-tone CCIR selective calls (3 to 10 digits, repeat tone E) and keeps a small history; the received audio goes to narrow FM. Written for Labs 6.0.0 to 6.3.0 (API 1), not yet republished for v7. Apache 2.0."
+],
 "46e4b2730208": [
 "Récepteur CB expérimental de 40 canaux en AM, FM et BLU, avec balayage et squelch ; émission bloquée.",
 "Experimental 40-channel CB receiver in AM, FM and SSB, with scanning and squelch; transmitting blocked."
@@ -12971,6 +13131,10 @@
 "Apex (NR7Y CW)<br/>fiche K15",
 "Apex (NR7Y CW)<br/>sheet K15"
 ],
+"475c0c45daff": [
+"1. Compile l'image avec le script build-local.sh du dossier tools/m5stack du dépôt (étiquette v7.0.0) : il installe seul ses outils au premier lancement (Internet nécessaire) et écrit un fichier .bin prêt à flasher (Tab5 : dist/tab5-k1viewer-esp32p4-rev1.bin).",
+"1. Build the image with the build-local.sh script in the tools/m5stack folder of the repository (tag v7.0.0): it installs its own tools on first run (Internet needed) and writes a ready-to-flash .bin file (Tab5: dist/tab5-k1viewer-esp32p4-rev1.bin)."
+],
 "47622d41337d": [
 "La flash externe garde une sauvegarde « Main » du premier firmware installé et <b>quatre emplacements</b> de firmware, chacun avec sa banque de configuration (menu SetCfg). Arrêt de la radio, MENU maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît : UP / DOWN choisit, MENU restaure, EXIT quitte sans changer. <b>Ne coupe jamais l'alimentation pendant une restauration.</b>",
 "The external flash keeps a “Main” backup of the first firmware installed and <b>four firmware slots</b>, each with its own configuration bank (SetCfg menu). Turn the radio off, hold MENU while switching on, release when the multiboot screen appears: UP / DOWN selects, MENU restores, EXIT quits without changes. <b>Never cut the power during a restore.</b>"
@@ -13038,6 +13202,10 @@
 "47c5e8c96064": [
 "Inversion des couleurs de l'écran.",
 "Inverts the screen colors."
+],
+"47cbf6429300": [
+"<b>Fusion</b> : l'édition de tous les jours, recommandée : fonctions radio, RescueOps et <b>applications overlay</b> lancées par F + 7 (fiche K11, liste en K17). Fox Hunt, Beacon, Broadcast FM et Beam y sont des applications à installer. <b>Service</b> : l'édition de maintenance et de copie : <b>AirCopy</b> (copie des canaux et des réglages d'une radio à l'autre, par radio ou par câble), <b>Beam</b> (envoi d'un canal ou d'un VFO), sauvegarde et restauration de la flash externe, retour au firmware d'usine avec UV Studio ; elle n'a pas de lanceur d'applications. Les éditions Labs, FieldOps et Transfer de la v6 n'existent plus : Labs est devenue Fusion, Transfer est devenue Service.",
+"<b>Fusion</b>: the everyday edition, recommended: radio functions, RescueOps and <b>overlay applications</b> launched with F + 7 (sheet K11, list in K17). Fox Hunt, Beacon, Broadcast FM and Beam are applications to install. <b>Service</b>: the maintenance and copy edition: <b>AirCopy</b> (copies channels and settings from one radio to another, over the air or by cable), <b>Beam</b> (sends a channel or a VFO), backup and restore of the external flash, return to the factory firmware with UV Studio; it has no application launcher. The v6 Labs, FieldOps and Transfer editions no longer exist: Labs became Fusion, Transfer became Service."
 ],
 "47ccb7e0b93d": [
 "<b>Règle simple.</b> Après un flashage, les canaux d'un autre firmware peuvent être incompatibles : <b>écris-les avec le pilote CHIRP du firmware installé</b>, pas avec celui d'un autre. Une image .img n'a de sens qu'avec le pilote qui l'a produite.",
@@ -13206,6 +13374,10 @@
 "48e44f267332": [
 "PD180",
 "PD180"
+],
+"48e59ba33b32": [
+"Applications des utilisateurs : BandScan, FLEX RX, Horus RX, CW Tx Rx (émission), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2",
+"User applications: BandScan, FLEX RX, Horus RX, CW Tx Rx (transmit), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2"
 ],
 "48e65a42a67d": [
 "Ouvre le menu principal. Pendant une saisie : valide la fréquence.",
@@ -13406,6 +13578,10 @@
 "49cdacd56d9c": [
 "Polarisé : inversé ou en surtension, il peut gonfler ou éclater",
 "Polarized: reversed or over-voltage, it can swell or burst"
+],
+"49d9c30d5499": [
+"HF Receiver (application des utilisateurs)",
+"HF Receiver (user application)"
 ],
 "49dd3dfd2610": [
 "Quand ça ne marche pas",
@@ -14043,6 +14219,10 @@
 "ZS6DN",
 "ZS6DN"
 ],
+"4cfb38fd76f9": [
+"Fusion et Service (F4HWN v7)",
+"Fusion and Service (F4HWN v7)"
+],
 "4d000f73b223": [
 "Sortie.",
 "Exit."
@@ -14314,6 +14494,10 @@
 "4e7fe9d89dee": [
 "Radar transhorizon (« woodpecker »)",
 "Over-the-horizon radar (“woodpecker”)"
+],
+"4e829eccdd38": [
+"Édition de tous les jours du projet d'Armel (F4HWN) et muzkr pour UV-K1 et UV-K5 V3. Version 7.0.0 (18 novembre 2026) : elle contient maintenant les applications overlay (64 emplacements, API 4).",
+"Everyday edition of the project by Armel (F4HWN) and muzkr for UV-K1 and UV-K5 V3. Version 7.0.0 (18 November 2026): it now contains the overlay applications (64 slots, API 4)."
 ],
 "4e8a8f3f47dc": [
 "Table ASCII (codes 0 à 127)",
@@ -14779,6 +14963,10 @@
 "Comme CW KEYER MODE, pour l'entrée du manipulateur. Si la nouvelle entrée semble bloquée, la radio revient à PTT HandKey et affiche KEY STUCK.",
 "Like CW KEYER MODE, for the key input. If the new input seems stuck, the radio goes back to PTT HandKey and shows KEY STUCK."
 ],
+"5101b2c00576": [
+"Relevé du 19 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.",
+"Survey of 19 November 2026. These projects move fast: a firmware can change its name, author or compatibility. Not all licences are stated: check before redistributing."
+],
 "5101e392b297": [
 "<b>Conseils</b> : préférer le 5 GHz pour les appareils fixes proches de la borne ; sur 2,4 GHz, rester sur les canaux 1, 6 ou 11 ; éloigner la borne du four et des câbles USB 3.0 mal blindés.",
 "<b>Tips</b>: prefer 5 GHz for fixed devices close to the access point; on 2.4 GHz, stay on channels 1, 6 or 11; keep the access point away from the oven and from poorly shielded USB 3.0 cables."
@@ -14999,6 +15187,10 @@
 "2 : silence 5 à 240 s",
 "2: silence 5 to 240 s"
 ],
+"522acfe1bb5e": [
+"<b>À lire avant d'installer.</b> Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 19 novembre 2026) ; la plupart ont été publiées pour la v6.3.0 : vérifie dans UV Studio qu'elles sont proposées pour ta version ; leurs pavés sont à la fin de cette fiche.",
+"<b>Read before installing.</b> These applications come from the “fusion-community” repository (Community tab of UV Studio). They are offered by their authors and <b>are not checked by F4HWN</b>: an overlay application runs native code with full access to the radio, transmitter included. Only install those from an author you trust and only transmit where your licence allows. The list changes fast (as of 19 November 2026); most were published for v6.3.0: check in UV Studio that they are offered for your version; their cards are at the end of this sheet."
+],
 "522e14667960": [
 "Adresse",
 "Address"
@@ -15006,6 +15198,10 @@
 "52351f2aa7f3": [
 "<b>Elle forme le tome 2</b> (EnOpenBookRadioLiteUvkT2), à part du livre (tome 1, EnOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (K17 à K22) sont dans le tome 3 (EnOpenBookRadioLiteOverlayT3).",
 "<b>It forms volume 2</b> (EnOpenBookRadioLiteUvkT2), separate from the book (volume 1, EnOpenBookRadioLiteT1), with its own page numbering and its own version (at the foot of the page). The overlay applications (K17 to K22) are in volume 3 (EnOpenBookRadioLiteOverlayT3)."
+],
+"523beaf5c3fc": [
+"CW QSO Trainer (application des utilisateurs)",
+"CW QSO Trainer (user application)"
 ],
 "523def78851a": [
 "Sur un canal mémoire : balayage rapide (FastScan) de tous les canaux éligibles, sauf le groupe Monitor et les bandes. En mode fréquence : balayage rapide depuis la fréquence du VFO, avec sa modulation, sa largeur et son pas.",
@@ -15022,6 +15218,10 @@
 "5256fffffb86": [
 "Notice",
 "Leaflet"
+],
+"525a19b64729": [
+"Lit les capteurs sans fil de température et d'humidité sur 433 MHz (Nexus, inFactory, Rubicson, Bresser, Auriol et autres) ; réception seule (fiche 23). <b>Maciekbac</b>, version 0.5.",
+"Reads 433 MHz wireless temperature and humidity sensors (Nexus, inFactory, Rubicson, Bresser, Auriol and others); receive only (sheet 23). <b>Maciekbac</b>, version 0.5."
 ],
 "525e8024a9e4": [
 "10-24",
@@ -15454,6 +15654,10 @@
 "54d2a428f12b": [
 "échantillonnage audio",
 "audio sampling"
+],
+"54d2c61ce96b": [
+"Fusion, Service, GOGUFW, Brass, Sonic, Falcon, N7SIX ApeXLabs, et comment les installer",
+"Fusion, Service, GOGUFW, Brass, Sonic, Falcon, N7SIX ApeXLabs, and how to install them"
 ],
 "54d33477258f": [
 "<b>Parasites du Bluetooth</b> : le Bluetooth allumé peut perturber le <b>Si4732</b> ou les <b>appareils audio</b> : 1. un <b>léger bourdonnement</b> continu dans l'audio ; 2. des parasites <b>continus</b> ou en <b>impulsions</b> sur le Si4732. Garde le <b>Bluetooth éteint</b> quand tu ne t'en sers pas, pour réduire les <b>parasites</b> et la <b>consommation</b>.",
@@ -16039,6 +16243,10 @@
 "ASCII, table des caractères, CR LF",
 "ASCII, character table, CR LF"
 ],
+"582227cbe67d": [
+"Canaux de la VHF marine par leur numéro, avec double veille sur le canal 16 (fiche 19). Écrite pour Fusion v7.0.0 (API 4).",
+"Marine VHF channels by their number, with dual watch on channel 16 (sheet 19). Written for Fusion v7.0.0 (API 4)."
+],
 "58263fb4d563": [
 "LISTENBW",
 "LISTENBW"
@@ -16246,6 +16454,10 @@
 "592a45062008": [
 "Doppler 0.3",
 "Doppler 0.3"
+],
+"592d5db78c45": [
+"<b>À savoir.</b> Les messages de GOGUFW Messenger sont des émissions : ils exigent un indicatif ou un usage autorisé sur la fréquence choisie. Informations sur Fusion et GOGUFW relues en ligne ; Sonic d'après son manuel ; Falcon d'après son guide utilisateur ; applications de Fusion d'après les notes de version 7.0.0. Brass d'après la documentation NR7Y CW en ligne.",
+"<b>Good to know.</b> GOGUFW Messenger messages are transmissions: they require a callsign or an authorised use on the chosen frequency. Information on Fusion and GOGUFW checked online; Sonic from its manual; Falcon from its user guide; Fusion applications from the 7.0.0 release notes. Brass from the NR7Y CW documentation online."
 ],
 "5935a2cb0262": [
 "Le plus actif : Wi-Fi, heure par NTP, RDS amélioré, nombreuses fonctions reprises d'autres projets. Page des versions et documentation à partir de cette adresse",
@@ -16787,6 +16999,10 @@
 "<b>C'est quoi ?</b> Transmission de texte en FSK : deux tonalités alternent, l'une pour le bit 1 (mark), l'autre pour le bit 0 (space). C'est le plus ancien mode numérique encore actif, utilisé en radioamateur (surtout en concours), pour la météo et par des stations commerciales ou militaires.",
 "<b>What is it?</b> Text sent in FSK: two tones alternate, one for bit 1 (mark), the other for bit 0 (space). It is the oldest digital mode still in use, used by radio amateurs (mostly in contests), for weather and by commercial or military stations."
 ],
+"5bb5a330fee8": [
+"Fork de F4HWN avec du code de NTOIVOLA, egzumer et Dual Tachyon. Versions Sonic 1K et 4K. UV-K1 (USB-C) et versions RS232. Version V76 (15 novembre 2026), et V77 SPOC : variante dont le spectre est remplacé par un balayage POCSAG avec décodeur (18 novembre 2026). Dépôt : github.com/Robby69400/Sonic.",
+"Fork of F4HWN with code from NTOIVOLA, egzumer and Dual Tachyon. Sonic 1K and 4K versions. UV-K1 (USB-C) and RS232 versions. Version V76 (15 November 2026), and V77 SPOC: a variant whose spectrum is replaced by a POCSAG scan with a decoder (18 November 2026). Repository: github.com/Robby69400/Sonic."
+],
 "5bbf3d3cf06c": [
 "Pas de radiodiffusion (balises NDB aviation 190 - 535 kHz)",
 "No broadcasting (aviation NDB beacons 190 - 535 kHz)"
@@ -16938,6 +17154,10 @@
 "5c76abcbd732": [
 "F + 0",
 "F + 0"
+],
+"5c772629c913": [
+"Fusion, F + 7 (fiches K11 et K17) : 512 et 1200 bauds, 10 pages gardées, vue compacte, détails et statistiques, option pour garder les pages à tonalité seule. VFO en <b>FM large</b> sur la fréquence.",
+"Fusion, F + 7 (sheets K11 and K17): 512 and 1200 baud, 10 pages kept, compact view, details and statistics, option to keep tone-only pages. VFO in <b>wide FM</b> on the frequency."
 ],
 "5c7869976c70": [
 "UHF (300 MHz - 3 GHz)",
@@ -17434,6 +17654,10 @@
 "5f4ea1b7c6c0": [
 "plans calculés, à régler",
 "calculated plans, to be tuned"
+],
+"5f50f2e776a0": [
+"Fusion (F + 7) et applications des utilisateurs : la liste, puis un pavé par application (écran, touches, rôle)",
+"Fusion (F + 7) and user applications: the list, then one card per application (screen, keys, role)"
 ],
 "5f538c4b59dd": [
 "Le PTT sert de manipulateur droit. Pas de manipulateur iambique.",
@@ -18055,6 +18279,10 @@
 "16,0 / 32,0 / 48 cm",
 "16.0 / 32.0 / 48 cm"
 ],
+"633f4b886662": [
+"Firmware F4HWN (Fusion, Service, multiboot) : github.com/armel/uv-k1-k5v3-firmware-custom · applications de la communauté : github.com/armel/fusion-community · firmwares alternatifs : github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack · carte Si4732 et Bluetooth : k1.iotcu.cn · fréquences QRP (centres d'activité, régions IARU) : qrpedia.com/reference/qrp-frequencies.html.",
+"F4HWN firmware (Fusion, Service, multiboot): github.com/armel/uv-k1-k5v3-firmware-custom · community applications: github.com/armel/fusion-community · alternative firmwares: github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack · Si4732 and Bluetooth board: k1.iotcu.cn · QRP frequencies (centres of activity, IARU regions): qrpedia.com/reference/qrp-frequencies.html."
+],
 "6342dc9dfb18": [
 "SDR, décodeur dédié",
 "SDR, dedicated decoder"
@@ -18346,6 +18574,10 @@
 "64ba9b1e5a54": [
 "Téléphone sous-marin UQC (simulation, fiche 6) : une voix en bande latérale au-dessus de 8 kHz.",
 "UQC underwater telephone (simulation, sheet 6): a voice in a sideband above 8 kHz."
+],
+"64be90cd533a": [
+"Pas de décodage numérique intégré (hors applications overlay de Fusion) ; sensible aux signaux forts",
+"No built-in digital decoding (apart from Fusion's overlay applications); sensitive to strong signals"
 ],
 "64c38cf29a15": [
 "HT",
@@ -18659,6 +18891,10 @@
 "MFSK / FT8 : huit tonalités",
 "MFSK / FT8: eight tones"
 ],
+"66486f45c690": [
+"Éditions (depuis la v7.0.0)",
+"Editions (since v7.0.0)"
+],
 "66592195ed9f": [
 "Brass v2.0 (ex-NR7Y CW)",
 "Brass v2.0 (formerly NR7Y CW)"
@@ -18826,6 +19062,10 @@
 "67331694376f": [
 "Messenger FSK entre radios, HEARD, Range Check",
 "FSK Messenger between radios, HEARD, Range Check"
+],
+"6734d5b55344": [
+"Fork de F4HWN par N7SIX, édition ApeXLabs v7.6.13 (14 novembre 2026) = applications overlay de F4HWN (celles de la v6) + waterfall ApeX. UV-K1 et UV-K5 V3. Dépôt github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0, Apache 2.0 avec NOTICE.",
+"Fork of F4HWN by N7SIX, ApeXLabs edition v7.6.13 (14 November 2026) = F4HWN overlay applications (the v6 ones) + ApeX waterfall. UV-K1 and UV-K5 V3. Repository github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0, Apache 2.0 with NOTICE."
 ],
 "6737c26297ba": [
 "Élément précédent ou suivant.",
@@ -19123,6 +19363,10 @@
 "131,725 / 131,525 / 131,825 MHz",
 "131.725 / 131.525 / 131.825 MHz"
 ],
+"68aacfd56ea4": [
+"<b>Choisis l'édition</b> : Fusion pour commencer et pour tous les jours ; Service seulement pour copier une radio ou entretenir la flash. Avec le multiboot (fiche K02), plusieurs firmwares cohabitent dans la radio et se choisissent à l'allumage.",
+"<b>Choose the edition</b>: Fusion to start and for every day; Service only to copy a radio or maintain the flash. With multiboot (sheet K02), several firmwares live in the radio and are chosen at power-on."
+],
 "68b34c763b9a": [
 "Plus mat, c'est normal",
 "More matte, this is normal"
@@ -19198,6 +19442,10 @@
 "69246ce42eb1": [
 "Fais un essai : sur l'UV-K1, il faut souvent raboter la base métallique de l'embase SMA ; sur l'UV-K18, parfois la rondelle crantée.",
 "Do a trial fit: on the UV-K1, you often need to file down the metal base of the SMA socket; on the UV-K18, sometimes the toothed washer."
+],
+"6924fc3db48f": [
+"Entraînement au contact (QSO) en Morse avec ton manipulateur : écoute la station, puis réponds en suivant le texte affiché. Annoncée pour Brass (fiche K15).",
+"Practice a Morse contact (QSO) with your key: listen to the station, then answer following the text on screen. Announced for Brass (sheet K15)."
 ],
 "69281527f286": [
 "Édition Labs : applications overlay (fiches K11 et K17)",
@@ -19346,6 +19594,10 @@
 "69efaa95a791": [
 "VHF marine",
 "Marine VHF"
+],
+"69f3d9cdbbc9": [
+"En attendant la radio, la Tab5 affiche alternativement les deux façons de la brancher (câble USB-C ou câble à double jack) et la version de K1Viewer (1.2.5 avec la v7.0.0).",
+"While waiting for the radio, the Tab5 alternately shows the two ways to connect it (USB-C cable or double-jack cable) and the K1Viewer version (1.2.5 with v7.0.0)."
 ],
 "69fbfe62ceb7": [
 "Les dimensions des directeurs et la longueur totale du boom depuis les vibrateurs sont indiquées sur le schéma du début du document. Les parties s'assemblent entre elles et avec la tête de la TarSat STE-300 par un connecteur rapide :",
@@ -19515,6 +19767,10 @@
 "Exemples ci-dessous",
 "Examples below"
 ],
+"6aabcbb76c88": [
+"Le même câble double jack, avec un module CH340, CP210x, PL2303, FT232 ou CDC-ACM, relie aussi la radio à une tablette M5Stack Tab5 qui l'affiche et la pilote avec K1Viewer, à 38 400 bauds (fiche K18, Fusion v7).",
+"The same double-jack cable, with a CH340, CP210x, PL2303, FT232 or CDC-ACM module, also connects the radio to an M5Stack Tab5 tablet that displays and controls it with K1Viewer, at 38,400 baud (sheet K18, Fusion v7)."
+],
 "6aabff8a7d88": [
 "Ouvre l'historique (le plus récent en premier).",
 "Open the history (newest first)."
@@ -19595,6 +19851,10 @@
 "Historique : on l'entend aujourd'hui en enregistrement, ou par les répliques radioamateur lancées pour les anniversaires",
 "Historic: today you hear it in recordings, or through the amateur replicas launched for anniversaries"
 ],
+"6b05f90eaeb0": [
+"Installer la v7",
+"Installing v7"
+],
 "6b11c777491f": [
 "Index par sujet",
 "Subject index"
@@ -19650,6 +19910,10 @@
 "6b6ae0224c00": [
 "Mot",
 "Word"
+],
+"6b717c6c0536": [
+"Plateforme d'applications de F4HWN, apparue en v6.0.0 dans l'édition expérimentale Labs et intégrée à <b>Fusion</b> depuis la v7.0.0 (18 novembre 2026) : les applications sont rangées en flash externe et chargées dans 4 Ko de RAM au lancement. L'édition Service n'a pas de lanceur.",
+"F4HWN's application platform, introduced in v6.0.0 in the experimental Labs edition and part of <b>Fusion</b> since v7.0.0 (18 November 2026): applications are stored in external flash and loaded into 4 KB of RAM at launch. The Service edition has no launcher."
 ],
 "6b782d41b0c2": [
 "Sat",
@@ -19903,6 +20167,10 @@
 "<a href=\"#52\" color=\"#1A5FB4\"><u>52</u></a> à <a href=\"#63\" color=\"#1A5FB4\"><u>63</u></a>",
 "<a href=\"#52\" color=\"#1A5FB4\"><u>52</u></a> to <a href=\"#63\" color=\"#1A5FB4\"><u>63</u></a>"
 ],
+"6d1d6d417eff": [
+"À l'extinction, l'application ouverte est gardée et revient au prochain allumage (son état est noté en flash externe environ deux secondes après un changement). <b>EXIT maintenu à l'allumage</b> : démarrage sur l'écran principal.",
+"At power-off, the open application is kept and comes back at the next power-on (its state is recorded in external flash about two seconds after a change). <b>Hold EXIT at power-on</b>: start on the main screen."
+],
 "6d1f7706ad53": [
 "<b>En bref.</b> Le résumé est dans la fiche 21. Ici : ce qu'on peut vraiment capter depuis la terre (les émetteurs VLF des marines, en continu, jour et nuit), les signaux acoustiques qu'un hydrophone entend dans un port ou au bord de mer, et comment les reconnaître sur le waterfall.",
 "<b>In short.</b> The summary is in sheet 21. Here: what you can really pick up from land (the navy VLF transmitters, continuously, day and night), the acoustic signals a hydrophone hears in a harbor or at the seaside, and how to recognize them on the waterfall."
@@ -19910,6 +20178,10 @@
 "6d1fc1a2e844": [
 "ordres de grandeur, à mesurer",
 "orders of magnitude, to be measured"
+],
+"6d2692f6d208": [
+"Lit les capteurs sans fil de température et d'humidité sur 433 MHz (Nexus, inFactory, Rubicson, Bresser, Auriol et autres) ; réception seule (fiche 23).",
+"Reads 433 MHz wireless temperature and humidity sensors (Nexus, inFactory, Rubicson, Bresser, Auriol and others); receive only (sheet 23)."
 ],
 "6d2830b1e76d": [
 "FR",
@@ -20491,6 +20763,10 @@
 "USB, 300 bd, longue distance",
 "USB, 300 Bd, long distance"
 ],
+"7003c316e376": [
+"Fondé sur F4HWN : la page de téléchargement de k1.iotcu.cn propose maintenant la <b>7.0.0 b00</b> (relevée le 19 novembre 2026), qui suit Fusion v7 ; la liste des fichiers ci-dessus est celle de la 6.3.0 b02 (14 novembre 2026) : vérifie les noms sur la page. Il existe une version normale et une version multiboot. UV Studio sert à l'installer, ressources comprises en v7 (fiches 8 et K09).",
+"Based on F4HWN: the k1.iotcu.cn download page now offers <b>7.0.0 b00</b> (seen on 19 November 2026), which follows Fusion v7; the file list above is that of 6.3.0 b02 (14 November 2026): check the names on the page. There is a normal version and a multiboot version. UV Studio is used to install it, resources included in v7 (sheets 8 and K09)."
+],
 "7006ba9b0efe": [
 "<a href=\"#13\" color=\"#1A5FB4\"><u>13</u></a>, <a href=\"#10\" color=\"#1A5FB4\"><u>10</u></a>",
 "<a href=\"#13\" color=\"#1A5FB4\"><u>13</u></a>, <a href=\"#10\" color=\"#1A5FB4\"><u>10</u></a>"
@@ -20651,6 +20927,10 @@
 "Piézo ou haute impédance (≈ 2 kΩ)",
 "Piezo or high impedance (≈ 2 kΩ)"
 ],
+"710636b93ed1": [
+"MENU : détails",
+"MENU: details"
+],
 "7110e0d3f236": [
 "503",
 "503"
@@ -20743,6 +21023,10 @@
 "* (fréquence)",
 "* (frequency)"
 ],
+"717a0c7ce0cd": [
+"Fusion (F4HWN v7) propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K17), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K17) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
+"Fusion (F4HWN v7) offers the <b>Sonde M10, M20, RS41</b> and <b>Sonde MRZ</b> applications (sheet K17), and the community application <b>Horus RX</b> for Horus Binary amateur balloons (sheet K17): they decode the frame directly in the radio (identifier, position, altitude, temperature)."
+],
 "718adb64d897": [
 "Ultra Watch en mode listes de scan (à gauche) et en mode bandes (à droite).",
 "Ultra Watch in scan list mode (left) and in band mode (right)."
@@ -20815,6 +21099,10 @@
 "<b>Créer ou modifier une bande</b> : en mode BAND du spectre ou de Sentinel, Long MENU dans la sélection propose EDIT BND, NEW BND et DEL BND. Les mêmes actions s'ouvrent avec F + MENU sur les mémoires 4067 à 4096, qui contiennent les 30 définitions de bandes.",
 "<b>Create or edit a band</b>: in the spectrum or Sentinel BAND mode, Long MENU in the selection offers EDIT BND, NEW BND and DEL BND. The same actions open with F + MENU on memories 4067 to 4096, which hold the 30 band definitions."
 ],
+"720f0c22cf3d": [
+"<b>2.6.0</b> : le catalogue de Flash Firmware ne propose plus que les éditions stables F4HWN. La version de développement et le firmware Quansheng d'origine en sont retirés : pour revenir au firmware d'usine, passe par <b>Factory reset</b> (édition Service en v7).",
+"<b>2.6.0</b>: the Flash Firmware catalogue now offers only the stable F4HWN editions. The development version and the original Quansheng firmware have been removed from it: to go back to the factory firmware, use <b>Factory reset</b> (Service edition in v7)."
+],
 "721b66947501": [
 "ChSave / ChDele / ChName",
 "ChSave / ChDele / ChName"
@@ -20830,6 +21118,10 @@
 "722dd3ecf296": [
 "Note l'heure, la position, le nom du bateau ou le MMSI et la nature du problème.",
 "Write down the time, the position, the boat's name or MMSI and the nature of the problem."
+],
+"723628eb9d7c": [
+"1 : réécouter",
+"1: replay"
 ],
 "7238eaa83828": [
 "10 130",
@@ -20954,6 +21246,10 @@
 "72f0a8368f09": [
 "réception",
 "receiving"
+],
+"72f4169296cb": [
+"<b>Firmwares et applications, déjà dans le ZIP</b> : dossier <b>Kit</b> à côté du livre : <b>Firmwares</b> (F4HWN Fusion et Service v7.0.0, Sonic, Falcon, N7SIX ApeXLabs), <b>Apps</b> (applications F4HWN et applications Falcon), <b>CHIRP</b> (modules de Sonic, Falcon, GOGUFW, Brass et N7SIX ApeXLabs) et <b>Outils</b> (quansheng_toolkit, flash.py de Sonic), tous sous licence Apache 2.0, avec les empreintes SHA-256, <b>dans la version décrite par ce livre</b> (la dernière publiée à sa date de génération) ; les anciennes versions restent sur les dépôts des auteurs. Restent à télécharger avant la panne, car publiés seulement dans les « Releases » de leurs dépôts : les fichiers .bin de GOGUFW, d'Brass et de Karina. Les applications des contributeurs (onglet Community) n'ont pas de licence : elles ne sont pas dans le ZIP.",
+"<b>Firmwares and applications, already in the ZIP</b>: <b>Kit</b> folder next to the book: <b>Firmwares</b> (F4HWN Fusion and Service v7.0.0, Sonic, Falcon, N7SIX ApeXLabs), <b>Apps</b> (F4HWN applications and Falcon applications), <b>CHIRP</b> (Sonic, Falcon, GOGUFW, Brass and N7SIX ApeXLabs modules) and <b>Tools</b> (quansheng_toolkit, Sonic's flash.py), all under the Apache 2.0 licence, with SHA-256 fingerprints, <b>in the version described by this book</b> (the latest published at its generation date); older versions remain on the authors' repositories. Still to download before an outage, because they are only published in the “Releases” of their repositories: the .bin files of GOGUFW, Brass and Karina. The contributors' applications (Community tab) have no licence: they are not in the ZIP."
 ],
 "72f61e0caa71": [
 "Support isolant en croix",
@@ -21363,6 +21659,10 @@
 "Conception et construction : Robin Couton [Bolo, Berkout]. Modélisation 3D : sir Don Falcone, Leonid Kvatchev, Ilia Sobolev. Mise en page : Robin Couton. « Antenne développée pour les besoins de communication de terrain du clan Na'vi. »",
 "Design and construction: Robin Couton [Bolo, Berkout]. 3D modeling: sir Don Falcone, Leonid Kvatchev, Ilia Sobolev. Layout: Robin Couton. “Antenna developed for the field communication needs of the Na'vi clan.”"
 ],
+"750eda56f97c": [
+"Sources : wiki F4HWN (Button functions, AirCopy) et notes de version 7.0.0 (18 novembre 2026).",
+"Sources: F4HWN wiki (Button functions, AirCopy) and 7.0.0 release notes (18 November 2026)."
+],
 "7516f1744253": [
 "VHF et UHF en AM et FM selon la plage du firmware ; HF avec le Si4732 (UV-K1 modifié) en AM et BLU. La FM ne s'écoute que sur la partie VHF/UHF. Les sons de données passent par câble audio ou micro vers un décodeur (fiche 3).",
 "VHF and UHF in AM and FM depending on the firmware range; HF with the Si4732 (modified UV-K1) in AM and SSB. FM can only be heard on the VHF/UHF part. Data sounds go through an audio cable or a microphone to a decoder (sheet 3)."
@@ -21715,6 +22015,10 @@
 "<b>F + 0</b> depuis l'écran normal : mode radio Si4732. <b>EXIT</b> court : retour à la radio VHF/UHF.",
 "<b>F + 0</b> from the normal screen: Si4732 radio mode. Short <b>EXIT</b>: back to the VHF/UHF radio."
 ],
+"76fac77ce828": [
+"Applications de Fusion : F4HWN (Armel) et contributeurs",
+"Fusion applications: F4HWN (Armel) and contributors"
+],
 "76fd8eb58887": [
 "Position, lieu",
 "Position, location"
@@ -21874,6 +22178,10 @@
 "779f0d8fa541": [
 "la référence : spectre, Full Watch, APRS… (fiche K09)",
 "the reference: spectrum, Full Watch, APRS… (sheet K09)"
+],
+"77a4ef84c34a": [
+"Le dossier Kit du ZIP du livre (UV Studio, firmwares, applications, modules CHIRP, outils), puis les compléments : firmwares .bin : Fusion, Service, multiboot, et ceux que tu utilises (fiches K03, K09 à K16) ; applications .app (fiche K17)",
+"The Kit folder of the book's ZIP (UV Studio, firmwares, applications, CHIRP modules, tools), then the extras: .bin firmwares: Fusion, Service, multiboot, and those you use (sheets K03, K09 to K16); .app applications (sheet K17)"
 ],
 "77a8679ff009": [
 "Balayage rapide ou lent ; la vitesse en canaux par seconde s'affiche sur la ligne du bas.",
@@ -23519,6 +23827,10 @@
 "<b>Hexadécimal → décimal</b> : chaque chiffre vaut 16 fois celui de droite. <font name=\"DVM\">3F</font> = 3 × 16 + 15 = 63 ; <font name=\"DVM\">1A2</font> = 1 × 256 + 10 × 16 + 2 = 418.",
 "<b>Hexadecimal → decimal</b>: each digit is worth 16 times the one on its right. <font name=\"DVM\">3F</font> = 3 × 16 + 15 = 63; <font name=\"DVM\">1A2</font> = 1 × 256 + 10 × 16 + 2 = 418."
 ],
+"80863ab47de5": [
+"Les jeux ne sont pas repris. Les touches dépendent de la version de l'application installée.",
+"Games are not included. The keys depend on the version of the installed application."
+],
 "808aea2e3dd2": [
 "HB9",
 "HB9"
@@ -23654,6 +23966,10 @@
 "811c04c89fbb": [
 "Coupe au-dessus d'environ 16 kHz : moins de souffle et de parasites radio",
 "Cuts above about 16 kHz: less hiss and radio interference"
+],
+"811d48852633": [
+"Long : VOX on/off. F + : lanceur d'applications overlay (fiche K11)",
+"Long: VOX on/off. F +: overlay application launcher (sheet K11)"
 ],
 "811ef4063838": [
 "-117",
@@ -23942,6 +24258,10 @@
 "82b0cda3a419": [
 "18 900 - 19 020",
 "18,900 - 19,020"
+],
+"82b5920ba41a": [
+"Fusion v7 : applications overlay, lancées par F + 7 (fiches K11 et K17)",
+"Fusion v7: overlay applications, launched with F + 7 (sheets K11 and K17)"
 ],
 "82b89587e667": [
 "80 / 40 / 20 / 15 / 10 m, radiodiffusion, radioamateurs",
@@ -24363,6 +24683,10 @@
 "CODAR (radars des courants marins)",
 "CODAR (ocean current radars)"
 ],
+"8507b5a4f982": [
+"Sources : README de tools/m5stack/cardputer-k1viewer et tools/m5stack/tab5-k1viewer, dépôt github.com/armel/uv-k1-k5v3-firmware-custom, étiquette v7.0.0 (18 novembre 2026 ; Tab5 K1Viewer 1.2.5).",
+"Sources: READMEs of tools/m5stack/cardputer-k1viewer and tools/m5stack/tab5-k1viewer, github.com/armel/uv-k1-k5v3-firmware-custom repository, tag v7.0.0 (18 November 2026; Tab5 K1Viewer 1.2.5)."
+],
 "850a3574e1b5": [
 "WSPR",
 "WSPR"
@@ -24507,6 +24831,10 @@
 "F + 7 / 8 / 9 : Spectre LIST / BAND / RANGE ; F + 6 : Sentinelle. Le cycle SPECTRUM / ULTRA WATCH / SMOOTH SPECTRUM et le changement de vue par la touche 8 sont supprimés.",
 "F + 7 / 8 / 9: Spectrum LIST / BAND / RANGE; F + 6: Sentinel. The SPECTRUM / ULTRA WATCH / SMOOTH SPECTRUM cycle and the view change with key 8 are removed."
 ],
+"85c18d965f7d": [
+"Pavés : Sig Finder à ToneCall",
+"Cards: Sig Finder to ToneCall"
+],
 "85cda815c6fd": [
 "MESSAGES",
 "MESSAGES"
@@ -24579,6 +24907,10 @@
 "MENU / Confirm, flèches, EXIT",
 "MENU / Confirm, arrows, EXIT"
 ],
+"863cfc97e796": [
+"Règle d'abord le VFO de réception (modulation, fréquence). <b>F + 7</b> ouvre le lanceur : tape le numéro affiché de l'emplacement (un deuxième chiffre dans la seconde pour un numéro à deux chiffres), ou choisis avec NAV puis M. EXIT revient en arrière et rend le VFO d'avant.",
+"First set the receive VFO (modulation, frequency). <b>F + 7</b> opens the launcher: type the slot number shown (a second digit within one second for a two-digit number), or choose with NAV then M. EXIT goes back and restores the previous VFO."
+],
 "86492906d27a": [
 "1N5711 ou BAT43 (Schottky)",
 "1N5711 or BAT43 (Schottky)"
@@ -24586,6 +24918,10 @@
 "864cf3322101": [
 "Réglage manuel du seuil d'OUVERTURE du silencieux par le bruit.",
 "Manual setting of the squelch OPENING threshold by noise."
+],
+"865081cb1cce": [
+"Les fichiers (relevés sur la 6.3.0)",
+"The files (as listed for 6.3.0)"
 ],
 "867bc4f77e40": [
 "8 µH sur T50-6 (AL 4,0) : √(8000 / 4,0) = 44,7, soit 45 spires",
@@ -24610,6 +24946,14 @@
 "86a11538ceda": [
 "<b>ITDMA</b> : réservation ponctuelle, par exemple à l'entrée dans le réseau ou pour des messages plus longs.",
 "<b>ITDMA</b>: one-off reservation, for example when joining the network or for longer messages."
+],
+"86cc99e6338f": [
+"<b>Fréquence</b> : 434,000 MHz par défaut, à très faible puissance ; tu peux taper une autre fréquence permise avant de commencer.",
+"<b>Frequency</b>: 434.000 MHz by default, at very low power; you can type another permitted frequency before starting."
+],
+"86d05d964206": [
+"<b>Ensuite</b> : Service n'a pas les applications ; repasse en Fusion (UV Studio, ou multiboot si tu as rangé l'autre édition dans un emplacement, fiche K02).",
+"<b>Then</b>: Service has no applications; go back to Fusion (UV Studio, or multiboot if you have put the other edition in a slot, sheet K02)."
 ],
 "86d695cbc750": [
 "<a href=\"https://github.com/G8PTN/ATS_MINI\" color=\"#1A5FB4\"><u>github.com/G8PTN/ATS_MINI</u></a>",
@@ -24870,6 +25214,10 @@
 "88255d0ada89": [
 "N7SIX 7.6.13 : l'édition ApeXLabs lance les applications de Fusion (F + 7) ; KA50 et KA52 archivés, KA52M reste ; liste des applications OURO ; firmware IOTCU 6.3.0 b02 dans le pack",
 "N7SIX 7.6.13: the ApeXLabs edition launches Fusion applications (F + 7); KA50 and KA52 archived, KA52M remains; list of OURO applications; IOTCU 6.3.0 b02 firmware in the pack"
+],
+"88290e07bbc4": [
+"<b>64 emplacements d'applications</b> (48 en 6.x) et choix d'une application par son numéro ; police Block et menu <b>SetFnt</b> (12 combinaisons de polices) ; menu <b>SetRxG</b> (porte de bruit en réception, badge COMPND quand le compandeur la force) ; correction du compandeur de la BK4829 ; reprise de l'application ouverte après une extinction ; neuf nouvelles applications (fiche K17) ; écran déporté K1Viewer sur M5Stack (fiche K18). Tous les réglages du menu : fiche K10.",
+"<b>64 application slots</b> (48 in 6.x) and choosing an application by its number; Block font and <b>SetFnt</b> menu (12 font combinations); <b>SetRxG</b> menu (receive noise gate, COMPND badge when the compander forces it); BK4829 compander fix; the open application comes back after power-off; nine new applications (sheet K17); K1Viewer remote screen on M5Stack (sheet K18). All the menu settings: sheet K10."
 ],
 "88390ad7b062": [
 "CW 10 100-10 130 · numérique 10 130-10 150",
@@ -25451,6 +25799,14 @@
 "Avec quel programme flasher ?",
 "Which program do I flash with?"
 ],
+"8b0a2d202192": [
+"<b>En bref.</b> <b>M5Stack</b> fabrique de petits appareils prêts à l'emploi autour des puces ESP32 (présentation générale, connecteur Grove et flashage : fiche DIY14 du livre). Avec le programme <b>K1Viewer</b> de F4HWN, deux d'entre eux deviennent l'écran et le clavier déportés d'une UV-K1 ou d'une UV-K5 V3, reliés par un simple câble USB. La radio doit tourner sur <b>Fusion v7</b> (publiée le 18 novembre 2026, avec K1Viewer dans le dossier tools/m5stack du dépôt).",
+"<b>In short.</b> <b>M5Stack</b> makes small ready-to-use devices built around ESP32 chips (general presentation, Grove connector and flashing: sheet DIY14 of the book). With F4HWN's <b>K1Viewer</b> program, two of them become the remote screen and keypad of a UV-K1 or UV-K5 V3, connected by a simple USB cable. The radio must run <b>Fusion v7</b> (published on 18 November 2026, with K1Viewer in the tools/m5stack folder of the repository)."
+],
+"8b0f15f513bc": [
+"Reprend l'application radio FM pour piloter le récepteur Si4732 ajouté par modification (fiches K06 et K16) : AM et ondes courtes. Sur une radio non modifiée, elle affiche un code d'erreur. <b>Kosta</b>, version 1.2.4.",
+"Based on the FM radio application to drive the Si4732 receiver added by modification (sheets K06 and K16): AM and shortwave. On an unmodified radio, it shows an error code. <b>Kosta</b>, version 1.2.4."
+],
 "8b1b7fb566a2": [
 "Radiateur + réflecteur + directeurs, boom de 0,5 à 3 λ",
 "Driven element + reflector + directors, boom of 0.5 to 3 λ"
@@ -25831,6 +26187,10 @@
 "Environ 200 m ou plus",
 "About 200 m or more"
 ],
+"8d30e415cf2f": [
+"<b>Ouvrir et parcourir le menu.</b> <b>M</b> ouvre le menu sur la liste des <b>catégories</b> (Channels, Scan, Keys, Power, Display, Timers, Audio, Radio, DTMF, puis All). UP / DOWN choisit (LEFT / RIGHT sur UV-K1 selon SetNav), <b>M</b> ouvre la catégorie puis le réglage, <b>M</b> valide, <b>EXIT</b> remonte. La catégorie <b>All</b> garde l'ordre numéroté d'origine : sur l'écran des catégories, taper le numéro d'un réglage y mène directement. L'édition Service, GOGUFW et Brass reprennent ce menu et y ajoutent leurs propres réglages (fiches K09, K14 et K15). Sonic et Falcon ont un menu à eux (fiches K13 et K12).",
+"<b>Opening and browsing the menu.</b> <b>M</b> opens the menu on the list of <b>categories</b> (Channels, Scan, Keys, Power, Display, Timers, Audio, Radio, DTMF, then All). UP / DOWN chooses (LEFT / RIGHT on UV-K1 depending on SetNav), <b>M</b> opens the category then the setting, <b>M</b> confirms, <b>EXIT</b> goes back up. The <b>All</b> category keeps the original numbered order: on the categories screen, typing the number of a setting goes straight to it. The Service edition, GOGUFW and Brass use this menu and add their own settings (sheets K09, K14 and K15). Sonic and Falcon have a menu of their own (sheets K13 and K12)."
+],
 "8d3b04c84cf2": [
 "Le plan d'origine ne précise pas de réglage : mesure le ROS avant d'utiliser l'antenne. Fil de Ø 2 mm, soudures étanches.",
 "The original plan gives no tuning: measure the SWR before using the antenna. Ø 2 mm wire, watertight solder joints."
@@ -26187,6 +26547,10 @@
 "<b>Note du guide.</b> Les valeurs du tableau correspondent déjà à λ/4 × 0,80 pour L1, λ/4 × 0,66 pour L2 et λ/2 × 0,66 pour L3 : ce sont des longueurs réelles pour un câble 75 Ω à mousse et du RG58. Avec d'autres câbles, recalcule-les (tableau de la fiche DIY10).",
 "<b>Guide note.</b> The values in the table already correspond to λ/4 × 0.80 for L1, λ/4 × 0.66 for L2 and λ/2 × 0.66 for L3: they are actual lengths for a foam 75 Ω cable and RG58. With other cables, recalculate them (table in sheet DIY10)."
 ],
+"8f38b245cc37": [
+"La radio doit être sous Fusion (pas Service) ; choisis le catalogue de la version du firmware installé ; réinstalle les applications après une mise à jour",
+"The radio must be under Fusion (not Service); choose the catalogue of the installed firmware version; reinstall the applications after an update"
+],
 "8f4d53c71743": [
 "Régional à mondial, selon l'heure et le Soleil",
 "Regional to worldwide, depending on time and Sun"
@@ -26318,6 +26682,10 @@
 "8fd6b0356f62": [
 "<font size=\"6\">HT</font> <font size=\"5.6\" color=\"#6B6B7B\">9</font>",
 "<font size=\"6\">HT</font> <font size=\"5.6\" color=\"#6B6B7B\">9</font>"
+],
+"8fd9ebef5078": [
+"Applications overlay de F4HWN (celles de la v6) plus le waterfall de N7SIX, Morse, Roger MDC-1200",
+"F4HWN overlay applications (the v6 ones) plus N7SIX's waterfall, Morse, Roger MDC-1200"
 ],
 "8fe007b7af59": [
 "Tropicale",
@@ -26679,6 +27047,10 @@
 "8,2 cm",
 "8.2 cm"
 ],
+"91ab4e1336f2": [
+"Nouveautés v7",
+"New in v7"
+],
 "91aed547ab3b": [
 "SetCtr · SetInv",
 "SetCtr · SetInv"
@@ -26799,6 +27171,10 @@
 "ToneCall",
 "ToneCall"
 ],
+"9242a8c9f573": [
+"Source : manuel F4HWN (armel.github.io/manual, page UV Studio) et UV Studio 2.6.0, vérifiés le 19 novembre 2026 (wiki F4HWN, page UV Studio, et notes de version 7.0.0). Les outils évoluent avec chaque version : le panneau Help de l'application donne les raccourcis à jour.",
+"Source: F4HWN manual (armel.github.io/manual, UV Studio page) and UV Studio 2.6.0, checked on 19 November 2026 (F4HWN wiki, UV Studio page, and 7.0.0 release notes). The tools change with each version: the application's Help panel gives the up-to-date shortcuts."
+],
 "9243ed95da81": [
 "-74",
 "-74"
@@ -26866,6 +27242,10 @@
 "929d6438fa9a": [
 "Portée de quelques kilomètres, entre navires et sous-marins",
 "Range of a few kilometers, between ships and submarines"
+],
+"929f153e1f8b": [
+"AirCopy (copie des canaux et réglages d'une radio à l'autre, par radio ou par câble ; PTT + touche latérale 2 à l'allumage), Beam (envoi d'un canal), sauvegarde et restauration de la flash externe, retour au firmware d'usine avec UV Studio. Pas d'applications. Utile pour un club.",
+"AirCopy (copies channels and settings from one radio to another, over the air or by cable; PTT + side key 2 at power-on), Beam (sends a channel), backup and restore of the external flash, return to the factory firmware with UV Studio. No applications. Useful for a club."
 ],
 "929fb18fb052": [
 "Quelques Hz à 50 Hz",
@@ -27311,6 +27691,10 @@
 "Coupe l'AFC.",
 "Turns off the AFC."
 ],
+"9532446b84ba": [
+"Possible : UV Studio sait remettre le firmware d'origine, depuis l'édition Service (fiche 8)",
+"Possible: UV Studio can put the original firmware back, from the Service edition (sheet 8)"
+],
 "95355e8d4cc6": [
 "BT",
 "BT"
@@ -27459,6 +27843,10 @@
 "Multiboot : plusieurs firmwares dans la même radio",
 "Multiboot: several firmwares in the same radio"
 ],
+"9602b2cf8825": [
+"3 : sensibilité",
+"3: sensitivity"
+],
 "96035b737584": [
 "1 à 2 huitièmes",
 "1 to 2 eighths"
@@ -27486,6 +27874,10 @@
 "962cb3e071c7": [
 "-86",
 "-86"
+],
+"962e2703ec94": [
+"Réécrit seulement les ressources d'un firmware v7 si l'étape a été coupée : choisis le même .bin. Sans elles, textes et caractères restent vides.",
+"Rewrites only the resources of a v7 firmware if that step was interrupted: choose the same .bin. Without them, texts and characters stay blank."
 ],
 "9642c6711371": [
 "<b>Ouvrir le dos</b> : dévisse toutes les vis du dos, puis ouvre doucement le boîtier par le <b>bas</b> de la radio avec un levier.",
@@ -27650,6 +28042,10 @@
 "971e6b6f92a0": [
 "Le Journal est un historique permanent de l'activité de la radio (référence des touches, section 7). Il partage le format RF Log de F4HWN : ses entrées restent lisibles sous le firmware F4HWN. Le filtre ALL / RX / TX du menu limite l'affichage sans rien effacer.",
 "The Journal is a permanent log of the radio's activity (key reference, section 7). It shares the F4HWN RF Log format: its entries remain readable under the F4HWN firmware. The ALL / RX / TX filter in the menu limits the display without deleting anything."
+],
+"972865433b63": [
+"Reprend l'application radio FM pour piloter le récepteur Si4732 ajouté par modification (fiches K06 et K16) : AM et ondes courtes. Sur une radio non modifiée, elle affiche un code d'erreur.",
+"Based on the FM radio application to drive the Si4732 receiver added by modification (sheets K06 and K16): AM and shortwave. On an unmodified radio, it shows an error code."
 ],
 "972a03f2bb95": [
 "300 à 1800 bit/s",
@@ -27862,6 +28258,10 @@
 "989137e783c7": [
 "e.i.r.p. max. à 2,4 GHz",
 "max. e.i.r.p. at 2.4 GHz"
+],
+"9891e5d6842e": [
+"<b>Avec la v7</b> (même numéro 2.6.0, mis à jour le 18 novembre 2026) : UV Studio gère <b>64 emplacements d'applications</b> (48 avant), installe les ressources du firmware (polices, textes des menus) après l'image, et contrôle le <b>niveau d'API</b> de chaque application (niveau 4 pour la V7 : fiche K11). Une application trop récente pour le firmware est refusée avec un message.",
+"<b>With v7</b> (same number 2.6.0, updated on 18 November 2026): UV Studio manages <b>64 application slots</b> (48 before), installs the firmware resources (fonts, menu texts) after the image, and checks the <b>API level</b> of each application (level 4 for V7: sheet K11). An application too recent for the firmware is refused with a message."
 ],
 "989491839d6f": [
 "<b>Break-in</b> : même réglage que CWbkin dans le menu. Un indicateur BKIN apparaît en haut de l'écran quand le break-in est actif en CW.",
@@ -28134,6 +28534,10 @@
 "9a3df8ddaf3c": [
 "Advert Flood",
 "Advert Flood"
+],
+"9a3fce0be28f": [
+"ATIS RX sur UV-K1 / UV-K5 V3 (application de Fusion)",
+"ATIS RX on UV-K1 / UV-K5 V3 (Fusion application)"
 ],
 "9a41f03b0b35": [
 "4346 · 8682 · 12 786 · 17 151,2 · 22 527",
@@ -28975,6 +29379,10 @@
 "Interdit l'émission quand le canal est occupé",
 "Blocks transmitting when the channel is busy"
 ],
+"9f611b16f959": [
+"TPMS NA, TPMS NA2 (application des utilisateurs)",
+"TPMS NA, TPMS NA2 (user application)"
+],
 "9f6508771740": [
 "Fréquences civiles",
 "Civil frequencies"
@@ -29054,6 +29462,10 @@
 "9fd17997ddd7": [
 "Autres sorties : csv, influx, kv, syslog, http. Le décodeur générique -X permet de décrire soi-même un protocole simple.",
 "Other outputs: csv, influx, kv, syslog, http. The generic decoder -X lets you describe a simple protocol yourself."
+],
+"9fd1e73822a6": [
+"Avec UV Studio (fiche 8), radio allumée sous Fusion : page Apps, onglet Catalog (recherche et catégories), Install ; ou un fichier .app local. 64 emplacements, que UV Studio range, renumérote et vide. <b>Les applications sont liées à la version du firmware</b> : après une mise à jour, réinstalle celles de la même version (49 applications officielles avec la v7.0.0).",
+"With UV Studio (sheet 8), radio switched on under Fusion: Apps page, Catalog tab (search and categories), Install; or a local .app file. 64 slots, which UV Studio orders, renumbers and clears. <b>Applications are tied to the firmware version</b>: after an update, reinstall the ones of the same version (49 official applications with v7.0.0)."
 ],
 "9fd96fdfe8b3": [
 "-31",
@@ -29839,6 +30251,10 @@
 "Sans connexion pendant 90 secondes (après l'allumage ou une déconnexion), le module s'éteint ; rallume la radio pour le réutiliser.",
 "With no connection for 90 seconds (after power-on or a disconnection), the module switches off; restart the radio to use it again."
 ],
+"a42c9512f599": [
+"MENU : réglages",
+"MENU: settings"
+],
 "a42fd3e26f05": [
 "Détresse et appel MF",
 "MF distress and calling"
@@ -30175,6 +30591,10 @@
 "FM. Le décalage dépend du pays",
 "FM. The shift depends on the country"
 ],
+"a5e4c26b317c": [
+"GPL-3.0 ou plus (Armel F4HWN), version 1.2.5 avec la v7.0.0",
+"GPL-3.0 or later (Armel F4HWN), version 1.2.5 with v7.0.0"
+],
 "a5e6cba79bfd": [
 "Audio sur FM ou BLU, avant ou après la phrase vocale",
 "Audio over FM or SSB, before or after the spoken phrase"
@@ -30278,6 +30698,10 @@
 "a67e82555b42": [
 "Pont de mesure du ROS (return-loss bridge)",
 "SWR bridge (return-loss bridge)"
+],
+"a68039603ab6": [
+"Marine VHF (application des utilisateurs)",
+"Marine VHF (user application)"
 ],
 "a6814f34c24d": [
 "211, 218",
@@ -30979,6 +31403,10 @@
 "Bande UHF 225 - 400 MHz en AM : exercices, patrouilles, ravitaillement en vol, bases aériennes. Les fréquences sont publiées dans l'AIP militaire et dans des bases d'amateurs d'écoute.",
 "UHF band 225 - 400 MHz in AM: exercises, patrols, air-to-air refuelling, air bases. Frequencies are published in the military AIP and in hobbyist listening databases."
 ],
+"aaade73176a6": [
+"<b>Lancer AirCopy</b> : radio éteinte, tiens <b>PTT + touche latérale 2</b> et allume ; relâche quand l'écran AirCopy apparaît. Fais-le sur les deux radios.",
+"<b>Start AirCopy</b>: radio off, hold <b>PTT + side key 2</b> and switch on; release when the AirCopy screen appears. Do this on both radios."
+],
 "aaae14f4bce0": [
 "<b>Envoyer du DTMF</b> : PTT + une touche envoie le chiffre en émission ; menus <b>UPCode</b> et <b>DWCode</b> (codes envoyés au début et à la fin de l'émission), <b>PTT ID</b> (quand les envoyer), <b>D ST</b> (les entendre soi-même), <b>D Prel</b> (délai avant les tons).",
 "<b>Sending DTMF</b>: PTT + a key sends the digit while transmitting; menus <b>UPCode</b> and <b>DWCode</b> (codes sent at the start and end of transmitting), <b>PTT ID</b> (when to send them), <b>D ST</b> (hear them yourself), <b>D Prel</b> (delay before the tones)."
@@ -31543,6 +31971,10 @@
 "Voies navigables intérieures européennes",
 "European inland waterways"
 ],
+"ad87499a5bbb": [
+"<b>Ce qui demande Internet</b> : les catalogues (firmwares officiels, applications de Fusion et onglet Community) et le compteur de flashages. Hors ligne, UV Studio propose simplement de charger un fichier local : d'où l'intérêt de les avoir gardés.",
+"<b>What needs Internet</b>: the catalogues (official firmwares, Fusion applications and the Community tab) and the flash counter. Offline, UV Studio simply offers to load a local file: hence the point of having kept them."
+],
 "ad8a409b9457": [
 "<b><font name=\"DVM\">I</font></b> <font size=\"5.6\" color=\"#6B6B7B\">73</font>",
 "<b><font name=\"DVM\">I</font></b> <font size=\"5.6\" color=\"#6B6B7B\">73</font>"
@@ -31743,6 +32175,10 @@
 "Abaque de Smith, facteur de vélocité, mesure de câble",
 "Smith chart, velocity factor, cable measurement"
 ],
+"ae956a14e269": [
+"Radiogoniométrie sur UV-K1 / UV-K5 V3 (application de Fusion)",
+"Direction finding on UV-K1 / UV-K5 V3 (Fusion application)"
+],
 "ae9c15cdecbe": [
 "Le module CHIRP permet de modifier depuis l'ordinateur les canaux, les messages CW, les actions des touches latérales et d'autres réglages. CHIRP ne le fournit pas : il se charge à partir du fichier téléchargé, ce qui demande le mode développeur de CHIRP, désactivé par défaut.",
 "The CHIRP module lets you change channels, CW messages, side key actions and other settings from the computer. CHIRP does not ship it: it is loaded from the downloaded file, which needs CHIRP's developer mode, off by default."
@@ -31891,6 +32327,10 @@
 "Le wiki de radiosonde_auto_rx donne le détail de chaque modèle",
 "The radiosonde_auto_rx wiki gives the details of each model"
 ],
+"af2e3deafa46": [
+"Sheet K18 · vérifié en ligne (v7.0.0)",
+"Sheet K18 · checked online (v7.0.0)"
+],
 "af315c10ab87": [
 "EPIRB",
 "EPIRB"
@@ -31926,6 +32366,10 @@
 "af4cd83ce06e": [
 "<b>Tableau de référence unique.</b> Toutes les fiches de réception renvoient ici pour la taille de l'antenne : ne pas recalculer ailleurs. Longueurs en brins de fil dans l'air (coefficient 0,95 inclus) ; pour l'ILS, le dipôle est horizontal, avec deux brins égaux à la moitié de la longueur donnée. Pour les satellites météo à 137 MHz (Meteor LRPT), utilise un dipôle en V : deux brins d'environ 52 cm formant un angle de 120°, à l'horizontale. Mesure toujours : le mur, le mât et la hauteur décalent la résonance. Coupe 3 à 5 % long, puis raccourcis à l'analyseur.",
 "<b>Single reference table.</b> All receiving sheets point here for antenna size: do not recalculate elsewhere. Lengths for wire elements in air (0.95 factor included); for the ILS, the dipole is horizontal, with two equal elements each half the given length. For weather satellites at 137 MHz (Meteor LRPT), use a V dipole: two elements of about 52 cm at an angle of 120°, horizontal. Always measure: walls, the mast and the height shift the resonance. Cut 3 to 5 % long, then trim with the analyzer."
+],
+"af52b77eae0e": [
+"<b>Uniquement avec UV Studio à jour</b> (fiche 8) : il écrit le firmware, redémarre la radio, puis écrit les <b>ressources</b> (polices, textes des menus, QR codes). Garde le câble branché jusqu'à la confirmation. Si cette étape est coupée, rallume la radio normalement, choisis le même .bin dans UV Studio et lance <b>Install firmware assets</b> : sans ressources, textes et caractères restent vides. Depuis une Fusion 5.x ou 6.x : sauvegarde les canaux et la calibration, puis flashe. Depuis le firmware d'usine ou une version plus ancienne : exporte les canaux en CSV (pilote CHIRP du firmware installé), sauvegarde la calibration, flashe, puis allume en tenant <b>PTT + touche latérale 1</b> et lance <b>RESET ALL</b> dans le menu caché ; recharge les canaux avec le pilote CHIRP de la v7, collés dans une image fraîchement lue de la radio. Réinstalle ensuite les applications de la même version.",
+"<b>Only with an up-to-date UV Studio</b> (sheet 8): it writes the firmware, restarts the radio, then writes the <b>resources</b> (fonts, menu texts, QR codes). Keep the cable connected until the confirmation. If this step is interrupted, switch the radio on normally, choose the same .bin in UV Studio and run <b>Install firmware assets</b>: without resources, texts and characters stay blank. From Fusion 5.x or 6.x: back up the channels and the calibration, then flash. From the factory firmware or an older version: export the channels to CSV (CHIRP driver of the installed firmware), back up the calibration, flash, then switch on holding <b>PTT + side key 1</b> and run <b>RESET ALL</b> in the hidden menu; reload the channels with the v7 CHIRP driver, pasted into a freshly downloaded image of the radio. Then reinstall the applications of the same version."
 ],
 "af56fef57ea6": [
 "Brouilleur analogique : transforme le signal de voix en modifiant ses paramètres d'amplitude, de fréquence et de temps dans diverses combinaisons (1 à 10 : masque la voix ; 11 à 20 : change la hauteur de la voix).",
@@ -31991,6 +32435,10 @@
 "protège les soudures",
 "protects the solder joints"
 ],
+"afa35ad5f7de": [
+"Service (F4HWN)<br/>fiche K09",
+"Service (F4HWN)<br/>sheet K09"
+],
 "afa6730df641": [
 "1 à 9",
 "1 to 9"
@@ -32018,6 +32466,10 @@
 "afb58e20d1a9": [
 "<b>UV-K5 V3</b> : le boîtier ressemble aux anciens modèles, noir avec un tour d'écran gris. On ne le reconnaît que si l'annonce indique « V3 », ou en regardant l'étiquette derrière la batterie : elle porte « V3 ». À l'intérieur, la carte est marquée V2.x (2.0 et 2.1 vus jusqu'ici).",
 "<b>UV-K5 V3</b>: the case looks like the older models, black with a grey screen surround. You can only tell if the listing says “V3”, or by looking at the label behind the battery: it says “V3”. Inside, the board is marked V2.x (2.0 and 2.1 seen so far)."
+],
+"afb5ef109b44": [
+"Variante de Sonic qui balaie jusqu'à 20 canaux d'une liste nommée POCSAG et décode dès qu'une porteuse apparaît (fiche K13). L'application des utilisateurs <b>FLEX RX</b> lit le protocole FLEX (fiche K17).",
+"Sonic variant that scans up to 20 channels of a list named POCSAG and decodes as soon as a carrier appears (sheet K13). The user application <b>FLEX RX</b> reads the FLEX protocol (sheet K17)."
 ],
 "afbbf7e064c9": [
 "2 · 3",
@@ -32519,6 +32971,10 @@
 "~220 car.",
 "~220 char."
 ],
+"b2466bd260f2": [
+"vérifié en ligne (v7.0.0)",
+"checked online (v7.0.0)"
+],
 "b246c7491a54": [
 "754",
 "754"
@@ -32574,6 +33030,10 @@
 "b2b6060597d3": [
 "Les <b>marqueurs</b> (MARKER) donnent la valeur exacte à une fréquence ; MARKER, SEARCH, MINIMUM place le marqueur au fond du creux.",
 "The <b>markers</b> (MARKER) give the exact value at one frequency; MARKER, SEARCH, MINIMUM puts the marker at the bottom of the dip."
+],
+"b2beff31e2fa": [
+"Source : manuel Sonic V72 et README du dépôt (firmware V76 et V77 SPOC, vérifié le 19 novembre 2026).",
+"Source: Sonic manual V72 and repository README (firmware V76 and V77 SPOC, checked on 19 November 2026)."
 ],
 "b2c2fed934e3": [
 "<b>Par USB</b> : depuis Chrome ou un navigateur compatible Web Serial (pas Firefox ni Safari), avec l'outil esptool-js ; ou avec le Flash Download Tool sous Windows (puce ESP32-S3) ; ou avec esptool en ligne de commande.",
@@ -32982,6 +33442,10 @@
 "b48dd2fff16f": [
 "indication principale",
 "main reading"
+],
+"b4a7b9668e2b": [
+"<b>Nouveautés de la v7 (18 novembre 2026).</b> <b>Neuf nouvelles applications</b> : ChannelBook, CW Mem, CW Mem Edit, CW QSO Auto, CW Trainer, GeoNav, QR Map, Scan 406 et Sonde MRZ (49 en tout). <b>Beacon</b> et <b>FoxHunt</b>, qui étaient des fonctions de l'édition FieldOps, sont maintenant des applications de Fusion ; elles émettent au choix en F2A (porteuse modulée par une tonalité) ou en A1A (porteuse manipulée, Morse pur), avec une correction du quartz (XTAL, en ppm), et Beacon ne démarre plus tout seul sur une activité PTT ou série de la prise accessoires. <b>Sig Finder</b> : touche 7, sortie série sur l'USB-C des mesures pour un ordinateur (un câble USB branché peut monter le bruit jusqu'à 15 dB). <b>EPIRB 406</b> : la lampe clignote après un décodage jusqu'à l'appui sur une touche. <b>Spectrum3D</b> : son et persistance corrigés. Plusieurs applications sont près de la limite de 4 Ko.",
+"<b>New in v7 (18 November 2026).</b> <b>Nine new applications</b>: ChannelBook, CW Mem, CW Mem Edit, CW QSO Auto, CW Trainer, GeoNav, QR Map, Scan 406 and Sonde MRZ (49 in all). <b>Beacon</b> and <b>FoxHunt</b>, which were functions of the FieldOps edition, are now Fusion applications; they transmit either in F2A (carrier modulated by a tone) or in A1A (keyed carrier, pure Morse), with a crystal correction (XTAL, in ppm), and Beacon no longer starts by itself on PTT or serial activity of the accessory socket. <b>Sig Finder</b>: key 7, serial output of the measurements on USB-C for a computer (a connected USB cable can raise the noise by up to 15 dB). <b>EPIRB 406</b>: the light flashes after a decode until a key is pressed. <b>Spectrum3D</b>: sound and persistence fixed. Several applications are close to the 4 KB limit."
 ],
 "b4a880526d3b": [
 "<b>L1 et C1</b> forment un circuit accordé : il laisse passer la fréquence f = 1 / (2π√(L·C)) et affaiblit les autres. La prise à 10 tours adapte l'antenne au circuit sans trop l'amortir.",
@@ -33759,6 +34223,10 @@
 "<b>Remettre l'écran</b> : clipse l'écran, en vérifiant que les clips tiennent tout autour. Refais l'<b>« essai en AM »</b>, cette fois en touchant avec la pince <b>l'âme de la prise SMA</b> : tu dois entendre le grésillement, ce qui confirme le bon branchement du câble.",
 "<b>Refit the screen</b>: clip the screen in, checking that the clips hold all around. Redo the <b>“AM test”</b>, this time touching <b>the center conductor of the SMA socket</b> with the tweezers: you should hear the crackle, which confirms the cable is properly connected."
 ],
+"b8d96224bda0": [
+"<b>Lecture.</b> Depuis la v7, les applications sont dans <b>Fusion</b> : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception (fiche K11). Prends toujours celles qui sont publiées avec ta version du firmware. Cette fiche les donne toutes, par ordre alphabétique. Plus bas, chacune a son pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.",
+"<b>Reading.</b> Since v7, the applications are part of <b>Fusion</b>: they are launched with <b>F + 7</b>, after setting the receive VFO (sheet K11). Always take the ones published with your firmware version. This sheet gives them all, in alphabetical order. Further down, each one has its card: screen, keys and role. “Transmit” applications require an amateur radio callsign or an authorised use."
+],
 "b8e122b0ce4e": [
 "L'avion alterne trames paires et impaires, qui utilisent 60 et 59 zones de latitude. En combinant une trame de chaque, le récepteur retrouve la zone.",
 "The aircraft alternates even and odd frames, which use 60 and 59 latitude zones. By combining one frame of each, the receiver finds the zone."
@@ -33958,6 +34426,10 @@
 "b9f7575e885a": [
 "GPS et GNSS : se repérer par satellite",
 "GPS and GNSS: finding your position by satellite"
+],
+"ba0147069db5": [
+"Variantes pour l'Amérique du Nord, sur 315 MHz (hors région 1) : Ford, Toyota, Schrader MRXGG4 (NA) ; Chevrolet et autres GM, Subaru, Nissan et Infiniti (NA2). Réception seule. <b>M3COL</b>, version 0.3.",
+"North American variants, on 315 MHz (outside region 1): Ford, Toyota, Schrader MRXGG4 (NA); Chevrolet and other GM, Subaru, Nissan and Infiniti (NA2). Receive only. <b>M3COL</b>, version 0.3."
 ],
 "ba07a177a8c6": [
 "Fn + 1 · Fn + 2",
@@ -34275,6 +34747,10 @@
 "Saute la fréquence · rétroéclairage · scan rapide ou lent",
 "Skips the frequency · backlight · fast or slow scan"
 ],
+"bb8801f1b2f4": [
+"Sources : norme UIT-R M.584, documentation POCSAG de Wavecom, page DAPNET (Wikipédia), application POCSAG RX de Fusion (F4HWN), firmware Sonic V77 SPOC.",
+"Sources: ITU-R M.584 standard, Wavecom POCSAG documentation, DAPNET page (Wikipedia), POCSAG RX application of Fusion (F4HWN), Sonic V77 SPOC firmware."
+],
 "bb8ed0332ec8": [
 "14,230 MHz",
 "14.230 MHz"
@@ -34583,6 +35059,10 @@
 "<b>Dans quelle modulation le signal devient-il clair ?</b> Voix claire en AM ou FM : parole. Sifflements ou grésillements : données.",
 "<b>In which modulation does the signal become clear?</b> Clear voice in AM or FM: speech. Whistling or crackling: data."
 ],
+"bcde82489f1a": [
+"<b>Choisir quoi copier</b>, la même chose sur les deux radios : une des huit tranches de 128 mémoires (MEM 001-128 à 897-1024), Settings (réglages, noms des listes de scan) ou All (Mem+Set).",
+"<b>Choose what to copy</b>, the same on both radios: one of the eight blocks of 128 memories (MEM 001-128 to 897-1024), Settings (settings, scan-list names) or All (Mem+Set)."
+],
 "bce1e8ef6edf": [
 "19,8 V vers 12 V à 1 A : 8 W, il faut un gros radiateur",
 "19.8 V down to 12 V at 1 A: 8 W, you need a large heatsink"
@@ -34819,6 +35299,10 @@
 "diode commandée",
 "controlled diode"
 ],
+"be4d1ad2ed9a": [
+"Installe un firmware du catalogue (éditions stables F4HWN) ou un fichier .bin, puis, en v7, reconnecte la radio en mode normal et écrit ses <b>ressources</b> (polices, textes des menus, QR codes) après avoir vérifié qu'elles vont avec l'image ; propose le pilote CHIRP de la version. Ne débranche rien avant la fin des deux étapes.",
+"Installs a firmware from the catalogue (stable F4HWN editions) or a .bin file, then, in v7, reconnects the radio in normal mode and writes its <b>resources</b> (fonts, menu texts, QR codes) after checking they match the image; offers the CHIRP driver of the version. Do not unplug anything before both steps are finished."
+],
 "be50ed79e053": [
 "Liste de scan du canal en cours.",
 "Scan list of the current channel."
@@ -34974,6 +35458,10 @@
 "bf2b0380486a": [
 "<b><font name=\"DVM\">7</font></b> <font size=\"5.6\" color=\"#6B6B7B\">55</font>",
 "<b><font name=\"DVM\">7</font></b> <font size=\"5.6\" color=\"#6B6B7B\">55</font>"
+],
+"bf2c7585d616": [
+"Capteurs de pression des pneus Vauxhall, Opel, Saab, et BMW / Mini à capteur Schrader, sur 433,92 MHz. Réception seule. <b>M3COL</b>, version 0.3.",
+"Tyre pressure sensors of Vauxhall, Opel, Saab, and BMW / Mini with Schrader sensors, on 433.92 MHz. Receive only. <b>M3COL</b>, version 0.3."
 ],
 "bf34c63f3433": [
 "Tout choisir / tout désélectionner.",
@@ -35499,6 +35987,10 @@
 "Verticale : brin ; radiaux",
 "Vertical: element; radials"
 ],
+"c274887b6730": [
+"Capteurs de pression des pneus Vauxhall, Opel, Saab, et BMW / Mini à capteur Schrader, sur 433,92 MHz. Réception seule.",
+"Tyre pressure sensors of Vauxhall, Opel, Saab, and BMW / Mini with Schrader sensors, on 433.92 MHz. Receive only."
+],
 "c2760ee848bb": [
 "1446",
 "1446"
@@ -35846,6 +36338,10 @@
 "c48c496c776b": [
 "formules classiques",
 "standard formulas"
+],
+"c49421574644": [
+"La radio capte, filtre et donne le signal ou l'audio. Avec les applications overlay de Fusion (fiche K17), elle décode aussi l'AIS, l'ACARS, l'APRS, le POCSAG, le SSTV et plusieurs radiosondes ; elle ne décode pas le FT8 ni l'ADS-B (1090 MHz, hors de sa plage).",
+"The radio picks up, filters and delivers the signal or the audio. With Fusion's overlay applications (sheet K17), it also decodes AIS, ACARS, APRS, POCSAG, SSTV and several radiosondes; it does not decode FT8 or ADS-B (1090 MHz, outside its range)."
 ],
 "c496caea30d9": [
 "Le vol d'une radiosonde",
@@ -37103,6 +37599,10 @@
 "FT8 très étroit",
 "FT8 is very narrow"
 ],
+"cb7d148ade88": [
+"Sonic V76 (et V77 SPOC)",
+"Sonic V76 (and V77 SPOC)"
+],
 "cb7d29f43f4a": [
 "C2",
 "C2"
@@ -37302,6 +37802,10 @@
 "cc6e227e3cf9": [
 "Voir le point 13 du manuel de Karina.",
 "See item 13 of the Karina manual."
+],
+"cc786561609c": [
+"Balaie les onze canaux Cospas-Sarsat 406 MHz et passe les salves de balises de première génération à EPIRB 406 (fiche 29). Version 1.9 (v7) : seuil qui suit le bruit de plus près, plus de blocage sur le bruit ; une balise proche, qui déborde sur tous les canaux, est rattachée à son vrai canal ; une porteuse continue est traitée comme un brouillage ; la touche 1 ajoute la veille de la sirène des balises ELT ou PLB sur 121,500 et 121,375 MHz (exercices), avec passage à Sig Finder. Un filtre coupe-bande FM (88-108 MHz) entre l'antenne et la radio aide beaucoup sur 121 MHz",
+"Scans the eleven Cospas-Sarsat 406 MHz channels and passes first-generation beacon bursts to EPIRB 406 (sheet 29). Version 1.9 (v7): threshold that follows the noise more closely, no more locking on noise; a nearby beacon that spills over all channels is attached to its real channel; a continuous carrier is treated as interference; key 1 adds monitoring of the ELT or PLB siren on 121.500 and 121.375 MHz (exercises), with a switch to Sig Finder. An FM band-stop filter (88-108 MHz) between the antenna and the radio helps a lot on 121 MHz"
 ],
 "cc78ef6c8eaa": [
 "Ouvre une fenêtre où les flèches changent tout de suite la vitesse (10 à 45 mots par minute). La vitesse est enregistrée à la fermeture.",
@@ -37827,6 +38331,10 @@
 "Vitesse sol, route, vitesse verticale",
 "Ground speed, track, vertical rate"
 ],
+"cf0e145c482e": [
+"V76 · 15 novembre 2026 ; V77 SPOC (POCSAG) · 18 novembre 2026 (décodeur FLEX en préparation)",
+"V76 · 15 November 2026; V77 SPOC (POCSAG) · 18 November 2026 (FLEX decoder in preparation)"
+],
 "cf121afc06d6": [
 "Nouveautés 1.4",
 "New in 1.4"
@@ -38335,6 +38843,10 @@
 "Lissage",
 "Smoothing"
 ],
+"d20ffe431ac9": [
+"<b>7.0.0</b> (18 novembre 2026), en deux éditions : fichiers f4hwn.fusion.v7.0.0.bin et f4hwn.service.v7.0.0.bin, pilote CHIRP de la v7, 49 applications .app et le fichier calibration.dat produit par UV Studio. Vérifie la dernière version avant de flasher.",
+"<b>7.0.0</b> (18 November 2026), in two editions: files f4hwn.fusion.v7.0.0.bin and f4hwn.service.v7.0.0.bin, the v7 CHIRP driver, 49 .app applications and the calibration.dat file produced by UV Studio. Check for the latest version before flashing."
+],
 "d219c68101f5": [
 "Location",
 "Location"
@@ -38410,6 +38922,10 @@
 "d27c49db80bb": [
 "L'application GeoNav calcule azimut et distance à partir de ta position « maison ».",
 "The GeoNav app calculates azimuth and distance from your “home” position."
+],
+"d2817c009bd0": [
+"<b>Annexe UV-K1 / UV-K5 V3 (fiches K01 à K19)</b> : la radio, ses firmwares (Fusion, Service, Sonic, GOGUFW, Brass, Falcon…), le menu, les applications overlay, K1Viewer et le Bluetooth.",
+"<b>UV-K1 / UV-K5 V3 annex (sheets K01 to K19)</b>: the radio, its firmwares (Fusion, Service, Sonic, GOGUFW, Brass, Falcon…), the menu, the overlay applications, K1Viewer and Bluetooth."
 ],
 "d28397488df4": [
 "Désactiver",
@@ -38518,6 +39034,10 @@
 "d32bd8f84ee7": [
 "Règle ce qui est affiché après « > » : au départ la fréquence ; en BLU, accord fin par le BFO, au pas choisi (10 Hz à 5 kHz)",
 "Adjusts what is shown after “>”: at first the frequency; in SSB, fine tuning with the BFO, at the chosen step (10 Hz to 5 kHz)"
+],
+"d32d140e49e7": [
+"Pavés : Beacon à CW Trainer",
+"Cards: Beacon to CW Trainer"
 ],
 "d32d165241ff": [
 "Détection seule",
@@ -39235,6 +39755,10 @@
 "<b>FSystemInfos</b> : informations système de Falcon",
 "<b>FSystemInfos</b>: Falcon system information"
 ],
+"d71a4d4a8099": [
+"Chaque application déclare le niveau de services dont elle a besoin : 1 (v6.0.0), 2, 3 (v6.3.0), <b>4 (v7.0.0)</b>. Le niveau 4 ajoute la lecture des 1024 canaux mémoire et des 24 listes de scan, le choix d'une mémoire en quittant, la puissance d'émission propre à l'application, la position GPS d'un K1Viewer (fiche K18) et les touches latérales. Même si une ancienne application se lance, prends celle qui est publiée avec ton firmware.",
+"Each application declares the level of services it needs: 1 (v6.0.0), 2, 3 (v6.3.0), <b>4 (v7.0.0)</b>. Level 4 adds reading of the 1024 memory channels and the 24 scan lists, choosing a memory on exit, the application's own transmit power, the GPS position of a K1Viewer (sheet K18) and the side keys. Even if an old application starts, take the one published with your firmware."
+],
 "d71ada210f44": [
 "L6 · L7",
 "L6 · L7"
@@ -39314,6 +39838,10 @@
 "d786e67aa2b5": [
 "k1.iotcu.cn ; pack de Dim0s (IOTCU)",
 "k1.iotcu.cn; Dim0s pack (IOTCU)"
+],
+"d79214d98189": [
+"MENU : vérifier",
+"MENU: check"
 ],
 "d793c45a86ee": [
 "12 V",
@@ -39770,6 +40298,10 @@
 "d9ff9483db7f": [
 "ChannelBook",
 "ChannelBook"
+],
+"da06d977ef6f": [
+"Fusion (F4HWN)<br/>fiches K09 et K11",
+"Fusion (F4HWN)<br/>sheets K09 and K11"
 ],
 "da0b203ecd14": [
 "202 mm",
@@ -40294,6 +40826,10 @@
 "dcb14aa6e7cd": [
 "secours d'Amérique du Nord",
 "continuous hiss"
+],
+"dcb65c7f41ad": [
+"L'application ATIS RX de Fusion (F4HWN v7) décode cette rafale directement sur la radio. Installe la version correspondant au firmware avec UV Studio (fiche K03), puis lance-la par <b>F + 7</b>. Choisis d'abord un canal de travail des voies navigables, en FM.",
+"The ATIS RX application of Fusion (F4HWN v7) decodes this burst directly on the radio. Install the version matching the firmware with UV Studio (sheet K03), then launch it with <b>F + 7</b>. First choose an inland-waterway working channel, in FM."
 ],
 "dcbdbced568e": [
 "Aucun avion",
@@ -41191,6 +41727,10 @@
 "TV amateur 420-432 · signaux faibles 432,000-432,400 · balises 432,300-432,420 · satellites 435-438 · le reste en option locale",
 "Amateur TV 420-432 · weak signals 432.000-432.400 · beacons 432.300-432.420 · satellites 435-438 · the rest as local option"
 ],
+"e19fda4270b3": [
+"<b>V76</b> (15 novembre 2026), manuel V72. Variante <b>V77 SPOC</b> (18 novembre 2026, fichier f4hwn.spoc1k.v77.bin) : le spectre est remplacé par un <b>balayage POCSAG</b>. Crée une liste de balayage nommée POCSAG avec jusqu'à 20 canaux : la radio les balaie et décode le POCSAG dès qu'une porteuse apparaît (fiche 46). Décodeur FLEX en préparation. Multiboot compatible Fusion : 5 emplacements, chacun avec son profil de réglages.",
+"<b>V76</b> (15 November 2026), manual V72. <b>V77 SPOC</b> variant (18 November 2026, file f4hwn.spoc1k.v77.bin): the spectrum is replaced by a <b>POCSAG scan</b>. Create a scan list named POCSAG with up to 20 channels: the radio scans them and decodes POCSAG as soon as a carrier appears (sheet 46). FLEX decoder in preparation. Multiboot compatible with Fusion: 5 slots, each with its settings profile."
+],
 "e1a0e85d5163": [
 "Petit écran OLED transparent en Grove",
 "Small transparent OLED screen on Grove"
@@ -41367,6 +41907,10 @@
 "identifiant MMSI (fiche 20)",
 "MMSI identifier (sheet 20)"
 ],
+"e29c5d1e602f": [
+"7.0.0 b00 · vue le 19 novembre 2026 (6.3.0 b02 du 14 novembre dans le pack)",
+"7.0.0 b00 · seen on 19 November 2026 (6.3.0 b02 of 14 November in the pack)"
+],
 "e2a133853182": [
 "Image du firmware",
 "Firmware image"
@@ -41382,6 +41926,10 @@
 "e2b2f3f6f6b9": [
 "<b>2.4. Menu caché.</b>",
 "<b>2.4. Hidden menu.</b>"
+],
+"e2c013b68c57": [
+"Deuxième édition de la v7 : maintenance et copie (remplace Transfer).",
+"Second edition of v7: maintenance and copying (replaces Transfer)."
 ],
 "e2d0898fa841": [
 "AM, DRM, HD Radio (Amériques)",
@@ -42163,6 +42711,10 @@
 "* : FSK / OOK / AUTO",
 "*: FSK / OOK / AUTO"
 ],
+"e6ef7e140de2": [
+"Après un flash v7, menus vides ou caractères manquants",
+"After a v7 flash, blank menus or missing characters"
+],
 "e6f3e53b87cc": [
 "5. Historique et listes noires",
 "5. History and blacklists"
@@ -42859,6 +43411,10 @@
 "Golf",
 "Golf"
 ],
+"eacdaf75cb04": [
+"relevé le 19 novembre 2026",
+"surveyed on 19 November 2026"
+],
 "eace9b9395f8": [
 "<b>Créer ou modifier un canal.</b> Depuis un VFO en mode fréquence, F + MENU crée un canal à partir des réglages en cours. Depuis une mémoire, F + MENU propose EDIT CH, NEW CH et DEL CH : choisir avec les flèches et valider avec MENU (DEL demande une seconde confirmation). Un nouveau canal attribué à une liste est placé après les canaux de cette liste s'il reste de la place.",
 "<b>Creating or editing a channel.</b> From a VFO in frequency mode, F + MENU creates a channel from the current settings. From a memory, F + MENU offers EDIT CH, NEW CH and DEL CH: choose with the arrows and confirm with MENU (DEL asks for a second confirmation). A new channel assigned to a list is placed after that list's channels if there is room left."
@@ -43143,6 +43699,10 @@
 "Les pavés d'applications affichent un lien vers le manuel de l'application.",
 "App tiles show a link to the app's manual."
 ],
+"ec5e101ff20b": [
+"7.0.0 · 18 novembre 2026 (Labs, FieldOps et Transfer arrêtées)",
+"7.0.0 · 18 November 2026 (Labs, FieldOps and Transfer discontinued)"
+],
 "ec5ed6f8dadd": [
 "Position au sol",
 "Surface position"
@@ -43182,6 +43742,10 @@
 "ec7a54045ec8": [
 "10-19",
 "10-19"
+],
+"ec7ac3673736": [
+"Canaux de la VHF marine par leur numéro, avec double veille sur le canal 16 (fiche 19). Écrite pour Fusion v7.0.0 (API 4). <b>Nosen92</b>, version 1.3.",
+"Marine VHF channels by their number, with dual watch on channel 16 (sheet 19). Written for Fusion v7.0.0 (API 4). <b>Nosen92</b>, version 1.3."
 ],
 "ec8517cff42d": [
 "Cotes des pièces, d'après les dessins de la notice : <b>pale</b> (vibrateur) de 41,5 mm de large et de longueur DV/2 − 27 mm, patte de fixation en T de 30 mm de large (partie centrale 15 mm, épaisseurs 4,0 et 7,0 mm), trou taraudé M2,5 ; <b>rayon du réflecteur</b> de longueur DR − 40 mm, Ø 2 à 3 mm, filetage M2/M3 sur 20 mm à un bout, gorge à 1,5 mm de l'autre bout.",
@@ -43359,6 +43923,10 @@
 "137 à 162 MHz · moyenne",
 "137 to 162 MHz · medium"
 ],
+"ed5d670c25b0": [
+"Les deux radios tournent sous <b>Service</b>, de la même version. Ce que la radio qui reçoit avait dans la partie choisie est remplacé : sauvegarde-la d'abord.",
+"Both radios run <b>Service</b>, of the same version. What the receiving radio had in the chosen part is replaced: back it up first."
+],
 "ed6a035b9664": [
 "2,15 dBi, 50 à 73 Ω",
 "2.15 dBi, 50 to 73 Ω"
@@ -43463,6 +44031,10 @@
 "Suivre les avions",
 "Follow aircraft"
 ],
+"ee1c2a8c55a7": [
+"<b>Copier</b> : sur la radio qui reçoit, appuie d'abord sur EXIT ; puis sur celle qui envoie, appuie sur M. Attends AIR COPY OK sur les deux.",
+"<b>Copy</b>: on the receiving radio, press EXIT first; then on the sending one, press M. Wait for AIR COPY OK on both."
+],
 "ee1ef8a5a1e5": [
 "-34",
 "-34"
@@ -43554,6 +44126,10 @@
 "ee87f9071dc9": [
 "Plus le courant est fort, plus la section doit être grande",
 "The higher the current, the larger the cross-section must be"
+],
+"ee9628d16188": [
+"Se flashe uniquement avec UV Studio à jour (firmware puis ressources), pilote CHIRP livré avec chaque version, spectre, APRS, RescueOps. Applications lancées par F + 7 : liste complète en K17 (ATIS RX, Sig Finder, APRS, SSTV, sondes...). Menu caché 76/77 SetNav : régler UP/DOWN ou LEFT/RIGHT selon le modèle.",
+"Can only be flashed with an up-to-date UV Studio (firmware then resources), CHIRP driver supplied with each version, spectrum, APRS, RescueOps. Applications launched with F + 7: full list in K17 (ATIS RX, Sig Finder, APRS, SSTV, sondes...). Hidden menu 76/77 SetNav: set UP/DOWN or LEFT/RIGHT according to the model."
 ],
 "ee988807ba0a": [
 "<b>En bref.</b> Une radio numérique transforme la voix en données (un <b>vocodeur</b>, souvent AMBE), puis les envoie en FSK. Les UV-K1 et UV-K5 V3 <b>ne décodent aucun de ces modes</b> : tu entends un bourdonnement ou un crépitement, ou rien si le squelch reste fermé. Pour les écouter, il faut une clé SDR et un logiciel décodeur, ou une radio du même mode. Chez les radioamateurs, ces modes sont faits pour être écoutés ; les réseaux professionnels sont souvent chiffrés et protégés par la loi.",
@@ -43654,6 +44230,10 @@
 "ef078a46cc45": [
 "121,6 - 121,975 MHz",
 "121.6 - 121.975 MHz"
+],
+"ef07c6adc377": [
+"<b>F4HWN v7.0.0</b> (18 novembre) : deux éditions seulement, Fusion (avec les applications overlay, 64 emplacements, 49 applications) et Service (AirCopy, Beam, sauvegarde de la flash, retour au firmware d'usine) ; Labs, FieldOps et Transfer arrêtées ; flash uniquement avec UV Studio à jour, ressources comprises. Sonic V76 et V77 SPOC (balayage POCSAG). IOTCU 7.0.0 b00. Pack de Dim0s : dossier F4HWN v7.0.0 avec les applications officielles et 22 applications des utilisateurs. Rien de neuf pour GOGUFW, Brass, Falcon (guide revu le 17 novembre), N7SIX, F4HWN 8K, deltafw, Karina, HAWK",
+"<b>F4HWN v7.0.0</b> (18 November): only two editions, Fusion (with the overlay applications, 64 slots, 49 applications) and Service (AirCopy, Beam, flash backup, return to the factory firmware); Labs, FieldOps and Transfer discontinued; flashing only with an up-to-date UV Studio, resources included. Sonic V76 and V77 SPOC (POCSAG scan). IOTCU 7.0.0 b00. Dim0s pack: F4HWN v7.0.0 folder with the official applications and 22 user applications. Nothing new for GOGUFW, Brass, Falcon (guide revised on 17 November), N7SIX, F4HWN 8K, deltafw, Karina, HAWK"
 ],
 "ef09a48c6437": [
 "Fabriquer une antenne, une radio, son alimentation, un câble ou un manipulateur",
@@ -43822,6 +44402,10 @@
 "efe450a23a93": [
 "Ce guide est <b>gratuit</b> et à <b>but non commercial</b>. Il ne doit être ni vendu, ni revendu, ni proposé contre rémunération, sous quelque forme que ce soit. Il est publié sous la licence <b>Creative Commons BY-NC-SA 4.0</b> : tu peux le lire, le copier, le partager et l'adapter, à condition de citer sa source, de ne jamais en faire un usage commercial et de partager tes versions sous la même licence (creativecommons.org/licenses/by-nc-sa/4.0/deed.fr).",
 "This guide is <b>free</b> and <b>non-commercial</b>. It must not be sold, resold or offered for payment, in any form whatsoever. It is published under the <b>Creative Commons BY-NC-SA 4.0</b> licence: you may read, copy, share and adapt it, provided you credit its source, never make commercial use of it and share your versions under the same licence (creativecommons.org/licenses/by-nc-sa/4.0/)."
+],
+"efeeee0b9e3b": [
+"Sig Finder ou Scan 406 (applications Fusion), AM sur 121,5 ou 243 MHz",
+"Sig Finder or Scan 406 (Fusion applications), AM on 121.5 or 243 MHz"
 ],
 "efef92ccfe61": [
 "03 F0",
@@ -44011,6 +44595,10 @@
 "100 kHz (grille européenne)",
 "100 kHz (European grid)"
 ],
+"f0be42746b19": [
+"<b>Par câble</b> : sur l'écran prêt, * SCAN bascule entre radio et câble (liaison série directe entre les deux radios, sans émission). L'option Flash 2M du mode câble recopie toute la flash externe sauf la calibration : emplacements de firmware, configurations, applications et logo de la radio qui reçoit sont écrasés.",
+"<b>By cable</b>: on the ready screen, * SCAN switches between radio and cable (direct serial link between the two radios, without transmitting). The Flash 2M option of cable mode copies the whole external flash except the calibration: firmware slots, configurations, applications and logo of the receiving radio are overwritten."
+],
 "f0c299dd9eca": [
 "Pourquoi une bobine et un condensateur choisissent une station, fabriquent une fréquence ou filtrent",
 "Why a coil and a capacitor pick a station, make a frequency or filter"
@@ -44070,6 +44658,10 @@
 "f113636b68df": [
 "Après la mise à jour, n'utilise que le module CHIRP v2.0 : il refuse d'écrire dans un firmware v1.x, et un module v1.x écrirait les réglages CW et les messages là où la v2.0 ne les lit plus. Si tu sautes l'étape CHIRP sur une radio qui avait des messages enregistrés, CHIRP peut montrer jusqu'à 12 entrées sans queue ni tête aux canaux 449 à 460, où la v1.x rangeait les messages : efface-les, ou fais les étapes ci-dessus.",
 "After the update, only use the v2.0 CHIRP module: it refuses to write to a v1.x firmware, and a v1.x module would write the CW settings and messages where v2.0 no longer reads them. If you skip the CHIRP step on a radio that had saved messages, CHIRP may show up to 12 nonsense entries in channels 449 to 460, where v1.x stored the messages: delete them, or do the steps above."
+],
+"f119c3839706": [
+"La référence : spectre, APRS, multiboot, applications overlay (F + 7), pilote CHIRP livré",
+"The reference: spectrum, APRS, multiboot, overlay applications (F + 7), CHIRP driver supplied"
 ],
 "f11f58885450": [
 "Fréquences du dial (USB)",
@@ -44402,6 +44994,10 @@
 "f2b7f822f9c5": [
 "1. Comment ça marche",
 "1. How it works"
+],
+"f2c5307d779c": [
+"Service, allumée",
+"Service, switched on"
 ],
 "f2c8dffa39b5": [
 "Manuels M01 à M07 : Sonic, GOGUFW, Brass, Falcon, TarSat, IOTCU, Karina",

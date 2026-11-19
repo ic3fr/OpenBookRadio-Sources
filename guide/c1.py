@@ -188,7 +188,7 @@ def story():
                "Les fiches suivantes ne répètent pas ces bases : elles renvoient ici.")]
     s += [H("Choisir son récepteur"), Tab([
         ["Récepteur", "Ce qu'il écoute", "Limites"],
-        ["UV-K1 (VHF/UHF)", "FM et AM sur la plage permise par le firmware : aviation, marine, radioamateur, PMR, balises", "Pas de décodage numérique intégré (hors applications Labs) ; sensible aux signaux forts"],
+        ["UV-K1 (VHF/UHF)", "FM et AM sur la plage permise par le firmware : aviation, marine, radioamateur, PMR, balises", "Pas de décodage numérique intégré (hors applications overlay de Fusion) ; sensible aux signaux forts"],
         ["UV-K1 modifié avec module Si4732 (HF)", "0,15 à 30 MHz en AM, et en LSB/USB avec le correctif SSB : radiodiffusion, utilitaires, radioamateurs", "Sensibilité et filtres modestes ; sortie audio à envoyer vers un décodeur externe"],
         ["ATS Mini V4 (Si4732 + ESP32-S3)<br/>fiche DIY15", "Récepteur de poche prêt à l'emploi : FM 64 à 108 MHz, ondes longues, moyennes et courtes jusqu'à 30 MHz, en AM, LSB et USB, avec RDS ; écran couleur de 1,9 pouce et batterie de 800 mAh", "Pas de VHF/UHF aviation ni marine ; pas d'émission ; firmware libre à choisir (fiche DIY15)"],
         ["Clé RTL-SDR", "Environ 24 à 1700 MHz : ADS-B (1090 MHz), AIS, radiosondes, capteurs 433 / 868 MHz, ACARS, APRS, fax et satellites météo. La HF demande le mode « direct sampling » ou un convertisseur", "Bande instantanée d'environ 2 MHz ; la correction de dérive (ppm) compte, surtout vers 400 MHz"],
