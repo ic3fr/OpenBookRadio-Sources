@@ -254,3 +254,8 @@
 - FrOpenBookRadio-V7.0.zip (166 Mo) et EnOpenBookRadio-V7.0.zip (165 Mo) : 15 fichiers + Kit (153 fichiers, 28,4 Mo) chacun. AIO FR 1572 renvois, EN 1574, 0 faux, 0 cassé ; tous les tomes vérifiés.
 - Kit : F4HWN Fusion et Service v7.0.0, 43 applications (sans jeux), pilote CHIRP f4hwn.chirp.v7.0.0.py (release, GPL ; copie dans kit_releases/f4hwn/ avec COPYING-GPL3.txt), deltafw 1.6.0 (pack de Dim0s, kit_releases/deltafw/, GPLv3 + sources du tag).
 - Prochaines langues : l'auteur générera lui-même Es, Pt et les autres.
+
+## 19/11/2026 · Traduction portugaise (puis néerlandaise) de la V7.0 (demande de l'auteur)
+- Méthode : tr/work/used_v7.json = clés des textes réellement utilisés (construction anglaise avec OBR_TR_USED). 11 242 textes, dont 2 971 identiques (nombres, codes : copiés tels quels) ; 8 271 à traduire (737 000 caractères) en 61 lots de ~12 000 caractères (lots refaits à l'identique depuis used_v7.json + en.json, ordre des clés, seuil 12 000). Traductions par lot : tr/work/pt/lNNN.json ({index: texte}), fusion par tr/work/merge.py dans tr/book/pt.json.
+- Portugais européen, tutoiement comme en français ; « fiche » = « ficha » ; termes radio gardés (squelch, waterfall, BLU, VFO) ; spécificités françaises gardées (CROSS, ANFR, REF).
+- À faire avant de générer : tr_book (SHEETW, MAN_T, « à »/« et » pour pt et nl, REFWORDS « blad/bladen »), images (imgs_en_all par défaut), covers, essential_print, poster, README, livrets (build_tr pt/nl), check_links (« Ficha », « Blad »).
