@@ -103,7 +103,14 @@ d = os.path.join(OU, "Sonic-flash"); lic(tmp, d); n = copy(tmp, d, lambda r: r =
 # 3. Falcon (P-E-lab) : firmwares, modules CHIRP, applications Falcon et traductions
 tmp, rev = fetch("P-E-lab/Falcon-firmware-UV-K1-K5v3", ["/LICENSE", "/NOTICE", "/firmware/", "/chirp/", "/Apps/Falcon apps/"])
 d = os.path.join(FW, "Falcon"); lic(tmp, d)
-keep_f = latest_only(os.listdir(os.path.join(tmp, "firmware")), r"(?P<fam>Falcon\d+K)_v(?P<v>[\d.]+)-.*\.bin$")
+# deux noms selon la version : Falcon4K_v3.2.0-OA.bin, puis f4hwn.falcon-4k.v4.0.0.bin (depuis la 4.0.0) : une seule famille par taille (1K, 4K)
+_fb = {}
+for f in os.listdir(os.path.join(tmp, "firmware")):
+    m = re.match(r"(?i)(?:Falcon(\d)K_v([\d.]+)-.*|f4hwn\.falcon-(\d)k\.v([\d.]+))\.bin$", f)
+    if m:
+        fam, v = (m.group(1) or m.group(3)), (m.group(2) or m.group(4))
+        if fam not in _fb or vkey(v) > vkey(_fb[fam][1]): _fb[fam] = (f, v)
+keep_f = {x[0] for x in _fb.values()}
 n = copy(os.path.join(tmp, "firmware"), d, lambda r: r in keep_f); SRC.append(("Firmwares/Falcon", "P-E-lab/Falcon-firmware-UV-K1-K5v3 (firmware)", rev, n))
 d = os.path.join(CH, "Falcon"); lic(tmp, d)
 keep_c = latest_only(os.listdir(os.path.join(tmp, "chirp")), r"(?P<fam>falcon\d+k)\.chirp\.v(?P<v>[\d.]+)\.py$")
