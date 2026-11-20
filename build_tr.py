@@ -42,6 +42,9 @@ lib.linknums = lambda t: t
 lib.VERSION = re.sub(r"V\d+(?:\.\d+)*", sys.argv[4], X["VERSION"]) if len(sys.argv) > 4 else X["VERSION"]  # 4e argument : version (ex. V6.98)
 for _k in ("A17","A18","A19","A20","A21"):
     lib.CREDITS[_k] = X["CRED"].format(f=lib._F)
+for _k, _v in list(lib.CREDITS.items()):   # crédits V7 (K10, K16…) : traduction du livre quand elle existe
+    _t = BOOK.get(_TB.key(_v))
+    if _t: lib.CREDITS[_k] = _t[1]
 _chlab = lib.chlab
 lib.chlab = lambda i: X["CH9"] if i == 9 else X["CH14"] if i == 14 else _chlab(i)
 src = inspect.getsource(lib.draw_page)

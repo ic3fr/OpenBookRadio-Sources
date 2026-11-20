@@ -48766,5 +48766,9 @@
 "25b775baa90e": [
 "* : ABC / abc / 123 (long : fréquence)",
 "*: ABC / abc / 123 (long: frequency)"
+],
+"5998d7472f74": [
+"UV-K1 / UV-K5 V3 : <b>Falcon 4.0.0</b>, application POCSAG Scan",
+"UV-K1 / UV-K5 V3: <b>Falcon 4.0.0</b>, POCSAG Scan app"
 ]
 }

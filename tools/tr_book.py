@@ -244,6 +244,9 @@ def install(lib, lg, miss):
 
 FRW = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|des|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ton|ta|tes|pas)\b", re.I)
 FRW_DE = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tes|pas)\b", re.I)   # « des », « du », « ton » sont aussi allemands
+IDXAPP = {"en": {"application overlay": "overlay app", "application des utilisateurs": "user app", "application": "app"},
+          "pt": {"application overlay": "aplicação overlay", "application des utilisateurs": "aplicação dos utilizadores", "application": "aplicação"},
+          "de": {"application overlay": "Overlay-App", "application des utilisateurs": "Nutzer-App", "application": "App"}}
 SHEETW = {"en": ("Sheet", "sheet", "sheets", "and", "to"), "pt": ("Ficha", "ficha", "fichas", "e", "a"),
           "de": ("Blatt", "Blatt", "Blätter", "und", "bis")}
 
@@ -266,6 +269,9 @@ def _hook_direct(d, lg, code, miss):
             return t
         v = look(t)
         if v: return v
+        m = re.match(r"^(.+) \((application overlay|application des utilisateurs|application)\)$", t, re.S)   # entrées de l'index (front.py)
+        if m and lg in IDXAPP:
+            return f"{m.group(1)} ({IDXAPP[lg][m.group(2)]})"
         if _nl(re.sub(r"\b%s(OpenBookRadio|BookUVK)" % code, r"Fr\1", t)) in VALS: return t
         if SUBS and lg != "en":   # formes composées (« <b>Auteur</b>, version 1.3. ») : remplacements d'abord
             u = t
