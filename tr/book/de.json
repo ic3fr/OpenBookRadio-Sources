@@ -367,6 +367,10 @@
 "4X6TU",
 "4X6TU"
 ],
+"021722812275": [
+"Envoie et reçoit de courts messages texte entre radios. Écrite pour Fusion v7.0.0 (API 4). L'écran d'exemple est sur 446,500 MHz : en PMR446, seule une radio agréée peut émettre, ce que ne sont ni l'UV-K1 ni l'UV-K5 V3.",
+"Sendet und empfängt kurze Textnachrichten zwischen Funkgeräten. Für Fusion v7.0.0 (API 4) geschrieben. Der Beispielbildschirm steht auf 446,500 MHz: Bei PMR446 darf nur ein zugelassenes Funkgerät senden, und das sind weder das UV-K1 noch das UV-K5 V3."
+],
 "02227647368f": [
 "Moins répandu : vérifie que les deux radios le gèrent",
 "Weniger verbreitet: Prüfe, ob beide Funkgeräte es unterstützen"
@@ -1299,6 +1303,10 @@
 "SITOR-B, 7 éléments",
 "SITOR-B, 7 Elemente"
 ],
+"07bbc0e52948": [
+"IOio (EA4CYQ)",
+"IOio (EA4CYQ)"
+],
 "07bbdf8dfcc1": [
 "AIS et ATIS",
 "AIS und ATIS"
@@ -1434,6 +1442,10 @@
 "085d6a517de2": [
 "Bandes utilisables",
 "Nutzbare Bänder"
+],
+"085d9fdd1f82": [
+"fusion-community : SMS for fun 2.3 (messages texte entre radios). Falcon 4.0.0 republié : dans le menu des applications, le numéro choisit directement l'application. Pack de Dim0s : Falcon 4.0.0 et SMS for fun. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw",
+"fusion-community: SMS for fun 2.3 (Textnachrichten zwischen Funkgeräten). Falcon 4.0.0 neu veröffentlicht: Im App-Menü wählt die Nummer die App direkt aus. Pack von Dim0s: Falcon 4.0.0 und SMS for fun. Nichts Neues bei UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw"
 ],
 "086e894abe76": [
 "2110",
@@ -1666,6 +1678,10 @@
 "09b1428b52a7": [
 "HF : USB au-dessus de 10 MHz, LSB en dessous ; une dérive de fréquence penche l'image, accorde finement.",
 "KW: USB über 10 MHz, LSB darunter; eine Frequenzdrift neigt das Bild, fein abstimmen."
+],
+"09c1263580c3": [
+"Annexe UV-K1 / UV-K5 V3 : fiches K01 à K15, K17 et K18",
+"Anhang UV-K1 / UV-K5 V3: Blätter K01 bis K15, K17 und K18"
 ],
 "09c6a765d951": [
 "Il faut ensuite y faire les découpes pour la fixation dans la « tête », pour obtenir la forme en T du dessin :",
@@ -1902,6 +1918,10 @@
 "0ac3f7f1e3cd": [
 "<b>HF</b> : USB ou LSB, tons à 1615 et 1785 Hz (centre vers 1700 Hz). La fréquence exacte du dial se règle 1700 Hz sous la porteuse indiquée, en USB.",
 "<b>KW</b>: USB oder LSB, Töne bei 1615 und 1785 Hz (Mitte um 1700 Hz). Die genaue Dial-Frequenz wird 1700 Hz unter dem angegebenen Träger eingestellt, in USB."
+],
+"0acd9a231404": [
+"Manuels et tutoriels : M01 à M07",
+"Handbücher und Anleitungen: M01 bis M07"
 ],
 "0ada3a647c44": [
 "Appuie de nouveau sur <b>PTT</b> pour ouvrir le canal MR enregistré ou transférer un pic VFO dans le VFO actif ; cela n'émet pas.",
@@ -2343,6 +2363,10 @@
 "BZX55 5V1, 12 V...",
 "BZX55 5V1, 12 V..."
 ],
+"0d810d1c8055": [
+"J-pole",
+"J-Pole"
+],
 "0d8116de42f0": [
 "L'icône de note de musique indique que le choix global Roger / MDC est actif et permis sur ce canal mémoire.",
 "Das Notensymbol zeigt, dass die globale Roger- / MDC-Wahl aktiv und auf diesem Speicherkanal erlaubt ist."
@@ -2726,6 +2750,10 @@
 "0f94a59ef006": [
 "Des points qui sautent d'une fréquence à l'autre, en salves",
 "Punkte, die von einer Frequenz zur anderen springen, in Bursts"
+],
+"0f95ef2eb650": [
+"Décode les radiosondes Graw DFM17 et DFM09 (fiche 22) : numéro de série, position GPS, altitude, vitesses, cap, température de l'air et tension de la pile. VFO en FM large sur la fréquence de la sonde (400 à 406 MHz). Réception seule. Écrite pour Fusion v7.0.0 (API 3).",
+"Dekodiert die Radiosonden Graw DFM17 und DFM09 (Blatt 22): Seriennummer, GPS-Position, Höhe, Geschwindigkeiten, Kurs, Lufttemperatur und Batteriespannung. VFO in Breit-FM auf der Frequenz der Sonde (400 bis 406 MHz). Nur Empfang. Geschrieben für Fusion v7.0.0 (API 3)."
 ],
 "0f96a57140c1": [
 "-25",
@@ -3387,6 +3415,10 @@
 "Vitesse de l'AFC.",
 "Geschwindigkeit der AFC."
 ],
+"13f2f020a8e2": [
+"Livre : introduction, chapitres 1 à 10, rubrique R, crédits, notes à la future IA",
+"Buch: Einführung, Kapitel 1 bis 10, Rubrik R, Danksagungen, Notizen an die künftige KI"
+],
 "13f622dea625": [
 "Radiosonde et GeoNav",
 "Radiosonde und GeoNav"
@@ -3859,6 +3891,10 @@
 "Matériel utilisé comme entrée du manipulateur, avec ou sans logique iambique (détail ci-dessous).",
 "Als Tasteneingang verwendete Hardware, mit oder ohne iambische Logik (Details unten)."
 ],
+"167f8decd8d3": [
+"<b>Elle forme le tome 4</b> (FrOpenBookRadioLiteManT4), à part du livre (tome 1, FrOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
+"<b>Er bildet Band 4</b> (DeOpenBookRadioLiteManT4), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite)."
+],
 "16826a2a2978": [
 "Le firmware Fusion d'Armel (F4HWN) pour l'UV-K5 V3 et l'UV-K1 est la base : très complet et activement développé. L'auteur essaie de suivre ses changements et nouvelles fonctions. Chaque projet d'origine a sa propre documentation ; ce manuel ne décrit que les ajouts CW. Corrections et ajouts sont les bienvenus sur le dépôt de la documentation.",
 "Die Fusion-Firmware von Armel (F4HWN) für UV-K5 V3 und UV-K1 ist die Basis: sehr umfangreich und aktiv entwickelt. Der Autor versucht, ihren Änderungen und neuen Funktionen zu folgen. Jedes Ursprungsprojekt hat seine eigene Dokumentation; dieses Handbuch beschreibt nur die CW-Ergänzungen. Korrekturen und Ergänzungen sind im Repository der Dokumentation willkommen."
@@ -4142,6 +4178,10 @@
 "1814836f501e": [
 "Box, routeur, télécommandes",
 "Router, Box, Fernbedienungen"
+],
+"181a6ca5e1ca": [
+"PTT : envoyer (long : rappel)",
+"PTT: senden (lang: Wiederholen)"
 ],
 "181be6bf8bd7": [
 "Où trouver chaque application",
@@ -4559,6 +4599,10 @@
 "1 à 3 km",
 "1 bis 3 km"
 ],
+"1a1ffa9c378d": [
+"Applications overlay : <font color=\"#5F6B76\"><i>fiche K16</i></font>",
+"Overlay-Apps: <font color=\"#5F6B76\"><i>Blatt K16</i></font>"
+],
 "1a283d6a26f3": [
 "Décalage (shift)",
 "Versatz (Shift)"
@@ -4654,6 +4698,10 @@
 "1a8355966438": [
 "<b>En bref.</b> L'application <b>CW USB</b> (fiche K16) lit un manipulateur <b>passif</b> branché sur le port USB-C de la radio : deux contacts et une masse, rien d'autre. La documentation de l'application ne donne que le tableau de câblage, <b>pas de plans mécaniques</b> : les modèles A à D viennent de projets publiés par des radioamateurs (sources en fin de fiche), le modèle E est dessiné pour ce guide, et tous les schémas sont redessinés. Un paddle sert aussi sur tout autre matériel qui attend un jack 3,5 mm stéréo (pointe = point, bague = trait, manchon = commun). Pour une radio sans cette application, le modèle E (section 3) envoie une tonalité par la prise microphone.",
 "<b>Kurz gesagt.</b> Die App <b>CW USB</b> (Blatt K16) liest eine <b>passive</b> Taste am USB-C-Port des Funkgeräts: zwei Kontakte und eine Masse, sonst nichts. Die Dokumentation der App gibt nur die Verdrahtungstabelle, <b>keine mechanischen Pläne</b>: Die Modelle A bis D stammen aus von Funkamateuren veröffentlichten Projekten (Quellen am Ende des Blatts), Modell E wurde für diesen Leitfaden entworfen, und alle Schaltpläne sind neu gezeichnet. Ein Paddle dient auch an jedem anderen Gerät, das eine 3,5-mm-Stereoklinke erwartet (Spitze = Punkt, Ring = Strich, Hülse = gemeinsam). Für ein Funkgerät ohne diese App sendet Modell E (Abschnitt 3) einen Ton über die Mikrofonbuchse."
+],
+"1a86ff1f3b79": [
+"Toute radio aux caractéristiques équivalentes peut aussi servir pour l'écoute de base. Trois autres tomes le complètent : tome 2, annexe UV-K1 / UV-K5 V3 ; tome 3, applications overlay ; tome 4, Manuels et tutoriels.",
+"Jedes Funkgerät mit gleichwertigen Eigenschaften eignet sich ebenfalls für das einfache Hören. Drei weitere Bände ergänzen es: Band 2, Anhang UV-K1 / UV-K5 V3; Band 3, Overlay-Apps; Band 4, Handbücher und Anleitungen."
 ],
 "1a9329c61c8c": [
 "Réglable de 1 à 100 %, 50 % par défaut",
@@ -4782,6 +4830,10 @@
 "1b30b88a099f": [
 "<b>Courbe.</b> La fréquence change 1600 fois par seconde parmi 79 canaux (échelle réduite). <b>Waterfall.</b> De petits traits éparpillés partout sur 80 MHz de large, jamais au même endroit, vers 2,4 GHz (fiche 26).",
 "<b>Kurve.</b> Die Frequenz wechselt 1600-mal pro Sekunde unter 79 Kanälen (verkleinerter Maßstab). <b>Wasserfall.</b> Kleine verstreute Striche überall auf 80 MHz Breite, nie an derselben Stelle, um 2,4 GHz (Blatt 26)."
+],
+"1b336b7c980c": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, FrOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Seiten dieses Anhangs. <b>Buch</b>: Blätter 1 bis 64, DIY01 bis DIY21, R01 und R02, Danksagungen (Band 1, DeOpenBookRadioLiteT1). <b>Änderungsliste</b>: EN-listofchange-OBRadio.pdf (auf Englisch)."
 ],
 "1b33e2d7a681": [
 "Anthorn (Royaume-Uni)",
@@ -5110,6 +5162,10 @@
 "1ca2fca100ee": [
 "Antenne n° 5 : « CJU » (boucle et tige)",
 "Antenne Nr. 5: „CJU“ (Schleife und Stab)"
+],
+"1ca8851b3526": [
+"<b>Elle forme le tome 2</b> (FrOpenBookRadioLiteUvkT2), à part du livre (tome 1, FrOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (FrOpenBookRadioLiteOverlayT3).",
+"<b>Er bildet Band 2</b> (DeOpenBookRadioLiteUvkT2), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite). Die Overlay-Apps (Blatt K16) stehen in Band 3 (DeOpenBookRadioLiteOverlayT3)."
 ],
 "1cb51665edaf": [
 "Exemple de phrases NMEA : GGA donne la position, l'altitude et le nombre de satellites ; RMC la position, la vitesse et la date. Le préfixe GN signale plusieurs constellations ; GP, GL et GA désignent le GPS, le GLONASS et Galileo seuls.",
@@ -5806,6 +5862,10 @@
 "206d06056e6e": [
 "Mult",
 "Mult"
+],
+"206e0e0c47f2": [
+"PTT : envoyer (long : rappel) · F : effacer · 0 : espace · * : ABC / abc / 123 (long : fréquence)",
+"PTT: senden (lang: Wiederholen) · F: löschen · 0: Leerzeichen · *: ABC / abc / 123 (lang: Frequenz)"
 ],
 "206f624491bf": [
 "145 MHz : 178 / 145 = 1,23 m",
@@ -6675,6 +6735,10 @@
 "Meshtastic (fiche 24)",
 "Meshtastic (Blatt 24)"
 ],
+"25b775baa90e": [
+"* : ABC / abc / 123 (long : fréquence)",
+"*: ABC / abc / 123 (lang: Frequenz)"
+],
 "25c244dc9e6d": [
 "OFF ou un code DCS normal / inversé, séparément en RX et en TX ; remplace une tonalité CTCSS dans le même sens.",
 "OFF oder ein normaler / invertierter DCS-Code, getrennt für RX und TX; ersetzt einen CTCSS-Ton in derselben Richtung."
@@ -7038,6 +7102,10 @@
 "27cb4473936f": [
 "Canaux",
 "Kanäle"
+],
+"27cd5a817ae9": [
+"Relevé du 20 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.",
+"Stand vom 20. November 2026. Diese Projekte ändern sich schnell: Eine Firmware kann Namen, Autor oder Kompatibilität wechseln. Nicht alle Lizenzen sind angegeben: vor dem Weitergeben zu prüfen."
 ],
 "27ce449243d1": [
 "Compteurs",
@@ -7474,6 +7542,10 @@
 "29ccc316ff75": [
 "LU",
 "LU"
+],
+"29cd105eab96": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, DeOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Seiten dieses Anhangs. <b>Buch</b>: Blätter 1 bis 64, DIY01 bis DIY21, R01 und R02, Danksagungen (Band 1, DeOpenBookRadioLiteT1). <b>Änderungsliste</b>: EN-listofchange-OBRadio.pdf (auf Englisch)."
 ],
 "29d24e03d518": [
 "UPCode · DWCode",
@@ -7918,6 +7990,10 @@
 "2c76cf360982": [
 "2300 - 2495",
 "2300 - 2495"
+],
+"2c797e0b6409": [
+"fusion-community : SMS for fun 2.3 (messages texte entre radios) et Sonde DFM17 0.1 (radiosondes Graw DFM17 et DFM09). Falcon 4.0.0 republié : dans le menu des applications, le numéro choisit directement l'application. Pack de Dim0s : Falcon 4.0.0, SMS for fun et Sonde DFM17 ; deltafw, selon le pack, n'évoluera plus : l'auteur prépare un nouveau firmware, écrit en Rust. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina",
+"fusion-community: SMS for fun 2.3 (Textnachrichten zwischen Funkgeräten) und Sonde DFM17 0.1 (Radiosonden Graw DFM17 und DFM09). Falcon 4.0.0 neu veröffentlicht: Im App-Menü wählt die Nummer die App direkt. Pack von Dim0s: Falcon 4.0.0, SMS for fun und Sonde DFM17; laut Pack wird deltafw nicht weiterentwickelt: Der Autor bereitet eine neue Firmware vor, in Rust geschrieben. Nichts Neues bei UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina"
 ],
 "2c820c69144c": [
 "Sursauts L : vagues de souffle de quelques secondes, comme le ressac ; sursauts S : crépitement de « pop-corn », des millisecondes",
@@ -9567,6 +9643,10 @@
 "50 - 52 MHz en général (50 - 54 MHz dans certains pays)",
 "meist 50 - 52 MHz (in manchen Ländern 50 - 54 MHz)"
 ],
+"36c4c738c185": [
+"Firmware Brass / NR7Y CW",
+"Firmware Brass / NR7Y CW"
+],
 "36cdac6a0b84": [
 "3 geo:",
 "3 geo:"
@@ -10499,6 +10579,10 @@
 "79,7",
 "79,7"
 ],
+"3bf8e61a1acd": [
+"Les renvois <font color='#1A5FB4'><u>soulignés en bleu</u></font> sont des liens dans ce tome ; les renvois vers un autre tome restent écrits en gris : ouvre l'autre tome à la fiche indiquée.",
+"Die <font color='#1A5FB4'><u>blau unterstrichenen</u></font> Verweise sind Links in diesem Band; Verweise auf einen anderen Band bleiben grau: Öffne den anderen Band beim angegebenen Blatt."
+],
 "3bfa1821c369": [
 "Portée et limites",
 "Reichweite und Grenzen"
@@ -10542,6 +10626,10 @@
 "3c3446b65250": [
 "40.00000 – 43.00000",
 "40.00000 – 43.00000"
+],
+"3c3cfdbf1ef0": [
+"Le livre et ses annexes forment quatre fichiers, chacun avec sa page de titre, sa numérotation de pages, sa version et sa 4e de couverture. Le fichier « AIO » (tout en un) les réunit tous, avec les images en tête des fiches.",
+"Das Buch und seine Anhänge bilden vier Dateien, jede mit eigener Titelseite, Seitenzählung, Version und Rückseite. Die Datei „AIO“ (all in one) vereint sie alle, mit den Bildern oben auf den Blättern."
 ],
 "3c488637c180": [
 "Bluetooth et Wi-Fi",
@@ -13138,6 +13226,10 @@
 "4a677a5d429c": [
 "Indicateur de charge de la batterie.",
 "Akkuladeanzeige."
+],
+"4a67e7bb6c75": [
+"Liste, puis un pavé par application : BandScan, FLEX RX, Horus RX, CW Tx Rx (émission), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun",
+"Liste, dann ein Kasten pro App: BandScan, FLEX RX, Horus RX, CW Tx Rx (Senden), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun"
 ],
 "4a74f0e2cae3": [
 "Plus cher, plus gourmand en ordinateur",
@@ -15771,6 +15863,14 @@
 "<font name=\"DVM\">3</font>",
 "<font name=\"DVM\">3</font>"
 ],
+"595517173c72": [
+"Ponts de diodes",
+"Diodenbrücken"
+],
+"595a02fd5023": [
+"Les quatre tomes",
+"Die vier Bände"
+],
 "5960c76e3344": [
 "<b>Lecture du tableau.</b> <b>Direct</b> : la phonie s'écoute telle quelle (AM, FM, BLU). <b>Décodage externe</b> : on entend des sons de données à passer à un décodeur (PC, smartphone, SDR). <b>Détection seule</b> : une salve ou une impulsion, sans contenu lisible. <b>Non écoutable</b> : chiffré ou hors de portée d'un récepteur courant.",
 "<b>Lesen der Tabelle.</b> <b>Direkt</b>: Sprechfunk ist so hörbar (AM, FM, SSB). <b>Externe Dekodierung</b>: Man hört Datentöne, die an einen Decoder gehen (PC, Smartphone, SDR). <b>Nur Erkennung</b>: eine Salve oder ein Impuls, ohne lesbaren Inhalt. <b>Nicht hörbar</b>: verschlüsselt oder außerhalb der Reichweite eines gewöhnlichen Empfängers."
@@ -15806,6 +15906,10 @@
 "5991562479df": [
 "AFSK 1200 bauds : APRS et packet",
 "AFSK 1200 Baud: APRS und Packet"
+],
+"5998d7472f74": [
+"UV-K1 / UV-K5 V3 : <b>Falcon 4.0.0</b>, application POCSAG Scan",
+"UV-K1 / UV-K5 V3: <b>Falcon 4.0.0</b>, App POCSAG Scan"
 ],
 "5999e14af868": [
 "Diviseur de tension",
@@ -15878,6 +15982,10 @@
 "59f934f60c6b": [
 "100 pF",
 "100 pF"
+],
+"59fda216f45a": [
+"Annexe UV-K1 / UV-K5 V3 : <font color=\"#5F6B76\"><i>fiches K01</i></font> à <font color=\"#5F6B76\"><i>K15</i></font>, <font color=\"#5F6B76\"><i>K17</i></font> et <font color=\"#5F6B76\"><i>K18</i></font>",
+"Anhang UV-K1 / UV-K5 V3: <font color=\"#5F6B76\"><i>Blätter K01</i></font> bis <font color=\"#5F6B76\"><i>K15</i></font>, <font color=\"#5F6B76\"><i>K17</i></font> und <font color=\"#5F6B76\"><i>K18</i></font>"
 ],
 "59fe88af36cb": [
 "Correction automatique de fréquence et horloge de référence fournie à la puce.",
@@ -16998,6 +17106,10 @@
 "60076e560e39": [
 "Classe B (SO)",
 "Klasse B (SO)"
+],
+"6014fe6a7fcb": [
+"Fil demi-onde (EFHW)",
+"Halbwellendraht (EFHW)"
 ],
 "601b0ba36663": [
 "barre de laiton carrée 3/16\" (≈ 4,8 mm), environ 50 mm",
@@ -20707,6 +20819,10 @@
 "165",
 "165"
 ],
+"74ceaeb887d8": [
+"version 1.6.0 (19 février 2026), GPLv3, github.com/qshosfw/deltafw-k1-k5v3, de l'organisation OpenTaiko (« firmwares libres pour radios Quansheng » ; groupe Telegram des développeurs, en anglais : t.me/quansheng_uvk5_en_dev) : correctif AM, spectre (F + 5), interface modernisée, touches configurables, AirCopy (copie des réglages par radio), application Mémoires avec saisie T9 ; selon l'édition compilée : mot de passe à l'allumage, mémoires chiffrées, décodage Morse. Éditions Fusion (radios à mémoire étendue) et Custom ; flashage avec UVTools2. Les sources prévoient aussi des éditions toutes prêtes : Default ; Pro (sans jeux ni bips, communications discrètes) ; Ham (spectre, manipulateur CW, DTMF, 1750 Hz, météo NOAA) ; Survive (urgence et survie : lampe, alarme, fonctions de secours, sans spectre ni radio FM) ; Explorer (spectre avec cascade, balayage rapide, réception large) ; Barebones (le minimum, pour la stabilité). En préparation dans le dépôt, pas encore publiée : version 1.8.7, avec la messagerie maillée Hermes (paquets AFSK 1200) dans les éditions Ham et Dev. Selon le pack de Dim0s (20 novembre 2026), deltafw n'évoluera plus : l'auteur prépare un nouveau firmware, écrit en Rust",
+"Version 1.6.0 (19. Februar 2026), GPLv3, github.com/qshosfw/deltafw-k1-k5v3, von der Organisation OpenTaiko („freie Firmwares für Quansheng-Funkgeräte“; Telegram-Gruppe der Entwickler, auf Englisch: t.me/quansheng_uvk5_en_dev): AM-Korrektur, Spektrum (F + 5), modernisierte Oberfläche, konfigurierbare Tasten, AirCopy (Kopieren der Einstellungen per Funk), Speicher-App mit T9-Eingabe; je nach kompilierter Edition: Passwort beim Einschalten, verschlüsselte Speicher, Morsedekodierung. Editionen Fusion (Funkgeräte mit erweitertem Speicher) und Custom; Flashen mit UVTools2. Die Quellen sehen auch fertige Editionen vor: Default; Pro (ohne Spiele und Pieptöne, diskrete Kommunikation); Ham (Spektrum, CW-Taste, DTMF, 1750 Hz, NOAA-Wetter); Survive (Notfall und Überleben: Lampe, Alarm, Rettungsfunktionen, ohne Spektrum und UKW-Radio); Explorer (Spektrum mit Wasserfall, schneller Suchlauf, Breitbandempfang); Barebones (das Minimum, für Stabilität). Im Repository in Vorbereitung, noch nicht veröffentlicht: Version 1.8.7 mit dem Mesh-Nachrichtendienst Hermes (AFSK-1200-Pakete) in den Editionen Ham und Dev. Laut dem Pack von Dim0s (20. November 2026) wird deltafw nicht weiterentwickelt: Der Autor bereitet eine neue Firmware vor, in Rust geschrieben"
+],
 "74e0b9c80dca": [
 "Attention",
 "Achtung"
@@ -21511,6 +21627,10 @@
 "Les canaux 975 à 1024 contiennent les réglages de bandes personnalisées pour Sonic 1K ; les canaux 4047 à 4096 pour Sonic 4K.",
 "Die Kanäle 975 bis 1024 enthalten die Einstellungen benutzerdefinierter Bänder für Sonic 1K; die Kanäle 4047 bis 4096 für Sonic 4K."
 ],
+"78f87ec5613e": [
+"<b>Elle forme le tome 2</b> (DeOpenBookRadioLiteUvkT2), à part du livre (tome 1, DeOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (DeOpenBookRadioLiteOverlayT3).",
+"<b>Er bildet Band 2</b> (DeOpenBookRadioLiteUvkT2), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite). Die Overlay-Apps (Blatt K16) stehen in Band 3 (DeOpenBookRadioLiteOverlayT3)."
+],
 "78f92781cf95": [
 "Environ 28 à 30",
 "Etwa 28 bis 30"
@@ -21906,6 +22026,10 @@
 "7b52009b64fd": [
 "12",
 "12"
+],
+"7b5513322dfa": [
+"1 : haut-parleur · 2 / F + 2 : +5 / -5 kHz · 3 / F + 3 : atténuation · 4 : décalage à zéro · 5 : bip · 7 : QR Map · MENU : GeoNav",
+"1: Lautsprecher · 2 / F + 2: +5 / -5 kHz · 3 / F + 3: Dämpfung · 4: Versatz auf null · 5: Piepton · 7: QR Map · MENU: GeoNav"
 ],
 "7b593ca49150": [
 "APRS TX (émission)",
@@ -24119,6 +24243,10 @@
 "~180 Hz",
 "~180 Hz"
 ],
+"87e6e44bb2ce": [
+"Applications overlay (une par une) : tome 3, DeOpenBookRadioLiteOverlayT3",
+"Overlay-Apps (einzeln): Band 3, DeOpenBookRadioLiteOverlayT3"
+],
 "87eb1ae3ebf7": [
 "Bip des touches",
 "Tastenpiepton"
@@ -25242,6 +25370,10 @@
 "8e25b40c6121": [
 "200 mm",
 "200 mm"
+],
+"8e27f1e37508": [
+"<b>Elle forme le tome 2</b> (FrOpenBookRadioLiteUvkT2), à part du livre (tome 1, FrOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (FrOpenBookRadioLiteOverlayT3).",
+"<b>Er bildet Band 2</b> (DeOpenBookRadioLiteUvkT2), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite). Die Overlay-Apps (<font color=\"#5F6B76\"><i>Blatt K16</i></font>) stehen in Band 3 (DeOpenBookRadioLiteOverlayT3)."
 ],
 "8e2ca7d7b81d": [
 "Écoute avec l'UV-K1 / UV-K5 V3 et la clé SDR",
@@ -27483,6 +27615,10 @@
 "11 m",
 "11 m"
 ],
+"9b5968ddfd63": [
+"<b>Annexes</b>, dans les tomes 2 et 4 (applications overlay, fiche K16 : tome 3) ; les numéros de page ci-dessous sont ceux de chaque tome.",
+"<b>Anhänge</b>, in den Bänden 2 und 4 (Overlay-Apps, Blatt K16: Band 3); die Seitenzahlen unten sind die des jeweiligen Bandes."
+],
 "9b5aeff40667": [
 "Canal 9",
 "Kanal 9"
@@ -27895,6 +28031,10 @@
 "<b>En bref.</b> <b>NBEMS</b> (Narrow Band Emergency Messaging System) est un ensemble de logiciels libres qui fait passer du texte et des <b>formulaires</b> par la radio, sans Internet ni réseau. Il sert aux radioamateurs qui appuient les secours : le texte arrive exact, vérifié, prêt à imprimer. Avec le mode <b>MT63</b>, ça marche même en tenant le micro d'un talkie contre le haut-parleur d'un ordinateur ou d'un téléphone.",
 "<b>Kurz gesagt.</b> <b>NBEMS</b> (Narrow Band Emergency Messaging System) ist eine Sammlung freier Software, die Text und <b>Formulare</b> per Funk überträgt, ohne Internet oder Netz. Sie dient Funkamateuren, die Rettungsdienste unterstützen: Der Text kommt exakt, geprüft und druckfertig an. Mit dem Modus <b>MT63</b> funktioniert es sogar, wenn man das Mikrofon eines Handfunkgeräts an den Lautsprecher eines Computers oder Telefons hält."
 ],
+"9e1bfa996c96": [
+"UV-K10 Pro : première annexe, à compléter",
+"UV-K10 Pro: erster Anhang, noch zu ergänzen"
+],
 "9e2159e4bc46": [
 "valeurs exactes, ASCII ANSI X3.4",
 "exakte Werte, ASCII ANSI X3.4"
@@ -28023,6 +28163,10 @@
 "Long 8",
 "Long 8"
 ],
+"9efe8625c08a": [
+"Fusion (F4HWN) : applications overlay",
+"Fusion (F4HWN): Overlay-Apps"
+],
 "9eff9e8f635b": [
 "<b>Antenne</b> : dipôle horizontal d'environ 1,25 m pour 113 MHz (taille dans la fiche 1, ligne « ILS : localizer »).",
 "<b>Antenne</b>: waagerechter Dipol von etwa 1,25 m für 113 MHz (Länge in Blatt 1, Zeile „ILS: Localizer“)."
@@ -28054,6 +28198,10 @@
 "9f22f2308339": [
 "UV-K1 : résistances à retirer (à gauche) et fils à ajouter (à droite). Photos du manuel d'origine.",
 "UV-K1: zu entfernende Widerstände (links) und hinzuzufügende Drähte (rechts). Fotos des Originalhandbuchs."
+],
+"9f29ccce3945": [
+"FGuide (touches de Falcon), FSystemInfos (informations système), FCatch 1.7 (capture des émetteurs proches, historique sauvegardé), <b>POCSAG Scan 2.1F</b> (messages de bipeurs à 1200 et 512 bauds sur une liste mémoire nommée POCSAG, journal dans l'historique, fiche 46), <b>FKeys</b> (réattribue les appuis longs et les touches F + du VFO), FMessage et FMessageOption (messagerie entre radios, à installer ensemble), FMorse (Morse à la lampe ou par radio), FirstAid (premiers secours ERC 2025, métronome de RCP), FSurvival (survie, balise SOS à la lampe). Elles se lancent par F + 5 dans Falcon ; dans ce menu, le numéro d'une application la choisit directement, comme dans F4HWN v7.",
+"FGuide (Tasten von Falcon), FSystemInfos (Systeminformationen), FCatch 1.7 (Erfassung naher Sender, gespeicherte Historie), <b>POCSAG Scan 2.1F</b> (Pager-Nachrichten mit 1200 und 512 Baud auf einer Speicherliste namens POCSAG, Log in der Historie, Blatt 46), <b>FKeys</b> (belegt die langen Drücke und F + Tasten des VFO neu), FMessage und FMessageOption (Nachrichtendienst zwischen Funkgeräten, zusammen zu installieren), FMorse (Morse mit der Lampe oder per Funk), FirstAid (Erste Hilfe ERC 2025, HLW-Metronom), FSurvival (Überleben, SOS-Bake mit der Lampe). Sie starten in Falcon mit F + 5; in diesem Menü wählt die Nummer einer App sie direkt aus, wie in F4HWN v7."
 ],
 "9f29e0655441": [
 "soudures étanches",
@@ -29514,6 +29662,10 @@
 "a74502169408": [
 "<b>Long</b> : radio FM en marche / arrêt (sortie possible par EXIT). La réception FM s'arrête quand un signal arrive, et reprend 5 s après sa disparition ; PTT l'interrompt aussi. Commandes en radio FM : ▲/▼ canal ou fréquence ; F + 1 VFO / MR ; F + 3 recherche des stations (pause sur une émission, sans enregistrement ; ▲/▼ reprennent la recherche) ; M efface le canal (en MR), enregistre le canal (en VFO) ; F + 6 CAG (commande automatique de gain) en marche / arrêt. <b>F + très long</b> : réglage automatique du sous-ton de la dernière réception (A s'affiche).",
 "<b>Lang</b>: UKW-Radio ein / aus (Verlassen auch mit EXIT). Der UKW-Empfang stoppt, wenn ein Signal ankommt, und setzt 5 s nach dessen Wegfall wieder ein; PTT unterbricht ihn ebenfalls. Bedienung im UKW-Radio: ▲/▼ Kanal oder Frequenz; F + 1 VFO / MR; F + 3 Sendersuche (Pause auf einer Sendung, ohne Speichern; ▲/▼ setzen die Suche fort); M löscht den Kanal (in MR), speichert den Kanal (im VFO); F + 6 AGC (automatische Verstärkungsregelung) ein / aus. <b>F + sehr lang</b>: automatische Einstellung des Subtons des letzten Empfangs (A erscheint)."
+],
+"a74d7fb5564a": [
+"<b>Elle forme le tome 4</b> (DeOpenBookRadioLiteManT4), à part du livre (tome 1, DeOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
+"<b>Er bildet Band 4</b> (DeOpenBookRadioLiteManT4), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite)."
 ],
 "a74f34bf39bc": [
 "D'après le plan de bandes IARU région 2 (2020). Les segments sont des recommandations ; les règles nationales (FCC aux États-Unis, ISED au Canada...) prévalent.",
@@ -33171,6 +33323,10 @@
 "Une balise envoie sa position issue d'un GPS ; avec l'application APRS Edit de l'UV-K1, on y saisit la position à la main.",
 "Eine Bake sendet ihre Position aus einem GPS; mit der App APRS Edit des UV-K1 gibt man die Position von Hand ein."
 ],
+"bad628dc8eae": [
+"Applications overlay (une par une) : tome 3, FrOpenBookRadioLiteOverlayT3",
+"Overlay-Apps (einzeln): Band 3, DeOpenBookRadioLiteOverlayT3"
+],
 "bad7e82f2eff": [
 "RX : l'écran s'allume quand ça parle",
 "RX: Das Display geht an, wenn gesprochen wird"
@@ -33494,6 +33650,10 @@
 "bc5396fcf3ec": [
 "OFF, 1 à 24, ALL",
 "OFF, 1 bis 24, ALL"
+],
+"bc541cbf95d3": [
+"SATCOM d'EA1HBX",
+"SATCOM von EA1HBX"
 ],
 "bc56db7352ac": [
 "33 cm",
@@ -38443,6 +38603,10 @@
 "Écrous moletés M3 et vis moletées M3",
 "Rändelmuttern M3 und Rändelschrauben M3"
 ],
+"d8f40901e3a2": [
+"Fusion (F4HWN v7) propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K16), et les applications communautaires <b>Sonde DFM17</b> pour les sondes Graw DFM17 et DFM09 et <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K16) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
+"Fusion (F4HWN v7) bietet die Apps <b>Sonde M10, M20, RS41</b> und <b>Sonde MRZ</b> (Blatt K16) sowie die Community-Apps <b>Sonde DFM17</b> für die Sonden Graw DFM17 und DFM09 und <b>Horus RX</b> für die Amateurballons Horus Binary (Blatt K16): Sie dekodieren den Rahmen direkt im Funkgerät (Kennung, Position, Höhe, Temperatur)."
+],
 "d8f7872a89e2": [
 "Le menu caché apparaît quand on allume la radio en tenant ensemble PTT et la touche latérale de fonction FN1, puis en relâchant toutes les touches (relâche PTT + FN1 après l'extinction de l'écran d'accueil).",
 "Das versteckte Menü erscheint, wenn man das Funkgerät mit gleichzeitig gedrückter PTT und Funktions-Seitentaste FN1 einschaltet und dann alle Tasten loslässt (PTT + FN1 nach dem Erlöschen des Startbildschirms loslassen)."
@@ -39834,6 +39998,10 @@
 "e056f789a12d": [
 "13 m",
 "13 m"
+],
+"e05b75c27eac": [
+"relevé le 20 novembre 2026",
+"erfasst am 20. November 2026"
 ],
 "e061414cd0d7": [
 "Quitte l'application",
@@ -41302,6 +41470,10 @@
 "e90354a0ffba": [
 "39. Tx All",
 "39. Tx All"
+],
+"e9049867cfdc": [
+"Applications overlay : fiche K16",
+"Overlay-Apps: Blatt K16"
 ],
 "e90c7e3c7695": [
 "Langues",
@@ -44151,6 +44323,10 @@
 "Recherche et sauvetage aéronautique",
 "Suche und Rettung der Luftfahrt"
 ],
+"f8a22f4ede7e": [
+"<b>Elle forme le tome 2</b> (DeOpenBookRadioLiteUvkT2), à part du livre (tome 1, DeOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (DeOpenBookRadioLiteOverlayT3).",
+"<b>Er bildet Band 2</b> (DeOpenBookRadioLiteUvkT2), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite). Die Overlay-Apps (<font color=\"#5F6B76\"><i>Blatt K16</i></font>) stehen in Band 3 (DeOpenBookRadioLiteOverlayT3)."
+],
 "f8a89b9cc53a": [
 "En Europe, la limite est de 10 % : abaisse-le (voir le schéma de la fiche 24)",
 "In Europa liegt die Grenze bei 10 %: Senke ihn (siehe Schaltplan in Blatt 24)"
@@ -45442,161 +45618,5 @@
 "fffffe5ada3a": [
 "Couche",
 "Schicht"
-],
-"9f29ccce3945": [
-"FGuide (touches de Falcon), FSystemInfos (informations système), FCatch 1.7 (capture des émetteurs proches, historique sauvegardé), <b>POCSAG Scan 2.1F</b> (messages de bipeurs à 1200 et 512 bauds sur une liste mémoire nommée POCSAG, journal dans l'historique, fiche 46), <b>FKeys</b> (réattribue les appuis longs et les touches F + du VFO), FMessage et FMessageOption (messagerie entre radios, à installer ensemble), FMorse (Morse à la lampe ou par radio), FirstAid (premiers secours ERC 2025, métronome de RCP), FSurvival (survie, balise SOS à la lampe). Elles se lancent par F + 5 dans Falcon ; dans ce menu, le numéro d'une application la choisit directement, comme dans F4HWN v7.",
-"FGuide (Tasten von Falcon), FSystemInfos (Systeminformationen), FCatch 1.7 (Erfassung naher Sender, gespeicherte Historie), <b>POCSAG Scan 2.1F</b> (Pager-Nachrichten mit 1200 und 512 Baud auf einer Speicherliste namens POCSAG, Log in der Historie, Blatt 46), <b>FKeys</b> (belegt die langen Drücke und F + Tasten des VFO neu), FMessage und FMessageOption (Nachrichtendienst zwischen Funkgeräten, zusammen zu installieren), FMorse (Morse mit der Lampe oder per Funk), FirstAid (Erste Hilfe ERC 2025, HLW-Metronom), FSurvival (Überleben, SOS-Bake mit der Lampe). Sie starten in Falcon mit F + 5; in diesem Menü wählt die Nummer einer App sie direkt aus, wie in F4HWN v7."
-],
-"27cd5a817ae9": [
-"Relevé du 20 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.",
-"Stand vom 20. November 2026. Diese Projekte ändern sich schnell: Eine Firmware kann Namen, Autor oder Kompatibilität wechseln. Nicht alle Lizenzen sind angegeben: vor dem Weitergeben zu prüfen."
-],
-"e05b75c27eac": [
-"relevé le 20 novembre 2026",
-"erfasst am 20. November 2026"
-],
-"085d9fdd1f82": [
-"fusion-community : SMS for fun 2.3 (messages texte entre radios). Falcon 4.0.0 republié : dans le menu des applications, le numéro choisit directement l'application. Pack de Dim0s : Falcon 4.0.0 et SMS for fun. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw",
-"fusion-community: SMS for fun 2.3 (Textnachrichten zwischen Funkgeräten). Falcon 4.0.0 neu veröffentlicht: Im App-Menü wählt die Nummer die App direkt aus. Pack von Dim0s: Falcon 4.0.0 und SMS for fun. Nichts Neues bei UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw"
-],
-"021722812275": [
-"Envoie et reçoit de courts messages texte entre radios. Écrite pour Fusion v7.0.0 (API 4). L'écran d'exemple est sur 446,500 MHz : en PMR446, seule une radio agréée peut émettre, ce que ne sont ni l'UV-K1 ni l'UV-K5 V3.",
-"Sendet und empfängt kurze Textnachrichten zwischen Funkgeräten. Für Fusion v7.0.0 (API 4) geschrieben. Der Beispielbildschirm steht auf 446,500 MHz: Bei PMR446 darf nur ein zugelassenes Funkgerät senden, und das sind weder das UV-K1 noch das UV-K5 V3."
-],
-"206e0e0c47f2": [
-"PTT : envoyer (long : rappel) · F : effacer · 0 : espace · * : ABC / abc / 123 (long : fréquence)",
-"PTT: senden (lang: Wiederholen) · F: löschen · 0: Leerzeichen · *: ABC / abc / 123 (lang: Frequenz)"
-],
-"4a67e7bb6c75": [
-"Liste, puis un pavé par application : BandScan, FLEX RX, Horus RX, CW Tx Rx (émission), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun",
-"Liste, dann ein Kasten pro App: BandScan, FLEX RX, Horus RX, CW Tx Rx (Senden), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun"
-],
-"181a6ca5e1ca": [
-"PTT : envoyer (long : rappel)",
-"PTT: senden (lang: Wiederholen)"
-],
-"25b775baa90e": [
-"* : ABC / abc / 123 (long : fréquence)",
-"*: ABC / abc / 123 (lang: Frequenz)"
-],
-"9b5968ddfd63": [
-"<b>Annexes</b>, dans les tomes 2 et 4 (applications overlay, fiche K16 : tome 3) ; les numéros de page ci-dessous sont ceux de chaque tome.",
-"<b>Anhänge</b>, in den Bänden 2 und 4 (Overlay-Apps, Blatt K16: Band 3); die Seitenzahlen unten sind die des jeweiligen Bandes."
-],
-"f8a22f4ede7e": [
-"<b>Elle forme le tome 2</b> (DeOpenBookRadioLiteUvkT2), à part du livre (tome 1, DeOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (DeOpenBookRadioLiteOverlayT3).",
-"<b>Er bildet Band 2</b> (DeOpenBookRadioLiteUvkT2), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite). Die Overlay-Apps (<font color=\"#5F6B76\"><i>Blatt K16</i></font>) stehen in Band 3 (DeOpenBookRadioLiteOverlayT3)."
-],
-"8e27f1e37508": [
-"<b>Elle forme le tome 2</b> (FrOpenBookRadioLiteUvkT2), à part du livre (tome 1, FrOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (FrOpenBookRadioLiteOverlayT3).",
-"<b>Er bildet Band 2</b> (DeOpenBookRadioLiteUvkT2), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite). Die Overlay-Apps (<font color=\"#5F6B76\"><i>Blatt K16</i></font>) stehen in Band 3 (DeOpenBookRadioLiteOverlayT3)."
-],
-"78f87ec5613e": [
-"<b>Elle forme le tome 2</b> (DeOpenBookRadioLiteUvkT2), à part du livre (tome 1, DeOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (DeOpenBookRadioLiteOverlayT3).",
-"<b>Er bildet Band 2</b> (DeOpenBookRadioLiteUvkT2), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite). Die Overlay-Apps (Blatt K16) stehen in Band 3 (DeOpenBookRadioLiteOverlayT3)."
-],
-"1ca8851b3526": [
-"<b>Elle forme le tome 2</b> (FrOpenBookRadioLiteUvkT2), à part du livre (tome 1, FrOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (FrOpenBookRadioLiteOverlayT3).",
-"<b>Er bildet Band 2</b> (DeOpenBookRadioLiteUvkT2), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite). Die Overlay-Apps (Blatt K16) stehen in Band 3 (DeOpenBookRadioLiteOverlayT3)."
-],
-"a74d7fb5564a": [
-"<b>Elle forme le tome 4</b> (DeOpenBookRadioLiteManT4), à part du livre (tome 1, DeOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
-"<b>Er bildet Band 4</b> (DeOpenBookRadioLiteManT4), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite)."
-],
-"167f8decd8d3": [
-"<b>Elle forme le tome 4</b> (FrOpenBookRadioLiteManT4), à part du livre (tome 1, FrOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
-"<b>Er bildet Band 4</b> (DeOpenBookRadioLiteManT4), getrennt vom Buch (Band 1, DeOpenBookRadioLiteT1), mit eigener Seitenzählung und eigener Version (unten auf der Seite)."
-],
-"59fda216f45a": [
-"Annexe UV-K1 / UV-K5 V3 : <font color=\"#5F6B76\"><i>fiches K01</i></font> à <font color=\"#5F6B76\"><i>K15</i></font>, <font color=\"#5F6B76\"><i>K17</i></font> et <font color=\"#5F6B76\"><i>K18</i></font>",
-"Anhang UV-K1 / UV-K5 V3: <font color=\"#5F6B76\"><i>Blätter K01</i></font> bis <font color=\"#5F6B76\"><i>K15</i></font>, <font color=\"#5F6B76\"><i>K17</i></font> und <font color=\"#5F6B76\"><i>K18</i></font>"
-],
-"09c1263580c3": [
-"Annexe UV-K1 / UV-K5 V3 : fiches K01 à K15, K17 et K18",
-"Anhang UV-K1 / UV-K5 V3: Blätter K01 bis K15, K17 und K18"
-],
-"87e6e44bb2ce": [
-"Applications overlay (une par une) : tome 3, DeOpenBookRadioLiteOverlayT3",
-"Overlay-Apps (einzeln): Band 3, DeOpenBookRadioLiteOverlayT3"
-],
-"bad628dc8eae": [
-"Applications overlay (une par une) : tome 3, FrOpenBookRadioLiteOverlayT3",
-"Overlay-Apps (einzeln): Band 3, DeOpenBookRadioLiteOverlayT3"
-],
-"1a1ffa9c378d": [
-"Applications overlay : <font color=\"#5F6B76\"><i>fiche K16</i></font>",
-"Overlay-Apps: <font color=\"#5F6B76\"><i>Blatt K16</i></font>"
-],
-"e9049867cfdc": [
-"Applications overlay : fiche K16",
-"Overlay-Apps: Blatt K16"
-],
-"3c3cfdbf1ef0": [
-"Le livre et ses annexes forment quatre fichiers, chacun avec sa page de titre, sa numérotation de pages, sa version et sa 4e de couverture. Le fichier « AIO » (tout en un) les réunit tous, avec les images en tête des fiches.",
-"Das Buch und seine Anhänge bilden vier Dateien, jede mit eigener Titelseite, Seitenzählung, Version und Rückseite. Die Datei „AIO“ (all in one) vereint sie alle, mit den Bildern oben auf den Blättern."
-],
-"595a02fd5023": [
-"Les quatre tomes",
-"Die vier Bände"
-],
-"3bf8e61a1acd": [
-"Les renvois <font color='#1A5FB4'><u>soulignés en bleu</u></font> sont des liens dans ce tome ; les renvois vers un autre tome restent écrits en gris : ouvre l'autre tome à la fiche indiquée.",
-"Die <font color='#1A5FB4'><u>blau unterstrichenen</u></font> Verweise sind Links in diesem Band; Verweise auf einen anderen Band bleiben grau: Öffne den anderen Band beim angegebenen Blatt."
-],
-"13f2f020a8e2": [
-"Livre : introduction, chapitres 1 à 10, rubrique R, crédits, notes à la future IA",
-"Buch: Einführung, Kapitel 1 bis 10, Rubrik R, Danksagungen, Notizen an die künftige KI"
-],
-"0acd9a231404": [
-"Manuels et tutoriels : M01 à M07",
-"Handbücher und Anleitungen: M01 bis M07"
-],
-"29cd105eab96": [
-"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, DeOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
-"Seiten dieses Anhangs. <b>Buch</b>: Blätter 1 bis 64, DIY01 bis DIY21, R01 und R02, Danksagungen (Band 1, DeOpenBookRadioLiteT1). <b>Änderungsliste</b>: EN-listofchange-OBRadio.pdf (auf Englisch)."
-],
-"1b336b7c980c": [
-"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, FrOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
-"Seiten dieses Anhangs. <b>Buch</b>: Blätter 1 bis 64, DIY01 bis DIY21, R01 und R02, Danksagungen (Band 1, DeOpenBookRadioLiteT1). <b>Änderungsliste</b>: EN-listofchange-OBRadio.pdf (auf Englisch)."
-],
-"1a86ff1f3b79": [
-"Toute radio aux caractéristiques équivalentes peut aussi servir pour l'écoute de base. Trois autres tomes le complètent : tome 2, annexe UV-K1 / UV-K5 V3 ; tome 3, applications overlay ; tome 4, Manuels et tutoriels.",
-"Jedes Funkgerät mit gleichwertigen Eigenschaften eignet sich ebenfalls für das einfache Hören. Drei weitere Bände ergänzen es: Band 2, Anhang UV-K1 / UV-K5 V3; Band 3, Overlay-Apps; Band 4, Handbücher und Anleitungen."
-],
-"595517173c72": [
-"Ponts de diodes",
-"Diodenbrücken"
-],
-"9efe8625c08a": [
-"Fusion (F4HWN) : applications overlay",
-"Fusion (F4HWN): Overlay-Apps"
-],
-"36c4c738c185": [
-"Firmware Brass / NR7Y CW",
-"Firmware Brass / NR7Y CW"
-],
-"9e1bfa996c96": [
-"UV-K10 Pro : première annexe, à compléter",
-"UV-K10 Pro: erster Anhang, noch zu ergänzen"
-],
-"0d810d1c8055": [
-"J-pole",
-"J-Pole"
-],
-"6014fe6a7fcb": [
-"Fil demi-onde (EFHW)",
-"Halbwellendraht (EFHW)"
-],
-"07bbc0e52948": [
-"IOio (EA4CYQ)",
-"IOio (EA4CYQ)"
-],
-"bc541cbf95d3": [
-"SATCOM d'EA1HBX",
-"SATCOM von EA1HBX"
-],
-"5998d7472f74": [
-"UV-K1 / UV-K5 V3 : <b>Falcon 4.0.0</b>, application POCSAG Scan",
-"UV-K1 / UV-K5 V3: <b>Falcon 4.0.0</b>, App POCSAG Scan"
 ]
 }

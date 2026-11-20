@@ -85,7 +85,7 @@ def story():
           "Les heures sont celles de l'observation : le ballon part environ une heure avant.", st_cap)]
     s += [H("Avec l'UV-K1 / UV-K5 V3")]
     s += Bul([
-        "Fusion (F4HWN v7) propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K16), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K16) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
+        "Fusion (F4HWN v7) propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K16), et les applications communautaires <b>Sonde DFM17</b> pour les sondes Graw DFM17 et DFM09 et <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K16) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
         "Sans application, la radio sert à entendre la sonde : FM étroite, fréquence relevée sur SondeHub, signal de type « sifflement » à bande étroite. Le décodage complet se fait avec la clé SDR et auto_rx.",
     ])
     s += [H("La télémétrie"), Img("p37_1.png", width=FW * 0.9), Sp(3),

@@ -2755,6 +2755,10 @@
 "Des points qui sautent d'une fréquence à l'autre, en salves",
 "Punten die in salvo's van frequentie naar frequentie springen"
 ],
+"0f95ef2eb650": [
+"Décode les radiosondes Graw DFM17 et DFM09 (fiche 22) : numéro de série, position GPS, altitude, vitesses, cap, température de l'air et tension de la pile. VFO en FM large sur la fréquence de la sonde (400 à 406 MHz). Réception seule. Écrite pour Fusion v7.0.0 (API 3).",
+"Decodeert de radiosondes Graw DFM17 en DFM09 (blad 22): serienummer, GPS-positie, hoogte, snelheden, koers, luchttemperatuur en batterijspanning. VFO in brede FM op de frequentie van de sonde (400 tot 406 MHz). Alleen ontvangst. Geschreven voor Fusion v7.0.0 (API 3)."
+],
 "0f96a57140c1": [
 "-25",
 "-25"
@@ -8010,6 +8014,10 @@
 "2c76cf360982": [
 "2300 - 2495",
 "2300 - 2495"
+],
+"2c797e0b6409": [
+"fusion-community : SMS for fun 2.3 (messages texte entre radios) et Sonde DFM17 0.1 (radiosondes Graw DFM17 et DFM09). Falcon 4.0.0 republié : dans le menu des applications, le numéro choisit directement l'application. Pack de Dim0s : Falcon 4.0.0, SMS for fun et Sonde DFM17 ; deltafw, selon le pack, n'évoluera plus : l'auteur prépare un nouveau firmware, écrit en Rust. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina",
+"fusion-community: SMS for fun 2.3 (tekstberichten tussen radio's) en Sonde DFM17 0.1 (radiosondes Graw DFM17 en DFM09). Falcon 4.0.0 opnieuw uitgebracht: in het appmenu kiest het nummer rechtstreeks de app. Pakket van Dim0s: Falcon 4.0.0, SMS for fun en Sonde DFM17; volgens het pakket wordt deltafw niet verder ontwikkeld: de auteur bereidt een nieuwe firmware voor, geschreven in Rust. Niets nieuws voor UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina"
 ],
 "2c820c69144c": [
 "Sursauts L : vagues de souffle de quelques secondes, comme le ressac ; sursauts S : crépitement de « pop-corn », des millisecondes",
@@ -20863,6 +20871,10 @@
 "165",
 "165"
 ],
+"74ceaeb887d8": [
+"version 1.6.0 (19 février 2026), GPLv3, github.com/qshosfw/deltafw-k1-k5v3, de l'organisation OpenTaiko (« firmwares libres pour radios Quansheng » ; groupe Telegram des développeurs, en anglais : t.me/quansheng_uvk5_en_dev) : correctif AM, spectre (F + 5), interface modernisée, touches configurables, AirCopy (copie des réglages par radio), application Mémoires avec saisie T9 ; selon l'édition compilée : mot de passe à l'allumage, mémoires chiffrées, décodage Morse. Éditions Fusion (radios à mémoire étendue) et Custom ; flashage avec UVTools2. Les sources prévoient aussi des éditions toutes prêtes : Default ; Pro (sans jeux ni bips, communications discrètes) ; Ham (spectre, manipulateur CW, DTMF, 1750 Hz, météo NOAA) ; Survive (urgence et survie : lampe, alarme, fonctions de secours, sans spectre ni radio FM) ; Explorer (spectre avec cascade, balayage rapide, réception large) ; Barebones (le minimum, pour la stabilité). En préparation dans le dépôt, pas encore publiée : version 1.8.7, avec la messagerie maillée Hermes (paquets AFSK 1200) dans les éditions Ham et Dev. Selon le pack de Dim0s (20 novembre 2026), deltafw n'évoluera plus : l'auteur prépare un nouveau firmware, écrit en Rust",
+"versie 1.6.0 (19 februari 2026), GPLv3, github.com/qshosfw/deltafw-k1-k5v3, van de organisatie OpenTaiko („vrije firmwares voor Quansheng-radio's”; Telegramgroep van de ontwikkelaars, in het Engels: t.me/quansheng_uvk5_en_dev): AM-correctie, spectrum (F + 5), gemoderniseerde interface, instelbare toetsen, AirCopy (draadloos kopiëren van instellingen), app Geheugens met T9-invoer; afhankelijk van de gecompileerde editie: wachtwoord bij aanzetten, versleutelde geheugens, morsedecodering. Edities Fusion (radio's met uitgebreid geheugen) en Custom; flashen met UVTools2. De broncode voorziet ook kant-en-klare edities: Default; Pro (zonder spellen of piepjes, discrete communicatie); Ham (spectrum, CW-seinsleutel, DTMF, 1750 Hz, NOAA-weer); Survive (nood en overleven: lamp, alarm, hulpfuncties, zonder spectrum of FM-radio); Explorer (spectrum met waterval, snelle zwaai, brede ontvangst); Barebones (het minimum, voor stabiliteit). In voorbereiding in de repository, nog niet gepubliceerd: versie 1.8.7, met de meshberichtendienst Hermes (AFSK 1200-pakketten) in de edities Ham en Dev. Volgens het pakket van Dim0s (20 november 2026) wordt deltafw niet verder ontwikkeld: de auteur bereidt een nieuwe firmware voor, geschreven in Rust"
+],
 "74e0b9c80dca": [
 "Attention",
 "Let op"
@@ -22078,6 +22090,10 @@
 "7b52009b64fd": [
 "12",
 "12"
+],
+"7b5513322dfa": [
+"1 : haut-parleur · 2 / F + 2 : +5 / -5 kHz · 3 / F + 3 : atténuation · 4 : décalage à zéro · 5 : bip · 7 : QR Map · MENU : GeoNav",
+"1: luidspreker · 2 / F + 2: +5 / -5 kHz · 3 / F + 3: verzwakking · 4: verschuiving op nul · 5: piep · 7: QR Map · MENU: GeoNav"
 ],
 "7b593ca49150": [
 "APRS TX (émission)",
@@ -38706,6 +38722,10 @@
 "d8de93a0c6d1": [
 "Écrous moletés M3 et vis moletées M3",
 "Gekartelde M3-moeren en gekartelde M3-schroeven"
+],
+"d8f40901e3a2": [
+"Fusion (F4HWN v7) propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K16), et les applications communautaires <b>Sonde DFM17</b> pour les sondes Graw DFM17 et DFM09 et <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K16) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
+"Fusion (F4HWN v7) biedt de apps <b>Sonde M10, M20, RS41</b> en <b>Sonde MRZ</b> (blad K16), en de community-apps <b>Sonde DFM17</b> voor de sondes Graw DFM17 en DFM09 en <b>Horus RX</b> voor de amateurballonnen Horus Binary (blad K16): ze decoderen het frame rechtstreeks in de radio (identificatie, positie, hoogte, temperatuur)."
 ],
 "d8f7872a89e2": [
 "Le menu caché apparaît quand on allume la radio en tenant ensemble PTT et la touche latérale de fonction FN1, puis en relâchant toutes les touches (relâche PTT + FN1 après l'extinction de l'écran d'accueil).",
