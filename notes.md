@@ -288,3 +288,11 @@
 - tr_book.py : « blad / bladen » reconnus comme renvois (sans ça, la moitié des liens manquaient) ; détection du français adaptée (« pas », « des », « les », « één » sont néerlandais).
 - Relevé du 20/11 (suite) : Sonde DFM17 0.1 (fusion-community, KE9DTJ, radiosondes Graw DFM17 / DFM09) dans K16 et la fiche 22, écran imgs/screens/community_sondedfm17.png, traduit en en/pt/de/nl ; deltafw ne sera plus développé (pack de Dim0s, l'auteur passe à un firmware en Rust), noté dans AltFw. Le zip De déjà envoyé n'a pas Sonde DFM17.
 - Liens : AIO 1581 vérifiés, 0 faux, 0 cassé ; T1 1004 ; T2 34 ; T4 14. NlOpenBookRadio-V7.0.zip : 164 Mo, Kit 28,4 Mo.
+
+## 20/11/2026 — Version tchèque V7.0
+- Traduction tchèque (tutoiement « ty », « list / listy », titre « Průvodce poslechem rádia », « rámeček », « díl », « příloha », décimale à virgule, guillemets „…“) : 86 lots (tr/work/cs/) fusionnés dans tr/book/cs.json, variantes de clés Fr/De/Pt/En/Nl/Cz pour les textes des tomes.
+- Chaîne ouverte au tchèque : `--lg cs` (fichiers Cz…), kit Frekvence/ (OBR_Frekvence_*.csv, OBR_Pasma.csv, tr/book/kit_freq_cs.json), PRECTI-ME.txt, PRECTI-ME-firmwares.txt ; ui.json, subs_cs.json, epub_ov_cs.json ; README T["Cz"] au tutoiement. Couvertures : cover_img_cs.png (rendue avec OBR_COVER_IMG=1, sinon pastille et modèles en double) et covers/cover_epub_overlay_cs.png dans le scratch.
+- tr_book.py : détection du français adaptée (« tu », « ta », « pas », « é » sont tchèques) ; renvois « listu / listech / listem » ; signets PDF traduits (« Crédits », « Notes à la future IA » restaient en français dans toutes les langues traduites) ; contrôle OBR_DUMP=fichier qui liste les textes laissés tels quels.
+- Fuites trouvées par OBR_DUMP et traduites pour le tchèque : entrées ajoutées de l'index (front.py, _index), tableau des symboles (csymb), crédits « X : Y », livret AltFw (dates, sources « pack de Dim0s »). Ces textes sont aussi restés en français dans les versions Pt, De et Nl déjà envoyées.
+- Relevé avant génération : rien de nouveau depuis le matin (UV Studio 2.7.0, F4HWN 7.0.0, Falcon 4.0.0, GOGUFW 3.6.3, Brass 2.0, deltafw 1.6.0, Sonic V76 / V77 SPOC sans FLEX publié).
+- Liens : AIO 1581 vérifiés, 0 faux, 0 cassé ; T1 1004 ; T2 34 ; T4 14. CzOpenBookRadio-V7.0.zip : 164 Mo, Kit 28,4 Mo.
