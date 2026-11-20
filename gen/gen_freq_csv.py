@@ -12,8 +12,8 @@ import csv, os, sys
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."; LG = sys.argv[2] if len(sys.argv) > 2 else "fr"
 os.makedirs(OUT, exist_ok=True)
-FR = LG == "fr"; PT = LG in ("pt", "de", "nl", "cs"); DE = LG == "de"; NL = LG == "nl"; CS = LG == "cs"
-E = "écoute" if FR else "Empfang" if DE else "luisteren" if NL else "poslech" if CS else "escuta" if PT else "listen"
+FR = LG == "fr"; PT = LG in ("pt", "de", "nl", "cs", "es"); DE = LG == "de"; NL = LG == "nl"; CS = LG == "cs"; ES = LG == "es"
+E = "écoute" if FR else "Empfang" if DE else "luisteren" if NL else "poslech" if CS else "escucha" if ES else "escuta" if PT else "listen"
 F = "fiche" if FR else "Blatt" if DE else "blad" if NL else "list" if CS else "ficha" if PT else "sheet"
 _PTD = {}
 if PT:   # traduction portugaise des commentaires et des bandes (tr/book/kit_freq_pt.json : {français: portugais})
@@ -155,14 +155,14 @@ def write_chirp(path, rows):
         for i, (n, f, m, st, cfr, cen, fi) in enumerate(sorted(rows, key=lambda r: r[1]), 1):
             name = strip(n).upper()
             assert len(name) <= 10, name
-            pl = ("fiches" if FR else "Blätter" if DE else "bladen" if NL else "listy" if CS else "fichas" if PT else "sheets") if ("," in fi) else F
+            pl = ("fiches" if FR else "Blätter" if DE else "bladen" if NL else "listy" if CS else "fichas" if ES else "fichas" if PT else "sheets") if ("," in fi) else F
             com = (cfr if FR else _pt(cfr, cen) if PT else cen) + f" · {pl} {fi} · {E}"
             w.writerow([i, name, f"{f:.6f}", "off", "0.000000", "", "88.5", "88.5", "023", "NN", "023", "Tone->Tone", m, f"{st:g}", "", "1.0W", com, "", "", "", ""])
     return len(rows)
 
 
 VU = [r for r in CH if r[1] >= 18]; HFR = HF + [r for r in CH if r[1] < 18]
-_FQ = "OBR_Frequences" if FR else "OBR_Frequenzen" if DE else "OBR_Frequenties" if NL else "OBR_Frekvence" if CS else "OBR_Frequencias" if PT else "OBR_Frequencies"
+_FQ = "OBR_Frequences" if FR else "OBR_Frequenzen" if DE else "OBR_Frequenties" if NL else "OBR_Frekvence" if CS else "OBR_Frecuencias" if ES else "OBR_Frequencias" if PT else "OBR_Frequencies"
 n1 = write_chirp(os.path.join(OUT, _FQ + "_VHF-UHF_CHIRP.csv"), VU)
 n2 = write_chirp(os.path.join(OUT, _FQ + "_HF_CHIRP.csv"), HFR)
 
@@ -208,7 +208,7 @@ b("Iridium", "Iridium", 1616.0, 1626.5, "QPSK", 0, "Voix, SMS, ACARS", "Voice, S
 b("Wi-Fi et Bluetooth 2,4 GHz", "Wi-Fi and Bluetooth 2.4 GHz", 2400.0, 2483.5, "OFDM / GFSK", 0, "Bande ISM", "ISM band", "26")
 with open(os.path.join(OUT, "OBR_Bandes.csv" if FR else "OBR_Baender.csv" if DE else "OBR_Banden.csv" if NL else "OBR_Pasma.csv" if CS else "OBR_Bandas.csv" if PT else "OBR_Bands.csv"), "w", newline="", encoding="utf-8") as fh:
     w = csv.writer(fh)
-    w.writerow(["Nom", "Debut_MHz", "Fin_MHz", "Modulation", "Pas_kHz", "Usage", "Fiche"] if FR else ["Name", "Anfang_MHz", "Ende_MHz", "Modulation", "Raster_kHz", "Nutzung", "Blatt"] if DE else ["Naam", "Begin_MHz", "Einde_MHz", "Modulatie", "Stap_kHz", "Gebruik", "Blad"] if NL else ["Nazev", "Zacatek_MHz", "Konec_MHz", "Modulace", "Krok_kHz", "Pouziti", "List"] if CS else ["Nome", "Inicio_MHz", "Fim_MHz", "Modulacao", "Passo_kHz", "Uso", "Ficha"] if PT else ["Name", "Start_MHz", "End_MHz", "Modulation", "Step_kHz", "Use", "Sheet"])
+    w.writerow(["Nom", "Debut_MHz", "Fin_MHz", "Modulation", "Pas_kHz", "Usage", "Fiche"] if FR else ["Name", "Anfang_MHz", "Ende_MHz", "Modulation", "Raster_kHz", "Nutzung", "Blatt"] if DE else ["Naam", "Begin_MHz", "Einde_MHz", "Modulatie", "Stap_kHz", "Gebruik", "Blad"] if NL else ["Nazev", "Zacatek_MHz", "Konec_MHz", "Modulace", "Krok_kHz", "Pouziti", "List"] if CS else ["Nombre", "Inicio_MHz", "Fin_MHz", "Modulacion", "Paso_kHz", "Uso", "Ficha"] if ES else ["Nome", "Inicio_MHz", "Fim_MHz", "Modulacao", "Passo_kHz", "Uso", "Ficha"] if PT else ["Name", "Start_MHz", "End_MHz", "Modulation", "Step_kHz", "Use", "Sheet"])
     for nf, ne, d, f, m, st, uf, ue, fi in sorted(B, key=lambda r: r[2]):
         w.writerow([nf if FR else _pt(nf, ne) if PT else ne, f"{d:.6f}", f"{f:.6f}", m, f"{st:g}", uf if FR else _pt(uf, ue) if PT else ue, fi])
 print("ok", OUT, n1, "canaux VHF-UHF,", n2, "canaux HF,", len(B), "bandes")

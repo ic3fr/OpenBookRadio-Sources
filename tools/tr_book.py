@@ -246,6 +246,10 @@ def install(lib, lg, miss):
         lib.MAN_T = {"ANNEX": "PŘÍLOHA", "T1": "MANUÁLY", "T2": "FIRMWARY", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
                      "SUB2": "NÁVODY: ANTÉNA TARSAT · DESKA IOTCU SI4732", "TAG": "Původní manuály a návody, v češtině",
                      "LIC2": "používá se s knihou Průvodce poslechem rádia · Zdarma, neprodávat · CC BY-NC-SA 4.0"}
+    if lg == "es":
+        lib.MAN_T = {"ANNEX": "ANEXO", "T1": "MANUALES", "T2": "FIRMWARES", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
+                     "SUB2": "TUTORIALES: ANTENA TARSAT · PLACA IOTCU SI4732", "TAG": "Los manuales y tutoriales originales, en español",
+                     "LIC2": "para usar con el libro Guía de escucha de radio · Gratuito, no comercial, no vender · CC BY-NC-SA 4.0"}
     DIRECT.append(_hook_direct(d, lg, code, miss))
     return tr
 
@@ -253,16 +257,19 @@ def install(lib, lg, miss):
 FRW = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|des|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ton|ta|tes|pas)\b", re.I)
 FRW_DE = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tes|pas)\b", re.I)   # « des », « du », « ton » sont aussi allemands
 FRW_CS = re.compile(r"[èàùçêâôîœ]|\b(le|la|les|des|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|ton|tes)\b", re.I)   # « tu », « ta », « pas » et « é » sont aussi tchèques
+FRW_ES = re.compile(r"[èàùçêâôîœ]|\b(des|du|et|ou|pour|avec|fiches?|une|est|sont|dans|ton|ta|tes|pas)\b", re.I)   # « la », « le », « les », « un », « sur », « tu » et « é » sont aussi espagnols
 FRW_NL = re.compile(r"[àùçâôîœ]|\b(le|la|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ta|tes)\b", re.I)   # « pas », « des », « les », « ton », « één », « privé » sont aussi néerlandais
 IDXAPP = {"en": {"application overlay": "overlay app", "application des utilisateurs": "user app", "application": "app"},
           "pt": {"application overlay": "aplicação overlay", "application des utilisateurs": "aplicação dos utilizadores", "application": "aplicação"},
           "de": {"application overlay": "Overlay-App", "application des utilisateurs": "Nutzer-App", "application": "App"},
           "nl": {"application overlay": "overlay-app", "application des utilisateurs": "gebruikersapp", "application": "app"},
-          "cs": {"application overlay": "aplikace overlay", "application des utilisateurs": "uživatelská aplikace", "application": "aplikace"}}
+          "cs": {"application overlay": "aplikace overlay", "application des utilisateurs": "uživatelská aplikace", "application": "aplikace"},
+          "es": {"application overlay": "aplicación overlay", "application des utilisateurs": "aplicación de usuarios", "application": "aplicación"}}
 SHEETW = {"en": ("Sheet", "sheet", "sheets", "and", "to"), "pt": ("Ficha", "ficha", "fichas", "e", "a"),
           "de": ("Blatt", "Blatt", "Blätter", "und", "bis"),
           "nl": ("Blad", "blad", "bladen", "en", "tot"),
-          "cs": ("List", "list", "listy", "a", "až")}
+          "cs": ("List", "list", "listy", "a", "až"),
+          "es": ("Ficha", "ficha", "fichas", "y", "a")}
 
 
 def _hook_direct(d, lg, code, miss):
@@ -271,7 +278,7 @@ def _hook_direct(d, lg, code, miss):
     from reportlab.platypus import paragraph as _pp
     from reportlab.pdfgen import canvas as _cv
     W = SHEETW.get(lg)
-    FRW = FRW_DE if lg == "de" else FRW_NL if lg == "nl" else FRW_CS if lg == "cs" else globals()["FRW"]
+    FRW = FRW_DE if lg == "de" else FRW_NL if lg == "nl" else FRW_CS if lg == "cs" else FRW_ES if lg == "es" else globals()["FRW"]
     _nl = lambda t: re.sub(r"</?(?:a|u)\b[^>]*>", "", t)
     VALS = {_nl(v[1]) for v in d.values()}   # textes déjà traduits (repassés par Paragraph, liens ajoutés) : rien à chercher
     def look(t):

@@ -19,9 +19,18 @@ for name in ("VSISA", "DIY13Pgm"):
         src = os.path.join(SRC, "kit", name)
     shutil.copytree(src, os.path.join(KIT, name))
 # fréquences et bandes du livre, en CSV (format CHIRP pour les canaux)
-fq = os.path.join(KIT, {"fr": "Frequences", "pt": "Frequencias", "de": "Frequenzen", "nl": "Frequenties", "cs": "Frekvence"}.get(LG, "Frequencies"))
+fq = os.path.join(KIT, {"fr": "Frequences", "pt": "Frequencias", "de": "Frequenzen", "nl": "Frequenties", "cs": "Frekvence", "es": "Frecuencias"}.get(LG, "Frequencies"))
 subprocess.run([sys.executable, os.path.join(SRC, "gen", "gen_freq_csv.py"), fq, LG], check=True, stdout=subprocess.DEVNULL)
-open(os.path.join(fq, {"fr": "LISEZMOI.txt", "pt": "LEIA-ME.txt", "de": "LIESMICH.txt", "nl": "LEESMIJ.txt", "cs": "PRECTI-ME.txt"}.get(LG, "README.txt")), "w", encoding="utf-8").write({
+open(os.path.join(fq, {"fr": "LISEZMOI.txt", "pt": "LEIA-ME.txt", "de": "LIESMICH.txt", "nl": "LEESMIJ.txt", "cs": "PRECTI-ME.txt", "es": "LEEME.txt"}.get(LG, "README.txt")), "w", encoding="utf-8").write({
+    "es": "Frecuencias y bandas de la Guía de escucha de radio, en CSV (fichas 7, 9 y siguientes).\n\n"
+          "OBR_Frecuencias_VHF-UHF_CHIRP.csv: canales de 18 a 1300 MHz, el rango de la UV-K1 y de la UV-K5 V3.\n"
+          "OBR_Frecuencias_HF_CHIRP.csv: canales por debajo de 18 MHz, para un receptor de HF (UV-K1 con Si4732, ATS Mini, SDR).\n"
+          "OBR_Bandas.csv: bandas con principio y fin (MHz), modulación, paso, uso y ficha del libro.\n\n"
+          "En CHIRP: File > Open el archivo CSV, selecciona las líneas que quieras, cópialas y pégalas en la imagen de tu radio\n"
+          "(leída antes con Radio > Download from radio). O File > Import, directamente en la imagen abierta.\n"
+          "Nombre: 10 caracteres como máximo. Todos los canales están en Duplex «off»: la emisión está bloqueada (Guía de escucha de radio).\n"
+          "Una línea en USB, LSB o CW solo funciona si la radio o su firmware conoce ese modo.\n"
+          "Comprueba las normas de tu país: las bandas y los canales cambian según la región.\n",
     "cs": "Kmitočty a pásma z Průvodce poslechem rádia, ve formátu CSV (listy 7, 9 a další).\n\n"
           "OBR_Frekvence_VHF-UHF_CHIRP.csv: kanály od 18 do 1300 MHz, rozsah UV-K1 a UV-K5 V3.\n"
           "OBR_Frekvence_HF_CHIRP.csv: kanály pod 18 MHz, pro KV přijímač (UV-K1 se Si4732, ATS Mini, SDR).\n"
@@ -89,7 +98,20 @@ shutil.rmtree(tmp, ignore_errors=True)
 ver = TAG.replace("uvstudio-v", "")
 assert os.path.exists(os.path.join(uvs, "LICENSE")) and os.path.exists(os.path.join(uvs, "NOTICE")), "LICENSE ou NOTICE manquant"
 
-TXT = {"cs": ("PRECTI-ME.txt",
+TXT = {"es": ("LEEME.txt",
+              "Kit sin conexión de la Guía de escucha de radio (OpenBookRadio) - ficha 9 del libro\n\n"
+              f"UVStudio/: UV Studio {ver} de F4HWN (Armel Fauveau), copia de la carpeta uvstudio\n"
+              "  del repositorio github.com/armel/armel.github.io, con licencia Apache 2.0 (archivos LICENSE y NOTICE).\n"
+              "  Quitado del kit: la carpeta assets/factory (firmwares de fábrica y logo de Quansheng, que no son libres);\n"
+              "  la función Factory reset necesita por eso la versión en línea, armel.github.io/uvstudio.\n"
+              "  Para abrirlo sin Internet: doble clic en UVStudio/index.html, en Chrome, Edge, Brave, Opera o Chromium.\n"
+              "  Sin red: pantalla en directo, teclado, registro RF, flasheo de un archivo .bin, posiciones multiboot,\n"
+              "  aplicaciones .app, calibración, logo. Los catálogos en línea y Factory reset necesitan Internet.\n"
+              "  Última versión en línea: armel.github.io/uvstudio\n\n"
+              "VSISA/: el identificador de modos del libro (una página HTML, sin Internet), con su LISEZMOI (en francés).\n"
+              "DIY13Pgm/: el programa de la radio Si4732 de la ficha DIY13 (Arduino IDE), con su LISEZMOI (en francés).\n"
+              "Estos dos programas se escribieron para el libro (licencia CC BY-NC-SA 4.0).\n"),
+       "cs": ("PRECTI-ME.txt",
               "Offline sada Průvodce poslechem rádia (OpenBookRadio) - list 9 knihy\n\n"
               f"UVStudio/: UV Studio {ver} od F4HWN (Armel Fauveau), kopie složky uvstudio\n"
               "  z repozitáře github.com/armel/armel.github.io, pod licencí Apache 2.0 (soubory LICENSE a NOTICE).\n"

@@ -71,19 +71,19 @@ T["Es"] = dict(H="ESPAÑOL", what="Contenido del libro",
   vol_t="2. En cuatro tomos: archivos más ligeros, para ahorrar espacio",
   t1="T1, el libro principal: introducción, capítulos 1 a 10 (DIY incluido), sección R Reglamentación y emisión, créditos, notas para la futura IA. Se lee solo.",
   t2="T2, anexo UV-K1 / UV-K5 V3: firmwares, multiboot, Fusion, herramientas (fichas K). Remite al T1 para lo básico.",
-  t3="T3, aplicaciones overlay: todas las aplicaciones overlay de Fusion con su pantalla y sus teclas (es también el folleto de aplicaciones overlay).",
+  t3="T3, aplicaciones overlay: todas las aplicaciones overlay de Fusion con su pantalla y sus teclas (es también el cuadernillo de las aplicaciones overlay).",
   t4="T4, manuales y tutoriales: los manuales originales de los firmwares Sonic, GOGUFW, Brass, Falcon y Karina, y dos tutoriales (antena satcom TarSat, placa IOTCU Si4732), en francés.",
   vol_note="Cada tomo existe en PDF y en EPUB, con su portada y su contraportada. Los tomos no llevan las ilustraciones IA y sus imágenes son más ligeras. Entre tomos, las referencias conservan el número de ficha pero no se pueden pulsar: para pulsarlo todo, usa el archivo todo en uno.",
   split_t="Ya no hace falta dividir nada",
   split="Ya no tienes que cortar el PDF tú mismo: los cuatro tomos ya existen. Toma el archivo todo en uno para pulsarlo todo, o solo los tomos que necesites para ahorrar espacio.",
   other_t="Otros archivos",
-  ess="selección de páginas para imprimir y colgar encima del escritorio (ondas, señales en el waterfall, bandas, emergencias, balizas, morse y códigos)",
-  poster="póster A3 apaisado (ondas, bandas HF, mapa de estaciones)", altfw="folleto de los firmwares alternativos, con su historial",
+  ess="selección de páginas para imprimir y colgar encima del escritorio (ondas, señales en la cascada, bandas, emergencias, balizas, morse y códigos)",
+  poster="póster A3 apaisado (ondas, bandas HF, mapa de estaciones)", altfw="cuadernillo de los firmwares alternativos, con su historial",
   changes="lista de cambios (en inglés)", readme="este archivo",
   kit="carpeta Kit: UV Studio para usar sin conexión, los firmwares y controladores CHIRP descritos en el libro, las frecuencias del libro en archivos CHIRP, el programa de la radio Si4732 (ficha DIY13)",
   names_t="Nombres de archivo",
   n_lg="{Lg} = el idioma: Fr, En, Es, De, Pl, It, Pt, Nl, Cz, Ua, Ru, Cn, Jp (primera letra en mayúscula, segunda en minúscula).",
-  n_aio="AIO = all in one (todo en uno): el libro con peso normal y todo dentro. Lite + T1 a T4 = los cuatro tomos aligerados.",
+  n_aio="AIO = all in one (todo en uno): el libro con calidad completa y todo dentro. Lite + T1 a T4 = los cuatro tomos aligerados.",
   n_ver="{V} = la versión; sigue el firmware Fusion de F4HWN (V7.0 para Fusion 7.0). Sin fecha en el nombre.",
   n_langs="El libro existe en francés y en inglés; otros idiomas están en preparación. Los folletos existen al menos en francés, inglés y español.",
   n_radios="Radios: solo UV-K1 y UV-K5 V3, no la UV-K5 V1.")
@@ -351,6 +351,7 @@ T["Jp"] = dict(H="日本語", what="本の構成",
 DE_LANGS = "Das Buch gibt es auf Französisch, Englisch, Portugiesisch, Deutsch und Niederländisch; weitere Sprachen sind in Arbeit. Die Hefte gibt es mindestens auf Französisch, Englisch, Spanisch, Portugiesisch, Deutsch und Niederländisch."
 CS_LANGS = "Kniha existuje ve francouzštině, angličtině, portugalštině, němčině, nizozemštině a češtině; další jazyky se připravují. Brožury existují nejméně ve francouzštině, angličtině, španělštině, portugalštině, němčině, nizozemštině a češtině."
 NL_LANGS = "Het boek bestaat in het Frans, Engels, Portugees, Duits en Nederlands; andere talen zijn in voorbereiding. De boekjes bestaan minstens in het Frans, Engels, Spaans, Portugees, Duits en Nederlands."
+ES_LANGS = "El libro existe en francés, inglés, portugués, alemán, neerlandés, checo y español; otros idiomas están en preparación. Los cuadernillos existen al menos en francés, inglés, español, portugués, alemán, neerlandés y checo."
 PT_LANGS = "O livro existe em francês, em inglês e em português; outras línguas estão em preparação. Os livretos existem pelo menos em francês, inglês, espanhol e português."
 ORDER = ["En", "Fr", "Es", "De", "Pl", "It", "Pt", "Nl", "Cz", "Ua", "Ru", "Cn", "Jp"]
 SEP = "=" * 62
@@ -371,7 +372,7 @@ for lg in ORDER:
             f"- {F('LiteT1')} + .epub{c}{t['t1']}",
             f"- {F('LiteUvkT2')} + .epub{c}{t['t2']}",
             f"- {F('LiteOverlayT3')} + .epub{c}{t['t3']}",
-            f"- {F('LiteManT4')} + .epub{c}{t['t4'].replace(', in French.', ', in English.') if LG == 'En' == lg else t['t4'].replace(', em francês.', ', em português.') if LG == 'Pt' == lg else t['t4'].replace(', auf Französisch.', ', auf Deutsch.') if LG == 'De' == lg else t['t4'].replace(', in het Frans.', ', in het Nederlands.') if LG == 'Nl' == lg else t['t4'].replace(', ve francouzštině.', ', v češtině.') if LG == 'Cz' == lg else t['t4']}",
+            f"- {F('LiteManT4')} + .epub{c}{t['t4'].replace(', in French.', ', in English.') if LG == 'En' == lg else t['t4'].replace(', em francês.', ', em português.') if LG == 'Pt' == lg else t['t4'].replace(', auf Französisch.', ', auf Deutsch.') if LG == 'De' == lg else t['t4'].replace(', in het Frans.', ', in het Nederlands.') if LG == 'Nl' == lg else t['t4'].replace(', ve francouzštině.', ', v češtině.') if LG == 'Cz' == lg else t['t4'].replace(', en francés.', ', en español.') if LG == 'Es' == lg else t['t4']}",
             t["vol_note"], "",
             t["split_t"], t["split"], "",
             t["other_t"],
@@ -382,7 +383,7 @@ for lg in ORDER:
             f"- README-OBRadio.txt{c}{t['readme']}",
             *([] if NOKIT else [f"- Kit/{c}{kit}"]), "",
             t["names_t"],
-            "- " + t["n_lg"], "- " + t["n_aio"], "- " + t["n_ver"].replace("{V}", VER), "- " + (PT_LANGS if LG == "Pt" == lg else DE_LANGS if LG == "De" == lg else NL_LANGS if LG == "Nl" == lg else CS_LANGS if LG == "Cz" == lg else t["n_langs"]), "- " + t["n_radios"], "", ""]
+            "- " + t["n_lg"], "- " + t["n_aio"], "- " + t["n_ver"].replace("{V}", VER), "- " + (PT_LANGS if LG == "Pt" == lg else DE_LANGS if LG == "De" == lg else NL_LANGS if LG == "Nl" == lg else CS_LANGS if LG == "Cz" == lg else ES_LANGS if LG == "Es" == lg else t["n_langs"]), "- " + t["n_radios"], "", ""]
 out += [SEP, "OpenBookRadio · ic3ric4 (ic3fr) · CC BY-NC-SA 4.0", "Gratuit, non commercial, ne pas vendre · Free, non-commercial, not for sale", "Bonne écoute, et 73 !", SEP, ""]
 open(OUT, "w", encoding="utf-8").write("\n".join(out))
 print("ok", OUT, len(out), "lignes")

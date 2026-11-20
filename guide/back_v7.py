@@ -66,6 +66,15 @@ T = {
                outils="Claude · ChatGPT · GitHub",
                os_="OPEN SOURCE", os2="SDÍLENÍ · UČENÍ · INOVACE · KOMUNITA",
                devise=["Znalosti jsou silnější,", "když se sdílejí."]),
+    "es": dict(t1="JUNTOS,", t2="LLEGAMOS MÁS LEJOS",
+               p=["Este libro no es un final, sino el comienzo de una aventura", "que continúa gracias a ti.", "",
+                  "La radio, la tecnología, la curiosidad y el espíritu de ayuda", "mutua nos unen. Gracias al código abierto, todos pueden",
+                  "aprender, compartir, contribuir e innovar.", "",
+                  "Tanto si te apasiona la radio como si programas,", "construyes cosas o simplemente sientes curiosidad,", "formas parte de esta gran comunidad."],
+               merci=["GRACIAS A TODOS LOS COLABORADORES,", "DE AYER, DE HOY Y DE MAÑANA."],
+               outils="Claude · ChatGPT · GitHub",
+               os_="OPEN SOURCE", os2="COMPARTIR · APRENDER · INNOVAR · COMUNIDAD",
+               devise=["El saber es más fuerte", "cuando se comparte."]),
 }
 
 

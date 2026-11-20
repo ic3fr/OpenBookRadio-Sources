@@ -170,7 +170,7 @@ X = {
 "or": "o",
 "CRED": "Aplicaciones Labs: {f} y colaboradores",
 "Fiche": "Ficha", "Guide": "Guía de escucha de radio",
-"VERSION": "Versión V4.0 · noviembre de 2026",
+"VERSION": "Versión V7.0 · noviembre de 2026",
 "CH9": "ANEXO A1 · UV-K1 / UV-K5 V3 Y APLICACIONES OVERLAY", "CH14": "CUADERNILLO · FIRMWARES ALTERNATIVOS",
 "OUT9": "Anexo A1 · UV-K1 / UV-K5 V3 y aplicaciones overlay", "OUT14": "Cuadernillo · Firmwares alternativos",
 "Applications overlay : liste alphabétique": "Aplicaciones overlay: lista alfabética",
@@ -187,14 +187,14 @@ X = {
 "Calibration, version de la carte, outils, et ce que dit la loi sur les fonctions de ces firmwares": "Calibración, versión de placa, herramientas y lo que dice la ley sobre estos firmwares",
 "conseils": "consejos",
 "OV_T": "Cuadernillo: las aplicaciones overlay",
-"OV_1": "UV-K1 · UV-K5 V3 — todas las aplicaciones overlay de F4HWN (Labs) y de la comunidad, con su pantalla, sus teclas y su función.",
-"OV_2": "Extracto de la «Guía de escucha de radio» (OpenBookRadio V4.0, edición francesa): fichas A17 a A21b. Los números de ficha citados remiten al libro completo. Marco verde: solo recepción; marco rojo: la aplicación puede emitir (licencia necesaria).",
-"FREE": "Gratuito, no comercial, prohibida su venta · licencia Creative Commons BY-NC-SA 4.0.",
+"OV_1": "UV-K1 · UV-K5 V3 — todas las aplicaciones overlay de F4HWN Fusion v7 y de la comunidad, con su pantalla, sus teclas y su función.",
+"OV_2": "Extracto del anexo UV-K1 / UV-K5 V3 de la «Guía de escucha de radio» (OpenBookRadio): ficha K16. Los números de ficha citados remiten al libro completo. Marco verde: solo recepción; marco rojo: la aplicación puede emitir (licencia necesaria).",
+"FREE": "Gratuito, no comercial, no vender · licencia Creative Commons BY-NC-SA 4.0.",
 "AL_T": "Cuadernillo: los firmwares alternativos",
 "AL_1": "UV-K1 · UV-K1(8) · UV-K5 V3 — qué hace cada firmware y si funciona con el multiboot y las aplicaciones de Fusion.",
-"AL_2": "Complemento de la «Guía de escucha de radio» (OpenBookRadio, edición francesa). Gratuito, no comercial, prohibida su venta · licencia Creative Commons BY-NC-SA 4.0. Revisión del 4 de noviembre de 2026.",
+"AL_2": "Complemento de la «Guía de escucha de radio» (OpenBookRadio). Gratuito, no comercial, no vender · licencia Creative Commons BY-NC-SA 4.0. Estado a 14 de noviembre de 2026.",
 "META_OV": "OpenBookRadio - Cuadernillo de aplicaciones overlay", "META_AL": "OpenBookRadio - Cuadernillo de firmwares alternativos",
 }
 
-X.update({"OVC_ANNEX": "ANEXO", "OVC_SUB": "APLICACIONES UV-K1 · UV-K5 V3", "OVC_TAG": "Instalar  •  Usar  •  Decodificar", "OVC_LIC": "Gratis, no comercial, prohibida la venta · CC BY-NC-SA 4.0"})  # couverture du livret Overlay (5/11/2026)
+X.update({"OVC_ANNEX": "ANEXO", "OVC_SUB": "APLICACIONES UV-K1 · UV-K5 V3", "OVC_TAG": "Instalar  •  Usar  •  Decodificar", "OVC_LIC": "Gratuito, no comercial, no vender · CC BY-NC-SA 4.0"})  # couverture du livret Overlay (5/11/2026)
 X.update({"OVC_BOOK": "LIBRO ANEXO"})

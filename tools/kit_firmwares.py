@@ -242,10 +242,20 @@ CS = ["Firmwary, aplikace, moduly CHIRP a nástroje k flashování bez internetu
       "  Karina (github.com/autumn1rain/karina-v3-k1). Jejich moduly CHIRP z repozitářů jsou v CHIRP/.",
       "Aplikace přispěvatelů (fusion-community): bez licence, proto se nešíří; instalují se online přes UV Studio.",
       "Před flashováním: zálohuj kalibraci (UV Studio, Calibration) a přečti si list firmwaru.", "", "Původ souborů:"]
-txt = FR if LG == "fr" else PT if LG == "pt" else DE if LG == "de" else NL if LG == "nl" else CS if LG == "cs" else EN
+ES = ["Firmwares, aplicaciones, módulos CHIRP y herramientas para flashear sin Internet (fichas 8, 9, K03 y K08 a K16 del libro).",
+      "Solo la versión que describe el libro, la última publicada en la fecha de su generación: las versiones antiguas siguen en los repositorios de los autores.",
+      "Copiados tal como los publican sus autores, con licencia Apache 2.0 (archivos LICENSE y NOTICE en cada carpeta), o con GPL y el texto de la licencia (deltafw con las fuentes de la etiqueta, controlador CHIRP de F4HWN). El .bin de deltafw viene del paquete de Dim0s.",
+      "Huellas SHA-256: SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt en Linux).",
+      "No incluidos: firmwares y logo de fábrica de Quansheng (protegidos), firmwares para UV-K5 V1 / K6, versiones de desarrollo, juegos.",
+      "Publicados solo en las Releases de GitHub, para descargar mientras funcione Internet y guardar aquí:",
+      "  GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Brass NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",
+      "  Karina (github.com/autumn1rain/karina-v3-k1). Sus módulos CHIRP presentes en los repositorios están en CHIRP/.",
+      "Aplicaciones de los colaboradores (fusion-community): sin licencia, por eso no se redistribuyen; se instalan en línea desde UV Studio.",
+      "Antes de flashear: guarda la calibración (UV Studio, Calibration) y lee la ficha del firmware.", "", "Origen de los archivos:"]
+txt = FR if LG == "fr" else PT if LG == "pt" else DE if LG == "de" else NL if LG == "nl" else CS if LG == "cs" else ES if LG == "es" else EN
 for dossier, repo, rv, n in SRC:
-    txt.append(f"  {dossier} : github.com/{repo}, révision {rv}, {n} fichiers" if LG == "fr" else f"  {dossier}: github.com/{repo}, revisão {rv}, {n} ficheiros" if LG == "pt" else f"  {dossier}: github.com/{repo}, Revision {rv}, {n} Dateien" if LG == "de" else f"  {dossier}: github.com/{repo}, revisie {rv}, {n} bestanden" if LG == "nl" else f"  {dossier}: github.com/{repo}, revize {rv}, {n} souborů" if LG == "cs" else f"  {dossier}: github.com/{repo}, revision {rv}, {n} files")
-name = {"fr": "LISEZMOI-firmwares.txt", "pt": "LEIA-ME-firmwares.txt", "de": "LIESMICH-firmwares.txt", "nl": "LEESMIJ-firmwares.txt", "cs": "PRECTI-ME-firmwares.txt"}.get(LG, "README-firmwares.txt")
+    txt.append(f"  {dossier} : github.com/{repo}, révision {rv}, {n} fichiers" if LG == "fr" else f"  {dossier}: github.com/{repo}, revisão {rv}, {n} ficheiros" if LG == "pt" else f"  {dossier}: github.com/{repo}, Revision {rv}, {n} Dateien" if LG == "de" else f"  {dossier}: github.com/{repo}, revisie {rv}, {n} bestanden" if LG == "nl" else f"  {dossier}: github.com/{repo}, revize {rv}, {n} souborů" if LG == "cs" else f"  {dossier}: github.com/{repo}, revisión {rv}, {n} archivos" if LG == "es" else f"  {dossier}: github.com/{repo}, revision {rv}, {n} files")
+name = {"fr": "LISEZMOI-firmwares.txt", "pt": "LEIA-ME-firmwares.txt", "de": "LIESMICH-firmwares.txt", "nl": "LEESMIJ-firmwares.txt", "cs": "PRECTI-ME-firmwares.txt", "es": "LEEME-firmwares.txt"}.get(LG, "README-firmwares.txt")
 open(os.path.join(KIT, name), "w", encoding="utf-8").write("\n".join(txt) + "\n")
 tot = sum(os.path.getsize(os.path.join(r, f)) for r, _, fs in os.walk(KIT) for f in fs)
 print("ok", KIT, len(lines), "fichiers ajoutés,", round(tot / 1e6, 1), "Mo pour tout le Kit")

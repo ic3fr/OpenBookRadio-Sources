@@ -187,6 +187,14 @@ elif LANG == "cs":
 <div class="note"><p><b>Příjem nebo vysílání.</b> Každá aplikace nese označení <b>„Jen příjem“</b> nebo <b>„VYSÍLÁ: nutná licence“</b>. Na barevné čtečce je rámeček displeje zelený (příjem) nebo červený (vysílání). Aplikace, které vysílají, vyžadují radioamatérskou značku nebo povolené použití.</p></div>
 <p><b>Tlačítka.</b> {rl2x(TT(c15.CAP))}</p>
 <p class="small">Verze {VER} · Zdarma, nekomerční, neprodávat · licence Creative Commons BY-NC-SA 4.0. Autor průvodce: Aymeric (ic3ric4), dokumentace sepsaná s pomocí AI. Aplikace a loga: F4HWN a uvedení autoři.</p>"""
+elif LANG == "es":
+    pres = f"""<h1>Cuadernillo: las aplicaciones overlay</h1>
+<p><b>OpenBookRadio · Guía de escucha de radio</b></p>
+<p>UV-K1 · UV-K5 V3 — todas las aplicaciones overlay de F4HWN Fusion v7 y de la comunidad, con su pantalla, sus teclas y su función.</p>
+<p>Extracto del anexo UV-K1 / UV-K5 V3 de la «Guía de escucha de radio» (OpenBookRadio): ficha K16. Los números de ficha citados remiten al libro completo (PDF).</p>
+<div class="note"><p><b>Recibir o emitir.</b> Cada aplicación lleva la indicación <b>«Solo recepción»</b> o <b>«EMITE: licencia necesaria»</b>. En un lector electrónico en color, el marco de la pantalla es verde (recepción) o rojo (emisión). Las aplicaciones que emiten exigen un indicativo de radioaficionado o un uso autorizado.</p></div>
+<p><b>Teclas.</b> {rl2x(TT(c15.CAP))}</p>
+<p class="small">Versión {VER} · Gratuito, no comercial, no vender · licencia Creative Commons BY-NC-SA 4.0. Autor de la guía: Aymeric (ic3ric4), documentación redactada con ayuda de una IA. Aplicaciones y logos: F4HWN y los autores citados.</p>"""
 elif EN:
     pres = f"""<h1>Booklet: the overlay applications</h1>
 <p><b>OpenBookRadio · Radio Listening Guide</b></p>
