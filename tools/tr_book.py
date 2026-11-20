@@ -326,6 +326,11 @@ def _hook_direct(d, lg, code, miss):
                 return f0(self, x, y, trp(text), *a, **k)
             return g
         setattr(_cv.Canvas, name, mk(f0))
+    _oe = _cv.Canvas.addOutlineEntry   # signets du PDF (« Crédits », « Notes à la future IA »…)
+    def oe(self, title, *a, **k):
+        v = look(title) if isinstance(title, str) else None
+        return _oe(self, v or title, *a, **k)
+    _cv.Canvas.addOutlineEntry = oe
     if lg == "de":   # numéros de page du sommaire : « p. 12 » devient « S. 12 »
         _trp0 = trp
         def trp(t):
