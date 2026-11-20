@@ -559,6 +559,10 @@
 "10 à 45 (18) ; notes de la v2.0 : jusqu'à 60",
 "10 až 45 (18); poznámky k v2.0: až 60"
 ],
+"0317ecf25b66": [
+"v2.0 · 7 novembre 2026",
+"v2.0 · 7. listopadu 2026"
+],
 "0317f763c2f3": [
 "<b>Ce que CHIRP ne touche pas.</b> CHIRP ne lit ni n'écrit les slots de firmware, les apps (installées avec UV Studio ou les outils Falcon) ni leurs réglages, la page MESSAGES ni l'historique. Une image CHIRP n'est pas une sauvegarde complète de la radio.",
 "<b>Na co CHIRP nesahá.</b> CHIRP nečte ani nezapisuje sloty firmwaru, aplikace (nainstalované přes UV Studio nebo nástroji Falcon) ani jejich nastavení, stránku MESSAGES ani historii. Obraz CHIRP není úplná záloha radiostanice."
@@ -874,6 +878,10 @@
 "04dadf6922d1": [
 "10-42",
 "10-42"
+],
+"04dec9f0dc8d": [
+"pack de Dim0s (KA52M), fichiers .bin seulement",
+"balík od Dim0s (KA52M), jen soubory .bin"
 ],
 "04df41dfef81": [
 "circuit imprimé FR-4, gravé pour la prise jack stéréo",
@@ -1879,6 +1887,10 @@
 "Quel est ce symbole S qui s'allume de temps en temps en haut à gauche ?",
 "Co je to za symbol S, který se občas rozsvítí vlevo nahoře?"
 ],
+"0a6f84979fd1": [
+"github.com/fagci/k1-fw ; pack de Dim0s (HAWK)",
+"github.com/fagci/k1-fw; balík od Dim0s (HAWK)"
+],
 "0a707c080b22": [
 "<b>⚠ Installation de la V2.0B ⚠</b>",
 "<b>⚠ Instalace V2.0B ⚠</b>"
@@ -2635,6 +2647,10 @@
 "<b>Fusible et BMS</b> : toujours, au plus près du pack. Ne contourne jamais le BMS.",
 "<b>Pojistka a BMS</b>: vždy, co nejblíž sady. BMS nikdy neobcházej."
 ],
+"0eaf6505df9a": [
+"5 novembre 2026",
+"5. listopadu 2026"
+],
 "0eb23f56a080": [
 "Le « Bloop » (1997)",
 "„Bloop“ (1997)"
@@ -3174,6 +3190,10 @@
 "1231708c3d43": [
 "M10, M20",
 "M10, M20"
+],
+"1234884f1d33": [
+"github.com/igimalek/FW-KA52-K1-K5V3 ; github.com/Dim0s/Archive",
+"github.com/igimalek/FW-KA52-K1-K5V3; github.com/Dim0s/Archive"
 ],
 "123852d53cf1": [
 "1:2 ou 1:3 en veille longue ; OFF pour les signaux brefs",
@@ -7803,6 +7823,10 @@
 "Pression absente",
 "Chybějící tlak"
 ],
+"2a41d9234678": [
+"Version · date",
+"Verze · datum"
+],
 "2a476be5d009": [
 "ALE (appel automatique HF)",
 "ALE (automatické volání na KV)"
@@ -7838,6 +7862,10 @@
 "2a6adfb83d30": [
 "<b>FM</b> : accorde une station locale (5, la fréquence, M), puis touche la broche centrale de la prise d'antenne VHF/UHF avec une pince métallique : le grésillement doit changer.",
 "<b>FM</b>: nalaď místní stanici (5, kmitočet, M), pak se kovovou pinzetou dotkni středního kolíku anténního konektoru VKV/UKV: chrčení se musí změnit."
+],
+"2a736a1a49b6": [
+"Changement",
+"Změna"
 ],
 "2a742482229e": [
 "Ouvre le réglage RIT / XIT. Dans les autres modes, * fonctionne comme avant.",
@@ -8086,6 +8114,10 @@
 "2c1a1104f4eb": [
 "Tout savoir sur ma UV-K1 ou ma UV-K5 V3 (annexe)",
 "Vše o mé UV-K1 nebo UV-K5 V3 (příloha)"
+],
+"2c1f2ae9400b": [
+"6 novembre 2026",
+"6. listopadu 2026"
 ],
 "2c253e505cc2": [
 "18 100,15",
@@ -8558,6 +8590,10 @@
 "2ebea1f44e5f": [
 "Jupiter (sursauts décamétriques)",
 "Jupiter (dekametrové záblesky)"
+],
+"2ec98364ccb1": [
+"pack de Dim0s (Calypso) ; sur F4HWN 4.3.2",
+"balík od Dim0s (Calypso); na F4HWN 4.3.2"
 ],
 "2ecc82f23f73": [
 "<b>CHIRP</b> : une colonne <b>Filter</b> montre le filtre large ou étroit de chaque canal, dans tous les modes ; en FM et AM, l'étroit s'affiche aussi NFM et NAM. Corrigé : un code DTMF vide ou trop court dans la radio empêchait CHIRP d'enregistrer ses réglages ; CHIRP lit maintenant un tel code comme sa valeur par défaut, comme le fait le firmware.",
@@ -9106,6 +9142,10 @@
 "32050abbdce5": [
 "Beaucoup de trames rejetées",
 "Hodně zahozených rámců"
+],
+"3208546fe2e2": [
+"github.com/armel/uv-k1-k5v3-firmware-custom ; UV Studio : armel.github.io/uvstudio",
+"github.com/armel/uv-k1-k5v3-firmware-custom; UV Studio: armel.github.io/uvstudio"
 ],
 "32096c2e0eff": [
 "C",
@@ -10227,6 +10267,10 @@
 "Étalonnage de la batterie.",
 "Kalibrace baterie."
 ],
+"38badb420723": [
+"oui (F + 7, depuis v2.0)",
+"ano (F + 7, od v2.0)"
+],
 "38c331c034fb": [
 "10 m et 15 m selon la propagation",
 "10 m a 15 m podle šíření"
@@ -10558,6 +10602,10 @@
 "3a95b9c233e1": [
 "2,07 m",
 "2,07 m"
+],
+"3aa0696020ed": [
+"github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 ; pack de Dim0s (N7SIX)",
+"github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0; balík od Dim0s (N7SIX)"
 ],
 "3aa47b22f312": [
 "Salve très courte (quelques millisecondes) en FSK ou en OOK, codage Manchester, environ 10 à 20 kbit/s ; identifiant du capteur sur 28 à 32 bits, pression, température, état de la pile, CRC",
@@ -11059,6 +11107,10 @@
 "Avec deux listes différentes : liste A → Monitor → PRICH1 → … → PRICH4 → liste B → Monitor → PRICH1 → … → PRICH4, puis on recommence. Chaque liste garde sa position.",
 "Se dvěma různými seznamy: seznam A → Monitor → PRICH1 → … → PRICH4 → seznam B → Monitor → PRICH1 → … → PRICH4, a pak znovu. Každý seznam si pamatuje svou pozici."
 ],
+"3d70ec3d1af8": [
+"github.com/spm81 (outil de l'auteur : spm81.github.io/Multi-UVTools) ; pack de Dim0s (Matoz)",
+"github.com/spm81 (autorův nástroj: spm81.github.io/Multi-UVTools); balík od Dim0s (Matoz)"
+],
 "3d7c6a9b66d6": [
 "Donne ton identification",
 "Identifikuj se"
@@ -11503,6 +11555,10 @@
 "<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. Détails, versions et liens : livret des firmwares alternatifs (EnBookUVK1-K5V3-AltFw).",
 "<b>Nejdou do multibootu</b>: Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK a Matoz. <b>Nahrazují celý firmware</b>, včetně multibootu: sloty zůstanou v paměti, ale nedají se zvolit, dokud znovu neflashneš firmware s multibootem. <b>Neověřeno</b>: BD1AHN, deltafw, E25WOP. Podrobnosti, verze a odkazy: brožura alternativních firmwarů (CzBookUVK1-K5V3-AltFw)."
 ],
+"3f8c00a5139e": [
+"20 novembre 2026",
+"20. listopadu 2026"
+],
 "3f8ec46bfa74": [
 "ATS_MINI (G8PTN)",
 "ATS_MINI (G8PTN)"
@@ -11758,6 +11814,10 @@
 "413dd0dab3a5": [
 "Les bandes sont maintenant réaffectées.",
 "Pásma jsou teď přeřazena."
+],
+"4141d160957f": [
+"Fusion : oui ; Service : non",
+"Fusion: ano; Service: ne"
 ],
 "41425926ed80": [
 "B = 2400 Hz, N = 100 : df = 24 Hz",
@@ -12070,6 +12130,10 @@
 "42d6e604fe07": [
 "Inverseur (NOT)",
 "Invertor (NOT)"
+],
+"42d8335d30ba": [
+"15 novembre 2026",
+"15. listopadu 2026"
 ],
 "42d874e5ddae": [
 "<b>KiwiSDR</b> : de 0 à 30 MHz, environ 845 récepteurs publics dont 413 en Europe (relevé de juillet 2026). Carte de tous les récepteurs : <b>rx.linkfanel.net</b> (liste officielle : kiwisdr.com/public). Chaque récepteur n'a que quelques places : la carte montre s'il est libre, occupé ou plein, et la séance peut être limitée dans le temps.",
@@ -12602,6 +12666,10 @@
 "45eea3b557ac": [
 "Dans les entrées USB Port, le PTT sert aussi de manipulateur droit, pour envoyer un roger à la main à côté du paddle.",
 "U vstupů USB Port slouží PTT také jako ruční klíč, k ručnímu odeslání rogeru vedle paddle."
+],
+"45fa6a52464b": [
+"ancien F4HWN",
+"starý F4HWN"
 ],
 "460027d06b39": [
 "8. Mode Falcon",
@@ -16579,6 +16647,10 @@
 "Je suis prêt",
 "Jsem připraven"
 ],
+"5b426db64872": [
+"github.com/qshosfw/deltafw-k1-k5v3 ; pack de Dim0s (Delta)",
+"github.com/qshosfw/deltafw-k1-k5v3; balík od Dim0s (Delta)"
+],
 "5b45da381161": [
 "<b>SOTDMA</b> (classe A) : chaque station choisit un créneau libre et annonce ses créneaux futurs dans le champ d'état radio. Les stations sont synchronisées sur l'heure UTC, en général via le GPS.",
 "<b>SOTDMA</b> (třída A): každá stanice si zvolí volný slot a své budoucí sloty ohlásí v poli stavu rádia. Stanice jsou synchronizované na čas UTC, obvykle přes GPS."
@@ -16714,6 +16786,10 @@
 "5bfdb4681290": [
 "D-STAR",
 "D-STAR"
+],
+"5bfe58736ce9": [
+"3.6.3 · 9 novembre 2026",
+"3.6.3 · 9. listopadu 2026"
 ],
 "5c016a8a14d3": [
 "Écouter avec le récepteur d'un autre : KiwiSDR et WebSDR",
@@ -18383,6 +18459,10 @@
 "50 096",
 "50 096"
 ],
+"6595b255b077": [
+"k1-fw de fagci",
+"k1-fw od fagci"
+],
 "6598e984fd5c": [
 "<b>Décimal → binaire</b> : divise par 2, note les restes, lis-les de bas en haut. 13 : 13/2 = 6 reste 1, 6/2 = 3 reste 0, 3/2 = 1 reste 1, 1/2 = 0 reste 1 → <font name=\"DVM\">1101</font>.",
 "<b>Desítková → dvojková</b>: děl 2, zapisuj zbytky, čti je odspodu nahoru. 13: 13/2 = 6 zbytek 1, 6/2 = 3 zbytek 0, 3/2 = 1 zbytek 1, 1/2 = 0 zbytek 1 → <font name=\"DVM\">1101</font>."
@@ -19215,6 +19295,10 @@
 "CHIRP : programmer les canaux de la radio",
 "CHIRP: programování kanálů radiostanice"
 ],
+"6a2223b2e775": [
+"oui (depuis v2.0)",
+"ano (od v2.0)"
+],
 "6a25bdb56b89": [
 "Réglage manuel du seuil de FERMETURE du silencieux par le RSSI.",
 "Ruční nastavení prahu ZAVŘENÍ squelche podle RSSI."
@@ -19442,6 +19526,10 @@
 "6b3b1868a0a2": [
 "Portée de plusieurs centaines de km. De nombreux émetteurs ont été arrêtés.",
 "Dosah několik set km. Mnoho vysílačů bylo vypnuto."
+],
+"6b48b2851093": [
+"v2026-10-23 · 23 octobre 2026",
+"v2026-10-23 · 23. října 2026"
 ],
 "6b53f98b6f64": [
 "Valeurs (défaut)",
@@ -21478,6 +21566,10 @@
 "76998987afea": [
 "Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, PtOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
 "Strany této přílohy. <b>Kniha</b>: listy 1 až 64, DIY01 až DIY21, R01 a R02, poděkování (díl 1, CzOpenBookRadioLiteT1). <b>Seznam změn</b>: EN-listofchange-OBRadio.pdf (anglicky)."
+],
+"76b43d31236b": [
+"7 novembre 2026",
+"7. listopadu 2026"
 ],
 "76bbb840718a": [
 "Restaurer l'image sauvegardée avec le bon pilote",
@@ -24558,6 +24650,10 @@
 "8796da502635": [
 "Économie d'énergie : Off, 200 ms, 500 ms, 1 s, 2 s, 5 s.",
 "Úspora energie: Off, 200 ms, 500 ms, 1 s, 2 s, 5 s."
+],
+"8797b4d5e59e": [
+"13 novembre 2026",
+"13. listopadu 2026"
 ],
 "87a322e608d4": [
 "Détresse aviation, guidage final des balises",
@@ -28583,6 +28679,10 @@
 "Comment utiliser cette annexe",
 "Jak používat tuto přílohu"
 ],
+"9ee3cd64109e": [
+"v6.3.0 · 22 octobre 2026",
+"v6.3.0 · 22. října 2026"
+],
 "9ee9fb540917": [
 "1 : manipulateur (KEY)",
 "1: klíč (KEY)"
@@ -29090,6 +29190,10 @@
 "a1b2b74135eb": [
 "Fréquences du dial en USB : des centres d'activité, pas des canaux réservés ; écoute autour. QRP = faible puissance (environ 5 W). CW QRP : centres d'activité du plan de bandes IARU région 1 (QRP ARCI, surtout en Amérique du Nord : 1810, 10 106 et 18 096 kHz). Hors région 1 : BLU QRP 3985, 7285, 21 385 et 28 385 kHz (région 2), PSK31 vers 7080 kHz (région 2). WSPR : le signal est 1400 à 1600 Hz au-dessus du dial ; FT8 : la plupart des stations entre 200 et 3000 Hz au-dessus.",
 "Kmitočty ciferníku v USB: středy aktivity, ne vyhrazené kanály; poslouchej kolem. QRP = malý výkon (asi 5 W). CW QRP: středy aktivity pásmového plánu IARU region 1 (QRP ARCI, hlavně v Severní Americe: 1810, 10 106 a 18 096 kHz). Mimo region 1: SSB QRP 3985, 7285, 21 385 a 28 385 kHz (region 2), PSK31 kolem 7080 kHz (region 2). WSPR: signál je 1400 až 1600 Hz nad ciferníkem; FT8: většina stanic 200 až 3000 Hz nad ním."
+],
+"a1bd42cb8770": [
+"2026.11.02 · 1er novembre 2026",
+"2026.11.02 · 1. listopadu 2026"
 ],
 "a1bdeb027fb0": [
 "Vitesse / durée",
@@ -30795,6 +30899,10 @@
 "mode Code Practice avec envoi optionnel par la lampe LED, exercices d'envoi et de copie d'indicatifs avec espacement Farnsworth ;",
 "režim Code Practice s volitelným vysíláním LED svítilnou, cvičení vysílání a přepisu značek s rozestupem Farnsworth;"
 ],
+"ab41d356db67": [
+"4.0.0 · 19 novembre 2026",
+"4.0.0 · 19. listopadu 2026"
+],
 "ab48236c2017": [
 "chiffres : saisie",
 "číslice: zadání"
@@ -32411,6 +32519,10 @@
 "<b>5. Si la source n'est pas chez toi</b> : en parler poliment au voisin, un tore de ferrite suffit souvent. En France, l'ANFR (Agence nationale des fréquences) reçoit les plaintes en brouillage.",
 "<b>5. Pokud zdroj není u tebe</b>: zdvořile promluv se sousedem, často stačí feritový toroid. Ve Francii přijímá stížnosti na rušení ANFR (Agence nationale des fréquences)."
 ],
+"b343ab5a0c59": [
+"12 novembre 2026",
+"12. listopadu 2026"
+],
 "b34ab76535a6": [
 "TxOut",
 "TxOut"
@@ -33294,6 +33406,10 @@
 "b7e8d8eaaffa": [
 "Romeo",
 "Romeo"
+],
+"b7f30c9a9458": [
+"19 novembre 2026",
+"19. listopadu 2026"
 ],
 "b810e1fd0707": [
 "GOGUFW 3.2.0 garde résidents le pilote BK1080 et le lien avec la mémoire, mais fait tourner l'interface à partir de deux applications overlay obligatoires. Installe <b>FMVFO.app</b> et <b>FMMemory.app</b> depuis la page <b>Apps</b> d'UV Studio. Ce découpage ne se voit pas à l'usage, libère de la place dans le firmware et ne change pas les données FM enregistrées.",
@@ -35911,6 +36027,10 @@
 "6. Historique et listes noires",
 "6. Historie a černé listiny"
 ],
+"c6e062dd2640": [
+"7.6.13 · 14 novembre 2026",
+"7.6.13 · 14. listopadu 2026"
+],
 "c6e2c1bb1afa": [
 "Direwolf, UZ7HO SoundModem",
 "Direwolf, UZ7HO SoundModem"
@@ -36450,6 +36570,10 @@
 "c9f646e9f384": [
 "<b>Cross-mode SSB</b> : décale ta fréquence CW émise de la valeur de la tonalité (CWfreq), pour qu'elle tombe dans la bande passante d'un opérateur en BLU sur la même fréquence. Exemple : il écoute 144,200 en USB et ta tonalité est réglée à 600 Hz : en émettant sur 144,200 avec le cross-mode, ta radio émet en fait sur 144,2006 puis revient sur ,200 pour l'écouter ; il entend une note de 600 Hz. Sans cross-mode, ton signal CW est à 0 Hz de sa fréquence et le filtre audio BLU l'empêche de t'entendre. Pendant le cross-mode, l'indicateur de modulation affiche CWx. Par défaut : coupé, et il revient à coupé à chaque allumage.",
 "<b>Cross-mode SSB</b>: posune tvůj vysílaný kmitočet CW o hodnotu tónu (CWfreq), aby padl do propustného pásma operátora v SSB na stejném kmitočtu. Příklad: poslouchá 144,200 v USB a tvůj tón je nastaven na 600 Hz: při vysílání na 144,200 s cross-mode vysílá tvá radiostanice ve skutečnosti na 144,2006 a pak se vrátí na ,200, aby ho poslouchala; on uslyší tón 600 Hz. Bez cross-mode je tvůj CW signál 0 Hz od jeho kmitočtu a SSB audio filtr mu brání tě slyšet. Během cross-mode ukazuje indikátor modulace CWx. Výchozí: vypnuto, a při každém zapnutí se vrací na vypnuto."
+],
+"ca00d034a331": [
+"UV-K1, UV-K5 V3 (version 8 Ko)",
+"UV-K1, UV-K5 V3 (verze 8 kB)"
 ],
 "ca0308227c9c": [
 "DTMF : appeler avec des chiffres",
@@ -38907,6 +39031,10 @@
 "<font name=\"DVM\">0001</font>",
 "<font name=\"DVM\">0001</font>"
 ],
+"d786e67aa2b5": [
+"k1.iotcu.cn ; pack de Dim0s (IOTCU)",
+"k1.iotcu.cn; balík od Dim0s (IOTCU)"
+],
 "d79214d98189": [
 "MENU : vérifier",
 "MENU: ověřit"
@@ -41071,6 +41199,10 @@
 "Option",
 "Option"
 ],
+"e332245a7929": [
+"mod de fagci v1.2.1",
+"mod od fagci v1.2.1"
+],
 "e332d37bc62a": [
 "<b>3.6.2</b> : réglage Scrambler par canal rétabli dans l'édition Fusion de GOGUFW, appliqué à la réception FM et à l'émission vocale (DTMF, FSK, tonalités, Roger et MDC partent sans inversion), petit « S » dans la barre d'état ; retour d'une application : le compte à rebours d'économie d'énergie repart, la radio ne se met plus en veille dès le retour à l'écran normal.",
 "<b>3.6.2</b>: nastavení Scrambleru pro každý kanál obnoveno v edici Fusion GOGUFW, uplatňuje se na příjem FM a hlasové vysílání (DTMF, FSK, tóny, Roger a MDC odcházejí bez inverze), malé „S“ ve stavovém řádku; návrat z aplikace: odpočet úspory energie se spustí znovu, radiostanice už neusne hned po návratu na normální obrazovku."
@@ -42579,6 +42711,10 @@
 "<b>4. Vérifier</b> sur la radio ; si le comportement est étrange, restaure l'image sauvegardée.",
 "<b>4. Ověřit</b> na radiostanici; chová-li se podivně, obnov uložený obraz."
 ],
+"eb9a4bc1c0c1": [
+"Date",
+"Datum"
+],
 "eb9cdb2f3d19": [
 "Longueur d'un appel",
 "Délka volání"
@@ -43382,6 +43518,10 @@
 "efa4f6094ecc": [
 "Porteuse continue ; l'heure est codée en modulation de phase, inaudible : il faut un décodeur. Arrêt de maintenance le mardi matin",
 "Nepřetržitá nosná; čas je kódovaný fázovou modulací, neslyšitelně: je potřeba dekodér. Údržbová odstávka v úterý ráno"
+],
+"efa5a216d9ee": [
+"14 novembre 2026",
+"14. listopadu 2026"
 ],
 "efa6e44dfa01": [
 "115",
