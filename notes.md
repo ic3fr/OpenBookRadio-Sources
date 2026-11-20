@@ -281,3 +281,10 @@
 - Relevé du 20/11 : SMS for fun 2.3 (fusion-community) dans K16 ; Falcon 4.0.0 republié (menu des applis : choix par numéro) dans K11 et le kit ; historique AltFw au 20 novembre. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw.
 - Liens : AIO 1574 vérifiés, 0 faux, 0 cassé ; T1 1001 ; T2 34 ; T4 14. DeOpenBookRadio-V7.0.zip : 164 Mo, Kit 28,4 Mo.
 - Les zips Fr, En, Pt déjà envoyés n'ont pas le relevé du 20/11 ; le Pt a aussi en français les pages des tomes (« Les quatre tomes »), les titres courts du sommaire et les entrées d'index des applis (corrigés dans les sources depuis).
+
+## 20/11/2026 — Version néerlandaise V7.0
+- Traduction néerlandaise (« je », « blad / bladen », titre « Radioluistergids », « kader », « deel », « bijlage ») : 85 lots (tr/work/nl/) fusionnés dans tr/book/nl.json, variantes de clés Fr/De/Pt/Nl pour les textes des tomes.
+- Chaîne ouverte au néerlandais : `--lg nl`, `kit_build.py SORTIE nl`, `kit_firmwares.py SORTIE nl`. Kit : Frequenties/ (OBR_Frequenties_*.csv, OBR_Banden.csv, tr/book/kit_freq_nl.json), LEESMIJ.txt, LEESMIJ-firmwares.txt. Couvertures : cover_img_nl.png et covers/cover_epub_overlay_nl.png dans le dossier de travail. Images : les anglaises. tr/nl.py (livrets) remis à jour : « app », « kader », V7.0.
+- tr_book.py : « blad / bladen » reconnus comme renvois (sans ça, la moitié des liens manquaient) ; détection du français adaptée (« pas », « des », « les », « één » sont néerlandais).
+- Relevé du 20/11 (suite) : Sonde DFM17 0.1 (fusion-community, KE9DTJ, radiosondes Graw DFM17 / DFM09) dans K16 et la fiche 22, écran imgs/screens/community_sondedfm17.png, traduit en en/pt/de/nl ; deltafw ne sera plus développé (pack de Dim0s, l'auteur passe à un firmware en Rust), noté dans AltFw. Le zip De déjà envoyé n'a pas Sonde DFM17.
+- Liens : AIO 1581 vérifiés, 0 faux, 0 cassé ; T1 1004 ; T2 34 ; T4 14. NlOpenBookRadio-V7.0.zip : 164 Mo, Kit 28,4 Mo.
