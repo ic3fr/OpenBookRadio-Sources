@@ -48730,5 +48730,41 @@
 "fffffe5ada3a": [
 "Couche",
 "Layer"
+],
+"9f29ccce3945": [
+"FGuide (touches de Falcon), FSystemInfos (informations système), FCatch 1.7 (capture des émetteurs proches, historique sauvegardé), <b>POCSAG Scan 2.1F</b> (messages de bipeurs à 1200 et 512 bauds sur une liste mémoire nommée POCSAG, journal dans l'historique, fiche 46), <b>FKeys</b> (réattribue les appuis longs et les touches F + du VFO), FMessage et FMessageOption (messagerie entre radios, à installer ensemble), FMorse (Morse à la lampe ou par radio), FirstAid (premiers secours ERC 2025, métronome de RCP), FSurvival (survie, balise SOS à la lampe). Elles se lancent par F + 5 dans Falcon ; dans ce menu, le numéro d'une application la choisit directement, comme dans F4HWN v7.",
+"FGuide (Falcon keys), FSystemInfos (system information), FCatch 1.7 (catches nearby transmitters, saved history), <b>POCSAG Scan 2.1F</b> (pager messages at 1200 and 512 baud on a memory list named POCSAG, journal in the history, sheet 46), <b>FKeys</b> (reassigns the long presses and F + keys of the VFO), FMessage and FMessageOption (messaging between radios, install both), FMorse (Morse by light or radio), FirstAid (ERC 2025 first aid, CPR metronome), FSurvival (survival, SOS torch beacon). They are launched with F + 5 in Falcon; in that menu, an application's number selects it directly, as in F4HWN v7."
+],
+"27cd5a817ae9": [
+"Relevé du 20 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.",
+"Survey of 20 November 2026. These projects move fast: a firmware can change its name, author or compatibility. Not all licences are stated: check before redistributing."
+],
+"e05b75c27eac": [
+"relevé le 20 novembre 2026",
+"surveyed on 20 November 2026"
+],
+"085d9fdd1f82": [
+"fusion-community : SMS for fun 2.3 (messages texte entre radios). Falcon 4.0.0 republié : dans le menu des applications, le numéro choisit directement l'application. Pack de Dim0s : Falcon 4.0.0 et SMS for fun. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw",
+"fusion-community: SMS for fun 2.3 (text messages between radios). Falcon 4.0.0 republished: in the applications menu, the number selects the application directly. Dim0s pack: Falcon 4.0.0 and SMS for fun. Nothing new for UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw"
+],
+"021722812275": [
+"Envoie et reçoit de courts messages texte entre radios. Écrite pour Fusion v7.0.0 (API 4). L'écran d'exemple est sur 446,500 MHz : en PMR446, seule une radio agréée peut émettre, ce que ne sont ni l'UV-K1 ni l'UV-K5 V3.",
+"Sends and receives short text messages between radios. Written for Fusion v7.0.0 (API 4). The example screen is on 446.500 MHz: on PMR446, only a type-approved radio may transmit, which neither the UV-K1 nor the UV-K5 V3 is."
+],
+"206e0e0c47f2": [
+"PTT : envoyer (long : rappel) · F : effacer · 0 : espace · * : ABC / abc / 123 (long : fréquence)",
+"PTT: send (long: recall) · F: delete · 0: space · *: ABC / abc / 123 (long: frequency)"
+],
+"4a67e7bb6c75": [
+"Liste, puis un pavé par application : BandScan, FLEX RX, Horus RX, CW Tx Rx (émission), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun",
+"List, then one card per application: BandScan, FLEX RX, Horus RX, CW Tx Rx (transmit), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun"
+],
+"181a6ca5e1ca": [
+"PTT : envoyer (long : rappel)",
+"PTT: send (long: recall)"
+],
+"25b775baa90e": [
+"* : ABC / abc / 123 (long : fréquence)",
+"*: ABC / abc / 123 (long: frequency)"
 ]
 }

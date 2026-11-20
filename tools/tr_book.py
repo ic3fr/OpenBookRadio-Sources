@@ -221,6 +221,8 @@ def install(lib, lg, miss):
     lib.fix = lambda t: of(tr(t))
     oi = lib.Marker.__init__
     lib.Marker.__init__ = lambda self, k, ch, num, title, sub, badge: oi(self, k, ch, num, tr(title), tr(sub), tr(badge))
+    if lg == "de":   # « bis » veut dire « à » en allemand (et il n'y a plus de numéros bis) : « Blätter 52 bis 64 » est une plage
+        lib._NUM = r"(?:DIY\d{2}|[KkMmRrPp]\d{2}b?|\d+)"
     lib._REF = re.compile(r"(?i)\b(" + REFWORDS + r")(\s+)(" + lib._NUM + r")((?:\s*(?:,|et|à|and|to|y|a|und|bis|en|tot|a|až|e|i|и|до|та|і)\s*" + lib._NUM + r")*)")
     lib.TOME_FILES = {k: (v[0], re.sub(r"^Fr", code, v[1])) for k, v in getattr(lib, "TOME_FILES", {}).items()}
     lib.LG = lg
@@ -241,6 +243,7 @@ def install(lib, lg, miss):
 
 
 FRW = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|des|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ton|ta|tes|pas)\b", re.I)
+FRW_DE = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ton|ta|tes|pas)\b", re.I)   # « des » est aussi allemand
 SHEETW = {"en": ("Sheet", "sheet", "sheets", "and", "to"), "pt": ("Ficha", "ficha", "fichas", "e", "a"),
           "de": ("Blatt", "Blatt", "Blätter", "und", "bis")}
 
@@ -251,6 +254,7 @@ def _hook_direct(d, lg, code, miss):
     from reportlab.platypus import paragraph as _pp
     from reportlab.pdfgen import canvas as _cv
     W = SHEETW.get(lg)
+    FRW = FRW_DE if lg == "de" else globals()["FRW"]
     _nl = lambda t: re.sub(r"</?(?:a|u)\b[^>]*>", "", t)
     VALS = {_nl(v[1]) for v in d.values()}   # textes déjà traduits (repassés par Paragraph, liens ajoutés) : rien à chercher
     def look(t):

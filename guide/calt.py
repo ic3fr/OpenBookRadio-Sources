@@ -12,7 +12,7 @@ OUI, NON, NSP = "oui", "non", "?"
 def l01():
     s = Fiche("l01", CH, "L01", "Quel firmware pour quoi ? Les compatibilités",
               "Tous les firmwares connus pour UV-K1 et UV-K5 V3, ce qu'ils font, et s'ils vont avec le multiboot et les applications de Fusion",
-              "relevé le 19 novembre 2026")
+              "relevé le 20 novembre 2026")
     s += [Note("Pourquoi ce livret.",
                "Le livre principal ne détaille que les firmwares de la famille <b>F4HWN</b> et ceux qui s'installent dans son <b>multiboot</b>. Il en existe beaucoup d'autres. "
                "Ce livret les recense pour <b>éviter les bêtises</b> : flasher un firmware qui efface ton multiboot, perdre tes applications, ou mettre sur ta radio un firmware fait pour une autre version de carte. "
@@ -99,6 +99,7 @@ def l01():
         ["14 novembre 2026", "N7SIX 7.6.13 : l'édition ApeXLabs lance les applications de Fusion (F + 7) ; KA50 et KA52 archivés, KA52M reste ; liste des applications OURO ; firmware IOTCU 6.3.0 b02 dans le pack"],
         ["15 novembre 2026", "deltafw détaillé : organisation OpenTaiko, éditions prêtes à compiler (dont Survive), version 1.8.7 et messagerie Hermes en préparation ; rien de neuf ailleurs (UV Studio 2.6.0, Fusion 6.3.0 ; Sonic V75, avec un décodeur POCSAG en préparation)"],
         ["19 novembre 2026", "<b>F4HWN v7.0.0</b> (18 novembre) : deux éditions seulement, Fusion (avec les applications overlay, 64 emplacements, 49 applications) et Service (AirCopy, Beam, sauvegarde de la flash, retour au firmware d'usine) ; Labs, FieldOps et Transfer arrêtées ; flash uniquement avec UV Studio à jour (2.7.0), ressources comprises. Sonic V76 et V77 SPOC (balayage POCSAG). IOTCU 7.0.0 b00. Pack de Dim0s : dossier F4HWN v7.0.0 avec les applications officielles et 22 applications des utilisateurs. Falcon 4.0.0 (19 novembre : SKIP MEM, POCSAG Scan, API niveau 4, nouvelle mémoire externe). Rien de neuf pour GOGUFW, Brass, N7SIX, F4HWN 8K, deltafw, Karina, HAWK"],
+        ["20 novembre 2026", "fusion-community : SMS for fun 2.3 (messages texte entre radios). Falcon 4.0.0 republié : dans le menu des applications, le numéro choisit directement l'application. Pack de Dim0s : Falcon 4.0.0 et SMS for fun. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw"],
     ], [2.0, 6.0])]
     return s
 
@@ -139,7 +140,7 @@ def l02():
         ["F4HWN 8K", "github.com/busybin/uv-k1-k5v3-firmware-f4hwn-8k et son outil busybin.github.io/uvstudio-8k-flasher"],
         ["Discussion d'origine (en russe)", "forum 4PDA, sujet 1071343"],
     ], [3.2, 4.8])]
-    s += [Sp(2), P("Relevé du 19 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
+    s += [Sp(2), P("Relevé du 20 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
     s += [Sp(3)] + NotesBox(5)
     return s
 

@@ -123,6 +123,7 @@ COMMUNITY = [
     ("cwqsotrainer", "CW QSO Trainer", "anthony m7taw", "0.2", "Entraînement au contact (QSO) en Morse avec ton manipulateur : écoute la station, puis réponds en suivant le texte affiché. Annoncée pour Brass (fiche K14).", "MENU : vérifier · * : effacer · 1 : réécouter", None),
     ("tpmseu2", "TPMS EU2", "M3COL", "0.3", "Capteurs de pression des pneus Vauxhall, Opel, Saab, et BMW / Mini à capteur Schrader, sur 433,92 MHz. Réception seule.", "MENU : réglages · 0 : rétroéclairage", False),
     ("tpmsna", "TPMS NA, TPMS NA2", "M3COL", "0.3", "Variantes pour l'Amérique du Nord, sur 315 MHz (hors région 1) : Ford, Toyota, Schrader MRXGG4 (NA) ; Chevrolet et autres GM, Subaru, Nissan et Infiniti (NA2). Réception seule.", "2 : bande · * : FSK / OOK · 0 : rétroéclairage", False),
+    ("smsforfun", "SMS for fun", "14GCF1375 Fabrice", "2.3", "Envoie et reçoit de courts messages texte entre radios. Écrite pour Fusion v7.0.0 (API 4). L'écran d'exemple est sur 446,500 MHz : en PMR446, seule une radio agréée peut émettre, ce que ne sont ni l'UV-K1 ni l'UV-K5 V3.", "PTT : envoyer (long : rappel) · F : effacer · 0 : espace · * : ABC / abc / 123 (long : fréquence)", True),
 ]
 
 

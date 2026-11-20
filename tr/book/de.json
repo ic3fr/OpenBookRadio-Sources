@@ -45442,5 +45442,41 @@
 "fffffe5ada3a": [
 "Couche",
 "Schicht"
+],
+"9f29ccce3945": [
+"FGuide (touches de Falcon), FSystemInfos (informations système), FCatch 1.7 (capture des émetteurs proches, historique sauvegardé), <b>POCSAG Scan 2.1F</b> (messages de bipeurs à 1200 et 512 bauds sur une liste mémoire nommée POCSAG, journal dans l'historique, fiche 46), <b>FKeys</b> (réattribue les appuis longs et les touches F + du VFO), FMessage et FMessageOption (messagerie entre radios, à installer ensemble), FMorse (Morse à la lampe ou par radio), FirstAid (premiers secours ERC 2025, métronome de RCP), FSurvival (survie, balise SOS à la lampe). Elles se lancent par F + 5 dans Falcon ; dans ce menu, le numéro d'une application la choisit directement, comme dans F4HWN v7.",
+"FGuide (Tasten von Falcon), FSystemInfos (Systeminformationen), FCatch 1.7 (Erfassung naher Sender, gespeicherte Historie), <b>POCSAG Scan 2.1F</b> (Pager-Nachrichten mit 1200 und 512 Baud auf einer Speicherliste namens POCSAG, Log in der Historie, Blatt 46), <b>FKeys</b> (belegt die langen Drücke und F + Tasten des VFO neu), FMessage und FMessageOption (Nachrichtendienst zwischen Funkgeräten, zusammen zu installieren), FMorse (Morse mit der Lampe oder per Funk), FirstAid (Erste Hilfe ERC 2025, HLW-Metronom), FSurvival (Überleben, SOS-Bake mit der Lampe). Sie starten in Falcon mit F + 5; in diesem Menü wählt die Nummer einer App sie direkt aus, wie in F4HWN v7."
+],
+"27cd5a817ae9": [
+"Relevé du 20 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.",
+"Stand vom 20. November 2026. Diese Projekte ändern sich schnell: Eine Firmware kann Namen, Autor oder Kompatibilität wechseln. Nicht alle Lizenzen sind angegeben: vor dem Weitergeben zu prüfen."
+],
+"e05b75c27eac": [
+"relevé le 20 novembre 2026",
+"erfasst am 20. November 2026"
+],
+"085d9fdd1f82": [
+"fusion-community : SMS for fun 2.3 (messages texte entre radios). Falcon 4.0.0 republié : dans le menu des applications, le numéro choisit directement l'application. Pack de Dim0s : Falcon 4.0.0 et SMS for fun. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw",
+"fusion-community: SMS for fun 2.3 (Textnachrichten zwischen Funkgeräten). Falcon 4.0.0 neu veröffentlicht: Im App-Menü wählt die Nummer die App direkt aus. Pack von Dim0s: Falcon 4.0.0 und SMS for fun. Nichts Neues bei UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw"
+],
+"021722812275": [
+"Envoie et reçoit de courts messages texte entre radios. Écrite pour Fusion v7.0.0 (API 4). L'écran d'exemple est sur 446,500 MHz : en PMR446, seule une radio agréée peut émettre, ce que ne sont ni l'UV-K1 ni l'UV-K5 V3.",
+"Sendet und empfängt kurze Textnachrichten zwischen Funkgeräten. Für Fusion v7.0.0 (API 4) geschrieben. Der Beispielbildschirm steht auf 446,500 MHz: Bei PMR446 darf nur ein zugelassenes Funkgerät senden, und das sind weder das UV-K1 noch das UV-K5 V3."
+],
+"206e0e0c47f2": [
+"PTT : envoyer (long : rappel) · F : effacer · 0 : espace · * : ABC / abc / 123 (long : fréquence)",
+"PTT: senden (lang: Wiederholen) · F: löschen · 0: Leerzeichen · *: ABC / abc / 123 (lang: Frequenz)"
+],
+"4a67e7bb6c75": [
+"Liste, puis un pavé par application : BandScan, FLEX RX, Horus RX, CW Tx Rx (émission), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun",
+"Liste, dann ein Kasten pro App: BandScan, FLEX RX, Horus RX, CW Tx Rx (Senden), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun"
+],
+"181a6ca5e1ca": [
+"PTT : envoyer (long : rappel)",
+"PTT: senden (lang: Wiederholen)"
+],
+"25b775baa90e": [
+"* : ABC / abc / 123 (long : fréquence)",
+"*: ABC / abc / 123 (lang: Frequenz)"
 ]
 }
