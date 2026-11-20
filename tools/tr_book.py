@@ -158,7 +158,7 @@ def merge(lg, src):
     save(lg, d); print(n, "traductions ajoutées à tr/book/%s.json" % lg)
 
 
-REFWORDS = r"fiches?|sheets?|fichas?|hojas?|Blatt|Blätter|fiches?|listy?|listů|karty?|kart|schede?|листы?|листов|аркуші?|аркушів|页|シート"
+REFWORDS = r"fiches?|sheets?|fichas?|hojas?|Blatt|Blätter|blad|bladen|listy?|listů|karty?|kart|schede?|листы?|листов|аркуші?|аркушів|页|シート"
 
 
 def _ui(lib, lg):
