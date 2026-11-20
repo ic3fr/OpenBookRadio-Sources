@@ -243,7 +243,7 @@ def install(lib, lg, miss):
 
 
 FRW = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|des|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ton|ta|tes|pas)\b", re.I)
-FRW_DE = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ton|ta|tes|pas)\b", re.I)   # « des » est aussi allemand
+FRW_DE = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tes|pas)\b", re.I)   # « des », « du », « ton » sont aussi allemands
 SHEETW = {"en": ("Sheet", "sheet", "sheets", "and", "to"), "pt": ("Ficha", "ficha", "fichas", "e", "a"),
           "de": ("Blatt", "Blatt", "Blätter", "und", "bis")}
 
