@@ -19,9 +19,18 @@ for name in ("VSISA", "DIY13Pgm"):
         src = os.path.join(SRC, "kit", name)
     shutil.copytree(src, os.path.join(KIT, name))
 # fréquences et bandes du livre, en CSV (format CHIRP pour les canaux)
-fq = os.path.join(KIT, {"fr": "Frequences", "pt": "Frequencias", "de": "Frequenzen"}.get(LG, "Frequencies"))
+fq = os.path.join(KIT, {"fr": "Frequences", "pt": "Frequencias", "de": "Frequenzen", "nl": "Frequenties"}.get(LG, "Frequencies"))
 subprocess.run([sys.executable, os.path.join(SRC, "gen", "gen_freq_csv.py"), fq, LG], check=True, stdout=subprocess.DEVNULL)
-open(os.path.join(fq, {"fr": "LISEZMOI.txt", "pt": "LEIA-ME.txt", "de": "LIESMICH.txt"}.get(LG, "README.txt")), "w", encoding="utf-8").write({
+open(os.path.join(fq, {"fr": "LISEZMOI.txt", "pt": "LEIA-ME.txt", "de": "LIESMICH.txt", "nl": "LEESMIJ.txt"}.get(LG, "README.txt")), "w", encoding="utf-8").write({
+    "nl": "Frequenties en banden van de Radioluistergids, als CSV (bladen 7, 9 en volgende).\n\n"
+          "OBR_Frequenties_VHF-UHF_CHIRP.csv: kanalen van 18 tot 1300 MHz, het bereik van de UV-K1 en de UV-K5 V3.\n"
+          "OBR_Frequenties_HF_CHIRP.csv: kanalen onder 18 MHz, voor een HF-ontvanger (UV-K1 met Si4732, ATS Mini, SDR).\n"
+          "OBR_Banden.csv: banden met begin en einde (MHz), modulatie, stap, gebruik en blad van het boek.\n\n"
+          "In CHIRP: File > Open het CSV-bestand, kies de gewenste regels, kopieer ze en plak ze in het image van je radio\n"
+          "(eerst uitgelezen met Radio > Download from radio). Of File > Import, rechtstreeks in het geopende image.\n"
+          "Naam: hoogstens 10 tekens. Alle kanalen staan op Duplex „off”: zenden is geblokkeerd (Radioluistergids).\n"
+          "Een regel in USB, LSB of CW werkt alleen als de radio of zijn firmware die modus kent.\n"
+          "Controleer de regels van je land: banden en kanalen verschillen per regio.\n",
     "de": "Frequenzen und Bänder des Hörfunk-Leitfadens, als CSV (Blätter 7, 9 und folgende).\n\n"
           "OBR_Frequenzen_VHF-UHF_CHIRP.csv: Kanäle von 18 bis 1300 MHz, der Bereich von UV-K1 und UV-K5 V3.\n"
           "OBR_Frequenzen_HF_CHIRP.csv: Kanäle unter 18 MHz, für einen KW-Empfänger (UV-K1 mit Si4732, ATS Mini, SDR).\n"
@@ -71,7 +80,20 @@ shutil.rmtree(tmp, ignore_errors=True)
 ver = TAG.replace("uvstudio-v", "")
 assert os.path.exists(os.path.join(uvs, "LICENSE")) and os.path.exists(os.path.join(uvs, "NOTICE")), "LICENSE ou NOTICE manquant"
 
-TXT = {"de": ("LIESMICH.txt",
+TXT = {"nl": ("LEESMIJ.txt",
+              "Offline kit van de Radioluistergids (OpenBookRadio) - blad 9 van het boek\n\n"
+              f"UVStudio/: UV Studio {ver} van F4HWN (Armel Fauveau), kopie van de map uvstudio\n"
+              "  uit de repository github.com/armel/armel.github.io, onder Apache 2.0-licentie (bestanden LICENSE en NOTICE).\n"
+              "  Uit de kit verwijderd: de map assets/factory (fabrieksfirmwares en logo van Quansheng, die niet vrij zijn);\n"
+              "  de functie Factory reset vraagt dus de online versie, armel.github.io/uvstudio.\n"
+              "  Zonder internet openen: dubbelklik op UVStudio/index.html, in Chrome, Edge, Brave, Opera of Chromium.\n"
+              "  Zonder netwerk: live scherm, toetsenbord, RF-log, flashen van een .bin-bestand, multibootslots,\n"
+              "  .app-apps, kalibratie, logo. De online catalogi en Factory reset vragen internet.\n"
+              "  Nieuwste online versie: armel.github.io/uvstudio\n\n"
+              "VSISA/: de modusidentificatietool van het boek (één HTML-pagina, zonder internet), met zijn LISEZMOI (in het Frans).\n"
+              "DIY13Pgm/: het programma van de Si4732-radio van blad DIY13 (Arduino IDE), met zijn LISEZMOI (in het Frans).\n"
+              "Deze twee programma's zijn voor het boek geschreven (licentie CC BY-NC-SA 4.0).\n"),
+       "de": ("LIESMICH.txt",
               "Offline-Kit des Hörfunk-Leitfadens (OpenBookRadio) - Blatt 9 des Buches\n\n"
               f"UVStudio/: UV Studio {ver} von F4HWN (Armel Fauveau), Kopie des Ordners uvstudio\n"
               "  aus dem Repository github.com/armel/armel.github.io, unter Apache-2.0-Lizenz (Dateien LICENSE und NOTICE).\n"

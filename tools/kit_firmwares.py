@@ -212,6 +212,16 @@ DE = ["Firmwares, Apps, CHIRP-Module und Werkzeuge zum Flashen ohne Internet (Bl
       "  Karina (github.com/autumn1rain/karina-v3-k1). Ihre CHIRP-Module aus den Repositories liegen in CHIRP/.",
       "Apps der Mitwirkenden (fusion-community): ohne Lizenz, daher nicht weitergegeben; sie werden online über UV Studio installiert.",
       "Vor dem Flashen: Sichere die Kalibrierung (UV Studio, Calibration) und lies das Blatt der Firmware.", "", "Herkunft der Dateien:"]
+NL = ["Firmwares, apps, CHIRP-modules en hulpmiddelen om zonder internet te flashen (bladen 8, 9, K03 en K08 tot K16 van het boek).",
+      "Alleen de versie die het boek beschrijft, de laatste die bij het genereren was uitgebracht: oude versies blijven op de repositories van de auteurs.",
+      "Gekopieerd zoals de auteurs ze uitbrengen, onder Apache 2.0-licentie (bestanden LICENSE en NOTICE in elke map), of onder GPL met de licentietekst (deltafw met de bronnen van de tag, CHIRP-stuurprogramma van F4HWN). De .bin van deltafw komt uit het pakket van Dim0s.",
+      "SHA-256-vingerafdrukken: SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt onder Linux).",
+      "Niet inbegrepen: fabrieksfirmwares en logo van Quansheng (beschermd), firmwares voor UV-K5 V1 / K6, ontwikkelversies, spellen.",
+      "Alleen in de GitHub-releases uitgebracht, te downloaden zolang internet werkt, en hier neer te zetten:",
+      "  GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Brass NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",
+      "  Karina (github.com/autumn1rain/karina-v3-k1). Hun CHIRP-modules uit de repositories staan in CHIRP/.",
+      "Apps van bijdragers (fusion-community): zonder licentie, dus niet verspreid; je installeert ze online via UV Studio.",
+      "Voor het flashen: maak een back-up van de kalibratie (UV Studio, Calibration) en lees het blad van de firmware.", "", "Herkomst van de bestanden:"]
 PT = ["Firmwares, aplicações, módulos CHIRP e ferramentas para gravar sem Internet (fichas 8, 9, K03 e K08 a K16 do livro).",
       "Só a versão descrita pelo livro, a última publicada à data da sua geração: as versões antigas ficam nos repositórios dos autores.",
       "Copiados tal como publicados pelos autores, sob licença Apache 2.0 (ficheiros LICENSE e NOTICE em cada pasta), ou sob GPL com o texto da licença (deltafw com as fontes da tag, controlador CHIRP do F4HWN). O .bin do deltafw vem do pack de Dim0s.",
@@ -222,10 +232,10 @@ PT = ["Firmwares, aplicações, módulos CHIRP e ferramentas para gravar sem Int
       "  Karina (github.com/autumn1rain/karina-v3-k1). Os seus módulos CHIRP presentes nos repositórios estão em CHIRP/.",
       "Aplicações dos colaboradores (fusion-community): sem licença, por isso não redistribuídas; instalam-se online a partir do UV Studio.",
       "Antes de gravar: guarda a calibração (UV Studio, Calibration) e lê a ficha do firmware.", "", "Origem dos ficheiros:"]
-txt = FR if LG == "fr" else PT if LG == "pt" else DE if LG == "de" else EN
+txt = FR if LG == "fr" else PT if LG == "pt" else DE if LG == "de" else NL if LG == "nl" else EN
 for dossier, repo, rv, n in SRC:
-    txt.append(f"  {dossier} : github.com/{repo}, révision {rv}, {n} fichiers" if LG == "fr" else f"  {dossier}: github.com/{repo}, revisão {rv}, {n} ficheiros" if LG == "pt" else f"  {dossier}: github.com/{repo}, Revision {rv}, {n} Dateien" if LG == "de" else f"  {dossier}: github.com/{repo}, revision {rv}, {n} files")
-name = {"fr": "LISEZMOI-firmwares.txt", "pt": "LEIA-ME-firmwares.txt", "de": "LIESMICH-firmwares.txt"}.get(LG, "README-firmwares.txt")
+    txt.append(f"  {dossier} : github.com/{repo}, révision {rv}, {n} fichiers" if LG == "fr" else f"  {dossier}: github.com/{repo}, revisão {rv}, {n} ficheiros" if LG == "pt" else f"  {dossier}: github.com/{repo}, Revision {rv}, {n} Dateien" if LG == "de" else f"  {dossier}: github.com/{repo}, revisie {rv}, {n} bestanden" if LG == "nl" else f"  {dossier}: github.com/{repo}, revision {rv}, {n} files")
+name = {"fr": "LISEZMOI-firmwares.txt", "pt": "LEIA-ME-firmwares.txt", "de": "LIESMICH-firmwares.txt", "nl": "LEESMIJ-firmwares.txt"}.get(LG, "README-firmwares.txt")
 open(os.path.join(KIT, name), "w", encoding="utf-8").write("\n".join(txt) + "\n")
 tot = sum(os.path.getsize(os.path.join(r, f)) for r, _, fs in os.walk(KIT) for f in fs)
 print("ok", KIT, len(lines), "fichiers ajoutés,", round(tot / 1e6, 1), "Mo pour tout le Kit")

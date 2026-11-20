@@ -41,7 +41,13 @@ T = {"fr": dict(t="Les ondes, les fréquences et les stations du monde", s="Guid
                 src="Frequenzen: Aktivitätszentren des KW-Bandplans der IARU Region 1 (2020) für CW QRP, SSB QRP, SSTV und Notfunk (14 300 und 21 360 kHz: weltweite Zentren); "
                     "Standardfrequenzen von WSJT-X, weltweit gleich, für FT8, FT4 und WSPR; Baken des IBP-Projekts (ncdxf.org). Skalenfrequenzen in USB: Aktivitätszentren, keine reservierten Kanäle. "
                     "Bänder: Rundfunk nach der Vollzugsordnung für den Funkdienst der ITU, Amateurfunk nach IARU Region 1; sie ändern sich je nach Region, prüfe den Plan deines Landes.",
-                lic="Kostenlos, nicht kommerziell, nicht verkaufen · CC BY-NC-SA 4.0 · ic3ric4 (ic3fr)")}[LG]
+                lic="Kostenlos, nicht kommerziell, nicht verkaufen · CC BY-NC-SA 4.0 · ic3ric4 (ic3fr)"),
+     "nl": dict(t="De golven, frequenties en stations van de wereld", s="Radioluistergids · OpenBookRadio · om naast de radio op te hangen",
+                a="Van geluid tot licht (blad 1)", b="HF-amateurbanden: de erkende frequenties (bladen 11, 30 en 31)", c="Referentiestations in de wereld (blad 1)", d="Omroep- en amateurbanden, begin en einde (bladen 11 en 12)",
+                src="Frequenties: activiteitscentra van het HF-bandplan van de IARU regio 1 (2020) voor CW QRP, SSB QRP, SSTV en noodverkeer (14 300 en 21 360 kHz: wereldwijde centra); "
+                    "standaardfrequenties van WSJT-X, wereldwijd gelijk, voor FT8, FT4 en WSPR; bakens van het IBP-project (ncdxf.org). Dialfrequenties in USB: activiteitscentra, geen voorbehouden kanalen. "
+                    "Banden: omroep volgens het Radioreglement van de ITU, zendamateurs volgens IARU regio 1; ze verschillen per regio, controleer het plan van je land.",
+                lic="Gratis, niet-commercieel, niet verkopen · CC BY-NC-SA 4.0 · ic3ric4 (ic3fr)")}[LG]
 W, H = landscape(A3); c = canvas.Canvas(OUT, pagesize=(W, H)); NAVY = colors.HexColor("#0B2A4A")
 c.setFillColor(NAVY); c.rect(0, H - 18 * mm, W, 18 * mm, stroke=0, fill=1)
 c.setFillColor(colors.white); c.setFont("DV-B", 20); c.drawString(12 * mm, H - 12 * mm, T["t"])
@@ -66,6 +72,6 @@ st = ParagraphStyle("s", fontName="DV", fontSize=8.2, leading=11, textColor=colo
 p = Paragraph(T["src"], st); w_, h_ = p.wrap(tw, 200 * mm); p.drawOn(c, tx, y2 - 3 * mm - oh - 4 * mm - h_)
 c.setStrokeColor(colors.HexColor("#C9D6E4")); c.line(12 * mm, 11 * mm, W - 12 * mm, 11 * mm)
 c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 7.5)
-c.drawString(12 * mm, 6.5 * mm, {"pt": "Versão "}.get(LG, "Version ") + VER + {"fr": " · novembre 2026", "pt": " · novembro de 2026", "de": " · November 2026"}.get(LG, " · November 2026"))
+c.drawString(12 * mm, 6.5 * mm, {"pt": "Versão ", "nl": "Versie "}.get(LG, "Version ") + VER + {"fr": " · novembre 2026", "pt": " · novembro de 2026", "de": " · November 2026", "nl": " · november 2026"}.get(LG, " · November 2026"))
 c.drawRightString(W - 12 * mm, 6.5 * mm, T["lic"])
 c.showPage(); c.save(); print("ok", OUT)

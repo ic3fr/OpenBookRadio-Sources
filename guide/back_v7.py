@@ -48,6 +48,15 @@ T = {
                outils="Claude · ChatGPT · GitHub",
                os_="OPEN SOURCE", os2="TEILEN · LERNEN · INNOVATION · GEMEINSCHAFT",
                devise=["Wissen ist stärker,", "wenn es geteilt wird."]),
+    "nl": dict(t1="SAMEN", t2="KOMEN WE VERDER",
+               p=["Dit boek is geen einde, maar het begin van een avontuur", "dat dankzij jou doorgaat.", "",
+                  "Radio, techniek, nieuwsgierigheid en hulpvaardigheid", "brengen ons samen. Dankzij open source kan iedereen",
+                  "leren, delen, bijdragen en vernieuwen.", "",
+                  "Of je nu van radio houdt, programmeert,", "knutselt of gewoon nieuwsgierig bent: je hoort", "bij deze grote gemeenschap."],
+               merci=["DANK AAN ALLE BIJDRAGERS,", "VAN GISTEREN, VANDAAG EN MORGEN."],
+               outils="Claude · ChatGPT · GitHub",
+               os_="OPEN SOURCE", os2="DELEN · LEREN · INNOVATIE · GEMEENSCHAP",
+               devise=["Kennis is sterker", "als ze gedeeld wordt."]),
 }
 
 

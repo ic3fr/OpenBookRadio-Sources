@@ -1,6 +1,6 @@
 #!/bin/bash
 # Génère tous les fichiers d'une version au format V7 (AIO + quatre tomes Lite), en français ou en anglais.
-# Usage : bash tools/build_release_v7.sh V6.98 DOSSIER_DE_SORTIE [--sans-kit] [--lg en|pt|de]
+# Usage : bash tools/build_release_v7.sh V6.98 DOSSIER_DE_SORTIE [--sans-kit] [--lg en|pt|de|nl]
 # À lancer depuis la racine du dépôt OpenBookRadio-Sources. Le dossier Kit se fait à part (tools/kit_build.py).
 # Anglais : textes du livre dans tr/book/en.json (tools/tr_book.py), livrets par build_tr.py, EPUB avec OBR_TR=en.
 set -e -o pipefail
@@ -20,6 +20,7 @@ case "$LG" in
   en) L=En; TOMEW="volume"; export OBR_TR=en;;
   pt) L=Pt; TOMEW="tomo"; export OBR_TR=pt;;
   de) L=De; TOMEW="Band"; export OBR_TR=de;;
+  nl) L=Nl; TOMEW="deel"; export OBR_TR=nl;;
   *) echo "Langue non prise en charge : $LG"; exit 1;;
 esac
 W="$OUT/_tmp"; mkdir -p "$W"
@@ -41,7 +42,7 @@ import sys
 from pypdf import PdfReader, PdfWriter
 r = PdfReader(sys.argv[1]); starts = []
 for o in r.outline:
-    if not isinstance(o, list) and (o.title.startswith(("PARTIE ·", "PART ·", "PARTE ·", "TEIL ·"))):
+    if not isinstance(o, list) and (o.title.startswith(("PARTIE ·", "PART ·", "PARTE ·", "TEIL ·", "DEEL ·"))):
         starts.append(r.get_destination_page_number(o))
 starts = sorted(set(starts)); assert len(starts) == 3, starts
 ends = starts[1:] + [len(r.pages)]

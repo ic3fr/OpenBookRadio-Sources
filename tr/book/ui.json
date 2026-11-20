@@ -1,335 +1,447 @@
 {
- "_aide": "Habillage des pages (en-tête, pied, chapitres, niveaux) par langue. Une langue absente garde le français. Les images traduites vont dans imgs_<lg>/ (anglais : imgs_en_all/), même nom de fichier que dans imgs/.",
- "en": {
-  "chaps": {
-   "1": [
-    "Getting started",
-    "Getting started"
-   ],
-   "2": [
-    "Bands",
-    "Where to listen: the bands"
-   ],
-   "3": [
-    "Aviation",
-    "Aviation"
-   ],
-   "4": [
-    "Sea",
-    "Sea and inland waterways"
-   ],
-   "5": [
-    "Radiosondes",
-    "Radiosondes and other frequencies"
-   ],
-   "6": [
-    "Emergencies",
-    "Emergencies and safety"
-   ],
-   "7": [
-    "DATA modes",
-    "DATA modes and images"
-   ],
-   "8": [
-    "Language",
-    "Radio language: codes and conventions"
-   ],
-   "R": [
-    "Regulations",
-    "Regulations and transmitting (by country)"
-   ],
-   "K": [
-    "UV-K1 / K5 V3",
-    "UV-K1 / UV-K5 V3 and overlay apps"
-   ],
-   "10": [
-    "DIY",
-    "DIY: antennas, radios, power"
-   ],
-   "9": [
-    "Going further",
-    "Going further"
-   ],
-   "M": [
-    "Manuals",
-    "Firmware manuals"
-   ],
-   "L": [
-    "Booklet",
-    "Alternative firmwares"
-   ]
-  },
-  "kind": {
-   "Livret": "Booklet",
-   "Rubrique": "Section",
-   "Annexe": "Annex",
-   "Chapitre": "Chapter"
-  },
-  "part_name": {
-   "book": "Book",
-   "uvk": "UV-K1 / UV-K5 V3 Annex",
-   "man": "Manuals Annex",
-   "pro": "UV-K10 Pro Annex"
-  },
-  "part_ver": {
-   "book": "Book",
-   "uvk": "UV-K1 / UV-K5 V3 Annex",
-   "man": "Manuals Annex",
-   "pro": "UV-K10 Pro Annex"
-  },
-  "levels": {
-   "1": "beginner",
-   "2": "intermediate",
-   "3": "advanced"
-  },
-  "page": [
-   [
-    "\"Niveau \"",
-    "\"Level \""
-   ],
-   [
-    "f\"Fiche {",
-    "f\"Sheet {"
-   ],
-   [
-    "Guide d'écoute radio · Fiche {STATE['num']} : ",
-    "Radio Listening Guide · Sheet {STATE['num']}: "
-   ],
-   [
-    "\"Guide d'écoute radio\"",
-    "\"Radio Listening Guide\""
-   ],
-   [
-    "novembre 2026",
-    "November 2026"
-   ]
-  ],
-  "notes": "Personal notes",
-  "banner": "AI-generated illustration",
-  "outline_sheet": "Sheet"
- },
- "pt": {
-  "chaps": {
-   "1": [
-    "Primeiros passos",
-    "Primeiros passos"
-   ],
-   "2": [
-    "Bandas",
-    "Onde ouvir: as bandas"
-   ],
-   "3": [
-    "Aviação",
-    "Aviação"
-   ],
-   "4": [
-    "Mar",
-    "Mar e vias navegáveis"
-   ],
-   "5": [
-    "Radiossondas",
-    "Radiossondas e outras frequências"
-   ],
-   "6": [
-    "Socorro",
-    "Socorro e segurança"
-   ],
-   "7": [
-    "Modos DATA",
-    "Modos DATA e imagens"
-   ],
-   "8": [
-    "Linguagem",
-    "Linguagem rádio: códigos e convenções"
-   ],
-   "R": [
-    "Regulamentação",
-    "Regulamentação e emissão (por país)"
-   ],
-   "K": [
-    "UV-K1 / K5 V3",
-    "UV-K1 / UV-K5 V3 e aplicações overlay"
-   ],
-   "10": [
-    "DIY",
-    "DIY: antenas, rádios, alimentação"
-   ],
-   "9": [
-    "Ir mais longe",
-    "Ir mais longe"
-   ],
-   "M": [
-    "Manuais",
-    "Manuais dos firmwares"
-   ],
-   "L": [
-    "Livrete",
-    "Firmwares alternativos"
-   ]
-  },
-  "kind": {
-   "Livret": "Livrete",
-   "Rubrique": "Rubrica",
-   "Annexe": "Anexo",
-   "Chapitre": "Capítulo"
-  },
-  "part_name": {
-   "book": "Livro",
-   "uvk": "Anexo UV-K1 / UV-K5 V3",
-   "man": "Anexo Manuais",
-   "pro": "Anexo UV-K10 Pro"
-  },
-  "part_ver": {
-   "book": "Livro",
-   "uvk": "Anexo UV-K1 / UV-K5 V3",
-   "man": "Anexo Manuais",
-   "pro": "Anexo UV-K10 Pro"
-  },
-  "levels": {
-   "1": "principiante",
-   "2": "intermédio",
-   "3": "avançado"
-  },
-  "page": [
-   [
-    "\"Niveau \"",
-    "\"Nível \""
-   ],
-   [
-    "f\"Fiche {",
-    "f\"Ficha {"
-   ],
-   [
-    "Guide d'écoute radio · Fiche {STATE['num']} : ",
-    "Guia de escuta de rádio · Ficha {STATE['num']}: "
-   ],
-   [
-    "\"Guide d'écoute radio\"",
-    "\"Guia de escuta de rádio\""
-   ],
-   [
-    "novembre 2026",
-    "novembro de 2026"
-   ],
-   [
-    "f\"Page {pno}\"",
-    "f\"Página {pno}\""
-   ]
-  ],
-  "notes": "Notas pessoais",
-  "banner": "Ilustração gerada por IA",
-  "outline_sheet": "Ficha"
- },
- "de": {
-  "chaps": {
-   "1": [
-    "Erste Schritte",
-    "Erste Schritte"
-   ],
-   "2": [
-    "Bänder",
-    "Wo hören: die Bänder"
-   ],
-   "3": [
-    "Luftfahrt",
-    "Luftfahrt"
-   ],
-   "4": [
-    "See",
-    "See und Wasserstraßen"
-   ],
-   "5": [
-    "Radiosonden",
-    "Radiosonden und weitere Frequenzen"
-   ],
-   "6": [
-    "Notfall",
-    "Notfall und Sicherheit"
-   ],
-   "7": [
-    "DATA-Betrieb",
-    "DATA-Betriebsarten und Bilder"
-   ],
-   "8": [
-    "Sprache",
-    "Funksprache: Codes und Konventionen"
-   ],
-   "R": [
-    "Vorschriften",
-    "Vorschriften und Senden (je nach Land)"
-   ],
-   "K": [
-    "UV-K1 / K5 V3",
-    "UV-K1 / UV-K5 V3 und Overlay-Apps"
-   ],
-   "10": [
-    "DIY",
-    "DIY: Antennen, Radios, Versorgung"
-   ],
-   "9": [
-    "Weiterführend",
-    "Weiterführend"
-   ],
-   "M": [
-    "Handbücher",
-    "Handbücher der Firmwares"
-   ],
-   "L": [
-    "Heft",
-    "Alternative Firmwares"
-   ]
-  },
-  "kind": {
-   "Livret": "Heft",
-   "Rubrique": "Rubrik",
-   "Annexe": "Anhang",
-   "Chapitre": "Kapitel"
-  },
-  "part_name": {
-   "book": "Buch",
-   "uvk": "Anhang UV-K1 / UV-K5 V3",
-   "man": "Anhang Handbücher",
-   "pro": "Anhang UV-K10 Pro"
-  },
-  "part_ver": {
-   "book": "Buch",
-   "uvk": "Anhang UV-K1 / UV-K5 V3",
-   "man": "Anhang Handbücher",
-   "pro": "Anhang UV-K10 Pro"
-  },
-  "levels": {
-   "1": "Einsteiger",
-   "2": "Fortgeschrittene",
-   "3": "Experten"
-  },
-  "page": [
-   [
-    "\"Niveau \"",
-    "\"Stufe \""
-   ],
-   [
-    "f\"Fiche {",
-    "f\"Blatt {"
-   ],
-   [
-    "Guide d'écoute radio · Fiche {STATE['num']} : ",
-    "Hörfunk-Leitfaden · Blatt {STATE['num']}: "
-   ],
-   [
-    "\"Guide d'écoute radio\"",
-    "\"Hörfunk-Leitfaden\""
-   ],
-   [
-    "novembre 2026",
-    "November 2026"
-   ],
-   [
-    "f\"Page {pno}\"",
-    "f\"Seite {pno}\""
-   ]
-  ],
-  "notes": "Persönliche Notizen",
-  "banner": "KI-generierte Illustration",
-  "outline_sheet": "Blatt"
- }
+"_aide": "Habillage des pages (en-tête, pied, chapitres, niveaux) par langue. Une langue absente garde le français. Les images traduites vont dans imgs_<lg>/ (anglais : imgs_en_all/), même nom de fichier que dans imgs/.",
+"en": {
+"chaps": {
+"1": [
+"Getting started",
+"Getting started"
+],
+"2": [
+"Bands",
+"Where to listen: the bands"
+],
+"3": [
+"Aviation",
+"Aviation"
+],
+"4": [
+"Sea",
+"Sea and inland waterways"
+],
+"5": [
+"Radiosondes",
+"Radiosondes and other frequencies"
+],
+"6": [
+"Emergencies",
+"Emergencies and safety"
+],
+"7": [
+"DATA modes",
+"DATA modes and images"
+],
+"8": [
+"Language",
+"Radio language: codes and conventions"
+],
+"R": [
+"Regulations",
+"Regulations and transmitting (by country)"
+],
+"K": [
+"UV-K1 / K5 V3",
+"UV-K1 / UV-K5 V3 and overlay apps"
+],
+"10": [
+"DIY",
+"DIY: antennas, radios, power"
+],
+"9": [
+"Going further",
+"Going further"
+],
+"M": [
+"Manuals",
+"Firmware manuals"
+],
+"L": [
+"Booklet",
+"Alternative firmwares"
+]
+},
+"kind": {
+"Livret": "Booklet",
+"Rubrique": "Section",
+"Annexe": "Annex",
+"Chapitre": "Chapter"
+},
+"part_name": {
+"book": "Book",
+"uvk": "UV-K1 / UV-K5 V3 Annex",
+"man": "Manuals Annex",
+"pro": "UV-K10 Pro Annex"
+},
+"part_ver": {
+"book": "Book",
+"uvk": "UV-K1 / UV-K5 V3 Annex",
+"man": "Manuals Annex",
+"pro": "UV-K10 Pro Annex"
+},
+"levels": {
+"1": "beginner",
+"2": "intermediate",
+"3": "advanced"
+},
+"page": [
+[
+"\"Niveau \"",
+"\"Level \""
+],
+[
+"f\"Fiche {",
+"f\"Sheet {"
+],
+[
+"Guide d'écoute radio · Fiche {STATE['num']} : ",
+"Radio Listening Guide · Sheet {STATE['num']}: "
+],
+[
+"\"Guide d'écoute radio\"",
+"\"Radio Listening Guide\""
+],
+[
+"novembre 2026",
+"November 2026"
+]
+],
+"notes": "Personal notes",
+"banner": "AI-generated illustration",
+"outline_sheet": "Sheet"
+},
+"pt": {
+"chaps": {
+"1": [
+"Primeiros passos",
+"Primeiros passos"
+],
+"2": [
+"Bandas",
+"Onde ouvir: as bandas"
+],
+"3": [
+"Aviação",
+"Aviação"
+],
+"4": [
+"Mar",
+"Mar e vias navegáveis"
+],
+"5": [
+"Radiossondas",
+"Radiossondas e outras frequências"
+],
+"6": [
+"Socorro",
+"Socorro e segurança"
+],
+"7": [
+"Modos DATA",
+"Modos DATA e imagens"
+],
+"8": [
+"Linguagem",
+"Linguagem rádio: códigos e convenções"
+],
+"R": [
+"Regulamentação",
+"Regulamentação e emissão (por país)"
+],
+"K": [
+"UV-K1 / K5 V3",
+"UV-K1 / UV-K5 V3 e aplicações overlay"
+],
+"10": [
+"DIY",
+"DIY: antenas, rádios, alimentação"
+],
+"9": [
+"Ir mais longe",
+"Ir mais longe"
+],
+"M": [
+"Manuais",
+"Manuais dos firmwares"
+],
+"L": [
+"Livrete",
+"Firmwares alternativos"
+]
+},
+"kind": {
+"Livret": "Livrete",
+"Rubrique": "Rubrica",
+"Annexe": "Anexo",
+"Chapitre": "Capítulo"
+},
+"part_name": {
+"book": "Livro",
+"uvk": "Anexo UV-K1 / UV-K5 V3",
+"man": "Anexo Manuais",
+"pro": "Anexo UV-K10 Pro"
+},
+"part_ver": {
+"book": "Livro",
+"uvk": "Anexo UV-K1 / UV-K5 V3",
+"man": "Anexo Manuais",
+"pro": "Anexo UV-K10 Pro"
+},
+"levels": {
+"1": "principiante",
+"2": "intermédio",
+"3": "avançado"
+},
+"page": [
+[
+"\"Niveau \"",
+"\"Nível \""
+],
+[
+"f\"Fiche {",
+"f\"Ficha {"
+],
+[
+"Guide d'écoute radio · Fiche {STATE['num']} : ",
+"Guia de escuta de rádio · Ficha {STATE['num']}: "
+],
+[
+"\"Guide d'écoute radio\"",
+"\"Guia de escuta de rádio\""
+],
+[
+"novembre 2026",
+"novembro de 2026"
+],
+[
+"f\"Page {pno}\"",
+"f\"Página {pno}\""
+]
+],
+"notes": "Notas pessoais",
+"banner": "Ilustração gerada por IA",
+"outline_sheet": "Ficha"
+},
+"de": {
+"chaps": {
+"1": [
+"Erste Schritte",
+"Erste Schritte"
+],
+"2": [
+"Bänder",
+"Wo hören: die Bänder"
+],
+"3": [
+"Luftfahrt",
+"Luftfahrt"
+],
+"4": [
+"See",
+"See und Wasserstraßen"
+],
+"5": [
+"Radiosonden",
+"Radiosonden und weitere Frequenzen"
+],
+"6": [
+"Notfall",
+"Notfall und Sicherheit"
+],
+"7": [
+"DATA-Betrieb",
+"DATA-Betriebsarten und Bilder"
+],
+"8": [
+"Sprache",
+"Funksprache: Codes und Konventionen"
+],
+"R": [
+"Vorschriften",
+"Vorschriften und Senden (je nach Land)"
+],
+"K": [
+"UV-K1 / K5 V3",
+"UV-K1 / UV-K5 V3 und Overlay-Apps"
+],
+"10": [
+"DIY",
+"DIY: Antennen, Radios, Versorgung"
+],
+"9": [
+"Weiterführend",
+"Weiterführend"
+],
+"M": [
+"Handbücher",
+"Handbücher der Firmwares"
+],
+"L": [
+"Heft",
+"Alternative Firmwares"
+]
+},
+"kind": {
+"Livret": "Heft",
+"Rubrique": "Rubrik",
+"Annexe": "Anhang",
+"Chapitre": "Kapitel"
+},
+"part_name": {
+"book": "Buch",
+"uvk": "Anhang UV-K1 / UV-K5 V3",
+"man": "Anhang Handbücher",
+"pro": "Anhang UV-K10 Pro"
+},
+"part_ver": {
+"book": "Buch",
+"uvk": "Anhang UV-K1 / UV-K5 V3",
+"man": "Anhang Handbücher",
+"pro": "Anhang UV-K10 Pro"
+},
+"levels": {
+"1": "Einsteiger",
+"2": "Fortgeschrittene",
+"3": "Experten"
+},
+"page": [
+[
+"\"Niveau \"",
+"\"Stufe \""
+],
+[
+"f\"Fiche {",
+"f\"Blatt {"
+],
+[
+"Guide d'écoute radio · Fiche {STATE['num']} : ",
+"Hörfunk-Leitfaden · Blatt {STATE['num']}: "
+],
+[
+"\"Guide d'écoute radio\"",
+"\"Hörfunk-Leitfaden\""
+],
+[
+"novembre 2026",
+"November 2026"
+],
+[
+"f\"Page {pno}\"",
+"f\"Seite {pno}\""
+]
+],
+"notes": "Persönliche Notizen",
+"banner": "KI-generierte Illustration",
+"outline_sheet": "Blatt"
+},
+"nl": {
+"chaps": {
+"1": [
+"Eerste stappen",
+"Eerste stappen"
+],
+"2": [
+"Banden",
+"Waar luisteren: de banden"
+],
+"3": [
+"Luchtvaart",
+"Luchtvaart"
+],
+"4": [
+"Zee",
+"Zee en binnenwateren"
+],
+"5": [
+"Radiosondes",
+"Radiosondes en andere frequenties"
+],
+"6": [
+"Noodgevallen",
+"Noodgevallen en veiligheid"
+],
+"7": [
+"DATA-modi",
+"DATA-modi en beelden"
+],
+"8": [
+"Radiotaal",
+"Radiotaal: codes en afspraken"
+],
+"R": [
+"Regelgeving",
+"Regelgeving en zenden (per land)"
+],
+"K": [
+"UV-K1 / K5 V3",
+"UV-K1 / UV-K5 V3 en overlay-apps"
+],
+"10": [
+"DIY",
+"DIY: antennes, radio's, voeding"
+],
+"9": [
+"Verder gaan",
+"Verder gaan"
+],
+"M": [
+"Handleidingen",
+"Handleidingen van de firmwares"
+],
+"L": [
+"Boekje",
+"Alternatieve firmwares"
+]
+},
+"kind": {
+"Livret": "Boekje",
+"Rubrique": "Rubriek",
+"Annexe": "Bijlage",
+"Chapitre": "Hoofdstuk"
+},
+"part_name": {
+"book": "Boek",
+"uvk": "Bijlage UV-K1 / UV-K5 V3",
+"man": "Bijlage Handleidingen",
+"pro": "Bijlage UV-K10 Pro"
+},
+"part_ver": {
+"book": "Boek",
+"uvk": "Bijlage UV-K1 / UV-K5 V3",
+"man": "Bijlage Handleidingen",
+"pro": "Bijlage UV-K10 Pro"
+},
+"levels": {
+"1": "Beginner",
+"2": "Gevorderd",
+"3": "Expert"
+},
+"page": [
+[
+"\"Niveau \"",
+"\"Niveau \""
+],
+[
+"f\"Fiche {",
+"f\"Blad {"
+],
+[
+"Guide d'écoute radio · Fiche {STATE['num']} : ",
+"Radioluistergids · Blad {STATE['num']}: "
+],
+[
+"\"Guide d'écoute radio\"",
+"\"Radioluistergids\""
+],
+[
+"novembre 2026",
+"november 2026"
+],
+[
+"f\"Page {pno}\"",
+"f\"Pagina {pno}\""
+]
+],
+"notes": "Persoonlijke notities",
+"banner": "Illustratie gegenereerd door AI",
+"outline_sheet": "Blad"
+}
 }
