@@ -7895,6 +7895,10 @@
 "<b>La loi.</b> Comme pour l'ACARS, écouter est toléré, mais le contenu des messages relève du secret des correspondances : ne publie ni ne partage ce que tu décodes, à part les positions déjà publiques.",
 "<b>Das Gesetz.</b> Wie bei ACARS wird das Hören geduldet, aber der Inhalt der Nachrichten unterliegt dem Fernmeldegeheimnis: Veröffentliche oder teile nicht, was du dekodierst, abgesehen von bereits öffentlichen Positionen."
 ],
+"2bef877637dd": [
+"4 : décalage à zéro",
+"4: Versatz auf null"
+],
 "2bf1beb16990": [
 "Libres : celui d'origine et des variantes plus complètes (par exemple celui de DiSlord pour les modèles H et H4), mises à jour par USB",
 "Frei: die ursprüngliche und vollständigere Varianten (zum Beispiel die von DiSlord für die Modelle H und H4), Updates über USB"
@@ -13478,6 +13482,10 @@
 "4ba0196da2dd": [
 "3. Soulève au bord inférieur du boîtier, entre le châssis plastique et le dos métallique intérieur.",
 "3. Hebe am unteren Gehäuserand an, zwischen dem Kunststoffchassis und der inneren Metallrückwand."
+],
+"4bc5843b8297": [
+"Liste, puis un pavé par application : BandScan, FLEX RX, Horus RX, CW Tx Rx (émission), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun, Sonde DFM17",
+"Liste, dann ein Kasten pro App: BandScan, FLEX RX, Horus RX, CW Tx Rx (Senden), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun, Sonde DFM17"
 ],
 "4bd13ad4b46b": [
 "5,7",

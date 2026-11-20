@@ -8379,6 +8379,10 @@
 "<b>UV-K1 et UV-K5 V3</b> et leurs firmwares open source (Fusion, Service, Brass, Falcon, Sonic, GOGUFW) : écoute VHF/UHF, HF avec le Si4732, applications embarquées. Voir la fiche 3 et l'annexe UV-K1 / UV-K5 V3 (fiches K01 à K19).",
 "<b>UV-K1 and UV-K5 V3</b> and their open-source firmwares (Fusion, Service, Brass, Falcon, Sonic, GOGUFW): VHF/UHF listening, HF with the Si4732, built-in applications. See sheet 3 and the UV-K1 / UV-K5 V3 annex (sheets K01 to K19)."
 ],
+"2bef877637dd": [
+"4 : décalage à zéro",
+"4: offset to zero"
+],
 "2bf1beb16990": [
 "Libres : celui d'origine et des variantes plus complètes (par exemple celui de DiSlord pour les modèles H et H4), mises à jour par USB",
 "Free: the original one and more complete variants (for example DiSlord's for the H and H4 models), updated over USB"
@@ -14478,6 +14482,10 @@
 "4ba0196da2dd": [
 "3. Soulève au bord inférieur du boîtier, entre le châssis plastique et le dos métallique intérieur.",
 "3. Pry up at the bottom edge of the case, between the plastic chassis and the inner metal back."
+],
+"4bc5843b8297": [
+"Liste, puis un pavé par application : BandScan, FLEX RX, Horus RX, CW Tx Rx (émission), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun, Sonde DFM17",
+"List, then one card per application: BandScan, FLEX RX, Horus RX, CW Tx Rx (transmit), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun, Sonde DFM17"
 ],
 "4bd13ad4b46b": [
 "5,7",
