@@ -273,3 +273,11 @@
 - Couvertures : cover_img_pt.png (OBR_COVER_IMG=1 tools/covers_all.py Pt …) et covers/cover_epub_overlay_pt.png, dans le dossier de travail.
 - Liens : AIO 1575 vérifiés, 0 faux, 0 cassé ; T1 1004 ; T2 34 ; T4 14. Aucune mise à jour de firmware, d'application ou d'UV Studio depuis la génération Fr / En.
 - Couverture des livrets anglais (tr/en.py) remise à jour pour la V7 ; le zip En déjà envoyé a encore l'ancienne phrase (« V4.0, sheets A17 to A21b ») en page 2 du T3.
+
+## 20/11/2026 — Version allemande V7.0
+- Traduction allemande (tutoiement, « Blatt / Blätter », titre « Hörfunk-Leitfaden ») : 58 lots fusionnés dans tr/book/de.json, puis petits textes restés en français (plages « à », « ou », portes logiques), titres courts du sommaire, textes propres aux tomes.
+- Chaîne ouverte à l'allemand : `bash tools/build_release_v7.sh V7.0 SORTIE --lg de`, puis `tools/kit_build.py SORTIE de` et `tools/kit_firmwares.py SORTIE de`. Kit : Frequenzen/ (OBR_Frequenzen_*.csv, OBR_Baender.csv, tr/book/kit_freq_de.json), LIESMICH.txt, LIESMICH-firmwares.txt. Couvertures : cover_img_de.png et covers/cover_epub_overlay_de.png dans le dossier de travail. Images : les anglaises (imgs_en_all).
+- tr_book.py : en allemand « bis » est une plage (« Blätter 52 bis 64 »), « des », « du », « ton » ne signalent plus un texte français, « S. » pour les numéros de page du sommaire ; entrées « (application overlay) » de l'index traduites (de, en, pt). build_tr.py : crédits V7 du livret Overlay traduits (le T3 portugais, et sans doute l'anglais, ont encore « Applications de Fusion : … » en français).
+- Relevé du 20/11 : SMS for fun 2.3 (fusion-community) dans K16 ; Falcon 4.0.0 republié (menu des applis : choix par numéro) dans K11 et le kit ; historique AltFw au 20 novembre. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw.
+- Liens : AIO 1574 vérifiés, 0 faux, 0 cassé ; T1 1001 ; T2 34 ; T4 14. DeOpenBookRadio-V7.0.zip : 164 Mo, Kit 28,4 Mo.
+- Les zips Fr, En, Pt déjà envoyés n'ont pas le relevé du 20/11 ; le Pt a aussi en français les pages des tomes (« Les quatre tomes »), les titres courts du sommaire et les entrées d'index des applis (corrigés dans les sources depuis).

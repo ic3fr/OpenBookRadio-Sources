@@ -36,7 +36,7 @@ for i, pg in enumerate(pk.pages):
                 txt += c["text"]; last = c
         except Exception:
             txt = ""
-        mp = re.fullmatch(r"\s*p\.\s*(\d+)\s*", txt)
+        mp = re.fullmatch(r"\s*[pS]\.\s*(\d+)\s*", txt)
         if mp:  # numéro de page du sommaire ou de l'index : doit être le numéro imprimé en bas de la page visée
             if foot.get(t) == int(mp.group(1)): ok += 1
             else: bad.append((i + 1, txt.strip(), t + 1, "pied de page %s" % foot.get(t)))
