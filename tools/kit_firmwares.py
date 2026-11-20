@@ -202,6 +202,16 @@ EN = ["Firmwares, applications, CHIRP modules and tools to flash without Interne
       "  Karina (github.com/autumn1rain/karina-v3-k1). Their CHIRP modules found in the repositories are in CHIRP/.",
       "Contributor apps (fusion-community): no license, so not redistributed; install them online from UV Studio.",
       "Before flashing: back up the calibration (UV Studio, Calibration) and read the firmware's sheet.", "", "Origin of the files:"]
+DE = ["Firmwares, Apps, CHIRP-Module und Werkzeuge zum Flashen ohne Internet (Blätter 8, 9, K03 und K08 bis K16 des Buches).",
+      "Nur die vom Buch beschriebene Version, die neueste zum Erstellungsdatum: ältere Versionen bleiben in den Repositories der Autoren.",
+      "So kopiert, wie die Autoren sie veröffentlichen, unter Apache-2.0-Lizenz (Dateien LICENSE und NOTICE in jedem Ordner) oder unter der GPL mit dem Lizenztext (deltafw mit den Quellen des Tags, CHIRP-Treiber von F4HWN). Die .bin von deltafw stammt aus dem Pack von Dim0s.",
+      "SHA-256-Prüfsummen: SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt unter Linux).",
+      "Nicht enthalten: Werksfirmwares und Logo von Quansheng (geschützt), Firmwares für UV-K5 V1 / K6, Entwicklungsversionen, Spiele.",
+      "Nur in den GitHub-Releases veröffentlicht, herunterzuladen, solange das Internet funktioniert, und hier abzulegen:",
+      "  GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Brass NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",
+      "  Karina (github.com/autumn1rain/karina-v3-k1). Ihre CHIRP-Module aus den Repositories liegen in CHIRP/.",
+      "Apps der Mitwirkenden (fusion-community): ohne Lizenz, daher nicht weitergegeben; sie werden online über UV Studio installiert.",
+      "Vor dem Flashen: Sichere die Kalibrierung (UV Studio, Calibration) und lies das Blatt der Firmware.", "", "Herkunft der Dateien:"]
 PT = ["Firmwares, aplicações, módulos CHIRP e ferramentas para gravar sem Internet (fichas 8, 9, K03 e K08 a K16 do livro).",
       "Só a versão descrita pelo livro, a última publicada à data da sua geração: as versões antigas ficam nos repositórios dos autores.",
       "Copiados tal como publicados pelos autores, sob licença Apache 2.0 (ficheiros LICENSE e NOTICE em cada pasta), ou sob GPL com o texto da licença (deltafw com as fontes da tag, controlador CHIRP do F4HWN). O .bin do deltafw vem do pack de Dim0s.",
@@ -212,10 +222,10 @@ PT = ["Firmwares, aplicações, módulos CHIRP e ferramentas para gravar sem Int
       "  Karina (github.com/autumn1rain/karina-v3-k1). Os seus módulos CHIRP presentes nos repositórios estão em CHIRP/.",
       "Aplicações dos colaboradores (fusion-community): sem licença, por isso não redistribuídas; instalam-se online a partir do UV Studio.",
       "Antes de gravar: guarda a calibração (UV Studio, Calibration) e lê a ficha do firmware.", "", "Origem dos ficheiros:"]
-txt = FR if LG == "fr" else PT if LG == "pt" else EN
+txt = FR if LG == "fr" else PT if LG == "pt" else DE if LG == "de" else EN
 for dossier, repo, rv, n in SRC:
-    txt.append(f"  {dossier} : github.com/{repo}, révision {rv}, {n} fichiers" if LG == "fr" else f"  {dossier}: github.com/{repo}, revisão {rv}, {n} ficheiros" if LG == "pt" else f"  {dossier}: github.com/{repo}, revision {rv}, {n} files")
-name = {"fr": "LISEZMOI-firmwares.txt", "pt": "LEIA-ME-firmwares.txt"}.get(LG, "README-firmwares.txt")
+    txt.append(f"  {dossier} : github.com/{repo}, révision {rv}, {n} fichiers" if LG == "fr" else f"  {dossier}: github.com/{repo}, revisão {rv}, {n} ficheiros" if LG == "pt" else f"  {dossier}: github.com/{repo}, Revision {rv}, {n} Dateien" if LG == "de" else f"  {dossier}: github.com/{repo}, revision {rv}, {n} files")
+name = {"fr": "LISEZMOI-firmwares.txt", "pt": "LEIA-ME-firmwares.txt", "de": "LIESMICH-firmwares.txt"}.get(LG, "README-firmwares.txt")
 open(os.path.join(KIT, name), "w", encoding="utf-8").write("\n".join(txt) + "\n")
 tot = sum(os.path.getsize(os.path.join(r, f)) for r, _, fs in os.walk(KIT) for f in fs)
 print("ok", KIT, len(lines), "fichiers ajoutés,", round(tot / 1e6, 1), "Mo pour tout le Kit")

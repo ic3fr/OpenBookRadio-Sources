@@ -24,6 +24,7 @@ M = {  # mode : (couleur, libellé fr, libellé en, fréquences en kHz)
 }
 ORDER = ["CW", "FT8", "FT4", "WSPR", "IBP", "BLU", "SSTV", "URG"]
 dec = "." if LANG == "en" else ","
+DEL = {"CW QRP (IARU)": "CW QRP (IARU)", "Balises IBP": "IBP-Baken", "BLU QRP (IARU)": "SSB QRP (IARU)", "Urgence (IARU)": "Notfunk (IARU)"}
 PTL = {"CW QRP (IARU)": "CW QRP (IARU)", "Balises IBP": "Balizas IBP", "BLU QRP (IARU)": "BLU QRP (IARU)", "Urgence (IARU)": "Emergência (IARU)"}
 
 
@@ -54,7 +55,7 @@ for r, (name, lo, hi) in enumerate(BANDS):
         ty = y + (0.13 + 0.14 * step) if up else y - (0.15 + 0.14 * step)
         ax.plot([x, x], [y + (0.09 if up else -0.09), ty - (0.03 if up else -0.03)], color=col, lw=0.4)
         ax.text(x, ty, fmt(f), ha="center", va="bottom" if up else "top", fontsize=5.2, color=col, fontweight="bold", path_effects=halo)
-hs = [plt.Line2D([], [], color=M[k][0], lw=2.2, label=M[k][1] if LANG == "fr" else PTL.get(M[k][1], M[k][1]) if LANG == "pt" else M[k][2]) for k in ORDER]
-hs.append(plt.Line2D([], [], color="w", label="kHz, dial en USB" if LANG == "fr" else "kHz, dial em USB" if LANG == "pt" else "kHz, USB dial"))
+hs = [plt.Line2D([], [], color=M[k][0], lw=2.2, label=M[k][1] if LANG == "fr" else PTL.get(M[k][1], M[k][1]) if LANG == "pt" else DEL.get(M[k][1], M[k][2]) if LANG == "de" else M[k][2]) for k in ORDER]
+hs.append(plt.Line2D([], [], color="w", label="kHz, dial en USB" if LANG == "fr" else "kHz, dial em USB" if LANG == "pt" else "kHz, Skala in USB" if LANG == "de" else "kHz, USB dial"))
 fig.legend(handles=hs, loc="lower center", ncol=4, fontsize=6.0, frameon=False, bbox_to_anchor=(0.53, 0.0), handlelength=1.4, columnspacing=1.4)
 fig.savefig(OUT, facecolor="white"); print("ok", OUT)

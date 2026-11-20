@@ -163,6 +163,14 @@ if LANG == "pt":
 <div class="note"><p><b>Receção ou emissão.</b> Cada aplicação tem a menção <b>«Só receção»</b> ou <b>«EMITE: licença necessária»</b>. Num leitor a cores, o quadro do ecrã é verde (receção) ou vermelho (emissão). As aplicações que emitem exigem um indicativo de radioamador ou um uso autorizado.</p></div>
 <p><b>Teclas.</b> {rl2x(TT(c15.CAP))}</p>
 <p class="small">Versão {VER} · Gratuito, não comercial, não vender · licença Creative Commons BY-NC-SA 4.0. Autor do guia: Aymeric (ic3ric4), documentação redigida com a ajuda de uma IA. Aplicações e logótipos: F4HWN e os autores citados.</p>"""
+elif LANG == "de":
+    pres = f"""<h1>Heft: die Overlay-Apps</h1>
+<p><b>OpenBookRadio · Hörfunk-Leitfaden</b></p>
+<p>UV-K1 · UV-K5 V3 — alle Overlay-Apps von F4HWN Fusion v7 und aus der Community, mit Bildschirm, Tasten und Aufgabe.</p>
+<p>Auszug aus dem Anhang UV-K1 / UV-K5 V3 des „Hörfunk-Leitfadens“ (OpenBookRadio): Blatt K16. Die genannten Blattnummern beziehen sich auf das vollständige Buch (PDF).</p>
+<div class="note"><p><b>Empfang oder Senden.</b> Jede App trägt den Hinweis <b>„Nur Empfang“</b> oder <b>„SENDET: Lizenz erforderlich“</b>. Auf einem Farb-E-Reader ist der Bildschirmrahmen grün (Empfang) oder rot (Senden). Apps, die senden, erfordern ein Amateurfunkrufzeichen oder eine erlaubte Nutzung.</p></div>
+<p><b>Tasten.</b> {rl2x(TT(c15.CAP))}</p>
+<p class="small">Version {VER} · Kostenlos, nicht kommerziell, nicht verkaufen · Lizenz Creative Commons BY-NC-SA 4.0. Autor des Leitfadens: Aymeric (ic3ric4), Dokumentation mit Hilfe einer KI verfasst. Apps und Logos: F4HWN und die genannten Autoren.</p>"""
 elif EN:
     pres = f"""<h1>Booklet: the overlay applications</h1>
 <p><b>OpenBookRadio · Radio Listening Guide</b></p>

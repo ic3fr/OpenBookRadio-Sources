@@ -232,12 +232,17 @@ def install(lib, lg, miss):
         lib.MAN_T = {"ANNEX": "ANEXO", "T1": "MANUAIS", "T2": "FIRMWARES", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
                      "SUB2": "TUTORIAIS: ANTENA TARSAT · PLACA IOTCU SI4732", "TAG": "Os manuais e tutoriais originais, em português",
                      "LIC2": "a usar com o livro Guia de escuta de rádio · Gratuito, proibida a venda · CC BY-NC-SA 4.0"}
+    if lg == "de":
+        lib.MAN_T = {"ANNEX": "ANHANG", "T1": "HANDBÜCHER", "T2": "FIRMWARES", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
+                     "SUB2": "ANLEITUNGEN: TARSAT-ANTENNE · IOTCU-PLATINE SI4732", "TAG": "Die Originalhandbücher und -anleitungen, auf Deutsch",
+                     "LIC2": "zur Nutzung mit dem Buch Hörfunk-Leitfaden · Kostenlos, nicht verkaufen · CC BY-NC-SA 4.0"}
     DIRECT.append(_hook_direct(d, lg, code, miss))
     return tr
 
 
 FRW = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|des|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ton|ta|tes|pas)\b", re.I)
-SHEETW = {"en": ("Sheet", "sheet", "sheets", "and", "to"), "pt": ("Ficha", "ficha", "fichas", "e", "a")}
+SHEETW = {"en": ("Sheet", "sheet", "sheets", "and", "to"), "pt": ("Ficha", "ficha", "fichas", "e", "a"),
+          "de": ("Blatt", "Blatt", "Blätter", "und", "bis")}
 
 
 def _hook_direct(d, lg, code, miss):

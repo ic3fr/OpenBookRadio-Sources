@@ -10,12 +10,12 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 SRC, OUT, VER = sys.argv[1:4]
 LG = sys.argv[4] if len(sys.argv) > 4 else "fr"   # fr, en ou pt
-EN = LG == "en"; PT = LG == "pt"
-W_ = "Sheet " if EN else "Ficha " if PT else "Fiche "
+EN = LG == "en"; PT = LG == "pt"; DE = LG == "de"
+W_ = "Sheet " if EN else "Ficha " if PT else "Blatt " if DE else "Fiche "
 
 
-def T(fr, en, pt):
-    return en if EN else pt if PT else fr
+def T(fr, en, pt, de=None):
+    return en if EN else pt if PT else de if DE else fr
 pdfmetrics.registerFont(TTFont("DV", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
 pdfmetrics.registerFont(TTFont("DV-B", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"))
 r = pypdf.PdfReader(SRC); o = {}
@@ -61,6 +61,14 @@ if PT:
            ("Ficha 28 ", False, "Frequências de emergência"),
            ("Ficha 29 ", False, "Balizas de socorro"),
            ("Ficha 51 ", False, "Morse, alfabeto, códigos Q e CB, prefixos")]
+if DE:
+    SEL = [("Blatt 1 ", True, "Wellen, Ausbreitung und Antennen (erste Seite: das Spektrum und die Karte)"),
+           ("Blatt 6 ", False, "Ein Signal sichtbar machen: die Methode und die 100 Signale"),
+           ("Blatt 11 ", False, "Amateurfunkbänder"),
+           ("Blatt 12 · Rundfunkbänder", False, "Rundfunkbänder, Region 1 (Europa, Afrika)"),
+           ("Blatt 28 ", False, "Notfrequenzen"),
+           ("Blatt 29 ", False, "Notfunkbaken"),
+           ("Blatt 51 ", False, "Morse, Alphabet, Q- und CB-Codes, Präfixe")]
 pages, rows = [], []
 for pre, fo, lab in SEL:
     k, pp = span(pre, fo); n = pre[len(W_):].split(" ·")[0].strip()
@@ -68,17 +76,17 @@ for pre, fo, lab in SEL:
 NAVY = colors.HexColor("#0B2A4A")
 b = io.BytesIO(); c = canvas.Canvas(b, pagesize=A4); W, H = A4
 c.setFillColor(NAVY); c.rect(0, H - 60 * mm, W, 60 * mm, stroke=0, fill=1)
-c.setFillColor(colors.white); c.setFont("DV-B", 26); c.drawString(20 * mm, H - 30 * mm, T("L'essentiel à imprimer", "The essentials to print", "O essencial para imprimir"))
-c.setFont("DV", 12); c.drawString(20 * mm, H - 40 * mm, T("Guide d'écoute radio · OpenBookRadio", "Radio Listening Guide · OpenBookRadio", "Guia de escuta de rádio · OpenBookRadio"))
+c.setFillColor(colors.white); c.setFont("DV-B", 26); c.drawString(20 * mm, H - 30 * mm, T("L'essentiel à imprimer", "The essentials to print", "O essencial para imprimir", "Das Wichtigste zum Ausdrucken"))
+c.setFont("DV", 12); c.drawString(20 * mm, H - 40 * mm, T("Guide d'écoute radio · OpenBookRadio", "Radio Listening Guide · OpenBookRadio", "Guia de escuta de rádio · OpenBookRadio", "Hörfunk-Leitfaden · OpenBookRadio"))
 c.setFillColor(colors.HexColor("#C9D6E4")); c.setFont("DV", 9.5)
-c.drawString(20 * mm, H - 49 * mm, T(f"{len(pages)} pages à afficher au-dessus du bureau, pour le jour où il n'y a plus d'écran.", f"{len(pages)} pages to put up above the desk, for the day there are no more screens.", f"{len(pages)} páginas para afixar por cima da secretária, para o dia em que já não houver ecrãs."))
+c.drawString(20 * mm, H - 49 * mm, T(f"{len(pages)} pages à afficher au-dessus du bureau, pour le jour où il n'y a plus d'écran.", f"{len(pages)} pages to put up above the desk, for the day there are no more screens.", f"{len(pages)} páginas para afixar por cima da secretária, para o dia em que já não houver ecrãs.", f"{len(pages)} Seiten zum Aufhängen über dem Schreibtisch, für den Tag, an dem es keine Bildschirme mehr gibt."))
 c.setFillColor(NAVY); c.setFont("DV-B", 12); y = H - 78 * mm
-c.drawString(20 * mm, y, T("Ce qu'il y a dedans, et d'où ça vient", "What is inside, and where it comes from", "O que tem lá dentro, e de onde vem")); y -= 10 * mm
+c.drawString(20 * mm, y, T("Ce qu'il y a dedans, et d'où ça vient", "What is inside, and where it comes from", "O que tem lá dentro, e de onde vem", "Was drin ist und woher es kommt")); y -= 10 * mm
 for n, lab, k in rows:
     c.setFillColor(colors.HexColor("#FF8A3D")); c.roundRect(20 * mm, y - 2.2 * mm, 21 * mm, 7 * mm, 1.5 * mm, stroke=0, fill=1)
     c.setFillColor(colors.white); c.setFont("DV-B", 9.5); c.drawCentredString(30.5 * mm, y, W_ + n)
     c.setFillColor(NAVY); c.setFont("DV", 10.5); c.drawString(45 * mm, y, lab)
-    c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 9); c.drawRightString(W - 20 * mm, y, f"{k} " + T("page", "page", "página") + ("s" if k > 1 else ""))
+    c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 9); c.drawRightString(W - 20 * mm, y, f"{k} " + (("Seiten" if k > 1 else "Seite") if DE else T("page", "page", "página") + ("s" if k > 1 else "")))
     y -= 11 * mm
 c.setFillColor(colors.HexColor("#2A213F")); c.setFont("DV", 9.5); y -= 4 * mm
 for line in (["Each page shows its sheet number at the bottom: find the rest, the explanations and the cross-references",
@@ -87,14 +95,17 @@ for line in (["Each page shows its sheet number at the bottom: find the rest, th
              ["Cada página tem em baixo o número da sua ficha: encontra o resto, as explicações e as remissões",
               "no livro completo (PtOpenBookRadioAIO ou PtOpenBookRadioLiteT1, mesmo número de ficha).",
               "Conselho: imprime a cores se possível, senão em tons de cinzento; as tabelas continuam legíveis."] if PT else
+             ["Jede Seite trägt unten die Nummer ihres Blattes: Den Rest, die Erklärungen und die Verweise findest du",
+              "im vollständigen Buch (DeOpenBookRadioAIO oder DeOpenBookRadioLiteT1, gleiche Blattnummer).",
+              "Tipp: Drucke wenn möglich in Farbe, sonst in Graustufen; die Tabellen bleiben lesbar."] if DE else
              ["Chaque page porte en bas le numéro de sa fiche : retrouve la suite, les explications et les renvois",
               "dans le livre complet (FrOpenBookRadioAIO ou FrOpenBookRadioLiteT1, même numéro de fiche).",
               "Conseil : imprime en couleur si possible, sinon en niveaux de gris ; les tableaux restent lisibles."]):
     c.drawString(20 * mm, y, line); y -= 5.5 * mm
 c.setStrokeColor(colors.HexColor("#C9D6E4")); c.line(20 * mm, 18 * mm, W - 20 * mm, 18 * mm)
 c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 7.5)
-c.drawString(20 * mm, 12 * mm, T("Version", "Version", "Versão") + f" {VER} · " + T("novembre 2026", "November 2026", "novembro de 2026") + " · ic3ric4 (ic3fr)")
-c.drawRightString(W - 20 * mm, 12 * mm, T("Gratuit, non commercial, ne pas vendre", "Free, non-commercial, not for sale", "Gratuito, não comercial, não vender") + " · CC BY-NC-SA 4.0")
+c.drawString(20 * mm, 12 * mm, T("Version", "Version", "Versão", "Version") + f" {VER} · " + T("novembre 2026", "November 2026", "novembro de 2026", "November 2026") + " · ic3ric4 (ic3fr)")
+c.drawRightString(W - 20 * mm, 12 * mm, T("Gratuit, non commercial, ne pas vendre", "Free, non-commercial, not for sale", "Gratuito, não comercial, não vender", "Kostenlos, nicht kommerziell, nicht verkaufen") + " · CC BY-NC-SA 4.0")
 c.showPage(); c.save()
 w = pypdf.PdfWriter(); w.add_page(pypdf.PdfReader(io.BytesIO(b.getvalue())).pages[0])
 for p in pages:
@@ -102,6 +113,6 @@ for p in pages:
     if "/Annots" in pg:  # on garde les liens web ; les renvois vers des fiches absentes de cette sélection sont retirés
         keep = [a for a in pg["/Annots"] if a.get_object().get("/A", {}).get("/S") == "/URI"]
         pg[pypdf.generic.NameObject("/Annots")] = pypdf.generic.ArrayObject(keep)
-w.add_metadata({"/Title": "OpenBookRadio - " + T("L'essentiel à imprimer", "The essentials to print", "O essencial para imprimir"), "/Author": "ic3ric4 (ic3fr)"})
+w.add_metadata({"/Title": "OpenBookRadio - " + T("L'essentiel à imprimer", "The essentials to print", "O essencial para imprimir", "Das Wichtigste zum Ausdrucken"), "/Author": "ic3ric4 (ic3fr)"})
 w.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
 w.write(OUT); print("ok", OUT, "pages de fiches :", len(pages), [p + 1 for p in pages])
