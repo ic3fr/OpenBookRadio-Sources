@@ -62,7 +62,7 @@ if PT:
            ("Ficha 29 ", False, "Balizas de socorro"),
            ("Ficha 51 ", False, "Morse, alfabeto, códigos Q e CB, prefixos")]
 if DE:
-    SEL = [("Blatt 1 ", True, "Wellen, Ausbreitung und Antennen (erste Seite: das Spektrum und die Karte)"),
+    SEL = [("Blatt 1 ", True, "Wellen, Ausbreitung, Antennen (Seite 1: Spektrum und Karte)"),
            ("Blatt 6 ", False, "Ein Signal sichtbar machen: die Methode und die 100 Signale"),
            ("Blatt 11 ", False, "Amateurfunkbänder"),
            ("Blatt 12 · Rundfunkbänder", False, "Rundfunkbänder, Region 1 (Europa, Afrika)"),

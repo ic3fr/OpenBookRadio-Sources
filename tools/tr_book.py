@@ -305,6 +305,11 @@ def _hook_direct(d, lg, code, miss):
                 return f0(self, x, y, trp(text), *a, **k)
             return g
         setattr(_cv.Canvas, name, mk(f0))
+    if lg == "de":   # numéros de page du sommaire : « p. 12 » devient « S. 12 »
+        _trp0 = trp
+        def trp(t):
+            u = _trp0(t)
+            return re.sub(r"(>)p\. (\d)", r"\1S. \2", u) if isinstance(u, str) else u
     return trp
 
 

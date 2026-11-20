@@ -717,7 +717,7 @@
 ],
 "03fed58bcbdc": [
 "1 nF à 10 µF",
-"1 nF à 10 µF"
+"1 nF bis 10 µF"
 ],
 "03ff2c850131": [
 "<b>Ce que ça change.</b> Le Si4732-A10 (Silicon Labs) <b>n'est pas dans l'UV-K1 d'origine</b>. Une carte de modification, comme celle d'IOTCU (site K1WEB), le pose <b>à la place de la puce FM BK1080</b> (fiche K04) : la radio reçoit alors les ondes longues, moyennes et courtes de 0,15 à 30 MHz en AM et en BLU, et la FM de 65 à 108 MHz, avec une <b>antenne séparée</b> pour les ondes courtes. La carte ajoute un préamplificateur (sensibilité annoncée meilleure que 0,16 µV, soit −123 dBm), un amplificateur audio, trois filtres, un quartz compensé en température, des protections et, selon la version, un module Bluetooth (fiche K18). Il faut le firmware F4HWN Si4732 d'IOTCU (fiche K15), ou Fusion avec l'application des utilisateurs HF Receiver (fiches K15 et K16). Le futur <b>UV-K10 Pro</b> doit avoir un Si4732 sans modification.",
@@ -921,7 +921,7 @@
 ],
 "056132033067": [
 "<a href=\"#m01\" color=\"#1A5FB4\"><u>M01</u></a> à <a href=\"#m04\" color=\"#1A5FB4\"><u>M04</u></a>, <a href=\"#m07\" color=\"#1A5FB4\"><u>M07</u></a>",
-"<a href=\"#m01\" color=\"#1A5FB4\"><u>M01</u></a> à <a href=\"#m04\" color=\"#1A5FB4\"><u>M04</u></a>, <a href=\"#m07\" color=\"#1A5FB4\"><u>M07</u></a>"
+"<a href=\"#m01\" color=\"#1A5FB4\"><u>M01</u></a> bis <a href=\"#m04\" color=\"#1A5FB4\"><u>M04</u></a>, <a href=\"#m07\" color=\"#1A5FB4\"><u>M07</u></a>"
 ],
 "056994061211": [
 "J-pole : stub / radiateur / total",
@@ -1289,7 +1289,7 @@
 ],
 "07b5cf8fc728": [
 "OFDM ou 4FSK",
-"OFDM ou 4FSK"
+"OFDM oder 4FSK"
 ],
 "07b85076f0ca": [
 "Pression",
@@ -1357,7 +1357,7 @@
 ],
 "08010b080e7f": [
 "~100 à 150 g",
-"~100 à 150 g"
+"~100 bis 150 g"
 ],
 "0804434df3ee": [
 "L'analyse du rythme (DEMON) compte les pales et les tours : elle reconnaît le navire",
@@ -2445,7 +2445,7 @@
 ],
 "0dfffe57458d": [
 "338, 366 à 369",
-"338, 366 à 369"
+"338, 366 bis 369"
 ],
 "0e072dea327d": [
 "Vue d'ensemble du « cœur de l'antenne » terminé.",
@@ -2653,7 +2653,7 @@
 ],
 "0f1f77f8e730": [
 "Cœur",
-"Cœur"
+"Kern"
 ],
 "0f2bccc3d08f": [
 "Entre dans la radio FM / revient au VFO.",
@@ -3717,7 +3717,7 @@
 ],
 "15c7d2b96e8a": [
 "NON-ET, NON-OU",
-"NON-ET, NON-OU"
+"NICHT-UND, NICHT-ODER"
 ],
 "15ca2010b89a": [
 "Noms et systèmes d'après les sites des projets, de mémoire pour une partie : vérifie la version et le système avant de remplir la clé. Tous ces logiciels sont gratuits ; la plupart sont libres.",
@@ -4377,7 +4377,7 @@
 ],
 "193ae771ca66": [
 "<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a> à <a href=\"#42\" color=\"#1A5FB4\"><u>42</u></a>",
-"<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a> à <a href=\"#42\" color=\"#1A5FB4\"><u>42</u></a>"
+"<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a> bis <a href=\"#42\" color=\"#1A5FB4\"><u>42</u></a>"
 ],
 "193d75459a58": [
 "Mon nom ou mon indicatif, et à qui je parle",
@@ -4557,7 +4557,7 @@
 ],
 "1a17ec764680": [
 "1 à 3 km",
-"1 à 3 km"
+"1 bis 3 km"
 ],
 "1a283d6a26f3": [
 "Décalage (shift)",
@@ -4665,7 +4665,7 @@
 ],
 "1a9ea5daf894": [
 "≈ 217 à 227 °C",
-"≈ 217 à 227 °C"
+"≈ 217 bis 227 °C"
 ],
 "1aa396fe86e8": [
 "Aucune (pas d'usage opérationnel courant)",
@@ -5049,7 +5049,7 @@
 ],
 "1c72d1644021": [
 "* ou EXIT",
-"* ou EXIT"
+"* oder EXIT"
 ],
 "1c77ccce1197": [
 "filière M4 avec son porte-filière ;",
@@ -5573,7 +5573,7 @@
 ],
 "1f1633f3c903": [
 "5 à 10 m",
-"5 à 10 m"
+"5 bis 10 m"
 ],
 "1f1d882cfb38": [
 "Radio check",
@@ -5893,7 +5893,7 @@
 ],
 "20fc519e9bf5": [
 "Et",
-"Et"
+"Und"
 ],
 "2109b6aa7f75": [
 "RF Log Lite est l'historique d'activité compact et économe en mémoire de GOGUFW. Il garde les 20 derniers événements analogiques RX / TX terminés et montre le nom du canal ou la fréquence du VFO, le sens, la durée MM:SS et l'âge. La liste est gardée seulement en mémoire vive et s'efface au redémarrage, ce qui évite d'écrire dans la mémoire flash externe.",
@@ -6449,7 +6449,7 @@
 ],
 "244b73223eff": [
 "SMOOTH ou RAW.",
-"SMOOTH ou RAW."
+"SMOOTH oder RAW."
 ],
 "246576ae679a": [
 "Analyseur d'impulsions pour un signal inconnu",
@@ -6745,7 +6745,7 @@
 ],
 "265792b1a030": [
 "GFSK ou FSK",
-"GFSK ou FSK"
+"GFSK oder FSK"
 ],
 "265972a08dca": [
 "Bande passante utilisée : 25 kHz Wide (large) ; 12,5 kHz Narrow (étroite).",
@@ -6949,7 +6949,7 @@
 ],
 "273e9bb6cedb": [
 "≈ 0,2 à 0,3 V",
-"≈ 0,2 à 0,3 V"
+"≈ 0,2 bis 0,3 V"
 ],
 "273ff405c3b1": [
 "OFF, sauf correspondant qui l'utilise",
@@ -7193,7 +7193,7 @@
 ],
 "287f6cb9f0b3": [
 "5 à 15 W",
-"5 à 15 W"
+"5 bis 15 W"
 ],
 "288515401c7a": [
 "canaux Bluetooth LE (2 MHz)",
@@ -7793,7 +7793,7 @@
 ],
 "2b9a845144fa": [
 "PMR446 ou CB",
-"PMR446 ou CB"
+"PMR446 oder CB"
 ],
 "2ba89da805de": [
 "VHF à UHF",
@@ -8201,7 +8201,7 @@
 ],
 "2e21b2cebf33": [
 "2 à 3 m",
-"2 à 3 m"
+"2 bis 3 m"
 ],
 "2e22d2b591c2": [
 "Brin vertical + 4 radiaux de λ/4 au minimum",
@@ -9837,7 +9837,7 @@
 ],
 "381c6330969e": [
 "NON-ET (NAND)",
-"NON-ET (NAND)"
+"NICHT-UND (NAND)"
 ],
 "3820287d292d": [
 "<b>Écouter malgré le ton</b> : la touche de moniteur ouvre le squelch pour tous les signaux, même sans le bon ton.",
@@ -10605,7 +10605,7 @@
 ],
 "3c9665580f2e": [
 "232 à 235",
-"232 à 235"
+"232 bis 235"
 ],
 "3c996de94499": [
 "Repère (anglais)",
@@ -11521,7 +11521,7 @@
 ],
 "4177066955c1": [
 ", ou ;  ·  / ou .",
-", ou ;  ·  / ou ."
+", oder ;  ·  / oder ."
 ],
 "4178e589075e": [
 "Position du récepteur et du point de mesure pour recouper une direction.",
@@ -11741,7 +11741,7 @@
 ],
 "42b39cd3e529": [
 "1 pF à 10 nF",
-"1 pF à 10 nF"
+"1 pF bis 10 nF"
 ],
 "42b6d26dfe54": [
 "M : fige la liste",
@@ -12161,7 +12161,7 @@
 ],
 "45205675e4db": [
 "30 à 60 m (100 à 200 ft)",
-"30 à 60 m (100 à 200 ft)"
+"30 bis 60 m (100 bis 200 ft)"
 ],
 "453f464a717c": [
 "Souffle (hiss)",
@@ -13045,7 +13045,7 @@
 ],
 "4a1b7e763133": [
 "100 ou 70 ms",
-"100 ou 70 ms"
+"100 oder 70 ms"
 ],
 "4a1de27367c0": [
 "10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82, puis × 10, × 100... Une valeur calculée se remplace par la plus proche, ou par deux résistances en série ou en parallèle",
@@ -13281,7 +13281,7 @@
 ],
 "4b1f3ea0726e": [
 "2. Où",
-"2. Où"
+"2. Wo"
 ],
 "4b2175c14488": [
 "430 - 440 MHz (plus large dans certains pays)",
@@ -14473,7 +14473,7 @@
 ],
 "51cc9d8a61eb": [
 "OU (OR)",
-"OU (OR)"
+"ODER (OR)"
 ],
 "51d8e5ed17a6": [
 "pratique",
@@ -14729,7 +14729,7 @@
 ],
 "5396dc641300": [
 "NON-OU (NOR)",
-"NON-OU (NOR)"
+"NICHT-ODER (NOR)"
 ],
 "53a0acfad593": [
 "_",
@@ -15153,7 +15153,7 @@
 ],
 "55d1e78c0cc2": [
 "FT114-43 ou FT140-43",
-"FT114-43 ou FT140-43"
+"FT114-43 oder FT140-43"
 ],
 "55d3e93e82db": [
 "Envoie du Morse à la main avec le PTT ou les touches latérales (fiches 51 et DIY18)",
@@ -15293,7 +15293,7 @@
 ],
 "5699f0c57f8d": [
 "0 à 9",
-"0 à 9"
+"0 bis 9"
 ],
 "56a0fd58b737": [
 "Baluns et ununs",
@@ -15417,7 +15417,7 @@
 ],
 "57726a5183d4": [
 "~800 à 900",
-"~800 à 900"
+"~800 bis 900"
 ],
 "577c4037b37b": [
 "Commençons par la variante la plus simple : un simple collier, avec une inclinaison d'élévation préréglée de 20°, qui ne demande qu'une vis M5 et son écrou. Lien vers le fichier STL : yadi.sk/d/EfJ1TYJD7IIb6Q. Cette variante suppose une fixation sur un trépied photo, et rien d'autre. Son avantage est sa simplicité : à part y visser à la colle la bague d'adaptation, elle ne demande rien de plus pour être prête.",
@@ -16393,11 +16393,11 @@
 ],
 "5c5e335571ec": [
 "350 à 380 °C",
-"350 à 380 °C"
+"350 bis 380 °C"
 ],
 "5c61ec6e56c7": [
 "9 à 18",
-"9 à 18"
+"9 bis 18"
 ],
 "5c638e657aac": [
 "<b>Comparer deux radios</b> : les niveaux, le bruit de fond et les valeurs LNA / PGA d'une UV-K5 V3 ou d'une UV-K1 (puce BK4829) ne se comparent pas à ceux des anciennes radios (puce BK4819) : chaque puce a son étage d'entrée et son échelle de RSSI.",
@@ -16709,7 +16709,7 @@
 ],
 "5e401daeeef2": [
 "48 à 52. a, b, c, d, e",
-"48 à 52. a, b, c, d, e"
+"48 bis 52. a, b, c, d, e"
 ],
 "5e4830487c1c": [
 "OFF pendant une veille radio",
@@ -17581,7 +17581,7 @@
 ],
 "63c7c7d15d17": [
 "D1 à D4",
-"D1 à D4"
+"D1 bis D4"
 ],
 "63c93084e1b2": [
 "Réflecteur replié. Si tout va bien, on peut en rester là pour le réflecteur et son ensemble.",
@@ -18661,7 +18661,7 @@
 ],
 "69816c2467d7": [
 "≈ 0,2 à 0,45 V",
-"≈ 0,2 à 0,45 V"
+"≈ 0,2 bis 0,45 V"
 ],
 "6982e4e86a57": [
 "Remarque",
@@ -18881,7 +18881,7 @@
 ],
 "6a84bc300c69": [
 "117, 122 ou 127",
-"117, 122 ou 127"
+"117, 122 oder 127"
 ],
 "6a86c08b1d7e": [
 "3 à 6 dBi",
@@ -21145,7 +21145,7 @@
 ],
 "7722bd1c0628": [
 "LEFT / RIGHT (UV-K1) ou UP / DOWN (UV-K5)",
-"LEFT / RIGHT (UV-K1) ou UP / DOWN (UV-K5)"
+"LEFT / RIGHT (UV-K1) oder UP / DOWN (UV-K5)"
 ],
 "77234396e265": [
 "Les classes d'équipement",
@@ -21285,7 +21285,7 @@
 ],
 "77d61e784ec2": [
 "SINGLE, DUAL, FULL WATCH ou ML WATCH.",
-"SINGLE, DUAL, FULL WATCH ou ML WATCH."
+"SINGLE, DUAL, FULL WATCH oder ML WATCH."
 ],
 "77de63c80651": [
 "Dipôle replié",
@@ -21369,7 +21369,7 @@
 ],
 "784ec8bf206c": [
 "0,1 à 100 µF",
-"0,1 à 100 µF"
+"0,1 bis 100 µF"
 ],
 "784ef0059227": [
 "435",
@@ -21761,7 +21761,7 @@
 ],
 "7a7989f50713": [
 "22 ou 22p",
-"22 ou 22p"
+"22 oder 22p"
 ],
 "7a7bd3bc16cc": [
 "Décoder du numérique ou des images",
@@ -22473,7 +22473,7 @@
 ],
 "7e65166636f8": [
 "<a href=\"#14\" color=\"#1A5FB4\"><u>14</u></a> à <a href=\"#18\" color=\"#1A5FB4\"><u>18</u></a>",
-"<a href=\"#14\" color=\"#1A5FB4\"><u>14</u></a> à <a href=\"#18\" color=\"#1A5FB4\"><u>18</u></a>"
+"<a href=\"#14\" color=\"#1A5FB4\"><u>14</u></a> bis <a href=\"#18\" color=\"#1A5FB4\"><u>18</u></a>"
 ],
 "7e6557826d20": [
 "Long : comme F +. F + : change de bande 1 à 7 ; en mémoire, copie le canal vers le VFO",
@@ -22737,7 +22737,7 @@
 ],
 "7fee7fbb8228": [
 "1 à 4",
-"1 à 4"
+"1 bis 4"
 ],
 "7ff20370c8e0": [
 "Nom",
@@ -22745,7 +22745,7 @@
 ],
 "7ffac91eb0e1": [
 "2N3904 ou BC547 ; 4,7 kΩ",
-"2N3904 ou BC547 ; 4,7 kΩ"
+"2N3904 oder BC547; 4,7 kΩ"
 ],
 "7ffcd066a69f": [
 "≈ 50 à 75 Ω (symétrique)",
@@ -23045,7 +23045,7 @@
 ],
 "81724e78c3ee": [
 "≈ 183 à 190 °C",
-"≈ 183 à 190 °C"
+"≈ 183 bis 190 °C"
 ],
 "8176f8b5c225": [
 "<b>L'aiguillage.</b> Le courant alternatif (secteur après transformateur, dynamo, éolienne) change de sens 50 fois par seconde ou plus. Les appareils radio veulent du continu. Le pont, ce sont 4 diodes en carré : quel que soit le sens d'arrivée, elles envoient toujours le courant vers la même sortie, + d'un côté, - de l'autre. Un condensateur lisse ensuite les bosses, un régulateur stabilise la tension.",
@@ -24089,7 +24089,7 @@
 ],
 "87c006cdbcfd": [
 "3 à 20 (9)",
-"3 à 20 (9)"
+"3 bis 20 (9)"
 ],
 "87c09bccdcf0": [
 "Ampli (PAM8403) ou prise casque",
@@ -24153,7 +24153,7 @@
 ],
 "880d9beaa57e": [
 "! ou =",
-"! ou ="
+"! oder ="
 ],
 "8813fe03d430": [
 "QRK",
@@ -24365,7 +24365,7 @@
 ],
 "8955016a3c38": [
 "1 : W1 ou W12",
-"1 : W1 ou W12"
+"1: W1 oder W12"
 ],
 "895be994b50d": [
 "Réseau maillé LoRa : principe, rôles, réglages UE 868 MHz, mise en route",
@@ -24505,7 +24505,7 @@
 ],
 "8a1536a8a496": [
 "<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a> à <a href=\"#39\" color=\"#1A5FB4\"><u>39</u></a>",
-"<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a> à <a href=\"#39\" color=\"#1A5FB4\"><u>39</u></a>"
+"<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a> bis <a href=\"#39\" color=\"#1A5FB4\"><u>39</u></a>"
 ],
 "8a1decdf30fd": [
 "Ce que ça change",
@@ -24873,7 +24873,7 @@
 ],
 "8c06c964d128": [
 "ATS_MINI de G8PTN",
-"ATS_MINI de G8PTN"
+"ATS_MINI von G8PTN"
 ],
 "8c0c5542e6db": [
 "<b>PTT + FN1</b> : menu caché des réglages (section 2.4).",
@@ -25477,7 +25477,7 @@
 ],
 "8fa07f0e1fa6": [
 "` ou '",
-"` ou '"
+"` oder '"
 ],
 "8fa322e45af6": [
 "Récepteur de poche prêt à l'emploi : FM 64 à 108 MHz, ondes longues, moyennes et courtes jusqu'à 30 MHz, en AM, LSB et USB, avec RDS ; écran couleur de 1,9 pouce et batterie de 800 mAh",
@@ -25769,7 +25769,7 @@
 ],
 "91329a254cad": [
 "244 à 246",
-"244 à 246"
+"244 bis 246"
 ],
 "913a8d789853": [
 "FW",
@@ -25845,7 +25845,7 @@
 ],
 "9172e853d904": [
 "Où",
-"Où"
+"Wo"
 ],
 "918a896de213": [
 "Règle",
@@ -26021,7 +26021,7 @@
 ],
 "925d51217e81": [
 "BC547 (NPN) ou 2N2222 / 2N3904",
-"BC547 (NPN) ou 2N2222 / 2N3904"
+"BC547 (NPN) oder 2N2222 / 2N3904"
 ],
 "9265146070f3": [
 "Le protocole des bipeurs : signal, structure, où l'entendre, décodage dans la radio et avec une clé SDR",
@@ -26029,7 +26029,7 @@
 ],
 "9266128ac36e": [
 "5 à 8",
-"5 à 8"
+"5 bis 8"
 ],
 "92739d3d8bc3": [
 "L au NanoVNA ; plage du VFO au récepteur",
@@ -26645,7 +26645,7 @@
 ],
 "961511344115": [
 "3 à 5 m",
-"3 à 5 m"
+"3 bis 5 m"
 ],
 "9616da14612a": [
 "WX",
@@ -28909,7 +28909,7 @@
 ],
 "a3f4bc5cfd6e": [
 "C4FM, IMBE ou AMBE+2",
-"C4FM, IMBE ou AMBE+2"
+"C4FM, IMBE oder AMBE+2"
 ],
 "a3f6b6b52e39": [
 "1,91 m",
@@ -30105,7 +30105,7 @@
 ],
 "aad980f70649": [
 "FT140-43 ou FT240-43",
-"FT140-43 ou FT240-43"
+"FT140-43 oder FT240-43"
 ],
 "aadadf9ea8d4": [
 "156.02500 – 159.22500",
@@ -31913,7 +31913,7 @@
 ],
 "b3ed069b92aa": [
 "UP / LEFT ou DOWN / RIGHT",
-"UP / LEFT ou DOWN / RIGHT"
+"UP / LEFT oder DOWN / RIGHT"
 ],
 "b3f0c7f6bb76": [
 "19",
@@ -32217,7 +32217,7 @@
 ],
 "b56dabd68423": [
 "F + 1 à F + 4",
-"F + 1 à F + 4"
+"F + 1 bis F + 4"
 ],
 "b56f11913dd8": [
 "Recharger avec le soleil",
@@ -32233,7 +32233,7 @@
 ],
 "b57e69de0bb7": [
 "≈ 288 à 300 Ω",
-"≈ 288 à 300 Ω"
+"≈ 288 bis 300 Ω"
 ],
 "b580c235ca75": [
 "CWkmod",
@@ -32997,7 +32997,7 @@
 ],
 "b9f681ee511d": [
 "20 à 22",
-"20 à 22"
+"20 bis 22"
 ],
 "b9f72af7efdb": [
 "AM (VOR : 30 Hz)",
@@ -33973,7 +33973,7 @@
 ],
 "bf10edae71f0": [
 "<a href=\"#k01\" color=\"#1A5FB4\"><u>K01</u></a> à <a href=\"#k18\" color=\"#1A5FB4\"><u>K18</u></a>",
-"<a href=\"#k01\" color=\"#1A5FB4\"><u>K01</u></a> à <a href=\"#k18\" color=\"#1A5FB4\"><u>K18</u></a>"
+"<a href=\"#k01\" color=\"#1A5FB4\"><u>K01</u></a> bis <a href=\"#k18\" color=\"#1A5FB4\"><u>K18</u></a>"
 ],
 "bf181ff27e6c": [
 "Envoie et répète automatiquement 16 messages Morse personnalisables pour les contacts CW",
@@ -34261,7 +34261,7 @@
 ],
 "c11c424a6fcb": [
 "AM ou FM",
-"AM ou FM"
+"AM oder FM"
 ],
 "c11f067d7d48": [
 "<b>2.</b> Construis le VFO et écoute-le sur un récepteur de contrôle (ou mesure-le au fréquencemètre) : règle la plage avec C5 et le nombre de tours de L1.",
@@ -34849,7 +34849,7 @@
 ],
 "c478420a68e3": [
 "4 × 25 × 6 mm, 0,3 à 0,4 mm",
-"4 × 25 × 6 mm, 0,3 à 0,4 mm"
+"4 × 25 × 6 mm, 0,3 bis 0,4 mm"
 ],
 "c48c496c776b": [
 "formules classiques",
@@ -35385,7 +35385,7 @@
 ],
 "c7ab252dfee8": [
 "Unun 49:1 (ou 64:1)",
-"Unun 49:1 (ou 64:1)"
+"Unun 49:1 (oder 64:1)"
 ],
 "c7b2c7654f72": [
 "258 pF",
@@ -35417,7 +35417,7 @@
 ],
 "c806b644652b": [
 "<b>LF, MF et HF</b>",
-"<b>LF, MF et HF</b>"
+"<b>LF, MF und HF</b>"
 ],
 "c810c4dbf1c2": [
 "fixe une tension",
@@ -36189,7 +36189,7 @@
 ],
 "cc34647628b0": [
 "1,5 à 2 m",
-"1,5 à 2 m"
+"1,5 bis 2 m"
 ],
 "cc357cc76512": [
 "<b><font name=\"DVM\">s</font></b> <font size=\"5.6\" color=\"#6B6B7B\">115</font>",
@@ -36529,7 +36529,7 @@
 ],
 "cdd51601867e": [
 "0 à 127 s (4 s)",
-"0 à 127 s (4 s)"
+"0 bis 127 s (4 s)"
 ],
 "cdd8a8e265c0": [
 "Économie d'énergie par ralentissement du scan.",
@@ -37413,7 +37413,7 @@
 ],
 "d336e7a35e3b": [
 "2 à 3",
-"2 à 3"
+"2 bis 3"
 ],
 "d33ce961fd34": [
 "LM317, régulateur réglable",
@@ -37861,7 +37861,7 @@
 ],
 "d5ee617fe2cd": [
 "&lt; 20 mW à 5 W",
-"&lt; 20 mW à 5 W"
+"&lt; 20 mW bis 5 W"
 ],
 "d5f12cd48731": [
 "FT140-61, FT240-61",
@@ -38381,7 +38381,7 @@
 ],
 "d866bc95361a": [
 "/ ou @",
-"/ ou @"
+"/ oder @"
 ],
 "d86bd0ba28e6": [
 "Cycle d'émission",
@@ -39697,7 +39697,7 @@
 ],
 "df4f02a22040": [
 "* (en CW)",
-"* (en CW)"
+"* (in CW)"
 ],
 "df57aa0c2817": [
 "C4, R6",
@@ -39881,7 +39881,7 @@
 ],
 "e0bea693407c": [
 "125 à 2000 Hz",
-"125 à 2000 Hz"
+"125 bis 2000 Hz"
 ],
 "e0c1ba56ab02": [
 "<a href=\"#35\" color=\"#1A5FB4\"><u>35</u></a>",
@@ -40769,7 +40769,7 @@
 ],
 "e5f809afbbc4": [
 "10 à 40 Hz · 18 à 25 Hz",
-"10 à 40 Hz · 18 à 25 Hz"
+"10 bis 40 Hz · 18 bis 25 Hz"
 ],
 "e5f851ec81af": [
 "Guide détaillé",
@@ -41597,7 +41597,7 @@
 ],
 "eac19cb22caa": [
 "0,4 à 0,75 mm², ≈ 2 m",
-"0,4 à 0,75 mm², ≈ 2 m"
+"0,4 bis 0,75 mm², ≈ 2 m"
 ],
 "eac88d6bb58c": [
 "<b>FMessage + FMessageOption</b> : messagerie entre radios et ses réglages (installer les deux)",
@@ -43049,7 +43049,7 @@
 ],
 "f2332f42b3f7": [
 "≈ 0,7 à 1 V",
-"≈ 0,7 à 1 V"
+"≈ 0,7 bis 1 V"
 ],
 "f23d3aafee7f": [
 "Dipôle en V",
@@ -43429,7 +43429,7 @@
 ],
 "f4853edcd8fd": [
 "5 à 500 pF",
-"5 à 500 pF"
+"5 bis 500 pF"
 ],
 "f489baa53cc1": [
 "0,70",
@@ -43793,7 +43793,7 @@
 ],
 "f6a45ed3a718": [
 "320 à 350 °C",
-"320 à 350 °C"
+"320 bis 350 °C"
 ],
 "f6a904a29e46": [
 "La DDM en fonction de l'écart",
@@ -44225,7 +44225,7 @@
 ],
 "f92de34c7a4c": [
 "ET (AND)",
-"ET (AND)"
+"UND (AND)"
 ],
 "f92e13200197": [
 "PWR",
@@ -45053,7 +45053,7 @@
 ],
 "fdd79a082dd0": [
 "Où ?",
-"Où ?"
+"Wo?"
 ],
 "fde525a828a8": [
 "Tone, rToneFreq, cToneFreq, DtcsCode",
@@ -45562,5 +45562,37 @@
 "1a86ff1f3b79": [
 "Toute radio aux caractéristiques équivalentes peut aussi servir pour l'écoute de base. Trois autres tomes le complètent : tome 2, annexe UV-K1 / UV-K5 V3 ; tome 3, applications overlay ; tome 4, Manuels et tutoriels.",
 "Jedes Funkgerät mit gleichwertigen Eigenschaften eignet sich ebenfalls für das einfache Hören. Drei weitere Bände ergänzen es: Band 2, Anhang UV-K1 / UV-K5 V3; Band 3, Overlay-Apps; Band 4, Handbücher und Anleitungen."
+],
+"595517173c72": [
+"Ponts de diodes",
+"Diodenbrücken"
+],
+"9efe8625c08a": [
+"Fusion (F4HWN) : applications overlay",
+"Fusion (F4HWN): Overlay-Apps"
+],
+"36c4c738c185": [
+"Firmware Brass / NR7Y CW",
+"Firmware Brass / NR7Y CW"
+],
+"9e1bfa996c96": [
+"UV-K10 Pro : première annexe, à compléter",
+"UV-K10 Pro: erster Anhang, noch zu ergänzen"
+],
+"0d810d1c8055": [
+"J-pole",
+"J-Pole"
+],
+"6014fe6a7fcb": [
+"Fil demi-onde (EFHW)",
+"Halbwellendraht (EFHW)"
+],
+"07bbc0e52948": [
+"IOio (EA4CYQ)",
+"IOio (EA4CYQ)"
+],
+"bc541cbf95d3": [
+"SATCOM d'EA1HBX",
+"SATCOM von EA1HBX"
 ]
 }
