@@ -296,3 +296,10 @@
 - Fuites trouvées par OBR_DUMP et traduites pour le tchèque : entrées ajoutées de l'index (front.py, _index), tableau des symboles (csymb), crédits « X : Y », livret AltFw (dates, sources « pack de Dim0s »). Ces textes sont aussi restés en français dans les versions Pt, De et Nl déjà envoyées.
 - Relevé avant génération : rien de nouveau depuis le matin (UV Studio 2.7.0, F4HWN 7.0.0, Falcon 4.0.0, GOGUFW 3.6.3, Brass 2.0, deltafw 1.6.0, Sonic V76 / V77 SPOC sans FLEX publié).
 - Liens : AIO 1581 vérifiés, 0 faux, 0 cassé ; T1 1004 ; T2 34 ; T4 14. CzOpenBookRadio-V7.0.zip : 164 Mo, Kit 28,4 Mo.
+
+## 20/11/2026 — Version espagnole V7.0
+- Traduction espagnole (Espagne, région 1 ; tutoiement « tú », « ficha / fichas », titre « Guía de escucha de radio », « recuadro », « cuadernillo », « tomo », « anexo », « cascada », « llave SDR », BLU, guillemets « », décimale à virgule) : 86 lots fusionnés dans tr/book/es.json (11 620 entrées), variantes de clés Fr/De/Pt/En/Nl/Cz/Es, et les 158 textes de fuite trouvés pendant le tchèque (index, symboles, crédits, AltFw).
+- Chaîne ouverte à l'espagnol : `--lg es` (fichiers Es…, « TOMO · » pour les parties), kit Frecuencias/ (OBR_Frecuencias_*.csv, OBR_Bandas.csv, tr/book/kit_freq_es.json), LEEME.txt, LEEME-firmwares.txt ; ui.json, subs_es.json, epub_ov_es.json ; EssentialPrint, affiche A3, frises, 4e de couverture, README (ES_LANGS) ; tr/es.py (V7.0, OV_1/OV_2/AL_2) ; couvertures « TOMO {n} », « Gratuito, no vender ». cover_img_es.png et covers/cover_epub_overlay_es.png dans le scratch.
+- tr_book.py : détection du français adaptée à l'espagnol (FRW_ES : « la », « le », « les », « un », « sur », « tu », « é » sont espagnols) ; le seul texte signalé dans les tomes est un faux positif (« une », verbe unir).
+- Relevé avant génération : rien de nouveau depuis le matin (UV Studio 2.7.0, F4HWN 7.0.0, Falcon 4.0.0, GOGUFW 3.6.3, Brass 2.0, deltafw 1.6.0, Karina 2026.11.02 ; fusion-community : Sonde DFM17 0.1 reste la dernière).
+- Liens : AIO 1581 vérifiés, 0 faux, 0 cassé ; T1 1004 ; T2 34 ; T4 14. EsOpenBookRadio-V7.0.zip : 164 Mo, Kit 28,4 Mo.
