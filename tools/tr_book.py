@@ -158,7 +158,7 @@ def merge(lg, src):
     save(lg, d); print(n, "traductions ajoutées à tr/book/%s.json" % lg)
 
 
-REFWORDS = r"fiches?|sheets?|fichas?|hojas?|Blatt|Blätter|blad|bladen|listy?|listů|karty?|kart|schede?|листы?|листов|аркуші?|аркушів|页|シート"
+REFWORDS = r"fiches?|sheets?|fichas?|hojas?|Blatt|Blätter|blad|bladen|listy?|listů|listu|listech|listem|karty?|kart|schede?|листы?|листов|аркуші?|аркушів|页|シート"
 
 
 def _ui(lib, lg):
@@ -242,20 +242,27 @@ def install(lib, lg, miss):
         lib.MAN_T = {"ANNEX": "BIJLAGE", "T1": "HANDLEIDINGEN", "T2": "FIRMWARES", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
                      "SUB2": "TUTORIALS: TARSAT-ANTENNE · IOTCU-PRINT SI4732", "TAG": "De originele handleidingen en tutorials, in het Nederlands",
                      "LIC2": "te gebruiken met het boek Radioluistergids · Gratis, niet verkopen · CC BY-NC-SA 4.0"}
+    if lg == "cs":
+        lib.MAN_T = {"ANNEX": "PŘÍLOHA", "T1": "MANUÁLY", "T2": "FIRMWARY", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
+                     "SUB2": "NÁVODY: ANTÉNA TARSAT · DESKA IOTCU SI4732", "TAG": "Původní manuály a návody, v češtině",
+                     "LIC2": "používá se s knihou Průvodce poslechem rádia · Zdarma, neprodávat · CC BY-NC-SA 4.0"}
     DIRECT.append(_hook_direct(d, lg, code, miss))
     return tr
 
 
 FRW = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|des|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ton|ta|tes|pas)\b", re.I)
 FRW_DE = re.compile(r"[éèàùçêâôîœ]|\b(le|la|les|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tes|pas)\b", re.I)   # « des », « du », « ton » sont aussi allemands
+FRW_CS = re.compile(r"[èàùçêâôîœ]|\b(le|la|les|des|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|ton|tes)\b", re.I)   # « tu », « ta », « pas » et « é » sont aussi tchèques
 FRW_NL = re.compile(r"[àùçâôîœ]|\b(le|la|du|et|ou|pour|avec|fiches?|une?|est|sont|dans|sur|tu|ta|tes)\b", re.I)   # « pas », « des », « les », « ton », « één », « privé » sont aussi néerlandais
 IDXAPP = {"en": {"application overlay": "overlay app", "application des utilisateurs": "user app", "application": "app"},
           "pt": {"application overlay": "aplicação overlay", "application des utilisateurs": "aplicação dos utilizadores", "application": "aplicação"},
           "de": {"application overlay": "Overlay-App", "application des utilisateurs": "Nutzer-App", "application": "App"},
-          "nl": {"application overlay": "overlay-app", "application des utilisateurs": "gebruikersapp", "application": "app"}}
+          "nl": {"application overlay": "overlay-app", "application des utilisateurs": "gebruikersapp", "application": "app"},
+          "cs": {"application overlay": "aplikace overlay", "application des utilisateurs": "uživatelská aplikace", "application": "aplikace"}}
 SHEETW = {"en": ("Sheet", "sheet", "sheets", "and", "to"), "pt": ("Ficha", "ficha", "fichas", "e", "a"),
           "de": ("Blatt", "Blatt", "Blätter", "und", "bis"),
-          "nl": ("Blad", "blad", "bladen", "en", "tot")}
+          "nl": ("Blad", "blad", "bladen", "en", "tot"),
+          "cs": ("List", "list", "listy", "a", "až")}
 
 
 def _hook_direct(d, lg, code, miss):
@@ -264,7 +271,7 @@ def _hook_direct(d, lg, code, miss):
     from reportlab.platypus import paragraph as _pp
     from reportlab.pdfgen import canvas as _cv
     W = SHEETW.get(lg)
-    FRW = FRW_DE if lg == "de" else FRW_NL if lg == "nl" else globals()["FRW"]
+    FRW = FRW_DE if lg == "de" else FRW_NL if lg == "nl" else FRW_CS if lg == "cs" else globals()["FRW"]
     _nl = lambda t: re.sub(r"</?(?:a|u)\b[^>]*>", "", t)
     VALS = {_nl(v[1]) for v in d.values()}   # textes déjà traduits (repassés par Paragraph, liens ajoutés) : rien à chercher
     def look(t):
@@ -285,6 +292,7 @@ def _hook_direct(d, lg, code, miss):
             for a, b in SUBS: u = u.replace(a, b)
             if u != t and not FRW.search(re.sub(r"<[^>]+>", " ", u)): return u
         if not FRW.search(re.sub(r"<[^>]+>", " ", t)):
+            if os.environ.get("OBR_DUMP"): open(os.environ["OBR_DUMP"], "a", encoding="utf-8").write(json.dumps(t, ensure_ascii=False) + "\n")   # contrôle : textes laissés tels quels
             return t
         if W:
             m = re.match(r'^(<a [^>]*>)<b>Fiche ([^<]+)</b> · (.*)</a>$', t, re.S)   # ligne du sommaire

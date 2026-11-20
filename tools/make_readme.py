@@ -218,28 +218,28 @@ T["Nl"] = dict(H="NEDERLANDS", what="Inhoud van het boek",
   n_langs="Het boek bestaat in het Frans en het Engels; andere talen zijn in voorbereiding. De boekjes bestaan minstens in het Frans, Engels en Spaans.",
   n_radios="Radio's: alleen UV-K1 en UV-K5 V3, niet de UV-K5 V1.")
 T["Cz"] = dict(H="ČEŠTINA", what="Obsah knihy",
-  intro="Stejná kniha existuje ve dvou podobách. Vyberte si tu, která vám vyhovuje:",
+  intro="Stejná kniha existuje ve dvou podobách. Vyber si tu, která ti vyhovuje:",
   aio_t="1. Vše v jednom: jeden soubor, všechny odkazy klikací",
-  aio_pdf="celá kniha v jednom souboru (kniha, příloha UV-K1 / UV-K5 V3, aplikace overlay, manuály), obrázky v plné kvalitě, k tisku nebo čtení na počítači či tabletu",
+  aio_pdf="celá kniha v jednom souboru (kniha, příloha UV-K1 / UV-K5 V3, aplikace overlay, manuály), obrázky v plné kvalitě, k tisku nebo ke čtení na počítači či tabletu",
   aio_epub="totéž, vše v jednom, pro čtečky e-knih",
   why_t="Proč jeden soubor se vším?",
-  why="Každý odkaz je klikací. Ťuknutím na „list 36“ nebo „K13“ se dostanete přímo na stránku, i z knihy do přílohy nebo manuálu, a tlačítko zpět vás vrátí. Není třeba otevírat více souborů ani hledat číslo stránky. Je to nejjednodušší způsob čtení pro začátečníky, na tabletu nebo telefonu a pro každého, kdo raději kliká než hledá.",
-  vol_t="2. Ve čtyřech svazcích: lehčí soubory, šetří místo",
-  t1="T1, hlavní kniha: úvod, kapitoly 1 až 10 (včetně DIY), oddíl R Předpisy a vysílání, poděkování, poznámky pro budoucí AI. Lze ji číst samostatně.",
+  why="Každý odkaz je klikací. Ťuknutím na „list 36“ nebo „K13“ se dostaneš přímo na stránku, i z knihy do přílohy nebo manuálu, a tlačítko zpět tě vrátí. Není třeba otevírat další soubory ani hledat číslo stránky. Je to nejpohodlnější způsob čtení: pro začátečníky, na tabletu nebo telefonu a pro každého, kdo raději kliká, než hledá.",
+  vol_t="2. Ve čtyřech dílech: lehčí soubory, šetří místo",
+  t1="T1, hlavní kniha: úvod, kapitoly 1 až 10 (včetně DIY), oddíl R Předpisy a vysílání, poděkování, poznámky pro budoucí AI. Dá se číst samostatně.",
   t2="T2, příloha UV-K1 / UV-K5 V3: firmwary, multiboot, Fusion, nástroje (listy K). Pro základy odkazuje na T1.",
-  t3="T3, aplikace overlay: všechny aplikace overlay pro Fusion s obrazovkou a klávesami (je to i brožura aplikací overlay).",
-  t4="T4, návody a postupy: původní návody k firmwarům Sonic, GOGUFW, Brass, Falcon a Karina a dva postupy (satcom anténa TarSat, deska IOTCU Si4732), ve francouzštině.",
-  vol_note="Každý svazek existuje v PDF i EPUB, s vlastní obálkou a zadní stranou. Svazky nemají ilustrace AI a obrázky jsou lehčí. Mezi svazky odkazy uvádějí číslo listu, ale nejsou klikací: chcete-li klikat všude, použijte soubor vše v jednom.",
-  split_t="Už není třeba nic dělit",
-  split="PDF už nemusíte sami stříhat: čtyři svazky už existují. Vezměte soubor vše v jednom, chcete-li klikat všude, nebo jen svazky, které potřebujete, a ušetříte místo.",
+  t3="T3, aplikace overlay: všechny aplikace overlay Fusionu s displejem a tlačítky (je to i brožura aplikací overlay).",
+  t4="T4, manuály a návody: původní manuály firmwarů Sonic, GOGUFW, Brass, Falcon a Karina a dva návody (satcom anténa TarSat, deska IOTCU Si4732), ve francouzštině.",
+  vol_note="Každý díl existuje v PDF i v EPUB, s vlastní obálkou a zadní stranou. Díly nemají ilustrace vytvořené AI a obrázky jsou lehčí. Mezi dvěma díly odkazy uvádějí číslo listu, ale nejsou klikací: chceš-li klikat všude, vezmi soubor vše v jednom.",
+  split_t="Už není co dělit",
+  split="PDF už nemusíš sám stříhat: čtyři díly už existují. Vezmi soubor vše v jednom, chceš-li klikat všude, nebo jen díly, které potřebuješ, a ušetříš místo.",
   other_t="Další soubory",
-  ess="výběr stránek k vytištění a pověšení nad stůl (vlny, signály ve waterfallu, pásma, nouzové situace, majáky, Morse a kódy)",
+  ess="výběr stránek k vytištění a pověšení nad stůl (vlny, signály ve vodopádu, pásma, nouzové situace, majáky, morseovka a kódy)",
   poster="plakát A3 na šířku (vlny, pásma KV, mapa stanic)", altfw="brožura alternativních firmwarů s jejich historií",
   changes="seznam změn (anglicky)", readme="tento soubor",
-  kit="složka Kit: UV Studio k použití offline, firmwary a ovladače CHIRP popsané v knize, frekvence z knihy v souborech CHIRP, program rádia Si4732 (list DIY13)",
+  kit="složka Kit: UV Studio k použití offline, firmwary a ovladače CHIRP z knihy, kmitočty z knihy v souborech CHIRP, program radiostanice Si4732 (list DIY13)",
   names_t="Názvy souborů",
   n_lg="{Lg} = jazyk: Fr, En, Es, De, Pl, It, Pt, Nl, Cz, Ua, Ru, Cn, Jp (první písmeno velké, druhé malé).",
-  n_aio="AIO = all in one (vše v jednom): kniha v plné kvalitě se vším. Lite + T1 až T4 = čtyři odlehčené svazky.",
+  n_aio="AIO = all in one (vše v jednom): kniha v plné kvalitě se vším. Lite + T1 až T4 = čtyři odlehčené díly.",
   n_ver="{V} = verze; sleduje firmware Fusion od F4HWN (V7.0 pro Fusion 7.0). V názvu není datum.",
   n_langs="Kniha existuje ve francouzštině a angličtině; další jazyky se připravují. Brožury existují nejméně ve francouzštině, angličtině a španělštině.",
   n_radios="Radiostanice: pouze UV-K1 a UV-K5 V3, ne UV-K5 V1.")
@@ -349,6 +349,7 @@ T["Jp"] = dict(H="日本語", what="本の構成",
   n_radios="対象機種：UV-K1 と UV-K5 V3 のみ（UV-K5 V1 は対象外）。")
 
 DE_LANGS = "Das Buch gibt es auf Französisch, Englisch, Portugiesisch, Deutsch und Niederländisch; weitere Sprachen sind in Arbeit. Die Hefte gibt es mindestens auf Französisch, Englisch, Spanisch, Portugiesisch, Deutsch und Niederländisch."
+CS_LANGS = "Kniha existuje ve francouzštině, angličtině, portugalštině, němčině, nizozemštině a češtině; další jazyky se připravují. Brožury existují nejméně ve francouzštině, angličtině, španělštině, portugalštině, němčině, nizozemštině a češtině."
 NL_LANGS = "Het boek bestaat in het Frans, Engels, Portugees, Duits en Nederlands; andere talen zijn in voorbereiding. De boekjes bestaan minstens in het Frans, Engels, Spaans, Portugees, Duits en Nederlands."
 PT_LANGS = "O livro existe em francês, em inglês e em português; outras línguas estão em preparação. Os livretos existem pelo menos em francês, inglês, espanhol e português."
 ORDER = ["En", "Fr", "Es", "De", "Pl", "It", "Pt", "Nl", "Cz", "Ua", "Ru", "Cn", "Jp"]
@@ -370,7 +371,7 @@ for lg in ORDER:
             f"- {F('LiteT1')} + .epub{c}{t['t1']}",
             f"- {F('LiteUvkT2')} + .epub{c}{t['t2']}",
             f"- {F('LiteOverlayT3')} + .epub{c}{t['t3']}",
-            f"- {F('LiteManT4')} + .epub{c}{t['t4'].replace(', in French.', ', in English.') if LG == 'En' == lg else t['t4'].replace(', em francês.', ', em português.') if LG == 'Pt' == lg else t['t4'].replace(', auf Französisch.', ', auf Deutsch.') if LG == 'De' == lg else t['t4'].replace(', in het Frans.', ', in het Nederlands.') if LG == 'Nl' == lg else t['t4']}",
+            f"- {F('LiteManT4')} + .epub{c}{t['t4'].replace(', in French.', ', in English.') if LG == 'En' == lg else t['t4'].replace(', em francês.', ', em português.') if LG == 'Pt' == lg else t['t4'].replace(', auf Französisch.', ', auf Deutsch.') if LG == 'De' == lg else t['t4'].replace(', in het Frans.', ', in het Nederlands.') if LG == 'Nl' == lg else t['t4'].replace(', ve francouzštině.', ', v češtině.') if LG == 'Cz' == lg else t['t4']}",
             t["vol_note"], "",
             t["split_t"], t["split"], "",
             t["other_t"],
@@ -381,7 +382,7 @@ for lg in ORDER:
             f"- README-OBRadio.txt{c}{t['readme']}",
             *([] if NOKIT else [f"- Kit/{c}{kit}"]), "",
             t["names_t"],
-            "- " + t["n_lg"], "- " + t["n_aio"], "- " + t["n_ver"].replace("{V}", VER), "- " + (PT_LANGS if LG == "Pt" == lg else DE_LANGS if LG == "De" == lg else NL_LANGS if LG == "Nl" == lg else t["n_langs"]), "- " + t["n_radios"], "", ""]
+            "- " + t["n_lg"], "- " + t["n_aio"], "- " + t["n_ver"].replace("{V}", VER), "- " + (PT_LANGS if LG == "Pt" == lg else DE_LANGS if LG == "De" == lg else NL_LANGS if LG == "Nl" == lg else CS_LANGS if LG == "Cz" == lg else t["n_langs"]), "- " + t["n_radios"], "", ""]
 out += [SEP, "OpenBookRadio · ic3ric4 (ic3fr) · CC BY-NC-SA 4.0", "Gratuit, non commercial, ne pas vendre · Free, non-commercial, not for sale", "Bonne écoute, et 73 !", SEP, ""]
 open(OUT, "w", encoding="utf-8").write("\n".join(out))
 print("ok", OUT, len(out), "lignes")

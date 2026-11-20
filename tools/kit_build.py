@@ -19,9 +19,18 @@ for name in ("VSISA", "DIY13Pgm"):
         src = os.path.join(SRC, "kit", name)
     shutil.copytree(src, os.path.join(KIT, name))
 # fréquences et bandes du livre, en CSV (format CHIRP pour les canaux)
-fq = os.path.join(KIT, {"fr": "Frequences", "pt": "Frequencias", "de": "Frequenzen", "nl": "Frequenties"}.get(LG, "Frequencies"))
+fq = os.path.join(KIT, {"fr": "Frequences", "pt": "Frequencias", "de": "Frequenzen", "nl": "Frequenties", "cs": "Frekvence"}.get(LG, "Frequencies"))
 subprocess.run([sys.executable, os.path.join(SRC, "gen", "gen_freq_csv.py"), fq, LG], check=True, stdout=subprocess.DEVNULL)
-open(os.path.join(fq, {"fr": "LISEZMOI.txt", "pt": "LEIA-ME.txt", "de": "LIESMICH.txt", "nl": "LEESMIJ.txt"}.get(LG, "README.txt")), "w", encoding="utf-8").write({
+open(os.path.join(fq, {"fr": "LISEZMOI.txt", "pt": "LEIA-ME.txt", "de": "LIESMICH.txt", "nl": "LEESMIJ.txt", "cs": "PRECTI-ME.txt"}.get(LG, "README.txt")), "w", encoding="utf-8").write({
+    "cs": "Kmitočty a pásma z Průvodce poslechem rádia, ve formátu CSV (listy 7, 9 a další).\n\n"
+          "OBR_Frekvence_VHF-UHF_CHIRP.csv: kanály od 18 do 1300 MHz, rozsah UV-K1 a UV-K5 V3.\n"
+          "OBR_Frekvence_HF_CHIRP.csv: kanály pod 18 MHz, pro KV přijímač (UV-K1 se Si4732, ATS Mini, SDR).\n"
+          "OBR_Pasma.csv: pásma se začátkem a koncem (MHz), modulací, krokem, použitím a listem knihy.\n\n"
+          "V CHIRPu: File > Open soubor CSV, vyber požadované řádky, zkopíruj je a vlož do obrazu své radiostanice\n"
+          "(předtím načteného přes Radio > Download from radio). Nebo File > Import, přímo do otevřeného obrazu.\n"
+          "Název: nejvýš 10 znaků. Všechny kanály mají Duplex „off“: vysílání je zablokované (Průvodce poslechem rádia).\n"
+          "Řádek v USB, LSB nebo CW funguje, jen pokud radiostanice nebo její firmware tento režim zná.\n"
+          "Ověř pravidla své země: pásma a kanály se liší podle regionu.\n",
     "nl": "Frequenties en banden van de Radioluistergids, als CSV (bladen 7, 9 en volgende).\n\n"
           "OBR_Frequenties_VHF-UHF_CHIRP.csv: kanalen van 18 tot 1300 MHz, het bereik van de UV-K1 en de UV-K5 V3.\n"
           "OBR_Frequenties_HF_CHIRP.csv: kanalen onder 18 MHz, voor een HF-ontvanger (UV-K1 met Si4732, ATS Mini, SDR).\n"
@@ -80,7 +89,20 @@ shutil.rmtree(tmp, ignore_errors=True)
 ver = TAG.replace("uvstudio-v", "")
 assert os.path.exists(os.path.join(uvs, "LICENSE")) and os.path.exists(os.path.join(uvs, "NOTICE")), "LICENSE ou NOTICE manquant"
 
-TXT = {"nl": ("LEESMIJ.txt",
+TXT = {"cs": ("PRECTI-ME.txt",
+              "Offline sada Průvodce poslechem rádia (OpenBookRadio) - list 9 knihy\n\n"
+              f"UVStudio/: UV Studio {ver} od F4HWN (Armel Fauveau), kopie složky uvstudio\n"
+              "  z repozitáře github.com/armel/armel.github.io, pod licencí Apache 2.0 (soubory LICENSE a NOTICE).\n"
+              "  Ze sady odstraněno: složka assets/factory (tovární firmwary a logo Quansheng, které nejsou svobodné);\n"
+              "  funkce Factory reset proto vyžaduje online verzi, armel.github.io/uvstudio.\n"
+              "  Otevření bez internetu: dvojklik na UVStudio/index.html, v Chrome, Edge, Brave, Opeře nebo Chromiu.\n"
+              "  Bez sítě: živý displej, klávesnice, RF log, flashování souboru .bin, sloty multiboot,\n"
+              "  aplikace .app, kalibrace, logo. Online katalogy a Factory reset vyžadují internet.\n"
+              "  Nejnovější online verze: armel.github.io/uvstudio\n\n"
+              "VSISA/: nástroj knihy pro identifikaci režimů (jedna stránka HTML, bez internetu), s jeho LISEZMOI (francouzsky).\n"
+              "DIY13Pgm/: program radiostanice Si4732 z listu DIY13 (Arduino IDE), s jeho LISEZMOI (francouzsky).\n"
+              "Tyto dva programy byly napsány pro knihu (licence CC BY-NC-SA 4.0).\n"),
+       "nl": ("LEESMIJ.txt",
               "Offline kit van de Radioluistergids (OpenBookRadio) - blad 9 van het boek\n\n"
               f"UVStudio/: UV Studio {ver} van F4HWN (Armel Fauveau), kopie van de map uvstudio\n"
               "  uit de repository github.com/armel/armel.github.io, onder Apache 2.0-licentie (bestanden LICENSE en NOTICE).\n"

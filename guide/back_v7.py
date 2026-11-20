@@ -57,6 +57,15 @@ T = {
                outils="Claude · ChatGPT · GitHub",
                os_="OPEN SOURCE", os2="DELEN · LEREN · INNOVATIE · GEMEENSCHAP",
                devise=["Kennis is sterker", "als ze gedeeld wordt."]),
+    "cs": dict(t1="SPOLEČNĚ", t2="DOJDEME DÁL",
+               p=["Tato kniha není konec, ale začátek dobrodružství,", "které pokračuje díky tobě.", "",
+                  "Rádio, technika, zvědavost a ochota pomáhat", "nás spojují. Díky open source se může každý",
+                  "učit, sdílet, přispívat a vytvářet nové věci.", "",
+                  "Ať máš rád rádio, programuješ,", "kutíš, nebo jsi prostě zvědavý: patříš", "do tohoto velkého společenství."],
+               merci=["DĚKUJEME VŠEM PŘISPĚVATELŮM,", "VČEREJŠÍM, DNEŠNÍM I ZÍTŘEJŠÍM."],
+               outils="Claude · ChatGPT · GitHub",
+               os_="OPEN SOURCE", os2="SDÍLENÍ · UČENÍ · INOVACE · KOMUNITA",
+               devise=["Znalosti jsou silnější,", "když se sdílejí."]),
 }
 
 

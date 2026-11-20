@@ -10,16 +10,21 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 SRC, OUT, VER = sys.argv[1:4]
 LG = sys.argv[4] if len(sys.argv) > 4 else "fr"   # fr, en ou pt
-EN = LG == "en"; PT = LG == "pt"; DE = LG == "de"; NL = LG == "nl"
-W_ = "Sheet " if EN else "Ficha " if PT else "Blatt " if DE else "Blad " if NL else "Fiche "
+EN = LG == "en"; PT = LG == "pt"; DE = LG == "de"; NL = LG == "nl"; CS = LG == "cs"
+W_ = "Sheet " if EN else "Ficha " if PT else "Blatt " if DE else "Blad " if NL else "List " if CS else "Fiche "
 
 
 NLT = {"Das Wichtigste zum Ausdrucken": "Het belangrijkste om te printen", "Hörfunk-Leitfaden · OpenBookRadio": "Radioluistergids · OpenBookRadio",
        "Was drin ist und woher es kommt": "Wat erin zit, en waar het vandaan komt", "Version": "Versie", "November 2026": "november 2026",
        "Kostenlos, nicht kommerziell, nicht verkaufen": "Gratis, niet-commercieel, niet verkopen"}
 
+CST = {"Das Wichtigste zum Ausdrucken": "To nejdůležitější k vytištění", "Hörfunk-Leitfaden · OpenBookRadio": "Průvodce poslechem rádia · OpenBookRadio",
+       "Was drin ist und woher es kommt": "Co obsahuje a odkud to pochází", "Version": "Verze", "November 2026": "listopad 2026",
+       "Kostenlos, nicht kommerziell, nicht verkaufen": "Zdarma, nekomerční, neprodávat"}
+
 
 def T(fr, en, pt, de=None):
+    if CS: return CST.get(de, de) if de and not de.endswith("Bildschirme mehr gibt.") else de.replace("Seiten zum Aufhängen über dem Schreibtisch, für den Tag, an dem es keine Bildschirme mehr gibt.", "stran k pověšení nad stůl, pro den, kdy už nebudou obrazovky.")
     if NL: return NLT.get(de, de) if de and not de.endswith("Bildschirme mehr gibt.") else de.replace("Seiten zum Aufhängen über dem Schreibtisch, für den Tag, an dem es keine Bildschirme mehr gibt.", "pagina's om boven het bureau op te hangen, voor de dag dat er geen schermen meer zijn.")
     return en if EN else pt if PT else de if DE else fr
 pdfmetrics.registerFont(TTFont("DV", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
@@ -83,6 +88,14 @@ if NL:
            ("Blad 28 ", False, "Noodfrequenties"),
            ("Blad 29 ", False, "Noodbakens"),
            ("Blad 51 ", False, "Morse, alfabet, Q- en CB-codes, prefixen")]
+if CS:
+    SEL = [("List 1 ", True, "Vlny, šíření, antény (strana 1: spektrum a mapa)"),
+           ("List 6 ", False, "Zviditelnit signál: postup a 100 signálů"),
+           ("List 11 ", False, "Radioamatérská pásma"),
+           ("List 12 · Vysílací pásma", False, "Vysílací pásma, region 1 (Evropa, Afrika)"),
+           ("List 28 ", False, "Nouzové kmitočty"),
+           ("List 29 ", False, "Tísňové majáky"),
+           ("List 51 ", False, "Morseovka, hláskovací abeceda, Q-kódy a kódy CB, prefixy")]
 pages, rows = [], []
 for pre, fo, lab in SEL:
     k, pp = span(pre, fo); n = pre[len(W_):].split(" ·")[0].strip()
@@ -100,7 +113,7 @@ for n, lab, k in rows:
     c.setFillColor(colors.HexColor("#FF8A3D")); c.roundRect(20 * mm, y - 2.2 * mm, 21 * mm, 7 * mm, 1.5 * mm, stroke=0, fill=1)
     c.setFillColor(colors.white); c.setFont("DV-B", 9.5); c.drawCentredString(30.5 * mm, y, W_ + n)
     c.setFillColor(NAVY); c.setFont("DV", 10.5); c.drawString(45 * mm, y, lab)
-    c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 9); c.drawRightString(W - 20 * mm, y, f"{k} " + (("Seiten" if k > 1 else "Seite") if DE else ("pagina's" if k > 1 else "pagina") if NL else T("page", "page", "página") + ("s" if k > 1 else "")))
+    c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 9); c.drawRightString(W - 20 * mm, y, f"{k} " + (("Seiten" if k > 1 else "Seite") if DE else ("pagina's" if k > 1 else "pagina") if NL else ("strana" if k == 1 else "strany" if k < 5 else "stran") if CS else T("page", "page", "página") + ("s" if k > 1 else "")))
     y -= 11 * mm
 c.setFillColor(colors.HexColor("#2A213F")); c.setFont("DV", 9.5); y -= 4 * mm
 for line in (["Each page shows its sheet number at the bottom: find the rest, the explanations and the cross-references",
@@ -115,6 +128,9 @@ for line in (["Each page shows its sheet number at the bottom: find the rest, th
              ["Elke pagina draagt onderaan het nummer van haar blad: het vervolg, de uitleg en de verwijzingen vind je",
               "in het volledige boek (NlOpenBookRadioAIO of NlOpenBookRadioLiteT1, hetzelfde bladnummer).",
               "Tip: print zo mogelijk in kleur, anders in grijstinten; de tabellen blijven leesbaar."] if NL else
+             ["Každá strana nese dole číslo svého listu: pokračování, vysvětlení a odkazy najdeš",
+              "v úplné knize (CzOpenBookRadioAIO nebo CzOpenBookRadioLiteT1, stejné číslo listu).",
+              "Rada: tiskni pokud možno barevně, jinak v odstínech šedi; tabulky zůstanou čitelné."] if CS else
              ["Chaque page porte en bas le numéro de sa fiche : retrouve la suite, les explications et les renvois",
               "dans le livre complet (FrOpenBookRadioAIO ou FrOpenBookRadioLiteT1, même numéro de fiche).",
               "Conseil : imprime en couleur si possible, sinon en niveaux de gris ; les tableaux restent lisibles."]):

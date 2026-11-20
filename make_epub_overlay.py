@@ -179,6 +179,14 @@ elif LANG == "nl":
 <div class="note"><p><b>Ontvangen of zenden.</b> Elke app draagt de vermelding <b>„Alleen ontvangst”</b> of <b>„ZENDT: licentie vereist”</b>. Op een kleuren-e-reader is het schermkader groen (ontvangst) of rood (zenden). Apps die zenden, vereisen een amateurroepnaam of toegestaan gebruik.</p></div>
 <p><b>Toetsen.</b> {rl2x(TT(c15.CAP))}</p>
 <p class="small">Versie {VER} · Gratis, niet-commercieel, niet verkopen · licentie Creative Commons BY-NC-SA 4.0. Auteur van de gids: Aymeric (ic3ric4), documentatie opgesteld met hulp van een AI. Apps en logo's: F4HWN en de vermelde auteurs.</p>"""
+elif LANG == "cs":
+    pres = f"""<h1>Brožura: aplikace overlay</h1>
+<p><b>OpenBookRadio · Průvodce poslechem rádia</b></p>
+<p>UV-K1 · UV-K5 V3 — všechny aplikace overlay F4HWN Fusion v7 a komunity, s displejem, tlačítky a úlohou.</p>
+<p>Výňatek z přílohy UV-K1 / UV-K5 V3 „Průvodce poslechem rádia“ (OpenBookRadio): list K16. Uvedená čísla listů odkazují na úplnou knihu (PDF).</p>
+<div class="note"><p><b>Příjem nebo vysílání.</b> Každá aplikace nese označení <b>„Jen příjem“</b> nebo <b>„VYSÍLÁ: nutná licence“</b>. Na barevné čtečce je rámeček displeje zelený (příjem) nebo červený (vysílání). Aplikace, které vysílají, vyžadují radioamatérskou značku nebo povolené použití.</p></div>
+<p><b>Tlačítka.</b> {rl2x(TT(c15.CAP))}</p>
+<p class="small">Verze {VER} · Zdarma, nekomerční, neprodávat · licence Creative Commons BY-NC-SA 4.0. Autor průvodce: Aymeric (ic3ric4), dokumentace sepsaná s pomocí AI. Aplikace a loga: F4HWN a uvedení autoři.</p>"""
 elif EN:
     pres = f"""<h1>Booklet: the overlay applications</h1>
 <p><b>OpenBookRadio · Radio Listening Guide</b></p>

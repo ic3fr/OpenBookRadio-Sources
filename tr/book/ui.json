@@ -443,5 +443,117 @@
 "notes": "Persoonlijke notities",
 "banner": "Illustratie gegenereerd door AI",
 "outline_sheet": "Blad"
+},
+"cs": {
+"chaps": {
+"1": [
+"První kroky",
+"První kroky"
+],
+"2": [
+"Pásma",
+"Kde poslouchat: pásma"
+],
+"3": [
+"Letectví",
+"Letectví"
+],
+"4": [
+"Moře",
+"Moře a vnitrozemské vody"
+],
+"5": [
+"Radiosondy",
+"Radiosondy a další kmitočty"
+],
+"6": [
+"Nouze",
+"Nouzové situace a bezpečnost"
+],
+"7": [
+"Režimy DATA",
+"Režimy DATA a obrázky"
+],
+"8": [
+"Jazyk rádia",
+"Jazyk rádia: kódy a zvyklosti"
+],
+"R": [
+"Předpisy",
+"Předpisy a vysílání (podle země)"
+],
+"K": [
+"UV-K1 / K5 V3",
+"UV-K1 / UV-K5 V3 a aplikace overlay"
+],
+"10": [
+"DIY",
+"DIY: antény, radiostanice, napájení"
+],
+"9": [
+"Jít dál",
+"Jít dál"
+],
+"M": [
+"Manuály",
+"Manuály firmwarů"
+],
+"L": [
+"Brožura",
+"Alternativní firmwary"
+]
+},
+"kind": {
+"Livret": "Brožura",
+"Rubrique": "Rubrika",
+"Annexe": "Příloha",
+"Chapitre": "Kapitola"
+},
+"part_name": {
+"book": "Kniha",
+"uvk": "Příloha UV-K1 / UV-K5 V3",
+"man": "Příloha Manuály",
+"pro": "Příloha UV-K10 Pro"
+},
+"part_ver": {
+"book": "Kniha",
+"uvk": "Příloha UV-K1 / UV-K5 V3",
+"man": "Příloha Manuály",
+"pro": "Příloha UV-K10 Pro"
+},
+"levels": {
+"1": "Začátečník",
+"2": "Středně pokročilý",
+"3": "Pokročilý"
+},
+"page": [
+[
+"\"Niveau \"",
+"\"Úroveň \""
+],
+[
+"f\"Fiche {",
+"f\"List {"
+],
+[
+"Guide d'écoute radio · Fiche {STATE['num']} : ",
+"Průvodce poslechem rádia · List {STATE['num']}: "
+],
+[
+"\"Guide d'écoute radio\"",
+"\"Průvodce poslechem rádia\""
+],
+[
+"novembre 2026",
+"listopad 2026"
+],
+[
+"f\"Page {pno}\"",
+"f\"Strana {pno}\""
+]
+],
+"notes": "Osobní poznámky",
+"banner": "Ilustrace vytvořená AI",
+"outline_sheet": "List"
 }
 }
