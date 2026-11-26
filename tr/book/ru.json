@@ -15838,5 +15838,445 @@
 "57e6738ba2e2": [
 "231 mm",
 "231 mm"
+],
+"57e79dff06dc": [
+"<b>Après la modification</b> : choisis une entrée Port dans le menu CWkin et branche un paddle. L'entrée Handkey fonctionne aussi avec un manipulateur droit branché sur la prise.",
+"<b>После модификации</b>: выбери вход Port в меню CWkin и подключи paddle. Вход Handkey также работает с прямым ключом, подключённым к гнезду."
+],
+"57e7ca5ff492": [
+"RTTY, NAVTEX, POCSAG",
+"RTTY, NAVTEX, POCSAG"
+],
+"57e9b5041b77": [
+"<b>Écouter est libre, émettre ne l'est pas.</b> Ce guide traite de la réception. Émettre exige, selon le service, un indicatif radioamateur, un équipement agréé et le respect de la réglementation locale. N'émets jamais sur une fréquence de détresse (121,5 ; 156,8 ; 243 ; 406 MHz ; 2182 kHz) et ne rejoue jamais une commande captée. Les échanges privés que tu entends ne se divulguent pas.",
+"<b>Слушать свободно, передавать — нет.</b> Это руководство о приёме. Передача требует, в зависимости от службы, любительского позывного, сертифицированного оборудования и соблюдения местных правил. Никогда не передавай на частоте бедствия (121,5; 156,8; 243; 406 МГц; 2182 кГц) и никогда не воспроизводи перехваченную команду. Частные разговоры, которые ты слышишь, не разглашают."
+],
+"57eb3de3fb35": [
+"<b>2. Assembler.</b>",
+"<b>2. Собрать.</b>"
+],
+"57eb77b952b6": [
+"CHIRP ou PSCPS. Pour CHIRP, il faut charger le module.",
+"CHIRP или PSCPS. Для CHIRP нужно загрузить модуль."
+],
+"57eec08bb214": [
+"flmsg",
+"flmsg"
+],
+"57f03f262e4d": [
+"6,5 cm",
+"6,5 cm"
+],
+"57f0a849e491": [
+"<a href=\"#11\" color=\"#1A5FB4\"><u>11</u></a>, <a href=\"#24\" color=\"#1A5FB4\"><u>24</u></a>, <a href=\"#25\" color=\"#1A5FB4\"><u>25</u></a>, <a href=\"#36\" color=\"#1A5FB4\"><u>36</u></a>",
+"<a href=\"#11\" color=\"#1A5FB4\"><u>11</u></a>, <a href=\"#24\" color=\"#1A5FB4\"><u>24</u></a>, <a href=\"#25\" color=\"#1A5FB4\"><u>25</u></a>, <a href=\"#36\" color=\"#1A5FB4\"><u>36</u></a>"
+],
+"57f5f5efbc59": [
+"Menu",
+"Menu"
+],
+"58043f7fe629": [
+"fer à souder, colle",
+"паяльник, клей"
+],
+"581438511050": [
+"MT63-2000 sur le waterfall (simulation, fiche 6) : un bloc plat de 2 kHz, centré sur 1500 Hz.",
+"MT63-2000 в водопаде (моделирование, лист 6): плоский блок 2 кГц с центром на 1500 Гц."
+],
+"581b7dfd6849": [
+"Continue, balises périodiques",
+"Непрерывные, периодические маяки"
+],
+"581e810bf8dc": [
+"YL / XYL",
+"YL / XYL"
+],
+"581f295f2174": [
+"ASCII, table des caractères, CR LF",
+"ASCII, таблица символов, CR LF"
+],
+"582227cbe67d": [
+"Canaux de la VHF marine par leur numéro, avec double veille sur le canal 16 (fiche 19). Écrite pour Fusion v7.0.0 (API 4).",
+"Каналы морского VHF по номерам, с двойным дежурством на канале 16 (лист 19). Написано для Fusion v7.0.0 (API 4)."
+],
+"58263fb4d563": [
+"LISTENBW",
+"LISTENBW"
+],
+"5828aa0c402d": [
+"En série : on coupe le circuit et le multimètre le referme",
+"Последовательно: разрывают цепь, и мультиметр её замыкает"
+],
+"5830382c7652": [
+"•••••",
+"•••••"
+],
+"583e6b9372e5": [
+"1124 - 1197 - 1275 - 1358 - 1446",
+"1124 - 1197 - 1275 - 1358 - 1446"
+],
+"58405ca7238a": [
+"CW Tx Rx (émission) (application des utilisateurs)",
+"CW Tx Rx (передача) (пользовательское приложение)"
+],
+"5842acb40423": [
+"Téléphone GSM (2G) près d'un haut-parleur, d'un ampli ou de la radio",
+"GSM-телефон (2G) рядом с громкоговорителем, усилителем или рацией"
+],
+"58445c0fe3b3": [
+"Enregistre les signaux non décodés",
+"Записывает недекодированные сигналы"
+],
+"584b2d5e9802": [
+"108,10 à 111,95 MHz (VHF)",
+"108,10 - 111,95 МГц (VHF)"
+],
+"585b6fda1ae2": [
+"Écouter est libre ; n'émets pas sans indicatif ; satcom commerciaux et militaires réservés ; ne divulgue pas le contenu des échanges privés.",
+"Слушать свободно; не передавай без позывного; коммерческая и военная спутниковая связь зарезервирована; не разглашай содержимое частных разговоров."
+],
+"586594ebd31d": [
+"QSO",
+"QSO"
+],
+"58661637fb4d": [
+"Fichiers texte, journaux de trafic",
+"Текстовые файлы, журналы трафика"
+],
+"58668e7669fd": [
+"J",
+"J"
+],
+"58765b9b9180": [
+"Lire un METAR (exemple fictif)",
+"Читать METAR (вымышленный пример)"
+],
+"58783889d2d1": [
+"0x00",
+"0x00"
+],
+"587f61b6c2e7": [
+"≈ 200 h",
+"≈ 200 h"
+],
+"58800a294569": [
+"Fichier .csv : une liste à partager",
+"Файл .csv: список, которым можно поделиться"
+],
+"5880b37b7581": [
+"NAV : accord ±50 kHz",
+"NAV: настройка ±50 кГц"
+],
+"5880e7c65a46": [
+"Sonnerie",
+"Звонок"
+],
+"588757327e73": [
+"bipolaire, flèche sortante",
+"биполярный, стрелка наружу"
+],
+"58895a50fb2f": [
+"Le MMSI compte 9 chiffres ; les trois premiers (MID) donnent le pays pour un navire. Les formats complets (navire, station côtière, aide à la navigation, balises AIS-SART) et la liste des MID sont dans la fiche 20.",
+"MMSI имеет 9 цифр; первые три (MID) указывают страну судна. Полные форматы (судно, береговая станция, средство навигационного оборудования, маяки AIS-SART) и список MID — на листе 20."
+],
+"588987b708a5": [
+"Comment ça marche, avec les courbes",
+"Как это работает, с кривыми"
+],
+"588e22eec9e6": [
+"▲/▼",
+"▲/▼"
+],
+"58964877dfca": [
+"Fonction de la touche latérale F2, appui court / appui long.",
+"Функция боковой клавиши F2, короткое / долгое нажатие."
+],
+"5898fc860300": [
+"oui",
+"да"
+],
+"589c648306b9": [
+"<b>1. Quelle largeur ?</b> Mesure-la avec le curseur du logiciel. Moins de 100 Hz : CW, PSK31, FT8, WSPR. 2 à 3 kHz : BLU, RTTY, SSTV, fax, données HF. 6 à 12,5 kHz : AM, FM étroite, DMR et voix numérique, POCSAG. Plus de 100 kHz : radio FM, DAB+, Wi-Fi, Bluetooth.",
+"<b>1. Какая ширина?</b> Измерь её курсором программы. Меньше 100 Гц: CW, PSK31, FT8, WSPR. 2 - 3 кГц: SSB, RTTY, SSTV, факс, данные HF. 6 - 12,5 кГц: AM, узкая FM, DMR и цифровой голос, POCSAG. Больше 100 кГц: FM-радио, DAB+, Wi-Fi, Bluetooth."
+],
+"58a49295defd": [
+"<b>En bref.</b> <b>UV Studio</b> est l'application web de F4HWN pour l'UV-K1 et l'UV-K5 V3 : <b>armel.github.io/uvstudio</b>. Elle parle directement à la radio par le câble USB (fonction Web Serial du navigateur) : rien à installer, pas de compte, les données restent sur ton ordinateur. Elle complète CHIRP (fiche 7) : CHIRP gère les canaux, UV Studio gère le programme de la radio, sa calibration et ses applications. Version décrite : <b>2.7.0</b>.",
+"<b>Кратко.</b> <b>UV Studio</b> — веб-приложение F4HWN для UV-K1 и UV-K5 V3: <b>armel.github.io/uvstudio</b>. Оно общается с рацией напрямую через USB-кабель (функция Web Serial браузера): ничего не нужно устанавливать, никакой учётной записи, данные остаются на твоём компьютере. Оно дополняет CHIRP (лист 7): CHIRP управляет каналами, UV Studio — программой рации, её калибровкой и приложениями. Описанная версия: <b>2.7.0</b>."
+],
+"58b69313034b": [
+"UHF",
+"UHF"
+],
+"58bebd308b3d": [
+"Augmente / diminue le pas (enregistré dans le canal en mode mémoire).",
+"Увеличивает / уменьшает шаг (сохраняется в канале в режиме памяти)."
+],
+"58c23f670b1c": [
+"Sea",
+"Sea"
+],
+"58ca2db90b91": [
+"770 Hz",
+"770 Hz"
+],
+"58cddbdc26db": [
+"× 1 M",
+"× 1 M"
+],
+"58d1f9153238": [
+"Repères de distance au seuil",
+"Отметки расстояния до порога"
+],
+"58d309dbce77": [
+"Notes personnelles (câblage réel, programme utilisé, stations reçues)",
+"Личные заметки (реальная распайка, использованная программа, принятые станции)"
+],
+"58d4add075a6": [
+"60 W",
+"60 W"
+],
+"58dfc8c2f28b": [
+"10 100 - 10 150 kHz",
+"10 100 - 10 150 kHz"
+],
+"58ed8c1d3901": [
+"<b>Écran</b> : nom de l'exercice ; la cible en grand (l'indicatif à envoyer, ou « ? » en copie tant qu'il n'est pas trouvé) ; ce que tu as manipulé en grand, chaque caractère sous celui attendu ; OK après un indicatif juste ou MISS après une erreur (ou le nouveau réglage d'espacement pendant un instant) ; enfin la vitesse, le score réussites / erreurs (jusqu'à 999/999) et les indicateurs A (espacement auto), * (rétroéclairage) et ^ (lampe).",
+"<b>Экран</b>: название упражнения; цель крупным шрифтом (позывной, который нужно передать, или «?» в приёме, пока его не нашли); то, что ты передал, крупным шрифтом, каждый символ под ожидаемым; OK после правильного позывного или MISS после ошибки (или новая настройка интервала на мгновение); наконец скорость, счёт удачных / ошибок (до 999/999) и индикаторы A (автоинтервал), * (подсветка) и ^ (фонарик)."
+],
+"58ee0e144ce5": [
+"Bobinage calculé",
+"Рассчитанная обмотка"
+],
+"58ef5096d891": [
+"<b>En bref.</b> Le <b>waterfall</b> (cascade) d'un SDR ou d'un logiciel de décodage montre la fréquence en travers, le temps qui descend et la force en couleur (ici bleu nuit = rien, orange = fort). Chaque modulation y laisse une forme reconnaissable. La fiche 5 reconnaît un signal à l'oreille ; celle-ci le reconnaît à l'œil. Les deux se complètent.",
+"<b>Кратко.</b> <b>Водопад</b> (waterfall) SDR или программы декодирования показывает частоту поперёк, время, идущее вниз, и силу цветом (здесь тёмно-синий = ничего, оранжевый = сильно). Каждая модуляция оставляет там узнаваемую форму. Лист 5 распознаёт сигнал на слух; этот — на глаз. Они дополняют друг друга."
+],
+"58f2cbbc8083": [
+"ELT",
+"ELT"
+],
+"58f435a77536": [
+"<b>Le signal.</b> Une tonalité de synchro et 64 tonalités de données espacées de 2,7 Hz (JT65A), 0,37 s par symbole, 47 s d'émission par minute. <b>Waterfall.</b> Une échelle de petits traits sur environ 180 Hz, avec un trait de synchro qui revient sans cesse au même endroit. Utilisé pour la réflexion sur la Lune (JT65B et C) et les signaux très faibles (fiche 30).",
+"<b>Сигнал.</b> Тон синхронизации и 64 тона данных с шагом 2,7 Гц (JT65A), 0,37 с на символ, 47 с передачи в минуту. <b>Водопад.</b> Лестница мелких чёрточек шириной около 180 Гц, с чёрточкой синхронизации, постоянно возвращающейся на то же место. Используется для отражения от Луны (JT65B и C) и очень слабых сигналов (лист 30)."
+],
+"58f514659502": [
+"<b>0</b>, <b>1</b>, <b>2</b> : choix rapide du préréglage 0, 1 ou 2 à la mise en marche (menu, point 35).",
+"<b>0</b>, <b>1</b>, <b>2</b>: быстрый выбор пресета 0, 1 или 2 при включении (меню, пункт 35)."
+],
+"58ffe643cfb4": [
+"Tons espacés de ~6,25 Hz : N long, analyse lente ; s'appuyer sur la structure de 15 s",
+"Тоны с шагом ~6,25 Гц: длинное N, медленный анализ; опираться на 15-секундную структуру"
+],
+"59022c72cbb8": [
+"Sensibilité du micro. 0 : micro sensible sans seuil (optimal avec tx_filt = 1-2) ; 1 : minimale (tx_filt = 0-1) ; 2 : moyenne (tx_filt = 1) ; 3 : renforcée (mieux pour le lointain, écho de près ; tx_filt = 1) ; 4 : renforcée conseillée (pour un endroit calme, tx_filt = 1) ; 5 : MAX (le bruit ambiant s'entend ; tx_filt = 1).",
+"Чувствительность микрофона. 0: чувствительный микрофон без порога (оптимально с tx_filt = 1-2); 1: минимальная (tx_filt = 0-1); 2: средняя (tx_filt = 1); 3: усиленная (лучше для дальних, эхо вблизи; tx_filt = 1); 4: усиленная рекомендуемая (для тихого места, tx_filt = 1); 5: MAX (слышен окружающий шум; tx_filt = 1)."
+],
+"59038ec3bdff": [
+"Reçoit les rapports AIS des navires sur AIS 1 ou AIS 2 (fiche 19)",
+"Принимает отчёты AIS судов на AIS 1 или AIS 2 (лист 19)"
+],
+"59072423fb37": [
+"<b>5. Le réglage.</b> Change la fréquence de la source pour trouver où V est le plus bas : c'est la résonance. Si elle est trop basse en fréquence, raccourcis l'antenne ; trop haute, rallonge-la.",
+"<b>5. Настройка.</b> Меняй частоту источника, чтобы найти, где V самая низкая: это резонанс. Если она слишком низкая по частоте, укороти антенну; слишком высокая — удлини."
+],
+"5909a60341a1": [
+"Balise de satellite et effet Doppler",
+"Маяк спутника и эффект Доплера"
+],
+"590cc6f96766": [
+"Réponses Comm-B",
+"Ответы Comm-B"
+],
+"590d5ef4213d": [
+"Charge et liaison avec l'ordinateur ou le smartphone.",
+"Зарядка и соединение с компьютером или смартфоном."
+],
+"591ad2cd1b74": [
+"Affecte <b>RF LOG</b> directement à une action de touche latérale. <b>UP / DOWN</b> parcourt les entrées une par une, <b>MENU / SELECT</b> charge le canal mémoire ou la fréquence choisis dans le VFO actif, et <b>EXIT</b> revient sans rien changer.",
+"Назначь <b>RF LOG</b> напрямую действию боковой клавиши. <b>UP / DOWN</b> перебирает записи по одной, <b>MENU / SELECT</b> загружает выбранный канал памяти или частоту в активный VFO, а <b>EXIT</b> возвращает без изменений."
+],
+"591e858f1ff8": [
+"Firmware d'origine ou firmware libre ?",
+"Оригинальная прошивка или свободная?"
+],
+"5920f9ab4db5": [
+"* : pas",
+"*: шаг"
+],
+"5922f8bdabe6": [
+"Le signal amplifié est transposé en deux voies (I et Q), numérisé, filtré et démodulé (FM, AM) ; le niveau reçu (RSSI) sert au squelch et à l'analyseur de spectre.",
+"Усиленный сигнал переносится в два канала (I и Q), оцифровывается, фильтруется и демодулируется (FM, AM); уровень приёма (RSSI) используется для squelch и анализатора спектра."
+],
+"592d5db78c45": [
+"<b>À savoir.</b> Les messages de GOGUFW Messenger sont des émissions : ils exigent un indicatif ou un usage autorisé sur la fréquence choisie. Informations sur Fusion et GOGUFW relues en ligne ; Sonic d'après son manuel ; Falcon d'après son guide utilisateur ; applications de Fusion d'après les notes de version 7.0.0. Brass d'après la documentation NR7Y CW en ligne.",
+"<b>Полезно знать.</b> Сообщения GOGUFW Messenger — это передача: они требуют позывного или разрешённого использования на выбранной частоте. Информация о Fusion и GOGUFW проверена онлайн; Sonic — по его руководству; Falcon — по руководству пользователя; приложения Fusion — по примечаниям к версии 7.0.0. Brass — по онлайн-документации NR7Y CW."
+],
+"5935a2cb0262": [
+"Le plus actif : Wi-Fi, heure par NTP, RDS amélioré, nombreuses fonctions reprises d'autres projets. Page des versions et documentation à partir de cette adresse",
+"Самый активный: Wi-Fi, время через NTP, улучшенный RDS, много функций, перенятых из других проектов. Страница версий и документация — по этому адресу"
+],
+"5936e55546fa": [
+"Par un diviseur 100 kΩ / 100 kΩ (schéma suivant) ; GPIO 34 à 39 sont des entrées seules",
+"Через делитель 100 кОм / 100 кОм (следующая схема); GPIO 34 - 39 только входы"
+],
+"59385de53a67": [
+"3 résistances de 50 Ω non inductives (couche métal), ou 2 × 100 Ω en parallèle pour chacune",
+"3 безындуктивных резистора 50 Ом (металлоплёночные), или по 2 × 100 Ом параллельно для каждого"
+],
+"59388341bbf7": [
+"RTTY",
+"RTTY"
+],
+"593c9867b9ac": [
+"5 W",
+"5 W"
+],
+"5946f9c8be0f": [
+"Radio éteinte, <b>maintiens PTT</b> et allume-la sans relâcher ; relâche PTT, puis branche (ou rebranche) le câble. L'écran reste noir : c'est normal. Ouvre Flash Firmware, choisis le firmware, clique sur Flash et sélectionne le port série. Ne débranche rien avant la fin et le redémarrage (récupération après un échec : fiche K03).",
+"Рация выключена, <b>удерживай PTT</b> и включи её, не отпуская; отпусти PTT, затем подключи (или переподключи) кабель. Экран остаётся чёрным: это нормально. Открой Flash Firmware, выбери прошивку, нажми Flash и выбери последовательный порт. Ничего не отсоединяй до конца и перезапуска (восстановление после неудачи: лист K03)."
+],
+"5954c4a8dd11": [
+"<font name=\"DVM\">3</font>",
+"<font name=\"DVM\">3</font>"
+],
+"595517173c72": [
+"Ponts de diodes",
+"Диодные мосты"
+],
+"595a02fd5023": [
+"Les quatre tomes",
+"Четыре тома"
+],
+"5960c76e3344": [
+"<b>Lecture du tableau.</b> <b>Direct</b> : la phonie s'écoute telle quelle (AM, FM, BLU). <b>Décodage externe</b> : on entend des sons de données à passer à un décodeur (PC, smartphone, SDR). <b>Détection seule</b> : une salve ou une impulsion, sans contenu lisible. <b>Non écoutable</b> : chiffré ou hors de portée d'un récepteur courant.",
+"<b>Как читать таблицу.</b> <b>Напрямую</b>: телефонию слушают как есть (AM, FM, SSB). <b>Внешнее декодирование</b>: слышны звуки данных, которые нужно передать декодеру (ПК, смартфон, SDR). <b>Только обнаружение</b>: пакет или импульс без читаемого содержимого. <b>Не прослушивается</b>: зашифровано или вне досягаемости обычного приёмника."
+],
+"596602e3285d": [
+"Plusieurs km à dizaines de km",
+"От нескольких км до десятков км"
+],
+"596cd6f5f206": [
+"SetPTT",
+"SetPTT"
+],
+"596e05af3981": [
+"100 kΩ, 2,2 kΩ, 10 µF",
+"100 kΩ, 2,2 kΩ, 10 µF"
+],
+"597d4bf0c966": [
+"Les balises NCDXF / IARU (projet IBP)",
+"Маяки NCDXF / IARU (проект IBP)"
+],
+"5989757cbdbc": [
+"vérifié le 4 novembre 2026",
+"проверено 4 ноября 2026"
+],
+"598cd941fd25": [
+"Martin M1 / M2",
+"Martin M1 / M2"
+],
+"598d0b3577d5": [
+"AIS-SART, MOB AIS, EPIRB AIS en détresse",
+"AIS-SART, MOB AIS, EPIRB AIS в бедствии"
+],
+"5991562479df": [
+"AFSK 1200 bauds : APRS et packet",
+"AFSK 1200 Бод: APRS и пакетная связь"
+],
+"5998d7472f74": [
+"UV-K1 / UV-K5 V3 : <b>Falcon 4.0.0</b>, application POCSAG Scan",
+"UV-K1 / UV-K5 V3: <b>Falcon 4.0.0</b>, приложение POCSAG Scan"
+],
+"5999e14af868": [
+"Diviseur de tension",
+"Делитель напряжения"
+],
+"599b1c7aa5b6": [
+"QSY",
+"QSY"
+],
+"59a0befc643a": [
+"Gaine thermo, silicone",
+"Термоусадка, силикон"
+],
+"59a76b2cb215": [
+"<b>3.3. Touches latérales.</b>",
+"<b>3.3. Боковые клавиши.</b>"
+],
+"59a8007a8697": [
+"Reçoit les messages de bipeurs sur les canaux d'une liste mémoire qui doit s'appeler POCSAG (à créer avec CHIRP ou sur la radio, avec les fréquences des bipeurs) : bipeurs de secours là où ils sont publics, réseau radioamateur DAPNET, bipeurs sur site.",
+"Принимает сообщения пейджеров на каналах списка памяти, который должен называться POCSAG (создай его через CHIRP или на рации, с частотами пейджеров): пейджеры спасателей там, где они публичные, любительская сеть DAPNET, объектовые пейджеры."
+],
+"59aa3ee97f93": [
+"Emplacement du condensateur (cadre rouge).",
+"Место конденсатора (красная рамка)."
+],
+"59ab4f9b9bd1": [
+"Transistor PNP",
+"Транзистор PNP"
+],
+"59ba60d78d88": [
+"Impédance complète R + jX, avec L ou C au marqueur",
+"Полный импеданс R + jX, с L или C на маркере"
+],
+"59c256d38b67": [
+"Suivi sur SondeHub Amateur (habhub est arrêté depuis 2022) (fiches 33 et 36).",
+"Слежение на SondeHub Amateur (habhub не работает с 2022) (листы 33 и 36)."
+],
+"59c336d7c9ea": [
+"10 368,200 MHz (appel SSB)",
+"10 368,200 МГц (вызов SSB)"
+],
+"59cb9325d683": [
+"L'atelier de la radio dans le navigateur : flasher, sauvegarder, voir l'écran, installer les applications",
+"Мастерская рации в браузере: прошить, сделать резервную копию, видеть экран, устанавливать приложения"
+],
+"59d8cbf525ae": [
+"-56",
+"-56"
+],
+"59d96946954b": [
+"<b>Taille</b> : reste court ; au-delà d'environ 2 Ko, découpe le fichier. N'envoie pas d'images.",
+"<b>Размер</b>: держись кратко; больше примерно 2 КБ режь файл на части. Не отправляй изображений."
+],
+"59d97ded70ff": [
+"saisie d'une fréquence en MHz (* = virgule, M valide) ou d'un numéro de canal (jusqu'à 999)",
+"ввод частоты в МГц (* = запятая, M подтверждает) или номера канала (до 999)"
+],
+"59e46962578c": [
+"124 - 136 MHz",
+"124 - 136 MHz"
+],
+"59e7e6224f0a": [
+"3000 Hz, points",
+"3000 Гц, точки"
+],
+"59f2f4bc4a62": [
+"notice IOTCU, traduite",
+"инструкция IOTCU, переведённая"
+],
+"59f585ab3f9c": [
+"350 En",
+"350 En"
+],
+"59f934f60c6b": [
+"100 pF",
+"100 pF"
+],
+"59fda216f45a": [
+"Annexe UV-K1 / UV-K5 V3 : <font color=\"#5F6B76\"><i>fiches K01</i></font> à <font color=\"#5F6B76\"><i>K15</i></font>, <font color=\"#5F6B76\"><i>K17</i></font> et <font color=\"#5F6B76\"><i>K18</i></font>",
+"Приложение UV-K1 / UV-K5 V3: <font color=\"#5F6B76\"><i>листы K01</i></font> - <font color=\"#5F6B76\"><i>K15</i></font>, <font color=\"#5F6B76\"><i>K17</i></font> и <font color=\"#5F6B76\"><i>K18</i></font>"
+],
+"59fe88af36cb": [
+"Correction automatique de fréquence et horloge de référence fournie à la puce.",
+"Автоматическая подстройка частоты и опорная тактовая частота, подаваемая на микросхему."
+],
+"5a0293d847af": [
+"Quasi universelle (radios civiles, relais, PMR446)",
+"Почти универсальный (гражданские рации, ретрансляторы, PMR446)"
+],
+"5a0365d7ff29": [
+"Ouvre le choix des bandes de fréquences.",
+"Открывает выбор частотных диапазонов."
 ]
 }
