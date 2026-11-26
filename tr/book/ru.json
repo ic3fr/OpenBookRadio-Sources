@@ -36518,5 +36518,445 @@
 "ca8d3f18affe": [
 "Revient directement au balayage en direct et vide la vue de consultation.",
 "Возвращает сразу к живой развёртке и очищает вид просмотра."
+],
+"ca908644522b": [
+"Power et Timers : énergie et minuteries",
+"Power и Timers: энергия и таймеры"
+],
+"ca90b2acb438": [
+"7F",
+"7F"
+],
+"caa75d32d410": [
+"<b>Long</b> : modulation FM / AM / USB. <b>F + court</b> : largeur de canal 12,5 / 25 kHz. <b>F + très long</b> : générateur de ton AM. Touches : 1, 2, 3 rapport cyclique ; 4, 5, 6 délai ; 7, 8, 9 largeur de bande (~25 à 1000 k) ; 0 mélange d'un ton FM ; ▲/▼ ajustement du délai.",
+"<b>Долго</b>: модуляция FM / AM / USB. <b>F + коротко</b>: ширина канала 12,5 / 25 кГц. <b>F + очень долго</b>: генератор тона AM. Клавиши: 1, 2, 3 коэффициент заполнения; 4, 5, 6 задержка; 7, 8, 9 ширина полосы (~25 - 1000 k); 0 смешивание тона FM; ▲/▼ подстройка задержки."
+],
+"caaf291dd462": [
+"Embase de connecteur",
+"Гнездо разъёма"
+],
+"cab34c2988cb": [
+"457 kHz",
+"457 kHz"
+],
+"cab370062452": [
+"QRP CW",
+"QRP CW"
+],
+"cab37bf535a8": [
+"Câble RG59 (75 Ω, vf 0,66)",
+"Кабель RG59 (75 Ом, vf 0,66)"
+],
+"cab5334e3d7e": [
+"<b>Légalité.</b> La simple réception de ces signaux est en général tolérée, mais la divulgation du contenu des messages peut être encadrée (secret des correspondances). Les règles varient selon les pays : renseigne-toi sur la législation locale avant de publier ou de partager ce que tu décodes.",
+"<b>Законность.</b> Сам приём этих сигналов обычно допускается, но разглашение содержания сообщений может быть ограничено (тайна переписки). Правила различаются в зависимости от страны: узнай о местном законодательстве, прежде чем публиковать или распространять то, что декодируешь."
+],
+"cab5b6e0a675": [
+"acceptable",
+"приемлемо"
+],
+"cab963766113": [
+"Sensibles à l'électricité statique",
+"Чувствительны к статическому электричеству"
+],
+"cac257b23709": [
+"Amériques, Groenland et une partie du Pacifique oriental",
+"Америка, Гренландия и часть восточной части Тихого океана"
+],
+"cac2aa07f23d": [
+"pente nominale",
+"номинальная глиссада"
+],
+"cac4a3daa0b9": [
+"ACARS, messages texte avions-sol",
+"ACARS, текстовые сообщения самолёт-земля"
+],
+"cac6de71ca72": [
+"au moins 576 bits alternés 1010… pour caler l'horloge du récepteur",
+"не менее 576 бит, чередующихся 1010…, чтобы синхронизировать часы приёмника"
+],
+"cac74dbc3c14": [
+"Enregistrement obligatoire (en France : balise de navire avec MMSI via l'ANFR ; balise personnelle PLB au registre 406 du FMCC, au CNES) ; pile d'environ 5 ans ; test uniquement avec la fonction « self-test », jamais en déclenchant la balise.",
+"Регистрация обязательна (во Франции: судовые маяки с MMSI через ANFR; персональный маяк PLB в реестре 406 FMCC, при CNES); батарея примерно на 5 лет; проверка только функцией «self-test», никогда не запуская маяк."
+],
+"cac8cff8feb9": [
+"OFDM, COFDM",
+"OFDM, COFDM"
+],
+"cac9827acded": [
+"AM, ACARS, ELT",
+"AM, ACARS, ELT"
+],
+"cae5948c6af7": [
+"2. Quel modèle choisir ?",
+"2. Какую модель выбрать?"
+],
+"caeb1915ef6b": [
+"« Squeaky Wheel »",
+"«Squeaky Wheel»"
+],
+"cafc11ed3fc9": [
+"moyenne",
+"средняя"
+],
+"cb1494d84ec9": [
+"Verticale λ/4",
+"Вертикальная λ/4"
+],
+"cb1c472f769b": [
+"Inclinaison, plans",
+"Наклон, плоскости"
+],
+"cb29672d1ba0": [
+"<b>Position</b> : trois distances définissent un point dans l'espace ; un <b>quatrième satellite</b> est nécessaire parce que l'horloge du récepteur, bien moins précise qu'une horloge atomique, ajoute une erreur inconnue que le calcul retire.",
+"<b>Позиция</b>: три расстояния определяют точку в пространстве; <b>четвёртый спутник</b> нужен, потому что часы приёмника, гораздо менее точные, чем атомные, добавляют неизвестную погрешность, которую вычисление устраняет."
+],
+"cb2bece0b57c": [
+"S'il te plaît",
+"Пожалуйста"
+],
+"cb30261685f4": [
+"WSJT-X",
+"WSJT-X"
+],
+"cb30988e2bb7": [
+"VHF et UHF : souvent chiffrés ; leur contenu est protégé, même quand il ne l'est pas",
+"VHF и UHF: часто зашифрованы; их содержимое защищено, даже когда шифрования нет"
+],
+"cb39eb847075": [
+"Cette antenne n'est ni un bricolage ni une tentative de copier le modèle militaire au rôle semblable, la Trivec Avant des armées de l'OTAN, même si la ressemblance extérieure existe. Techniquement, cette ressemblance n'est pas plus grande que celle d'une « Batmobile » faite maison avec un véhicule blindé de série : quatre roues aussi, un volant aussi, et elle roule aussi à l'essence, mais d'un côté on a un assemblage pour ainsi dire industriel fondé sur des techniques éprouvées et des pièces embouties, de l'autre le long et minutieux travail d'artisans avec les matériaux du bord. Elle ne peut donc pas atteindre la même réponse en fréquence ni la même répartition du ROS que la Trivec Avant, et lui est en général inférieure en efficacité. Mais elle gagne en poids et en rapidité de mise en service, et la pratique a montré qu'elle peut tout à fait assurer la liaison, même avec des émetteurs de faible puissance (4 W).",
+"Данная антенна не является поделкой или попыткой скопировать военный образец схожего назначения Trivec Avant войск NATO, хотя внешнее сходство всё же есть. Это сходство технически не более чем сходство самодельного «бэт-мобиля» и серийного бронеавтомобиля. Те же 4 колеса, тоже есть руль и на бензине ездит, однако в одном случае мы имеем, условно, промышленную сборку на основе проверенных и штампованных технологий, а в другом — долгую и кропотливую работу умельцев из подручных материалов. И соответственно она не может достичь таких же АЧХ и распределения КСВ, как упомянутый Trivec Avant, и в целом уступает ему по эффективности. Но выигрывает в весе и скорости подготовки к работе и, как показала практика, вполне может обеспечить связь даже с передатчиками малой мощности (4 Вт)."
+],
+"cb48b84b34c7": [
+"—•••",
+"—•••"
+],
+"cb49181c623e": [
+"<b>Où</b> : un ponton, une jetée, un lac (l'eau douce porte aussi le son) ; plonge le capteur à 1 ou 2 m, câble immobile pour éviter les frottements.",
+"<b>Где</b>: понтон, пирс, озеро (пресная вода тоже проводит звук); погрузи датчик на 1 - 2 м, кабель неподвижен, чтобы избежать трения."
+],
+"cb4cbc02e8cd": [
+"SP6HAX",
+"SP6HAX"
+],
+"cb4e5208b4cd": [
+"32",
+"32"
+],
+"cb50f09b479a": [
+"HF, conditions difficiles",
+"HF, сложные условия"
+],
+"cb546df330b0": [
+"4235 · 6340,5 · 9110 · 12 750",
+"4235 · 6340,5 · 9110 · 12 750"
+],
+"cb5758630d05": [
+"Pourquoi",
+"Почему"
+],
+"cb57ffc0d406": [
+"CubeSat (télémétrie)",
+"CubeSat (телеметрия)"
+],
+"cb5ce214406c": [
+"05, 30, 55, 80",
+"05, 30, 55, 80"
+],
+"cb659ed52739": [
+"Avant de commencer, assure-toi que le plan de travail est propre et bien éclairé. L'opération comprend de la soudure et du démontage de précision : sois très prudent.",
+"Прежде чем начать, убедись, что рабочее место чистое и хорошо освещено. Операция включает пайку и точную разборку: будь очень осторожен."
+],
+"cb6b64c48d49": [
+"<font size=\"6\">SYN</font> <font size=\"5.6\" color=\"#6B6B7B\">22</font>",
+"<font size=\"6\">SYN</font> <font size=\"5.6\" color=\"#6B6B7B\">22</font>"
+],
+"cb7ba30aea45": [
+"FT8 très étroit",
+"Очень узкий FT8"
+],
+"cb7d148ade88": [
+"Sonic V76 (et V77 SPOC)",
+"Sonic V76 (и V77 SPOC)"
+],
+"cb7d29f43f4a": [
+"C2",
+"C2"
+],
+"cb7dadbcbd11": [
+"-82",
+"-82"
+],
+"cb8797a0383e": [
+"1N34A, OA91",
+"1N34A, OA91"
+],
+"cb8942f59f59": [
+"Propagation aurorale",
+"Авроральное распространение"
+],
+"cb90e8b7a87f": [
+"CW 24 890-24 915 · numérique 24 915-24 929 · phonie 24 931-24 990",
+"CW 24 890-24 915 · цифровые 24 915-24 929 · телефония 24 931-24 990"
+],
+"cb93f873b68a": [
+"<b>Déclipser l'écran</b> : avec un tournevis plat, fais levier doucement à l'encoche <b>en bas à gauche</b> de l'écran. ⚠ <b>Important</b> : dose ta force pendant toute l'opération, <b>ne déchire pas, n'abîme pas et ne plie pas la nappe de l'écran</b>.",
+"<b>Отщёлкнуть экран</b>: плоской отвёрткой осторожно подцепи в выемке <b>внизу слева</b> экрана. ⚠ <b>Важно</b>: дозируй усилие на протяжении всей операции, <b>не порви, не повреди и не согни шлейф экрана</b>."
+],
+"cb94b3eec052": [
+"Position typique",
+"Типичное расположение"
+],
+"cb95eaf2c293": [
+"Brouillons de messages rapides, message reçu ouvert et liste des messages envoyés.",
+"Черновики быстрых сообщений, открытое принятое сообщение и список отправленных сообщений."
+],
+"cb968b003f64": [
+"<b>La loi.</b> Les messages professionnels (secours, santé, entreprises) relèvent du secret des correspondances : on peut reconnaître le signal, mais <b>ni noter, ni garder, ni diffuser</b> le contenu. Pour s'exercer à décoder, DAPNET et un messageur qu'on possède soi-même sont les bons terrains (voir « Respecter la loi », au début du livre).",
+"<b>Закон.</b> Служебные сообщения (спасатели, здравоохранение, предприятия) подпадают под тайну переписки: сигнал можно распознать, но <b>не записывать, не хранить и не распространять</b> содержимое. Чтобы тренироваться в декодировании, DAPNET и собственный пейджер — правильные площадки (см. «Соблюдать закон» в начале книги)."
+],
+"cbab5f515ddd": [
+"Ordinateur",
+"Компьютер"
+],
+"cbae35235777": [
+"Modulation / format",
+"Модуляция / формат"
+],
+"cbaffb7f7707": [
+"400,15 - 406,0 MHz",
+"400,15 - 406,0 MHz"
+],
+"cbb351664a1e": [
+"Indicateur",
+"Индикатор"
+],
+"cbbb04d8c4c9": [
+"2 brins de λ/4, alimentation au centre, horizontal ou en V inversé",
+"2 плеча по λ/4, питание в центре, горизонтально или перевёрнутым V"
+],
+"cbbd55ce7d23": [
+"La rafale est bâtie sur la signalisation DSC, mais sur le canal vocal. Les chiffres de modulation proviennent de sources générales (encyclopédie) et non de la documentation de l'application : à vérifier.",
+"Пакет построен на сигнализации DSC, но на голосовом канале. Данные модуляции взяты из общих источников (энциклопедия), а не из документации приложения: проверить."
+],
+"cbbe4ab96942": [
+"FS",
+"FS"
+],
+"cbc38fc52125": [
+"Amérique du Nord",
+"Северная Америка"
+],
+"cbc566d5c3b5": [
+"Le meilleur choix pour la HF",
+"Лучший выбор для HF"
+],
+"cbcb7f0c3981": [
+"Partager",
+"Поделиться"
+],
+"cbce9bebf674": [
+"Code DCS émis : la radio émet ce code. FM seulement.",
+"Передаваемый код DCS: рация передаёт этот код. Только FM."
+],
+"cbcf771e70a4": [
+"Les cellules lithium ne se soudent pas au fer (fiche DIY17) ; les composants sensibles (MOSFET, circuits intégrés) se manipulent en touchant d'abord une masse.",
+"Литиевые элементы не паяют паяльником (лист DIY17); чувствительные компоненты (MOSFET, микросхемы) берут, сначала коснувшись массы."
+],
+"cbd2cd67af7f": [
+"lame de mètre ruban, ou ressort plat de 0,3 à 0,4 mm d'épaisseur (liaison avec les vibrateurs).",
+"рулеточное полотно или плоская пружина 0,3 - 0,4 мм толщиной (соединение с вибраторами)."
+],
+"cbd7f9823613": [
+"WRCX212 CB-40 (application des utilisateurs)",
+"WRCX212 CB-40 (пользовательское приложение)"
+],
+"cbd8ba2399f4": [
+"118,0 - 121,4 MHz",
+"118,0 - 121,4 MHz"
+],
+"cbda6f77dd87": [
+"Les impulsions",
+"Импульсы"
+],
+"cbe4152c8fbe": [
+"Dans l'application : touche 7 pour choisir le port USB, touche 1 pour STRAIGHT ou PADDLE. Pendant que USB est choisi, l'horloge USB de la radio est coupée : plus de liaison avec l'ordinateur jusqu'à la sortie de l'application.",
+"В приложении: клавиша 7, чтобы выбрать порт USB, клавиша 1 для STRAIGHT или PADDLE. Пока выбран USB, USB-часы рации выключены: связи с компьютером нет до выхода из приложения."
+],
+"cbe9c16aa3b9": [
+"Des balises de quelques <b>milliwatts</b> émettent du Morse <b>très lent</b> : un point dure 3 s (QRSS3) ou 10 s (QRSS10). Trop lent pour l'oreille, on le lit sur un waterfall réglé sur quelques Hz et plusieurs minutes.",
+"Маяки мощностью несколько <b>милливатт</b> передают <b>очень медленную</b> морзянку: точка длится 3 с (QRSS3) или 10 с (QRSS10). Слишком медленно для уха, её читают в водопаде, настроенном на несколько Гц и несколько минут."
+],
+"cbebea68690f": [
+"<b>Courbe.</b> Une tonalité grave et continue (67 à 254 Hz, ici 88,5 Hz) ajoutée à la voix. <b>Waterfall.</b> Vu dans le son du récepteur FM : un trait fixe tout en bas, sous la voix ; il ouvre le squelch des relais et des talkies (fiche 10).",
+"<b>Кривая.</b> Низкий непрерывный тон (67 - 254 Гц, здесь 88,5 Гц), добавленный к голосу. <b>Водопад.</b> В звуке FM-приёмника: неподвижная чёрточка в самом низу, под голосом; она открывает squelch ретрансляторов и раций (лист 10)."
+],
+"cbfa0dbccec3": [
+"Avec modification matérielle (entrées TRS), ou par un câble USB-C vers TRS sans modification (entrées USB Port). Paddle à fabriquer : fiche DIY18.",
+"С аппаратной модификацией (входы TRS) или кабелем USB-C - TRS без модификации (входы USB Port). Paddle, который нужно изготовить: лист DIY18."
+],
+"cbfb817ab44d": [
+"Déc.",
+"Дес."
+],
+"cbfb9e8abb79": [
+"Câbles, connecteurs, LED, petits régulateurs, quartz",
+"Кабели, разъёмы, светодиоды, маленькие стабилизаторы, кварцы"
+],
+"cbfe93cee003": [
+"M : mode",
+"M: режим"
+],
+"cc0096c538a9": [
+"<b>Pales</b> : coupe les quatre profilés, retire les nervures de fixation sauf 0,5 mm vers la tête, découpe la patte en T et taraude M2,5. Visse une lame de ressort sur chaque pale, après avoir gratté la peinture pour le contact.",
+"<b>Лопасти</b>: разрежь четыре порожка, срежь выступы крепления, кроме 0,5 мм в сторону головы, вырежи Т-образную лапку и нарежь резьбу M2,5. Привинти пластинку пружины к каждой лопасти, зачистив краску для контакта."
+],
+"cc1666a6b16f": [
+"sensible à la lumière",
+"чувствителен к свету"
+],
+"cc17b70ff658": [
+"Épaisseur de peau δ dans l'eau de mer",
+"Толщина скин-слоя δ в морской воде"
+],
+"cc224f3946c1": [
+"QRN",
+"QRN"
+],
+"cc2306eb88ef": [
+"Paddle, manipulateur CW à fabriquer, interface prise micro",
+"Paddle, CW-ключ, который нужно изготовить, интерфейс через гнездо микрофона"
+],
+"cc28da9b49b3": [
+"TarSat STE 260/300 : antenne satellite de campagne, pliable, pour la bande UHF 240 à 315 MHz. Fiche du guide : DIY10 (résumé, cotes recalculées, schémas redessinés).",
+"TarSat STE 260/300: походная спутниковая антенна, складная, для диапазона UHF 240 - 315 МГц. Лист руководства: DIY10 (краткое изложение, пересчитанные размеры, перерисованные схемы)."
+],
+"cc295c7d3391": [
+"<b>VHF marine et CRR</b> : le <b>certificat restreint de radiotéléphoniste (CRR)</b> est un certificat passé auprès de l'ANFR, qui donne le droit d'utiliser une VHF marine (canal 16, appel DSC : fiche 20). Il s'accompagne d'un numéro <b>MMSI</b> et d'une licence pour la station du navire, délivrés par l'ANFR. Les règles précises (qui doit détenir le certificat, cas des portatifs) ont évolué : vérifie-les sur le site de l'ANFR avant d'acheter une VHF.",
+"<b>Морской VHF и CRR</b>: <b>ограниченное свидетельство радиотелефониста (CRR)</b> — свидетельство, которое получают в ANFR и которое даёт право пользоваться морским VHF (канал 16, вызов DSC: лист 20). К нему добавляются номер <b>MMSI</b> и лицензия на судовую станцию, выдаваемая ANFR. Точные правила (кто должен иметь свидетельство, случай портативных) менялись: проверь их на сайте ANFR, прежде чем покупать VHF."
+],
+"cc2a3d6bf0a8": [
+"FM, 1200 bd",
+"FM, 1200 bd"
+],
+"cc34647628b0": [
+"1,5 à 2 m",
+"1,5 - 2 м"
+],
+"cc357cc76512": [
+"<b><font name=\"DVM\">s</font></b> <font size=\"5.6\" color=\"#6B6B7B\">115</font>",
+"<b><font name=\"DVM\">s</font></b> <font size=\"5.6\" color=\"#6B6B7B\">115</font>"
+],
+"cc35a7395782": [
+"0x04",
+"0x04"
+],
+"cc3929f724bc": [
+"Tonalités Quindar : les bips d'Apollo",
+"Тоны Quindar: бипы «Аполлона»"
+],
+"cc4651c6260f": [
+"13 570 - 13 870",
+"13 570 - 13 870"
+],
+"cc4c71917d2c": [
+"pack de Dim0s (E25WOP) : compilé par Dim0s depuis les sources, l'auteur ne publie pas de fichier",
+"пакет Dim0s (E25WOP): скомпилировано Dim0s из исходников, автор не публикует файла"
+],
+"cc5aeeddbc82": [
+"commandes Répondre, Renvoyer et Supprimer ; protection contre les messages en double ;",
+"команды Ответить, Переслать и Удалить; защита от дубликатов сообщений;"
+],
+"cc5e49b32e49": [
+"3. Quand l'écran dit <b>Release keys</b>, relâche. La radio liste les emplacements.",
+"3. Когда экран говорит <b>Release keys</b>, отпусти. Рация показывает список слотов."
+],
+"cc60313c9427": [
+"Notes personnelles (modèle choisi, réglages, essais)",
+"Личные заметки (выбранная модель, настройки, попытки)"
+],
+"cc6e227e3cf9": [
+"Voir le point 13 du manuel de Karina.",
+"См. пункт 13 руководства Karina."
+],
+"cc786561609c": [
+"Balaie les onze canaux Cospas-Sarsat 406 MHz et passe les salves de balises de première génération à EPIRB 406 (fiche 29). Version 1.9 (v7) : seuil qui suit le bruit de plus près, plus de blocage sur le bruit ; une balise proche, qui déborde sur tous les canaux, est rattachée à son vrai canal ; une porteuse continue est traitée comme un brouillage ; la touche 1 ajoute la veille de la sirène des balises ELT ou PLB sur 121,500 et 121,375 MHz (exercices), avec passage à Sig Finder. Un filtre coupe-bande FM (88-108 MHz) entre l'antenne et la radio aide beaucoup sur 121 MHz",
+"Сканирует одиннадцать каналов Cospas-Sarsat 406 МГц и передаёт пакеты маяков первого поколения в EPIRB 406 (лист 29). Версия 1.9 (v7): порог ближе следит за шумом, больше нет зависания на шуме; близкий маяк, переливающийся на все каналы, привязывается к своему настоящему каналу; непрерывная несущая считается помехой; клавиша 1 добавляет слежение за сиреной маяков ELT или PLB на 121,500 и 121,375 МГц (учения), с переходом к Sig Finder. Режекторный фильтр FM (88-108 МГц) между антенной и рацией очень помогает на 121 МГц"
+],
+"cc78ef6c8eaa": [
+"Ouvre une fenêtre où les flèches changent tout de suite la vitesse (10 à 45 mots par minute). La vitesse est enregistrée à la fermeture.",
+"Открывает окно, где стрелки сразу меняют скорость (10 - 45 слов в минуту). Скорость сохраняется при закрытии."
+],
+"cc7e74b6ed34": [
+"3,0",
+"3,0"
+],
+"cc8d1c686613": [
+"Chiffres 1060 à 2400 Hz, répétition 2600 Hz (Allemagne, pompiers, industrie)",
+"Цифры 1060 - 2400 Гц, повтор 2600 Гц (Германия, пожарные, промышленность)"
+],
+"cc8e0fb20ce0": [
+"Microcontrôleur PY32F071 (Puya, cœur ARM Cortex-M0+)",
+"Микроконтроллер PY32F071 (Puya, ядро ARM Cortex-M0+)"
+],
+"cc92c7d8b318": [
+"Prise casque et micro (accessoires et adaptateurs de décodage).",
+"Гнездо наушников и микрофона (аксессуары и переходники для декодирования)."
+],
+"cc9a0d848145": [
+"D1",
+"D1"
+],
+"cca87129af3c": [
+"Israël",
+"Израиль"
+],
+"ccacc3d1d630": [
+"Fréquence en MHz",
+"Частота в МГц"
+],
+"ccb3f3b32549": [
+"tige de laiton ronde 3/16\", écrou 4-40 en haut",
+"круглый латунный стержень 3/16\", гайка 4-40 вверху"
+],
+"ccb4fd9d4ba4": [
+"Compandeur (compression à l'émission, expansion à la réception) ; les deux radios doivent l'avoir",
+"Компандер (компрессия на передаче, экспансия на приёме); он должен быть на обеих рациях"
+],
+"ccb50fb89246": [
+"Bascule VFO A ↔ B (DUAL, FULL WATCH et ML WATCH).",
+"Переключает VFO A ↔ B (DUAL, FULL WATCH и ML WATCH)."
+],
+"ccb69f6dc2d5": [
+"Il faut aussi faire le trou taraudé M2,5 selon le dessin, et, entre les épaulements de la fixation en T, en face du trou, réaliser à la lime aiguille une descente arrondie soignée, en supprimant l'angle de 90° laissé par la coupe. C'est nécessaire pour que, plus tard, quand on replie les vibrateurs, la lamelle de liaison en acier de mètre ruban ou de ressort ne se plie pas sur cet angle.",
+"Также надо сделать отверстие с резьбой М2,5 по чертежу, а между плечами Т-крепления, напротив отверстия, надфилем сделать аккуратный спуск-свод, убрав угол 90° от спила. Это нужно, чтобы потом при складывании вибраторов соединительная ламель из рулеточной или пружинной стали не подламывалась этим углом."
+],
+"ccbbf3cc6411": [
+"Hydrophone à fabriquer",
+"Гидрофон, который нужно изготовить"
+],
+"ccc34ab3cf02": [
+"Temps de mise en service (dépliage et branchement)",
+"Время, необходимое для подготовки к работе (раскладывание и подключение)"
+],
+"ccc5aade1a28": [
+"SK1 / SK2 : PTT 2 (émission sur le VFO non sélectionné)",
+"SK1 / SK2: PTT 2 (передача на невыбранном VFO)"
+],
+"ccc88112369a": [
+"Montages série et parallèle",
+"Последовательное и параллельное соединение"
+],
+"ccc9fc1db138": [
+"CW 10 100-10 130 · CW/numérique 10 130-10 150",
+"CW 10 100-10 130 · CW/цифровые 10 130-10 150"
+],
+"ccd6d94f05c4": [
+"La plus active en soirée",
+"Самая активная вечером"
+],
+"ccda155f3b7a": [
+"Environ 250 à 300 Hz pour 170 Hz / 45,45 bd",
+"Примерно 250 - 300 Гц для 170 Гц / 45,45 Бод"
 ]
 }
