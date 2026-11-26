@@ -13638,5 +13638,445 @@
 "4b378ebb64d0": [
 "-61",
 "-61"
+],
+"4b3b19ae4020": [
+"<b>3. Régler.</b>",
+"<b>3. Настроить.</b>"
+],
+"4b3b5f18ad48": [
+"Météo, radioamateur, Inmarsat, Iridium et UHF militaire : fréquences, formats et matériel",
+"Метео, радиолюбители, Inmarsat, Iridium и военный UHF: частоты, форматы и оборудование"
+],
+"4b3cdeb09ddb": [
+"<b><font name=\"DVM\">w</font></b> <font size=\"5.6\" color=\"#6B6B7B\">119</font>",
+"<b><font name=\"DVM\">w</font></b> <font size=\"5.6\" color=\"#6B6B7B\">119</font>"
+],
+"4b3e2b5770c9": [
+"7110 (secours) · 7074 (FT8)",
+"7110 (аварийный) · 7074 (FT8)"
+],
+"4b5106fff9d0": [
+"Identifiant DTMF",
+"Идентификатор DTMF"
+],
+"4b5491f639f3": [
+"Depuis 2014, toute voiture neuve vendue dans l'Union européenne surveille ses pneus. Dans la plupart, un petit capteur à pile est vissé sur la valve de chaque roue et envoie par radio la pression et la température au calculateur. On les reçoit très bien au bord d'une route ou sur un parking.",
+"С 2014 года каждый новый автомобиль, проданный в Европейском союзе, следит за своими шинами. У большинства на вентиль каждого колеса накручен маленький датчик с батарейкой, который по радио отправляет давление и температуру в бортовой компьютер. Их очень хорошо слышно на обочине дороги или на парковке."
+],
+"4b581cdce628": [
+"09",
+"09"
+],
+"4b58f078c382": [
+"Schéma dessiné pour ce guide. Le régulateur à faible chute tire encore 3,3 V d'une LiPo à moitié vide ; l'ampli prend la tension de la batterie directement.",
+"Схема начерчена для этого руководства. Стабилизатор с малым падением напряжения ещё даёт 3,3 В от полуразряженной LiPo; усилитель берёт напряжение батареи напрямую."
+],
+"4b58f3871c9f": [
+"<b>2. Chauffer</b> la pastille et la patte ensemble, 1 à 2 secondes.",
+"<b>2. Нагрей</b> площадку и вывод вместе, 1 - 2 секунды."
+],
+"4b5a73cd1e4a": [
+"Scanne les canaux d'une ou plusieurs listes. Chaque canal apporte sa modulation et son pas ; la bande passante d'écoute vient de ListenBW.",
+"Сканирует каналы одного или нескольких списков. Каждый канал имеет свою модуляцию и шаг; полоса прослушивания берётся из ListenBW."
+],
+"4b60a41e71c0": [
+"-50",
+"-50"
+],
+"4b68358c161c": [
+"CW Trainer",
+"CW Trainer"
+],
+"4b6ecc2f1742": [
+"Mode, Tstep, Skip, Power",
+"Mode, Tstep, Skip, Power"
+],
+"4b7a8bf4599c": [
+"Touches CW",
+"Клавиши CW"
+],
+"4b83ca8ea3ad": [
+"1 si une entrée à 1",
+"1, если хотя бы один вход 1"
+],
+"4b8a76c3ea8e": [
+"0 : efface",
+"0: стирает"
+],
+"4b8d2828ee2a": [
+"Les réponses 16 et 19 renvoient à des parties (instructions courtes de flashage, firmware REBORN en section 6) qui ne figurent pas dans cette version du manuel. Les renvois de pages des réponses 26 et 31 à 33 sont ceux de l'original.",
+"Ответы 16 и 19 отсылают к разделам (краткие инструкции по прошивке, прошивка REBORN в разделе 6), которых нет в этой версии руководства. Ссылки на страницы в ответах 26 и 31 - 33 — из оригинала."
+],
+"4b995340d4c6": [
+"Long 2",
+"Long 2"
+],
+"4b9be4578b13": [
+"Perles ou tore (FT240-31, FT140-43 ou équivalent) ; coaxial",
+"Бусины или тороид (FT240-31, FT140-43 или аналог); коаксиал"
+],
+"4b9e720189d5": [
+"Les firmwares et leurs adresses GitHub",
+"Прошивки и их адреса на GitHub"
+],
+"4ba0196da2dd": [
+"3. Soulève au bord inférieur du boîtier, entre le châssis plastique et le dos métallique intérieur.",
+"3. Подними за нижний край корпуса, между пластиковым шасси и внутренней металлической задней стенкой."
+],
+"4bb73f4817ca": [
+"Munich",
+"Мюнхен"
+],
+"4bc5843b8297": [
+"Liste, puis un pavé par application : BandScan, FLEX RX, Horus RX, CW Tx Rx (émission), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun, Sonde DFM17",
+"Список, затем по блоку на приложение: BandScan, FLEX RX, Horus RX, CW Tx Rx (передача), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun, Sonde DFM17"
+],
+"4bc77074032c": [
+"5 : bip",
+"5: бип"
+],
+"4bd13ad4b46b": [
+"5,7",
+"5,7"
+],
+"4bd906ddb58c": [
+"<b>2. La référence.</b> Laisse la prise antenne <b>ouverte</b> (rien de branché) : note la tension <b>V0</b>. C'est le maximum possible.",
+"<b>2. Эталон.</b> Оставь антенное гнездо <b>открытым</b> (ничего не подключено): запиши напряжение <b>V0</b>. Это максимально возможное значение."
+],
+"4bda98981e43": [
+"18 130",
+"18 130"
+],
+"4bdcc40d874e": [
+"Efface tous les messages : fenêtre CLEAR ALL?, MENU confirme.",
+"Стирает все сообщения: окно CLEAR ALL?, MENU подтверждает."
+],
+"4be0709031b0": [
+"<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a>, <a href=\"#31\" color=\"#1A5FB4\"><u>31</u></a>",
+"<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a>, <a href=\"#31\" color=\"#1A5FB4\"><u>31</u></a>"
+],
+"4be32e802438": [
+"L'icône d'onde radio indique que l'émission FSK est permise sur ce canal mémoire.",
+"Значок радиоволны показывает, что передача FSK разрешена на этой ячейке памяти."
+],
+"4be6b3729b0c": [
+"Impédance au point d'alimentation",
+"Импеданс в точке питания"
+],
+"4be772d1b0aa": [
+"Merci",
+"Спасибо"
+],
+"4bea7756b9d9": [
+"Schéma redessiné pour ce guide. Le circuit L1 + C1 choisit la station, D1 détecte, Q1 amplifie.",
+"Схема перерисована для этого руководства. Контур L1 + C1 выбирает станцию, D1 детектирует, Q1 усиливает."
+],
+"4bf144be3ac5": [
+"Efface une mémoire.",
+"Стирает ячейку памяти."
+],
+"4bf3b01194bb": [
+"Plusieurs relèvements depuis des points différents : le croisement donne la position.",
+"Несколько пеленгов из разных точек: пересечение даёт позицию."
+],
+"4bf5137230dd": [
+"Ce qu'on perçoit",
+"Что чувствуешь"
+],
+"4bf800f7f5fb": [
+"Type d'embrouillage.",
+"Тип скремблирования."
+],
+"4bf893f8acd9": [
+"Un souffle large, entre 1 et 5 kHz",
+"Широкий шум, между 1 и 5 кГц"
+],
+"4bf932f24a92": [
+"SK2",
+"SK2"
+],
+"4c0403f979a7": [
+"Identité de l'appelant",
+"Идентификатор вызывающего"
+],
+"4c0769280af3": [
+"118,005 → 118,000 ; 124,830 → 124,825",
+"118,005 → 118,000 ; 124,830 → 124,825"
+],
+"4c0da03197a0": [
+"Brouillard / brume",
+"Туман / дымка"
+],
+"4c161a5c5102": [
+"Aucune consommation clé relevée",
+"Ключевого потребления не зафиксировано"
+],
+"4c169a1c249a": [
+"446,06875",
+"446,06875"
+],
+"4c1c3684bb81": [
+"Maintiens <b>MENU en allumant la radio</b> pour ouvrir le choix de l'emplacement de firmware.",
+"Удерживай <b>MENU при включении рации</b>, чтобы открыть выбор слота прошивки."
+],
+"4c1c61c72ce1": [
+"Dépôt",
+"Репозиторий"
+],
+"4c21ddfa68e8": [
+"Région 1",
+"Регион 1"
+],
+"4c25fea1f768": [
+"Station plus récente ou plus ancienne (UP / DOWN sur UV-K5 V3, LEFT / RIGHT sur UV-K1, selon SetNav)",
+"Более новая или более старая станция (UP / DOWN на UV-K5 V3, LEFT / RIGHT на UV-K1, в зависимости от SetNav)"
+],
+"4c2c027aa395": [
+"PRICH1 à PRICH4",
+"PRICH1 - PRICH4"
+],
+"4c2f231ed9f4": [
+"MAYDAY, PAN-PAN, procédure de détresse",
+"MAYDAY, PAN-PAN, процедура бедствия"
+],
+"4c2f6a488bd6": [
+"DAB / DAB+, DRM",
+"DAB / DAB+, DRM"
+],
+"4c325fbe117f": [
+"24 - 24,25 · 47 - 47,2 · 76 - 81 · 122,25 - 123 GHz",
+"24 - 24,25 · 47 - 47,2 · 76 - 81 · 122,25 - 123 GHz"
+],
+"4c3523d21252": [
+"Que faire",
+"Что делать"
+],
+"4c3d4d787364": [
+"Aviation militaire (OTAN)",
+"Военная авиация (НАТО)"
+],
+"4c46355d1d8e": [
+"5. Redémarre l'appareil et branche la radio : « K1 CONNECTED » s'affiche sur le Cardputer, la Tab5 fait apparaître la radio.",
+"5. Перезапусти устройство и подключи рацию: на Cardputer появляется «K1 CONNECTED», Tab5 показывает рацию."
+],
+"4c5512888806": [
+"14 070 (20 m)",
+"14 070 (20 m)"
+],
+"4c5c30971d5f": [
+"11. Rapproche le châssis plastique et la carte, porte du connecteur levée, glisse les contacts dorés de la nappe dans le connecteur et referme la porte.",
+"11. Приблизь пластиковое шасси к плате, крышка разъёма поднята, вставь позолоченные контакты шлейфа в разъём и закрой крышку."
+],
+"4c652fac926c": [
+"PVC, 1,5 à 2 m, vue dégagée vers le ciel",
+"ПВХ, 1,5 - 2 м, открытый вид на небо"
+],
+"4c69eedb8304": [
+"  \"battery_ok\":1, \"temperature_C\":14.2, \"humidity\":71, \"mic\":\"CRC\" }",
+"\"battery_ok\":1, \"temperature_C\":14.2, \"humidity\":71, \"mic\":\"CRC\" }"
+],
+"4c6c3aeeefc6": [
+"F + SK1 / SK2",
+"F + SK1 / SK2"
+],
+"4c6fd9047366": [
+"J'ai branché un câble Type-C, mais la radio ne charge pas.",
+"Я подключил кабель Type-C, но рация не заряжается."
+],
+"4c70cc359cf4": [
+"2. Ce qu'il faut mettre sur la clé",
+"2. Что записать на флешку"
+],
+"4c7a33b8f2d1": [
+"<b>Monitor.</b> Un canal dont Scanlists vaut Monitor fait partie du groupe Monitor au lieu d'une liste (50 fréquences au plus). Les copies faites sur la radio avec F + EXIT apparaissent dans CHIRP comme de tels canaux. Les emplacements de bandes ne peuvent pas être mis en Monitor. Le groupe est scanné quand MONITOR CH est activé dans les paramètres du scanner.",
+"<b>Monitor.</b> Канал, у которого Scanlists = Monitor, входит в группу Monitor вместо списка (не более 50 частот). Копии, сделанные на рации через F + EXIT, появляются в CHIRP как такие каналы. Слоты диапазонов нельзя отнести к Monitor. Группу сканируют, когда в параметрах сканера включён MONITOR CH."
+],
+"4c7aff96c23c": [
+"Fusion · Release · ARM GNU Embedded",
+"Fusion · Release · ARM GNU Embedded"
+],
+"4c7f90934ee6": [
+"Rhauderfehn (Allemagne)",
+"Рауденфен (Германия)"
+],
+"4c850f545daa": [
+"Circuit intégré",
+"Интегральная схема"
+],
+"4c8649a5607a": [
+"Câble de données, autre port USB, navigateur compatible ; sous Linux, droits sur le port série (groupe dialout)",
+"Кабель для данных, другой порт USB, совместимый браузер; в Linux права на последовательный порт (группа dialout)"
+],
+"4c8b528c7027": [
+"<b><font name=\"DVM\">`</font></b> <font size=\"5.6\" color=\"#6B6B7B\">96</font>",
+"<b><font name=\"DVM\">`</font></b> <font size=\"5.6\" color=\"#6B6B7B\">96</font>"
+],
+"4c990e4be10a": [
+"Smartphone en charge",
+"Смартфон на зарядке"
+],
+"4c9d8ae5cb3a": [
+"1. VFO simple et double",
+"1. Один и два VFO"
+],
+"4cb376484fa2": [
+"Sens et valeur du décalage (relais)",
+"Направление и значение сдвига (ретранслятор)"
+],
+"4cb4e01fad8b": [
+"Chaque application déclare le niveau de services dont elle a besoin : 1 (v6.0.0), 2, 3 (v6.3.0), <b>4 (v7.0.0)</b>. Le niveau 4 ajoute la lecture des 1024 canaux mémoire et des 24 listes de scan, le choix d'une mémoire en quittant, la puissance d'émission propre à l'application, la position GPS d'un K1Viewer (fiche K17) et les touches latérales. Même si une ancienne application se lance, prends celle qui est publiée avec ton firmware.",
+"Каждое приложение заявляет нужный ему уровень сервисов: 1 (v6.0.0), 2, 3 (v6.3.0), <b>4 (v7.0.0)</b>. Уровень 4 добавляет чтение 1024 каналов памяти и 24 списков сканирования, выбор ячейки памяти при выходе, собственную мощность передачи приложения, GPS-позицию от K1Viewer (лист K17) и боковые клавиши. Даже если старое приложение запускается, бери то, что опубликовано вместе с твоей прошивкой."
+],
+"4cb81bd0220b": [
+"Le DCS (ou CDCSS) remplace le ton par un petit code binaire envoyé en continu, à 134,4 bit/s, sous la voix. Le réglage se fait avec un code à 3 chiffres suivi de <b>N</b> (normal) ou <b>I</b> (inversé), par exemple <b>023N</b>. Les deux radios doivent avoir le même code et la même polarité.",
+"DCS (или CDCSS) заменяет тон небольшим двоичным кодом, непрерывно отправляемым со скоростью 134,4 бит/с под голосом. Настройку задают 3-значным кодом, за которым следует <b>N</b> (нормальный) или <b>I</b> (инвертированный), например <b>023N</b>. Обе рации должны иметь один и тот же код и одну и ту же полярность."
+],
+"4cb8d8545ed6": [
+"Station",
+"Station"
+],
+"4cce6ffc73b3": [
+"TLC555 (ou NE555 avec 4,5 V)",
+"TLC555 (или NE555 с 4,5 В)"
+],
+"4cd0092e9107": [
+"9,6 dB",
+"9,6 dB"
+],
+"4cd0874d99c8": [
+"Ondes longues et moyennes 150 à 1710 kHz ; ondes courtes 1711 kHz à 30 MHz ; FM 64 à 108 MHz",
+"Длинные и средние волны 150 - 1710 кГц; короткие волны 1711 кГц - 30 МГц; FM 64 - 108 МГц"
+],
+"4cd5cd4b0bc2": [
+"De quoi s'agit-il ?",
+"О чём речь?"
+],
+"4cd997533cda": [
+"L'étape préparatoire s'achève ici ; on passe à l'assemblage et à l'ajustage.",
+"С этим подготовительный этап завершается, и переходим к сборке и подгонке."
+],
+"4cdb205b0074": [
+"Les logiciels",
+"Программы"
+],
+"4ce8ac207152": [
+"XE",
+"XE"
+],
+"4cf47536acae": [
+"Analyseur de spectre par bandes.",
+"Анализатор спектра по диапазонам."
+],
+"4cf9cd0dab78": [
+"ZS6DN",
+"ZS6DN"
+],
+"4cfb38fd76f9": [
+"Fusion et Service (F4HWN v7)",
+"Fusion и Service (F4HWN v7)"
+],
+"4d000f73b223": [
+"Sortie.",
+"Выход."
+],
+"4d017cb3dcf4": [
+"DEL",
+"DEL"
+],
+"4d039a24e27c": [
+"Les calculs",
+"Расчёты"
+],
+"4d0c3faab75d": [
+"Il n'y a pas de chiffrement du signal, mais il y a un brouilleur (masqueur de voix). Attention : dans beaucoup de pays, la loi interdit le chiffrement, le brouillage et les autres moyens de masquer le signal dans les radiocommunications civiles.",
+"Шифрования сигнала нет, но есть скремблер (маскиратор голоса). Внимание: во многих странах закон запрещает шифрование, скремблирование и другие средства маскировки сигнала в гражданской радиосвязи."
+],
+"4d134bc07221": [
+"24",
+"24"
+],
+"4d1c1cc5b3d3": [
+"<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a>",
+"<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a>"
+],
+"4d20d73764e2": [
+"rtl_fm -f 439.9875M -M fm -s 22050 - | multimon-ng -t raw -a POCSAG512 -a POCSAG1200 -a POCSAG2400 -f alpha /dev/stdin",
+"rtl_fm -f 439.9875M -M fm -s 22050 - | multimon-ng -t raw -a POCSAG512 -a POCSAG1200 -a POCSAG2400 -f alpha /dev/stdin"
+],
+"4d262e022688": [
+"<a href=\"#k13\" color=\"#1A5FB4\"><u>K13</u></a>",
+"<a href=\"#k13\" color=\"#1A5FB4\"><u>K13</u></a>"
+],
+"4d2f827c4b7d": [
+"Écho de la Lune (EME)",
+"Отражение от Луны (EME)"
+],
+"4d35d0d0ba0f": [
+"Signal inconnu",
+"Неизвестный сигнал"
+],
+"4d3a3fb6ec20": [
+"Récupérer des composants",
+"Раздобыть компоненты"
+],
+"4d432e932100": [
+"Ondes courtes et PO la nuit, quand deux chemins (deux sauts) se mélangent",
+"Короткие волны и СВ ночью, когда смешиваются два пути (два скачка)"
+],
+"4d43f6307107": [
+"DFM-06, DFM-09, DFM-17",
+"DFM-06, DFM-09, DFM-17"
+],
+"4d445b8afff7": [
+"Reconnaître un signal à sa forme sur le waterfall d'un SDR : la méthode, puis 100 exemples",
+"Распознать сигнал по его форме в водопаде SDR: метод, затем 100 примеров"
+],
+"4d4a1b8a33fd": [
+"<b>Tester par étapes, c'est plus sûr</b> : suis strictement l'ordre « souder, tester, remonter, retester », pour trouver vite un problème.",
+"<b>Проверять поэтапно надёжнее</b>: строго соблюдай порядок «припаять, проверить, собрать, проверить снова», чтобы быстро найти проблему."
+],
+"4d4abbbcb2f4": [
+"avril 2026 · archivés le 13 novembre 2026",
+"апрель 2026 · архивировано 13 ноября 2026"
+],
+"4d5556efc707": [
+"Symboles FSK et Roger sur l'écran de la radio.",
+"Символы FSK и Roger на экране рации."
+],
+"4d5eeb6318b2": [
+"Station côtière",
+"Береговая станция"
+],
+"4d62ae906e20": [
+"Pour approfondir : calcul des spires et choix des tores (fiche 58), mesure de l'AL d'un tore inconnu (fiche 61). Calculateurs en ligne : qrpedia.com.",
+"Чтобы углубиться: расчёт витков и выбор тороидов (лист 58), измерение AL неизвестного тороида (лист 61). Онлайн-калькуляторы: qrpedia.com."
+],
+"4d6430bb7b8b": [
+"touche sous le doigt",
+"клавиша под пальцем"
+],
+"4d813f4a09aa": [
+"<b>1. Préparer.</b>",
+"<b>1. Подготовить.</b>"
+],
+"4d959c46109c": [
+"QRP BLU (R1)",
+"QRP BLU (R1)"
+],
+"4d971af63ef2": [
+"Amplifie le son, renforce les basses.",
+"Усиливает звук, подчёркивает низкие частоты."
+],
+"4d9e63e96a1a": [
+"Suivi sur le terrain, en voiture, pour aller chercher la sonde",
+"Слежение на местности, в автомобиле, чтобы забрать зонд"
+],
+"4d9e91a7eb70": [
+"Afrique du Sud",
+"Южная Африка"
+],
+"4da01aef70df": [
+"204 mm",
+"204 mm"
 ]
 }
