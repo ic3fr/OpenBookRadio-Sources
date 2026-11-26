@@ -3078,5 +3078,445 @@
 "1169f8e55e04": [
 "<b>FMorse</b> : messages en Morse, à la lampe ou par radio (anciennement Morse)",
 "<b>FMorse</b>: сообщения азбукой Морзе, фонарём или по радио (бывший Morse)"
+],
+"1179ee4d5172": [
+"<b>Contrôle</b> : la calculatrice de l'ordinateur ou du téléphone a un mode « programmeur » qui convertit entre les bases.",
+"<b>Проверка</b>: калькулятор компьютера или телефона имеет режим «программист», который переводит числа между системами счисления."
+],
+"117d15e4582d": [
+"UV-K1 : HF avec le Si4732 en USB (LSB sous 10 MHz), audio vers un décodeur sur PC ou smartphone par câble ou micro. Aucun de ces modes ne se décode dans la radio.",
+"UV-K1: HF с Si4732 в USB (LSB ниже 10 МГц), аудио в декодер на ПК или смартфоне через кабель или микрофон. Ни один из этих режимов не декодируется в рации."
+],
+"1187855d7f00": [
+"Long 0",
+"Long 0"
+],
+"1189a01feb56": [
+"5,00 m",
+"5,00 m"
+],
+"118eadfa3292": [
+"5 : efface",
+"5: стирает"
+],
+"1195c443f06d": [
+"<b>Logiciel</b> : WSJT-X en mode WSPR, l'audio du récepteur sur l'entrée du PC. Le décodage se fait à la fin de chaque créneau de deux minutes.",
+"<b>Программа</b>: WSJT-X в режиме WSPR, аудио приёмника на вход ПК. Декодирование происходит в конце каждого двухминутного слота."
+],
+"1196123f6bb9": [
+"À toi seul",
+"Только тебе"
+],
+"11998ab1e210": [
+"Régulateur réglable : Us = 1,25 × (1 + R2 / R1)",
+"Регулируемый стабилизатор: Uвых = 1,25 × (1 + R2 / R1)"
+],
+"119da21f2251": [
+"SSTV, images lentes",
+"SSTV, медленные изображения"
+],
+"11a2faf7aa8f": [
+"Lockheed Martin",
+"Lockheed Martin"
+],
+"11a44e247d91": [
+"Rép. tchèque",
+"Чехия"
+],
+"11a66854c0ed": [
+"UP",
+"UP"
+],
+"11d4ee7acc0a": [
+"QR Map",
+"QR Map"
+],
+"11db06e78e24": [
+"L2 (VF 0,66)",
+"L2 (VF 0,66)"
+],
+"11eaf404b8bb": [
+"Sert à",
+"Служит для"
+],
+"11f1fb51012a": [
+"Alerte numérique MF (fiche 20)",
+"Цифровая тревога MF (лист 20)"
+],
+"11f402fce902": [
+"234 pF",
+"234 pF"
+],
+"11fc8549e95e": [
+"F4ABC-9",
+"F4ABC-9"
+],
+"11fcbe64a103": [
+"Spectre et Sentinel (LIST, BAND, RANGE), cascade, zoom et SKIP MEM, historique de 200 détections, pages MESSAGES et POCSAG, veille Full Watch (4 canaux prioritaires) ou multiliste, mode Falcon discret, VOX, radio FM. Installation automatique en un fichier.",
+"Спектр и Sentinel (LIST, BAND, RANGE), водопад, масштабирование и SKIP MEM, история 200 обнаружений, страницы MESSAGES и POCSAG, дежурство Full Watch (4 приоритетных канала) или многосписочное, незаметный режим Falcon, VOX, FM-радио. Автоматическая установка одним файлом."
+],
+"12013e505c3c": [
+"Enregistre la station dans ce favori (remplace le précédent).",
+"Сохраняет станцию в это избранное (заменяет предыдущую)."
+],
+"1203c6fad4b3": [
+"Réception, modèles et suivi : fiche 22.",
+"Приём, модели и слежение: лист 22."
+],
+"120e344499af": [
+"450 à 800 Hz par pas de 50 Hz (600 Hz) ; notes de la v2.0 : 400 à 900 Hz",
+"450 - 800 Гц с шагом 50 Гц (600 Гц); примечания к v2.0: 400 - 900 Гц"
+],
+"121545bd8dfd": [
+"CARRIER (0,25 à 20 s après la fin), STOP, TIMEOUT (5 s à 2 min)",
+"CARRIER (0,25 - 20 с после окончания), STOP, TIMEOUT (5 с - 2 мин)"
+],
+"121c4250ffd1": [
+"-44",
+"-44"
+],
+"121e44d9e0b2": [
+"Le micro est amplifié, numérisé, compressé, accentué et éventuellement embrouillé avant la modulation. Un détecteur de voix (VOX) peut déclencher l'émission.",
+"Микрофонный сигнал усиливается, оцифровывается, сжимается, корректируется и, возможно, скремблируется перед модуляцией. Детектор голоса (VOX) может включать передачу."
+],
+"1231708c3d43": [
+"M10, M20",
+"M10, M20"
+],
+"1234884f1d33": [
+"github.com/igimalek/FW-KA52-K1-K5V3 ; github.com/Dim0s/Archive",
+"github.com/igimalek/FW-KA52-K1-K5V3; github.com/Dim0s/Archive"
+],
+"123852d53cf1": [
+"1:2 ou 1:3 en veille longue ; OFF pour les signaux brefs",
+"1:2 или 1:3 для длительного дежурства; OFF для коротких сигналов"
+],
+"12436d013b2e": [
+"<b><font name=\"DVM\">G</font></b> <font size=\"5.6\" color=\"#6B6B7B\">71</font>",
+"<b><font name=\"DVM\">G</font></b> <font size=\"5.6\" color=\"#6B6B7B\">71</font>"
+],
+"124688b33ff3": [
+"<b>Atténuateur automatique.</b> Près de la source, le signal peut saturer le récepteur. L'atténuateur ajoute de l'atténuation avant la saturation et la retire quand le signal faiblit ; on peut aussi la régler à la main (touche 3 ou UP/LEFT et DOWN/RIGHT).",
+"<b>Автоматический аттенюатор.</b> Вблизи источника сигнал может перегрузить приёмник. Аттенюатор добавляет ослабление до перегрузки и убирает его, когда сигнал слабеет; его также можно задать вручную (клавиша 3 или UP/LEFT и DOWN/RIGHT)."
+],
+"124c10640f3b": [
+"12 m",
+"12 m"
+],
+"125c93153708": [
+"<b>En bref.</b> Le jour où Internet tombe, on ne peut plus télécharger un firmware, une application ou un logiciel. Le kit hors ligne se prépare <b>avant</b> : une clé USB (et sa copie), un ordinateur portable et les bons câbles. Bonne nouvelle : <b>UV Studio marche sans Internet</b>. C'est une application web statique : on garde son dossier et on ouvre le fichier <b>index.html</b> dans le navigateur, sans serveur ni installation (fiche 8).",
+"<b>Кратко.</b> В тот день, когда Интернет исчезнет, уже нельзя будет скачать прошивку, приложение или программу. Офлайн-набор готовят <b>заранее</b>: USB-флешка (и её копия), ноутбук и нужные кабели. Хорошая новость: <b>UV Studio работает без Интернета</b>. Это статичное веб-приложение: сохраняешь его папку и открываешь файл <b>index.html</b> в браузере, без сервера и установки (лист 8)."
+],
+"1260e9d6295b": [
+"Le DTMF (multifréquence à deux tons) est celui des anciens téléphones à touches. Chaque touche envoie <b>deux tons en même temps</b> : un ton de ligne et un ton de colonne. Un récepteur qui sait les décoder reconnaît la touche, donc une suite de chiffres : un identifiant, un code, une commande.",
+"DTMF (двухтональный многочастотный набор) — это набор старых кнопочных телефонов. Каждая клавиша отправляет <b>два тона одновременно</b>: тон строки и тон столбца. Приёмник, умеющий их декодировать, узнаёт клавишу, а значит последовательность цифр: идентификатор, код, команду."
+],
+"126234e92879": [
+"Mode « exposition du spectre » (on déplace un curseur avec * et F, à la place de la barre de seuil du silencieux, pour lire la fréquence des pics).",
+"Режим «показа спектра» (курсор передвигают * и F вместо полосы порога шумоподавителя, чтобы прочитать частоту пиков)."
+],
+"1264a981b9ed": [
+"−1 kHz / +1 kHz",
+"−1 kHz / +1 kHz"
+],
+"12702a0a85d4": [
+"bandes VHF (vers 146 à 170 MHz) et UHF (vers 440 à 470 MHz) selon les pays",
+"диапазоны VHF (около 146 - 170 МГц) и UHF (около 440 - 470 МГц) в зависимости от страны"
+],
+"127319c0f209": [
+"Un peu plus lourde, tension plus basse",
+"Немного тяжелее, напряжение ниже"
+],
+"127aaf298c89": [
+"≈ 67 Wh",
+"≈ 67 Wh"
+],
+"127eb8f3a662": [
+"PD50 / PD90",
+"PD50 / PD90"
+],
+"127ed1d60666": [
+"Chercher une balise ou une source",
+"Искать маяк или источник"
+],
+"127f7f7ee557": [
+"531 - 1602 kHz, pas de 9 kHz",
+"531 - 1602 кГц, шаг 9 кГц"
+],
+"1285c25aaebb": [
+"Installeurs hors ligne pour ton système : CHIRP, navigateur compatible, SDR++, pilote de clé SDR (Zadig sous Windows), WSJT-X, JS8Call, fldigi, multimon-ng, rtl_433, DSD-FME",
+"Офлайн-установщики для твоей системы: CHIRP, совместимый браузер, SDR++, драйвер SDR-донгла (Zadig в Windows), WSJT-X, JS8Call, fldigi, multimon-ng, rtl_433, DSD-FME"
+],
+"12890ed1dbe1": [
+"Notes personnelles (essais, enregistrements, lieux)",
+"Личные заметки (попытки, записи, места)"
+],
+"128eada13b66": [
+"<a href=\"#15\" color=\"#1A5FB4\"><u>15</u></a>",
+"<a href=\"#15\" color=\"#1A5FB4\"><u>15</u></a>"
+],
+"128ed5447ee8": [
+"Wireless M-Bus modes S, T, C, R, F (104 à 107, 238)",
+"Wireless M-Bus режимы S, T, C, R, F (104 - 107, 238)"
+],
+"12a46cad3b52": [
+"toutes",
+"все"
+],
+"12a6c58af5af": [
+"2. Appui long sur <b>5 NOAA</b> : l'étiquette <b>ScnRng</b> apparaît.",
+"2. Долгое нажатие <b>5 NOAA</b>: появляется метка <b>ScnRng</b>."
+],
+"12a6ef7ddf8d": [
+"VDL Mode 2, données (fiche 16)",
+"VDL Mode 2, данные (лист 16)"
+],
+"12ae25601d1a": [
+"1) Sauvegarde la calibration (nom du fichier = numéro de série de la radio). 2) Allume en maintenant PTT (LED allumée, écran noir). 3) Flashe avec UVTools2 d'Armel ou le Multi-firmware tool de n7six (mode K1 / K5 v2) ; la LED clignote au début de la mise à jour. Le flashage met aussi à jour l'emplacement Main du multiboot (fiche K02).",
+"1) Сохрани калибровку (имя файла = серийный номер рации). 2) Включи, удерживая PTT (светодиод горит, экран чёрный). 3) Прошей через UVTools2 от Armel или Multi-firmware tool от n7six (режим K1 / K5 v2); светодиод мигает в начале обновления. Прошивка также обновляет слот Main в multiboot (лист K02)."
+],
+"12aefc308e9d": [
+"Modulation et bande passante utilisées pour scanner la bande.",
+"Модуляция и полоса, используемые для сканирования диапазона."
+],
+"12af47ed5377": [
+"Falcon 3.2.0 (cascade et zoom du spectre, VFO BAND SCAN ; guide français d'origine en fiche M04) ; GOGUFW 3.6.3 (ACARS RX et APRS, spectre jusqu'à 1024 échantillons) ; Brass v2.0 (ex-NR7Y CW) ; deltafw 1.6.0 (dépôt qshosfw, GPLv3) ; Karina inchangé (2026.11.02)",
+"Falcon 3.2.0 (водопад и масштабирование спектра, VFO BAND SCAN; оригинальное французское руководство на листе M04); GOGUFW 3.6.3 (ACARS RX и APRS, спектр до 1024 отсчётов); Brass v2.0 (бывший NR7Y CW); deltafw 1.6.0 (репозиторий qshosfw, GPLv3); Karina без изменений (2026.11.02)"
+],
+"12b0d5db6318": [
+"Applications des utilisateurs (fusion-community)",
+"Пользовательские приложения (fusion-community)"
+],
+"12b17893d51d": [
+"Approches et centres en route (Reims, Brest, Paris, Bordeaux, Marseille) : les avions en croisière",
+"Подходы и районные центры (Реймс, Брест, Париж, Бордо, Марсель): самолёты на крейсерском эшелоне"
+],
+"12b768db50e8": [
+"valeurs usuelles, à contrôler",
+"обычные значения, проверь"
+],
+"12bb05a22d6a": [
+"Voix étouffée ou déformée en SSB",
+"Приглушённый или искажённый голос в SSB"
+],
+"12c0f3a4f5a2": [
+"Bruit de la Voie lactée",
+"Шум Млечного Пути"
+],
+"12c60d3a1a50": [
+"<b>La radio FM n'est pas un écran résident. Installe les FMVFO.app et FMMemory.app correspondantes après avoir flashé la 3.6.3 ; n'en installer qu'une laisse le changement de mode incomplet. Installe la Search.app de cette version pour F + 4 et F + *.</b>",
+"<b>FM-радио не является резидентным экраном. Установи соответствующие FMVFO.app и FMMemory.app после прошивки 3.6.3; если установить только одно, смена режима будет неполной. Установи Search.app этой версии для F + 4 и F + *.</b>"
+],
+"12c6fc06c99a": [
+"22",
+"22"
+],
+"12d549b19bfe": [
+"Les données sont la trame AX.25 sans fanions ni CRC : le TNC les ajoute à l'émission et les retire à la réception.",
+"Данные — это кадр AX.25 без флагов и CRC: TNC добавляет их при передаче и убирает при приёме."
+],
+"12d713992451": [
+"Multimètre, charge fictive, puissance HF et autres mesures simples",
+"Мультиметр, эквивалент нагрузки, ВЧ-мощность и другие простые измерения"
+],
+"12dcd3161b02": [
+"T37-6 : 13 spires",
+"T37-6: 13 витков"
+],
+"12df2ef559ab": [
+"Haute qualité",
+"Высокое качество"
+],
+"12e8b55658ae": [
+"inductance",
+"индуктивность"
+],
+"12e8caa2e7c5": [
+"Pourquoi la radio s'arrête à la surface, et comment on communique quand même sous l'eau : le résumé",
+"Почему радио останавливается на поверхности и как всё же связываются под водой: итог"
+],
+"12f64faa52d1": [
+"Test mobile",
+"Мобильный тест"
+],
+"12fdf75a6c00": [
+"39,0 m pour le 80 m ; 10,0 m pour le 20 m ; fil de cuivre isolé",
+"39,0 м для 80 м; 10,0 м для 20 м; изолированный медный провод"
+],
+"130728fd4305": [
+"MultiPSK, fldigi (selon la version, à vérifier) : on ne lit bien qu'une liaison où l'on reçoit la station émettrice ; le contenu relève du secret des correspondances",
+"MultiPSK, fldigi (в зависимости от версии, проверь): хорошо читается лишь линия, на которой принимаешь передающую станцию; содержимое охраняется тайной переписки"
+],
+"130ed731a813": [
+"Le flashage du firmware avec UV Studio passe par l'USB-C, en mode DFU (fiche 8). Le câble double jack sert surtout à la programmation des canaux avec CHIRP.",
+"Прошивка через UV Studio выполняется через USB-C, в режиме DFU (лист 8). Кабель с двумя джеками служит в основном для программирования каналов через CHIRP."
+],
+"130ee629018f": [
+"FT8 sur le waterfall : des bandes de 50 Hz qui durent 12,6 s et reviennent toutes les 15 s (simulation, fiche 6).",
+"FT8 в водопаде: полосы по 50 Гц, которые длятся 12,6 с и возвращаются каждые 15 с (моделирование, лист 6)."
+],
+"13123780d4fb": [
+"Fusion : oui (F + 7) ; Service : non",
+"Fusion: да (F + 7); Service: нет"
+],
+"13146b48d05c": [
+"Étape",
+"Шаг"
+],
+"132ae2521171": [
+"PSK-500R, PSK-250R, PSK-125R",
+"PSK-500R, PSK-250R, PSK-125R"
+],
+"132cff89c07e": [
+"3413 · 5505 · 8957 · 13264",
+"3413 · 5505 · 8957 · 13264"
+],
+"133581e87275": [
+"Schéma et dimensions des éléments de l'antenne (schéma de la notice, textes traduits).",
+"Схема и размеры элементов антенны (схема из инструкции)."
+],
+"13394e2c63f7": [
+"162 kHz",
+"162 kHz"
+],
+"1339b99c0c93": [
+"FM (avec RDS), AM, LSB et USB (le correctif BLU se charge dans la puce)",
+"FM (с RDS), AM, LSB и USB (исправление SSB загружается в микросхему)"
+],
+"133f51f6b328": [
+"<b>En bref.</b> SigID est une petite application pour l'UV-K1 qui identifie le type de signal reçu (CW, RTTY, NAVTEX, FT8) et l'affiche. Elle ne décode pas le contenu : une fois le mode connu, le décodage se fait sur smartphone ou PC. Elle part de la base de l'application SelCall CCIR (overlay F4HWN, écrite pour Labs v6.0.0), qui mesure l'énergie de quelques tons avec l'algorithme de Goertzel sur l'audio échantillonné à 8 kHz. Contrainte principale : 4 Ko maximum une fois compilée.",
+"<b>Кратко.</b> SigID — небольшое приложение для UV-K1, которое определяет тип принятого сигнала (CW, RTTY, NAVTEX, FT8) и показывает его. Оно не декодирует содержимое: когда режим известен, декодирование выполняется на смартфоне или ПК. Оно построено на основе приложения SelCall CCIR (overlay F4HWN, написанного для Labs v6.0.0), которое измеряет энергию нескольких тонов алгоритмом Гёрцеля на аудио с дискретизацией 8 кГц. Главное ограничение: максимум 4 КБ после компиляции."
+],
+"1342fc6deb92": [
+"{ \"time\":\"2026-10-14 07:12:03\", \"model\":\"Bresser-6in1\", \"id\":12345678, \"channel\":0,",
+"{ \"time\":\"2026-10-14 07:12:03\", \"model\":\"Bresser-6in1\", \"id\":12345678, \"channel\":0,"
+],
+"134387fde1c1": [
+"2. Verticale λ/4",
+"2. Вертикальная λ/4"
+],
+"134df88ac9fb": [
+"Codage / format",
+"Кодирование / формат"
+],
+"134e98ccddd7": [
+"Portes logiques (ET, OU, NON)",
+"Логические вентили (И, ИЛИ, НЕ)"
+],
+"13630ae3c70f": [
+"Mode A, Mode B, Ultimatic, Bug (Mode B)",
+"Mode A, Mode B, Ultimatic, Bug (Mode B)"
+],
+"136407b7243f": [
+"<b><font name=\"DVM\">K</font></b> <font size=\"5.6\" color=\"#6B6B7B\">75</font>",
+"<b><font name=\"DVM\">K</font></b> <font size=\"5.6\" color=\"#6B6B7B\">75</font>"
+],
+"1370a2315240": [
+"1. L'écran principal",
+"1. Главный экран"
+],
+"13716da2ca8c": [
+"Pour cela, il faut d'abord, au bout de chaque rayon, creuser à la mini-perceuse une petite gorge à 1 ou 2 mm de l'extrémité. Elle sert à ce que, plus tard, la soudure et le fil aient moins de chances de glisser du rayon. Une fois les gorges faites, il faut les étamer : c'est là qu'il faut l'acide orthophosphorique.",
+"Для этого для начала надо на конце каждой спицы бормашинкой-дремелем выточить небольшую бороздку в 1 - 2 мм от среза. Это нужно для того, чтобы в будущем припой и провод имели меньше шансов слететь с пайки на спице. После пропиливания бороздок их надо залудить: вот тут потребуется ортофосфорная кислота."
+],
+"1373a3740381": [
+"Bus I2C, partagé avec l'écran OLED",
+"Шина I2C, общая с OLED-экраном"
+],
+"137476c6b2dd": [
+"Ce qui a changé à chaque version du firmware UV-K5 V3 / UV-K1, de la plus récente à la plus ancienne. Les fichiers de chaque version sont sur la page des Releases du dépôt du firmware. Ces notes ne couvrent que le firmware UV-K5 V3 / UV-K1 ; l'UV-K5 d'origine (V1) a sa propre page de versions.",
+"Что менялось в каждой версии прошивки UV-K5 V3 / UV-K1, от самой новой к самой старой. Файлы каждой версии — на странице Releases репозитория прошивки. Эти примечания касаются только прошивки UV-K5 V3 / UV-K1; оригинальная UV-K5 (V1) имеет собственную страницу версий."
+],
+"13778362d729": [
+"* : vue compacte",
+"*: компактный вид"
+],
+"1387e57c7027": [
+"Canal 9 : urgence par convention, canal 19 : route (fiche 28)",
+"Канал 9: аварийный по договорённости, канал 19: дорога (лист 28)"
+],
+"138951ff5132": [
+"Valeur de la puissance USER",
+"Значения мощности USER"
+],
+"1391fbbbc9b4": [
+"List K11 · guide utilisateur 4.0.0",
+"List K11 · руководство пользователя 4.0.0"
+],
+"139530ba1284": [
+"Mode du manipulateur iambique, quand une entrée paddle est choisie dans CWkin (détail ci-dessous).",
+"Режим ямбического манипулятора, когда в CWkin выбран вход paddle (подробно ниже)."
+],
+"139c5968e3c0": [
+"Valeur et remarque",
+"Значение и примечание"
+],
+"139c5dc9333c": [
+"118,000 → 118,000 ; 121,500 → 121,500",
+"118,000 → 118,000 ; 121,500 → 121,500"
+],
+"139d75c2e544": [
+"Jour et nuit",
+"День и ночь"
+],
+"13b714bf6cd4": [
+"Un long trille qui descend en spirale, sous la banquise au printemps",
+"Долгая трель, спускающаяся спиралью, подо льдом весной"
+],
+"13c253924807": [
+"Digipeater / fixe",
+"Digipeater / стационарный"
+],
+"13cd788afd6d": [
+"<b>4. Que se passe-t-il au centre ?</b> Une porteuse fixe avec deux côtés symétriques : AM, ACARS, sirène ELT. Rien au centre et un seul côté : BLU. Un signal qui danse autour de sa fréquence : FM.",
+"<b>4. Что происходит в центре?</b> Неподвижная несущая с двумя симметричными боками: AM, ACARS, сирена ELT. Ничего в центре и только один бок: SSB. Сигнал, который «танцует» вокруг своей частоты: FM."
+],
+"13d27f12a858": [
+"01111",
+"01111"
+],
+"13d7460ead4e": [
+"<font name=\"DVM\">C</font>",
+"<font name=\"DVM\">C</font>"
+],
+"13f06b4e9139": [
+"Vitesse de l'AFC.",
+"Скорость АПЧ."
+],
+"13f2f020a8e2": [
+"Livre : introduction, chapitres 1 à 10, rubrique R, crédits, notes à la future IA",
+"Книга: введение, разделы 1 - 10, рубрика R, благодарности, заметки для будущего ИИ"
+],
+"13f622dea625": [
+"Radiosonde et GeoNav",
+"Радиозонд и GeoNav"
+],
+"13f7603e236f": [
+"Avec l'UV-K1 / UV-K5 V3",
+"С UV-K1 / UV-K5 V3"
+],
+"14019988a920": [
+"454",
+"454"
+],
+"1405df66cbe2": [
+"base",
+"основа"
+],
+"1416e747599e": [
+"TPMS EU2 (application des utilisateurs)",
+"TPMS EU2 (пользовательское приложение)"
+],
+"141a0926e695": [
+"<b>Le signal.</b> La porteuse est coupée au début de chaque seconde pendant 0,1, 0,2 ou 0,3 s selon les bits, et pendant 0,5 s pour marquer la minute. <b>Waterfall.</b> Un trait fixe avec des trous noirs complets chaque seconde, plus longs qu'avec DCF77 (fiche 40).",
+"<b>Сигнал.</b> Несущая выключается в начале каждой секунды на 0,1, 0,2 или 0,3 с в зависимости от битов и на 0,5 с, чтобы отметить минуту. <b>Водопад.</b> Неподвижная линия с полными чёрными провалами каждую секунду, более длинными, чем у DCF77 (лист 40)."
+],
+"141cf6997fba": [
+"Verticale quart d'onde (ground plane), J-pole",
+"Четвертьволновая вертикальная (ground plane), J-pole"
+],
+"142037a42fa2": [
+"01100",
+"01100"
 ]
 }
