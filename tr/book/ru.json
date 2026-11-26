@@ -20238,5 +20238,445 @@
 "6fb0d8ee6fa9": [
 "<b>Dans quelle région suis-je ?</b> Une île ou un territoire suit sa position, pas son pays : la France métropolitaine est en région 1, mais la Guadeloupe, la Martinique, la Guyane et Saint-Pierre-et-Miquelon sont en région 2, et la Nouvelle-Calédonie, la Polynésie française et Wallis-et-Futuna en région 3. La Réunion et Mayotte sont en région 1.",
 "<b>В каком я регионе?</b> Остров или территория относится к региону по своему расположению, а не по стране: континентальная Франция — в регионе 1, но Гваделупа, Мартиника, Гвиана и Сен-Пьер и Микелон — в регионе 2, а Новая Каледония, Французская Полинезия и Уоллис и Футуна — в регионе 3. Реюньон и Майотта — в регионе 1."
+],
+"6fb511b52f86": [
+"28 060",
+"28 060"
+],
+"6fb5bf125a8a": [
+"21 060",
+"21 060"
+],
+"6fb60478f68e": [
+"8D40621D58C386435CC412692AD6",
+"8D40621D58C386435CC412692AD6"
+],
+"6fb84aed32fa": [
+"96",
+"96"
+],
+"6fbd521c421e": [
+"<b>Mode B</b> : iambique de type Accu-keyer mode B, mémoire point / trait, ajoute l'élément opposé quand les deux palettes sont relâchées pendant un élément, déclenchement partiel sur front à la façon d'Elecraft.",
+"<b>Режим B</b>: ямбический типа Accu-keyer mode B, память точки / тире, добавляет противоположный элемент, когда оба рычага отпущены во время элемента, частичное срабатывание по фронту в стиле Elecraft."
+],
+"6fc5a9820c8a": [
+"Ondes courtes, marines militaires",
+"Короткие волны, военные флоты"
+],
+"6fc784d6635f": [
+"Scans VFO : niveau de bruit qui ferme la réception, durée maximale d'écoute, maintien après le signal, sommeil du récepteur entre deux passages.",
+"Сканирование VFO: уровень шума, выключающий приём, максимальная длительность прослушивания, удержание после сигнала, сон приёмника между проходами."
+],
+"6fc91007b3e3": [
+"0,38 µH",
+"0,38 µH"
+],
+"6fd346b8c505": [
+"381 mm",
+"381 mm"
+],
+"6fddff69f1c5": [
+"<b>Principe.</b> Ce montage ne dépend ni de l'UV-K1 ni d'une application. Une clé droite (les modèles B ou D conviennent, câblés en simple contact) alimente un petit oscillateur d'environ 700 Hz : la tonalité entre dans l'entrée micro de la radio et le même contact commande le PTT. L'émission est une <b>tonalité modulée en FM</b> (MCW), pas un vrai télégraphe : la porteuse reste émise entre les signes tant que le PTT est maintenu, et le récepteur d'en face entend un son, pas un battement. Il se reçoit avec n'importe quel récepteur FM, et se lit à l'oreille.",
+"<b>Принцип.</b> Эта схема не зависит ни от UV-K1, ни от приложения. Прямой ключ (подойдут модели B или D, подключённые как один контакт) питает небольшой генератор около 700 Гц: тон подаётся на микрофонный вход рации, а тот же контакт управляет PTT. Передача — это <b>тон с модуляцией FM</b> (MCW), а не настоящий телеграф: несущая остаётся между знаками, пока удерживается PTT, а приёмник на той стороне слышит звук, а не биения. Его принимает любой FM-приёмник, и читают на слух."
+],
+"6fe07cd29330": [
+"Voix en boucle : « Information Alpha, vent... »",
+"Голос по кругу: «Information Alpha, ветер...»"
+],
+"6fe45bb161ae": [
+"Longueurs à couper (coefficient 0,95)",
+"Длины для резки (коэффициент 0,95)"
+],
+"6fe62d0dd7db": [
+"1x",
+"1x"
+],
+"6fe78c452354": [
+"Raccourcis de l'écran principal",
+"Сокращения главного экрана"
+],
+"6fe88d0decc6": [
+"M3COL",
+"M3COL"
+],
+"6feac25effc5": [
+"Durée",
+"Длительность"
+],
+"6ff174bb74eb": [
+"paddle externe avec modification (branchement direct d'un paddle standard sans changer de câble) ou sans modification (avec un câble spécial) ;",
+"внешний paddle с модификацией (прямое подключение стандартного paddle без изменения кабеля) или без модификации (со специальным кабелем);"
+],
+"6ffe67506c78": [
+"garde le câble du manipulateur court et blindé ;",
+"держи кабель манипулятора коротким и экранированным;"
+],
+"70034f9d9dfe": [
+"USB, 300 bd, longue distance",
+"USB, 300 Бод, дальняя связь"
+],
+"7006ba9b0efe": [
+"<a href=\"#13\" color=\"#1A5FB4\"><u>13</u></a>, <a href=\"#10\" color=\"#1A5FB4\"><u>10</u></a>",
+"<a href=\"#13\" color=\"#1A5FB4\"><u>13</u></a>, <a href=\"#10\" color=\"#1A5FB4\"><u>10</u></a>"
+],
+"7009ded94ab6": [
+"ATS Mini (esp32-si4732)",
+"ATS Mini (esp32-si4732)"
+],
+"70123b32ed2c": [
+"Le même AX.25 à 1200 bauds (ou 9600) sert aussi à des <b>messageries</b> : BBS radioamateur (on y lit et dépose des messages), nœuds qui relaient d'une station à l'autre (NET/ROM), et passerelles <b>Winlink</b> en VHF pour envoyer des courriels sans Internet local (fiche 30).",
+"Тот же AX.25 на 1200 Бод (или 9600) служит и для <b>систем обмена сообщениями</b>: любительские BBS (там читают и оставляют сообщения), узлы, ретранслирующие от станции к станции (NET/ROM), и шлюзы <b>Winlink</b> на VHF, чтобы отправлять электронную почту без местного Интернета (лист 30)."
+],
+"701641be26c9": [
+"MPF102 n'est plus fabriqué",
+"MPF102 больше не производят"
+],
+"7028b269635a": [
+"NOIS LVL OFF",
+"NOIS LVL OFF"
+],
+"70293dfbbc1a": [
+"<b>IMPORTANT !!!</b> Si l'on règle FN1 et / ou FN2 sur NONE (non défini) dans CHIRP ou PSCPS, la radio peut se bloquer et demander un code à la mise en marche.",
+"<b>ВАЖНО!!!</b> Если в CHIRP или PSCPS установить FN1 и / или FN2 на NONE (не задано), рация может заблокироваться и при включении просить код."
+],
+"702ae052f5d8": [
+"Pont",
+"Мост"
+],
+"7030e5c99c46": [
+"28,680 / 21,340 MHz",
+"28,680 / 21,340 MHz"
+],
+"70318bce95f4": [
+"<b>En bref.</b> Une <b>balise</b> est un émetteur automatique qui envoie toujours le même message, à heure fixe. En l'écoutant, on voit en direct jusqu'où la bande porte. Deux familles : le <b>WSPR</b>, décodé par un logiciel, et les balises en <b>Morse</b>, qu'on lit à l'oreille.",
+"<b>Кратко.</b> <b>Маяк</b> — автоматический передатчик, который всегда отправляет одно и то же сообщение в определённое время. Слушая его, видишь в реальном времени, как далеко «тянет» диапазон. Два семейства: <b>WSPR</b>, декодируемый программой, и маяки <b>морзянкой</b>, которые читают на слух."
+],
+"703a087658c3": [
+"Que se passe-t-il si j'émets sans antenne ?",
+"Что будет, если передавать без антенны?"
+],
+"703ac95fc8f0": [
+"Curiosités des ondes courtes",
+"Диковины коротких волн"
+],
+"704397cbfd86": [
+"« CW Firmware Docs », manuel compagnon (dépôt mis à jour le 11 novembre 2026), pour le firmware Brass v2.0. Seules les parties UV-K5 V3 et UV-K1 sont reprises ; les pages « F4HWN Functions » et « Release notes » sont traduites en fin de fiche. Les menus du manuel donnent encore 10 à 45 mots par minute et 450 à 800 Hz ; les notes de la v2.0 annoncent 60 mots par minute et 400 à 900 Hz.",
+"«CW Firmware Docs», сопроводительное руководство (репозиторий обновлён 11 ноября 2026), для прошивки Brass v2.0. Приведены только части для UV-K5 V3 и UV-K1; страницы «F4HWN Functions» и «Release notes» переведены в конце листа. Меню руководства всё ещё указывают 10 - 45 слов в минуту и 450 - 800 Гц; примечания к v2.0 объявляют 60 слов в минуту и 400 - 900 Гц."
+],
+"7044801694a4": [
+"Ouverte par la propagation sporadique en été",
+"Открывается спорадическим распространением летом"
+],
+"7051ec92bf83": [
+"Canal 1",
+"Канал 1"
+],
+"7059b54b50b3": [
+"Pas d'identification propre",
+"Без собственного опознавательного сигнала"
+],
+"70657b3eb474": [
+"POCSAG Scan 2.1F (nouvelle) : scan d'une liste mémoire qui doit s'appeler POCSAG, 1200 et 512 bauds ; messages jusqu'à 512 caractères, gardés dans le journal ; touche 5 HOLD, puis touche 0 pour le canal suivant ; nom du canal en capsule ; 4 lignes de texte ; 1, 2 et 3 pour naviguer dans les messages ; 7 haut-parleur, 9 vide la liste ; âge affiché en minutes ; Falcon 4.0 obligatoire.",
+"POCSAG Scan 2.1F (новое): сканирование списка памяти, который должен называться POCSAG, 1200 и 512 Бод; сообщения до 512 символов, сохраняемые в журнале; клавиша 5 HOLD, затем клавиша 0 для следующего канала; название канала в капсуле; 4 строки текста; 1, 2 и 3 для навигации по сообщениям; 7 громкоговоритель, 9 очищает список; давность показывается в минутах; нужен Falcon 4.0."
+],
+"706c00ab9477": [
+"<b>En bref.</b> L'UV-K1 et l'UV-K5 V3 se programment d'abord par leur <b>prise USB-C</b> : il suffit d'un câble USB-C qui transporte les <b>données</b>. Le câble <b>double jack</b> (type Kenwood, sur la prise micro / haut-parleur) est le plan B : prise USB-C abîmée, logiciel qui ne parle qu'au port série, ou câble USB-C introuvable. Il se fabrique avec un petit module USB-série réglé en <b>3,3 V</b>, deux fiches jack et trois fils.",
+"<b>Кратко.</b> UV-K1 и UV-K5 V3 программируются прежде всего через <b>гнездо USB-C</b>: достаточно кабеля USB-C, передающего <b>данные</b>. Кабель <b>с двумя джеками</b> (типа Kenwood, к гнезду микрофона / громкоговорителя) — это план B: повреждённое гнездо USB-C, программа, работающая только с последовательным портом, или кабель USB-C не найти. Его делают из небольшого модуля USB-последовательный порт, настроенного на <b>3,3 В</b>, двух штекеров jack и трёх проводов."
+],
+"706f90d93e86": [
+"137 MHz · facile",
+"137 МГц · легко"
+],
+"707878798c76": [
+"Alphabet, Morse et épellation",
+"Алфавит, морзянка и передача слов по буквам"
+],
+"707c4c3bce16": [
+"PLB",
+"PLB"
+],
+"7083933efc66": [
+"75 m",
+"75 m"
+],
+"70863520ec27": [
+"comme ci-dessus",
+"как выше"
+],
+"7092dd9e4e32": [
+"Pour retrouver un avion tombé en mer ; hors de la carte son ordinaire (il faut 96 kHz)",
+"Чтобы найти самолёт, упавший в море; вне возможностей обычной звуковой карты (нужно 96 кГц)"
+],
+"70937099acc6": [
+"Couverture plus large et bande instantanée plus grande : toute la bande radiosonde ou plusieurs canaux à la fois",
+"Шире охват и больше мгновенная полоса: весь диапазон радиозондов или несколько каналов одновременно"
+],
+"709a23220f2c": [
+"Name",
+"Name"
+],
+"70a60ce104da": [
+"<a href=\"#22\" color=\"#1A5FB4\"><u>22</u></a>, <a href=\"#23\" color=\"#1A5FB4\"><u>23</u></a>, <a href=\"#24\" color=\"#1A5FB4\"><u>24</u></a>, <a href=\"#25\" color=\"#1A5FB4\"><u>25</u></a>",
+"<a href=\"#22\" color=\"#1A5FB4\"><u>22</u></a>, <a href=\"#23\" color=\"#1A5FB4\"><u>23</u></a>, <a href=\"#24\" color=\"#1A5FB4\"><u>24</u></a>, <a href=\"#25\" color=\"#1A5FB4\"><u>25</u></a>"
+],
+"70bfdbbdc33b": [
+"Téléphone, SMS, messagerie",
+"Телефон, SMS, обмен сообщениями"
+],
+"70c539ab47c2": [
+"<b>Le signal.</b> Pendant un orage magnétique, des électrons piégés dans la magnétosphère émettent de petites notes montantes, surtout au lever du jour. <b>Waterfall.</b> Des gazouillis montants qui se chevauchent, comme des oiseaux, de 1 à 4 kHz environ. Même matériel que pour les sifflements (fiche 49).",
+"<b>Сигнал.</b> Во время магнитной бури электроны, захваченные в магнитосфере, излучают маленькие восходящие ноты, особенно на рассвете. <b>Водопад.</b> Восходящие щебетания, накладывающиеся друг на друга, как птицы, примерно от 1 до 4 кГц. То же оборудование, что и для свистов (лист 49)."
+],
+"70ca78e4f8a4": [
+"Régler l'UV-K1 / UV-K5 V3 (firmwares F4HWN)",
+"Настроить UV-K1 / UV-K5 V3 (прошивки F4HWN)"
+],
+"70da20d4ce03": [
+"<b>Montage.</b>",
+"<b>Сборка.</b>"
+],
+"70e2490955c6": [
+"228 mm",
+"228 mm"
+],
+"70e2bfc815de": [
+"SetInv ON la nuit",
+"SetInv ON ночью"
+],
+"70e98b6589f4": [
+"KEYS + PTT pour une radio d'écoute",
+"KEYS + PTT для рации для прослушивания"
+],
+"70ebc3db2e25": [
+"<b>Le signal.</b> Une modulation de phase 8-PSK à 2400 bauds sur une porteuse de 1800 Hz, avec une séquence de test toutes les 107 ms pour suivre le canal. <b>Waterfall.</b> Un bloc plein d'environ 3 kHz ; à l'oreille, un souffle avec un bourdonnement régulier (fiche 44).",
+"<b>Сигнал.</b> Фазовая модуляция 8-PSK на 2400 Бод на несущей 1800 Гц, с тестовой последовательностью каждые 107 мс для слежения за каналом. <b>Водопад.</b> Сплошной блок около 3 кГц; на слух — шум с равномерным гудением (лист 44)."
+],
+"70ec8f3d36f3": [
+"<b>BAND SCAN</b> (action F1, F2 ou M Long) : la liste des bandes affiche le nom et les limites de chaque bande ; ◄ / ► choisissent, MENU scanne la bande sur le VFO actif (passé en mode fréquence si besoin), Long MENU l'édite, EXIT revient. Le scan utilise le pas, la modulation et la largeur de la bande en vitesse normale, part du début de la bande, saute de 25 kHz puis fait des passages décalés d'un pas (grille 8,33 kHz exacte) et revient au début à la fin de la bande. Les 3 premières lettres de la bande s'affichent à droite ; le titre affiche le nom de la bande, puis la dernière réception (nom de la mémoire, ou la fréquence) jusqu'à la suivante. SK2 met en liste noire la réception, ou la dernière pendant le balayage. EXIT rend le VFO tel qu'il était, mode mémoire compris ; un arrêt sur un signal garde la fréquence et les réglages de la bande.",
+"<b>BAND SCAN</b> (действие F1, F2 или M Long): список диапазонов показывает название и границы каждого диапазона; ◄ / ► выбирают, MENU сканирует диапазон на активном VFO (при необходимости переведённом в режим частоты), долгое MENU редактирует его, EXIT возвращает. Сканирование использует шаг, модуляцию и ширину диапазона на обычной скорости, начинает с начала диапазона, прыгает по 25 кГц, затем делает проходы со сдвигом на шаг (точная сетка 8,33 кГц) и в конце диапазона возвращается к началу. Первые 3 буквы диапазона показываются справа; заголовок показывает название диапазона, затем последний приём (название ячейки памяти или частота) до следующего. SK2 вносит в чёрный список приём или последний приём во время сканирования. EXIT возвращает VFO в прежнее состояние, включая режим памяти; остановка на сигнале сохраняет частоту и настройки диапазона."
+],
+"70f1ac6fd333": [
+"Numérique étroit/satellites 144,000-144,025 · signaux faibles 144,025-144,035 · tous modes 144,035-145,800 · satellites 145,800-146,000 · tous modes 146-148",
+"Узкие цифровые/спутники 144,000-144,025 · слабые сигналы 144,025-144,035 · все виды 144,035-145,800 · спутники 145,800-146,000 · все виды 146-148"
+],
+"70f71df16684": [
+"Code de mode",
+"Код режима"
+],
+"70f8c5d8d400": [
+"connecteur HF, par exemple SO239 (mâle) ;",
+"ВЧ-разъём, например SO239 («папа»);"
+],
+"7104cc22e767": [
+"Piézo ou haute impédance (≈ 2 kΩ)",
+"Пьезо или высокий импеданс (≈ 2 кОм)"
+],
+"710636b93ed1": [
+"MENU : détails",
+"MENU: подробности"
+],
+"7110e0d3f236": [
+"503",
+"503"
+],
+"7115a839d8de": [
+"Ensemble de pliage du trépied intégré, corps transparent (textes traduits).",
+"Узел складывания интегрированного штатива, прозрачный корпус (тексты переведены)."
+],
+"711ae815d472": [
+"Mêmes bandes (120 m à 11 m), pas de 5 kHz",
+"Те же диапазоны (120 м - 11 м), шаг 5 кГц"
+],
+"71250f43e223": [
+"imprimante 3D (on peut aussi commander les pièces d'après les plans, fichiers *.stl).",
+"3D-принтер (можно заказывать детали по чертежам, *.stl-файлы)."
+],
+"71286f1d5f2e": [
+"Les firmwares qui vont dans le multiboot",
+"Прошивки, идущие в multiboot"
+],
+"712959df207b": [
+"Pourquoi ça marche",
+"Почему это работает"
+],
+"712b6024d7a5": [
+"Débrancher, préférer le Wi-Fi ou un câble",
+"Отсоединить, лучше Wi-Fi или кабель"
+],
+"712d431898cd": [
+"Un multimètre numérique a une entrée de 10 MΩ : il ne charge pas le pont",
+"Цифровой мультиметр имеет вход 10 МОм: он не нагружает мост"
+],
+"712eadd50270": [
+"github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger · historique complet : CHANGELOG.md",
+"github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger · полная история: CHANGELOG.md"
+],
+"712eecf90a90": [
+"Pour approfondir : formules de puissance et d'énergie (fiche 52), ponts de diodes et chargeur à dynamo (fiche 60), mesurer une batterie (fiche 61).",
+"Чтобы углубиться: формулы мощности и энергии (лист 52), диодные мосты и зарядное устройство от динамо (лист 60), измерить батарею (лист 61)."
+],
+"712f511edd56": [
+"Balise classique",
+"Классический маяк"
+],
+"7131bb798d86": [
+"Ferme le message ouvert ; sur la liste : quitte (retour au scanner ou au VFO).",
+"Закрывает открытое сообщение; в списке: выход (возврат к сканеру или VFO)."
+],
+"71363aa719d1": [
+"paddle (PADDLE)",
+"paddle (PADDLE)"
+],
+"7136edafc98b": [
+"LoRa",
+"LoRa"
+],
+"713a0e66441a": [
+"Propreté d'une émission",
+"Чистота передачи"
+],
+"713e7bc9b45a": [
+"Canal 13",
+"Канал 13"
+],
+"7160c94a19d4": [
+"GOGUFW offre 48 emplacements d'applications en mémoire flash externe. Les emplacements vides sont masqués ; un appui long sur UP / DOWN parcourt vite la liste et * fait passer la colonne de droite de la taille à la version de l'application. Installe les fichiers .app depuis la page <b>Apps</b> d'UV Studio d'Armel, radio en fonctionnement normal.",
+"GOGUFW предлагает 48 слотов приложений во внешней флеш-памяти. Пустые слоты скрыты; долгое нажатие UP / DOWN быстро листает список, а * переключает правый столбец между размером и версией приложения. Устанавливай файлы .app со страницы <b>Apps</b> в UV Studio от Armel, когда рация работает обычно."
+],
+"71640a0d1ff8": [
+"Sens du décalage de la fréquence d'émission (écart réception / émission) : + / – / upc (upconverter, avec un convertisseur abaisseur).",
+"Направление сдвига частоты передачи (разница приём / передача): + / – / upc (upconverter, с понижающим конвертером)."
+],
+"716531306c0f": [
+"Source : README et code de UV Studio (dépôt github.com/armel/armel.github.io, dossier uvstudio, consulté le 4 novembre 2026) : « Open index.html directly in a compatible browser. A local web server is not required. »",
+"Источник: README и код UV Studio (репозиторий github.com/armel/armel.github.io, папка uvstudio, просмотрено 4 ноября 2026): «Open index.html directly in a compatible browser. A local web server is not required.»"
+],
+"716708d2c13d": [
+"Données en ASCII 6 bits (168 bits)",
+"Данные в 6-битном ASCII (168 бит)"
+],
+"7169d2901df3": [
+"Vis M3 × 10 mm (ou pointeaux)",
+"Винты M3 × 10 мм (или кернеры)"
+],
+"716e44786183": [
+"Verrouille le clavier (maintenir F) pour éviter les appuis involontaires en marchant.",
+"Блокирует клавиатуру (удерживать F), чтобы избежать случайных нажатий при ходьбе."
+],
+"7175be7ee878": [
+"* (fréquence)",
+"* (частота)"
+],
+"718adb64d897": [
+"Ultra Watch en mode listes de scan (à gauche) et en mode bandes (à droite).",
+"Ultra Watch в режиме списков сканирования (слева) и в режиме диапазонов (справа)."
+],
+"718d819205b2": [
+"<b>En bref.</b> La carte de modification IOTCU peut porter un module <b>Bluetooth</b>. Il envoie vers un casque ou une enceinte tout ce que tu entends : la radio VHF/UHF comme le récepteur Si4732. La version <b>V2.0B</b> ajoute un <b>port série SPP</b> : avec un téléphone ou un ordinateur, on programme et on flashe la radio sans câble (firmware « SPP », fiche K15). Les anciennes versions V9.1B et V1.2B n'ont que l'audio.",
+"<b>Кратко.</b> Плата модификации IOTCU может иметь модуль <b>Bluetooth</b>. Он отправляет в наушники или колонку всё, что ты слышишь: и VHF/UHF-радио, и приёмник Si4732. Версия <b>V2.0B</b> добавляет <b>последовательный порт SPP</b>: с телефона или компьютера рацию программируют и прошивают без кабеля (прошивка «SPP», лист K15). Старые версии V9.1B и V1.2B имеют только аудио."
+],
+"719b0ca3f3af": [
+"Réglage manuel du seuil de FERMETURE du silencieux par le bruit.",
+"Ручная настройка порога ЗАКРЫТИЯ шумоподавителя по шуму."
+],
+"719e7dbdcc28": [
+"Message de sécurité en texte libre (utilisé aussi par les balises AIS-SART)",
+"Сообщения безопасности произвольным текстом (используют и маяки AIS-SART)"
+],
+"71a5c752c29f": [
+"Ambre",
+"Янтарный"
+],
+"71ad7f3e8156": [
+"Les formules",
+"Формулы"
+],
+"71ad97227d38": [
+"••——••",
+"••——••"
+],
+"71b6d6029104": [
+"F4ABC-9>APRS,WIDE1-1,WIDE2-1:!4852.00N/00220.00E>Test mobile",
+"F4ABC-9>APRS,WIDE1-1,WIDE2-1:!4852.00N/00220.00E>Test mobile"
+],
+"71c6ba282a41": [
+"6 Ah",
+"6 Ah"
+],
+"71cde422161a": [
+"Les cotes, calculées pour ta fréquence",
+"Размеры, рассчитанные для твоей частоты"
+],
+"71da31873971": [
+"<b>Résistance d'une LED</b> : R = (Ualim - ULED) / I. Sur 5 V, LED rouge à 10 mA : (5 - 2) / 0,010 = 300 Ω, prends 330 Ω.",
+"<b>Резистор для светодиода</b>: R = (Uпит - ULED) / I. От 5 В, красный светодиод при 10 мА: (5 - 2) / 0,010 = 300 Ом, бери 330 Ом."
+],
+"71dc927fbcac": [
+"Programme de démarrage",
+"Программа загрузки"
+],
+"71df5bcc2d80": [
+"M ou Entrée",
+"M или Enter"
+],
+"71e9726f8933": [
+"Combien de cellules : le choix du pack",
+"Сколько элементов: выбор сборки"
+],
+"71ebb597145d": [
+"0 + MID + 5 chiffres",
+"0 + MID + 5 цифр"
+],
+"71f6ac268fa2": [
+"CLASSIC (tenir) / ONEPUSH (appui, appui)",
+"CLASSIC (удерживать) / ONEPUSH (нажать, нажать)"
+],
+"71fdffba4998": [
+"Visualiser un signal",
+"Визуализировать сигнал"
+],
+"71fef4f99543": [
+"Durée des popups du Spectre, de la Sentinelle et des scans VFO (de OFF à 10 s).",
+"Длительность всплывающих окон Спектра, Часового и сканирований VFO (от OFF до 10 с)."
+],
+"720f0c22cf3d": [
+"<b>2.6.0</b> : le catalogue de Flash Firmware ne propose plus que les éditions stables F4HWN. La version de développement et le firmware Quansheng d'origine en sont retirés : pour revenir au firmware d'usine, passe par <b>Factory reset</b> (édition Service en v7).",
+"<b>2.6.0</b>: каталог Flash Firmware теперь предлагает только стабильные редакции F4HWN. Версия для разработки и оригинальная прошивка Quansheng из него убраны: чтобы вернуться к заводской прошивке, используй <b>Factory reset</b> (редакция Service в v7)."
+],
+"721b66947501": [
+"ChSave / ChDele / ChName",
+"ChSave / ChDele / ChName"
+],
+"721ec3871e9f": [
+"<b>« Mais c'est la ligne SWDIO de programmation SWD ? »</b> Oui : cette modification empêche le SWD de fonctionner (même en bootloader), à cause d'un rappel trop fort sur la ligne. Pour déboguer en SWD, retire le fil de la pastille SWDIO. Si tu ne sais pas ce qu'est le SWD, ne t'en préoccupe pas.",
+"<b>«Но ведь это линия SWDIO программирования SWD?»</b> Да: эта модификация не даёт SWD работать (даже в bootloader) из-за слишком сильной подтяжки на линии. Чтобы отлаживать через SWD, сними провод с площадки SWDIO. Если не знаешь, что такое SWD, не обращай внимания."
+],
+"722d44b28b93": [
+"× 1 k",
+"× 1 k"
+],
+"722dd3ecf296": [
+"Note l'heure, la position, le nom du bateau ou le MMSI et la nature du problème.",
+"Запиши время, позицию, название судна или MMSI и характер проблемы."
+],
+"723628eb9d7c": [
+"1 : réécouter",
+"1: прослушать снова"
+],
+"7238eaa83828": [
+"10 130",
+"10 130"
+],
+"7242083a8f27": [
+"Brouillage par d'autres stations",
+"Помехи от других станций"
+],
+"7248d7387160": [
+"Vie privée : les diffusions de position et de télémétrie consomment du temps d'antenne. Garde des intervalles longs ; en public, évite d'afficher ta position précise.",
+"Приватность: трансляции позиции и телеметрии занимают эфирное время. Держи длинные интервалы; публично избегай показа точной позиции."
+],
+"725d2fdac917": [
+"Détresse",
+"Бедствие"
 ]
 }
