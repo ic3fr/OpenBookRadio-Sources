@@ -21558,5 +21558,445 @@
 "76fac77ce828": [
 "Applications de Fusion : F4HWN (Armel) et contributeurs",
 "Приложения Fusion: F4HWN (Armel) и участники"
+],
+"76fd8eb58887": [
+"Position, lieu",
+"Позиция, место"
+],
+"7702006db38e": [
+"Supprime le souffle ou le « pschitt » en fin d'émission (au relâchement du PTT, un court ton de 55 Hz est émis, qui signale aux autres radios la fin d'émission et la coupure du son).",
+"Убирает шум или «пшшш» в конце передачи (когда отпускаешь PTT, передаётся короткий тон 55 Гц, сообщающий другим рациям о конце передачи и отключении звука)."
+],
+"770403e7ab01": [
+"<b>Outils.</b> Pour fabriquer l'ensemble de pliage du réflecteur, le mieux est une fraiseuse ; on peut s'en passer, mais il faudra alors d'autres matériaux.",
+"<b>Инструменты.</b> Для изготовления узла складывания рефлектора лучше всего использовать фрезерный станок, однако можно обойтись без него, но тогда потребуются иные материалы."
+],
+"7706cc12d10b": [
+"1 + 1 + 1",
+"1 + 1 + 1"
+],
+"7707f6812879": [
+"SP",
+"SP"
+],
+"77082d611808": [
+"67,3 cm",
+"67,3 cm"
+],
+"77089fc53a53": [
+"Réglage manuel du seuil d'OUVERTURE du silencieux par les « glitchs ».",
+"Ручная настройка порога ОТКРЫТИЯ шумоподавителя по «глитчам»."
+],
+"770c8fd4ac64": [
+"Nouveautés V4",
+"Новое в V4"
+],
+"7711f159a1e3": [
+"Bascule WIDE / NARROW (le FM Narrow suit SetNFM).",
+"Переключает WIDE / NARROW (FM Narrow соответствует SetNFM)."
+],
+"77134952b975": [
+"<b>Erreur « mauvais modèle » ou « clone »</b> : presque toujours un pilote qui ne correspond pas au firmware installé (voir la partie suivante).",
+"<b>Ошибка «неправильная модель» или «clone»</b>: почти всегда драйвер, не соответствующий установленной прошивке (см. следующую часть)."
+],
+"7718afa2fb77": [
+"Ce qu'elle fait",
+"Что она делает"
+],
+"7719a1c782a1": [
+"29",
+"29"
+],
+"7722bd1c0628": [
+"LEFT / RIGHT (UV-K1) ou UP / DOWN (UV-K5)",
+"LEFT / RIGHT (UV-K1) или UP / DOWN (UV-K5)"
+],
+"77234396e265": [
+"Les classes d'équipement",
+"Классы оборудования"
+],
+"7725b34c32cd": [
+"644 mm",
+"644 mm"
+],
+"7734733adf68": [
+"touche latérale affectée à RF LOG",
+"боковая клавиша с действием RF LOG"
+],
+"773a939e17ab": [
+"Bande passante du récepteur : 6.",
+"Полоса пропускания приёмника: 6."
+],
+"774313261a67": [
+"La porteuse baisse chaque seconde : « tic » audible en BLU ou CW avec un récepteur ondes longues",
+"Несущая снижается каждую секунду: «тик», слышимый в SSB или CW с длинноволновым приёмником"
+],
+"7743e7a4a69e": [
+"<font name=\"DVM\">E</font>",
+"<font name=\"DVM\">E</font>"
+],
+"774493b0357f": [
+"R1 ou plus : HF basses coupées de jour, quelques minutes à une heure ; dès R3, toutes les bandes de jour. Bande muette d'un coup en journée : souvent une éruption, pas une panne",
+"R1 или выше: нижние HF-диапазоны днём пропадают, от нескольких минут до часа; от R3 — все дневные диапазоны. Диапазон вдруг замолчал днём: часто это вспышка, а не поломка"
+],
+"774c1c7fb55d": [
+"Fil de 5 à 30 m, piquet de terre",
+"Провод 5 - 30 м, заземляющий кол"
+],
+"774cb871727a": [
+"<b><font name=\"DVM\">;</font></b> <font size=\"5.6\" color=\"#6B6B7B\">59</font>",
+"<b><font name=\"DVM\">;</font></b> <font size=\"5.6\" color=\"#6B6B7B\">59</font>"
+],
+"774cd957a4e6": [
+"Salve de 12,64 s toutes les 15 s (00, 15, 30, 45)",
+"Пакет 12,64 с каждые 15 с (00, 15, 30, 45)"
+],
+"774ee0d9c740": [
+"45,45 bd (radioamateur, ~60 mots/min) ; 50 bd (météo, Europe) ; 75 et 100 bd",
+"45,45 Бод (радиолюбители, ~60 слов/мин); 50 Бод (метео, Европа); 75 и 100 Бод"
+],
+"775184507c0e": [
+"Préparer et lancer",
+"Подготовить и запустить"
+],
+"7753be43db04": [
+"Fréquence de début du scan : on peut décaler toute la plage avec ▲/▼, ou taper la fréquence de début : appuie sur 5 ; en « saisie libre », dès que ----- apparaît, tape la nouvelle fréquence de début ; en mode préréglages, choisis f start avec F et tape les MHz, le séparateur *, les kHz et les Hz, puis M pour appliquer.",
+"Начальная частота сканирования: весь диапазон можно сдвинуть ▲/▼ или ввести начальную частоту: нажми 5; в «свободном вводе», как только появится -----, введи новую начальную частоту; в режиме пресетов выбери f start через F и введи МГц, разделитель *, кГц и Гц, затем M, чтобы применить."
+],
+"775b5b2e8f07": [
+"acarsdec, PC-HFDL",
+"acarsdec, PC-HFDL"
+],
+"775caf845fdb": [
+"9 spires trifilaires (trois fils ensemble). 41 à 72 µH, X ≥ 900 Ω à 3,5 MHz",
+"9 трифилярных витков (три провода вместе). 41 - 72 мкГн, X ≥ 900 Ом на 3,5 МГц"
+],
+"7760783139e6": [
+"Nom du canal (si la fréquence est déjà en mémoire ; si elle y est deux fois, le nom du premier canal ; canal enregistré sans nom : « ,,,,,,,,, » ; pour le nommer, voir le point 34 Rename).",
+"Название канала (если частота уже есть в памяти; если дважды — название первого канала; канал, сохранённый без названия: «,,,,,,,,,»; чтобы назвать, см. пункт 34 Rename)."
+],
+"7762d025c604": [
+"60 m (200 ft) ou plus",
+"60 м (200 ft) или больше"
+],
+"77630b66ae56": [
+"GeoNav",
+"GeoNav"
+],
+"7765286b20f1": [
+"DREAM",
+"DREAM"
+],
+"7769a684d6cc": [
+"ILS : guidage à l'atterrissage (localizer)",
+"ILS: наведение на посадку (курсовой маяк)"
+],
+"777cb3f7f694": [
+"volume du Bluetooth − · +",
+"громкость Bluetooth − · +"
+],
+"777e5e8eb612": [
+"Seule région avec les bandes 1,25 m (222 MHz) et 33 cm (902 MHz).",
+"Единственный регион с диапазонами 1,25 м (222 МГц) и 33 см (902 МГц)."
+],
+"77895c1f6805": [
+"731",
+"731"
+],
+"7791ebea903f": [
+"Lieu",
+"Место"
+],
+"77934cd530a7": [
+"Matériaux et outils pour la fabrication",
+"Материалы и инструменты для изготовления"
+],
+"779b7833ef32": [
+"Raccourcis rapides",
+"Быстрые сокращения"
+],
+"77a8679ff009": [
+"Balayage rapide ou lent ; la vitesse en canaux par seconde s'affiche sur la ligne du bas.",
+"Быстрое или медленное сканирование; скорость в каналах в секунду показывается в нижней строке."
+],
+"77a9407cd2b5": [
+"MRZ-N1 et MP3-H1 (400 MHz, application Sonde MRZ), Meteosis MTS01, Changfeng CF-06, Changwang GTH-6, Meteolabor SRS-C50",
+"MRZ-N1 и MP3-H1 (400 МГц, приложение Sonde MRZ), Meteosis MTS01, Changfeng CF-06, Changwang GTH-6, Meteolabor SRS-C50"
+],
+"77b48b1c1068": [
+"Crée un canal prérempli (fréquence, pas, modulation, bande passante, code) ; MENU l'enregistre.",
+"Создаёт предзаполненный канал (частота, шаг, модуляция, полоса, код); MENU его сохраняет."
+],
+"77bc3c06519f": [
+"L'enregistrement et la relecture demandent le mode CW (modulation d'émission CW). Le break-in (CWbkin) doit être actif pour qu'un message soit émis ; sinon, seule la tonalité locale sonne. Les messages se relisent à la vitesse CWwpm.",
+"Запись и воспроизведение требуют режима CW (модуляция передачи CW). Чтобы сообщение передалось, должен быть активен break-in (CWbkin); иначе звучит только местный тон. Сообщения воспроизводятся со скоростью CWwpm."
+],
+"77be4ead6010": [
+"AFCR",
+"AFCR"
+],
+"77c6b8591ff7": [
+"<b>Écoute avant d'émettre</b> : la fréquence est-elle libre ? En AM et BLU, patiente quelques secondes.",
+"<b>Слушай перед передачей</b>: свободна ли частота? В AM и SSB подожди несколько секунд."
+],
+"77ca13882713": [
+"L (m) = 150 × VF / f (MHz)",
+"L (m) = 150 × VF / f (MHz)"
+],
+"77d3cfc64ac0": [
+"——•",
+"——•"
+],
+"77d61e784ec2": [
+"SINGLE, DUAL, FULL WATCH ou ML WATCH.",
+"SINGLE, DUAL, FULL WATCH или ML WATCH."
+],
+"77de63c80651": [
+"Dipôle replié",
+"Петлевой диполь"
+],
+"77de68daecd8": [
+"3",
+"3"
+],
+"77e66bab7912": [
+"Vue d'ensemble de la carte soudée.",
+"Общий вид припаянной платы."
+],
+"77ea1dec7c1b": [
+"<font size=\"6\">FS</font> <font size=\"5.6\" color=\"#6B6B7B\">28</font>",
+"<font size=\"6\">FS</font> <font size=\"5.6\" color=\"#6B6B7B\">28</font>"
+],
+"77f1301e5547": [
+"OFF, UP CODE, DOWN CODE, UP+DOWN, APOLLO QUINDAR",
+"OFF, UP CODE, DOWN CODE, UP+DOWN, APOLLO QUINDAR"
+],
+"77f29d83027e": [
+"WSPR : balises de propagation",
+"WSPR: маяки распространения"
+],
+"77f58eb058ec": [
+"Radiodiffusion et radioamateur : début et fin des bandes",
+"Вещание и радиолюбители: начало и конец диапазонов"
+],
+"77fc2ea64f3b": [
+"24 922",
+"24 922"
+],
+"77fcc22bcd9f": [
+"<b>En bref.</b> L'ADS-B (Automatic Dependent Surveillance-Broadcast) est un système où chaque avion équipé diffuse automatiquement, en clair, son identité, sa position GNSS, son altitude et sa vitesse, environ une fois par seconde ou plus. Il utilise surtout 1090 MHz (« 1090ES », une extension du transpondeur Mode S). Aux États-Unis, l'aviation générale volant sous 18 000 ft peut aussi utiliser 978 MHz (UAT). L'équipement est obligatoire dans de nombreux espaces aériens : depuis le 1er janvier 2020 aux États-Unis, et en Europe depuis juin 2020 pour les avions de plus de 5,7 t ou volant à plus de 250 kt (à vérifier). Les messages ne sont ni chiffrés ni authentifiés : tout récepteur à portée peut les lire.",
+"<b>Кратко.</b> ADS-B (Automatic Dependent Surveillance-Broadcast) — система, в которой каждый оборудованный самолёт автоматически и открыто транслирует свою идентификацию, GNSS-позицию, высоту и скорость примерно раз в секунду или чаще. Она использует в основном 1090 МГц («1090ES», расширение транспондера Mode S). В США авиация общего назначения ниже 18 000 ft может также использовать 978 МГц (UAT). Оборудование обязательно во многих воздушных пространствах: с 1 января 2020 в США, а в Европе с июня 2020 для самолётов больше 5,7 т или со скоростью больше 250 kt (проверь). Сообщения не шифруются и не аутентифицируются: любой приёмник в пределах досягаемости может их читать."
+],
+"77fe79e1e9d0": [
+"Sur M5Stack, le <b>port A</b> (rouge) est en général l'I²C, le <b>port B</b> (noir) des entrées et sorties, le <b>port C</b> (bleu) la liaison série : vérifie toujours la page de l'appareil, cela change d'un modèle à l'autre.",
+"На M5Stack <b>порт A</b> (красный) обычно I²C, <b>порт B</b> (чёрный) — входы и выходы, <b>порт C</b> (синий) — последовательная связь: всегда проверяй страницу устройства, это отличается от модели к модели."
+],
+"77ffc7da026c": [
+"EXIT : arrête (fiche 37)",
+"EXIT: останавливает (лист 37)"
+],
+"780148fea1e3": [
+"6. Préparer le boîtier et monter l'antenne",
+"6. Подготовить корпус и установить антенну"
+],
+"780caedffc51": [
+"Bande inconnue : cherche d'abord avec 3 / 9 ou change de bande avec 2 / 8, puis affine aux flèches.",
+"Неизвестный диапазон: сначала ищи через 3 / 9 или смени диапазон через 2 / 8, затем уточняй стрелками."
+],
+"7810d6cea260": [
+"90 m",
+"90 m"
+],
+"7818d7a35453": [
+"TV amateur · liaisons · relais FM 1270-1276 / 1282-1288 · signaux faibles 1295,8-1296,4 · balises 1296,2-1296,4",
+"Любительское ТВ · связь · FM-ретрансляторы 1270-1276 / 1282-1288 · слабые сигналы 1295,8-1296,4 · маяки 1296,2-1296,4"
+],
+"781d90310e82": [
+"1N34A ou OA91 (germanium) ; Schottky BAT43 possible",
+"1N34A или OA91 (германий); можно Шоттки BAT43"
+],
+"782a8eea8941": [
+"2,18 m",
+"2,18 m"
+],
+"783986a5d6ac": [
+"Saisie directe à six chiffres en VFO simple et double ; Long 1 copie la mémoire, Long 3 bascule fréquence / mémoire.",
+"Прямой ввод шести цифр в одном и двух VFO; долгое 1 копирует ячейку памяти, долгое 3 переключает частота / память."
+],
+"783d5686cff7": [
+"Paddle CW à fabriquer",
+"CW-paddle своими руками"
+],
+"7845c1cc3765": [
+"SetOff",
+"SetOff"
+],
+"784ec8bf206c": [
+"0,1 à 100 µF",
+"0,1 - 100 мкФ"
+],
+"784ef0059227": [
+"435",
+"435"
+],
+"784f83803ee7": [
+"Efface l'entrée.",
+"Стирает запись."
+],
+"7867de527540": [
+"Une <b>clé SDR</b> (radio logicielle) est un petit récepteur USB sans écran ni haut-parleur : elle numérise le spectre, et un logiciel sur ordinateur, smartphone ou Raspberry Pi fait le reste (affichage, démodulation, décodage). La clé la plus courante est la <b>RTL-SDR</b> (puce RTL2832U avec un tuner de type R820T2), vendue quelques dizaines d'euros. Chiffres de mémoire, à vérifier selon le modèle : couverture d'environ 24 à 1700 MHz, bande instantanée utile d'environ 2 MHz (le logiciel affiche donc une tranche du spectre à la fois), numérisation sur 8 bits.",
+"<b>SDR-донгл</b> (программное радио) — небольшой USB-приёмник без экрана и громкоговорителя: он оцифровывает спектр, а программа на компьютере, смартфоне или Raspberry Pi делает остальное (отображение, демодуляция, декодирование). Самый распространённый донгл — <b>RTL-SDR</b> (микросхема RTL2832U с тюнером типа R820T2), стоит несколько десятков евро. Цифры по памяти, проверь в зависимости от модели: охват примерно 24 - 1700 МГц, полезная мгновенная полоса около 2 МГц (поэтому программа показывает один кусок спектра за раз), 8-битная оцифровка."
+],
+"78680a8de2b5": [
+"La bande 868 MHz",
+"Диапазон 868 МГц"
+],
+"7869918fc40e": [
+"BtnInv",
+"BtnInv"
+],
+"786ab25f1c86": [
+"Volume + / −",
+"Громкость + / −"
+],
+"786be2c3a2fe": [
+"Touche 7 dans le spectre ou Sentinel (BAND, RANGE) : SKIP MEM",
+"Клавиша 7 в спектре или Sentinel (BAND, RANGE): SKIP MEM"
+],
+"786f53f2a112": [
+"<b>Écoute partielle</b> : beaucoup d'échanges utilisent le saut de fréquence (HAVE QUICK) ou le chiffrement : on entend des salves, un souffle ou rien.",
+"<b>Частичное прослушивание</b>: многие разговоры используют скачки частоты (HAVE QUICK) или шифрование: слышны пакеты, шум или ничего."
+],
+"7871f52feacd": [
+"-115",
+"-115"
+],
+"78723376b98f": [
+"ISDB-T (Japon, Philippines), DTMB (Chine), DVB-T / DVB-T2 (Australie, Inde), ATSC (Corée)",
+"ISDB-T (Япония, Филиппины), DTMB (Китай), DVB-T / DVB-T2 (Австралия, Индия), ATSC (Корея)"
+],
+"7878c1ec838f": [
+"Dynamo de moyeu (6 V, 3 W environ) → pont de 4 diodes Schottky 1N5819 → 1000 µF 50 V → module abaisseur (convertisseur « buck ») qui accepte de 6 à 30 V et donne 5 V en USB.",
+"Динамо во втулке (6 В, примерно 3 Вт) → мост из 4 диодов Шоттки 1N5819 → 1000 мкФ 50 В → понижающий модуль (преобразователь «buck»), принимающий от 6 до 30 В и дающий 5 В на USB."
+],
+"7879011745c6": [
+"Jack 3,5 mm",
+"Jack 3,5 мм"
+],
+"7889c21b83cd": [
+"Toute l'année, surtout tôt le matin et aux maximums des essaims (à un jour près, calendrier IMO) : Quadrantides 3-4/1, Lyrides 22/4, Êta Aquarides 6/5, Perséides 12-13/8, Orionides 21/10, Léonides 17/11, Géminides 14/12",
+"Круглый год, особенно рано утром и в максимумы метеорных потоков (с точностью до дня, календарь IMO): Квадрантиды 3-4/1, Лириды 22/4, Эта-Аквариды 6/5, Персеиды 12-13/8, Ориониды 21/10, Леониды 17/11, Геминиды 14/12"
+],
+"788ea6dc36b2": [
+"868,1 / 868,3 / 868,5 MHz",
+"868,1 / 868,3 / 868,5 MHz"
+],
+"7891ff1ade19": [
+"Un « tchip-tchip » haché, très régulier ; deux traits FSK en salves courtes, et, si les deux stations sont reçues, les petites réponses entre les blocs",
+"Прерывистое «чип-чип», очень равномерное; две FSK-чёрточки короткими пакетами и, если принимаются обе станции, маленькие ответы между блоками"
+],
+"7894752732c7": [
+"4. Dans <b>Flash Address</b>, remplace la valeur par défaut par <b>0x0</b> (pas 0x1000), choisis le fichier .bin, puis <b>Program</b>.",
+"4. В <b>Flash Address</b> замени значение по умолчанию на <b>0x0</b> (не 0x1000), выбери файл .bin, затем <b>Program</b>."
+],
+"789876c25425": [
+"V2.0B (Bluetooth SPP)",
+"V2.0B (Bluetooth SPP)"
+],
+"789c33115327": [
+"Un guide libre, gratuit et partagé",
+"Свободное, бесплатное и совместное руководство"
+],
+"789daa95686e": [
+"R = R1 + R2 + ...",
+"R = R1 + R2 + ..."
+],
+"789daefa475a": [
+"Antenne dehors et verticale, câble court, gain en automatique, vérifier que la clé est bien détectée",
+"Антенна снаружи и вертикально, короткий кабель, автоматическое усиление, проверь, что донгл обнаружен"
+],
+"78a3b2947d74": [
+"••—",
+"••—"
+],
+"78a4611ef703": [
+"Bascule FOLLOW / SWEEP et remet le pic à zéro",
+"Переключает FOLLOW / SWEEP и сбрасывает пик"
+],
+"78a8b92394df": [
+"Caractéristique",
+"Характеристика"
+],
+"78a8efcbaaa1": [
+"104",
+"104"
+],
+"78b756408f78": [
+"<b>pyModeS</b> : bibliothèque Python pour décoder les trames Mode S et ADS-B.",
+"<b>pyModeS</b>: библиотека Python для декодирования кадров Mode S и ADS-B."
+],
+"78b9537c98de": [
+"Isolateurs ou fils abîmés à réparer",
+"Повреждённые изоляторы или провода нужно починить"
+],
+"78bca11c8d4d": [
+"14,15 m",
+"14,15 m"
+],
+"78c56e3cd6f0": [
+"Les règles sur l'écoute, l'émission, les fréquences, les équipements et la confidentialité des communications <b>varient d'un pays à l'autre</b>, et changent avec le temps. Chacun doit connaître et respecter les lois et règlements en vigueur dans son pays. Écouter est en général permis, mais ce que l'on entend ne se divulgue pas. Émettre exige le plus souvent une licence ou un équipement agréé, et il est interdit d'émettre sur les fréquences de détresse. Ce guide n'incite à aucun usage illégal et décline toute responsabilité en cas de non-respect de la réglementation.",
+"Правила прослушивания, передачи, частот, оборудования и конфиденциальности связи <b>отличаются от страны к стране</b> и меняются со временем. Каждый должен знать и соблюдать законы и правила, действующие в его стране. Слушать обычно разрешено, но услышанное не разглашают. Передача чаще всего требует лицензии или сертифицированного оборудования, а передавать на частотах бедствия запрещено. Это руководство не побуждает ни к какому незаконному использованию и не несёт никакой ответственности за несоблюдение правил."
+],
+"78d04c070a3e": [
+"Territoire",
+"Территория"
+],
+"78d25fe5484f": [
+"Long 4 / Long MENU",
+"Long 4 / Long MENU"
+],
+"78d8a9124611": [
+"Bien reçu, d'accord",
+"Хорошо принято, согласен"
+],
+"78d941525906": [
+"<b>Remettre le bloc</b> : tiens le bloc sur la tranche, contre un côté du boîtier. Mets la prise SMA dans le boîtier, pose dans l'ordre la rondelle crantée et la rondelle élastique, et serre l'écrou.",
+"<b>Поставить блок на место</b>: держи блок на ребре, у одной стенки корпуса. Вставь гнездо SMA в корпус, положи по очереди шайбу с насечкой и пружинную шайбу и затяни гайку."
+],
+"78dd3a3a22dd": [
+"15 V",
+"15 V"
+],
+"78de462fa8cf": [
+"Charge de 200 Ω à l'analyseur",
+"Нагрузка 200 Ом на анализаторе"
+],
+"78f6803b6429": [
+"Les canaux 975 à 1024 contiennent les réglages de bandes personnalisées pour Sonic 1K ; les canaux 4047 à 4096 pour Sonic 4K.",
+"Каналы 975 - 1024 содержат настройки пользовательских диапазонов для Sonic 1K; каналы 4047 - 4096 — для Sonic 4K."
+],
+"78f92781cf95": [
+"Environ 28 à 30",
+"Примерно 28 - 30"
+],
+"78fa80cb4310": [
+"Récepteur HF en AM, deux dipôles (projet Radio JOVE de la NASA) ; prévisions de l'heure avec le logiciel Radio-Jupiter Pro",
+"HF-приёмник в AM, два диполя (проект NASA Radio JOVE); прогноз времени программой Radio-Jupiter Pro"
+],
+"79019afb796e": [
+"Schéma de la modification (d'après MentalDetector, schéma du manuel d'origine). La broche 23 / PB11 est SWDIO ; son numéro diffère sur le microcontrôleur de l'UV-K5 V3 / UV-K1, mais son rôle et la pastille de soudure du fil sont les mêmes.",
+"Схема модификации (по MentalDetector, схема из оригинального руководства). Вывод 23 / PB11 — SWDIO; его номер на микроконтроллере UV-K5 V3 / UV-K1 другой, но роль и площадка для пайки провода те же."
+],
+"7902462dcf98": [
+"Niveau audio, bande latérale, fréquence de dial, horloge (pour FT8), correction de dérive du SDR. Ces causes sont plus fréquentes qu'un défaut du décodeur.",
+"Уровень аудио, боковая полоса, частота шкалы, часы (для FT8), коррекция дрейфа SDR. Эти причины встречаются чаще, чем неисправность декодера."
+],
+"7904bde8fda7": [
+"Phrase NMEA AIS reçue, fragment 1 sur 1, sans numéro de séquence, canal B",
+"Принятое предложение NMEA AIS, фрагмент 1 из 1, без порядкового номера, канал B"
+],
+"790c25f4af67": [
+"156,800 MHz (canal 16)",
+"156,800 МГц (канал 16)"
 ]
 }
