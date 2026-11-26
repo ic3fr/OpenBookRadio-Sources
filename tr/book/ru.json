@@ -25518,5 +25518,445 @@
 "8d04e91a4c1e": [
 "Sélectionne une entrée et l'écoute avec sa propre modulation et sa bande passante ; le scan se met en pause.",
 "Выбирает запись и слушает её с собственной модуляцией и полосой; сканирование ставится на паузу."
+],
+"8d09d6c64cd7": [
+"Sql",
+"Sql"
+],
+"8d0e4e12a0b7": [
+"Le capteur doit pendre sans tourner",
+"Датчик должен висеть, не вращаясь"
+],
+"8d0ec430af4e": [
+"Mobilinkd et d'autres : profil série. Sur Android, APRSdroid choisit le TNC dans la liste appairée",
+"Mobilinkd и другие: последовательный профиль. В Android APRSdroid выбирает TNC из списка сопряжённых"
+],
+"8d150f0e773b": [
+"NAV : base de temps",
+"NAV: временная база"
+],
+"8d17569130d6": [
+"Autre câble, autre port, radio allumée ; vérifier le port COM ou le groupe dialout",
+"Другой кабель, другой порт, рация включена; проверь COM-порт или группу dialout"
+],
+"8d1ab1a62be6": [
+"Notes personnelles (batteries possédées, panneaux, consommation mesurée)",
+"Личные заметки (имеющиеся батареи, панели, измеренное потребление)"
+],
+"8d1c560634b3": [
+"Plus de colonnes : plus de détails mais lignes plus longues",
+"Больше столбцов: больше подробностей, но более длинные строки"
+],
+"8d1d22303393": [
+"Chasse à l'émetteur",
+"Охота на лис"
+],
+"8d24d6d17857": [
+"Apache 2.0 (dépôt du projet). Remerciements de l'auteur à la « Sonic Team » : Zylka, Kolyan, Toni, Yves, François et Adam.",
+"Apache 2.0 (репозиторий проекта). Благодарности автора «Sonic Team»: Zylka, Kolyan, Toni, Yves, François и Adam."
+],
+"8d252f1b7ccf": [
+"<font name=\"DVM\">x1</font>",
+"<font name=\"DVM\">x1</font>"
+],
+"8d2911934052": [
+"Environ 200 m ou plus",
+"Примерно 200 м или больше"
+],
+"8d3b04c84cf2": [
+"Le plan d'origine ne précise pas de réglage : mesure le ROS avant d'utiliser l'antenne. Fil de Ø 2 mm, soudures étanches.",
+"Оригинальный чертёж не указывает настройку: измерь КСВ перед использованием антенны. Провод Ø 2 мм, герметичные пайки."
+],
+"8d3d069f8079": [
+"Appel général",
+"Общий вызов"
+],
+"8d404907f860": [
+"Trois autres modes à reconnaître : JT65, MSK144, MFSK16",
+"Ещё три режима, которые нужно узнавать: JT65, MSK144, MFSK16"
+],
+"8d425f986ee6": [
+"Conseils pratiques",
+"Практические советы"
+],
+"8d447e6f7107": [
+"<b>Le signal.</b> Un signal envoyé vers la Lune revient environ 2,5 s plus tard, énormément affaibli, un peu élargi et décalé par le Doppler. <b>Waterfall.</b> On entend son propre « bip », puis son écho faible et un peu flou 2,5 s après. Les radioamateurs le font en CW ou en JT65, sur 144 MHz et plus (fiche 1).",
+"<b>Сигнал.</b> Сигнал, отправленный на Луну, возвращается примерно через 2,5 с, страшно ослабленный, немного расширенный и сдвинутый Доплером. <b>Водопад.</b> Слышен собственный «бип», затем его слабое и немного размытое эхо через 2,5 с. Радиолюбители делают это в CW или JT65, на 144 МГц и выше (лист 1)."
+],
+"8d48d18b92b1": [
+"1 si A ou B (ou les deux) vaut 1",
+"1, если A или B (или оба) равны 1"
+],
+"8d4d044a9b88": [
+"Boucle UHF + tige réflectrice",
+"UHF-петля + стержень-рефлектор"
+],
+"8d64ac985b2a": [
+"TI / TIR",
+"TI / TIR"
+],
+"8d655be6142e": [
+"TA",
+"TA"
+],
+"8d6597c78c34": [
+"Fusion (F4HWN)<br/>fiches K08 et K10",
+"Fusion (F4HWN)<br/>листы K08 и K10"
+],
+"8d6999e7c673": [
+"1 à 13 (2412 à 2472 MHz), 20 MHz de large, un tous les 5 MHz ; le 14 (2484 MHz) n'existe qu'au Japon",
+"1 - 13 (2412 - 2472 МГц), ширина 20 МГц, каждые 5 МГц; 14 (2484 МГц) есть только в Японии"
+],
+"8d6b3c7783ed": [
+"<b>3.2. Touches avant.</b>",
+"<b>3.2. Передние клавиши.</b>"
+],
+"8d7021614447": [
+"Utilise le module qui correspond à la version du firmware. Pour GOGUFW 3.6.3 :",
+"Используй модуль, соответствующий версии прошивки. Для GOGUFW 3.6.3:"
+],
+"8d71014da0c7": [
+"Exclut la fréquence en cours du balayage",
+"Исключает текущую частоту из сканирования"
+],
+"8d7a09834684": [
+"0,15 à 30 MHz en AM, et en LSB/USB avec le correctif SSB : radiodiffusion, utilitaires, radioamateurs",
+"0,15 - 30 МГц в AM и в LSB/USB с исправлением SSB: вещание, служебные станции, радиолюбители"
+],
+"8d7a9046b6a6": [
+"-11",
+"-11"
+],
+"8d7c40f69182": [
+"<b>3.6.3, canaux</b> : le Scrambler redevient un réglage du moment : il s'applique tout de suite au VFO actif sans réécrire la mémoire ; pas, puissance, largeur et Scrambler reprennent les valeurs enregistrées (CHIRP / EEPROM) au retour sur le canal, sauf <b>Save Channel</b>. Le pas changé au menu ou à la touche latérale s'affiche tout de suite.",
+"<b>3.6.3, каналы</b>: Scrambler снова становится временной настройкой: он сразу применяется к активному VFO без перезаписи памяти; шаг, мощность, ширина и Scrambler возвращаются к сохранённым значениям (CHIRP / EEPROM) при возврате на канал, кроме <b>Save Channel</b>. Шаг, изменённый в меню или боковой клавишей, показывается сразу."
+],
+"8d812f56b6f5": [
+"Variante <b>DFCW</b> : le point et le trait sont sur deux fréquences voisines, pour lire plus vite. D'autres dessinent leur indicatif en petite écriture (Hell lent).",
+"Вариант <b>DFCW</b>: точка и тире на двух соседних частотах, чтобы читать быстрее. Другие рисуют свой позывной мелким шрифтом (медленный Hell)."
+],
+"8d919b605e53": [
+"Commutation, détection, petits signaux",
+"Коммутация, детектирование, слабые сигналы"
+],
+"8d94859ed3b2": [
+"<b>Courbe.</b> 64 tonalités à la fois, chacune modulée lentement, avec beaucoup de redondance. <b>Waterfall.</b> Un bloc plat de 1 ou 2 kHz centré sur 1500 Hz, avec des bords nets ; un souffle régulier. Passe même par un micro collé à un haut-parleur (fiche 32).",
+"<b>Кривая.</b> 64 тона одновременно, каждый медленно модулирован, с большой избыточностью. <b>Водопад.</b> Плоский блок 1 или 2 кГц с центром на 1500 Гц, с чёткими краями; равномерный шум. Проходит даже через микрофон, прислонённый к громкоговорителю (лист 32)."
+],
+"8d94a78ed42e": [
+"Professionnels",
+"Профессиональные"
+],
+"8daeb7ee0e3d": [
+"Essai sans émettre : génère le son sur ton ordinateur et regarde-le dans Spectrum Lab ou Audacity (spectrogramme). Aucune radio nécessaire.",
+"Проверка без передачи: сгенерируй звук на компьютере и посмотри на него в Spectrum Lab или Audacity (спектрограмма). Рация не нужна."
+],
+"8db0031d6af8": [
+"433 MHz et 868 MHz (bandes libres)",
+"433 МГц и 868 МГц (свободные диапазоны)"
+],
+"8db359c79c66": [
+"Modems acoustiques (JANUS)",
+"Акустические модемы (JANUS)"
+],
+"8dc6ab40f419": [
+"Dans les paramètres du scanner : bande passante d'écoute FM (25k / 12.5k / 6.25k) et AM (Wide / Narrow).",
+"В параметрах сканера: полоса прослушивания FM (25k / 12.5k / 6.25k) и AM (Wide / Narrow)."
+],
+"8dcf1a400f6b": [
+"Parasites d'orage (QRN)",
+"Грозовые помехи (QRN)"
+],
+"8dd160ecfefb": [
+"<b>Ultimatic</b> : les deux palettes serrées ensemble envoient celle appuyée en <b>dernier</b>, au lieu d'alterner point et trait. Pas de mémoire point / trait.",
+"<b>Ultimatic</b>: когда оба рычага сжаты вместе, передаётся тот, что нажат <b>последним</b>, вместо чередования точки и тире. Без памяти точки / тире."
+],
+"8dd574625370": [
+"100 ms (CCIR-1, le plus courant) ou 70 ms",
+"100 мс (CCIR-1, самый распространённый) или 70 мс"
+],
+"8dded77c32b6": [
+"(UV-K5 V3 / UV-K1) Durée d'affichage du texte décodé de ton envoi après la fin de la manipulation ; la radio l'affiche « CW Decode » et une durée. Vaut pour le paddle ou le manipulateur, avec ou sans break-in, et la relecture des messages ; la nouvelle durée s'applique à la manipulation suivante. Infinite : le texte ne s'efface plus tout seul, mais il s'efface en passant à une entrée handkey, et d'autres écrans peuvent prendre la ligne.",
+"(UV-K5 V3 / UV-K1) Длительность показа декодированного текста твоей передачи после окончания манипуляции; рация показывает «CW Decode» и длительность. Действует для paddle или манипулятора, с break-in или без, и для воспроизведения сообщений; новая длительность применяется к следующей манипуляции. Infinite: текст больше не стирается сам, но стирается при переходе на вход handkey, и другие экраны могут занять строку."
+],
+"8ddf37f3c4f4": [
+"Les applications overlay sont de petits programmes rangés dans la flash externe de la radio et chargés en mémoire vive quand on les lance. Le catalogue d'Armel compte des décodeurs (APRS, POCSAG, radiosondes et d'autres), des outils, des jeux et des applications CW. Des fonctions autrefois intégrées au firmware, comme la radio FM et l'analyseur de spectre, sont maintenant des applications, ce qui laisse de la place dans le firmware pour les fonctions CW. Détail : « Overlay apps » et le catalogue « Overlay applications » sur le wiki d'Armel.",
+"Приложения overlay — небольшие программы, хранящиеся во внешней флеш-памяти рации и загружаемые в оперативную память при запуске. Каталог Armel содержит декодеры (APRS, POCSAG, радиозонды и другие), инструменты, игры и CW-приложения. Функции, когда-то встроенные в прошивку, например FM-радио и анализатор спектра, теперь являются приложениями, что освобождает в прошивке место для функций CW. Подробности: «Overlay apps» и каталог «Overlay applications» в вики Armel."
+],
+"8ddff187d2ce": [
+"RTTY (signal de cloche), terminaux série",
+"RTTY (сигнал звонка), последовательные терминалы"
+],
+"8de04690f9a8": [
+"AFC, horloge RCLK",
+"AFC, тактовый генератор RCLK"
+],
+"8de23aaaec61": [
+"523",
+"523"
+],
+"8df03e12bf3a": [
+"une liste par usage (aviation, marine…)",
+"один список на тип использования (авиация, море…)"
+],
+"8df495fcf460": [
+"144 - 148 MHz",
+"144 - 148 MHz"
+],
+"8dfac38f47d7": [
+"-59",
+"-59"
+],
+"8e0d57691e41": [
+"<b>Souder la carte</b> : place-la en face des pastilles. Il y a <b>15 soudures</b> : les <b>8 points</b> qui remplacent la BK1080 ; un <b>fil de détection du PTT</b>, soudé aux deux points de la photo (<b>fil aussi court que possible</b>) ; un <b>fil de sortie de données</b>, soudé aux deux points de la photo ; un <b>point d'entrée audio</b>, avec les pastilles de droite des deux résistances ; un <b>point de détection du squelch</b>, avec le bas de la résistance du dessus ; un <b>point de masse</b>, avec la pastille du dessous.",
+"<b>Припаять плату</b>: расположи её напротив площадок. Нужно выполнить <b>15 паек</b>: <b>8 точек</b>, заменяющих BK1080; <b>провод обнаружения PTT</b>, припаянный к двум точкам на фото (<b>провод как можно короче</b>); <b>провод выхода данных</b>, припаянный к двум точкам на фото; <b>точку аудиовхода</b>, к правым площадкам двух резисторов; <b>точку обнаружения squelch</b>, к нижнему краю верхнего резистора; <b>точку массы</b>, к нижней площадке."
+],
+"8e10d9f1d511": [
+"031",
+"031"
+],
+"8e150a38e511": [
+"Touche latérale 1",
+"Боковая клавиша 1"
+],
+"8e174a4b1f73": [
+"R2 = R1 × (Us / 1,25 - 1). Le LM317 a besoin d'environ 3 V de plus à l'entrée qu'à la sortie, et chauffe de P = (Ue - Us) × I (fiche 52).",
+"R2 = R1 × (Uвых / 1,25 - 1). LM317 требует на входе примерно на 3 В больше, чем на выходе, и греется с P = (Uвх - Uвых) × I (лист 52)."
+],
+"8e2565a3e86e": [
+"5. Questions fréquentes, problèmes possibles, solutions",
+"5. Частые вопросы, возможные проблемы, решения"
+],
+"8e25991c0ef9": [
+"TXD (sortie du module)",
+"TXD (выход модуля)"
+],
+"8e25b40c6121": [
+"200 mm",
+"200 mm"
+],
+"8e27f1e37508": [
+"<b>Elle forme le tome 2</b> (FrOpenBookRadioLiteUvkT2), à part du livre (tome 1, FrOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (FrOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (<font color=\"#5F6B76\"><i>лист K16</i></font>) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
+"8e2ca7d7b81d": [
+"Écoute avec l'UV-K1 / UV-K5 V3 et la clé SDR",
+"Прослушивание с UV-K1 / UV-K5 V3 и SDR-донглом"
+],
+"8e31fc7fe9fe": [
+"Une rafale après chaque message vocal",
+"Пакет после каждого голосового сообщения"
+],
+"8e376813551d": [
+"863 - 870 MHz (et 433 MHz)",
+"863 - 870 МГц (и 433 МГц)"
+],
+"8e3acc5c10c5": [
+"CTCSS RX / TX",
+"CTCSS RX / TX"
+],
+"8e432620e8ee": [
+"240.00000 – 243.80000",
+"240.00000 – 243.80000"
+],
+"8e50799b6d92": [
+"un seul fichier en trois parties : <b>1. Livre</b> (introduction, chapitres 1 à 9, chapitre 10 DIY, rubrique R réglementation, Crédits, cette page), <b>2. Annexe UV-K1 / UV-K5 V3</b> (fiches K), <b>3. Annexe Manuels</b> (manuels M des firmwares, traduits) ; une 4e partie, <b>Annexe UV-K10 Pro</b> (fiches P, source c28.py déjà prête), s'ajoutera si des firmwares open source sortent pour cette radio",
+"один файл в трёх частях: <b>1. Книга</b> (введение, разделы 1 - 9, раздел 10 DIY, рубрика R регламент, Благодарности, эта страница), <b>2. Приложение UV-K1 / UV-K5 V3</b> (листы K), <b>3. Приложение Руководства</b> (руководства M прошивок, переведённые); 4-я часть, <b>Приложение UV-K10 Pro</b> (листы P, источник c28.py уже готов), добавится, если для этой рации появятся прошивки с открытым кодом"
+],
+"8e54ccbefb49": [
+"28. AMf_lvl",
+"28. AMf_lvl"
+],
+"8e58954bb6c9": [
+"Type de modulation : FM, AM, USB.",
+"Тип модуляции: FM, AM, USB."
+],
+"8e63fd3e7779": [
+"95",
+"95"
+],
+"8e649c21d84a": [
+"Si4732 (Silicon Labs) : FM, AM, ondes courtes, ondes longues, avec traitement numérique du signal",
+"Si4732 (Silicon Labs): FM, AM, короткие волны, длинные волны, с цифровой обработкой сигнала"
+],
+"8e665d955c91": [
+"Affiche les minuteries RX et TX",
+"Показывает таймеры RX и TX"
+],
+"8e6ac31aaeb5": [
+"Quel est ce sous-ton non standard de 55 Hz que détecte le scanner ?",
+"Что это за нестандартный субтон 55 Гц, который обнаруживает сканер?"
+],
+"8e73349a8771": [
+"Rythme de morse rapide ; le texte apparaît comme une image (double ligne) que l'on lit à l'œil",
+"Быстрый ритм морзянки; текст появляется как изображение (двойная строка), которое читают глазом"
+],
+"8e7e8dfb45fb": [
+"<b>Onde de ciel</b> (HF, 3 - 30 MHz) : l'ionosphère (couches E et F, ionisées par le Soleil) réfléchit l'onde. Un saut atteint 2000 à 4000 km, plusieurs sauts font le tour du monde. Entre la fin de l'onde de sol et le point de retour, on trouve la <b>zone de silence</b>.",
+"<b>Пространственная волна</b> (HF, 3 - 30 МГц): ионосфера (слои E и F, ионизированные Солнцем) отражает волну. Один скачок достигает 2000 - 4000 км, несколько скачков обходят весь мир. Между концом земной волны и точкой возврата лежит <b>зона молчания</b>."
+],
+"8e7fdaa1ee10": [
+"UV-K1 : satellites radioamateur FM (435 - 438 MHz, ISS en voix sur 145,800 MHz) avec une antenne adaptée. Le 137 MHz demande une bande plus large que la FM étroite : SDR. Inmarsat, Iridium, GOES et QO-100 sont hors de portée de la radio.",
+"UV-K1: любительские FM-спутники (435 - 438 МГц, МКС голосом на 145,800 МГц) с подходящей антенной. 137 МГц требует более широкой полосы, чем узкая FM: SDR. Inmarsat, Iridium, GOES и QO-100 вне возможностей рации."
+],
+"8e8fc05e1579": [
+"fk = f0 + k x df",
+"fk = f0 + k x df"
+],
+"8e9069dbb488": [
+"Droits",
+"Права"
+],
+"8e95ac2f2032": [
+"1,85 m",
+"1,85 m"
+],
+"8eb5979af15a": [
+"PMR",
+"PMR"
+],
+"8ebb9b180dd1": [
+"Décoder FT8 ou FT4 avec un décodeur FSK maison est possible en principe, mais demande synchronisation d'horloge et décodage LDPC : bien plus lourd que le RTTY.",
+"Декодировать FT8 или FT4 самодельным FSK-декодером в принципе возможно, но это требует синхронизации часов и LDPC-декодирования: гораздо сложнее, чем RTTY."
+],
+"8ebbb3f4fad4": [
+"Un signal supplémentaire, inaudible, émis en même temps que la voix : une sorte de signe de reconnaissance « ami / étranger » (filtrage du signal reçu). Avec un sous-ton réglé, ta radio écarte tous les signaux de la fréquence et ne s'ouvre qu'en trouvant un signal portant le même sous-ton. Une radio sans sous-ton, elle, entend toutes les autres, avec ou sans sous-ton.",
+"Дополнительный, неслышимый сигнал, передаваемый вместе с голосом: своего рода опознавательный знак «свой / чужой» (фильтрация принятого сигнала). С настроенным субтоном твоя рация отбрасывает все сигналы на частоте и открывается, только найдя сигнал с тем же субтоном. Рация без субтона слышит все остальные, с субтоном или без."
+],
+"8ec0aaa43f40": [
+"Fil audio (en rouge).",
+"Аудиопровод (красным)."
+],
+"8ec42bcaee73": [
+"Météo (demandes et rapports), positions et heures estimées d'arrivée (ETA)",
+"Погода (запросы и отчёты), позиции и расчётное время прибытия (ETA)"
+],
+"8ed6578829ed": [
+"Dossier",
+"Папка"
+],
+"8edfab0e9b20": [
+"Touche (appui long)",
+"Клавиша (долгое нажатие)"
+],
+"8ee8fc64757e": [
+"JFET canal N",
+"JFET с каналом N"
+],
+"8eee9b0d6e60": [
+"Seuil DYNSQL plus ou moins ; appui long : DYNSQL coupé",
+"Порог DYNSQL больше или меньше; долгое нажатие: DYNSQL выключен"
+],
+"8ef4dbf5c6ef": [
+"Nuages",
+"Облака"
+],
+"8ef5221cdfe9": [
+"<b>4.5. Registres du mode capture de la fréquence active.</b> Avec AM FIX coupé, les réglages manuels de LNA et PGA ne sont pas remis à zéro avant le redémarrage. Les paramètres DEV et Tx3k sont enregistrés dans les calibrations à la sortie du spectre.",
+"<b>4.5. Регистры режима захвата активной частоты.</b> С выключенным AM FIX ручные настройки LNA и PGA не сбрасываются до перезапуска. Параметры DEV и Tx3k записываются в калибровку при выходе из спектра."
+],
+"8ef8e92c86f2": [
+"Variable (CV) et ajustable",
+"Переменный (CV) и подстроечный"
+],
+"8f07dbab8bb8": [
+"Les signaux VHF deviennent rauques, soufflés, comme chuchotés ; le Morse « bourdonne » (on le note « Au »)",
+"VHF-сигналы становятся хриплыми, шумными, как шёпот; морзянка «гудит» (обозначают «Au»)"
+],
+"8f0ac9492260": [
+"6 m",
+"6 m"
+],
+"8f12aa84bbc3": [
+"Tables de vérité des portes logiques",
+"Таблицы истинности логических вентилей"
+],
+"8f15af5eb518": [
+"SK",
+"SK"
+],
+"8f26bf53c059": [
+"La bande chevauche la bande radioamateur 70 cm (usage secondaire).",
+"Диапазон перекрывается с любительским диапазоном 70 см (второстепенное использование)."
+],
+"8f26e4804a84": [
+"Bluetooth classique (BR/EDR)",
+"Классический Bluetooth (BR/EDR)"
+],
+"8f2e4d5bfee1": [
+"EXIT arrête le scan (la fréquence revient à sa valeur de départ, VFO1).",
+"EXIT останавливает сканирование (частота возвращается к начальному значению, VFO1)."
+],
+"8f2f99bd9c8e": [
+"Le régulateur d'une carte ESP32 courante (AMS1117) chute d'environ 1 V : sur LiPo, alimente plutôt la broche 3V3 par ce régulateur à faible chute",
+"Стабилизатор обычной платы ESP32 (AMS1117) имеет падение примерно 1 В: от LiPo лучше питать вывод 3V3 через этот стабилизатор с малым падением"
+],
+"8f3495b98444": [
+"Modulation AM/FM/USB : 0.",
+"Модуляция AM/FM/USB: 0."
+],
+"8f37a7f24a55": [
+"<b>Note du guide.</b> Les valeurs du tableau correspondent déjà à λ/4 × 0,80 pour L1, λ/4 × 0,66 pour L2 et λ/2 × 0,66 pour L3 : ce sont des longueurs réelles pour un câble 75 Ω à mousse et du RG58. Avec d'autres câbles, recalcule-les (tableau de la fiche DIY10).",
+"<b>Примечание руководства.</b> Значения в таблице уже соответствуют λ/4 × 0,80 для L1, λ/4 × 0,66 для L2 и λ/2 × 0,66 для L3: это реальные длины для 75-омного кабеля со вспененным диэлектриком и RG58. С другими кабелями пересчитай их (таблица листа DIY10)."
+],
+"8f38b245cc37": [
+"La radio doit être sous Fusion (pas Service) ; choisis le catalogue de la version du firmware installé ; réinstalle les applications après une mise à jour",
+"Рация должна быть на Fusion (не Service); выбери каталог для версии установленной прошивки; переустанови приложения после обновления"
+],
+"8f4d53c71743": [
+"Régional à mondial, selon l'heure et le Soleil",
+"От регионального до глобального, в зависимости от времени суток и Солнца"
+],
+"8f51e2d38035": [
+"Tonalité d'appel",
+"Тон вызова"
+],
+"8f6ceb040ad6": [
+"•••—",
+"•••—"
+],
+"8f6f4f96328f": [
+"2 - 22 MHz",
+"2 - 22 MHz"
+],
+"8f72ad76586c": [
+"BatTxt",
+"BatTxt"
+],
+"8f75f38696e3": [
+"Trouver l'origine d'un signal",
+"Найти источник сигнала"
+],
+"8f766207f228": [
+"5 à 7 huitièmes",
+"5 - 7 октантов"
+],
+"8f76c07e38ee": [
+"446.00000 – 446.99900",
+"446.00000 – 446.99900"
+],
+"8f775a5f9741": [
+"SSTV : images en audio",
+"SSTV: изображения в аудио"
+],
+"8f7a0cc417d7": [
+"Polarisé ; brûle en court-circuit s'il est inversé",
+"Полярный; сгорает, если перевёрнут, коротким замыканием"
+],
+"8f84005e3227": [
+"FM, 1200 bd, quand actif ; Doppler ±3,5 kHz",
+"FM, 1200 Бод, когда активен; Доплер ±3,5 кГц"
+],
+"8f896b772951": [
+"SAR sur zone, aviation",
+"SAR в районе, авиация"
+],
+"8f8e5284ef83": [
+"<b>Filtres</b> : plusieurs L et C enchaînés laissent passer le bas (passe-bas), le haut (passe-haut) ou une bande (passe-bande) : valeurs des passe-bas HF dans la fiche 58.",
+"<b>Фильтры</b>: несколько L и C подряд пропускают низкие (ФНЧ), высокие (ФВЧ) частоты или полосу (полосовой): значения HF ФНЧ на листе 58."
+],
+"8f8ed680db06": [
+"Construire en radio",
+"Строить в радио"
 ]
 }
