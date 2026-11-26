@@ -39598,5 +39598,445 @@
 "db213630c257": [
 "JS8Call",
 "JS8Call"
+],
+"db239e90b9ad": [
+"Les niveaux (pastilles), les badges et la couleur de la tranche se lisent comme dans le livre (« Comment lire une fiche », au début du livre).",
+"Уровни (отметки), значки и цвет обреза читаются так же, как в книге («Как читать лист», в начале книги)."
+],
+"db2546a45596": [
+"Canaux prioritaires pour Full Watch et ML Watch.",
+"Приоритетные каналы для Full Watch и ML Watch."
+],
+"db25d382c526": [
+"<b><font name=\"DVM\">r</font></b> <font size=\"5.6\" color=\"#6B6B7B\">114</font>",
+"<b><font name=\"DVM\">r</font></b> <font size=\"5.6\" color=\"#6B6B7B\">114</font>"
+],
+"db2c665cedfe": [
+"Aide-mémoire du radioamateur et de l'écouteur",
+"Памятка радиолюбителя и слушателя"
+],
+"db2f529074ca": [
+"<b>tar1090</b> et <b>graphs1090</b> : carte web et statistiques de réception.",
+"<b>tar1090</b> и <b>graphs1090</b>: веб-карта и статистика приёма."
+],
+"db345de686ed": [
+"Câble de programmation (USB-C, double jack type Kenwood, module USB-série)",
+"Кабель программирования (USB-C, двойной джек типа Kenwood, модуль USB-последовательный порт)"
+],
+"db37654aa041": [
+"méthode, à adapter",
+"метод, адаптировать"
+],
+"db379519338d": [
+"Pré-accentuation FM",
+"Предыскажение FM"
+],
+"db3d896a9356": [
+"<b>Slot principal</b> : flasher f4hwn.falcon-4k.v4.0.0.bin (Falcon 1K : f4hwn.falcon-1k.v4.0.0.bin) avec UV Studio en mode DFU, puis attendre la fin de l'installation automatique après le redémarrage.",
+"<b>Главный слот</b>: прошить f4hwn.falcon-4k.v4.0.0.bin (Falcon 1K: f4hwn.falcon-1k.v4.0.0.bin) через UV Studio в режиме DFU, затем дождаться конца автоматической установки после перезапуска."
+],
+"db479a7ad5e0": [
+"5 : inverse",
+"5: инверсия"
+],
+"db498d897f95": [
+"Multiboot, emplacements de firmware",
+"Multiboot, слоты прошивок"
+],
+"db5623b4d098": [
+"Q1",
+"Q1"
+],
+"db56acfa3730": [
+"Brillant",
+"Блестящий"
+],
+"db59bcfaf816": [
+"Câblage : dénuder 15 à 20 mm de chaque fil de palette, les serrer sous une vis M3 ; souder un fil à la pointe, l'autre à la bague selon le côté du trait, et relier les deux masses en Y au manchon.",
+"Соединение: зачистить 15 - 20 мм каждого провода рычага, зажать их под винтом M3; припаять один провод к кончику, другой к кольцу в зависимости от стороны тире, и соединить обе массы Y-образно с гильзой."
+],
+"db73e21b9bdf": [
+"SigID",
+"SigID"
+],
+"db87cea91638": [
+"CWbkin",
+"CWbkin"
+],
+"db90653f6853": [
+"Écran principal MR (canaux) et VFO (fréquence)",
+"Главный экран MR (каналы) и VFO (частота)"
+],
+"dbaa2815befa": [
+"Slovénie",
+"Словения"
+],
+"dbb186728536": [
+"USB-C",
+"USB-C"
+],
+"dbbef7732863": [
+"48 emplacements d'applications en mémoire flash externe, installées depuis la page Apps d'UV Studio ; multiboot au format officiel F4HWN. Depuis la 3.6.0, <b>API 4 officielle de F4HWN</b> (celle de Fusion v7) : accès aux mémoires, puissance d'émission par application, emplacement de position GPS (encore sans position réelle : les applications prennent leur position enregistrée).",
+"48 слотов приложений во внешней флеш-памяти, установленных со страницы Apps UV Studio; multiboot в официальном формате F4HWN. С 3.6.0 — <b>официальный API 4 F4HWN</b> (тот, что в Fusion v7): доступ к памятям, мощность передачи для каждого приложения, слот позиции GPS (пока без реальной позиции: приложения берут сохранённую позицию)."
+],
+"dbc0f0048544": [
+"101",
+"101"
+],
+"dbc32c8c5a9f": [
+"Monte / baisse le seuil par pas de 1 dB (actif en MANUEL ; en AUTO, le suivi automatique le remplace au balayage suivant)",
+"Повышает / понижает порог с шагом 1 дБ (активно в MANUEL; в AUTO автоматическое слежение заменяет его на следующей развёртке)"
+],
+"dbd2e7a3a36b": [
+"1 024",
+"1 024"
+],
+"dbd49271709c": [
+"Nosen92",
+"Nosen92"
+],
+"dbe0ef71e0bc": [
+"Caractéristiques de la TarSat STE 260/300",
+"Характеристики TarSat STE 260/300"
+],
+"dbe456658c5c": [
+"8 dB au-dessus du bruit de fond",
+"На 8 дБ выше фонового шума"
+],
+"dbee0ae3f4b8": [
+"Navire",
+"Судно"
+],
+"dbf14318bf68": [
+"<b>Mots-clés</b> : « ICI » (je suis), « À VOUS » (j'attends), « REÇU » (j'ai compris), « RÉPÈTE » (redis), « TERMINÉ » (fin d'échange).",
+"<b>Ключевые слова</b>: «ЗДЕСЬ» (я на связи), «ПРИЁМ» (жду), «ПОНЯЛ» (я понял), «ПОВТОРИ» (скажи ещё раз), «КОНЕЦ» (конец обмена)."
+],
+"dbf4771bf0da": [
+"Créneaux de 15 s ; on décode les « pings » laissés par les traînées de météores",
+"Слоты по 15 с; декодируют «пинги», оставленные следами метеоров"
+],
+"dbfa02331c6f": [
+"131,5 - 131,9 MHz",
+"131,5 - 131,9 MHz"
+],
+"dc01e12dc8b6": [
+"Il consomme beaucoup moins en veille",
+"Он потребляет гораздо меньше в режиме ожидания"
+],
+"dc0350b33ba0": [
+"EXIT : annule le champ, ou enregistre et revient à APRS TX",
+"EXIT: отменяет поле или сохраняет и возвращается к APRS TX"
+],
+"dc05547d47d8": [
+"Deux tons rapides en continu",
+"Два быстрых тона непрерывно"
+],
+"dc075ec083ab": [
+"Le spectre : un pic par sonde",
+"Спектр: один пик на зонд"
+],
+"dc0902a94de5": [
+"14 000 - 14 350 kHz",
+"14 000 - 14 350 kHz"
+],
+"dc0cf6f6e4f0": [
+"T50-6 (jaune) : le plus stable en température ; ou T50-2 (rouge)",
+"T50-6 (жёлтый): самый стабильный по температуре; или T50-2 (красный)"
+],
+"dc0d1eb53d9e": [
+"<b>CHIRP</b> (fiche 7) : utilise le pilote livré avec la version flashée (pilote GOGUFW pour GOGUFW). Un pilote d'une autre version lit mal les réglages.",
+"<b>CHIRP</b> (лист 7): используй драйвер, поставляемый с прошитой версией (драйвер GOGUFW для GOGUFW). Драйвер другой версии неправильно читает настройки."
+],
+"dc1085c4fe5a": [
+"<b>Le signal</b> : MSK de 50 à 200 bauds, chiffré. Sur le waterfall, une bande étroite (100 à 300 Hz) qui ne s'arrête jamais ; à l'oreille, un sifflement continu.",
+"<b>Сигнал</b>: MSK от 50 до 200 Бод, зашифрованный. В водопаде — узкая полоса (100 - 300 Гц), которая никогда не останавливается; на слух — непрерывный свист."
+],
+"dc1dfc79850c": [
+"Radiosondes : auto_rx et SondeHub",
+"Радиозонды: auto_rx и SondeHub"
+],
+"dc1fcbd7c925": [
+"7805, 7812",
+"7805, 7812"
+],
+"dc244708939c": [
+"Unun 49:1 pour EFHW, 80 m",
+"Унун 49:1 для EFHW, 80 м"
+],
+"dc2bfd04826f": [
+"Outil",
+"Инструмент"
+],
+"dc2fc8e71324": [
+"souffle fin et continu",
+"тонкий непрерывный шум"
+],
+"dc36440b3404": [
+"Bonne portée en journée",
+"Хорошая дальность днём"
+],
+"dc3f9aedb372": [
+"Sql / SQLSCN / SQLHYS",
+"Sql / SQLSCN / SQLHYS"
+],
+"dc416e1088e4": [
+"Step",
+"Step"
+],
+"dc4a905e1f5e": [
+"Plusieurs sections superposées ; 5/8 λ = 178 / f",
+"Несколько секций одна над другой; 5/8 λ = 178 / f"
+],
+"dc537b03960f": [
+"6. Filtres, chokes, bobines et condensateurs",
+"6. Фильтры, дроссели, катушки и конденсаторы"
+],
+"dc557f1e81d8": [
+"29. LNA_hi",
+"29. LNA_hi"
+],
+"dc61f7dcdf9f": [
+"42,25 m",
+"42,25 m"
+],
+"dc651e8265bf": [
+"Fréquence d'écoute (défaut 433,92 MHz)",
+"Частота прослушивания (по умолчанию 433,92 МГц)"
+],
+"dc684bc78feb": [
+"7. Remontage et essai final",
+"7. Повторная сборка и окончательная проверка"
+],
+"dc6a12da5a2f": [
+"Spectre à ~300 canaux/s avec 50 listes de scan et 50 bandes personnalisées (CHIRP), ULTRA WATCH ~600 canaux/s, historique de 200 détections, close call, pas de menu caché. Pas d'applications ; logo et calibration à gérer avec F4HWN.",
+"Спектр ~300 каналов/с с 50 списками сканирования и 50 пользовательскими диапазонами (CHIRP), ULTRA WATCH ~600 каналов/с, история 200 обнаружений, close call, без скрытого меню. Без приложений; логотипом и калибровкой управляют через F4HWN."
+],
+"dc6ca9b9b218": [
+"6. Historique",
+"6. История"
+],
+"dc6ebb6e3941": [
+"-80",
+"-80"
+],
+"dc734efd01aa": [
+"Latitude et longitude tiennent sur 17 bits chacune : c'est compact, mais ambigu. Le <b>CPR</b> (Compact Position Reporting) code la position dans une zone.",
+"Широта и долгота занимают по 17 бит: это компактно, но неоднозначно. <b>CPR</b> (Compact Position Reporting) кодирует позицию внутри зоны."
+],
+"dc73ccd40415": [
+"BLMin / BLMax",
+"BLMin / BLMax"
+],
+"dc7a4ca91615": [
+"Companion",
+"Companion"
+],
+"dc919e3ba0f1": [
+"reçu à une dizaine de mètres de profondeur",
+"принято на глубине около десяти метров"
+],
+"dc9649f618a3": [
+"AX.25 UI : source, destination, chemin (digipeaters), données",
+"AX.25 UI: источник, назначение, путь (digipeater), данные"
+],
+"dc98cc1c3c2c": [
+"<b>Antenne</b> : à 2,44 GHz, un quart d'onde mesure environ 2,9 cm (formule de la fiche 1, coefficient 0,95) ; à 5,5 GHz, environ 1,3 cm.",
+"<b>Антенна</b>: на 2,44 ГГц четверть волны составляет примерно 2,9 см (формула листа 1, коэффициент 0,95); на 5,5 ГГц — примерно 1,3 см."
+],
+"dc9bcaadea6f": [
+"La lampe LED clignote au rythme de la manipulation, ou non.",
+"Светодиодный фонарик мигает в ритме манипуляции или нет."
+],
+"dc9d1c4b686a": [
+"<b>Le signal.</b> Une trame par seconde, en FSK rapide (environ 9600 bauds) : plus large que la RS41. Elles sont lancées en France par Météo-France. <b>Waterfall.</b> Une salve large toutes les secondes, qui dérive lentement pendant le vol ; entre 400 et 406 MHz (fiche 22).",
+"<b>Сигнал.</b> Один кадр в секунду, в быстрой FSK (около 9600 Бод): шире, чем RS41. Во Франции их запускает Météo-France. <b>Водопад.</b> Широкий пакет каждую секунду, медленно дрейфующий во время полёта; между 400 и 406 МГц (лист 22)."
+],
+"dca136dfe31f": [
+"CW Decode",
+"CW Decode"
+],
+"dcb14aa6e7cd": [
+"secours d'Amérique du Nord",
+"аварийная Северной Америки"
+],
+"dcb65c7f41ad": [
+"L'application ATIS RX de Fusion (F4HWN v7) décode cette rafale directement sur la radio. Installe la version correspondant au firmware avec UV Studio (fiche K03), puis lance-la par <b>F + 7</b>. Choisis d'abord un canal de travail des voies navigables, en FM.",
+"Приложение ATIS RX в Fusion (F4HWN v7) декодирует этот пакет прямо на рации. Установи версию, соответствующую прошивке, через UV Studio (лист K03), затем запусти его через <b>F + 7</b>. Сначала выбери рабочий канал внутренних водных путей, в FM."
+],
+"dcbdbced568e": [
+"Aucun avion",
+"Ни одного самолёта"
+],
+"dcbe9f52f93d": [
+"5 GHz",
+"5 GHz"
+],
+"dcbfd61fb68c": [
+"CSTDMA",
+"CSTDMA"
+],
+"dcc03bd50b66": [
+"Coaxial 75 Ω, connecteurs",
+"Коаксиал 75 Ом, разъёмы"
+],
+"dcc64425eed0": [
+"Mayotte",
+"Майотта"
+],
+"dcc9e575fd30": [
+"<b>À faire en premier</b> : <b>avant</b> la modification du matériel, flashe impérativement le <b>firmware F4HWN Si4732 ondes courtes en chinois</b> (ou en anglais) dans la radio, sinon tu ne pourras ni tester ni utiliser la carte. Adresse de flashage : k1.iotcu.cn/#k1",
+"<b>Сделать в первую очередь</b>: <b>до</b> аппаратной модификации обязательно прошей в рацию <b>коротковолновую прошивку F4HWN Si4732 на китайском</b> (или английском), иначе ты не сможешь ни проверить, ни использовать плату. Адрес прошивки: k1.iotcu.cn/#k1"
+],
+"dccb69be5fdb": [
+"-99",
+"-99"
+],
+"dcccba0c4946": [
+"<b>3.4. Saisie de fréquence sur l'écran principal.</b> Pour taper une fréquence, passe en mode fréquence (bascule fréquence / canaux : 3 VFO/MR long). VFO s'affiche à gauche de la fréquence. Tape alors la fréquence ; pour le point de séparation, utilise la touche *. Exemples : 140 → 140.00000 ou 433*875 → 433.87500. La saisie s'annule avec EXIT.",
+"<b>3.4. Ввод частоты на главном экране.</b> Чтобы ввести частоту, перейди в режим частоты (переключение частота / каналы: долгое 3 VFO/MR). Слева от частоты появляется VFO. Затем введи частоту; для точки-разделителя используй клавишу *. Примеры: 140 → 140.00000 или 433*875 → 433.87500. Ввод отменяется через EXIT."
+],
+"dcd6bbfc4533": [
+"Traduction",
+"Перевод"
+],
+"dcd8e78af976": [
+"iGate Internet",
+"Интернет-iGate"
+],
+"dcdb8a175065": [
+"mets le mode canaux ;",
+"включи режим каналов;"
+],
+"dcdc40f282e8": [
+"2 (F puis 2) : +5 / -5 kHz, ±50 kHz",
+"2 (F, затем 2): +5 / -5 кГц, ±50 кГц"
+],
+"dcdeb288b22d": [
+"FREQ, CHANNEL NUMBER, NAME, NAME + FREQ",
+"FREQ, CHANNEL NUMBER, NAME, NAME + FREQ"
+],
+"dcdf4025b0bf": [
+"<b>Tableau des sous-tons DCS de la balise F + 2 selon le niveau du signal</b>",
+"<b>Таблица субтонов DCS маяка F + 2 в зависимости от уровня сигнала</b>"
+],
+"dcdf5f954797": [
+"À l'oreille : une rafale de 5 petites notes de hauteurs différentes en un peu plus d'une demi-seconde, comme une courte mélodie, souvent au début d'un échange.",
+"На слух: пакет из 5 коротких нот разной высоты чуть больше чем за полсекунды, как короткая мелодия, часто в начале обмена."
+],
+"dceb3c7d03ed": [
+"commun",
+"общий"
+],
+"dceeab5c3722": [
+"Source F4ABC-9 (fictif) : le SSID 9 est dans l'octet 72",
+"Источник F4ABC-9 (вымышленный): SSID 9 содержится в байте 72"
+],
+"dd0cb633ee2f": [
+"OFF / ON",
+"OFF / ON"
+],
+"dd0e3659f1ee": [
+"SondeMonitor",
+"SondeMonitor"
+],
+"dd1078c5b919": [
+"décodage Morse sur la radio (application CW TX/RX, F + 7), manipulateur iambique par USB-C",
+"декодирование морзянки на рации (приложение CW TX/RX, F + 7), ямбический манипулятор через USB-C"
+],
+"dd116478a53a": [
+"Tweeks",
+"Твики"
+],
+"dd1a27547239": [
+"Chute de tension",
+"Падение напряжения"
+],
+"dd206cea052d": [
+"Texte ASCII : !4852.00N/00220.00E>Test, position APRS sans horodatage",
+"Текст ASCII: !4852.00N/00220.00E>Test, позиция APRS без временной метки"
+],
+"dd21f46406b9": [
+"OFF ou niveaux 1 à 10.",
+"OFF или уровни 1 - 10."
+],
+"dd23aac3ceee": [
+"ferme tant qu'on appuie",
+"замкнут, пока нажато"
+],
+"dd2bedcfd484": [
+"Tore pour la HF, perles pour la VHF",
+"Тороид для HF, бусины для VHF"
+],
+"dd2c98c97588": [
+"ET inversé",
+"И с инверсией"
+],
+"dd2d11ccf2f6": [
+"Peak (RSSI) : autre indicateur de champ pour les signaux forts (marche le mieux au-dessus de 1 GHz).",
+"Peak (RSSI): другой индикатор поля для сильных сигналов (лучше всего работает выше 1 ГГц)."
+],
+"dd30f0da960b": [
+"24 bits",
+"24 бита"
+],
+"dd374673c555": [
+"0 : remise à zéro",
+"0: сброс"
+],
+"dd376696ab43": [
+"TRS HandKey",
+"TRS HandKey"
+],
+"dd4190994ba1": [
+"Ce qu'il y a dedans",
+"Что внутри"
+],
+"dd48653b97c8": [
+"Spectre BAND / RANGE : zoom autour de la dernière réception (±800 à ±50 kHz) · cascade on/off",
+"Спектр BAND / RANGE: зум вокруг последнего приёма (от ±800 до ±50 кГц) · каскад вкл./выкл."
+],
+"dd4ae943e37b": [
+"D'origine, « sortie de la boîte », la radio marche bien et fait ce qu'on attend d'elle. Les firmwares modifiés ajoutent des fonctions : réglages plus fins (professionnels), scan plus rapide, scan avec affichage graphique (analyseur de spectre), etc.",
+"От производителя, «из коробки», рация хорошо работает и делает то, чего от неё ждут. Модифицированные прошивки добавляют функции: более тонкие (профессиональные) настройки, более быстрое сканирование, сканирование с графическим отображением (анализатор спектра) и т. д."
+],
+"dd54d6cb9d7c": [
+"CTCSS, DCS et DTMF : sous-tons et appel sélectif",
+"CTCSS, DCS и DTMF: субтоны и избирательный вызов"
+],
+"dd5cb92155fd": [
+"NAA · NWC",
+"NAA · NWC"
+],
+"dd6cd1202e61": [
+"XC = 1 / (2π × f × C)",
+"XC = 1 / (2π × f × C)"
+],
+"dd722e45fc74": [
+"CW Mem",
+"CW Mem"
+],
+"dd789877558f": [
+"FSK 9600 bauds (type G3RUH) au lieu de l'AFSK 1200 : 8 fois plus rapide",
+"FSK 9600 Бод (типа G3RUH) вместо AFSK 1200: в 8 раз быстрее"
+],
+"dd7bb1b4a3f3": [
+"20 kHz",
+"20 kHz"
+],
+"dd7c1a3d9d56": [
+"256",
+"256"
+],
+"dd8764f67eab": [
+"KeyLck · SetLck",
+"KeyLck · SetLck"
+],
+"dd990124033a": [
+"SV",
+"SV"
+],
+"dd9fab4f28fb": [
+"0 : espace",
+"0: пробел"
 ]
 }
