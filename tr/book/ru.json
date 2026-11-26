@@ -22438,5 +22438,445 @@
 "7b9b127f2fe8": [
 "Change l'affichage : spectre RAW ou Smooth, et ULTRA WATCH.",
 "Меняет отображение: спектр RAW или Smooth, и ULTRA WATCH."
+],
+"7b9d15405538": [
+"* : recherche manuelle",
+"*: ручной поиск"
+],
+"7b9e9eb92b74": [
+"FEC par blocs, Walsh-Hadamard",
+"Блочный FEC, Уолша-Адамара"
+],
+"7ba2f7d201a8": [
+"<b>4 long</b> : menu Loot. Dans le Loot : 4 ajoute la fréquence à la liste noire (Lock) jusqu'à l'arrêt ; 0 efface la liste noire du Loot du spectre. La liste Loot s'efface à l'arrêt de la radio.",
+"<b>Долгое 4</b>: меню Loot. В Loot: 4 добавляет частоту в чёрный список (Lock) до выключения; 0 очищает чёрный список Loot спектра. Список Loot стирается при выключении рации."
+],
+"7ba7acdde3fd": [
+"Porte NON-OU (NOR)",
+"Вентиль ИЛИ-НЕ (NOR)"
+],
+"7bab16da96d8": [
+"—•——•  /  —•——•—",
+"—•——•  /  —•——•—"
+],
+"7bad39734f8d": [
+"428 pF",
+"428 pF"
+],
+"7bb1c28b6af9": [
+"λ",
+"λ"
+],
+"7bb5f933e0d2": [
+"CW 28,000-28,070 · CW/numérique 28,070-28,190 · balises 28,190-28,225 · tous modes 28,225-29,300 · satellites 29,300-29,510 · relais FM 29,520-29,700",
+"CW 28,000-28,070 · CW/цифровые 28,070-28,190 · маяки 28,190-28,225 · все виды 28,225-29,300 · спутники 29,300-29,510 · FM-ретрансляторы 29,520-29,700"
+],
+"7bbd88804be8": [
+"Radiosonde",
+"Radiosonde"
+],
+"7bc06728fa15": [
+"<b>Balayage</b> : trois listes (la troisième prend toute la mémoire), deux canaux prioritaires par liste (F + 9).",
+"<b>Сканирование</b>: три списка (третий берёт всю память), два приоритетных канала на список (F + 9)."
+],
+"7bc9b4f53dc4": [
+"12 spires : 155 µH, X ≈ 3,4 kΩ à 3,5 MHz",
+"12 витков: 155 мкГн, X ≈ 3,4 кОм на 3,5 МГц"
+],
+"7bce0e17b5e2": [
+"rtl_433 : Benjamin Larsson et contributeurs",
+"rtl_433: Benjamin Larsson и участники"
+],
+"7bd1fd188c43": [
+"Avec quel programme programmer (régler) la radio ?",
+"Какой программой программировать (настраивать) рацию?"
+],
+"7bd2e839ec81": [
+"FT240-43, câble RG58 ou RG316",
+"FT240-43, кабель RG58 или RG316"
+],
+"7bd365c64fc7": [
+"L3 · L4 · L5",
+"L3 · L4 · L5"
+],
+"7bd375530e87": [
+"Portes logiques",
+"Логические вентили"
+],
+"7bd477847964": [
+"mauvais",
+"плохо"
+],
+"7bd8a46a5182": [
+"Trempe la face du disque et le bas du tube dans le caoutchouc liquide (deux ou trois couches).",
+"Окуни поверхность диска и низ трубки в жидкую резину (два-три слоя)."
+],
+"7be02954a3df": [
+"Toutes les apps Falcon recompilées pour l'API niveau 4.",
+"Все приложения Falcon перекомпилированы для API уровня 4."
+],
+"7be334e006b3": [
+"4. Avec les doigts ou un outil non métallique, pousse vers l'intérieur et vers le haut le coin inférieur gauche du cadre plastique de l'écran pour libérer l'ergot qui traverse la carte. Ce coin se soulève ; en remuant légèrement le cadre, l'ergot du coin supérieur droit se libère aussi, et l'écran se rabat doucement par-dessus le haut de la carte.",
+"4. Пальцами или неметаллическим инструментом нажми внутрь и вверх на нижний левый угол пластиковой рамки экрана, чтобы освободить выступ, проходящий сквозь плату. Этот угол поднимается; слегка пошевелив рамку, освобождаешь и выступ в верхнем правом углу, а экран мягко откидывается поверх верхней части платы."
+],
+"7be3fcf4872e": [
+"<font name=\"DVM\">1101</font>",
+"<font name=\"DVM\">1101</font>"
+],
+"7be87e8eba5e": [
+"Met une fréquence en liste noire ; elle apparaît dans l'historique avec un #.",
+"Вносит частоту в чёрный список; она появляется в истории с #."
+],
+"7bf30e885363": [
+"Souvent 9600 bauds, 8N1 ; certains TNC acceptent 115200. Même vitesse des deux côtés",
+"Часто 9600 Бод, 8N1; некоторые TNC принимают 115200. Одинаковая скорость с обеих сторон"
+],
+"7bf43e6c7cab": [
+"Émission à la voix",
+"Передача голосом (VOX)"
+],
+"7c0314281964": [
+"Ouvre l'Historique : jusqu'à 200 fréquences détectées, avec code reçu, durée, nombre de réceptions et liste noire.",
+"Открывает Историю: до 200 обнаруженных частот, с принятым кодом, длительностью, количеством приёмов и чёрным списком."
+],
+"7c0eb9a98006": [
+"Notes personnelles (membres du groupe, essais, remarques)",
+"Личные заметки (участники группы, испытания, примечания)"
+],
+"7c0f406272e6": [
+"4 : préparer un passage",
+"4: подготовить пролёт"
+],
+"7c180094fe63": [
+"047",
+"047"
+],
+"7c1b70c2ed96": [
+"25 m",
+"25 m"
+],
+"7c1b7a77641c": [
+"Coaxial 75 Ω fin",
+"Тонкий коаксиал 75 Ом"
+],
+"7c1f88ae8b1b": [
+"300.01250 – 300.51250",
+"300.01250 – 300.51250"
+],
+"7c20b8111174": [
+"AM, DRM",
+"AM, DRM"
+],
+"7c26fefb5be7": [
+"Jacks",
+"Джеки"
+],
+"7c3052287953": [
+"<b>IMPORTANT !</b> Si l'analyseur est lancé depuis un canal ou un VFO avec écart réception / émission (points 8 et 9 du menu), cet écart s'applique à l'émission depuis le mode capture de fréquence active.",
+"<b>ВАЖНО!</b> Если анализатор запущен с канала или VFO со сдвигом приёма / передачи (пункты 8 и 9 меню), этот сдвиг применяется к передаче из режима захвата активной частоты."
+],
+"7c369604d1a6": [
+"V2.0B : sortie de données, détection du squelch, détection du PTT, point de masse, entrée audio.",
+"V2.0B: выход данных, обнаружение squelch, обнаружение PTT, точка массы, аудиовход."
+],
+"7c3c3da138cd": [
+"Gain ou volume trop haut, signal trop fort : atténuer, éloigner l'antenne de l'émetteur",
+"Слишком высокое усиление или громкость, слишком сильный сигнал: ослабь, отодвинь антенну от передатчика"
+],
+"7c3db2dea1ee": [
+"0,78 µH",
+"0,78 µH"
+],
+"7c4d66f7652a": [
+"00101",
+"00101"
+],
+"7c617537a34e": [
+"Moteur à balais (perceuse, aspirateur)",
+"Коллекторный двигатель (дрель, пылесос)"
+],
+"7c79de7ba0b7": [
+"Satellites météo 137 MHz (Meteor LRPT ; l'APT des NOAA est arrêté), qui émettent en polarisation circulaire",
+"Метеоспутники 137 МГц (Meteor LRPT; APT от NOAA прекращён), передающие с круговой поляризацией"
+],
+"7c7e66947598": [
+"Message défini par la compagnie",
+"Сообщение, определённое авиакомпанией"
+],
+"7c8927a9cd1c": [
+"quelques écrous ou un plomb de pêche, attaché au câble",
+"несколько гаек или рыболовное грузило, привязанное к кабелю"
+],
+"7c9ded36ba8c": [
+"Boîtier étanche",
+"Герметичный корпус"
+],
+"7ca08df58c39": [
+"Lance Close Call.",
+"Запускает Close Call."
+],
+"7ca5b13b4c1b": [
+"50 s / 90 s",
+"50 s / 90 s"
+],
+"7ca8d3ff976b": [
+"CALLTX émet l'une de cinq mélodies d'alerte au choix, par la voie d'émission normale de la radio.",
+"CALLTX передаёт одну из пяти мелодий тревоги на выбор обычным каналом передачи рации."
+],
+"7ca90cbed0f3": [
+"Linéaires (réglages) ou logarithmiques (volume audio) : le marquage A / B varie selon les fabricants, vérifie à la mesure",
+"Линейные (настройка) или логарифмические (громкость звука): маркировка A / B у разных производителей разная, проверь измерением"
+],
+"7cad2f242589": [
+"Ouvre la Sentinelle (LIST / BAND / RANGE, au choix avec la touche 6).",
+"Открывает Часового (LIST / BAND / RANGE, на выбор клавишей 6)."
+],
+"7cae45cc1438": [
+"les manuels complets des firmwares (M01 à M07) dans l'annexe Manuels.",
+"полные руководства прошивок (M01 - M07) в приложении Руководства."
+],
+"7cb06dd0c5ce": [
+"DAB / DAB+ (bande III)",
+"DAB / DAB+ (диапазон III)"
+],
+"7cb68824f546": [
+"ZVEI-1",
+"ZVEI-1"
+],
+"7cbe9df99e08": [
+"4 + 4",
+"4 + 4"
+],
+"7cc2a92952d9": [
+"Fais un effacement de la radio (section 3.1, combinaisons de service), puis charge les calibrations (d'abord tes calibrations d'usine, puis celles fournies avec le firmware).",
+"Сделай стирание рации (раздел 3.1, сервисные комбинации), затем загрузи калибровки (сначала свои заводские, затем те, что поставляются с прошивкой)."
+],
+"7cc7ce9baaa0": [
+"129,125 / 130,025 / 130,425 / 130,450 MHz",
+"129,125 / 130,025 / 130,425 / 130,450 MHz"
+],
+"7cd0a1531f37": [
+"oui (F + 7)",
+"да (F + 7)"
+],
+"7cd0dced1b10": [
+"Trame HDLC, codage NRZI, insertion de bits (bit stuffing)",
+"Кадр HDLC, кодирование NRZI, вставка битов (bit stuffing)"
+],
+"7cd6c17d2ea0": [
+"WSJT-X (mode MSK144)",
+"WSJT-X (режим MSK144)"
+],
+"7cd76d254a08": [
+"Décode le RTTY (ASCII ou Baudot, 45 à 300 bauds, shift automatique), avec la télémétrie UKHAS des ballons et le passage de la position à QR Map (fiche 22).",
+"Декодирует RTTY (ASCII или Бодо, 45 - 300 Бод, автоматический разнос), с телеметрией UKHAS аэростатов и передачей позиции в QR Map (лист 22)."
+],
+"7cd7e0811302": [
+"OFF, TX, RX, TX/RX",
+"OFF, TX, RX, TX/RX"
+],
+"7cdab33cc3e8": [
+"20, 21",
+"20, 21"
+],
+"7cdd2f1e3d37": [
+"Watts Vision (thermostat)",
+"Watts Vision (термостат)"
+],
+"7ce06afc7d45": [
+"Détail",
+"Деталь"
+],
+"7ce07f34506c": [
+"12 combinaisons (NORMAL, CAPS, BLOCK × TERMINUS, ALT, 7 SEGMENT, ORIGINAL)",
+"12 комбинаций (NORMAL, CAPS, BLOCK × TERMINUS, ALT, 7 SEGMENT, ORIGINAL)"
+],
+"7ce165071f0e": [
+"<b>Repères radio.</b> Une trame KISS (TNC, fiche 37) commence et finit par l'octet <font name=\"DVM\">C0</font> (FEND) ; un <font name=\"DVM\">C0</font> dans les données devient <font name=\"DVM\">DB DC</font>, un <font name=\"DVM\">DB</font> devient <font name=\"DVM\">DB DD</font>. Les adresses et réglages de la mémoire EEPROM des radios (CHIRP, UV Studio) s'affichent en hexadécimal. Le RTTY n'utilise pas l'ASCII mais le code Baudot (ITA2) à 5 bits, avec un caractère d'inversion lettres / chiffres (fiche 33).",
+"<b>Радиоориентиры.</b> Кадр KISS (TNC, лист 37) начинается и заканчивается байтом <font name=\"DVM\">C0</font> (FEND); <font name=\"DVM\">C0</font> в данных становится <font name=\"DVM\">DB DC</font>, <font name=\"DVM\">DB</font> становится <font name=\"DVM\">DB DD</font>. Адреса и настройки памяти EEPROM раций (CHIRP, UV Studio) показываются в шестнадцатеричном виде. RTTY использует не ASCII, а 5-битный код Бодо (ITA2), с символом переключения буква / цифра (лист 33)."
+],
+"7cf184f4c67a": [
+"H",
+"H"
+],
+"7cf710acb557": [
+"3 : gain",
+"3: усиление"
+],
+"7d0a96884fb1": [
+"Urgences : fréquences",
+"Чрезвычайные ситуации: частоты"
+],
+"7d0e7dd46e51": [
+"0,33",
+"0,33"
+],
+"7d10fb3daeab": [
+"Bip de fin d'émission",
+"Сигнал конца передачи"
+],
+"7d144ec81fde": [
+"Câblage",
+"Распайка"
+],
+"7d18780ee1d6": [
+"Module ESP32-S3-WROOM-1 : Wi-Fi, Bluetooth, USB, mémoire PSRAM (OSPI ou QSPI selon le lot)",
+"Модуль ESP32-S3-WROOM-1: Wi-Fi, Bluetooth, USB, память PSRAM (OSPI или QSPI в зависимости от партии)"
+],
+"7d2775a70048": [
+"Sans compter l'ordinateur ou le smartphone (fiche 3)",
+"Без учёта компьютера или смартфона (лист 3)"
+],
+"7d27fc55be15": [
+"trois VFO : PTT émet sur le premier, FN1 sur le deuxième, FN2 sur le troisième",
+"три VFO: PTT передаёт на первом, FN1 на втором, FN2 на третьем"
+],
+"7d3ed0a8c61c": [
+"<b>Courbe.</b> Une porteuse qui baisse à 15 % pendant 0,1 s (bit 0) ou 0,2 s (bit 1), au début de chaque seconde. <b>Waterfall.</b> Un trait fixe avec une coupure noire chaque seconde ; la 59e seconde n'en a pas, pour marquer la minute (fiche 12).",
+"<b>Кривая.</b> Несущая, снижающаяся до 15 % на 0,1 с (бит 0) или 0,2 с (бит 1) в начале каждой секунды. <b>Водопад.</b> Неподвижная линия с чёрным разрывом каждую секунду; у 59-й секунды его нет, чтобы отметить минуту (лист 12)."
+],
+"7d41e1e38060": [
+"<b>Quand et à quelle cadence ?</b> Salve unique après une voix, répétition toutes les secondes, cycle de 15 s, boucle continue...",
+"<b>Когда и в каком темпе?</b> Один пакет после голоса, повтор каждую секунду, 15-секундный цикл, непрерывный круг..."
+],
+"7d485c7284a8": [
+"<font size=\"6\">EOT</font> <font size=\"5.6\" color=\"#6B6B7B\">4</font>",
+"<font size=\"6\">EOT</font> <font size=\"5.6\" color=\"#6B6B7B\">4</font>"
+],
+"7d4ea6f8b5d8": [
+"Détresse : danger grave et immédiat pour une vie ou un navire",
+"Бедствие: серьёзная и непосредственная опасность для жизни или судна"
+],
+"7d524e66802a": [
+"<b>Le signal.</b> Des radars côtiers balaient une bande de fréquences, une ou deux fois par seconde, pour mesurer les courants et les vagues. <b>Waterfall.</b> Des diagonales parallèles régulières, et un « swish » répété ; vers 4,5–5,5 MHz, 13 MHz et 25 MHz, souvent jour et nuit (fiche 44).",
+"<b>Сигнал.</b> Береговые радары проходят полосу частот один-два раза в секунду, чтобы измерять течения и волны. <b>Водопад.</b> Равномерные параллельные диагонали и повторяющееся «свиш»; около 4,5–5,5 МГц, 13 МГц и 25 МГц, часто днём и ночью (лист 44)."
+],
+"7d5728117718": [
+"liste d'actions (MONITOR, SCAN, lampe, spectre…)",
+"список действий (MONITOR, SCAN, фонарик, спектр…)"
+],
+"7d5aa1f98ae5": [
+"flarq",
+"flarq"
+],
+"7d603b147d23": [
+"Un programme de programmation des radios : il modifie les canaux, active et désactive diverses fonctions, y compris celles qu'on n'atteint pas par le menu de la radio.",
+"Программа для программирования раций: меняет каналы, включает и выключает различные функции, включая те, до которых не добраться через меню рации."
+],
+"7d621115f154": [
+"-s 250k",
+"-s 250k"
+],
+"7d6c69fd41d8": [
+"<font name=\"DVM\">1111</font>",
+"<font name=\"DVM\">1111</font>"
+],
+"7d72c21e5a50": [
+"ADS-B, positions des avions",
+"ADS-B, позиции самолётов"
+],
+"7d752a8f0368": [
+"Cœur VHF/UHF : synthétiseur de fréquence, démodulation FM et AM, tons CTCSS / DCS, DTMF, RSSI. Le microcontrôleur la pilote par un bus série ; la plage reçue dépend du firmware.",
+"Ядро VHF/UHF: синтезатор частоты, демодуляция FM и AM, тоны CTCSS / DCS, DTMF, RSSI. Микроконтроллер управляет ею по последовательной шине; диапазон приёма зависит от прошивки."
+],
+"7d80e960241b": [
+"<b>VHF (canal 70)</b> : UV-K1 sur 156,525 MHz en FM. Tu entends un bref « bzzz » de quelques secondes (1200 baud, deux tons rapides). Un décodeur sur PC ou smartphone, alimenté par l'audio, lit le message.",
+"<b>VHF (канал 70)</b>: UV-K1 на 156,525 МГц в FM. Слышно короткое «бзззз» на несколько секунд (1200 Бод, два быстрых тона). Декодер на ПК или смартфоне, которому подают аудио, читает сообщение."
+],
+"7d81cc75e5a3": [
+"<b>Scan en mode canaux (MR)</b> :",
+"<b>Сканирование в режиме каналов (MR)</b>:"
+],
+"7d89fc66080d": [
+"Lissage d'alimentation (fiche 60), réservoir",
+"Сглаживание питания (лист 60), накопитель"
+],
+"7d8b44377f67": [
+"435.00000 – 445.99900",
+"435.00000 – 445.99900"
+],
+"7d94ad8e7e06": [
+"Zones continentales, le plus répandu",
+"Континентальные зоны, самый распространённый"
+],
+"7d967cec2251": [
+"Messages texte entre radios",
+"Текстовые сообщения между рациями"
+],
+"7d969ed579e6": [
+"KA50 · KA52 (série « KA », OURO)",
+"KA50 · KA52 (серия «KA», OURO)"
+],
+"7d96b42cf7ca": [
+"lien souple soudé entre câble et pale, qui plie sans casser",
+"гибкое соединение, припаянное между кабелем и лопастью, которое гнётся, не ломаясь"
+],
+"7d9ac364559e": [
+"Dans la bande de la passerelle",
+"В диапазоне шлюза"
+],
+"7d9c886eee87": [
+"USB. Montée satellite 21 125-21 450",
+"USB. Восходящая линия спутников 21 125-21 450"
+],
+"7da0cb2a654e": [
+"<b>Condensateurs</b> : un électrolytique gonflé ou qui a fui est à jeter ; mesure la capacité si possible.",
+"<b>Конденсаторы</b>: вздутый или протёкший электролит нужно выбросить; по возможности измерь ёмкость."
+],
+"7dac0fbd786e": [
+"240 à 290 MHz",
+"240 - 290 МГц"
+],
+"7db11d819855": [
+"Montage",
+"Сборка"
+],
+"7db256ac2014": [
+"Protocole KISS entre un TNC et un logiciel : trame, commandes, branchement, APRS",
+"Протокол KISS между TNC и программой: кадр, команды, подключение, APRS"
+],
+"7db88cba66c5": [
+"160 m",
+"160 m"
+],
+"7dbcf1bdc97a": [
+"Rapport de position de classe A",
+"Отчёт о позиции класса A"
+],
+"7dbe3b265fc1": [
+"T50-2",
+"T50-2"
+],
+"7dccdb7fd99d": [
+"Cavius, porte et fenêtre (368)",
+"Cavius, двери и окна (368)"
+],
+"7dd0e31de8a6": [
+"5 × 2 mm, tous de même polarité",
+"5 × 2 мм, все одной полярности"
+],
+"7dd76730ee2c": [
+"Régler le VFO",
+"Настроить VFO"
+],
+"7ddcd97f0bbf": [
+"Verrouillage des fréquences : bandes autorisées ou interdites.",
+"Блокировка частот: разрешённые или запрещённые диапазоны."
+],
+"7de0a16658e1": [
+"À l'oreille / au waterfall",
+"На слух / в водопаде"
+],
+"7def6da18b44": [
+"FP",
+"FP"
+],
+"7defedaa34a9": [
+"Squelch 1 → 9, en boucle. Niveau 0 et réglage fin : menu Sql.",
+"Squelch 1 → 9 по кругу. Уровень 0 и точная настройка: меню Sql."
+],
+"7df213bc1596": [
+"SK1 · SK2",
+"SK1 · SK2"
 ]
 }
