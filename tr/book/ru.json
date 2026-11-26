@@ -31238,5 +31238,445 @@
 "ad8a409b9457": [
 "<b><font name=\"DVM\">I</font></b> <font size=\"5.6\" color=\"#6B6B7B\">73</font>",
 "<b><font name=\"DVM\">I</font></b> <font size=\"5.6\" color=\"#6B6B7B\">73</font>"
+],
+"ad967cbdd9fa": [
+"une protection <b>No FSK TX</b> par canal, pour les canaux où l'émission Messenger doit rester interdite ;",
+"защита <b>No FSK TX</b> для каждого канала, для каналов, на которых передача Messenger должна оставаться запрещённой;"
+],
+"ad97b505531a": [
+"facile",
+"легко"
+],
+"ad9bb393c3dc": [
+"Radio FM, numérique et TV",
+"FM-радио, цифровое радио и ТВ"
+],
+"ada8ab2951f8": [
+"Cross-mode SSB : émission décalée de la tonalité (CWfreq)",
+"Перекрёстный режим SSB: передача со сдвигом тона (CWfreq)"
+],
+"adac69379a62": [
+"Code",
+"Code"
+],
+"adae888a9c90": [
+"Un .csv de canaux se lit dans un tableur. Colonnes usuelles de CHIRP (de mémoire) :",
+"Файл .csv каналов читается в электронной таблице. Обычные столбцы CHIRP (по памяти):"
+],
+"adb073d29681": [
+"Dans l'historique",
+"В истории"
+],
+"adb198d88267": [
+"Même filetage que les montants",
+"Та же резьба, что и у стоек"
+],
+"adb8b817ec93": [
+"M : SPECTRO, SONO, AF Scope",
+"M: SPECTRO, SONO, AF Scope"
+],
+"adc16fa41a38": [
+"manuel",
+"ручной"
+],
+"adca1294358f": [
+"CT",
+"CT"
+],
+"add1100472d2": [
+"FT8 et WSPR",
+"FT8 и WSPR"
+],
+"add4340efd65": [
+"Coupe le son tant qu'aucun signal utile n'est reçu.",
+"Выключает звук, пока не принят полезный сигнал."
+],
+"add6110c42d0": [
+"XTAL F MODE SELECT",
+"XTAL F MODE SELECT"
+],
+"addba405c86b": [
+"le signal se dégrade (MU va suivre)",
+"сигнал ухудшается (дальше будет MU)"
+],
+"ade3827b5d61": [
+"<b>Tension</b> : choisis une tension au moins 1,5 fois plus grande que celle du circuit (25 V pour un montage 12 V).",
+"<b>Напряжение</b>: выбирай напряжение как минимум в 1,5 раза больше, чем в схеме (25 В для схемы на 12 В)."
+],
+"ade7fb52eaf9": [
+"<b>Propagations spéciales</b> : E sporadique (50 - 144 MHz, surtout l'été, 1000 à 2000 km), conduits troposphériques (inversion de température : quelques centaines de km en VHF/UHF), diffusion par météores (50 - 144 MHz), réflexion sur la Lune (EME), satellites. Au-dessus de 10 GHz, la pluie atténue fortement le signal.",
+"<b>Особые виды распространения</b>: спорадический слой E (50 - 144 МГц, в основном летом, 1000 - 2000 км), тропосферные волноводы (инверсия температуры: несколько сотен км на VHF/UHF), рассеяние на метеорах (50 - 144 МГц), отражение от Луны (EME), спутники. Выше 10 ГГц дождь сильно ослабляет сигнал."
+],
+"aded0bebbc30": [
+"rtl_433 -f 868.3M",
+"rtl_433 -f 868.3M"
+],
+"adf4eee4a7fa": [
+"Test de liaison (link test)",
+"Проверка связи (link test)"
+],
+"adf5b589b3c8": [
+"4FSK, vocodeur libre Codec2",
+"4FSK, свободный вокодер Codec2"
+],
+"adf8432a9349": [
+"Flèches",
+"Стрелки"
+],
+"adfaf8dc5fcb": [
+"débit de l'ACARS VHF classique",
+"скорость классического VHF ACARS"
+],
+"ae045eb4fffb": [
+"Extérieur (OM)",
+"Внешний (OM)"
+],
+"ae05783e8e9c": [
+"MENU (M)",
+"MENU (M)"
+],
+"ae0b92199a08": [
+"8 : « c'est le point le plus proche »",
+"8: «это ближайшая точка»"
+],
+"ae102a6ea717": [
+"3, UP/LEFT, DOWN/RIGHT",
+"3, UP/LEFT, DOWN/RIGHT"
+],
+"ae139ab9d425": [
+"Sans autorisation spéciale, émettre hors des bandes civiles est interdit par la loi. Les autres plages servent à d'autres services, des radioamateurs aux services de l'État : satellites, téléphonie mobile, contrôleurs aériens et avions, stations météo, liaisons fluviales et maritimes, militaires, etc. Si tu brouilles l'un de ces services, tu peux en répondre selon la loi de ton pays.",
+"Без специального разрешения передача вне гражданских диапазонов запрещена законом. Другие диапазоны служат другим службам, от радиолюбителей до государственных служб: спутники, мобильная связь, авиадиспетчеры и самолёты, метеостанции, речная и морская связь, военные и т. д. Если ты мешаешь одной из этих служб, можешь отвечать по закону своей страны."
+],
+"ae1e7198bc30": [
+"162",
+"162"
+],
+"ae1fefe2876e": [
+"DCF77 (Allemagne)",
+"DCF77 (Германия)"
+],
+"ae2194edddcc": [
+"30 m",
+"30 m"
+],
+"ae22f2efd3fa": [
+"<b>Remarque importante !</b> Après la soudure, il faut absolument faire deux choses. La première : rincer soigneusement le flux des soudures, sinon, avec le temps, il réagit avec les métaux du conducteur et le ronge. Avec l'humidité des sorties sur le terrain, c'est encore plus vrai. La seconde : couvrir ces endroits de vernis ou de mastic, pour que l'humidité ne passe pas sous l'isolant du fil soudé.",
+"<b>Важное замечание!</b> После пайки обязательно сделать две вещи. 1-я — тщательно промыть места пайки от флюса, в противном случае со временем он вступает в реакцию с металлами проводника и разъедает его. При сырости в походах это ещё актуальнее. 2-я — покрыть эти места лаком или герметиком, чтобы влага не попадала под изоляцию припаянного провода."
+],
+"ae2f98a099fe": [
+"Plan",
+"Plan"
+],
+"ae36bc0809db": [
+"CW 50,0-50,1 · SSB 50,1-50,5 · balises 50,4-50,5 · numérique 50,3-50,4",
+"CW 50,0-50,1 · SSB 50,1-50,5 · маяки 50,4-50,5 · цифровые 50,3-50,4"
+],
+"ae37a34a7d43": [
+"Copthorne Macdonald",
+"Copthorne Macdonald"
+],
+"ae4161ef28c8": [
+"F puis 3 : VFO ou mémoires",
+"F, затем 3: VFO или ячейки памяти"
+],
+"ae462822a324": [
+"Plus de portée",
+"Большая дальность"
+],
+"ae46c74d70ae": [
+"En Europe, le nombre de VOR est réduit peu à peu au profit du GNSS (fiche 27) : un réseau minimal est conservé en secours.",
+"В Европе количество VOR постепенно сокращают в пользу GNSS (лист 27): минимальную сеть сохраняют как резерв."
+],
+"ae4ecccca7e4": [
+"La course se règle avec les vis du haut, la dureté avec celles du milieu. Aligne les deux palettes parallèlement avant de serrer définitivement.",
+"Ход регулируют верхними винтами, жёсткость — средними. Выровняй оба рычага параллельно, прежде чем окончательно затянуть."
+],
+"ae4f281df5a5": [
+"B",
+"B"
+],
+"ae53720bb94d": [
+"5Z",
+"5Z"
+],
+"ae59c6dbaf92": [
+"Largeur d'un canal",
+"Ширина канала"
+],
+"ae5bcfa2f366": [
+"16,4 cm ; 16 cm",
+"16,4 cm ; 16 cm"
+],
+"ae5c5c101d2e": [
+"Les 0 et 1 des portes logiques, compter en binaire et en hexadécimal, la table des caractères",
+"0 и 1 логических вентилей, счёт в двоичной и шестнадцатеричной системах, таблица символов"
+],
+"ae60110ed4dd": [
+"<b><font name=\"DVM\">&lt;</font></b> <font size=\"5.6\" color=\"#6B6B7B\">60</font>",
+"<b><font name=\"DVM\">&lt;</font></b> <font size=\"5.6\" color=\"#6B6B7B\">60</font>"
+],
+"ae6078e41835": [
+"Messages ACARS, rapports de position ADS-C (latitude, longitude, altitude, heure), messages contrôleur-pilote (CPDLC)",
+"Сообщения ACARS, отчёты о позиции ADS-C (широта, долгота, высота, время), сообщения диспетчер-пилот (CPDLC)"
+],
+"ae64a3251328": [
+"Envoie des messages Morse enregistrés, depuis CW Keyer ou CW USB (paddle : fiche DIY18)",
+"Отправляет сохранённые сообщения морзянкой из CW Keyer или CW USB (paddle: лист DIY18)"
+],
+"ae7c2cde088d": [
+"Radio ELF (76 à 82 Hz)",
+"ELF-радио (76 - 82 Гц)"
+],
+"ae821c25d57d": [
+"Poids (sans câble)",
+"Вес (без кабеля)"
+],
+"ae8c2293a62b": [
+"Abaque de Smith, facteur de vélocité, mesure de câble",
+"Диаграмма Смита, коэффициент укорочения, измерение кабеля"
+],
+"ae956a14e269": [
+"Radiogoniométrie sur UV-K1 / UV-K5 V3 (application de Fusion)",
+"Радиопеленгация на UV-K1 / UV-K5 V3 (приложение Fusion)"
+],
+"ae9c15cdecbe": [
+"Le module CHIRP permet de modifier depuis l'ordinateur les canaux, les messages CW, les actions des touches latérales et d'autres réglages. CHIRP ne le fournit pas : il se charge à partir du fichier téléchargé, ce qui demande le mode développeur de CHIRP, désactivé par défaut.",
+"Модуль CHIRP позволяет менять с компьютера каналы, CW-сообщения, действия боковых клавиш и другие настройки. CHIRP его не поставляет: он загружается из скачанного файла, что требует режима разработчика CHIRP, по умолчанию выключенного."
+],
+"aea13ccb4139": [
+"UV-K5 V3 (avec UV-K1)",
+"UV-K5 V3 (с UV-K1)"
+],
+"aea18a6d3bc5": [
+"DYNSQL coupé : l'historique se remplit, mais le balayage ne s'arrête pas.",
+"DYNSQL выключен: история заполняется, но развёртка не останавливается."
+],
+"aea1af405897": [
+"Section de 1,5 à 2,5 mm² selon le courant, cosses serties",
+"Сечение 1,5 - 2,5 мм² в зависимости от тока, обжатые наконечники"
+],
+"aea2c992fa4d": [
+"27,405 MHz",
+"27,405 MHz"
+],
+"aeadd2b9c801": [
+"<b>Plage temporaire (SCANRANGE).</b> En RANGE, MENU ouvre SCANRANGE : FSTART, FSTOP, STEP, MOD et BANDW. Les flèches changent de champ, 1 / 3 changent les valeurs, MENU applique la plage. EXIT efface d'abord le chiffre en attente, puis annule.",
+"<b>Временный диапазон (SCANRANGE).</b> В RANGE MENU открывает SCANRANGE: FSTART, FSTOP, STEP, MOD и BANDW. Стрелки меняют поле, 1 / 3 меняют значение, MENU применяет диапазон. EXIT сначала стирает незаконченную цифру, затем отменяет."
+],
+"aeadd7b68080": [
+"Couverture annoncée",
+"Заявленное покрытие"
+],
+"aeae1eef4b37": [
+"2m",
+"2m"
+],
+"aeb0eff36c21": [
+"CW, Morse",
+"CW, Morse"
+],
+"aeb194ef51b7": [
+"TxDCS",
+"TxDCS"
+],
+"aeb63ed24344": [
+"Pont de diodes",
+"Диодный мост"
+],
+"aebc1afa4769": [
+"XNOR",
+"XNOR"
+],
+"aebdfd7bdbb0": [
+"29 / 19 / 7,5",
+"29 / 19 / 7,5"
+],
+"aec567a89cba": [
+"329,15 à 335,00 MHz (UHF)",
+"329,15 - 335,00 МГц (UHF)"
+],
+"aec83884523d": [
+"Bluetooth (module, SPP, casque)",
+"Bluetooth (модуль, SPP, наушники)"
+],
+"aec95f84fa8d": [
+"Ajoute ensuite R2, C3, Q1, R1 et la pile : le volume augmente nettement. Si rien ne sort, vérifie le sens de D1 et celui de Q1 (collecteur vers l'écouteur).",
+"Затем добавь R2, C3, Q1, R1 и батарейку: громкость заметно растёт. Если ничего не слышно, проверь направление D1 и Q1 (коллектор к наушнику)."
+],
+"aeca2e38cc22": [
+"Les messages courants",
+"Распространённые сообщения"
+],
+"aecaf33cc74a": [
+"La bobine L1",
+"Катушка L1"
+],
+"aecbaf17a7fe": [
+"Mauvais mode, ou synchro perdue (signal faible)",
+"Неправильный режим или потеряна синхронизация (слабый сигнал)"
+],
+"aed086754a73": [
+"Ohm, puissance, montages série et parallèle, diviseur, réactance, décibels : avec un exemple chiffré pour chaque formule",
+"Ом, мощность, последовательное и параллельное соединение, делитель, реактивное сопротивление, децибелы: с числовым примером для каждой формулы"
+],
+"aed28f59ecee": [
+"La barre d'état affiche l'entrée du manipulateur en CW, par exemple UI pour USB Port Iambic (voir l'indicateur d'entrée).",
+"Строка состояния показывает вход ключа в CW, например UI для USB Port Iambic (см. индикатор входа)."
+],
+"aed4693e5d82": [
+"CW 21 000-21 070 · CW/numérique 21 070-21 149 · IBP 21 149-21 151 · tous modes 21 151-21 450",
+"CW 21 000-21 070 · CW/цифровые 21 070-21 149 · IBP 21 149-21 151 · все виды 21 151-21 450"
+],
+"aed83c7fd87c": [
+"Balise SGB (deuxième génération)",
+"Маяк SGB (второе поколение)"
+],
+"aeda716c26b3": [
+"Code Morse de 2 ou 3 lettres, précédé de « I », tonalité de 1020 Hz",
+"Код Морзе из 2 или 3 букв, перед которым «I», тон 1020 Гц"
+],
+"aeeca8e117bf": [
+"SSB, CW, numérique",
+"SSB, CW, цифровые"
+],
+"aef006cd595e": [
+"<b>v2.0</b> (dernière publication du dépôt, vérifiée le 12 novembre 2026) : brass.k1-k5v3.v2.0.bin (ou .uf2) et module CHIRP brass.k1-k5v3.chirp.v2.0.py.",
+"<b>v2.0</b> (последняя публикация репозитория, проверено 12 ноября 2026): brass.k1-k5v3.v2.0.bin (или .uf2) и модуль CHIRP brass.k1-k5v3.chirp.v2.0.py."
+],
+"aef2bfe9f5f1": [
+"HEARD enregistre les paquets Messenger reçus récemment : indicatif, tension de la batterie quand elle est disponible, barre et valeur de RSSI, type de paquet et âge. Range Check fonctionne maintenant directement dans la même liste, sans ouvrir de vue de résultat séparée.",
+"HEARD записывает недавно принятые пакеты Messenger: позывной, напряжение батареи, когда оно доступно, полоску и значение RSSI, тип пакета и возраст. Range Check теперь работает сразу в том же списке, без открытия отдельного вида результата."
+],
+"aef9d708bd89": [
+"23. Mic",
+"23. Mic"
+],
+"af06318c33c8": [
+"223",
+"223"
+],
+"af0730619d38": [
+"<b>Ondes courtes (WWV, CHU, RWM)</b> : UV-K1 avec le Si4732 (fiche K05) ou tout récepteur ondes courtes, en AM. Essaie 10 et 15 MHz le jour, 5 et 7,850 MHz la nuit.",
+"<b>Короткие волны (WWV, CHU, RWM)</b>: UV-K1 с Si4732 (лист K05) или любой коротковолновый приёмник, в AM. Попробуй 10 и 15 МГц днём, 5 и 7,850 МГц ночью."
+],
+"af09e2fcaf45": [
+"lecture",
+"чтение"
+],
+"af0f7fad918d": [
+"Kodiak NOJ (Alaska)",
+"Kodiak NOJ (Alaska)"
+],
+"af115631d3f0": [
+"Tonalité qui descend en balayage, répétée",
+"Тон, спускающийся развёрткой, повторяется"
+],
+"af15bc62ae70": [
+"L'écran se ferme aussi quand tu commences à manipuler, ou après 5 secondes sans appui. Pendant un décalage, la ligne d'information du VFO montre une étiquette comme R+0.12 (RIT), X-0.05 (XIT) ou RX+0.12 (les deux), en kHz, à la place de MONI / SQL. Le bip d'erreur ne peut pas sonner en CW : une touche sans effet joue un court point grave à 500 Hz dans la tonalité locale (pas au-delà de ±9,99 kHz, 0 qui ne peut pas déplacer la fréquence, M ou F).",
+"Экран также закрывается, когда начинаешь манипулировать, или через 5 секунд без нажатий. Во время сдвига информационная строка VFO показывает метку вида R+0.12 (RIT), X-0.05 (XIT) или RX+0.12 (оба), в кГц, вместо MONI / SQL. Сигнал ошибки не может звучать в CW: клавиша без действия воспроизводит короткую низкую точку на 500 Гц в местном тоне (не более ±9,99 кГц, 0, который не может сдвинуть частоту, M или F)."
+],
+"af1ac756cfae": [
+"Deux outils pour tout le guide",
+"Два инструмента для всего руководства"
+],
+"af1b4e806e4e": [
+"16,4 / 32,9 / 49 cm",
+"16,4 / 32,9 / 49 cm"
+],
+"af1e72db9f63": [
+"Alimentation à découpage, chargeur, écran proche : éloigner, ajouter des ferrites, essayer sur batterie",
+"Импульсный блок питания, зарядное устройство, близкий экран: отодвинуть, добавить ферриты, попробовать от батареи"
+],
+"af213f0fdc3d": [
+"Les trois régions IARU / UIT. Carte simplifiée : les contours sont approximatifs ; les traits pointillés sont les lignes A, B et C qui définissent les régions.",
+"Три региона IARU / МСЭ. Упрощённая карта: контуры приблизительные; пунктирные линии — линии A, B и C, определяющие регионы."
+],
+"af226d666af2": [
+"Le wiki de radiosonde_auto_rx donne le détail de chaque modèle",
+"Вики radiosonde_auto_rx даёт подробности каждой модели"
+],
+"af315c10ab87": [
+"EPIRB",
+"EPIRB"
+],
+"af31eb744901": [
+"Sans analyseur : vise un satellite connu de la fiche 42 et règle H pour le meilleur signal au S-mètre.",
+"Без анализатора: наведи на известный спутник с листа 42 и подбери H по лучшему сигналу на S-метре."
+],
+"af3e133428b9": [
+"40",
+"40"
+],
+"af41e194c716": [
+"Des « trous » qui traversent la bande passante ; en AM, la porteuse disparaît et la voix devient métallique, déformée",
+"«Провалы», проходящие по полосе; в AM несущая исчезает, а голос становится металлическим, искажённым"
+],
+"af447b6d9db5": [
+"Ponts de diodes : du courant alternatif au continu",
+"Диодные мосты: от переменного тока к постоянному"
+],
+"af46b573b880": [
+"Se flashe uniquement avec UV Studio à jour (firmware puis ressources), pilote CHIRP livré avec chaque version, spectre, APRS, RescueOps. Applications lancées par F + 7 : liste complète en K16 (ATIS RX, Sig Finder, APRS, SSTV, sondes...). Menu caché 76/77 SetNav : régler UP/DOWN ou LEFT/RIGHT selon le modèle.",
+"Прошивается только обновлённым UV Studio (прошивка, затем ресурсы), драйвер CHIRP поставляется с каждой версией, спектр, APRS, RescueOps. Приложения запускаются через F + 7: полный список в K16 (ATIS RX, Sig Finder, APRS, SSTV, зонды...). Скрытое меню 76/77 SetNav: настрой UP/DOWN или LEFT/RIGHT в зависимости от модели."
+],
+"af4a8fb49c03": [
+"laiton 4-40",
+"латунь 4-40"
+],
+"af4c24f95bab": [
+"Tores et bobines",
+"Тороиды и катушки"
+],
+"af4cd83ce06e": [
+"<b>Tableau de référence unique.</b> Toutes les fiches de réception renvoient ici pour la taille de l'antenne : ne pas recalculer ailleurs. Longueurs en brins de fil dans l'air (coefficient 0,95 inclus) ; pour l'ILS, le dipôle est horizontal, avec deux brins égaux à la moitié de la longueur donnée. Pour les satellites météo à 137 MHz (Meteor LRPT), utilise un dipôle en V : deux brins d'environ 52 cm formant un angle de 120°, à l'horizontale. Mesure toujours : le mur, le mât et la hauteur décalent la résonance. Coupe 3 à 5 % long, puis raccourcis à l'analyseur.",
+"<b>Единая справочная таблица.</b> Все листы приёма отсылают сюда по размеру антенны: не пересчитывай в другом месте. Длины для проволочных элементов в воздухе (коэффициент 0,95 учтён); для ILS диполь горизонтальный, с двумя плечами, равными половине указанной длины. Для метеоспутников на 137 МГц (Meteor LRPT) используй V-диполь: два плеча около 52 см под углом 120°, горизонтально. Всегда измеряй: стена, мачта и высота сдвигают резонанс. Отрежь на 3 - 5 % длиннее, затем укорачивай по анализатору."
+],
+"af52b77eae0e": [
+"<b>Uniquement avec UV Studio à jour</b> (fiche 8) : il écrit le firmware, redémarre la radio, puis écrit les <b>ressources</b> (polices, textes des menus, QR codes). Garde le câble branché jusqu'à la confirmation. Si cette étape est coupée, rallume la radio normalement, choisis le même .bin dans UV Studio et lance <b>Install firmware assets</b> : sans ressources, textes et caractères restent vides. Depuis une Fusion 5.x ou 6.x : sauvegarde les canaux et la calibration, puis flashe. Depuis le firmware d'usine ou une version plus ancienne : exporte les canaux en CSV (pilote CHIRP du firmware installé), sauvegarde la calibration, flashe, puis allume en tenant <b>PTT + touche latérale 1</b> et lance <b>RESET ALL</b> dans le menu caché ; recharge les canaux avec le pilote CHIRP de la v7, collés dans une image fraîchement lue de la radio. Réinstalle ensuite les applications de la même version.",
+"<b>Только обновлённым UV Studio</b> (лист 8): он записывает прошивку, перезапускает рацию, затем записывает <b>ресурсы</b> (шрифты, тексты меню, QR-коды). Держи кабель подключённым до подтверждения. Если этот этап прерван, включи рацию обычно, выбери тот же .bin в UV Studio и запусти <b>Install firmware assets</b>: без ресурсов тексты и символы остаются пустыми. С Fusion 5.x или 6.x: сохрани каналы и калибровку, затем прошивай. С заводской прошивки или более старой версии: экспортируй каналы в CSV (драйвер CHIRP установленной прошивки), сохрани калибровку, прошей, затем включи, удерживая <b>PTT + боковую клавишу 1</b>, и запусти <b>RESET ALL</b> в скрытом меню; загрузи каналы обратно драйвером CHIRP v7, вставив их в только что прочитанный образ рации. Затем переустанови приложения той же версии."
+],
+"af56fef57ea6": [
+"Brouilleur analogique : transforme le signal de voix en modifiant ses paramètres d'amplitude, de fréquence et de temps dans diverses combinaisons (1 à 10 : masque la voix ; 11 à 20 : change la hauteur de la voix).",
+"Аналоговый скремблер: преобразует голосовой сигнал, меняя его параметры амплитуды, частоты и времени в различных комбинациях (1 - 10: маскирует голос; 11 - 20: меняет высоту голоса)."
+],
+"af57dbafa5c1": [
+"Réglages d'usine propres à chaque exemplaire",
+"Заводские настройки, свои для каждого экземпляра"
+],
+"af589b7ff1c6": [
+"1.6.0 · 19 février 2026 (1.7.1 non publiée dans le pack, 1.8.7 en préparation)",
+"1.6.0 · 19 февраля 2026 (1.7.1 не опубликован в пакете, 1.8.7 готовится)"
+],
+"af59693ff62f": [
+"-72",
+"-72"
+],
+"af5f2955ec45": [
+"CWkin",
+"CWkin"
+],
+"af6a9300fe3e": [
+"145 et 435 MHz",
+"145 и 435 МГц"
+],
+"af79703953b2": [
+"La fréquence en grand ; les codes DCS et CTCSS en petit. Bx indique la bande en cours. En réception, RX> s'affiche avec un S-mètre en dessous. TX montre la dernière fréquence reçue, prête pour l'émission. En mode bandes, aucun réglage de canal n'est utilisé.",
+"Частота крупным шрифтом; коды DCS и CTCSS мелким. Bx указывает текущий диапазон. На приёме появляется RX> с S-метром под ним. TX показывает последнюю принятую частоту, готовую к передаче. В режиме диапазонов настройки каналов не используются."
+],
+"af8122cd18cf": [
+"QRQ",
+"QRQ"
+],
+"af82dc55cfe6": [
+"10 : les 8 du BK1080, la détection des touches (sur le point rond au-dessus), la détection du squelch (sur le bas de la résistance au-dessus), plus un pont audio",
+"10: 8 точек BK1080, обнаружение клавиш (на круглой точке выше), обнаружение squelch (на нижнем краю резистора выше), плюс аудиоперемычка"
+],
+"af857dcc9a41": [
+"<b>SysInf</b>, dans le menu, montre l'emplacement et la banque en service, par des étiquettes comme <b>SLOT 2</b> et <b>CFG 2</b>.",
+"<b>SysInf</b> в меню показывает используемый слот и банк метками вида <b>SLOT 2</b> и <b>CFG 2</b>."
+],
+"af89709dbd85": [
+"Position des boutons et des paliers lisses des vibrateurs. Ressorts et vibrateurs non représentés.",
+"Расположение кнопок и подшипников скольжения вибраторов. Пружины и вибраторы не показаны."
 ]
 }
