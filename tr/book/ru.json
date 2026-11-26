@@ -34318,5 +34318,445 @@
 "bd386242b297": [
 "218,1",
 "218,1"
+],
+"bd3efd3ab8b5": [
+"rtl_433 -f 868.3M -A",
+"rtl_433 -f 868.3M -A"
+],
+"bd4342f3914d": [
+"<b>En bref.</b> Au-dessus des océans et des pôles, hors de portée de la VHF, les avions envoient leurs messages ACARS (fiche 16) en <b>ondes courtes</b>. Ce réseau, le <b>HFDL</b>, compte une quinzaine de stations au sol dans le monde. Comme les ondes courtes portent loin, on le reçoit de chez soi, même loin de tout aéroport : on voit passer des avions au milieu de l'Atlantique.",
+"<b>Кратко.</b> Над океанами и полюсами, вне досягаемости VHF, самолёты отправляют свои сообщения ACARS (лист 16) на <b>коротких волнах</b>. Эта сеть, <b>HFDL</b>, насчитывает около пятнадцати наземных станций в мире. Поскольку короткие волны распространяются далеко, её можно принимать дома, даже далеко от любого аэропорта: видны самолёты посреди Атлантики."
+],
+"bd43e959ca16": [
+"NBDP (télex radio)",
+"NBDP (радиотелекс)"
+],
+"bd46d37430ae": [
+"Batteries d'ordinateur et de vapoteuse",
+"Батареи ноутбуков и вейпов"
+],
+"bd48ea4da08c": [
+"fer à souder de 25 W ;",
+"паяльник на 25 Вт;"
+],
+"bd4d491a52c9": [
+"La télémétrie",
+"Телеметрия"
+],
+"bd512d39b3ea": [
+"<font name=\"DVM\">0</font>",
+"<font name=\"DVM\">0</font>"
+],
+"bd67cd33f989": [
+"Adaptateur USB-C vers jack pour l'app CW USB, paddles à construire et montage par la prise micro",
+"Переходник USB-C - jack для приложения CW USB, paddle, которые нужно собрать, и подключение через гнездо микрофона"
+],
+"bd6c3490b9a8": [
+"Affiche le message sélectionné en entier, sous « FROM » et l'indicatif de l'expéditeur.",
+"Показывает выбранное сообщение полностью, под «FROM» и позывным отправителя."
+],
+"bd7558227b0a": [
+"<b>5. Isoler l'antenne Bluetooth.</b> Glisse sous la zone de l'antenne Bluetooth de la carte une cale isolante d'au moins 1 mm (mousse adhésive, ruban d'électricien) : trop près de la carte de la radio, le signal Bluetooth s'effondre. En V1.2B, colle aussi la puce Bluetooth avec de l'adhésif double face ; en V2.0B, plaque-la contre la carte avec du ruban, <b>sans double face</b>.",
+"<b>5. Изолировать Bluetooth-антенну.</b> Подложи под зону Bluetooth-антенны платы изоляционную прокладку не менее 1 мм (клейкий поролон, изолента): слишком близко к плате рации сигнал Bluetooth падает. В V1.2B также приклей Bluetooth-микросхему двусторонним скотчем; в V2.0B прижми её к плате лентой, <b>без двустороннего скотча</b>."
+],
+"bd7724717aa5": [
+"La carte est marquée V2.0. Les résistances à retirer et l'emplacement des fils sont pratiquement les mêmes que sur les anciens modèles. Si la radio a déjà l'ancienne modification « manipulateur droit », retire d'abord son fil : la résistance retirée alors fait partie de celles à retirer ici.",
+"Плата имеет обозначение V2.0. Резисторы, которые нужно снять, и расположение проводов практически те же, что и на старых моделях. Если у рации уже есть старая модификация «прямой ключ», сначала сними её провод: снятый тогда резистор входит в число тех, что нужно снять здесь."
+],
+"bd7981d5ac2b": [
+"Alerte de fin d'émission",
+"Сигнал конца передачи"
+],
+"bd7cb4a8461a": [
+"Envoie un « proper roger » : un R avec un trait long (di-daaaah-dit). CWrgr règle la longueur du trait, et sur l'UV-K5 V3 / UV-K1, CWrtyp peut le faire précéder de E E ou de E S. Sur l'UV-K5 V3 / UV-K1, la LED s'allume en orange pendant l'envoi. En mode CW seulement ; ailleurs, bip d'erreur.",
+"Отправляет «proper roger»: R с длинным тире (ди-дааааа-дит). CWrgr задаёт длину тире, а на UV-K5 V3 / UV-K1 CWrtyp может добавить перед ним E E или E S. На UV-K5 V3 / UV-K1 светодиод горит оранжевым во время отправки. Только в режиме CW; в других — сигнал ошибки."
+],
+"bd7d7d83aefb": [
+"-105",
+"-105"
+],
+"bd85496e1ee5": [
+"3 : atténuation 0 / 6 / 15 / 27 dB",
+"3: ослабление 0 / 6 / 15 / 27 дБ"
+],
+"bd85ba2c3610": [
+"2,62 m",
+"2,62 m"
+],
+"bd90f48f835f": [
+"Visserie, ressorts",
+"Крепления, пружины"
+],
+"bd9738dbd4ef": [
+"-91",
+"-91"
+],
+"bd9b84f66518": [
+"<font name=\"DVM\">F</font>",
+"<font name=\"DVM\">F</font>"
+],
+"bda244573172": [
+"Ralph Xavier",
+"Ralph Xavier"
+],
+"bda544ba1a6d": [
+"en parallèle",
+"параллельно"
+],
+"bdab7b6fbe74": [
+"Puissance LOW 1–5, MID ou HIGH.",
+"Мощность LOW 1–5, MID или HIGH."
+],
+"bdb0afa7c718": [
+"Cartes et boîtiers, avec ou sans GPS",
+"Платы и корпуса, с GPS или без"
+],
+"bdc251c1700d": [
+"MFSK16",
+"MFSK16"
+],
+"bdc35565d476": [
+"En kHz. Mêmes valeurs que les listes par défaut de WSJT-X et que la fiche 11.",
+"В кГц. Те же значения, что и в стандартных списках WSJT-X и на листе 11."
+],
+"bdce7d6b371c": [
+"37. Loot",
+"37. Loot"
+],
+"bdd2e75952d7": [
+"≈ 19 100 km",
+"≈ 19 100 km"
+],
+"bddc92b0a3c1": [
+"<b>Point de rendez-vous</b> : un lieu de repli convenu si toutes les radios se taisent.",
+"<b>Место встречи</b>: согласованное запасное место, если все рации замолчат."
+],
+"bde396d9d447": [
+"Ce que montre l'écran",
+"Что показывает экран"
+],
+"bde492dd86d9": [
+"Normal : le DTMF est audible",
+"Нормально: DTMF слышно"
+],
+"bdf7b03ac73b": [
+"Une impulsion toutes les 0,714 s, cachée sous le bruit : on ne la voit qu'en additionnant des milliers de périodes ; les fréquences basses arrivent un peu plus tard (dispersion)",
+"Импульс каждые 0,714 с, скрытый в шуме: его видно, только сложив тысячи периодов; низкие частоты приходят чуть позже (дисперсия)"
+],
+"be008a8c065b": [
+"<b>5.</b> Répète à intervalles réguliers en changeant de moyen : un appel qui ne répond pas doit passer au niveau suivant du plan (fiche R02). Le silence radio « SEELONCE MAYDAY » est imposé par la station qui dirige les secours : respecte-le.",
+"<b>5.</b> Повторяй через равные промежутки, меняя средство: вызов без ответа должен перейти на следующий уровень плана (лист R02). Радиомолчание «SEELONCE MAYDAY» устанавливает станция, руководящая спасательными работами: соблюдай его."
+],
+"be1300b55c1c": [
+"Rayon du réflecteur : 270 mm, filetage M2/M3 sur 20 mm, gorge à 1,5 mm.",
+"Радиус рефлектора: 270 мм, резьба M2/M3 на 20 мм, бороздка на 1,5 мм."
+],
+"be15bb8bd0df": [
+"Très faible",
+"Очень слабый"
+],
+"be16a4433b49": [
+"2. Les règles à ne jamais changer",
+"2. Правила, которые никогда не меняют"
+],
+"be1dd44ddc21": [
+"<b>Réactance</b> : XC = 1 / (2π f C) (fiche 52) : un condensateur laisse passer l'alternatif et bloque le continu.",
+"<b>Реактивное сопротивление</b>: XC = 1 / (2π f C) (лист 52): конденсатор пропускает переменный ток и блокирует постоянный."
+],
+"be1eb987b9a0": [
+"<b>Attention.</b> Sans expérience ni appareils de mesure, il est déconseillé de changer les points 41 à 53 du menu caché : ils agissent sur les calibrations de la radio. Tout réglage de ces points se fait à tes risques et périls !!! Il est vivement conseillé de faire une <b>SAUVEGARDE</b> des réglages et des calibrations avant de les changer !",
+"<b>Внимание.</b> Без опыта и измерительных приборов не советуют менять пункты 41 - 53 скрытого меню: они влияют на калибровку рации. Любая настройка этих пунктов — на твой страх и риск!!! Настоятельно советуют сделать <b>РЕЗЕРВНУЮ КОПИЮ</b> настроек и калибровок перед их изменением!"
+],
+"be2352aa97d4": [
+"A1A (CW)",
+"A1A (CW)"
+],
+"be29d34500a7": [
+"14 078",
+"14 078"
+],
+"be2aa570f78f": [
+"Liaison de données entre navires (TADIL-A), 75 trames par seconde",
+"Канал данных между судами (TADIL-A), 75 кадров в секунду"
+],
+"be31b1cb3092": [
+"De la tension au ROS",
+"От напряжения к КСВ"
+],
+"be39e182984d": [
+"<b>Fréquence du VFO</b> : f = 1 / (2π√(L·C)), avec C = C5 + (C1 · C2) / (C1 + C2). Avec L1 de 8 µH, C1 = C2 = 100 pF (soit 50 pF en série) et C5 de 10 à 60 pF, on obtient environ 5,4 à 7,3 MHz. Les capacités parasites abaissent un peu cette plage : compare avec un récepteur de contrôle.",
+"<b>Частота VFO</b>: f = 1 / (2π√(L·C)), где C = C5 + (C1 · C2) / (C1 + C2). С L1 на 8 мкГн, C1 = C2 = 100 пФ (то есть 50 пФ последовательно) и C5 от 10 до 60 пФ получаем примерно 5,4 - 7,3 МГц. Паразитные ёмкости немного снижают этот диапазон: сравни с контрольным приёмником."
+],
+"be47f6f29e8e": [
+"diode commandée",
+"управляемый диод"
+],
+"be4d1ad2ed9a": [
+"Installe un firmware du catalogue (éditions stables F4HWN) ou un fichier .bin, puis, en v7, reconnecte la radio en mode normal et écrit ses <b>ressources</b> (polices, textes des menus, QR codes) après avoir vérifié qu'elles vont avec l'image ; propose le pilote CHIRP de la version. Ne débranche rien avant la fin des deux étapes.",
+"Устанавливает прошивку из каталога (стабильные редакции F4HWN) или файл .bin, затем, в v7, снова подключает рацию в обычном режиме и записывает её <b>ресурсы</b> (шрифты, тексты меню, QR-коды), проверив, что они соответствуют образу; предлагает драйвер CHIRP версии. Ничего не отсоединяй до конца обоих этапов."
+],
+"be50ed79e053": [
+"Liste de scan du canal en cours.",
+"Список сканирования текущего канала."
+],
+"be57c27793c0": [
+"Les fenêtres de mode, de vitesse et d'entrée s'affichent au milieu de l'écran. Leurs flèches suivent SetNav. En CW, un pas au-delà de 10 ou 45 mots par minute joue un court point grave à 500 Hz.",
+"Окна режима, скорости и входа показываются посередине экрана. Их стрелки следуют SetNav. В CW шаг за пределы 10 или 45 слов в минуту воспроизводит короткую низкую точку на 500 Гц."
+],
+"be59b383d5c8": [
+"1 µF",
+"1 µF"
+],
+"be5b198bab6b": [
+"Bornes de moto",
+"Клеммы для мотоцикла"
+],
+"be70cc6691b2": [
+"34,2 MHz",
+"34,2 MHz"
+],
+"be7789727c32": [
+"Nouvelle-Zélande",
+"Новая Зеландия"
+],
+"be820445f01b": [
+"Tore et spires",
+"Тороид и витки"
+],
+"be8ef1ce1457": [
+"Un trait dure environ trois points",
+"Тире длится примерно три точки"
+],
+"be920a96710e": [
+"Ce qu'il apporte",
+"Что он даёт"
+],
+"be9dd9f19285": [
+"Bloc secteur 12,6 V à limitation de courant (CC/CV), ou régulateur solaire MPPT réglé pour une batterie lithium 3S",
+"Сетевой блок 12,6 В с ограничением тока (CC/CV) или солнечный контроллер MPPT, настроенный на литиевую батарею 3S"
+],
+"bea0bfd6e8e3": [
+"Inmarsat ~1545 MHz ; Iridium ~1616 - 1626 MHz",
+"Inmarsat ~1545 МГц; Iridium ~1616 - 1626 МГц"
+],
+"bea9b8a561b8": [
+"Base (1) ; couvercle variante 1 (1) ; couvercle variante 2 (2 pièces, 1 de chaque) ; bouton, nylon (4) ; paliers lisses des vibrateurs, nylon, polyamide (8)",
+"Основа (1); крышка вариант 1 (1); крышка вариант 2 (2 детали, по 1 каждой); кнопка, нейлон (4); подшипники скольжения вибраторов, нейлон, полиамид (8)"
+],
+"beabcc96064f": [
+"Une voix qui lit des groupes de chiffres, parfois une petite musique avant",
+"Голос, читающий группы цифр, иногда перед ним короткая мелодия"
+],
+"beb07c214e27": [
+"~250 Hz",
+"~250 Hz"
+],
+"bec4234d089d": [
+"<b>Polarisation</b> : direction du champ électrique, verticale ou horizontale selon l'antenne. Deux antennes de polarisations croisées perdent environ 20 dB. En VHF/UHF FM, la polarisation est verticale ; en SSB/CW de faible signal, horizontale.",
+"<b>Поляризация</b>: направление электрического поля, вертикальное или горизонтальное в зависимости от антенны. Две антенны со скрещёнными поляризациями теряют около 20 дБ. В VHF/UHF FM поляризация вертикальная; в SSB/CW со слабым сигналом — горизонтальная."
+],
+"bec7b2ac06d4": [
+"<b>Entraînement</b> : un essai de chaque niveau tous les mois ; un plan jamais testé échoue le jour où on en a besoin.",
+"<b>Тренировка</b>: каждый месяц одна проверка каждого уровня; план, который никогда не проверяли, проваливается в тот день, когда он нужен."
+],
+"bece937044dc": [
+"Le relais ne répond pas",
+"Ретранслятор не отвечает"
+],
+"becf7bced94b": [
+"Plages usuelles de la famille Si473x (fiche technique, de mémoire, à confirmer) : FM 64 à 108 MHz, ondes longues 153 à 279 kHz, ondes moyennes 520 à 1710 kHz, ondes courtes 2,3 à 26,1 MHz. Les firmwares et les modifications peuvent étendre l'écoute.",
+"Обычные диапазоны семейства Si473x (техническое описание, по памяти, подтвердить): FM 64 - 108 МГц, длинные волны 153 - 279 кГц, средние волны 520 - 1710 кГц, короткие волны 2,3 - 26,1 МГц. Прошивки и модификации могут расширить прослушивание."
+],
+"bed4c46b1947": [
+"<b><font name=\"DVM\">@</font></b> <font size=\"5.6\" color=\"#6B6B7B\">64</font>",
+"<b><font name=\"DVM\">@</font></b> <font size=\"5.6\" color=\"#6B6B7B\">64</font>"
+],
+"bed58bcec369": [
+"Lanceur F + 7 et applications installées avec UV Studio",
+"Лаунчер F + 7 и приложения, установленные через UV Studio"
+],
+"bee06ade5e03": [
+"Amplificateur à gain programmable (après le LNA) : équilibre entre sensibilité et distorsion.",
+"Усилитель с программируемым усилением (после LNA): баланс между чувствительностью и искажениями."
+],
+"befa2b19820d": [
+"1090",
+"1090"
+],
+"befc9d398d81": [
+"28,5",
+"28,5"
+],
+"bf037707ec45": [
+"MMSSTV",
+"MMSSTV"
+],
+"bf04eae7e9bf": [
+"<b>Modifier la radio</b>",
+"<b>Модифицировать рацию</b>"
+],
+"bf073fae640d": [
+"Guide",
+"Руководство"
+],
+"bf0f5d9fd84e": [
+"valeurs publiées",
+"опубликованные значения"
+],
+"bf10edae71f0": [
+"<a href=\"#k01\" color=\"#1A5FB4\"><u>K01</u></a> à <a href=\"#k18\" color=\"#1A5FB4\"><u>K18</u></a>",
+"<a href=\"#k01\" color=\"#1A5FB4\"><u>K01</u></a> - <a href=\"#k18\" color=\"#1A5FB4\"><u>K18</u></a>"
+],
+"bf181ff27e6c": [
+"Envoie et répète automatiquement 16 messages Morse personnalisables pour les contacts CW",
+"Отправляет и автоматически повторяет 16 настраиваемых сообщений морзянкой для CW-связей"
+],
+"bf1a41926d3f": [
+"Menu VOX : OFF ou niveaux 1 à 10. Le VOX fonctionne en FM et affiche « VX » dans la barre d'état ; une touche latérale peut l'activer ou le couper avec l'action VOX. La sensibilité dépend aussi du gain du micro (menu Mic) : si des clics de touches déclenchent de courtes émissions, baissez Mic ou choisissez un autre niveau de VOX.",
+"Меню VOX: OFF или уровни 1 - 10. VOX работает в FM и показывает «VX» в строке состояния; боковая клавиша может включать или выключать его действием VOX. Чувствительность зависит также от усиления микрофона (меню Mic): если щелчки клавиш запускают короткие передачи, уменьши Mic или выбери другой уровень VOX."
+],
+"bf1b91fcef38": [
+"12. Remets le dos métallique et la carte dans le châssis plastique, en glissant d'abord la partie haute, puis en appuyant sur le bas.",
+"12. Вставь металлическую заднюю часть и плату обратно в пластиковое шасси, сначала задвинув верхнюю часть, затем нажав на низ."
+],
+"bf1ce17c8c2c": [
+"AM : OPEN pour l'aviation, SHARP si ça siffle",
+"AM: OPEN для авиации, SHARP, если свистит"
+],
+"bf2016a37833": [
+"<font name=\"DVM\">x2</font>",
+"<font name=\"DVM\">x2</font>"
+],
+"bf24682e3f54": [
+"valeurs usuelles, à vérifier",
+"обычные значения, проверить"
+],
+"bf24fa744465": [
+"Isolateurs et corde",
+"Изоляторы и верёвка"
+],
+"bf2572963e23": [
+"b5",
+"b5"
+],
+"bf2a938451f0": [
+"Voltmètre LCD à sonde NTC (modèle à deux fils, 4 à 30 V) ou petit microcontrôleur avec écran",
+"ЖК-вольтметр с датчиком NTC (двухпроводная модель, 4 - 30 В) или маленький микроконтроллер с экраном"
+],
+"bf2b0380486a": [
+"<b><font name=\"DVM\">7</font></b> <font size=\"5.6\" color=\"#6B6B7B\">55</font>",
+"<b><font name=\"DVM\">7</font></b> <font size=\"5.6\" color=\"#6B6B7B\">55</font>"
+],
+"bf3c26317dfd": [
+"Ligne grise",
+"Серая линия"
+],
+"bf4725e6bbf2": [
+"49,1 cm ; 49 cm",
+"49,1 cm ; 49 cm"
+],
+"bf4a61c5919d": [
+"Radio Si4732 + ESP32 + écran",
+"Радио Si4732 + ESP32 + экран"
+],
+"bf545bf65edb": [
+"FT140-43 (AL 885), 3 spires : 885 × 9 = 7,96 µH",
+"FT140-43 (AL 885), 3 витка: 885 × 9 = 7,96 мкГн"
+],
+"bf5b090b7505": [
+"« Инструкция по изготовлению походной спутниковой антенны » (Instructions de fabrication d'une antenne satellite de campagne), 15 pages.",
+"«Инструкция по изготовлению походной спутниковой антенны», 15 страниц."
+],
+"bf6a86af3e4e": [
+"8 MHz par canal",
+"8 МГц на канал"
+],
+"bf722d2278e1": [
+"Boston NMF (États-Unis)",
+"Boston NMF (США)"
+],
+"bf8057909404": [
+"Position : 52,2572° N, 3,9194° E (trame paire la plus récente)",
+"Позиция: 52,2572° N, 3,9194° E (самый новый чётный кадр)"
+],
+"bf877c2729c3": [
+"bloc de 25 kHz, + 16,667 kHz",
+"блок 25 кГц, + 16,667 кГц"
+],
+"bf8da7971668": [
+"<b>Bobine ou condensateur</b> : composant sur CH0, à une fréquence basse devant sa résonance ; le marqueur en abaque de Smith affiche L ou C. Pour l'AL d'un tore : 10 spires, AL = L (nH) / 100 (fiche 58).",
+"<b>Катушка или конденсатор</b>: компонент на CH0, на частоте ниже его резонанса; маркер на диаграмме Смита показывает L или C. Для AL тороида: 10 витков, AL = L (нГн) / 100 (лист 58)."
+],
+"bf9e2058a386": [
+"Code CB (codes 10 et jargon)",
+"Код CB (коды 10 и жаргон)"
+],
+"bfa1d3a33c89": [
+"SafetyNET, EGC : avis maritimes, détresse",
+"SafetyNET, EGC: морские сообщения, бедствие"
+],
+"bfa2ff89ade4": [
+"4 : retour à la fréquence du VFO",
+"4: возврат к частоте VFO"
+],
+"bfa664411356": [
+"3 conducteurs souples, 1 m au plus",
+"3 гибких проводника, не более 1 м"
+],
+"bfb5d489c815": [
+"diode électroluminescente",
+"светодиод"
+],
+"bfbc7467db04": [
+"<b>Antenne</b> : en FM, le fil de 75 cm (quart d'onde à 100 MHz) suffit ; en AM et en ondes courtes, une barre de ferrite ou 5 à 10 m de fil dégagé font gagner beaucoup.",
+"<b>Антенна</b>: в FM хватит провода 75 см (четверть волны на 100 МГц); в AM и на коротких волнах ферритовый стержень или 5 - 10 м открытого провода дают большой выигрыш."
+],
+"bfc4a8b91017": [
+"WRCX212 CB-40",
+"WRCX212 CB-40"
+],
+"bfc516d4756b": [
+"Atlantique Nord-Ouest",
+"Северо-Западная Атлантика"
+],
+"bfc7dfc94662": [
+"Avis important de sécurité (météo, obstacle)",
+"Важное сообщение безопасности (погода, препятствие)"
+],
+"bfd2e3e7e1fb": [
+"PTT HandKey",
+"PTT HandKey"
+],
+"bfefe0431c2d": [
+"NBEMS, fldigi, flmsg, MT63 : formulaires d'urgence",
+"NBEMS, fldigi, flmsg, MT63: аварийные формуляры"
+],
+"c0011165ea4e": [
+"<b>EXIT</b> ou <b>F + 0</b> ferme la FM et revient à l'écran radio, dans l'état VFO / MR d'où elle a été ouverte.",
+"<b>EXIT</b> или <b>F + 0</b> закрывает FM и возвращает к экрану радио, в состояние VFO / MR, из которого его открыли."
+],
+"c00531847df4": [
+"Séries normalisées, puissance et marquage",
+"Нормализованные ряды, мощность и маркировка"
+],
+"c00ac249304e": [
+"Q2, Q3",
+"Q2, Q3"
+],
+"c0105bc857b7": [
+"Récepteur SDR (pour tout le reste)",
+"SDR-приёмник (для всего остального)"
+],
+"c01908d13c0f": [
+"2 kΩ + ajustable",
+"2 кОм + подстроечный"
+],
+"c01e6b4f33d2": [
+"Connecteurs",
+"Разъёмы"
+],
+"c022204b0869": [
+"Grandes ondes (GO / LW)",
+"Длинные волны (ДВ / LW)"
 ]
 }
