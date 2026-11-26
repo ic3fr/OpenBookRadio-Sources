@@ -30798,5 +30798,445 @@
 "ab835c76b58f": [
 "NAVTEX : fiche 20",
 "NAVTEX: лист 20"
+],
+"ab84d455bc2b": [
+"+6 dB = tension × 2 (puissance × 4)",
+"+6 дБ = напряжение × 2 (мощность × 4)"
+],
+"ab887613c977": [
+"Connecteur",
+"Разъём"
+],
+"ab8900abd2c2": [
+"Le bord droit de chaque page porte un liseré de la couleur du chapitre, avec un triangle en bas à droite qui indique le numéro de la fiche : en imprimant en couleur, on retrouve une fiche en feuilletant la tranche du livre.",
+"Правый край каждой страницы имеет полоску цвета раздела с треугольником внизу справа, указывающим номер листа: если печатать в цвете, лист находят, листая обрез книги."
+],
+"ab91cc43de26": [
+"Vitesse en mots par minute, pour le manipulateur iambique et la relecture des messages.",
+"Скорость в словах в минуту для ямбического ключа и воспроизведения сообщений."
+],
+"ab9309ee2678": [
+"D'après le manuel anglais du projet (version 2026.11.02). Karina remplace tout le firmware : pas de multiboot, pas d'applications Fusion. Le manuel complet, traduit du russe, est la fiche M07 de l'annexe Manuels du livre.",
+"По английскому руководству проекта (версия 2026.11.02). Karina заменяет всю прошивку: без multiboot, без приложений Fusion. Полное руководство, оригинальный русский текст, — лист M07 приложения Руководства книги."
+],
+"aba44ba69c3b": [
+"« proper roger », fenêtre de vitesse CW, délai limite d'émission si le manipulateur reste bloqué ;",
+"«proper roger», окно скорости CW, предельное время передачи, если ключ заблокирован;"
+],
+"aba860f78404": [
+"17 / 19",
+"17 / 19"
+],
+"abaa64553f37": [
+"Indicatif ou identité, pays, niveau de réception, nombre de réceptions, âge de la dernière rafale, fréquence, numéro de canal marine reconnu",
+"Позывной или идентификатор, страна, уровень приёма, количество приёмов, возраст последнего пакета, частота, распознанный номер морского канала"
+],
+"abafdb843ce8": [
+"Ouvre l'Historique depuis le VFO, sans écoute ; * passe à la page MESSAGES.",
+"Открывает Историю из VFO, без прослушивания; * переходит на страницу MESSAGES."
+],
+"abc1f753612d": [
+"Transposition du 406 MHz",
+"Перенос 406 МГц"
+],
+"abc4bd988437": [
+"<b>FSurvival</b> : conseils de survie et balise SOS à la lampe",
+"<b>FSurvival</b>: советы по выживанию и маяк SOS фонариком"
+],
+"abc915a2707c": [
+"2,80 µH",
+"2,80 µH"
+],
+"abd1e53bccb5": [
+"Où le trouver",
+"Где его найти"
+],
+"abd1fbf90cd9": [
+"Canal 15",
+"Канал 15"
+],
+"abd2763873a4": [
+"0xC0",
+"0xC0"
+],
+"abdd6c74db00": [
+"λ (m) = 300 / f (MHz)",
+"λ (m) = 300 / f (MHz)"
+],
+"abe3a139db60": [
+"Contrôle chaque soudure à la loupe : ni soudure sèche, ni pont, ni court-circuit.",
+"Проверь каждую пайку под лупой: ни холодной пайки, ни перемычек, ни коротких замыканий."
+],
+"abf1f94a6ac6": [
+"<b>Avions invisibles</b> : les appareils sans ADS-B Out (anciens, certains militaires) n'apparaissent pas ; certains réseaux les localisent par multilatération (MLAT).",
+"<b>Невидимые самолёты</b>: воздушные суда без ADS-B Out (старые, некоторые военные) не появляются; некоторые сети определяют их место мультилатерацией (MLAT)."
+],
+"abf5e9120a0f": [
+"<b>Le signal.</b> Huit tonalités espacées de 31,25 Hz, une seule à la fois, qui sautent au hasard ; codage Walsh et entrelacement. <b>Waterfall.</b> Un bloc de points dispersés sur 250 Hz ; décode très en dessous du bruit. Une petite mélodie aléatoire à l'oreille (fiche 30).",
+"<b>Сигнал.</b> Восемь тонов с разносом 31,25 Гц, по одному за раз, прыгающие наугад; кодирование Уолша и перемежение. <b>Водопад.</b> Блок разбросанных точек на 250 Гц; декодируется гораздо ниже уровня шума. На слух — маленькая случайная мелодия (лист 30)."
+],
+"abf749051d8b": [
+"358",
+"358"
+],
+"abf82b180a6f": [
+"Mise en route",
+"Запуск"
+],
+"ac018d10bbe0": [
+"Alfa",
+"Alfa"
+],
+"ac0f8c6098f7": [
+"1615 Hz / 1785 Hz (décalage 170 Hz)",
+"1615 Гц / 1785 Гц (сдвиг 170 Гц)"
+],
+"ac11308cae30": [
+"Antenne en surface",
+"Антенна на поверхности"
+],
+"ac14c0962c11": [
+"Brancher et utiliser",
+"Подключить и пользоваться"
+],
+"ac1706b5bb0f": [
+"Paddles et manipulateurs (fiche DIY18)",
+"Paddle и ключи (лист DIY18)"
+],
+"ac17432ae72f": [
+"Dans les applications FM 3.6.0, la barre d'état complète reste visible pendant le réglage et les menus. Un appui long sur <b>F</b> verrouille ou déverrouille le clavier comme d'habitude, et les indicateurs F / verrouillage restent justes.",
+"В FM-приложениях 3.6.0 полная строка состояния остаётся видимой во время настройки и в меню. Долгое нажатие <b>F</b> блокирует или разблокирует клавиатуру, как обычно, а индикаторы F / блокировки остаются правильными."
+],
+"ac17a707210f": [
+"NBEMS : messages et formulaires d'urgence sans Internet",
+"NBEMS: аварийные сообщения и формуляры без Интернета"
+],
+"ac242f3368f9": [
+"Ficha 61 · métodos habituais",
+"Лист 61 · обычные методы"
+],
+"ac2646028f5b": [
+"152",
+"152"
+],
+"ac2b6da85b3e": [
+"<b>Mesurer la puissance</b> : une diode Schottky et un condensateur de 10 nF sur la charge donnent la tension crête Uc ; P ≈ (Uc + 0,3)² / 100. Exemple : 22,1 V mesurés donnent environ 5 W.",
+"<b>Измерить мощность</b>: диод Шоттки и конденсатор 10 нФ на нагрузке дают пиковое напряжение Uc; P ≈ (Uc + 0,3)² / 100. Пример: измеренные 22,1 В дают примерно 5 Вт."
+],
+"ac2e6992894f": [
+"Notes personnelles (bobinages, valeurs mesurées, essais)",
+"Личные заметки (обмотки, измеренные значения, попытки)"
+],
+"ac2e91ba496c": [
+"Aviation, marine et secours",
+"Авиация, море и спасатели"
+],
+"ac3070f62386": [
+"Depuis le mode MR, il balaye les mémoires valides enregistrées et affiche le nom et la fréquence du canal choisi. Depuis le mode VFO, il balaye une plage de fréquences continue.",
+"Из режима MR он сканирует сохранённые действующие ячейки памяти и показывает название и частоту выбранного канала. Из режима VFO он сканирует непрерывный диапазон частот."
+],
+"ac330f312007": [
+"Firmware communautaire principal (dernière version : v2.45, vérifiée le 1er novembre 2026), avec documentation, mises à jour par Wi-Fi et interface web : esp32-si4732.github.io/ats-mini",
+"Главная прошивка сообщества (последняя версия: v2.45, проверено 1 ноября 2026), с документацией, обновлением через Wi-Fi и веб-интерфейсом: esp32-si4732.github.io/ats-mini"
+],
+"ac3478d69a3c": [
+"5",
+"5"
+],
+"ac363c34e78c": [
+"Fréquence (MHz)",
+"Частота (МГц)"
+],
+"ac382e064716": [
+"7,1",
+"7,1"
+],
+"ac3b4dcfd3dc": [
+"Réception RX, émission TX.",
+"Приём RX, передача TX."
+],
+"ac3bba6dee75": [
+"Écran détaillé de la fréquence · LIST / BAND / RANGE · SKIP MEM (saute les fréquences en mémoire, v4.0.0)",
+"Подробный экран частоты · LIST / BAND / RANGE · SKIP MEM (пропускает частоты из памяти, v4.0.0)"
+],
+"ac414d7dc9d9": [
+"EI",
+"EI"
+],
+"ac45fb1b986e": [
+"~435 MHz",
+"~435 MHz"
+],
+"ac537a5a9048": [
+"Temps d'exposition du signal (plus la valeur monte, plus la sensibilité monte, mais le scan ralentit, et inversement).",
+"Время экспозиции сигнала (чем больше значение, тем выше чувствительность, но сканирование замедляется, и наоборот)."
+],
+"ac5446ba9686": [
+"Élément de l'appel",
+"Элемент вызова"
+],
+"ac546b335eed": [
+"Tore FT240-43 ou FT140-43 ; fil émaillé (≈ 1 mm) ; boîtier étanche ; SO-239 ; borne de sortie ; condensateur 100 à 200 pF (option)",
+"Тороид FT240-43 или FT140-43; эмалированный провод (≈ 1 мм); герметичный корпус; SO-239; выходная клемма; конденсатор 100 - 200 пФ (опционально)"
+],
+"ac54f70fac8e": [
+"240 mm",
+"240 mm"
+],
+"ac5a549c2659": [
+"11,04 m",
+"11,04 m"
+],
+"ac6ea5716d79": [
+"Les catégories d'approche",
+"Категории захода на посадку"
+],
+"ac70f6260d2b": [
+"12 dB au-dessus du bruit de fond mesuré : moins de fausses ouvertures",
+"На 12 дБ выше измеренного фонового шума: меньше ложных открытий"
+],
+"ac73d0fb4ea7": [
+"Mêmes règles que le livre : écouter est libre, émettre demande une licence ou une bande libre (fiche R01) ; licence CC BY-NC-SA 4.0, gratuit, ne pas vendre.",
+"Те же правила, что и в книге: слушать свободно, передача требует лицензии или свободного диапазона (лист R01); лицензия CC BY-NC-SA 4.0, бесплатно, не продавать."
+],
+"ac75e42070de": [
+"Ensemble de pliage du trépied intégré de la 3e variante, sous différents angles et avec le corps transparent : pied principal, corps de l'ensemble de pliage (22), rotule de pression (21), manchon de pression (24), tige de pression (19), embout (20), pied rabattable (17), ressort (25), pince à pinces (18).",
+"Узел складывания интегрированного штатива 3-го варианта с разных ракурсов и с прозрачным корпусом: основная нога, корпус узла складывания (22), шарик-шарнир поджима (21), муфта поджима (24), стержень поджима (19), оконечник (20), откидная нога (17), пружина (25), цанговый зажим (18)."
+],
+"ac82959cfeaa": [
+"JAERO",
+"JAERO"
+],
+"ac831873adbc": [
+"10 138,7",
+"10 138,7"
+],
+"ac8462cb9b99": [
+"BAND SCAN",
+"BAND SCAN"
+],
+"ac876154bc32": [
+"Structure : préfixe (pays) + chiffre + suffixe. F4ABC = F (France), 4, ABC. Suffixes : /P portable, /M mobile, /MM bateau en mer, /AM avion.",
+"Структура: префикс (страна) + цифра + суффикс. F4ABC = F (Франция), 4, ABC. Суффиксы: /P портативная, /M мобильная, /MM судно в море, /AM самолёт."
+],
+"ac8e96ff97a3": [
+"Le multimètre",
+"Мультиметр"
+],
+"ac931ac3ccd5": [
+"Nouveautés des versions 2.4.0 à 2.7.0",
+"Новое в версиях 2.4.0 - 2.7.0"
+],
+"ac957fc8b216": [
+"4 : front",
+"4: фронт"
+],
+"ac9c95776042": [
+"445",
+"445"
+],
+"ac9ea461e053": [
+"<b>Fils courts</b> en HF : chaque centimètre ajoute une bobine et un condensateur parasites.",
+"<b>Короткие провода</b> на HF: каждый сантиметр добавляет паразитные катушку и конденсатор."
+],
+"aca1fddf3739": [
+"Trame UI (03), protocole « aucune couche 3 » (F0)",
+"Кадр UI (03), протокол «без уровня 3» (F0)"
+],
+"aca7e8c22168": [
+"Robot36",
+"Robot36"
+],
+"acabcd381028": [
+"Type d'identifiant",
+"Тип идентификатора"
+],
+"acb1fcbc38e6": [
+"LED de signalisation",
+"Сигнальный светодиод"
+],
+"acc3ad279127": [
+"NAV : émission ou réception",
+"NAV: передача или приём"
+],
+"acc631b81419": [
+"<b>Avant la crise</b> : installe fldigi et flmsg (ou AndFlmsg) et mets les installateurs dans le kit hors ligne (fiche 9). Prépare tes modèles : bilan de situation, liste de besoins, liste de personnes.",
+"<b>До кризиса</b>: установи fldigi и flmsg (или AndFlmsg) и положи установщики в офлайн-набор (лист 9). Подготовь свои шаблоны: отчёт о ситуации, список нужд, список людей."
+],
+"accbe09f6451": [
+"1000 ms, 5000 ms, 10000 ms, Infinite (1000 ms) ; durées approximatives",
+"1000 мс, 5000 мс, 10000 мс, Infinite (1000 мс); длительности приблизительные"
+],
+"acd2081fe096": [
+"OFFSET",
+"OFFSET"
+],
+"acdac205f5e2": [
+"Audio",
+"Audio"
+],
+"ace17e480781": [
+"Transmission",
+"Передача"
+],
+"ace4b25b263c": [
+"CTCSS / DCS numérotés dans le menu.",
+"CTCSS / DCS, пронумерованные в меню."
+],
+"acea91667ede": [
+"Où le prendre (avant la panne)",
+"Где взять (до аварии)"
+],
+"acf4e4474554": [
+"Réglage indiqué",
+"Указанная настройка"
+],
+"acfe81529dae": [
+"Wireless M-Bus, modes R et F",
+"Wireless M-Bus, режимы R и F"
+],
+"ad00b93b510b": [
+"Bien reçu ; carte QSL",
+"Хорошо принято; карточка QSL"
+],
+"ad07697bf262": [
+"Signaux faibles 902,075-902,125 et 903,100-903,400 · relais FM 902,125-903,000 / 927,125-928,000 · multimédia large bande 909-927",
+"Слабые сигналы 902,075-902,125 и 903,100-903,400 · FM-ретрансляторы 902,125-903,000 / 927,125-928,000 · широкополосные мультимедиа 909-927"
+],
+"ad07dce3440c": [
+"GPIO 34",
+"GPIO 34"
+],
+"ad08ede86d04": [
+"Notes personnelles (stations VLF reçues, enregistrements)",
+"Личные заметки (принятые VLF-станции, записи)"
+],
+"ad10e4c92b29": [
+"Squelch trop haut, mauvaise modulation, fréquence fausse d'un pas, antenne débranchée",
+"Слишком высокий squelch, неправильная модуляция, частота сдвинута на один шаг, антенна отсоединена"
+],
+"ad1153c2555e": [
+"Talkie-walkie du commerce, quelques centaines de mètres à quelques km (fiche 13)",
+"Рация из магазина, от нескольких сотен метров до нескольких км (лист 13)"
+],
+"ad17b2382e10": [
+"SPECTRUMDELAY",
+"SPECTRUMDELAY"
+],
+"ad1ba4c043a1": [
+"Vaisala RS92",
+"Vaisala RS92"
+],
+"ad20d5f3797a": [
+"Adaptateur Wi-Fi en mode moniteur, Wireshark ou Kismet ; sniffer BLE (clé nRF52840) ; Ubertooth pour le Bluetooth classique",
+"Wi-Fi адаптер в режиме монитора, Wireshark или Kismet; BLE-сниффер (донгл nRF52840); Ubertooth для классического Bluetooth"
+],
+"ad2b5814308f": [
+"Sommaire",
+"Содержание"
+],
+"ad2e321dbd48": [
+"Lire un marquage, choisir le bon type, polarité et sécurité",
+"Прочитать маркировку, выбрать правильный тип, полярность и безопасность"
+],
+"ad2f433f034e": [
+"Préréglage de compilation",
+"Пресет компиляции"
+],
+"ad33438b1598": [
+"Régulateur HT7333 ou MCP1700-3302 + 2 condensateurs de 10 µF",
+"Стабилизатор HT7333 или MCP1700-3302 + 2 конденсатора 10 мкФ"
+],
+"ad3595b74ef0": [
+"F puis 4 long",
+"F, затем долгое 4"
+],
+"ad38390f646e": [
+"Sources : documentation Meshtastic (LoRa Configuration, Device Config), notes de version du firmware, guides communautaires.",
+"Источники: документация Meshtastic (LoRa Configuration, Device Config), примечания к версиям прошивки, руководства сообщества."
+],
+"ad3b35f498cd": [
+"1200 Hz",
+"1200 Hz"
+],
+"ad3ca2f936bd": [
+"le livre est en français ; les livrets UVK existent <b>au minimum en français, anglais et espagnol</b> (13 langues à ce jour : Fr, En, Es, De, Pl, It, Pt, Nl, Cz, Ua, Ru, Cn, Jp) et se mettent à jour ensemble",
+"книга — на французском; брошюры UVK существуют <b>как минимум на французском, английском и испанском</b> (13 языков на сегодня: Fr, En, Es, De, Pl, It, Pt, Nl, Cz, Ua, Ru, Cn, Jp) и обновляются вместе"
+],
+"ad3e424c16c4": [
+"version alpha centrée sur l'analyseur de spectre et le balayage (pré-filtre par AGC RSSI, menu de réglage des registres) ; pilote Si4732 visible dans les sources, pas encore fonctionnel selon le pack",
+"альфа-версия, сосредоточенная на анализаторе спектра и сканировании (предварительный фильтр через AGC RSSI, меню настройки регистров); драйвер Si4732 виден в исходниках, но, по сведениям пакета, ещё не работает"
+],
+"ad401e863d9e": [
+"Altitude barométrique, latitude et longitude en CPR",
+"Барометрическая высота, широта и долгота в CPR"
+],
+"ad4302f14d05": [
+"1-Radio",
+"1-Радио"
+],
+"ad43c83914b1": [
+"CAT IIIC",
+"CAT IIIC"
+],
+"ad44383e9669": [
+"Reçoit l'appel sélectif numérique VHF sur le canal marine 70 (fiche 20)",
+"Принимает цифровой избирательный вызов VHF на морском канале 70 (лист 20)"
+],
+"ad4ac9a7f2a7": [
+"Radio DIY, radio de survie, radio à fabriquer",
+"Самодельное радио, радио для выживания, радио, которое нужно изготовить"
+],
+"ad50489054dd": [
+"OFF",
+"OFF"
+],
+"ad52886c5d7d": [
+"Alimentation autonome : batteries et solaire",
+"Автономное питание: батареи и солнце"
+],
+"ad530b7fc5c7": [
+"ROS (SWR)",
+"КСВ (SWR)"
+],
+"ad56fd2ef13a": [
+"Logiciel libre (Windows, macOS, Linux), relié en USB : grands graphiques, plus de points de mesure, calibrage depuis l'ordinateur, superposition de plusieurs courbes (avant et après une coupe), export en fichiers Touchstone (.s1p, .s2p) que d'autres logiciels savent lire, et TDR.",
+"Свободная программа (Windows, macOS, Linux), подключённая через USB: большие графики, больше точек измерения, калибровка с компьютера, наложение нескольких кривых (до и после укорочения), экспорт в файлы Touchstone (.s1p, .s2p), которые умеют читать другие программы, и TDR."
+],
+"ad60bf702eb0": [
+"* : écoute (MON)",
+"*: прослушивание (MON)"
+],
+"ad6875010843": [
+"Sensibilité et filtres modestes ; sortie audio à envoyer vers un décodeur externe",
+"Скромные чувствительность и фильтры; аудиовыход нужно отправлять на внешний декодер"
+],
+"ad70ad2a0d59": [
+"<b>4. Retirer</b> l'étain puis le fer, sans bouger pendant que ça refroidit. La soudure est lisse, en petit cône ; une boule grise et terne est une soudure « sèche » à refaire.",
+"<b>4. Убери</b> припой, затем паяльник, не двигаясь, пока всё остывает. Пайка гладкая, в виде маленького конуса; серый и матовый шарик — «холодная» пайка, которую нужно переделать."
+],
+"ad7a50592acb": [
+"Organisation de la mémoire flash externe, noms des firmwares et des emplacements d'applications, registres de sécurité",
+"Организация внешней флеш-памяти, названия прошивок и слотов приложений, регистры безопасности"
+],
+"ad7ed03425b8": [
+"Largeur de bande : Wide (25 kHz), Narrow (12,5 kHz), AIR (8,33 kHz).",
+"Ширина полосы: Wide (25 кГц), Narrow (12,5 кГц), AIR (8,33 кГц)."
+],
+"ad842b01eab9": [
+"40 canaux de 2 MHz (2402 à 2480 MHz) : 3 de publicité (37, 38, 39) et 37 de données",
+"40 каналов по 2 МГц (2402 - 2480 МГц): 3 рекламных (37, 38, 39) и 37 каналов данных"
+],
+"ad844140c5dc": [
+"Voies navigables intérieures européennes",
+"Европейские внутренние водные пути"
+],
+"ad87499a5bbb": [
+"<b>Ce qui demande Internet</b> : les catalogues (firmwares officiels, applications de Fusion et onglet Community) et le compteur de flashages. Hors ligne, UV Studio propose simplement de charger un fichier local : d'où l'intérêt de les avoir gardés.",
+"<b>Что требует Интернета</b>: каталоги (официальные прошивки, приложения Fusion и вкладка Community) и счётчик прошивок. Офлайн UV Studio просто предлагает загрузить локальный файл: потому и стоило их сохранить."
+],
+"ad8a409b9457": [
+"<b><font name=\"DVM\">I</font></b> <font size=\"5.6\" color=\"#6B6B7B\">73</font>",
+"<b><font name=\"DVM\">I</font></b> <font size=\"5.6\" color=\"#6B6B7B\">73</font>"
 ]
 }
