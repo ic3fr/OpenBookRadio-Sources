@@ -37838,5 +37838,445 @@
 "d1a571e98bb2": [
 "DCF77",
 "DCF77"
+],
+"d1aa58c7d7ec": [
+"Quelle version ?",
+"Какая версия?"
+],
+"d1adc5ed7db9": [
+"<b>Réglages des scans VFO</b> (menu SCAN) : NoiLvOf est le niveau de bruit qui ferme une réception ; MaxRX la durée maximale d'écoute d'une émission avant de reprendre le scan ; RxHold le temps passé sur la fréquence après la fin du signal ; ScanPS le sommeil du récepteur entre deux passages. PopTim (menu DISPLAY) règle la durée des popups du Spectre, de la Sentinelle et des scans VFO.",
+"<b>Настройки сканирований VFO</b> (меню SCAN): NoiLvOf — уровень шума, закрывающий приём; MaxRX — максимальная длительность прослушивания передачи перед возобновлением сканирования; RxHold — время на частоте после окончания сигнала; ScanPS — сон приёмника между двумя проходами. PopTim (меню DISPLAY) задаёт длительность всплывающих окон Спектра, Часового и сканирований VFO."
+],
+"d1b143e6a3fc": [
+"<b><font name=\"DVM\">Q</font></b> <font size=\"5.6\" color=\"#6B6B7B\">81</font>",
+"<b><font name=\"DVM\">Q</font></b> <font size=\"5.6\" color=\"#6B6B7B\">81</font>"
+],
+"d1d32297c0e8": [
+"Europe, Atlantique Nord",
+"Европа, Северная Атлантика"
+],
+"d1d9ab25b093": [
+"Découplage, liaison",
+"Развязка, связь"
+],
+"d1e3249bcf64": [
+"Liaison à la radio",
+"Соединение с рацией"
+],
+"d1e3f1613688": [
+"-98",
+"-98"
+],
+"d1e89584360e": [
+"<b>Écouter seulement.</b> Écouter sous l'eau est libre. N'émets pas de son puissant dans l'eau (haut-parleur immergé, faux sonar) : il dérange et peut blesser les animaux marins, et la loi protège les mammifères marins. Les messages des marines sont chiffrés : on les voit, on ne les lit pas.",
+"<b>Только слушать.</b> Слушать под водой свободно. Не излучай мощный звук в воду (погружённый громкоговоритель, ложный сонар): он беспокоит и может травмировать морских животных, а закон защищает морских млекопитающих. Сообщения военных флотов зашифрованы: их видно, но не прочитать."
+],
+"d1f3b78611d7": [
+"<b>Fixer la carte</b> : la partie <b>puce Bluetooth</b> doit rester plaquée contre la carte mère (tu peux la tenir au ruban adhésif, voir la photo). <b>But</b> : éviter les fuites de rayonnement Bluetooth qui créent des parasites.",
+"<b>Закрепить плату</b>: часть с <b>Bluetooth-микросхемой</b> должна оставаться прижатой к материнской плате (можно держать её клейкой лентой, см. фото). <b>Цель</b>: избежать утечек Bluetooth-излучения, создающих помехи."
+],
+"d1ffec930b29": [
+"Satellite",
+"Спутник"
+],
+"d20016547f48": [
+"356",
+"356"
+],
+"d2019e14692d": [
+"DVB-S2, QPSK / 8PSK",
+"DVB-S2, QPSK / 8PSK"
+],
+"d2032936d768": [
+"Dans la façon la plus « avancée », on fait tout de même, mais au lieu d'enrouler le fil aux points de jonction avec les rayons, on y écarte les brins pour faire un passage, qu'on enfile sur le rayon.",
+"В более «прогрессивном» способе всё делается так же, но места соединения провода со спицами не наматываются, а в них делается зазор между жилами, раздвигая их, который и одевается на спицу."
+],
+"d20ba5a9a536": [
+"Utiliser le NanoVNA",
+"Пользоваться NanoVNA"
+],
+"d20d0328ab4a": [
+"Lissage",
+"Сглаживание"
+],
+"d20ffe431ac9": [
+"<b>7.0.0</b> (18 novembre 2026), en deux éditions : fichiers f4hwn.fusion.v7.0.0.bin et f4hwn.service.v7.0.0.bin, pilote CHIRP de la v7, 49 applications .app et le fichier calibration.dat produit par UV Studio. Vérifie la dernière version avant de flasher.",
+"<b>7.0.0</b> (18 ноября 2026), в двух редакциях: файлы f4hwn.fusion.v7.0.0.bin и f4hwn.service.v7.0.0.bin, драйвер CHIRP v7, 49 приложений .app и файл calibration.dat, созданный UV Studio. Проверь последнюю версию перед прошивкой."
+],
+"d219c68101f5": [
+"Location",
+"Местоположение"
+],
+"d21cad6ff15a": [
+"Contrôle d'erreur sur l'ensemble de l'appel",
+"Контроль ошибок по всему вызову"
+],
+"d227c0dcbc36": [
+"<font name=\"DVM\">1001</font>",
+"<font name=\"DVM\">1001</font>"
+],
+"d22908463c59": [
+"Transistor courant, très peu cher",
+"Распространённый транзистор, очень дешёвый"
+],
+"d232aa8c56ef": [
+"FKeys (nouvelle) : réattribue les appuis longs et les touches F+ de l'écran VFO, en partant de préréglages (FALCON, F4HWN, SONIC) ou en mode personnalisé. Chaque touche se choisit dans la liste des fonctions ; la table est enregistrée à la sortie de l'app.",
+"FKeys (новое): переназначает долгие нажатия и клавиши F+ экрана VFO, начиная с пресетов (FALCON, F4HWN, SONIC) или в пользовательском режиме. Каждую клавишу выбирают из списка функций; таблица сохраняется при выходе из приложения."
+],
+"d238ec767546": [
+"TV historique VHF",
+"Историческое ТВ VHF"
+],
+"d23de84f5268": [
+"Indicateur d'entrée du manipulateur (UV-K5 V3 / UV-K1)",
+"Индикатор входа манипулятора (UV-K5 V3 / UV-K1)"
+],
+"d241d3e8d620": [
+"Plus fréquents en fin de nuit et lors des orages magnétiques",
+"Чаще в конце ночи и во время магнитных бурь"
+],
+"d2536a38ed04": [
+"APRS DIGI (émission)",
+"APRS DIGI (передача)"
+],
+"d25536a715af": [
+"Bonjour / après-midi / soir",
+"Доброе утро / день / вечер"
+],
+"d2558b0bdab1": [
+"brin 6,5 cm, radiaux 7 cm",
+"штырь 6,5 см, радиалы 7 см"
+],
+"d2569bbcd529": [
+"<b><font name=\"DVM\">#</font></b> <font size=\"5.6\" color=\"#6B6B7B\">35</font>",
+"<b><font name=\"DVM\">#</font></b> <font size=\"5.6\" color=\"#6B6B7B\">35</font>"
+],
+"d25d4197f831": [
+"voir le wiki",
+"см. вики"
+],
+"d261048a1682": [
+"F puis * : recherche automatique",
+"F, затем *: автоматический поиск"
+],
+"d264e8d75c6f": [
+"Balaye les entrées de l'historique.",
+"Перебирает записи истории."
+],
+"d2754b1fb818": [
+"<b>IMPORTANT</b> : les préréglages peuvent être modifiés « à sa main », mais le nom des préréglages ne se modifie pas, et les changements de bande passante et de modulation ne sont pas enregistrés.",
+"<b>ВАЖНО</b>: пресеты можно менять «под себя», но название пресетов не меняется, а изменения полосы и модуляции не сохраняются."
+],
+"d27b8d6fc417": [
+"Clics larges",
+"Широкие щелчки"
+],
+"d27c49db80bb": [
+"L'application GeoNav calcule azimut et distance à partir de ta position « maison ».",
+"Приложение GeoNav вычисляет азимут и расстояние от твоей «домашней» позиции."
+],
+"d28397488df4": [
+"Désactiver",
+"Выключить"
+],
+"d2852c7b71b2": [
+"<b>À lire d'abord.</b> Un pilote chargé est un <b>programme Python exécuté sur ton ordinateur</b>. Ne charge que des fichiers venant du dépôt officiel du firmware (fiche K03). Un fichier inconnu peut faire n'importe quoi sur ta machine.",
+"<b>Прочитай сначала.</b> Загруженный драйвер — это <b>программа Python, выполняемая на твоём компьютере</b>. Загружай только файлы из официального репозитория прошивки (лист K03). Неизвестный файл может сделать на твоей машине что угодно."
+],
+"d288dff1614f": [
+"La radio n'a <b>qu'un seul récepteur</b>. Pour dessiner le spectre, elle fait comme un analyseur de spectre « à balayage » de laboratoire : elle se règle sur une première fréquence, mesure la force du signal reçu (le <b>RSSI</b>), passe à la fréquence suivante, et ainsi de suite jusqu'au bout de la fenêtre, puis recommence. Chaque mesure devient une barre. Le sens du balayage s'inverse à chaque passage pour ne pas favoriser un côté.",
+"У рации <b>только один приёмник</b>. Чтобы нарисовать спектр, она действует как лабораторный анализатор спектра «с развёрткой»: настраивается на первую частоту, измеряет силу принятого сигнала (<b>RSSI</b>), переходит на следующую частоту и так далее до конца окна, затем начинает снова. Каждое измерение становится столбцом. Направление развёртки меняется с каждым проходом, чтобы не отдавать предпочтения ни одной стороне."
+],
+"d28fdba5604a": [
+"1842",
+"1842"
+],
+"d29456ac7e0e": [
+"Les deux résistances audio à retirer (cadre rouge).",
+"Два аудиорезистора, которые нужно снять (красная рамка)."
+],
+"d29776c3640a": [
+"Décode l'identité des stations ATIS des voies navigables en fin d'émission (fiche 19)",
+"Декодирует идентификатор станций ATIS внутренних водных путей в конце передачи (лист 19)"
+],
+"d2a28784f719": [
+"BW 125 kHz, SF12 (indicatif radioamateur requis pour émettre)",
+"BW 125 кГц, SF12 (для передачи нужен любительский позывной)"
+],
+"d2a2f34ca8a2": [
+"Portée typique",
+"Типичная дальность"
+],
+"d2aa1079191b": [
+"<b>Envoyer</b> : remplis le formulaire dans flmsg, choisis le mode, puis envoie : flmsg le passe à fldigi. Active le RSID : le récepteur reconnaît le mode tout seul.",
+"<b>Отправить</b>: заполни формуляр в flmsg, выбери режим, затем отправь: flmsg передаёт его в fldigi. Включи RSID: приёмник сам распознает режим."
+],
+"d2aed75dc4b2": [
+"0D",
+"0D"
+],
+"d2b73763a815": [
+"F6",
+"F6"
+],
+"d2c050c6f129": [
+"Fichiers APK des applications Android du guide (APRSdroid, FT8CN…) et cartes hors ligne (OsmAnd ou Organic Maps, région à télécharger)",
+"APK-файлы Android-приложений руководства (APRSdroid, FT8CN…) и офлайн-карты (OsmAnd или Organic Maps, регион нужно скачать)"
+],
+"d2c59d95eda0": [
+"Écrous M3",
+"Гайки M3"
+],
+"d2d0b55978df": [
+"La base Fusion directe de GOGUFW : intégration UV-K1 / UV-K5 V3, améliorations radio et interface, Action Picker, multiboot officiel et RF Log d'origine, qui a inspiré RF Log Lite.",
+"Непосредственная основа Fusion для GOGUFW: интеграция UV-K1 / UV-K5 V3, улучшения радио и интерфейса, Action Picker, официальный multiboot и оригинальный RF Log, вдохновивший RF Log Lite."
+],
+"d2d36488dcb0": [
+"<b>Courbe.</b> Une FSK adoucie à 4800 bauds, sans arrêt ; la fréquence dérive lentement quand la sonde monte et se refroidit. <b>Waterfall.</b> Une bande d'environ 10 kHz qui glisse en biais pendant tout le vol, entre 400 et 406 MHz (fiche 22).",
+"<b>Кривая.</b> Мягкая FSK на 4800 Бод, без перерыва; частота медленно дрейфует, когда зонд поднимается и остывает. <b>Водопад.</b> Полоса около 10 кГц, скользящая наискось в течение всего полёта, между 400 и 406 МГц (лист 22)."
+],
+"d2d506dc1e14": [
+"A:WEAK",
+"A:WEAK"
+],
+"d2d7e86e2c4b": [
+"Oui (celui des radios analogiques).",
+"Да (кабель аналоговых раций)."
+],
+"d2dd41d39021": [
+"Le MID est le code de pays sur 3 chiffres.",
+"MID — 3-значный код страны."
+],
+"d2df48cc732d": [
+"AM, tons et annonces",
+"AM, тоны и объявления"
+],
+"d2e6d73cd26b": [
+"2 tronçons : 34,3 cm et 8,89 cm",
+"2 отрезка: 34,3 см и 8,89 см"
+],
+"d2ec7d981f2f": [
+"Un bit à 1 correspond à 1200 Hz (une demi-période par bit), un bit à 0 à 2400 Hz (une période entière).",
+"Бит 1 соответствует 1200 Гц (половина периода на бит), бит 0 — 2400 Гц (целый период)."
+],
+"d303edd41ade": [
+"Discône / large bande",
+"Дискоконусная / широкополосная"
+],
+"d3041155a028": [
+"Vitesse : ICAO 485020, type code 19 : 159 kt, route 182,9°, vitesse verticale -832 ft/min",
+"Скорость: ICAO 485020, type code 19: 159 kt, курс 182,9°, вертикальная скорость -832 ft/min"
+],
+"d30b2c5fbbb2": [
+"Quand l'antenne est assemblée et qu'on peut la poser normalement sur son trépied, dans un endroit dégagé, sans aucun obstacle à moins de 2 à 3 m, on passe au réglage.",
+"Когда антенна собрана и мы можем её штатно поставить на штативе на открытом месте, чтобы в пределах 2 - 3 метров от неё не было никаких препятствий, приступаем к настройке."
+],
+"d31da225fe2e": [
+"Du son à la lumière : la place des ondes radio",
+"От звука к свету: место радиоволн"
+],
+"d32bd8f84ee7": [
+"Règle ce qui est affiché après « > » : au départ la fréquence ; en BLU, accord fin par le BFO, au pas choisi (10 Hz à 5 kHz)",
+"Настраивает то, что показано после «>»: сначала частоту; в SSB — точная настройка через BFO с выбранным шагом (10 Гц - 5 кГц)"
+],
+"d32d165241ff": [
+"Détection seule",
+"Только обнаружение"
+],
+"d3359c3ca904": [
+"<b><font name=\"DVM\">C</font></b> <font size=\"5.6\" color=\"#6B6B7B\">67</font>",
+"<b><font name=\"DVM\">C</font></b> <font size=\"5.6\" color=\"#6B6B7B\">67</font>"
+],
+"d336e7a35e3b": [
+"2 à 3",
+"2 - 3"
+],
+"d33ce961fd34": [
+"LM317, régulateur réglable",
+"LM317, регулируемый стабилизатор"
+],
+"d3461ba26b5d": [
+"<b>v1.4</b> (15 octobre 2026) : grand ensemble de fonctions de dechristopher (KF1BER), devenu co-mainteneur : actions CW des touches latérales « Proper Roger », RIT / XIT, délai limite d'émission en cas de manipulateur bloqué, décodage des prosignes, exercices d'indicatifs ; le verrouillage du clavier bloque aussi la manipulation CW quand le PTT est verrouillé ; F LOCK du menu caché verrouille bien l'émission en VHF ; logo de démarrage ; radio FM (F puis appui long sur 0 FM, ou une mémoire). Le firmware était au niveau de Fusion v5.9.0. Module CHIRP mis à jour le 15/10 en nr7y.k1-k5v3.chirp.v1.4a.py.",
+"<b>v1.4</b> (15 октября 2026): большой набор функций от dechristopher (KF1BER), ставшего сомейнтейнером: CW-действия боковых клавиш «Proper Roger», RIT / XIT, предельное время передачи в случае заблокированного манипулятора, декодирование просигналов, упражнения с позывными; блокировка клавиатуры блокирует также CW-манипуляцию, когда PTT заблокирован; F LOCK скрытого меню действительно блокирует передачу в VHF; стартовый логотип; FM-радио (F, затем долгое нажатие 0 FM, или память). Прошивка была на уровне Fusion v5.9.0. Модуль CHIRP обновлён 15/10 как nr7y.k1-k5v3.chirp.v1.4a.py."
+],
+"d3476b946bed": [
+"Écouter et décoder",
+"Слушать и декодировать"
+],
+"d3557fc4d65a": [
+"Émet selon l'option PTT : CHANNEL (VFO sélectionné avant d'entrer) ou LAST RX (dernière fréquence reçue). PTT 2 a sa propre option.",
+"Передаёт по опции PTT: CHANNEL (VFO, выбранный перед входом) или LAST RX (последняя принятая частота). У PTT 2 своя опция."
+],
+"d356e0743e1f": [
+"Wi-Fi 5",
+"Wi-Fi 5"
+],
+"d358e4c9c5de": [
+"<b>Légalité.</b> Capter les annonces publiques (noms de réseaux, publicité Bluetooth) est permis, mais <b>intercepter, enregistrer ou déchiffrer les échanges d'autrui est interdit</b> dans la plupart des pays, de même que se connecter à un réseau sans accord. Les brouilleurs, les attaques de désauthentification et les amplificateurs ou antennes qui font dépasser les puissances autorisées sont interdits. Les limites de puissance varient selon le pays ; vérifie celles de ton régulateur.",
+"<b>Законность.</b> Принимать публичные объявления (названия сетей, рекламу Bluetooth) разрешено, но <b>перехватывать, записывать или расшифровывать чужой обмен запрещено</b> в большинстве стран, так же как подключаться к сети без согласия. Глушилки, атаки деаутентификации и усилители или антенны, превышающие разрешённые мощности, запрещены. Пределы мощности различаются по странам; проверь пределы своего регулятора."
+],
+"d3632f1f9af2": [
+"2,3 - 26,1 MHz (14 bandes ci-dessous)",
+"2,3 - 26,1 МГц (14 диапазонов ниже)"
+],
+"d365abf75250": [
+"sites de lancement",
+"места запуска"
+],
+"d36743c29a20": [
+"Module GPS et BeiDou en Grove, sortie série NMEA",
+"Модуль GPS и BeiDou на Grove, последовательный выход NMEA"
+],
+"d36c4334abbb": [
+"Ne branche jamais une radio qui émet sur l'entrée de la clé SDR",
+"Никогда не подключай передающую рацию ко входу SDR-донгла"
+],
+"d36da7dbf9d1": [
+"Bobine variable",
+"Переменная катушка"
+],
+"d36f18764299": [
+"Les formulaires : message général ICS-213, radiogramme ARRL, modèles à soi ; vérifie que le message reçu est complet",
+"Формуляры: общее сообщение ICS-213, радиограмма ARRL, собственные шаблоны; проверь, что принятое сообщение полное"
+],
+"d36f91a89109": [
+"<b>En bref.</b> Un tore est un anneau de poudre de fer (cœurs « T », peints) ou de ferrite (cœurs « FT », gris). On y enroule du fil émaillé pour faire une bobine, un transformateur ou un choke. Chaque tore a une valeur <b>AL</b> donnée par le fabricant : elle suffit pour calculer le nombre de spires. Les valeurs de cette fiche sont calculées à partir des AL publiés et des règles usuelles ; elles se vérifient toujours au NanoVNA (fiche 64), car la tolérance d'un tore atteint ±20 % en ferrite.",
+"<b>Кратко.</b> Тороид — кольцо из железного порошка (сердечники «T», окрашенные) или феррита (сердечники «FT», серые). На него наматывают эмалированный провод, чтобы сделать катушку, трансформатор или дроссель. У каждого тороида есть значение <b>AL</b>, которое даёт производитель: его достаточно, чтобы рассчитать число витков. Значения этого листа рассчитаны по опубликованным AL и обычным правилам; их всегда проверяют NanoVNA (лист 64), потому что допуск тороида достигает ±20 % для феррита."
+],
+"d374d1f64e14": [
+"868 MHz",
+"868 MHz"
+],
+"d374d9f82a46": [
+"Puya PY32F071, un petit processeur à cœur ARM Cortex-M0+ (32 bits), avec sa mémoire et ses périphériques dans une seule puce",
+"Puya PY32F071, маленький процессор с ядром ARM Cortex-M0+ (32 бита), с памятью и периферией в одной микросхеме"
+],
+"d377d9145d43": [
+"Montgolfières, ballons et sondes",
+"Воздушные шары, аэростаты и зонды"
+],
+"d385ee3c36e1": [
+"<b>Attention</b> : il existe une version dont l'étiquette porte V3 mais dont la carte est marquée V1.8, avec un autre microcontrôleur (parfois « V2 » écrit au feutre sur la carte). C'est une <b>version 2</b> : elle ne fonctionne avec aucun de ces firmwares. Elle serait rare (discussion n° 54 du dépôt d'Armel).",
+"<b>Внимание</b>: существует версия, на этикетке которой V3, но плата помечена V1.8, с другим микроконтроллером (иногда на плате маркером написано «V2»). Это <b>версия 2</b>: она не работает ни с одной из этих прошивок. Говорят, она редкая (обсуждение № 54 в репозитории Armel)."
+],
+"d3866b304ad2": [
+"Un firmware se change comme une radio se règle : essaie, et reviens au précédent si l'interface ne te convient pas.",
+"Прошивку меняют так же, как настраивают рацию: попробуй и вернись к предыдущей, если интерфейс тебе не подходит."
+],
+"d3940bee37a8": [
+"Traductions : FirstAid et FSurvival en français, espagnol et polonais",
+"Переводы: FirstAid и FSurvival на французском, испанском и польском"
+],
+"d39a178f611f": [
+"Source : notice d'IOTCU « F4HWN Si4732 : firmware ondes courtes et notes de mise à jour » (traduite du chinois pour ce guide) et site K1WEB, k1.iotcu.cn (consulté le 3 novembre 2026). Aucune licence n'est indiquée par l'éditeur ; le firmware de base est celui de F4HWN (Apache 2.0).",
+"Источник: инструкция IOTCU «F4HWN Si4732: коротковолновая прошивка и примечания к обновлению» (переведено с китайского для этого руководства) и сайт K1WEB, k1.iotcu.cn (просмотрено 3 ноября 2026). Издатель не указывает никакой лицензии; базовая прошивка — от F4HWN (Apache 2.0)."
+],
+"d3ac54d15317": [
+"EXIT : efface, remonte ou quitte",
+"EXIT: стирает, поднимается или выходит"
+],
+"d3bfb1f59048": [
+"tête, boutons, paliers, butée, écrou",
+"голова, кнопки, подшипники, упор, гайка"
+],
+"d3d45f1a18f1": [
+"DSP",
+"DSP"
+],
+"d3d4692734d3": [
+"Bidirectionnel, 868 MHz",
+"Двунаправленный, 868 МГц"
+],
+"d3e0bce2da96": [
+"UV Studio",
+"UV Studio"
+],
+"d3e5dfd136bc": [
+"VIS",
+"VIS"
+],
+"d3ed31cc9a09": [
+"Aération et passages de câbles protégés",
+"Вентиляция и защищённые проходы кабелей"
+],
+"d3f51e064d90": [
+"169,650 MHz",
+"169,650 MHz"
+],
+"d3ffb9ac170d": [
+"<b>No Roger</b> supprime le bip Roger choisi ou la fin MDC sur un canal mémoire.",
+"<b>No Roger</b> убирает выбранный сигнал Roger или окончание MDC на канале памяти."
+],
+"d4080e4ba50b": [
+"Gain de l'audio de réception",
+"Усиление аудио приёма"
+],
+"d40d692c31ad": [
+"DSC (UIT-R M.493)",
+"DSC (МСЭ-R M.493)"
+],
+"d40f2a13b86c": [
+"Vitesse",
+"Скорость"
+],
+"d41bb43de394": [
+"Manipulateur iambic automatique (modes A, B, Ultimatic, Bug), paddle sur PTT / Side1 ou externe, macros enregistrées au manipulateur, mode Code Practice (option lampe) et exercices d'indicatifs avec espacement Farnsworth, popup de vitesse CW, proper roger, délai limite si le manipulateur reste bloqué, RIT / XIT et actions rapides CW sur les touches latérales.",
+"Автоматический ямбический манипулятор (режимы A, B, Ultimatic, Bug), paddle на PTT / Side1 или внешний, макросы, записанные манипулятором, режим Code Practice (опция фонаря) и упражнения с позывными с промежутками Farnsworth, всплывающее окно скорости CW, proper roger, предельное время, если манипулятор заблокирован, RIT / XIT и быстрые CW-действия на боковых клавишах."
+],
+"d41ede79d308": [
+"Profilé de seuil.",
+"Профиль порога."
+],
+"d42302314ce0": [
+"<b>Décodeurs</b> : PC-ALE, MARS-ALE et MultiPSK (Windows), Black Cat ALE (Windows, Mac, iOS), Sigmira ; ils affichent les adresses des stations qui s'appellent.",
+"<b>Декодеры</b>: PC-ALE, MARS-ALE и MultiPSK (Windows), Black Cat ALE (Windows, Mac, iOS), Sigmira; они показывают адреса станций, вызывающих друг друга."
+],
+"d42939962d8a": [
+"Norme de l'OTAN (2017) pour que les appareils de tous les pays se parlent : 80 bit/s en sauts de fréquence",
+"Стандарт НАТО (2017), чтобы устройства всех стран понимали друг друга: 80 бит/с со скачками частоты"
+],
+"d42ea369e0ae": [
+"Exemple du guide",
+"Пример руководства"
+],
+"d430f25a3a34": [
+"Photos et rendus 3D de la notice d'origine ; les textes en russe des schémas sont traduits en français sur les images. Les logos (clan Na'vi, tampon de l'équipe BEG) ne sont pas repris.",
+"Фото и 3D-визуализации из оригинальной инструкции; русские тексты схем переведены на французский на изображениях. Логотипы (клан На'ви, печать команды BEG) не воспроизведены."
+],
+"d435a6cdd786": [
+"23",
+"23"
+],
+"d43789d4bdc0": [
+"IOC",
+"IOC"
+],
+"d439d6700e54": [
+"CWrgr",
+"CWrgr"
+],
+"d43d44369727": [
+"2. Satellites Cospas-Sarsat",
+"2. Спутники Cospas-Sarsat"
+],
+"d43e7ea90fe4": [
+"1,2 V par élément",
+"1,2 В на элемент"
+],
+"d43ed615b0b3": [
+"En USB, 1,9 kHz sous la fréquence annoncée (porteuse assignée)",
+"В USB, на 1,9 кГц ниже объявленной частоты (назначенная несущая)"
+],
+"d448fa137399": [
+"<b>Percer</b> : sur le dessus du boîtier, <b>derrière la lampe LED</b>, perce un trou rond de <b>6,5 mm</b> de diamètre pour la prise d'antenne SMA. Tu peux repérer à peu près le centre du trou avec la <b>rondelle crantée</b>.",
+"<b>Сверлить</b>: на верху корпуса, <b>позади светодиодного фонарика</b>, просверли круглое отверстие диаметром <b>6,5 мм</b> для антенного гнезда SMA. Примерно определить центр отверстия можно по <b>зубчатой шайбе</b>."
+],
+"d4518a02aa7c": [
+"Monter ou réduire la descente",
+"Поднять или сократить снижение"
+],
+"d459a1ed0d52": [
+"35. Preset",
+"35. Preset"
 ]
 }
