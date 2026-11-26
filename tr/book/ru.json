@@ -17598,5 +17598,445 @@
 "61314ca48361": [
 "à corriger : la radio peut réduire sa puissance ou chauffer",
 "нужно исправить: рация может снизить мощность или перегреваться"
+],
+"613aec30d276": [
+"Licences",
+"Лицензии"
+],
+"613c848fed2c": [
+"<a href=\"#4\" color=\"#1A5FB4\"><u>4</u></a>, <a href=\"#8\" color=\"#1A5FB4\"><u>8</u></a>, <a href=\"#9\" color=\"#1A5FB4\"><u>9</u></a>, <a href=\"#k03\" color=\"#1A5FB4\"><u>K03</u></a>",
+"<a href=\"#4\" color=\"#1A5FB4\"><u>4</u></a>, <a href=\"#8\" color=\"#1A5FB4\"><u>8</u></a>, <a href=\"#9\" color=\"#1A5FB4\"><u>9</u></a>, <a href=\"#k03\" color=\"#1A5FB4\"><u>K03</u></a>"
+],
+"6143ff4e309d": [
+"<b><font name=\"DVM\">&amp;</font></b> <font size=\"5.6\" color=\"#6B6B7B\">38</font>",
+"<b><font name=\"DVM\">&amp;</font></b> <font size=\"5.6\" color=\"#6B6B7B\">38</font>"
+],
+"614614950709": [
+"× 0,01",
+"× 0,01"
+],
+"614924a41012": [
+"Ne voir que l'activité inconnue",
+"Видеть только неизвестную активность"
+],
+"6154299ddf38": [
+"Étain, gaine thermo",
+"Припой, термоусадка"
+],
+"6156cde0ef09": [
+"Noms ou réglages bizarres",
+"Странные названия или настройки"
+],
+"6157a212c3a2": [
+"<b>Le signal.</b> Une sous-porteuse de 2400 Hz modulée en amplitude par l'image, deux lignes par seconde, avec un top de synchro au début de chaque ligne. Arrêté en 2025 ; les Meteor-M émettent aujourd'hui en LRPT. <b>Waterfall.</b> Un trait à 2400 Hz avec des bandes latérales qui changent avec l'image, et le fameux « tic-tac » deux fois par seconde (fiche 42).",
+"<b>Сигнал.</b> Поднесущая 2400 Гц с амплитудной модуляцией изображением, две строки в секунду, с синхроимпульсом в начале каждой строки. Прекращено в 2025; Meteor-M сегодня передают в LRPT. <b>Водопад.</b> Линия на 2400 Гц с боковыми полосами, меняющимися с изображением, и знаменитое «тик-так» дважды в секунду (лист 42)."
+],
+"61597d0b1ef9": [
+"Exiger plusieurs mesures concordantes, afficher « inconnu » en cas de doute",
+"Требовать нескольких согласованных измерений, показывать «неизвестно» в случае сомнения"
+],
+"6164236d5199": [
+"Bouchon",
+"Пробка"
+],
+"616982e7f9ef": [
+"SetEOT",
+"SetEOT"
+],
+"616994abbb60": [
+"Secondaire",
+"Второстепенный"
+],
+"616b3de4062c": [
+"<a href=\"#8\" color=\"#1A5FB4\"><u>8</u></a>",
+"<a href=\"#8\" color=\"#1A5FB4\"><u>8</u></a>"
+],
+"617bfba415c7": [
+"côté de l'octogone",
+"сторона восьмиугольника"
+],
+"617ecf4fdd6a": [
+"brew install rtl_433",
+"brew install rtl_433"
+],
+"6180164d5b49": [
+"Le VFO reçoit sur sa fréquence d'émission et émet sur sa fréquence de réception. Enregistré avec le canal ; « R » sur l'écran principal.",
+"VFO принимает на своей частоте передачи и передаёт на частоте приёма. Сохраняется с каналом; «R» на главном экране."
+],
+"6189075929e2": [
+"EXIT : arrête ou quitte. Un seul canal reçu par lancement",
+"EXIT: останавливает или выходит. Один принятый канал за запуск"
+],
+"6189c1ef6762": [
+"tige à 50 mm sous la boucle ; bois, PVC ou plastique rigide",
+"стержень на 50 мм ниже петли; дерево, ПВХ или жёсткий пластик"
+],
+"618b8034bd19": [
+"<b>Verticale quart d'onde</b> : un brin de λ/4 au-dessus d'un plan de sol (ou de radiaux de λ/4). Le sol « reflète » l'autre moitié. Impédance d'environ 36 Ω avec des radiaux horizontaux, proche de 50 Ω avec des radiaux inclinés à 45°. Rayonne dans toutes les directions horizontales, avec un angle bas, utile pour le DX.",
+"<b>Четвертьволновая вертикальная</b>: штырь λ/4 над земляной плоскостью (или радиалами λ/4). Земля «отражает» вторую половину. Импеданс около 36 Ом с горизонтальными радиалами, около 50 Ом с радиалами под углом 45°. Излучает во всех горизонтальных направлениях под низким углом, полезно для DX."
+],
+"619037227924": [
+"<b>Outils d'analyse</b> de la mémoire brute (affichage hexadécimal, comparaison de deux images) : pratique pour comprendre ce qu'un firmware change, inutile pour un usage courant.",
+"<b>Инструменты анализа</b> сырой памяти (шестнадцатеричный вид, сравнение двух образов): удобно, чтобы понять, что меняет прошивка, не нужно для обычного использования."
+],
+"61997a58cc4e": [
+"ZL6B",
+"ZL6B"
+],
+"619ac7ae30dd": [
+"Envoie des appels sélectifs séquentiels ZVEI ou CCIR modifiables (fiche 34)",
+"Отправляет последовательные избирательные вызовы ZVEI или CCIR, которые можно изменять (лист 34)"
+],
+"61a383d0108c": [
+"<b>Plage d'abord</b> : STIMULUS, START et STOP (ou CENTER et SPAN). Le calibrage ne vaut que pour cette plage : change-la, recalibre (ou rappelle un calibrage enregistré).",
+"<b>Сначала диапазон</b>: STIMULUS, START и STOP (или CENTER и SPAN). Калибровка действительна только для этого диапазона: сменишь его — откалибруй снова (или вызови сохранённую калибровку)."
+],
+"61b0b1f721bb": [
+"Même FSK que le NAVTEX : 100 bauds, 170 Hz d'écart, code CCIR 476 à 7 bits",
+"Та же FSK, что и у NAVTEX: 100 Бод, разнос 170 Гц, 7-битный код CCIR 476"
+],
+"61ce78bafa96": [
+"Installer et lancer",
+"Установить и запустить"
+],
+"61d2a60306b3": [
+"Quel outil pour quelle fiche",
+"Какой инструмент для какого листа"
+],
+"61d603e1579e": [
+"HFDL (HF)",
+"HFDL (HF)"
+],
+"61e691eb3543": [
+"Les messages reçus par l'app FMessage sont enregistrés automatiquement en mémoire externe. La page liste les 32 plus récents, du plus récent au plus ancien : numéro, indicatif de l'expéditeur et début du texte. Une ligne pointillée marque chaque nouvelle session FMessage. Le raccourci F1/F2/M long MESSAGES ouvre cette page directement depuis le VFO. Pas de scan, pas d'écoute et pas de LED sur cette page. La page POCSAG liste les pages écrites par POCSAG Scan (jusqu'à 512 caractères), gardées après extinction : nom du canal, âge et début du texte ; les mêmes touches s'appliquent.",
+"Сообщения, принятые приложением FMessage, автоматически записываются во внешнюю память. Страница показывает 32 самых новых, от самого нового к самому старому: номер, позывной отправителя и начало текста. Пунктирная линия отмечает каждый новый сеанс FMessage. Сокращение F1/F2/M long MESSAGES открывает эту страницу прямо из VFO. На этой странице нет сканирования, прослушивания и светодиода. Страница POCSAG показывает вызовы, записанные POCSAG Scan (до 512 символов), которые сохраняются после выключения: название канала, давность и начало текста; действуют те же клавиши."
+],
+"61e7c9beabb1": [
+"<b>UV-K1</b> : inutile. La modulation LoRa (chirps) ne se démodule pas en FM ou AM ; la radio ne montre qu'une activité. GOGUFW Messenger (fiche K13) est l'équivalent pour les radios, en FSK.",
+"<b>UV-K1</b>: бесполезно. Модуляцию LoRa (chirps) не демодулировать в FM или AM; рация показывает только активность. GOGUFW Messenger (лист K13) — аналог для раций, в FSK."
+],
+"61ea3fc0994a": [
+"Enregistrement des réglages, préréglages compris, en mémoire permanente (▲ : écriture ; ▼ : retour).",
+"Сохранение настроек, включая пресеты, в постоянную память (▲: запись; ▼: возврат)."
+],
+"61f167e91238": [
+"Piste",
+"Piste"
+],
+"61f21e6ff9d6": [
+"Canal",
+"Канал"
+],
+"61f608dbce6b": [
+"Indicator",
+"Indicator"
+],
+"620b8997fd62": [
+"Masse, terre",
+"Масса, земля"
+],
+"62161a4566e5": [
+"<b>En bref.</b> Un schéma dessine les composants par des <b>symboles</b> reliés par des traits (les fils). Chaque composant porte un <b>repère</b> : une ou deux lettres (en couleur en haut à gauche des cases) suivies d'un numéro, par exemple R1, C3, Q2. Deux normes se croisent : l'<b>IEC</b> (Europe, résistance en rectangle) et l'<b>ANSI</b> (États-Unis, résistance en zigzag, portes logiques arrondies). Les schémas trouvés en ligne mélangent souvent les deux : les deux formes sont données ici quand elles diffèrent.",
+"<b>Кратко.</b> Схема изображает компоненты <b>символами</b>, соединёнными линиями (проводами). Каждый компонент имеет <b>обозначение</b>: одну-две буквы (цветные, вверху слева в клетках), за которыми следует номер, например R1, C3, Q2. Пересекаются два стандарта: <b>IEC</b> (Европа, резистор прямоугольником) и <b>ANSI</b> (США, резистор зигзагом, закруглённые логические вентили). Схемы из Интернета часто смешивают оба: здесь приведены обе формы, когда они отличаются."
+],
+"6217452b0b85": [
+"Les trois composants",
+"Три компонента"
+],
+"6220ade81f06": [
+"Dans le spectre et Sentinel, 9 ouvre l'historique, SK1 verrouille ou ouvre l'audio, SK2 met la fréquence en liste noire. Touches relevées dans le guide utilisateur de Falcon 4K v4.0.0 (<a href=\"#m04\" color=\"#1A5FB4\"><u>fiche M04</u></a>).",
+"В спектре и Sentinel 9 открывает историю, SK1 блокирует или открывает аудио, SK2 вносит частоту в чёрный список. Клавиши взяты из руководства пользователя Falcon 4K v4.0.0 (<a href=\"#m04\" color=\"#1A5FB4\"><u>лист M04</u></a>)."
+],
+"62217afb2e25": [
+"Module USB-série",
+"Модуль USB-последовательный порт"
+],
+"6226ef4f0b43": [
+"Noviken (Norvège)",
+"Нувикен (Норвегия)"
+],
+"6229d3186804": [
+"734",
+"734"
+],
+"622fbddf52d6": [
+"SO-239, ou coaxial soudé directement ; point de prise à 3 à 6 cm du bas, à régler",
+"SO-239 или коаксиал, припаянный напрямую; точка отвода на 3 - 6 см от низа, подстроить"
+],
+"6254b6a7c988": [
+"<b>Pas des canaux</b> : en Amérique, les ondes moyennes sont espacées de 10 kHz (9 kHz ailleurs). Règle le pas du firmware sur 10 kHz, sinon tu tombes entre deux stations.",
+"<b>Шаг каналов</b>: в Америке средние волны имеют шаг 10 кГц (9 кГц в других местах). Установи в прошивке шаг 10 кГц, иначе попадёшь между двумя станциями."
+],
+"62577e8460c2": [
+"N7SIX ApeXLabs",
+"N7SIX ApeXLabs"
+],
+"6258fcbd0b2a": [
+"AM, DRM, BLU en utilitaire",
+"AM, DRM, SSB в службах"
+],
+"626ef4a50873": [
+"7 / 9",
+"7 / 9"
+],
+"627aa9235416": [
+"———••",
+"———••"
+],
+"6281a1462e29": [
+"La charge fictive : émettre sans rayonner",
+"Эквивалент нагрузки: передавать без излучения"
+],
+"62969acb8f80": [
+"Android, iOS, clients web communautaires, T-Deck, Home Assistant",
+"Android, iOS, веб-клиенты сообщества, T-Deck, Home Assistant"
+],
+"6297d9e94153": [
+"Le secteur est dangereux : multimètre de catégorie CAT II ou III, pointes en bon état",
+"Сеть опасна: мультиметр категории CAT II или III, щупы в хорошем состоянии"
+],
+"629b1b074018": [
+"L'électronique de l'UV-K",
+"Электроника UV-K"
+],
+"629f9ae1721d": [
+"Pour un SDR sans TCXO, à régler sur un signal connu. Indispensable pour les modes étroits (radiosondes, FT8).",
+"Для SDR без TCXO, настраивают по известному сигналу. Необходимо для узких режимов (радиозонды, FT8)."
+],
+"62a3ad0fef66": [
+"AR",
+"AR"
+],
+"62a70ae037f4": [
+"Valeurs typiques : ascension d'environ 1 h 30 à 5 m/s, éclatement entre 25 et 35 km d'altitude, puis descente d'une quarantaine de minutes sous parachute. Le vent fait dériver la sonde de plusieurs dizaines à plus de 100 km.",
+"Типичные значения: подъём около 1 ч 30 мин со скоростью 5 м/с, разрыв на высоте 25 - 35 км, затем спуск около сорока минут на парашюте. Ветер сносит зонд на несколько десятков, а то и больше 100 км."
+],
+"62aa2f80788c": [
+"Moteur de balayage",
+"Механизм сканирования"
+],
+"62aee67d5d68": [
+"137,100 · 137,620 · 137,9125 MHz",
+"137,100 · 137,620 · 137,9125 MHz"
+],
+"62b2492ac6ce": [
+"APRS",
+"APRS"
+],
+"62b33ffcf7b5": [
+"<b>Binaire ↔ hexadécimal</b> : groupe les bits par 4 en partant de la droite, un chiffre par groupe. <font name=\"DVM\">1011 0110</font> = <font name=\"DVM\">B6</font> ; <font name=\"DVM\">3F</font> = <font name=\"DVM\">0011 1111</font>.",
+"<b>Двоичная ↔ шестнадцатеричная</b>: группируй биты по 4, начиная справа, одна цифра на группу. <font name=\"DVM\">1011 0110</font> = <font name=\"DVM\">B6</font>; <font name=\"DVM\">3F</font> = <font name=\"DVM\">0011 1111</font>."
+],
+"62b7de886e79": [
+"PTT, Side Key 1, Side Key 2",
+"PTT, Side Key 1, Side Key 2"
+],
+"62c39eaba008": [
+"Puce radio BK4829 (Beken)",
+"Радиомикросхема BK4829 (Beken)"
+],
+"62c7dfde1717": [
+"Puis les <b>Crédits</b> et les <b>Notes à la future IA</b>, qui ferment la partie Livre.",
+"Затем <b>Благодарности</b> и <b>Заметки для будущего ИИ</b>, завершающие часть «Книга»."
+],
+"62c8fa7adbdf": [
+"Écran et clavier déportés de la radio (fiche K17) ; petit terminal de terrain",
+"Вынесенные экран и клавиатура рации (лист K17); небольшой полевой терминал"
+],
+"62d095204ed2": [
+"Système",
+"Система"
+],
+"62d7ff457e08": [
+"Comment le seuil est fixé",
+"Как задаётся порог"
+],
+"62dc5c940426": [
+"Horloges radio-pilotées en Chine.",
+"Радиоуправляемые часы в Китае."
+],
+"62dd84e33bf9": [
+"Deux chiffres identiques consécutifs : le second devient E (2110 Hz)",
+"Две одинаковые цифры подряд: вторая становится E (2110 Гц)"
+],
+"62e069e50cf2": [
+"JJY (Japon)",
+"JJY (Япония)"
+],
+"62e4b4506c6f": [
+"Code DCS ou sous-ton CTCSS attendu pour ouvrir le squelch ; * SCAN dans ce menu cherche le code reçu",
+"Код DCS или субтон CTCSS, ожидаемый для открытия squelch; * SCAN в этом меню ищет принятый код"
+],
+"62e962580b6d": [
+"Origine",
+"Происхождение"
+],
+"6301121ff281": [
+"Active l'élément choisi et lance le balayage.",
+"Включает выбранный элемент и запускает сканирование."
+],
+"6303bd4380e3": [
+"Diodes",
+"Диоды"
+],
+"63126d030907": [
+"Aucun balun ; un choke est parfois utile",
+"Без балуна; иногда полезен дроссель"
+],
+"6312d45bbd68": [
+"L'équipement de bord (unité de gestion ACARS) choisit la liaison disponible. Les stations sol ou le satellite transmettent au fournisseur de service de données (DSP, par ex. SITA ou ARINC), qui route le message vers la compagnie ou l'organisme concerné.",
+"Бортовое оборудование (блок управления ACARS) выбирает доступный канал связи. Наземные станции или спутник передают сообщение поставщику службы данных (DSP, напр. SITA или ARINC), который направляет его в авиакомпанию или соответствующую организацию."
+],
+"632667547e7c": [
+"31",
+"31"
+],
+"633537db11c8": [
+"Conseils de terrain",
+"Советы для работы на местности"
+],
+"6336c1b23756": [
+"16,0 / 32,0 / 48 cm",
+"16,0 / 32,0 / 48 cm"
+],
+"633f4b886662": [
+"Firmware F4HWN (Fusion, Service, multiboot) : github.com/armel/uv-k1-k5v3-firmware-custom · applications de la communauté : github.com/armel/fusion-community · firmwares alternatifs : github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack · carte Si4732 et Bluetooth : k1.iotcu.cn · fréquences QRP (centres d'activité, régions IARU) : qrpedia.com/reference/qrp-frequencies.html.",
+"Прошивка F4HWN (Fusion, Service, multiboot): github.com/armel/uv-k1-k5v3-firmware-custom · приложения сообщества: github.com/armel/fusion-community · альтернативные прошивки: github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack · плата Si4732 и Bluetooth: k1.iotcu.cn · частоты QRP (центры активности, регионы IARU): qrpedia.com/reference/qrp-frequencies.html."
+],
+"6342dc9dfb18": [
+"SDR, décodeur dédié",
+"SDR, специальный декодер"
+],
+"6342e31083d5": [
+"Les nœuds doivent partager la même région, le même préréglage, le même créneau et la même clé de canal pour se parler. La puissance affichée par le firmware est un plafond du logiciel, pas la limite légale de ton pays.",
+"Чтобы разговаривать между собой, узлы должны иметь один и тот же регион, тот же пресет, тот же слот и тот же ключ канала. Мощность, показываемая прошивкой, — программный потолок, а не законный предел твоей страны."
+],
+"634f02d506ea": [
+"<b>Sortir le bloc électronique</b> : sépare lentement le bloc du boîtier. ⚠ <b>Opération délicate</b> : la nappe du clavier, sur la carte mère, est très fragile. <b>Ouvre le verrou du connecteur</b> (en le relevant), puis retire doucement la nappe. <b>Ne tire jamais en force</b>, pour ne pas abîmer ni plier la nappe. Sors complètement le bloc.",
+"<b>Вынуть электронный блок</b>: медленно отдели блок от корпуса. ⚠ <b>Деликатная операция</b>: шлейф клавиатуры на материнской плате очень хрупкий. <b>Открой фиксатор разъёма</b> (подняв его), затем осторожно вытащи шлейф. <b>Никогда не тяни силой</b>, чтобы не повредить и не согнуть шлейф. Полностью вынь блок."
+],
+"63574151149c": [
+"14 095,6 (20 m) ; 7 038,6 (40 m)",
+"14 095,6 (20 m) ; 7 038,6 (40 m)"
+],
+"635771fd8821": [
+"E (répétition)",
+"E (повтор)"
+],
+"635c6374d58c": [
+"8. Shift",
+"8. Shift"
+],
+"63628bb38f9e": [
+"F : effacer",
+"F: стереть"
+],
+"63651a52d434": [
+"L'UV-K1 dessinée par K1Viewer sur la Tab5 : l'écran est celui de la radio en direct, les touches sont tactiles (image du projet, F4HWN).",
+"UV-K1, нарисованная K1Viewer на Tab5: экран — это экран рации в реальном времени, клавиши сенсорные (изображение проекта, F4HWN)."
+],
+"6371402b82c2": [
+"U = R × I (loi d'Ohm)",
+"U = R × I (закон Ома)"
+],
+"6377a5e3f128": [
+"Patch 1,5 GHz, SDR, décodeur STD-C",
+"Патч 1,5 ГГц, SDR, декодер STD-C"
+],
+"6378bb581fa5": [
+"Environ 7 km du seuil",
+"Примерно 7 км от порога"
+],
+"637a58d99c05": [
+"Région 1 (rappel)",
+"Регион 1 (напоминание)"
+],
+"638802e8a210": [
+"<b>⚠ Installation de la V1.2B ⚠</b>",
+"<b>⚠ Установка V1.2B ⚠</b>"
+],
+"638a55930830": [
+"BandScan (application des utilisateurs)",
+"BandScan (пользовательское приложение)"
+],
+"638ee20c91d6": [
+"18. Beep",
+"18. Beep"
+],
+"639057c3a4c0": [
+"Localizer",
+"Localizer"
+],
+"63943e4c87d9": [
+"De 100 kHz à 30 MHz, en échelle logarithmique : bandes de radiodiffusion selon le Règlement des radiocommunications de l'UIT, bandes radioamateur selon l'IARU région 1 (fiches 11 et 12). Elles changent selon la région : vérifie le plan de ton pays.",
+"От 100 кГц до 30 МГц в логарифмической шкале: диапазоны вещания по Регламенту радиосвязи МСЭ, любительские диапазоны по IARU региона 1 (листы 11 и 12). Они отличаются в зависимости от региона: проверь план своей страны."
+],
+"639558769549": [
+"Portée : de 50 à plusieurs centaines de kilomètres, bien plus la nuit en hiver, quand l'onde de ciel revient (fiche 1).",
+"Дальность: от 50 до нескольких сотен километров, гораздо больше ночью зимой, когда возвращается пространственная волна (лист 1)."
+],
+"639b9829ff98": [
+"boucle 238 × 108 mm",
+"петля 238 × 108 мм"
+],
+"63a2c498c862": [
+"<b>5. Fusible puis interrupteur</b> sur le fil positif, puis les <b>bornes de moto</b>.",
+"<b>5. Предохранитель, затем выключатель</b> на плюсовом проводе, затем <b>мотоциклетные клеммы</b>."
+],
+"63a402f27339": [
+"Un paquet décodé",
+"Декодированный пакет"
+],
+"63a51b6d3ce7": [
+"Cellules 18650 (à tester une par une)",
+"Элементы 18650 (проверять по одному)"
+],
+"63ab30afe47a": [
+"<b><font name=\"DVM\">(</font></b> <font size=\"5.6\" color=\"#6B6B7B\">40</font>",
+"<b><font name=\"DVM\">(</font></b> <font size=\"5.6\" color=\"#6B6B7B\">40</font>"
+],
+"63b93ddaa715": [
+"câble USB branché",
+"USB-кабель подключён"
+],
+"63c7c7d15d17": [
+"D1 à D4",
+"D1 - D4"
+],
+"63c93084e1b2": [
+"Réflecteur replié. Si tout va bien, on peut en rester là pour le réflecteur et son ensemble.",
+"Сложенный рефлектор. Если всё в порядке, на этом с рефлектором и его узлом можно закончить."
+],
+"63ca6c28ce4c": [
+"Veille Full Watch ou multiliste",
+"Дежурство Full Watch или по нескольким спискам"
+],
+"63ce9939d4cc": [
+"Vibrateur TarSat STE-300 : 238 mm, 41,5 mm de large, patte en T de 30 mm (15 mm au centre), trou M2,5.",
+"Вибратор TarSat STE-300: 238 мм, ширина 41,5 мм, Т-образный выступ 30 мм (15 мм в центре), отверстие M2,5."
+],
+"63cf7f2ef02a": [
+"Environ 3 mA : une pile tient plus de 100 heures",
+"Примерно 3 мА: батареи хватает на более чем 100 часов"
+],
+"63cfc4e6d0ec": [
+"OFF ou ON : reçoit sur la fréquence d'émission et émet sur la fréquence de réception (comme le raccourci REVERSE FQ) ; « R » sur l'écran principal.",
+"OFF или ON: принимает на частоте передачи и передаёт на частоте приёма (как сокращение REVERSE FQ); «R» на главном экране."
+],
+"63d05a4c046c": [
+"L'enveloppe de Messenger ne dépend pas d'AUTO CHECK : elle n'apparaît que s'il reste au moins un message non lu et disparaît dès que le dernier est lu ou supprimé.",
+"Конверт Messenger не зависит от AUTO CHECK: он появляется, только если осталось хотя бы одно непрочитанное сообщение, и исчезает, как только последнее прочитано или удалено."
+],
+"63d318b83047": [
+"SPI, MCU",
+"SPI, MCU"
+],
+"63d9c1c40d0a": [
+"Europe et Atlantique Nord : la plus facile depuis la France",
+"Европа и Северная Атлантика: проще всего из Франции"
+],
+"63dac8541d94": [
+"Liste établie d'après le plan : vérifie les références et les quantités avant d'acheter.",
+"Список составлен по чертежу: проверь обозначения и количество перед покупкой."
 ]
 }
