@@ -30358,5 +30358,445 @@
 "a8cf51cfc172": [
 "L, bobine",
 "L, катушка"
+],
+"a8d5450e8e33": [
+"CW PRACTICE (application des utilisateurs)",
+"CW PRACTICE (пользовательское приложение)"
+],
+"a8f0a991448c": [
+"capacité réglée par tension",
+"ёмкость, регулируемая напряжением"
+],
+"a8f2ef705776": [
+"BLOCK : ne reprend plus jamais, pendant cette session, la fréquence affichée ou verrouillée, puis reprend le balayage.",
+"BLOCK: больше никогда, в течение этого сеанса, не возвращается к показанной или заблокированной частоте, затем возобновляет развёртку."
+],
+"a8ff8fd20789": [
+"Accueil",
+"Главная"
+],
+"a903ec3ce6a6": [
+"Le son va à 1500 m/s sous l'eau : téléphone sous-marin vers 8 à 11 kHz, modems acoustiques, sonars",
+"Звук распространяется под водой со скоростью 1500 м/с: подводный телефон около 8 - 11 кГц, акустические модемы, сонары"
+],
+"a90f5ae9097a": [
+"Code horaire",
+"Код времени"
+],
+"a915f0bd8c43": [
+"non (lanceur et applications propres)",
+"нет (собственные лаунчер и приложения)"
+],
+"a920a1579251": [
+"Actions des touches latérales et de l'appui long sur MENU (référence des touches, section 3).",
+"Действия боковых клавиш и долгого нажатия MENU (справочник клавиш, раздел 3)."
+],
+"a920d7dc7ee9": [
+"<b><font name=\"DVM\">q</font></b> <font size=\"5.6\" color=\"#6B6B7B\">113</font>",
+"<b><font name=\"DVM\">q</font></b> <font size=\"5.6\" color=\"#6B6B7B\">113</font>"
+],
+"a92116ec5572": [
+"J'ai flashé, mais à la mise en marche la radio demande un mot de passe.",
+"Я прошил, но при включении рация просит пароль."
+],
+"a924ae369ec0": [
+"AGN",
+"AGN"
+],
+"a928701dd365": [
+"Wi-Fi 6E",
+"Wi-Fi 6E"
+],
+"a929b3e9c83c": [
+"Satcom commerciaux et militaires (SDR)",
+"Коммерческая и военная спутниковая связь (SDR)"
+],
+"a92bfd199379": [
+"Un fil de λ/2 alimenté par le bout présente une impédance très élevée, environ 2500 Ω. Le tore la ramène vers 50 Ω avec un rapport de spires de 1 à 7 : 3 spires et 21 spires conviennent du 80 m au 10 m (2 et 14 spires seulement à partir du 40 m : calcul dans la fiche 58).",
+"Провод λ/2 с питанием с конца имеет очень высокий импеданс, около 2500 Ом. Тороид сводит его к 50 Ом с отношением витков 1 к 7: 3 витка и 21 виток подходят от 80 м до 10 м (только 2 и 14 витков от 40 м: расчёт на листе 58)."
+],
+"a93cf93db3ae": [
+"1987",
+"1987"
+],
+"a942ffabe950": [
+"AM : top chaque seconde, l'heure UTC annoncée en anglais chaque minute (voix d'homme WWV, de femme WWVH)",
+"AM: метка каждую секунду, время UTC объявляется по-английски каждую минуту (мужской голос WWV, женский WWVH)"
+],
+"a944996c11b4": [
+"Un ton analogique continu, de 67 à 254 Hz",
+"Непрерывный аналоговый тон от 67 до 254 Гц"
+],
+"a947e22448d6": [
+"Principe",
+"Принцип"
+],
+"a95d23c016f6": [
+"Filtres et bobines 10 à 50 MHz",
+"Фильтры и катушки 10 - 50 МГц"
+],
+"a95de356024e": [
+"Fax météo",
+"Метеофакс"
+],
+"a9638dcdc577": [
+"<b>Souder le fil audio</b> : soude le fil de liaison audio comme sur la photo. <b>⚡ À vérifier</b> : la <b>soudure tout à droite du bouton de volume</b> ne doit pas toucher la <b>pastille GND (masse)</b> du dessus, sinon le haut-parleur et le Bluetooth sont <b>complètement muets</b>.",
+"<b>Припаять аудиопровод</b>: припаяй провод аудиосвязи, как на фото. <b>⚡ Проверь</b>: <b>пайка в самом правом краю у регулятора громкости</b> не должна касаться <b>площадки GND (массы)</b> над ней, иначе громкоговоритель и Bluetooth <b>полностью немые</b>."
+],
+"a96b6112017d": [
+"Outils GOGUFW",
+"Инструменты GOGUFW"
+],
+"a979ef10cc6f": [
+"+",
+"+"
+],
+"a97cd1875607": [
+"Phases φk aléatoires pour éviter un pic de puissance",
+"Случайные фазы φk, чтобы избежать пика мощности"
+],
+"a97d6384cfc4": [
+"Recherche de fréquence / de ton",
+"Поиск частоты / тона"
+],
+"a984f496a9eb": [
+"« Chhhh » fort et continu",
+"Громкое непрерывное «шшшш»"
+],
+"a989d462e4d5": [
+"<b>Scans lancés depuis le VFO.</b> Long * scanne la liste du canal à vitesse normale ; F + * scanne tous les canaux éligibles en FastScan ; en mode fréquence, F + * part de la fréquence du VFO avec ses réglages. L'affichage du VFO est conservé et seul le VFO scanné est redessiné : 1 saute la réception (SKIPPED), SK2 met la fréquence dans la liste noire du Spectre (BL …) ou, dans un scan de mémoires, retire la mémoire du scan ; ces messages durent le temps des popups du Spectre. EXIT ou une autre touche arrête le scan. Avec A et B en mode fréquence, Long * scanne la plage entre les deux ; la liste noire de ce scan est temporaire et distincte de celle de l'Historique.",
+"<b>Сканирования, запущенные из VFO.</b> Долгое * сканирует список канала с обычной скоростью; F + * сканирует все пригодные каналы в FastScan; в режиме частоты F + * начинает с частоты VFO с её настройками. Показ VFO сохраняется, и перерисовывается только сканируемый VFO: 1 пропускает приём (SKIPPED), SK2 добавляет частоту в чёрный список Спектра (BL …) или, в сканировании памяти, убирает ячейку из сканирования; эти сообщения длятся столько же, сколько всплывающие окна Спектра. EXIT или другая клавиша останавливает сканирование. С A и B в режиме частоты долгое * сканирует промежуток между ними; чёрный список этого сканирования временный и отдельный от чёрного списка Истории."
+],
+"a99420b1438a": [
+"Gris",
+"Серый"
+],
+"a999e093da05": [
+"Écran OLED I2C 0,96 pouce (SSD1306)",
+"Экран OLED I2C 0,96 дюйма (SSD1306)"
+],
+"a999e269a508": [
+"<b>Conseils</b> : écoute les PO la nuit et les OC selon l'heure (49 m le soir, 25 et 19 m le jour). Les horaires et fréquences des diffuseurs changent selon les saisons (A et B) : consulte les programmes HFCC.",
+"<b>Советы</b>: слушай СВ ночью, а КВ в зависимости от времени (49 м вечером, 25 и 19 м днём). Расписания и частоты вещателей меняются по сезонам (A и B): смотри программы HFCC."
+],
+"a9a200b8e38e": [
+"Surveillance en continu",
+"Непрерывное слежение"
+],
+"a9ac86dfc4d9": [
+"<b>En bref.</b> Le <b>CTCSS</b> et le <b>DCS</b> sont des sous-tons continus, inaudibles, qui trient les stations : le récepteur n'ouvre son squelch que si le bon ton accompagne la voix. Le <b>DTMF</b> envoie des chiffres sous forme de tons audibles, pour appeler une radio précise ou commander un relais. Aucun des trois ne chiffre ni ne protège la conversation : tout le monde peut les entendre ou les décoder.",
+"<b>Кратко.</b> <b>CTCSS</b> и <b>DCS</b> — непрерывные неслышимые субтоны, сортирующие станции: приёмник открывает squelch, только если голос сопровождает правильный тон. <b>DTMF</b> отправляет цифры в виде слышимых тонов, чтобы вызвать определённую рацию или управлять ретранслятором. Ни один из трёх не шифрует и не защищает разговор: все могут их услышать или декодировать."
+],
+"a9ad33102531": [
+"054",
+"054"
+],
+"a9bd23d3ed70": [
+"BEL",
+"BEL"
+],
+"a9c42f2a1b77": [
+"14 060",
+"14 060"
+],
+"a9ca631bc0d2": [
+"Le programme de la radio : firmware d'origine ou libre, lequel choisir, et avant de flasher",
+"Программа рации: оригинальная или свободная прошивка, какую выбрать и что перед прошивкой"
+],
+"a9d3b13b7390": [
+"Identification de la station sol (squitter)",
+"Идентификация наземной станции (squitter)"
+],
+"a9de3a260338": [
+"Projet",
+"Проект"
+],
+"a9e0cbc76ea2": [
+"Action BAND SCAN sur F1, F2 ou M long",
+"Действие BAND SCAN на F1, F2 или долгое M"
+],
+"a9e16cdf305c": [
+"Modes DATA (FT8, RTTY, SSTV...)",
+"Режимы DATA (FT8, RTTY, SSTV...)"
+],
+"a9e89d693c03": [
+"Inverseur audio, de 2 kHz à 5 kHz.",
+"Аудиоинвертор, от 2 кГц до 5 кГц."
+],
+"a9ec5c6ee7e6": [
+"Intérieur seulement ; DFS à partir de 5250 MHz",
+"Только внутри помещений; DFS от 5250 МГц"
+],
+"aa10b12a0da1": [
+"<b>Charger un module</b> (le pilote .py) : c'est le plus utile pour nos radios.",
+"<b>Загрузить модуль</b> (драйвер .py): это самое полезное для наших раций."
+],
+"aa1300463441": [
+"D ST",
+"D ST"
+],
+"aa143a95adf2": [
+"Brins rayonnants",
+"Излучающие элементы"
+],
+"aa25591dd5b5": [
+"16 Ko seulement, pour tout ce que la radio calcule en marche. Les applications overlay y ont une fenêtre de 4 Ko : d'où leur taille limite (fiche K10)",
+"Всего 16 КБ на всё, что рация вычисляет во время работы. Приложения overlay имеют там окно 4 КБ: отсюда их предельный размер (лист K10)"
+],
+"aa2c07b1664b": [
+"Lance le Code Practice Oscillator.",
+"Запускает Code Practice Oscillator."
+],
+"aa350dbaca33": [
+"SI4735 (exemple ESP32 OLED)",
+"SI4735 (пример ESP32 OLED)"
+],
+"aa35631e6bed": [
+"25 670 - 26 100",
+"25 670 - 26 100"
+],
+"aa3a8f6306ce": [
+"Long : squelch 1 à 9. F + : spectre BAND",
+"Долго: squelch 1 - 9. F + : спектр BAND"
+],
+"aa3b0a01c351": [
+"868,7 MHz",
+"868,7 MHz"
+],
+"aa4156b07e35": [
+"bloc de 25 kHz, + 8,333 kHz",
+"блок 25 кГц, + 8,333 кГц"
+],
+"aa434cff0ebd": [
+"Rétroéclairage forcé",
+"Принудительная подсветка"
+],
+"aa43c9c492ff": [
+"Ferme le PTT à la masse quand la clé est appuyée",
+"Замыкает PTT на массу, когда ключ нажат"
+],
+"aa47bac95228": [
+"Vaisala RS41",
+"Vaisala RS41"
+],
+"aa48b40c45f8": [
+"ADS-B (extended squitter)",
+"ADS-B (extended squitter)"
+],
+"aa4b27d555e4": [
+"612",
+"612"
+],
+"aa5307512b70": [
+"Alphabet Baudot ITA2 (jeu LTRS)",
+"Алфавит Бодо ITA2 (набор LTRS)"
+],
+"aa539be9f371": [
+"Valeurs calculées pour des brins dans l'air, à vérifier à l'analyseur : un tube épais ou un fil isolé raccourcit la longueur de quelques pourcents. Ces plans sont des classiques de radioamateur calculés de mémoire : contrôle l'unun et le point de prise du J-pole sur un schéma fiable avant tout usage en émission.",
+"Значения рассчитаны для элементов в воздухе, проверь анализатором: толстая труба или изолированный провод укорачивает длину на несколько процентов. Эти чертежи — радиолюбительская классика, рассчитанная по памяти: проверь унун и точку отвода J-pole по надёжной схеме перед любым использованием на передачу."
+],
+"aa578c603661": [
+"Fax météo sur le waterfall : 1500 Hz pour le noir, 2300 Hz pour le blanc (simulation, fiche 6).",
+"Метеофакс в водопаде: 1500 Гц для чёрного, 2300 Гц для белого (моделирование, лист 6)."
+],
+"aa5c0678bdf4": [
+"2<super>8</super>",
+"2<super>8</super>"
+],
+"aa70f1b6621c": [
+"<b>Traiter l'antenne Bluetooth</b> : sous la <b>zone de l'antenne Bluetooth</b> de la carte, <b>surélève-la d'environ 0,5 à 1 mm</b> avec un isolant (mousse adhésive, ruban d'électricien). <b>But</b> : éviter que l'antenne soit trop proche du circuit du dessous, ce qui affaiblirait fortement le signal Bluetooth.",
+"<b>Обработать Bluetooth-антенну</b>: под <b>зоной Bluetooth-антенны</b> платы <b>подними её примерно на 0,5 - 1 мм</b> изолятором (клейкий поролон, изолента). <b>Цель</b>: чтобы антенна не была слишком близко к плате под ней, что сильно ослабило бы сигнал Bluetooth."
+],
+"aa7eebedb9ef": [
+"144,200 (appel SSB) · 144,300 · 144,390 (APRS, États-Unis) · 146,520 (appel FM)",
+"144,200 (вызов SSB) · 144,300 · 144,390 (APRS, США) · 146,520 (вызов FM)"
+],
+"aa86f5894900": [
+"<b>Température</b> : une sonde NTC 10 kΩ collée sur les cellules, lue par un petit afficheur ou un microcontrôleur (comme l'ESP32 de la fiche DIY13). Elle sert à repérer un échauffement anormal. Repères : en charge, au-delà de 45 °C, stoppe ; en décharge, au-delà de 60 °C, stoppe ; pas de charge en dessous de 0 °C (valeurs usuelles, à vérifier sur la fiche des cellules).",
+"<b>Температура</b>: датчик NTC 10 кОм, приклеенный к элементам, читаемый маленьким индикатором или микроконтроллером (как ESP32 с листа DIY13). Он служит, чтобы заметить ненормальный нагрев. Ориентиры: при зарядке выше 45 °C — остановка; при разряде выше 60 °C — остановка; не заряжать ниже 0 °C (обычные значения, проверь в техническом описании элементов)."
+],
+"aa93f9fea4a6": [
+"RXD (entrée du module)",
+"RXD (вход модуля)"
+],
+"aa9644815eb5": [
+"FREQ / MEM",
+"FREQ / MEM"
+],
+"aa983e2d0caa": [
+"PMR446 : 446,0 - 446,2 MHz (FM) ; CB 27 MHz",
+"PMR446: 446,0 - 446,2 МГц (FM); CB 27 МГц"
+],
+"aa9b998e55c1": [
+"≈ 67 h",
+"≈ 67 h"
+],
+"aaa00873d8b7": [
+"Points à souder",
+"Точки пайки"
+],
+"aaa029e6a255": [
+"Détails",
+"Подробности"
+],
+"aaa2c43cb7f6": [
+"406,0 - 406,1 MHz (canaux de balises vers 406,025 - 406,076 MHz)",
+"406,0 - 406,1 МГц (каналы маяков около 406,025 - 406,076 МГц)"
+],
+"aaa3541694c2": [
+"Bande UHF 225 - 400 MHz en AM : exercices, patrouilles, ravitaillement en vol, bases aériennes. Les fréquences sont publiées dans l'AIP militaire et dans des bases d'amateurs d'écoute.",
+"Диапазон UHF 225 - 400 МГц в AM: учения, патрулирование, дозаправка в воздухе, авиабазы. Частоты публикуются в военном AIP и в базах данных любителей прослушивания."
+],
+"aaade73176a6": [
+"<b>Lancer AirCopy</b> : radio éteinte, tiens <b>PTT + touche latérale 2</b> et allume ; relâche quand l'écran AirCopy apparaît. Fais-le sur les deux radios.",
+"<b>Запустить AirCopy</b>: на выключенной рации удерживай <b>PTT + боковую клавишу 2</b> и включи; отпусти, когда появится экран AirCopy. Сделай это на обеих рациях."
+],
+"aaae14f4bce0": [
+"<b>Envoyer du DTMF</b> : PTT + une touche envoie le chiffre en émission ; menus <b>UPCode</b> et <b>DWCode</b> (codes envoyés au début et à la fin de l'émission), <b>PTT ID</b> (quand les envoyer), <b>D ST</b> (les entendre soi-même), <b>D Prel</b> (délai avant les tons).",
+"<b>Отправлять DTMF</b>: PTT + клавиша отправляет цифру на передачу; меню <b>UPCode</b> и <b>DWCode</b> (коды, отправляемые в начале и в конце передачи), <b>PTT ID</b> (когда их отправлять), <b>D ST</b> (слышать их самому), <b>D Prel</b> (задержка перед тонами)."
+],
+"aaaed9e5b416": [
+"Side Btn Iambic Reversed",
+"Side Btn Iambic Reversed"
+],
+"aab189c4de80": [
+"Q1015",
+"Q1015"
+],
+"aabf8d32384f": [
+"Voix marine puis « bip-bip » aigu et rapide",
+"Морской голос, затем высокое и быстрое «бип-бип»"
+],
+"aabfc88c7e34": [
+"1633 Hz",
+"1633 Hz"
+],
+"aad5c2107abb": [
+"<b><font name=\"DVM\">d</font></b> <font size=\"5.6\" color=\"#6B6B7B\">100</font>",
+"<b><font name=\"DVM\">d</font></b> <font size=\"5.6\" color=\"#6B6B7B\">100</font>"
+],
+"aad980f70649": [
+"FT140-43 ou FT240-43",
+"FT140-43 или FT240-43"
+],
+"aadadf9ea8d4": [
+"156.02500 – 159.22500",
+"156.02500 – 159.22500"
+],
+"aadbc854efff": [
+"Sources : Signal Identification Wiki (« Automatic Link Establishment (2G ALE) ») ; HFLink (canaux radioamateur) ; VE3KBR (« HF ALE »). Consultés le 7 novembre 2026.",
+"Источники: Signal Identification Wiki («Automatic Link Establishment (2G ALE)»); HFLink (радиолюбительские каналы); VE3KBR («HF ALE»). Просмотрено 7 ноября 2026."
+],
+"aadf4266f5b4": [
+"•—•••",
+"•—•••"
+],
+"aadfa4f74a96": [
+"<b><font name=\"DVM\">D</font></b> <font size=\"5.6\" color=\"#6B6B7B\">68</font>",
+"<b><font name=\"DVM\">D</font></b> <font size=\"5.6\" color=\"#6B6B7B\">68</font>"
+],
+"aae123f44768": [
+"77,0",
+"77,0"
+],
+"aaf9054538aa": [
+"Installation de la carte ondes courtes et Bluetooth IOTCU V1.2B / V2.0B dans l'UV-K1 (K1, K17), traduite du chinois",
+"Установка коротковолновой и Bluetooth-платы IOTCU V1.2B / V2.0B в UV-K1 (K1, K17), перевод с китайского"
+],
+"aafa16029f52": [
+"Désactive la tonalité locale si le firmware le permet",
+"Выключает местный тон, если прошивка это позволяет"
+],
+"aafb5bf6503f": [
+"Allons-y. Commençons par le réflecteur.",
+"Приступим. Начнём с рефлектора."
+],
+"ab0d3c11b6d6": [
+"Ce qu'il montre",
+"Что он показывает"
+],
+"ab11daa5e4d7": [
+"10-22",
+"10-22"
+],
+"ab1200d27a7d": [
+"3. Lis la radio avec <b>Quansheng → UV-K1 / UV-K5 V3 GOGUFW Messenger</b>.",
+"3. Прочитай рацию через <b>Quansheng → UV-K1 / UV-K5 V3 GOGUFW Messenger</b>."
+],
+"ab26502a73c0": [
+"Lampe",
+"Фонарик"
+],
+"ab28bd6a869d": [
+"Avec des NAND seuls (ou des NOR seuls), on peut construire toutes les autres portes",
+"Только из NAND (или только из NOR) можно построить все остальные вентили"
+],
+"ab2aa373d410": [
+"148,5 - 283,5 kHz (Europe : 153 - 279)",
+"148,5 - 283,5 кГц (Европа: 153 - 279)"
+],
+"ab2c4b63f569": [
+"Le code Morse d'identification (1020 Hz) du localizer",
+"Код Морзе идентификации (1020 Гц) курсового маяка"
+],
+"ab2f538d3d56": [
+"Identifier sa radio",
+"Идентифицировать свою рацию"
+],
+"ab2fe8991ae9": [
+"La mise à jour se fait par USB-C depuis un ordinateur, ou par Wi-Fi avec les firmwares qui le proposent (voir plus haut) ; les projets décrivent la marche à suivre dans leur documentation. Garde la configuration d'origine si le projet le propose.",
+"Обновление выполняется через USB-C с компьютера или через Wi-Fi с прошивками, которые это предлагают (см. выше); проекты описывают порядок действий в своей документации. Сохрани оригинальную конфигурацию, если проект это предлагает."
+],
+"ab354285a538": [
+"Préparer un plan de communication de crise",
+"Подготовить кризисный план связи"
+],
+"ab3a286b2277": [
+"Il n'y a pas de destinataire : tous les émetteurs (navires, stations de base, bouées) diffusent et tous les récepteurs à portée décodent. Les stations côtières relaient les données vers les centres de trafic ; les satellites en orbite basse captent les mêmes signaux au-dessus des océans.",
+"Адресата нет: все передатчики (суда, базовые станции, буи) вещают, а все приёмники в зоне досягаемости декодируют. Береговые станции ретранслируют данные в центры управления движением; спутники на низкой орбите ловят те же сигналы над океанами."
+],
+"ab3dad212ad4": [
+"mode Code Practice avec envoi optionnel par la lampe LED, exercices d'envoi et de copie d'indicatifs avec espacement Farnsworth ;",
+"режим Code Practice с опциональной отправкой светодиодным фонариком, упражнения на отправку и приём позывных с промежутками Farnsworth;"
+],
+"ab41d356db67": [
+"4.0.0 · 19 novembre 2026",
+"4.0.0 · 19 ноября 2026"
+],
+"ab48236c2017": [
+"chiffres : saisie",
+"цифры: ввод"
+],
+"ab546c237a66": [
+"Erreur",
+"Ошибка"
+],
+"ab55438845b0": [
+"<font name=\"DVM\">0111</font>",
+"<font name=\"DVM\">0111</font>"
+],
+"ab580f4c023d": [
+"<b>Antenne</b> : une antenne télescopique sur SMA suffit pour la radiodiffusion ; pour la BLU radioamateur, un long fil dehors fait beaucoup mieux (chapitre 10 du livre, fiches DIY01 à DIY10).",
+"<b>Антенна</b>: телескопической антенны на SMA хватит для вещания; для радиолюбительского SSB длинный провод снаружи даёт гораздо лучше (раздел 10 книги, листы DIY01 - DIY10)."
+],
+"ab698aba1419": [
+"Un souffle de fond qui monte et descend sur 24 heures, maximum quand le centre de la Voie lactée (Sagittaire) passe au sud",
+"Фоновый шум, нарастающий и спадающий за 24 часа, максимальный, когда центр Млечного Пути (Стрелец) проходит на юге"
+],
+"ab7224916a06": [
+"Ne pas ouvrir la radio",
+"Не открывать рацию"
+],
+"ab787e70cb48": [
+"Modulation et débit selon le type",
+"Модуляция и скорость в зависимости от типа"
+],
+"ab8050b83326": [
+"Un code Q suivi de « ? » est une question (QRZ ? = qui m'appelle ?). QNH, QFE, QFU, QDM et QDR sont des codes Q aéronautiques (fiche 14).",
+"Q-код, за которым следует «?», является вопросом (QRZ? = кто меня зовёт?). QNH, QFE, QFU, QDM и QDR — авиационные Q-коды (лист 14)."
+],
+"ab835c76b58f": [
+"NAVTEX : fiche 20",
+"NAVTEX: лист 20"
 ]
 }
