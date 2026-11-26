@@ -28598,5 +28598,445 @@
 "9f22d8eb6e47": [
 "Ouvre l'Historique directement sur la page MESSAGES.",
 "Открывает Историю сразу на странице MESSAGES."
+],
+"9f22f2308339": [
+"UV-K1 : résistances à retirer (à gauche) et fils à ajouter (à droite). Photos du manuel d'origine.",
+"UV-K1: резисторы, которые нужно снять (слева), и провода, которые нужно добавить (справа). Фото из оригинального руководства."
+],
+"9f29ccce3945": [
+"FGuide (touches de Falcon), FSystemInfos (informations système), FCatch 1.7 (capture des émetteurs proches, historique sauvegardé), <b>POCSAG Scan 2.1F</b> (messages de bipeurs à 1200 et 512 bauds sur une liste mémoire nommée POCSAG, journal dans l'historique, fiche 46), <b>FKeys</b> (réattribue les appuis longs et les touches F + du VFO), FMessage et FMessageOption (messagerie entre radios, à installer ensemble), FMorse (Morse à la lampe ou par radio), FirstAid (premiers secours ERC 2025, métronome de RCP), FSurvival (survie, balise SOS à la lampe). Elles se lancent par F + 5 dans Falcon ; dans ce menu, le numéro d'une application la choisit directement, comme dans F4HWN v7.",
+"FGuide (клавиши Falcon), FSystemInfos (системная информация), FCatch 1.7 (захват близких передатчиков, история сохраняется), <b>POCSAG Scan 2.1F</b> (сообщения пейджеров на 1200 и 512 Бод по списку памяти с названием POCSAG, журнал в истории, лист 46), <b>FKeys</b> (переназначает долгие нажатия и клавиши F + VFO), FMessage и FMessageOption (обмен сообщениями между рациями, устанавливать вместе), FMorse (морзянка фонариком или по радио), FirstAid (первая помощь ERC 2025, метроном СЛР), FSurvival (выживание, маяк SOS фонариком). Они запускаются через F + 5 в Falcon; в этом меню номер приложения выбирает его сразу, как в F4HWN v7."
+],
+"9f29e0655441": [
+"soudures étanches",
+"герметичные пайки"
+],
+"9f2b37d7e81e": [
+"50,110 (DX) · 50,313 (FT8)",
+"50,110 (DX) · 50,313 (FT8)"
+],
+"9f2ba0054fd5": [
+"Réglage : 144,800 MHz en FM étroite, squelch bas, volume moyen. Un volume trop fort sature l'entrée du TNC.",
+"Настройка: 144,800 МГц в узкой FM, низкий squelch, средняя громкость. Слишком большая громкость перегружает вход TNC."
+],
+"9f3ae03791c7": [
+"Nível intermédio",
+"Средний уровень"
+],
+"9f3eacdb2dd9": [
+"Cutler (États-Unis) · Exmouth (Australie)",
+"Cutler (США) · Exmouth (Австралия)"
+],
+"9f43627b7ae3": [
+"<b>F8 – Bandes</b> : balaye les plages définies dans les bandes, réglables dans CHIRP ou dans les canaux.",
+"<b>F8 – Диапазоны</b>: сканирует промежутки, заданные в диапазонах, настраиваемых в CHIRP или в каналах."
+],
+"9f43bbd48411": [
+"Dans Copy Callsigns, active ou coupe l'espacement automatique.",
+"В Copy Callsigns включает или выключает автоматические промежутки."
+],
+"9f45f6f7ab75": [
+"3,55",
+"3,55"
+],
+"9f4b309be0f4": [
+"<b>Choisis la bonne variante</b> : une version OSPI ou QSPI selon la mémoire PSRAM de ton ESP32-S3 (la page Settings → About indique une PSRAM non nulle si la variante est la bonne). La variante « lilygo-t-embed » ne convient qu'au Lilygo T-Embed : sur un autre appareil, elle peut l'abîmer.",
+"<b>Выбери правильный вариант</b>: версию OSPI или QSPI в зависимости от памяти PSRAM твоего ESP32-S3 (страница Settings → About показывает ненулевую PSRAM, если вариант правильный). Вариант «lilygo-t-embed» подходит только для Lilygo T-Embed: на другом устройстве он может его повредить."
+],
+"9f569d9b4a61": [
+"Respecter la loi, partout et toujours",
+"Соблюдать закон везде и всегда"
+],
+"9f5bf3f7f91c": [
+"Interdit l'émission quand le canal est occupé",
+"Запрещает передачу, когда канал занят"
+],
+"9f611b16f959": [
+"TPMS NA, TPMS NA2 (application des utilisateurs)",
+"TPMS NA, TPMS NA2 (пользовательское приложение)"
+],
+"9f6508771740": [
+"Fréquences civiles",
+"Гражданские частоты"
+],
+"9f670930ccbe": [
+"Combinaison",
+"Комбинация"
+],
+"9f68b20c7dd8": [
+"<b>Poudre de fer (T)</b> : faible perméabilité, très stable : bobines accordées, VFO, filtres. Le mélange 6 dérive le moins avec la température.",
+"<b>Железный порошок (T)</b>: низкая проницаемость, очень стабильный: настроенные катушки, VFO, фильтры. Смесь 6 меньше всего дрейфует с температурой."
+],
+"9f7491eee029": [
+"3. Sur la radio, démarre en « menu caché » en tenant PTT + latérale 1 à l'allumage, puis choisis <b>Reset → ALL</b> dans le menu et laisse-la redémarrer. Cela efface l'ancienne organisation ; la calibration n'est pas touchée.",
+"3. На рации запусти «скрытое меню», удерживая PTT + боковую 1 при включении, затем выбери <b>Reset → ALL</b> в меню и дай ей перезапуститься. Это стирает старую организацию; калибровка не затрагивается."
+],
+"9f83f9ff0baa": [
+"Variante pour l'ADS-B (1090 MHz) : brin de 6,5 cm, radiaux de 7 cm, sur un morceau de circuit imprimé ou une plaque de métal.",
+"Вариант для ADS-B (1090 МГц): штырь 6,5 см, радиалы 7 см, на куске печатной платы или металлической пластине."
+],
+"9f8dec1a953a": [
+"Projet d'Armel (F4HWN) et muzkr pour UV-K1 et UV-K5 V3.",
+"Проект Armel (F4HWN) и muzkr для UV-K1 и UV-K5 V3."
+],
+"9f9146b84653": [
+"Coupe la batterie pendant le transport",
+"Отключает батарею при транспортировке"
+],
+"9f9c11a3765b": [
+"BPSK 1200 symboles/s (600 bit/s de données), TDM",
+"BPSK 1200 символов/с (600 бит/с данных), TDM"
+],
+"9f9f87a9e22f": [
+"Si l'un des deux tests reste muet, <b>arrête</b> : prends des photos nettes des soudures et cherche l'erreur avant d'aller plus loin. Si la radio dit que le Si4732 n'a pas pu se charger, éteins et rallume ; s'il reste muet, vérifie le modèle de radio choisi dans le menu caché (fiche K15).",
+"Если одна из двух проверок остаётся немой, <b>остановись</b>: сделай чёткие фото паек и ищи ошибку, прежде чем идти дальше. Если рация говорит, что Si4732 не удалось загрузить, выключи и включи; если он по-прежнему молчит, проверь модель рации, выбранную в скрытом меню (лист K15)."
+],
+"9fa6ca1133ad": [
+"2400 bit/s (AM, MSK)",
+"2400 bit/s (AM, MSK)"
+],
+"9fa7862e5e37": [
+"Tons audio",
+"Аудиотоны"
+],
+"9fb1d454faf5": [
+"Décodeur sur l'ordinateur (fldigi, WSJT-X, Direwolf)",
+"Декодер на компьютере (fldigi, WSJT-X, Direwolf)"
+],
+"9fba11444497": [
+"3 : AGC",
+"3: AGC"
+],
+"9fc158acc43f": [
+"Bruit : change la largeur (6) ou active le silencieux doux ; son déformé sur une station forte : baisse le gain (*).",
+"Шум: измени ширину (6) или включи мягкий squelch; искажённый звук на сильной станции: уменьши усиление (*)."
+],
+"9fc6fa67f2a4": [
+"0x03",
+"0x03"
+],
+"9fc816e60e0c": [
+"Afficher et piloter la radio sur un Cardputer ou une tablette Tab5, et lui donner une position GPS",
+"Показывать рацию и управлять ею на Cardputer или планшете Tab5 и давать ей позицию GPS"
+],
+"9fcedc1d15fc": [
+"<b>Le signal.</b> Au lieu d'une tonalité continue comme le CTCSS, la radio envoie sous la voix un mot de 23 bits répété sans arrêt, à 134,4 bits par seconde. À la fin, une tonalité de 134,4 Hz ferme le squelch sans bruit. <b>Waterfall.</b> Vu dans le son du récepteur FM : une bande irrégulière tout en bas, sous 300 Hz, et un ronflement sourd si le filtre de la radio le laisse passer (fiche 10).",
+"<b>Сигнал.</b> Вместо непрерывного тона, как CTCSS, рация отправляет под голосом 23-битное слово, непрерывно повторяющееся, на 134,4 бита в секунду. В конце тон 134,4 Гц закрывает squelch без шума. <b>Водопад.</b> В звуке FM-приёмника: неровная полоса в самом низу, ниже 300 Гц, и глухое гудение, если фильтр рации его пропускает (лист 10)."
+],
+"9fcf7d24393a": [
+"Principe : se rapprocher par comparaison",
+"Принцип: приближаться сравнением"
+],
+"9fd17997ddd7": [
+"Autres sorties : csv, influx, kv, syslog, http. Le décodeur générique -X permet de décrire soi-même un protocole simple.",
+"Другие выходы: csv, influx, kv, syslog, http. Общий декодер -X позволяет самому описать простой протокол."
+],
+"9fd1e73822a6": [
+"Avec UV Studio (fiche 8), radio allumée sous Fusion : page Apps, onglet Catalog (recherche et catégories), Install ; ou un fichier .app local. 64 emplacements, que UV Studio range, renumérote et vide. <b>Les applications sont liées à la version du firmware</b> : après une mise à jour, réinstalle celles de la même version (49 applications officielles avec la v7.0.0).",
+"С UV Studio (лист 8), рация включена под Fusion: страница Apps, вкладка Catalog (поиск и категории), Install; или локальный файл .app. 64 слота, которые UV Studio упорядочивает, перенумеровывает и очищает. <b>Приложения привязаны к версии прошивки</b>: после обновления переустанови приложения той же версии (49 официальных приложений с v7.0.0)."
+],
+"9fd96fdfe8b3": [
+"-31",
+"-31"
+],
+"9fda7948124c": [
+"640 x 496",
+"640 x 496"
+],
+"9fe2443a3e5a": [
+"Vis M4 × 24 mm et écrous M4",
+"Винты M4 × 24 мм и гайки M4"
+],
+"9fe6f1dc72d7": [
+"<b>FM</b> : marine, radioamateur VHF/UHF, PMR, radiosondes (FM étroite). <b>AM</b> : aviation civile et militaire, radiodiffusion, CB. <b>LSB / USB</b> : HF radioamateur et utilitaires (LSB sous 10 MHz, USB au-dessus), tous les modes numériques en USB. <b>CW</b> : Morse.",
+"<b>FM</b>: морской, любительский VHF/UHF, PMR, радиозонды (узкая FM). <b>AM</b>: гражданская и военная авиация, вещание, CB. <b>LSB / USB</b>: любительский и служебный HF (LSB ниже 10 МГц, USB выше), все цифровые режимы в USB. <b>CW</b>: морзянка."
+],
+"9fe8075e9347": [
+"Mesures publiées",
+"Опубликованные измерения"
+],
+"9fec013a257e": [
+"Condensateur variable, bobines, barre de ferrite, haut-parleur, potentiomètres",
+"Переменный конденсатор, катушки, ферритовый стержень, громкоговоритель, потенциометры"
+],
+"9ff19c30c6fc": [
+"<b><font name=\"DVM\">e</font></b> <font size=\"5.6\" color=\"#6B6B7B\">101</font>",
+"<b><font name=\"DVM\">e</font></b> <font size=\"5.6\" color=\"#6B6B7B\">101</font>"
+],
+"9ff5c222ead8": [
+"F Lock",
+"F Lock"
+],
+"9ff71867b179": [
+"Usages : rejoindre un groupe dont on ne connaît pas le canal, copier une fréquence depuis une autre radio, vérifier la fréquence qu'utilise un PMR, une télécommande ou un babyphone.",
+"Применение: присоединиться к группе, канал которой неизвестен, скопировать частоту с другой рации, проверить, какую частоту использует PMR, пульт или радионяня."
+],
+"9ffa002e5113": [
+"Trafic d'urgence",
+"Аварийный трафик"
+],
+"a003658c5a2b": [
+"<b>3.</b> <b>Quoi</b> : nature de la détresse (blessé, perdu, incendie, panne), aide demandée, nombre de personnes.",
+"<b>3.</b> <b>Что</b>: характер бедствия (ранен, заблудился, пожар, поломка), нужная помощь, количество людей."
+],
+"a019f9073462": [
+"Sifflements (whistlers)",
+"Свисты (whistlers)"
+],
+"a01fe99cba4b": [
+"QTC",
+"QTC"
+],
+"a0265a1c885a": [
+"5 : vitesse de décroissance",
+"5: скорость спада"
+],
+"a027ce2404c8": [
+"3568,6",
+"3568,6"
+],
+"a028792be07a": [
+"M5Stack et K1Viewer : un écran déporté",
+"M5Stack и K1Viewer: вынесенный экран"
+],
+"a02cc48e68dd": [
+"Ballons météo : réception et suivi à 400 - 406 MHz",
+"Метеозонды: приём и слежение на 400 - 406 МГц"
+],
+"a02fbffa2819": [
+"Sous-marins : radio VLF et ELF, ZEVS, HWU",
+"Подводные лодки: радио VLF и ELF, ZEVS, HWU"
+],
+"a03462cecd54": [
+"Écrou et butée sur le tube.",
+"Гайка и упор на трубе."
+],
+"a0392844461d": [
+"Comparer l'énergie des tons entre eux et au bruit, avec un seuil adaptatif",
+"Сравнивать энергию тонов между собой и с шумом, с адаптивным порогом"
+],
+"a03ded298e2f": [
+"Passe à la liste mémoire suivante / précédente, puis à NONE (sans liste), MONI (Monitor) et BAND (mémoires de bande).",
+"Переходит к следующему / предыдущему списку памяти, затем к NONE (без списка), MONI (Monitor) и BAND (ячейки диапазона)."
+],
+"a03f4032adbf": [
+"<font name=\"DVM\">1110</font>",
+"<font name=\"DVM\">1110</font>"
+],
+"a0456c41846f": [
+"TPMS EU 0.3",
+"TPMS EU 0.3"
+],
+"a049cb248de7": [
+"Australie",
+"Австралия"
+],
+"a04d0674fe6b": [
+"-67",
+"-67"
+],
+"a061397690d9": [
+"Protège la face du disque",
+"Защищает поверхность диска"
+],
+"a0650eae090a": [
+"Bouton de vêtement",
+"Пуговица от одежды"
+],
+"a06a4ad2f9db": [
+"Durée du rétroéclairage après l'appui d'une touche.",
+"Длительность подсветки после нажатия клавиши."
+],
+"a06b323afbbd": [
+"Suit le décalage Doppler d'un satellite (ISS…) ou d'un avion et recentre l'accord tout seul pendant le passage, à partir de l'heure de lever, de la durée, de l'élévation maximale et de l'altitude (fiche 38). Réception seule ; accord à ±2 MHz du VFO. Source et licence : github.com/MarcBoettinger/uv-k1-k5v3_Doppler.",
+"Следит за доплеровским сдвигом спутника (МКС…) или самолёта и сам перецентрирует настройку во время пролёта по времени восхода, длительности, максимальному углу подъёма и высоте (лист 38). Только приём; настройка в пределах ±2 МГц от VFO. Источник и лицензия: github.com/MarcBoettinger/uv-k1-k5v3_Doppler."
+],
+"a06dc320e268": [
+"<b>Découplage</b> : un 100 nF au plus près de chaque circuit intégré, plus 10 à 100 µF sur l'alimentation, évite les ronflements et les oscillations.",
+"<b>Развязка</b>: 100 нФ как можно ближе к каждой микросхеме плюс 10 - 100 мкФ на питании предотвращают гудение и самовозбуждение."
+],
+"a06f68c9f00c": [
+"Classes C, M, X (satellites GOES) ; échelle R de la NOAA : R1 = M1, R3 = X1",
+"Классы C, M, X (спутники GOES); шкала R NOAA: R1 = M1, R3 = X1"
+],
+"a08007d8f3e0": [
+"Zone de transition jour-nuit autour de la Terre (le terminateur)",
+"Переходная зона дня и ночи вокруг Земли (терминатор)"
+],
+"a088581f551d": [
+"Enregistre le préréglage en cours.",
+"Сохраняет текущий пресет."
+],
+"a08cd332dfc0": [
+"Niveau 0 dB de compression à l'émission : point de départ de la compression.",
+"Уровень 0 дБ компрессии на передачу: точка начала компрессии."
+],
+"a091e3aada7f": [
+"Préamplificateur et filtre, antenne dégagée, clé éloignée de l'ordinateur",
+"Предусилитель и фильтр, открытая антенна, донгл далеко от компьютера"
+],
+"a09276d3d5fc": [
+"<b>Courbe.</b> La force de la porteuse suit le son : la courbe « gonfle » et « dégonfle ». <b>Waterfall.</b> Un trait fixe au centre (la porteuse), avec deux bandes latérales identiques de chaque côté. Environ 6 à 9 kHz de large. Radio en ondes courtes et petites ondes, aviation (fiches 12 et 14).",
+"<b>Кривая.</b> Сила несущей следует за звуком: кривая «надувается» и «сдувается». <b>Водопад.</b> Неподвижная чёрточка в центре (несущая), с двумя одинаковыми боковыми полосами с каждой стороны. Ширина около 6 - 9 кГц. Вещание на коротких и средних волнах, авиация (листы 12 и 14)."
+],
+"a0a4a8a29f40": [
+"Spectre et Sentinel (LIST, BAND, RANGE), cascade et zoom, historique de 200 détections, page MESSAGES (32 derniers messages FMessage), veille Full Watch (A, B et 4 canaux prioritaires) et Multilist Watch, mode Falcon discret, VOX, radio FM. Guide utilisateur complet (version française d'origine) : fiche M04.",
+"Спектр и Sentinel (LIST, BAND, RANGE), водопад и зум, история 200 обнаружений, страница MESSAGES (32 последних сообщения FMessage), дежурство Full Watch (A, B и 4 приоритетных канала) и Multilist Watch, незаметный режим Falcon, VOX, FM-радио. Полное руководство пользователя (оригинальная французская версия): лист M04."
+],
+"a0a582efbc5d": [
+"Reprise",
+"Восстановление"
+],
+"a0ac0c3b9304": [
+"Éteindre",
+"Выключить"
+],
+"a0ae36f09728": [
+"R4, R5, C4",
+"R4, R5, C4"
+],
+"a0b1a2975155": [
+"Détresse imprimante MF",
+"Бедствие, MF-телетайп"
+],
+"a0b2e2158c32": [
+"UV-K1 (Si4732) : USB sur la fréquence annoncée moins 1,9 kHz ; audio vers fldigi (WEFAX 576 et 288), MultiPSK, Black Cat HF Weather Fax (iOS) ou HF Weather Fax (Android).",
+"UV-K1 (Si4732): USB на объявленной частоте минус 1,9 кГц; аудио в fldigi (WEFAX 576 и 288), MultiPSK, Black Cat HF Weather Fax (iOS) или HF Weather Fax (Android)."
+],
+"a0bdad926fce": [
+"Décodeurs",
+"Декодеры"
+],
+"a0cc4d3d6268": [
+"Notes personnelles (module utilisé, antenne, essais de position)",
+"Личные заметки (использованный модуль, антенна, попытки расположения)"
+],
+"a0d04378f379": [
+"365",
+"365"
+],
+"a0d6dd149e95": [
+"Saut de ligne",
+"Перевод строки"
+],
+"a0dc918e6b2a": [
+"120 m",
+"120 m"
+],
+"a0e5c73da2c3": [
+"Verticale quart d'onde",
+"Четвертьволновая вертикальная"
+],
+"a1054897f6da": [
+"analyse de quelques tons",
+"анализ нескольких тонов"
+],
+"a1176e25804a": [
+"Indication par la lampe en réception · rétroéclairage constant",
+"Индикация лампой на приёме · постоянная подсветка"
+],
+"a1272a29e176": [
+"0,52 µH",
+"0,52 µH"
+],
+"a12914a607d1": [
+"UV-K1, UV-K5 V3, testé sur UV-K1(8)",
+"UV-K1, UV-K5 V3, проверено на UV-K1(8)"
+],
+"a129ea51845b": [
+"Ligne A à l'est (40° E puis 60° E), ligne B à l'ouest (10° O puis 20° O). L'Iran est exclu.",
+"Линия A на востоке (40° E, затем 60° E), линия B на западе (10° W, затем 20° W). Иран исключён."
+],
+"a12a82a96a85": [
+"HF, au lever et au coucher du Soleil, et sur les longues distances",
+"HF, на рассвете и закате и на больших расстояниях"
+],
+"a12ae57aa7c0": [
+"0,5 W, antenne fixe, pas de relais",
+"0,5 Вт, фиксированная антенна, без ретрансляторов"
+],
+"a12b9b9c40cd": [
+"F + gauche / droite : seuil de squelch en dBm (SQLSCN)",
+"F + влево / вправо: порог squelch в дБм (SQLSCN)"
+],
+"a13752049f9f": [
+"<b>Rubrique R : Réglementation et émission (fiches R01 et R02)</b>, après le chapitre 10. <b>Elle dépend du pays</b> : licences, bandes libres, puissances et procédures changent d'un pays à l'autre ; elle décrit la France. Chacun est libre de la garder ou de la remplacer par celle de son pays ; les autres fiches n'en dépendent pas.",
+"<b>Рубрика R: регламент и передача (листы R01 и R02)</b>, после раздела 10. <b>Она зависит от страны</b>: лицензии, свободные диапазоны, мощности и процедуры отличаются от страны к стране; она описывает Францию. Каждый может оставить её или заменить рубрикой своей страны; другие листы от неё не зависят."
+],
+"a13c4c54e9a3": [
+"SDR + waterfall pour voir la forme",
+"SDR + водопад, чтобы увидеть форму"
+],
+"a13ed51809b2": [
+"Classe A",
+"Класс A"
+],
+"a142c6c72b33": [
+"ACARS par satellite",
+"ACARS через спутник"
+],
+"a15148ffb722": [
+"masse",
+"масса"
+],
+"a1535b72cf14": [
+"Aéroport, code OACI (Paris-Charles de Gaulle)",
+"Аэропорт, код ИКАО (Париж-Шарль-де-Голль)"
+],
+"a15583e8608d": [
+"Ø 25 mm, ≈ 450 mm",
+"Ø 25 mm, ≈ 450 mm"
+],
+"a15c415d5401": [
+"118,00000",
+"118,00000"
+],
+"a1618eb88a6f": [
+"<b>Écouter</b> : une carte son à 48 ou 96 kHz (elle va jusqu'à 24 ou 48 kHz) avec un fil de 10 à 30 m ou une boucle de 1 m, ou une clé SDR en échantillonnage direct (fiche 3), et un logiciel de spectre (SDR++, Spectrum Lab). Loin des alimentations à découpage : elles brouillent toute la bande (fiche 44).",
+"<b>Слушать</b>: звуковая карта на 48 или 96 кГц (она достаёт до 24 или 48 кГц) с проводом 10 - 30 м или рамкой 1 м, или SDR-донгл в режиме прямой дискретизации (лист 3) и программа спектра (SDR++, Spectrum Lab). Далеко от импульсных блоков питания: они забивают весь диапазон (лист 44)."
+],
+"a16211118fef": [
+"Courant, tension, puissance",
+"Ток, напряжение, мощность"
+],
+"a16b8c452721": [
+"PTT TOGGLE",
+"PTT TOGGLE"
+],
+"a16ba0e85e6c": [
+"Blindage de la partie LNA (cuivre relié à la masse).",
+"Экранирование части LNA (медь, соединённая с массой)."
+],
+"a16e2cb99b08": [
+"USB Port Iambic **",
+"USB Port Iambic **"
+],
+"a17258cb551e": [
+"10. Éditeurs (canal, liste, bande)",
+"10. Редакторы (канал, список, диапазон)"
+],
+"a1775268d092": [
+"21 078",
+"21 078"
+],
+"a1778b1456f9": [
+"-54",
+"-54"
+],
+"a17fd544b8bb": [
+"T50 avec fil de 0,4 mm : environ 57 spires",
+"T50 с проводом 0,4 мм: примерно 57 витков"
+],
+"a189709e6ee4": [
+"Canaux prioritaires vérifiés pendant le balayage",
+"Приоритетные каналы, проверяемые во время сканирования"
+],
+"a19733fbee66": [
+"Longueur d'onde (fiche 1)",
+"Длина волны (лист 1)"
+],
+"a1a420309c53": [
+"Installation de radiosonde_auto_rx",
+"Установка radiosonde_auto_rx"
 ]
 }
