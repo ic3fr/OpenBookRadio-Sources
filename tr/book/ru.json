@@ -24638,5 +24638,445 @@
 "8813fe03d430": [
 "QRK",
 "QRK"
+],
+"881cc8ccefe0": [
+"1,04 m",
+"1,04 m"
+],
+"88255d0ada89": [
+"N7SIX 7.6.13 : l'édition ApeXLabs lance les applications de Fusion (F + 7) ; KA50 et KA52 archivés, KA52M reste ; liste des applications OURO ; firmware IOTCU 6.3.0 b02 dans le pack",
+"N7SIX 7.6.13: редакция ApeXLabs запускает приложения Fusion (F + 7); KA50 и KA52 в архиве, KA52M остаётся; список приложений OURO; прошивка IOTCU 6.3.0 b02 в пакете"
+],
+"88390ad7b062": [
+"CW 10 100-10 130 · numérique 10 130-10 150",
+"CW 10 100-10 130 · цифровые 10 130-10 150"
+],
+"8844ff00d27c": [
+"Réglages d'usine : F1 bref = ScanLst Up, F1 long = MONITOR, F2 bref = ScanLst Dw, F2 long = RXMOD, M Long = FLASHLIGHT.",
+"Заводские настройки: F1 коротко = ScanLst Up, F1 долго = MONITOR, F2 коротко = ScanLst Dw, F2 долго = RXMOD, M Long = FLASHLIGHT."
+],
+"88539847f0b5": [
+"CPL (Ethernet par le secteur)",
+"PLC (Ethernet через электросеть)"
+],
+"88547be11308": [
+"664",
+"664"
+],
+"88568cbfc96b": [
+"En mode CW, le firmware décode ce qui est manipulé, ton propre envoi comme le Morse entendu en réception, et l'affiche sur la ligne du milieu de l'écran.",
+"В режиме CW прошивка декодирует манипулируемое — и твою собственную передачу, и морзянку, услышанную на приёме, — и показывает это в средней строке экрана."
+],
+"885768dd0b95": [
+"MESSENGER (application des utilisateurs)",
+"MESSENGER (пользовательское приложение)"
+],
+"8865a4c28387": [
+"boom ; le cœur passe dedans",
+"бум; сердце проходит внутри"
+],
+"887309d048be": [
+"26",
+"26"
+],
+"887ea64293b2": [
+"Une batterie et un câble pour l'ordinateur et le téléphone (fiches DIY16 et DIY17) ; la clé USB et sa copie dans deux endroits différents.",
+"Батарея и кабель для компьютера и телефона (листы DIY16 и DIY17); USB-флешка и её копия в двух разных местах."
+],
+"8883ecc6617c": [
+"446,03125",
+"446,03125"
+],
+"8886a675552a": [
+"ATT",
+"ATT"
+],
+"888e6ffe0e5b": [
+"Pièges et limites",
+"Ловушки и ограничения"
+],
+"888e82c7d19f": [
+"Quelques centaines de mètres du seuil",
+"Несколько сотен метров от порога"
+],
+"8892ee2b82c6": [
+"Verrouillage du clavier",
+"Блокировка клавиатуры"
+],
+"88a2f6d81fb3": [
+"boucle de 232 × 107 mm + tige de 336 mm",
+"петля 232 × 107 мм + стержень 336 мм"
+],
+"88ad914251fe": [
+"<b>Le signal</b> : deux paires de tonalités <b>jouées ensemble</b>, 1 s chacune, séparées de 0,2 s. Exemple : code « AB-CD » = tons A et B pendant 1 s, silence, puis C et D pendant 1 s.",
+"<b>Сигнал</b>: две пары тонов, <b>звучащих одновременно</b>, по 1 с каждая, разделённые паузой 0,2 с. Пример: код «AB-CD» = тоны A и B в течение 1 с, тишина, затем C и D в течение 1 с."
+],
+"88bfad9cfffe": [
+"F1",
+"F1"
+],
+"88c08f7506ff": [
+"—••—",
+"—••—"
+],
+"88c97ff95d2a": [
+"Batterie lithium de 1400 mAh fournie, un pack de 2500 mAh existe en option. Port USB-C : charge, programmation, KISS et CW selon le firmware.",
+"Литиевая батарея 1400 мА·ч в комплекте, опционально есть сборка 2500 мА·ч. Порт USB-C: зарядка, программирование, KISS и CW в зависимости от прошивки."
+],
+"88d15a1891a5": [
+"50 µs au Japon, Chine, Inde, Australie ; 75 µs en Corée",
+"50 мкс в Японии, Китае, Индии, Австралии; 75 мкс в Корее"
+],
+"88d24b96933a": [
+"ROS",
+"КСВ"
+],
+"88dad9a370e4": [
+"Capteurs 433 MHz : OOK",
+"Датчики 433 МГц: OOK"
+],
+"88dc31c855a7": [
+"Ouvre le squelch tant que la touche est maintenue.",
+"Открывает squelch, пока клавишу удерживают."
+],
+"88dc4a7fab67": [
+"Eberle Instat 868r1",
+"Eberle Instat 868r1"
+],
+"88dcb5a870f3": [
+"0,10",
+"0,10"
+],
+"88df76253cc6": [
+"Bandes radioamateur",
+"Любительские диапазоны"
+],
+"88e255396237": [
+"446,15625",
+"446,15625"
+],
+"88e4ddfd82d9": [
+"Keys Infos (sauf dans SCANRANGE).",
+"Keys Infos (кроме SCANRANGE)."
+],
+"88e599ec8b36": [
+"Dans cette position, l'antenne regarde le zénith, et le trépied se fixe presque comme un trépied ordinaire à 3 points.",
+"А вот в таком положении антенна смотрит в зенит, а схема фиксации штатива близка к обычной 3-х точечной."
+],
+"88e78a6fc3a9": [
+"circuit imprimé simple face FR-4, 1,6 mm",
+"односторонняя печатная плата FR-4, 1,6 мм"
+],
+"88e959737e40": [
+"téléphone connecté",
+"подключённый телефон"
+],
+"88f33af98afc": [
+"<b><font name=\"DVM\">)</font></b> <font size=\"5.6\" color=\"#6B6B7B\">41</font>",
+"<b><font name=\"DVM\">)</font></b> <font size=\"5.6\" color=\"#6B6B7B\">41</font>"
+],
+"88f90fdf5891": [
+"Les annexes ne se lisent pas sans le livre : elles y renvoient pour les bases. Le livre, lui, se lit seul.",
+"Приложения не читаются без книги: они отсылают к ней по основам. Книгу же можно читать отдельно."
+],
+"8902e8710ce3": [
+"Même plage que le CCIR, tons plus courts (Royaume-Uni)",
+"Тот же диапазон, что и CCIR, более короткие тоны (Великобритания)"
+],
+"891061986460": [
+"Interface plus intuitive (clic et double-clic), menus et accord plus logiques ; fichiers dans le dossier FIRMWARE",
+"Более интуитивный интерфейс (щелчок и двойной щелчок), более логичные меню и настройки; файлы в папке FIRMWARE"
+],
+"891a657a394a": [
+"Logos et catalogue des applications UV Studio",
+"Логотипы и каталог приложений UV Studio"
+],
+"892381c2a536": [
+"Position Mic-E",
+"Позиция Mic-E"
+],
+"892530bf7d9e": [
+"<b>Tic-tic régulier en ondes courtes</b> : ce sont des parasites internes (échanges du microcontrôleur, écran). Touche 4 : affichage figé ; # long : écran éteint, seule la carte travaille. En option, un blindage (feuille de cuivre ou d'aluminium) au-dessus du préamplificateur de la carte, <b>relié à la masse</b>.",
+"<b>Равномерное тик-тик на коротких волнах</b>: это внутренние помехи (обмен микроконтроллера, экран). Клавиша 4: зафиксированный вид; долгое #: экран выключен, работает только плата. Опционально — экран (медная или алюминиевая фольга) над предусилителем платы, <b>соединённый с массой</b>."
+],
+"89304ce3fe8e": [
+"double fiche K1 (3,5 + 2,5 mm, type Kenwood)",
+"двойной штекер K1 (3,5 + 2,5 мм, типа Kenwood)"
+],
+"893941798fc4": [
+"Comment fonctionne une antenne",
+"Как работает антенна"
+],
+"893ce57bbf72": [
+"SCR",
+"SCR"
+],
+"893ec0e618a9": [
+"Factory reset",
+"Factory reset"
+],
+"894187d91465": [
+"Rien ne se décode",
+"Ничего не декодируется"
+],
+"8945fda3d754": [
+"ISS (ARISS) lors d'événements SSTV ; passage de ~10 min, Doppler ±3,5 kHz",
+"МКС (ARISS) во время SSTV-событий; пролёт ~10 мин, Доплер ±3,5 кГц"
+],
+"894a8c2ae1c5": [
+"5 V",
+"5 V"
+],
+"894aa5db7e48": [
+"Sortie JSON avec niveau et numéro de protocole",
+"Вывод JSON с уровнем и номером протокола"
+],
+"894e4f54ed94": [
+"Tore conseillé",
+"Рекомендуемый тороид"
+],
+"894e61558f89": [
+"Parabole",
+"Парабола"
+],
+"89521ca49786": [
+"<b>FM</b> : recherche automatique de station, affichage du nom RDS, pas de 100 kHz en Europe (50 kHz possible selon le programme).",
+"<b>FM</b>: автоматический поиск станции, показ названия RDS, шаг 100 кГц в Европе (50 кГц возможно в зависимости от программы)."
+],
+"8955016a3c38": [
+"1 : W1 ou W12",
+"1: W1 или W12"
+],
+"895be994b50d": [
+"Réseau maillé LoRa : principe, rôles, réglages UE 868 MHz, mise en route",
+"Mesh-сеть LoRa: принцип, роли, настройки ЕС 868 МГц, запуск"
+],
+"895c2e0126a8": [
+"Variante de terrain : TarSat STE, la turnstile pliable",
+"Полевой вариант: TarSat STE, складной турникет"
+],
+"89606f1ea581": [
+"Schéma électrique",
+"Электрическая схема"
+],
+"8962da643b57": [
+"Balise Morse répétée de type ARDF sur le VFO d'émission choisi",
+"Повторяющийся маяк морзянкой типа ARDF на выбранном VFO передачи"
+],
+"8964844af2e0": [
+"UV Studio, mode DFU (fiche K03)",
+"UV Studio, режим DFU (лист K03)"
+],
+"8964b10e724e": [
+"Prise coaxiale",
+"Коаксиальное гнездо"
+],
+"8970c3317475": [
+"Pile",
+"Батарейка"
+],
+"897805c7aac3": [
+"Antenne, terre",
+"Антенна, заземление"
+],
+"898014653197": [
+"Change le VFO sélectionné A / B, sans effacer les priorités.",
+"Меняет выбранный VFO A / B, не стирая приоритетов."
+],
+"8980dc86c1e9": [
+"403",
+"403"
+],
+"89836a870e44": [
+"Frequency",
+"Frequency"
+],
+"8984f2f37644": [
+"Antennes télescopiques, prise SMA et accessoires SMA : liens Taobao dans le document d'origine.",
+"Телескопические антенны, гнездо SMA и аксессуары SMA: ссылки на Taobao в оригинальном документе."
+],
+"898a351e46a4": [
+"selon ta radio",
+"в зависимости от твоей рации"
+],
+"898a80898b4b": [
+"Fonctions F4HWN (UV-K5 V3 / UV-K1)",
+"Функции F4HWN (UV-K5 V3 / UV-K1)"
+],
+"89a05ceb98e7": [
+"Quitte sans enregistrer et émet.",
+"Выходит без сохранения и передаёт."
+],
+"89a172f239b6": [
+"Pourquoi le mode CW ?",
+"Зачем режим CW?"
+],
+"89a1979e0897": [
+"100,0",
+"100,0"
+],
+"89a7af567cf4": [
+"3,5 cm",
+"3,5 cm"
+],
+"89aa3d6b2faf": [
+"Liaisons, EME, balises",
+"Связь, EME, маяки"
+],
+"89af1dea1009": [
+"Seuil de squelch en dBm",
+"Порог squelch в дБм"
+],
+"89ba1adbe16b": [
+"JA2IGY",
+"JA2IGY"
+],
+"89bad38b54bd": [
+"F4HWN d'origine traduit en chinois, sans Si4732",
+"Оригинальный F4HWN, переведённый на китайский, без Si4732"
+],
+"89c380f7b906": [
+"Bande / usage",
+"Диапазон / использование"
+],
+"89c85becd40e": [
+"<font name=\"DVM\">x5</font>",
+"<font name=\"DVM\">x5</font>"
+],
+"89cdf09480e7": [
+"Balun, unun, choke",
+"Балун, унун, дроссель"
+],
+"89d760830848": [
+"R, résistance",
+"R, резистор"
+],
+"89d89e5773c4": [
+"1640",
+"1640"
+],
+"89d97747fa91": [
+"Flasher et régler CHIRP",
+"Прошить и настроить CHIRP"
+],
+"89e4743ee485": [
+"Partie de la fiche K16",
+"Часть листа K16"
+],
+"89eb54ab061e": [
+"<b><font name=\"DVM\">\\</font></b> <font size=\"5.6\" color=\"#6B6B7B\">92</font>",
+"<b><font name=\"DVM\">\\</font></b> <font size=\"5.6\" color=\"#6B6B7B\">92</font>"
+],
+"89fdcdee913f": [
+"Séquence de tons par cycles de 15 s",
+"Последовательность тонов циклами по 15 с"
+],
+"8a0063aa4301": [
+"Nouveau menu CWdisp : durée d'affichage du texte décodé de ton envoi après la fin de la manipulation : 1000 ms (comme avant), 5000 ms, 10000 ms ou Infinite. Même réglage dans CHIRP (contribution de frye).",
+"Новое меню CWdisp: длительность показа декодированного текста твоей передачи после окончания манипуляции: 1000 мс (как раньше), 5000 мс, 10000 мс или Infinite. Та же настройка в CHIRP (вклад frye)."
+],
+"8a09aa0b6b4e": [
+"Symboles électroniques : lire un schéma",
+"Электронные символы: читать схему"
+],
+"8a0e74816c62": [
+"Exemples (décodeur n°)",
+"Примеры (декодер №)"
+],
+"8a10bc02a1b1": [
+"Les essais montrent que cette entrée fonctionne mais qu'elle est très sensible aux perturbations de la radio elle-même pendant l'émission, à cause de la conception électrique de la masse du port USB : émission qui ne s'arrête plus après une touche, ou envoi occasionnel de l'autre contact. En cas d'émission bloquée, <b>maintiens EXIT</b> pour arrêter. Pour éviter le problème :",
+"Испытания показывают, что этот вход работает, но очень чувствителен к помехам самой рации при передаче из-за электрической конструкции массы порта USB: передача, которая не останавливается после нажатия, или случайная отправка другого контакта. Если передача заблокировалась, <b>удерживай EXIT</b>, чтобы остановить. Чтобы избежать проблемы:"
+],
+"8a12a315082a": [
+"10000",
+"10000"
+],
+"8a1536a8a496": [
+"<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a> à <a href=\"#39\" color=\"#1A5FB4\"><u>39</u></a>",
+"<a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a> - <a href=\"#39\" color=\"#1A5FB4\"><u>39</u></a>"
+],
+"8a1decdf30fd": [
+"Ce que ça change",
+"Что это меняет"
+],
+"8a205ddc60f3": [
+"Aimants cylindriques",
+"Цилиндрические магниты"
+],
+"8a2b49f12493": [
+"OFF / ON · un canal",
+"OFF / ON · один канал"
+],
+"8a2e5dcb3177": [
+"Point haut stratégique, avec parcimonie",
+"Стратегическая высота, умеренно"
+],
+"8a2e690cc1a6": [
+"Sondeur ionosphérique (chirp sounder)",
+"Ионозонд (chirp sounder)"
+],
+"8a2ebb397797": [
+"AFSK en VHF, APRS",
+"AFSK на VHF, APRS"
+],
+"8a3b820b8f37": [
+"5,24 m",
+"5,24 m"
+],
+"8a3c2440b7d0": [
+"100 baud",
+"100 Бод"
+],
+"8a3dee51e176": [
+"<b><font name=\"DVM\">$</font></b> <font size=\"5.6\" color=\"#6B6B7B\">36</font>",
+"<b><font name=\"DVM\">$</font></b> <font size=\"5.6\" color=\"#6B6B7B\">36</font>"
+],
+"8a4f63cabaf0": [
+"10 m - 1 m",
+"10 m - 1 m"
+],
+"8a5096918a3b": [
+"Lames de contact de relais téléphonique",
+"Контактные пластины телефонного реле"
+],
+"8a5991e796ad": [
+"Quelques kHz à quelques centaines de Hz",
+"От нескольких кГц до нескольких сотен Гц"
+],
+"8a5d84bad418": [
+"ADS-B",
+"ADS-B"
+],
+"8a6747dbebaa": [
+"137 MHz",
+"137 MHz"
+],
+"8a685798f374": [
+"<b>⚠</b> Pour la V2.0B, <b>ne mets pas d'adhésif double face</b> sous la petite carte : le résultat est moins bon, car l'adhésif augmente l'écart entre les deux cartes et les fuites de rayonnement.",
+"<b>⚠</b> Для V2.0B <b>не клей двусторонний скотч</b> под маленькую плату: результат хуже, потому что скотч увеличивает расстояние между двумя платами и утечки излучения."
+],
+"8a69289d15cb": [
+"USB Port Handkey **",
+"USB Port Handkey **"
+],
+"8a6dfdab85c1": [
+"Historique du suivi",
+"История слежения"
+],
+"8a7376eef593": [
+"QRI",
+"QRI"
+],
+"8a74b1db6088": [
+"E : Urgence",
+"E: Аварийный (Emergency)"
+],
+"8a79248494b8": [
+"<b>FGuide</b> : guide de toutes les touches et raccourcis de Falcon, dans une app",
+"<b>FGuide</b>: справочник всех клавиш и сокращений Falcon в приложении"
+],
+"8a798c7e374a": [
+"affecter RF LOG à une touche latérale",
+"назначить RF LOG боковой клавише"
 ]
 }
