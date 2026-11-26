@@ -878,5 +878,445 @@
 "04dadf6922d1": [
 "10-42",
 "10-42"
+],
+"04dec9f0dc8d": [
+"pack de Dim0s (KA52M), fichiers .bin seulement",
+"пакет Dim0s (KA52M), только файлы .bin"
+],
+"04df41dfef81": [
+"circuit imprimé FR-4, gravé pour la prise jack stéréo",
+"печатная плата FR-4, вытравленная под стереоразъём jack"
+],
+"04e13e09fd17": [
+"Pas de fréquence (en kHz).",
+"Шаг частоты (в кГц)."
+],
+"04eb6381c1c6": [
+"AFSK : 1200 Hz (mark) / 2200 Hz (space), 1200 bd, sur FM",
+"AFSK: 1200 Гц (mark) / 2200 Гц (space), 1200 Бод, поверх FM"
+],
+"04fadbd00280": [
+"Suivre les bateaux",
+"Следить за судами"
+],
+"04febb8b9bb5": [
+"4U1UN commence sur 14,100 MHz au début de chaque période de 3 minutes (00:00, 00:03…). Le tableau horaire complet est sur ncdxf.org.",
+"4U1UN начинает на 14,100 МГц в начале каждого 3-минутного периода (00:00, 00:03…). Полное расписание — на ncdxf.org."
+],
+"05037e1ae202": [
+"21,13 m",
+"21,13 m"
+],
+"05071d100e95": [
+"61 / 35,6 / 12,7",
+"61 / 35,6 / 12,7"
+],
+"050c6f197a2d": [
+"boucle 705 × 324 mm",
+"рамка 705 × 324 мм"
+],
+"052986b54d62": [
+"USB Port Iambic / Reversed",
+"USB Port Iambic / Reversed"
+],
+"053e4829edd5": [
+"Coule lentement pour ne pas piéger de bulles",
+"Заливай медленно, чтобы не образовались пузырьки"
+],
+"054339c4e44d": [
+"<font name=\"DVM\">x8</font>",
+"<font name=\"DVM\">x8</font>"
+],
+"0544a5cdb1f3": [
+"CAT II",
+"CAT II"
+],
+"054840dacd77": [
+"QRM",
+"QRM"
+],
+"055223557991": [
+"Android : TNC KISS par Bluetooth, USB ou TCP",
+"Android: KISS TNC через Bluetooth, USB или TCP"
+],
+"05522ef4725e": [
+"Spectre BAND / RANGE, touche 4 : centré sur la dernière réception de la session ; démarre au premier niveau plus étroit que la plage affichée, puis ±800 → ±50 kHz en boucle. ◄ / ► décalent la fenêtre, EXIT sort du zoom. Pas en LIST.",
+"Спектр BAND / RANGE, клавиша 4: центрируется на последнем приёме сеанса; начинает с первого уровня, более узкого, чем показанный диапазон, затем ±800 → ±50 кГц по кругу. ◄ / ► сдвигают окно, EXIT выходит из масштабирования. Не в LIST."
+],
+"055874bf2b82": [
+"Suite de 1 et 0 alternés",
+"Последовательность чередующихся 1 и 0"
+],
+"056132033067": [
+"<a href=\"#m01\" color=\"#1A5FB4\"><u>M01</u></a> à <a href=\"#m04\" color=\"#1A5FB4\"><u>M04</u></a>, <a href=\"#m07\" color=\"#1A5FB4\"><u>M07</u></a>",
+"<a href=\"#m01\" color=\"#1A5FB4\"><u>M01</u></a> - <a href=\"#m04\" color=\"#1A5FB4\"><u>M04</u></a>, <a href=\"#m07\" color=\"#1A5FB4\"><u>M07</u></a>"
+],
+"056994061211": [
+"J-pole : stub / radiateur / total",
+"J-pole: шлейф / излучатель / вместе"
+],
+"057bf1ce4019": [
+"taraud M2,5 ;",
+"метчик M2,5;"
+],
+"058264dc4844": [
+"30 listes de scan (au lieu de 25).",
+"30 списков сканирования (вместо 25)."
+],
+"05838703b0c0": [
+"Signe en haut de l'écran",
+"Знак в верхней части экрана"
+],
+"05841c7bb798": [
+"F + 7",
+"F + 7"
+],
+"0584e2cb5389": [
+"Commandes utiles",
+"Полезные команды"
+],
+"058818ff083b": [
+"Niveau",
+"Уровень"
+],
+"058cd23a7b1c": [
+"Interface LVGL, spectre et waterfall, commande par HTTP et Bluetooth, interface web sur la radio",
+"Интерфейс LVGL, спектр и водопад, управление через HTTP и Bluetooth, веб-интерфейс на рации"
+],
+"058f2f6ba98b": [
+"Chaque utilisateur choisit dans FMessOption une sonnerie d'appel parmi 17 mélodies, et un indicatif de deux lettres. PTT dans FMessage joue cette mélodie sur les ondes : les autres reconnaissent qui appelle.",
+"Каждый пользователь выбирает в FMessOption мелодию вызова из 17 мелодий и двухбуквенный позывной. PTT в FMessage воспроизводит эту мелодию в эфире: другие узнают, кто вызывает."
+],
+"059d10e811d3": [
+"S'arrête après 300 s",
+"Останавливается через 300 с"
+],
+"059e3745ee78": [
+"doc. v2.0 en ligne",
+"документация v2.0 онлайн"
+],
+"05a79f06cf3f": [
+":",
+":"
+],
+"05a8ea5382b9": [
+"122",
+"122"
+],
+"05aca7d9e9db": [
+"AUTO, très sensible",
+"AUTO, высокая чувствительность"
+],
+"05af09759712": [
+"<b>4 anneaux</b> : deux chiffres, le multiplicateur, la tolérance. Jaune, violet, rouge, or = 47 × 100 = <b>4,7 kΩ</b> à 5 %. Marron, noir, orange, or = <b>10 kΩ</b>.",
+"<b>4 полоски</b>: две цифры, множитель, допуск. Жёлтый, фиолетовый, красный, золотой = 47 × 100 = <b>4,7 кОм</b> с 5 %. Коричневый, чёрный, оранжевый, золотой = <b>10 кОм</b>."
+],
+"05b09066142e": [
+"<b><font name=\"DVM\">R</font></b> <font size=\"5.6\" color=\"#6B6B7B\">82</font>",
+"<b><font name=\"DVM\">R</font></b> <font size=\"5.6\" color=\"#6B6B7B\">82</font>"
+],
+"05b47469abe7": [
+"<b>Outils pour UV-K5 V3 / UV-K1</b> : UVTools2 d'Armel (armel.github.io/uvtools2) ou le Multi-firmware tool de n7six (n7six.github.io/UVTools) en mode K1 / K5 version 2. Les deux savent copier et restaurer la calibration.",
+"<b>Инструменты для UV-K5 V3 / UV-K1</b>: UVTools2 от Armel (armel.github.io/uvtools2) или Multi-firmware tool от n7six (n7six.github.io/UVTools) в режиме K1 / K5 версии 2. Оба умеют копировать и восстанавливать калибровки."
+],
+"05b4cb58fdef": [
+"<font size=\"6\">EM</font> <font size=\"5.6\" color=\"#6B6B7B\">25</font>",
+"<font size=\"6\">EM</font> <font size=\"5.6\" color=\"#6B6B7B\">25</font>"
+],
+"05c21bcc4574": [
+"varie avec la température",
+"меняется с температурой"
+],
+"05ceeb73f2d7": [
+"118,005",
+"118,005"
+],
+"05d453fecdfd": [
+"-62",
+"-62"
+],
+"05e66d14cf98": [
+"Fréquences QRP",
+"Частоты QRP"
+],
+"05f15e1de766": [
+"symboles IEC 60617, variantes US",
+"символы IEC 60617, американские варианты"
+],
+"05fd102676e9": [
+"<b>FCatch</b> : capture Close Call des émetteurs proches, avec tonalité, nom du canal, modes VHF/UHF et historique sauvegardé",
+"<b>FCatch</b>: захват Close Call близких передатчиков, с тоном, названием канала, режимами VHF/UHF и сохраняемой историей"
+],
+"06027fb66b23": [
+"145.800000",
+"145.800000"
+],
+"0605150e5b91": [
+"Sons de l'espace et radio naturelle",
+"Звуки космоса и естественное радио"
+],
+"0605693be88e": [
+"<b>Livre</b>",
+"<b>Книга</b>"
+],
+"060c329cd26e": [
+"<b>Courbe.</b> Un signal carré : sa fréquence et toutes ses harmoniques sortent en même temps. <b>Waterfall.</b> Un peigne de raies régulières qui dérivent ensemble, sur un fond de bruit : à chercher avec NOISE FIND ou un récepteur portable (fiche K16).",
+"<b>Кривая.</b> Прямоугольный сигнал: его частота и все гармоники выходят одновременно. <b>Водопад.</b> Гребёнка равномерных линий, дрейфующих вместе, на фоне шума: ищи её с помощью NOISE FIND или портативного приёмника (лист K16)."
+],
+"0612922278f6": [
+"<b><font name=\"DVM\">W</font></b> <font size=\"5.6\" color=\"#6B6B7B\">87</font>",
+"<b><font name=\"DVM\">W</font></b> <font size=\"5.6\" color=\"#6B6B7B\">87</font>"
+],
+"0618dc833b37": [
+"PTT ID",
+"PTT ID"
+],
+"061a76e6481a": [
+"La mélodie termine sa phrase en cours sans couper la dernière note. CALLTX n'ajoute ni le bip Roger normal ni la fin MDC.",
+"Мелодия заканчивает текущую фразу, не обрывая последнюю ноту. CALLTX не добавляет ни обычного сигнала Roger, ни завершения MDC."
+],
+"06215f6eb52f": [
+"Court : menu. Long : action « M Long » ; en scan, exclut le canal. En scan, garde le dernier canal trouvé",
+"Коротко: меню. Долго: действие «M Long»; во время сканирования исключает канал. Во время сканирования сохраняет последний найденный канал"
+],
+"0621b2cfc4f9": [
+"À la première utilisation d'un firmware <b>F4HWN v5</b>, allume la radio en tenant <b>PTT</b> et la <b>touche latérale 1</b> pour entrer dans le menu caché, <b>restaure tous les réglages d'usine</b> et choisis le bon <b>modèle de radio</b> (K1 ou K6), sinon la radio Si4732 ne fonctionne pas (voir la vidéo de démonstration).",
+"При первом использовании прошивки <b>F4HWN v5</b> включи рацию, удерживая <b>PTT</b> и <b>боковую клавишу 1</b>, чтобы войти в скрытое меню, <b>восстанови все заводские настройки</b> и выбери правильную <b>модель рации</b> (K1 или K6), иначе радио Si4732 не будет работать (см. демонстрационное видео)."
+],
+"062ac9691882": [
+"Comme une multiplication : un seul 0 donne 0. Deux interrupteurs en série",
+"Как умножение: один 0 даёт 0. Два выключателя последовательно"
+],
+"0632518dce5f": [
+"Tous les nœuds relaient (réglable)",
+"Все узлы ретранслируют (настраивается)"
+],
+"063c4ee5ba47": [
+"Un câble spécial USB-C vers TRS",
+"Специальный кабель USB-C – TRS"
+],
+"063f86d86f0e": [
+"Réglage du volume",
+"Регулировка громкости"
+],
+"0641fad52d9a": [
+"Niveau audio trop fort ou trop faible, bruit d'alimentation, décalage de fréquence",
+"Уровень звука слишком высокий или слишком низкий, шум питания, сдвиг частоты"
+],
+"064b24f9f199": [
+"Colonne",
+"Столбец"
+],
+"0654a028e5ae": [
+"NONE",
+"NONE"
+],
+"06576556d1ad": [
+"R",
+"R"
+],
+"065f8e41a20c": [
+"263",
+"263"
+],
+"06660953fc92": [
+"La BK4829 (VHF/UHF) et la BK1080 ou le Si4732 (FM, AM, ondes courtes) par des bus série, l'écran, le clavier, les LED, le haut-parleur, et le port USB-C (programmation, KISS, CW selon le firmware)",
+"BK4829 (VHF/UHF) и BK1080 или Si4732 (FM, AM, короткие волны) через последовательные шины, экран, клавиатура, светодиоды, динамик и порт USB-C (программирование, KISS, CW в зависимости от прошивки)"
+],
+"066cb7aecaaa": [
+"PROPER ROGER",
+"PROPER ROGER"
+],
+"068e869ab8cd": [
+"Radio prêtée à quelqu'un : seul PTT fonctionne, les réglages ne peuvent donc pas être changés par erreur.",
+"Рацию одолжили кому-то: работает только PTT, поэтому настройки нельзя изменить по ошибке."
+],
+"06928ae000e9": [
+"Câblage sûr : 100 nF sur l'entrée, 10 µF sur la sortie, 10 µF entre la broche ADJ et la masse (moins d'ondulation) ; une diode 1N4002 de la sortie vers l'entrée protège le régulateur quand on coupe l'alimentation.",
+"Надёжное подключение: 100 нФ на входе, 10 мкФ на выходе, 10 мкФ между выводом ADJ и массой (меньше пульсаций); диод 1N4002 с выхода на вход защищает стабилизатор, когда отключают питание."
+],
+"069ce70ae41b": [
+"<b>ÉMET : licence requise</b>",
+"<b>ПЕРЕДАЁТ: нужна лицензия</b>"
+],
+"06a5a7a9e49d": [
+"protège la soudure du point de prise",
+"защищает пайку в точке отвода"
+],
+"06a77649a589": [
+"Le plus ancien et le plus répandu",
+"Самый старый и самый распространённый"
+],
+"06b6ace8ca3f": [
+"Identifier",
+"Идентифицировать"
+],
+"06b9c98522a7": [
+"DMR",
+"DMR"
+],
+"06baec29c8ac": [
+"Encombrement pliée (transport)",
+"Размеры в сложенном виде (транспортировка)"
+],
+"06c2d31b129e": [
+"Idem",
+"Idem"
+],
+"06d8a2e174f0": [
+"La TarSat STE sous le ciel étoilé.",
+"TarSat STE под звёздным небом."
+],
+"06d9560bd9b3": [
+"Radiaux",
+"Радиалы"
+],
+"06dad1f15629": [
+"3S6P",
+"3S6P"
+],
+"06de69897b7c": [
+"<b>Un MOSFET canal P</b> : presque aucune perte, mais demande quelques composants de plus.",
+"<b>P-канальный MOSFET</b>: почти без потерь, но требует нескольких дополнительных компонентов."
+],
+"06e1755e8d96": [
+"136,5",
+"136,5"
+],
+"06edec673fed": [
+"CW 28,000-28,070 · numérique 28,070-28,190 · balises 28,190-28,225 · phonie 28,225-29,100 · FM simplex 29,100-29,200 · satellites 29,300-29,510 · relais 29,520-29,700",
+"CW 28,000-28,070 · цифровые 28,070-28,190 · маяки 28,190-28,225 · телефония 28,225-29,100 · FM симплекс 29,100-29,200 · спутники 29,300-29,510 · ретрансляторы 29,520-29,700"
+],
+"06f1962fc5f5": [
+"Auteur",
+"Автор"
+],
+"06f1ffd2d49d": [
+"110,6 s, en commençant au début d'une minute paire (UTC)",
+"110,6 с, начиная с начала чётной минуты (UTC)"
+],
+"06f52e283de3": [
+"Station dans un véhicule, station fixe",
+"Станция в транспортном средстве, стационарная станция"
+],
+"06f86953bc01": [
+"5 : remet",
+"5: сбрасывает"
+],
+"07079449421c": [
+"<b>Paramètres du canal</b>. Symboles possibles : <b>ATT 1, ATT 2</b> atténuateur (marche, changement, arrêt rapides : *) ; <b>DCS, CT</b> type de sous-ton réglé (section 2, point 4) ; <b>HIGH, MID, LOW</b> puissance actuelle (changement rapide : 6 long) ; <b>R</b> mode inverse (8 long) ; <b>12,5k, 25k</b> largeur de bande du canal (changement rapide : F + 7) ; <b>SCR</b> brouilleur analogique (2.3, menu principal, point 11).",
+"<b>Параметры канала</b>. Возможные символы: <b>ATT 1, ATT 2</b> аттенюатор (быстрое включение, изменение, выключение: *); <b>DCS, CT</b> тип настроенного субтона (раздел 2, пункт 4); <b>HIGH, MID, LOW</b> текущая мощность (быстрое изменение: долгое 6); <b>R</b> реверсный режим (долгое 8); <b>12,5k, 25k</b> ширина полосы канала (быстрое изменение: F + 7); <b>SCR</b> аналоговый скремблер (2.3, главное меню, пункт 11)."
+],
+"0716d9708d32": [
+"17",
+"17"
+],
+"0717cc28d5b2": [
+"-f 868.7M",
+"-f 868.7M"
+],
+"071dcb4f49fc": [
+"50 à 200 m environ",
+"примерно 50 - 200 м"
+],
+"071e3a76e757": [
+"Selon le cycle solaire",
+"В зависимости от солнечного цикла"
+],
+"071e43a07f10": [
+"QRT",
+"QRT"
+],
+"071f51a65345": [
+"Unun 49:1 pour EFHW, 40 m et au-dessus",
+"Унун 49:1 для EFHW, 40 м и выше"
+],
+"0726e64b9d31": [
+"Écouter soi-même : un hydrophone simple (montage complet : fiche DIY21)",
+"Слушать самому: простой гидрофон (полная схема: лист DIY21)"
+],
+"072bc73d75a1": [
+"plastique, vis fraisées 4-40",
+"пластик, винты с потайной головкой 4-40"
+],
+"0733e6c81bea": [
+"•—•—•",
+"•—•—•"
+],
+"07387cb0ddc3": [
+"Plusieurs sondes",
+"Несколько зондов"
+],
+"073ccce0fb19": [
+"200 colonnes à 12 Hz : T ≥ 83 ms",
+"200 столбцов по 12 Гц: T ≥ 83 мс"
+],
+"073cf54141af": [
+"Autres modèles",
+"Другие модели"
+],
+"073f66979c8c": [
+"10 136 (FT8)",
+"10 136 (FT8)"
+],
+"074038a11dcf": [
+"F long",
+"Долгое F"
+],
+"07420cd320e9": [
+"-15",
+"-15"
+],
+"0742d163b9f4": [
+"2. Choisir l'affichage",
+"2. Выбрать отображение"
+],
+"074cf30d5df0": [
+"7047,5",
+"7047,5"
+],
+"0752d6682a17": [
+"-21",
+"-21"
+],
+"0767fc5047df": [
+"112 = détresse",
+"112 = бедствие"
+],
+"077fe9c54ed5": [
+"Base",
+"Base"
+],
+"0783a52e8338": [
+"—••••—",
+"—••••—"
+],
+"07931ba147c7": [
+"T50-2 : 24 spires",
+"T50-2: 24 витка"
+],
+"079aaf0aa24b": [
+"36. Sql 2",
+"36. Sql 2"
+],
+"079ccde40918": [
+"Le LOGO et la CALIBRATION ne sont pas accessibles dans Sonic depuis UV Studio : utilise F4HWN pour les gérer.",
+"LOGO и CALIBRATION недоступны в Sonic из UV Studio: для них используй F4HWN."
+],
+"07a5d2c54ca8": [
+"b6",
+"b6"
+],
+"07abe5069d93": [
+"UV-K1 (VHF/UHF)",
+"UV-K1 (VHF/UHF)"
+],
+"07ac54b581ec": [
+"NAVTEX à 518 kHz et FT8 en HF supposent un récepteur ondes moyennes et courtes dans un mode adapté (Si4732)",
+"NAVTEX на 518 кГц и FT8 на HF требуют приёмника средних и коротких волн в соответствующем режиме (Si4732)"
+],
+"07afe2d0c280": [
+"<b>Décodeurs</b> : YADD (Yet Another DSC Decoder) et MultiPSK sous Windows ; pour un décodeur maison, même approche que pour NAVTEX : détection FSK, synchro sur le dot pattern, vote DX / RX, vérification des 3 bits de contrôle. À vérifier : disponibilité de ces logiciels.",
+"<b>Декодеры</b>: YADD (Yet Another DSC Decoder) и MultiPSK под Windows; для самодельного декодера тот же подход, что и для NAVTEX: обнаружение FSK, синхронизация по dot pattern, голосование DX / RX, проверка 3 контрольных битов. Проверить: доступность этих программ."
 ]
 }
