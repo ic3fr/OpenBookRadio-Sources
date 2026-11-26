@@ -10118,5 +10118,445 @@
 "3831abc3bb7d": [
 "Satellites Meteor-M : images LRPT",
 "Спутники Meteor-M: изображения LRPT"
+],
+"38390dc815ec": [
+"AIS : GMSK 9600 bauds sur deux canaux",
+"AIS: GMSK 9600 Бод на двух каналах"
+],
+"383e24d7388e": [
+"Tout le réseau, retransmis par les répéteurs",
+"Вся сеть, ретранслируемая ретрансляторами"
+],
+"383e841008c4": [
+"1N4148",
+"1N4148"
+],
+"383f2e3e0bee": [
+"Descendre",
+"Снижаться"
+],
+"3840843f62b2": [
+"Dans ce mode, la vitesse de balayage est d'environ 600 canaux par seconde (environ 300 en spectre). Les touches sont les mêmes qu'en spectre.",
+"В этом режиме скорость сканирования около 600 каналов в секунду (примерно 300 в спектре). Клавиши те же, что и в спектре."
+],
+"384c5fdeb3cf": [
+"44,0 cm ; 44 cm",
+"44,0 cm ; 44 cm"
+],
+"3853be455495": [
+"L'APT des anciens satellites NOAA à 137 MHz, arrêté en 2025, était un cousin du fax (sous-porteuse 2400 Hz en AM, 2 lignes/s) : fiche 42.",
+"APT старых спутников NOAA на 137 МГц, прекращённый в 2025, был родственником факса (поднесущая 2400 Гц в AM, 2 строки/с): лист 42."
+],
+"3853efea9a7a": [
+"Les mémoires créées par la recherche gardent la puissance réglée avant la recherche, utilisent la bande <b>NARROW</b> et enregistrent les résultats de la bande aviation en <b>AM</b> plutôt qu'en FM.",
+"Ячейки памяти, созданные поиском, сохраняют мощность, заданную перед поиском, используют полосу <b>NARROW</b> и записывают результаты авиационного диапазона в <b>AM</b>, а не в FM."
+],
+"3854db960c94": [
+"Vitesse en vol",
+"Скорость в полёте"
+],
+"38586caed399": [
+"18 104,6",
+"18 104,6"
+],
+"386bc3b680e5": [
+"Chercher un appareil",
+"Искать устройство"
+],
+"3875154bc875": [
+"rtl_ais",
+"rtl_ais"
+],
+"38772306fffb": [
+"<b>Mot de passe</b> : un mot ou une phrase de reconnaissance, pour être sûr de parler à la bonne personne.",
+"<b>Пароль</b>: слово или фраза для опознавания, чтобы быть уверенным, что говоришь с нужным человеком."
+],
+"387cb70d1526": [
+"La bibliothèque utilisée par presque tous les firmwares et par la fiche DIY13",
+"Библиотека, которую используют почти все прошивки и лист DIY13"
+],
+"387d7a59dbaa": [
+"ON",
+"ON"
+],
+"387fe7983fe4": [
+"Quart d'onde 400 - 406 MHz (tailles : fiche 1) ; une antenne 70 cm radioamateur convient probablement",
+"Четвертьволновая 400 - 406 МГц (размеры: лист 1); любительская антенна на 70 см, вероятно, подойдёт"
+],
+"3886979c0b04": [
+"Qui peut émettre sur quoi, comment faire un appel et un message de détresse",
+"Кто на чём может передавать, как сделать вызов и сообщение о бедствии"
+],
+"388b2c68c1ab": [
+"Diffusion et temps",
+"Вещание и время"
+],
+"3890cc925b47": [
+"Applications Sonde M10, M20, RS41 (fiche K16) et GeoNav (fiche K16)",
+"Приложения Sonde M10, M20, RS41 (лист K16) и GeoNav (лист K16)"
+],
+"389bdd60fc83": [
+"Radiosonde RS41 : GFSK en continu",
+"Радиозонд RS41: непрерывная GFSK"
+],
+"38a45bfdc5ed": [
+"À 868 MHz, la FSK est souvent préférée à l'OOK, plus répandu à 433 MHz : meilleure tenue au bruit et à la distance.",
+"На 868 МГц часто предпочитают FSK вместо OOK, более распространённой на 433 МГц: лучшая устойчивость к шуму и расстоянию."
+],
+"38a4982a9570": [
+"Allumée normalement",
+"Включена обычно"
+],
+"38a9f34a7987": [
+"161,975 · 162,025 MHz",
+"161,975 · 162,025 MHz"
+],
+"38ad80625139": [
+"V2.0B soudée.",
+"Припаянная V2.0B."
+],
+"38ad8517f1df": [
+"Restrictions",
+"Ограничения"
+],
+"38b002f13eb7": [
+"Étalonnage de la batterie.",
+"Калибровка батареи."
+],
+"38badb420723": [
+"oui (F + 7, depuis v2.0)",
+"да (F + 7, с v2.0)"
+],
+"38c331c034fb": [
+"10 m et 15 m selon la propagation",
+"10 м и 15 м в зависимости от распространения"
+],
+"38c876b7c0ea": [
+"Lisse la tension redressée",
+"Сглаживает выпрямленное напряжение"
+],
+"38c9c02234cf": [
+"<b>Flasher</b> depuis flasher.meshcore.io avec Chrome ou Edge (WebSerial ; Firefox et Safari ne le gèrent pas). Branche l'antenne <b>avant</b> d'alimenter la carte, utilise un câble de données, et maintiens le bouton boot au branchement si la carte n'est pas détectée. Choisis le modèle, la variante « Companion », puis Flash (1 à 2 minutes).",
+"<b>Прошить</b> с flasher.meshcore.io в Chrome или Edge (WebSerial; Firefox и Safari его не поддерживают). Подключи антенну <b>до</b> подачи питания на плату, используй кабель для данных и удерживай кнопку boot при подключении, если плата не обнаружена. Выбери модель, вариант «Companion», затем Flash (1 - 2 минуты)."
+],
+"38e0095fa4e5": [
+"Les appareils Bluetooth LE autour de moi",
+"Устройства Bluetooth LE вокруг меня"
+],
+"38e1b2920e5f": [
+"45 spires (T50-6) ou 40 spires (T50-2), fil 0,4 mm, environ 70 cm",
+"45 витков (T50-6) или 40 витков (T50-2), провод 0,4 мм, примерно 70 см"
+],
+"38e22030fc7b": [
+"3 / 9",
+"3 / 9"
+],
+"38ed208c768b": [
+"RECORD TRIG",
+"RECORD TRIG"
+],
+"38f8fe641ad6": [
+"FM, relais décalés de -7,6 MHz (IARU région 1) ; une partie des relais français utilise +9,4 MHz. Aussi DMR, D-STAR, Fusion",
+"FM, ретрансляторы со сдвигом -7,6 МГц (IARU регион 1); часть французских ретрансляторов использует +9,4 МГц. Также DMR, D-STAR, Fusion"
+],
+"38ff3f4f76e0": [
+"<b><font name=\"DVM\">f</font></b> <font size=\"5.6\" color=\"#6B6B7B\">102</font>",
+"<b><font name=\"DVM\">f</font></b> <font size=\"5.6\" color=\"#6B6B7B\">102</font>"
+],
+"3900ba6f9c96": [
+"Ouvre HEARD avec <b>F + 7</b>, ou affecte <b>HEARD</b> à une touche latérale.",
+"Открой HEARD через <b>F + 7</b> или назначь <b>HEARD</b> боковой клавише."
+],
+"3901b502eb7e": [
+"PTT : ignoré",
+"PTT: игнорируется"
+],
+"390bc1b8dc81": [
+"<b><font name=\"DVM\">%</font></b> <font size=\"5.6\" color=\"#6B6B7B\">37</font>",
+"<b><font name=\"DVM\">%</font></b> <font size=\"5.6\" color=\"#6B6B7B\">37</font>"
+],
+"391103068fb2": [
+"<b>Mémoire</b> : 520 octets de RAM gagnés sans réduire la pile ni l'espace des applications ; RF Log Lite garde ses 20 entrées.",
+"<b>Память</b>: выиграно 520 байтов RAM без уменьшения стека или места для приложений; RF Log Lite сохраняет свои 20 записей."
+],
+"3911e9e2f36b": [
+"Au-delà de l'APRS : le packet radio",
+"Больше чем APRS: пакетное радио"
+],
+"3914589e8537": [
+"Long : bascule fréquence / mémoire. F + : canal prioritaire PRICH3",
+"Долго: переключает частота / память. F + : приоритетный канал PRICH3"
+],
+"391a67f6de78": [
+"Sous-ton analogique en réception (Continuous Tone-Coded Squelch System) : s'il est activé, le silencieux ne s'ouvre qu'à la réception de ce sous-ton (en FM seulement).",
+"Аналоговый субтон на приём (Continuous Tone-Coded Squelch System): если он включён, шумоподавитель открывается только при приёме этого субтона (только в FM)."
+],
+"391b6a446bab": [
+"1090 MHz",
+"1090 MHz"
+],
+"3924ea9cd411": [
+"1 048 576",
+"1 048 576"
+],
+"393181cd2be5": [
+"Firmware GOGUFW",
+"Прошивка GOGUFW"
+],
+"39329c9a1132": [
+"Sens de navigation",
+"Направление навигации"
+],
+"39361197bf73": [
+"Applications <b>non vérifiées par F4HWN</b>, publiées par leurs auteurs pour Fusion v6.3.0 ou v7.0.0 selon l'application. Liseré <font color='#1B9E3E'><b>vert</b></font> : l'application ne fait que recevoir, d'après sa description ; liseré <font color='#D32F2F'><b>rouge</b></font> : elle peut émettre ou on ne le sait pas. Les touches non indiquées restent à compléter.",
+"Приложения, <b>не проверенные F4HWN</b>, опубликованные авторами для Fusion v6.3.0 или v7.0.0 в зависимости от приложения. Рамка <font color='#1B9E3E'><b>зелёная</b></font>: по описанию, приложение только принимает; рамка <font color='#D32F2F'><b>красная</b></font>: оно может передавать или это неизвестно. Клавиши, которые не указаны, нужно дополнить."
+],
+"393bf3decf20": [
+"Afficheur de tension et de température",
+"Индикатор напряжения и температуры"
+],
+"393e8210729e": [
+"DDM 0,175 (environ ±0,7° autour de la pente)",
+"DDM 0,175 (примерно ±0,7° вокруг глиссады)"
+],
+"39401730393c": [
+"3,65",
+"3,65"
+],
+"394359b7449f": [
+"Utilise la même procédure que pour F4HWN (fiche K03).",
+"Использует ту же процедуру, что и для F4HWN (лист K03)."
+],
+"39581a28caed": [
+"<b>Le réflecteur et son ensemble de pliage.</b> Il faut obtenir au final une bague métallique (ou du moins reliant électriquement les rayons) de 32 mm de diamètre intérieur, de 5 à 10 mm d'épaisseur et de 60 mm de diamètre extérieur, dans laquelle 8 rayons pivotent à charnière sur un angle de 90° par rapport à l'axe de la bague. La longueur totale des rayons, dépliés, doit être d'au moins 600 mm. On peut y arriver de deux façons. La première : la faire soi-même à partir d'une rosace de serrure, en y découpant des fentes et des trous pour les « rayons », puis en faisant à un bout de chaque rayon un petit anneau, plié à travers le trou. Et ainsi les 8, après quoi on coupe l'autre bout à la taille du réflecteur (photos) :",
+"<b>Рефлектор и его узел складывания.</b> В итоге необходимо получить металлическое (ну или гальванически связывающее) кольцо с внутренним диаметром 32 мм, толщиной от 5 до 10 мм и внешним диаметром 60 мм, в котором шарнирно поворачиваются 8 лучей на угол 90° к оси кольца. Общая длина лучей в разложенном состоянии нужна не менее 600 мм. Этого можно добиться двумя способами. Первый — сделать самому из замочной накладной чашки, вырезав в ней пазы и отверстия для «лучей-спиц», потом сделав на одном из концов спиц колечко, загнув его через отверстие. И так все 8 шт., после чего обрезать с другой стороны под размер рефлектора (фото):"
+],
+"3958d9d895f9": [
+"2. Lire l'écran",
+"2. Читать экран"
+],
+"395aabd6c7bf": [
+"<font name=\"DVM\">S = /A, ¬A, !A, ~A</font>",
+"<font name=\"DVM\">S = /A, ¬A, !A, ~A</font>"
+],
+"396f0233e44d": [
+"V-dipôle 52 cm ; RTL-SDR ; satdump, WXtoImg",
+"V-диполь 52 см; RTL-SDR; satdump, WXtoImg"
+],
+"3981c50d03ff": [
+"Voir le tableau des ununs",
+"См. таблицу унунов"
+],
+"39820ec7459a": [
+"Le son : ce qu'un hydrophone entend",
+"Звук: что слышит гидрофон"
+],
+"39876b453a1f": [
+"Symboles des touches",
+"Символы клавиш"
+],
+"398fc1c76cfc": [
+"Un <b>câble USB-C de données</b> (pas un câble de charge seule) et un de rechange ; le câble double jack type Kenwood si ta radio en a besoin (fiches 7 et 8).",
+"<b>Кабель USB-C для данных</b> (не только для зарядки) и запасной; кабель с двумя джеками типа Kenwood, если его требует твоя рация (листы 7 и 8)."
+],
+"3993d38c5d44": [
+"Tous modes 430-431,9 · signaux faibles 431,9-432,24 · tous modes 432,24-435 · satellites 435-438 · tous modes 438-440",
+"Все виды 430-431,9 · слабые сигналы 431,9-432,24 · все виды 432,24-435 · спутники 435-438 · все виды 438-440"
+],
+"3995b48465ba": [
+"egzumer",
+"egzumer"
+],
+"399eefc49361": [
+"Réduis l'atténuation à la main si le signal est faible ; laisse-la en automatique près de la source.",
+"Уменьшай ослабление вручную, если сигнал слабый; оставляй автоматическое вблизи источника."
+],
+"39a0f31b2a74": [
+"PA",
+"PA"
+],
+"39b3c53a43b4": [
+"DAPNET (radioamateurs)",
+"DAPNET (радиолюбители)"
+],
+"39bd3ce0b79e": [
+"2<super>4</super>",
+"2<super>4</super>"
+],
+"39c249cdbd50": [
+"6 : rétroéclairage",
+"6: подсветка"
+],
+"39ca0587856b": [
+"L'antenne repliée et en service, sous plusieurs angles.",
+"Антенна в сложенном и рабочем положении, с разных ракурсов."
+],
+"39cbc7808113": [
+"DISC",
+"DISC"
+],
+"39d0ea791d9c": [
+"Manuelle",
+"Ручной"
+],
+"39d28e18857b": [
+"Octets",
+"Байты"
+],
+"39d38e8722b4": [
+"<b>9. Premiers essais</b> : mesure la tension à vide (autour de 11 à 12,6 V selon la charge), puis branche une petite charge (un voyant, un appareil faible) avant la radio.",
+"<b>9. Первые испытания</b>: измерь напряжение без нагрузки (около 11 - 12,6 В в зависимости от заряда), затем подключи небольшую нагрузку (индикатор, слабое устройство) перед рацией."
+],
+"39df4a82980d": [
+"5 à 50 km, davantage avec un relais ou un réseau maillé",
+"5 - 50 км, больше с ретранслятором или mesh-сетью"
+],
+"39ea895f6704": [
+"Largeur de bande : WIDE (25 kHz) ou NARROW (12,5 kHz).",
+"Ширина полосы: WIDE (25 кГц) или NARROW (12,5 кГц)."
+],
+"39f193cfd7d0": [
+"07",
+"07"
+],
+"39f6ede65a5e": [
+"Clubs, plusieurs radios, entretien",
+"Клубы, несколько раций, обслуживание"
+],
+"39f8c646d596": [
+"Position, route, vitesse, données du navire",
+"Позиция, курс, скорость, данные судна"
+],
+"39fc6fe82ea5": [
+"PMR446, CB, LPD433 et LoRa sont d'usage libre en France : ni licence ni redevance, avec un matériel conforme à la réglementation (appareils homologués).",
+"PMR446, CB, LPD433 и LoRa во Франции свободного пользования: ни лицензии, ни сбора, с оборудованием, соответствующим требованиям (сертифицированные устройства)."
+],
+"39ffb2a7bdcc": [
+"112 ou 144 bits",
+"112 или 144 бита"
+],
+"3a00c28dc9e2": [
+"Clé RTL-SDR (ou autre SDR couvrant 130 MHz), fiche 3",
+"Донгл RTL-SDR (или другой SDR, охватывающий 130 МГц), лист 3"
+],
+"3a01eb720346": [
+"SDR, SatDump",
+"SDR, SatDump"
+],
+"3a066bb8128e": [
+"Relaie le trafic des nœuds favoris",
+"Ретранслирует трафик выбранных узлов"
+],
+"3a07dbb7804a": [
+"Toutes les cotes suivent λ = 299,79 / f. <b>DV</b> : longueur d'un dipôle d'une pointe à l'autre (λ/2, les pales larges compensent le coefficient 0,95). <b>DR</b> : largeur du réflecteur d'un sommet à l'autre (≈ 0,526 λ). <b>H</b> : distance du réflecteur aux dipôles (≈ 0,167 λ, point de départ du réglage). <b>L1 à L3</b> : longueurs <b>réelles</b> des câbles, déjà multipliées par le coefficient de vélocité indiqué ; avec un autre câble, refais le calcul avec le sien (fiche 1).",
+"Все размеры соответствуют λ = 299,79 / f. <b>DV</b>: длина диполя от конца до конца (λ/2, широкие лопасти компенсируют коэффициент 0,95). <b>DR</b>: ширина рефлектора от вершины до вершины (≈ 0,526 λ). <b>H</b>: расстояние от рефлектора до диполей (≈ 0,167 λ, начальная точка настройки). <b>L1 - L3</b>: <b>реальные</b> длины кабелей, уже умноженные на указанный коэффициент укорочения; с другим кабелем пересчитай с его коэффициентом (лист 1)."
+],
+"3a0841e89100": [
+"0,20",
+"0,20"
+],
+"3a0f8932f278": [
+"Ce que le GNSS apporte aux autres fiches",
+"Что GNSS даёт другим листам"
+],
+"3a11bc9c649e": [
+"Appel sélectif par tons séquentiels : fiche d'écoute et de décodage",
+"Избирательный вызов последовательными тонами: лист прослушивания и декодирования"
+],
+"3a144f8bd298": [
+"<b>F6 – Plage</b> : fréquences de début et de fin et pas réglés dans le menu [5]. Balaye entre deux fréquences choisies, avec le pas donné.",
+"<b>F6 – Диапазон</b>: начальная и конечная частоты и шаг задаются в меню [5]. Сканирует между двумя выбранными частотами с указанным шагом."
+],
+"3a15931008f3": [
+"CE HAM (144-146, 430-440) en Europe",
+"CE HAM (144-146, 430-440) в Европе"
+],
+"3a380cc6f2e4": [
+"ToneCall (émission)",
+"ToneCall (передача)"
+],
+"3a3829e1a7a9": [
+"Source : article de vu3dxr.in sur l'évolution de l'ATS Mini V1 à V4 ; vérifie les caractéristiques exactes chez ton vendeur.",
+"Источник: статья на vu3dxr.in об эволюции ATS Mini от V1 до V4; точные характеристики проверь у своего продавца."
+],
+"3a3846dd964f": [
+"1. UV Studio hors ligne",
+"1. UV Studio офлайн"
+],
+"3a3b57805f65": [
+"Yagi portative, QFH, discône",
+"Портативная Yagi, QFH, дискоконусная"
+],
+"3a3e5535486e": [
+"Pologne",
+"Польша"
+],
+"3a4b083cacc3": [
+"L5",
+"L5"
+],
+"3a4d6584fa7d": [
+"Chant de la baleine à bosse (simulation, fiche 6) : des notes avec leurs harmoniques, un thème qui revient.",
+"Песня горбатого кита (моделирование, лист 6): ноты с гармониками, возвращающаяся тема."
+],
+"3a5233175e01": [
+"Selcall CCIR sur le waterfall : cinq tonalités en escalier, 100 ms chacune (simulation, fiche 6).",
+"Selcall CCIR в водопаде: пять тонов ступеньками, по 100 мс каждый (моделирование, лист 6)."
+],
+"3a52ce780950": [
+".",
+"."
+],
+"3a5ecf3f96bf": [
+"bloc bruité permanent ; chiffré",
+"постоянный шумный блок; зашифровано"
+],
+"3a647720501e": [
+"USB Port HandKey",
+"USB Port HandKey"
+],
+"3a70f2f5f045": [
+"GAIN AFTER FM DEMOD",
+"GAIN AFTER FM DEMOD"
+],
+"3a72d4e12687": [
+"-24",
+"-24"
+],
+"3a74cf19f20c": [
+"Emmanche la tête sur le boom jusqu'à la butée, puis colle-la. Pose les boutons de verrouillage et leurs ressorts, les paliers des pales, et ferme la tête (4 vis M4 × 35). Vérifie que chaque pale se replie bien parallèle au boom et se bloque bien perpendiculaire une fois ouverte.",
+"Насади голову на бум до упора, затем приклей её. Установи кнопки фиксации и их пружины, подшипники лопастей и закрой голову (4 винта М4 × 35). Проверь, что каждая лопасть хорошо складывается параллельно буму и надёжно фиксируется перпендикулярно, когда раскрыта."
+],
+"3a7644e16698": [
+"Coaxial RG58 ou RG316 (3 à 5 m de plus que nécessaire) ; ruban adhésif ou colliers",
+"Коаксиал RG58 или RG316 (на 3 - 5 м длиннее, чем нужно); скотч или хомуты"
+],
+"3a7e5a28adb6": [
+"Long 1 – 9",
+"Long 1 – 9"
+],
+"3a895b55f781": [
+"La page MESSAGES garde les messages reçus par FMessage (voir la référence des touches, section 7), dans la zone de mémoire externe que F4HWN v7 laisse libre. Installez FMessage et FMessageOption pour envoyer et recevoir des messages ; le raccourci FMESSAGE ouvre l'app depuis le VFO. Le journal POCSAG garde les pages reçues par POCSAG Scan : jusqu'à 512 caractères par page, environ 49 pages de 512 caractères, 250 de 80 ou 340 de 50 ; les plus anciennes sont effacées en premier.",
+"Страница MESSAGES хранит сообщения, принятые FMessage (см. справочник клавиш, раздел 7), в зоне внешней памяти, которую F4HWN v7 оставляет свободной. Установите FMessage и FMessageOption, чтобы отправлять и принимать сообщения; сокращение FMESSAGE открывает приложение из VFO. Журнал POCSAG хранит вызовы, принятые POCSAG Scan: до 512 символов на вызов, примерно 49 вызовов по 512 символов, 250 по 80 или 340 по 50; самые старые стираются первыми."
+],
+"3a898e1e774e": [
+"Dernière version connue au jour du relevé, date de sa publication, radios prévues par l'auteur, et où la trouver. « Pack de Dim0s » : github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack, dossier du même nom. Le pack précise que tous ses firmwares sont pour l'UV-K5 V3, l'UV-K1 et les radios à chargeur d'amorçage (bootloader) 7.x ; jamais pour l'UV-K5 V1.",
+"Последняя известная версия на день обзора, дата её публикации, рации, предусмотренные автором, и где её найти. «Пакет Dim0s»: github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack, папка с тем же названием. Пакет уточняет, что все его прошивки для UV-K5 V3, UV-K1 и раций с загрузчиком (bootloader) 7.x; никогда для UV-K5 V1."
+],
+"3a8d29619ec9": [
+"Les lettres et la fréquence se retrouvent dans les listes en ligne (par exemple rxdx.org, à vérifier) et sur les cartes aéronautiques",
+"Буквы и частоту можно найти в онлайн-списках (например, rxdx.org, проверь) и на аэронавигационных картах"
+],
+"3a95b9c233e1": [
+"2,07 m",
+"2,07 m"
+],
+"3aa0696020ed": [
+"github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 ; pack de Dim0s (N7SIX)",
+"github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0; пакет Dim0s (N7SIX)"
+],
+"3aa47b22f312": [
+"Salve très courte (quelques millisecondes) en FSK ou en OOK, codage Manchester, environ 10 à 20 kbit/s ; identifiant du capteur sur 28 à 32 bits, pression, température, état de la pile, CRC",
+"Очень короткий пакет (несколько миллисекунд) в FSK или OOK, манчестерское кодирование, примерно 10 - 20 кбит/с; идентификатор датчика 28 - 32 бита, давление, температура, состояние батарейки, CRC"
 ]
 }
