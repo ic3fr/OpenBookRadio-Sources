@@ -7038,5 +7038,445 @@
 "26d10ccc389f": [
 "RBDS (version américaine, codes différents)",
 "RBDS (американская версия, другие коды)"
+],
+"26d9c28d789c": [
+"Windows",
+"Windows"
+],
+"26dc23a2f17d": [
+"Bascule WIDE / NARROW.",
+"Переключает WIDE / NARROW."
+],
+"26ea5efa9f1e": [
+"Comme la radio ordinaire (HF, satellites)",
+"Как обычное радио (HF, спутники)"
+],
+"26ed4eed9fc6": [
+"Fusible de 2 A côté continu",
+"Предохранитель 2 А на стороне постоянного тока"
+],
+"26ee34168829": [
+"Les valeurs de la notice tombent à 1 % près sur ce tableau. Chaque pale mesure environ DV/2 − 27 mm (la tête fait le reste) : coupe un peu long et ajuste au ROS.",
+"Значения из инструкции совпадают с этой таблицей с точностью до 1 %. Каждая лопасть имеет длину около DV/2 − 27 мм (остальное даёт голова): отрежь чуть длиннее и подгони по КСВ."
+],
+"26f10141b3ab": [
+"RP-SMA",
+"RP-SMA"
+],
+"26f28482e2e3": [
+"<b>Méthode B (fer à souder)</b> : charge en étain les deux rangées de pattes, puis déplace vite la panne d'avant en arrière pour faire fondre toutes les pattes en même temps, et retire vite la puce (vidéo de référence : bilibili.com/video/BV1ML411s7NH).",
+"<b>Метод B (паяльник)</b>: наполни припоем оба ряда выводов, затем быстро води жалом взад-вперёд, чтобы расплавить все выводы одновременно, и быстро сними микросхему (видео: bilibili.com/video/BV1ML411s7NH)."
+],
+"27004615afa7": [
+"77 bits + CRC 14, LDPC (174,91), 79 symboles dont 21 de synchro",
+"77 бит + CRC 14, LDPC (174,91), 79 символов, из них 21 синхронизации"
+],
+"2700cb30a864": [
+"QRH",
+"QRH"
+],
+"2706f8922e01": [
+"Appuyer brièvement sur F : l'icône F apparaît, puis appuyer sur la touche voulue. Les canaux prioritaires servent au mode Full Watch (voir le guide détaillé, section 2).",
+"Коротко нажми F: появляется значок F, затем нажми нужную клавишу. Приоритетные каналы используются в режиме Full Watch (см. подробное руководство, раздел 2)."
+],
+"27080fbec119": [
+"Sur un waterfall, le Wi-Fi 2,4 GHz forme un bloc large d'environ 20 MHz qui s'allume par rafales ; le Bluetooth, plus étroit, saute d'un canal à l'autre ; le four à micro-ondes est un bloc très large autour de 2,45 GHz.",
+"В водопаде Wi-Fi 2,4 ГГц образует блок шириной около 20 МГц, вспыхивающий пакетами; более узкий Bluetooth прыгает с канала на канал; микроволновая печь — очень широкий блок около 2,45 ГГц."
+],
+"270a920719ce": [
+"-109",
+"-109"
+],
+"270cfb42d061": [
+"Porte",
+"Вентиль"
+],
+"270e558f18c7": [
+"185 mm",
+"185 mm"
+],
+"2713fc1c02da": [
+"SiCN · SiEN",
+"SiCN · SiEN"
+],
+"27157f393b95": [
+"NAV : bande",
+"NAV: диапазон"
+],
+"2717cef9205e": [
+"La modulation : GMSK",
+"Модуляция: GMSK"
+],
+"2719e85536a1": [
+"Chœur de l'aube (dawn chorus)",
+"Утренний хор (dawn chorus)"
+],
+"272464221870": [
+"Relais d'infrastructure : réémet chaque paquet une fois, visible dans la liste",
+"Инфраструктурный ретранслятор: передаёт каждый пакет один раз, виден в списке"
+],
+"27286c1486ba": [
+"<font name=\"DVM\">x7</font>",
+"<font name=\"DVM\">x7</font>"
+],
+"2732905e375a": [
+"Pour de l'écoute HF avec l'UV-K1, le même Si4732 existe en module à ajouter (fiche K05).",
+"Для прослушивания HF с UV-K1 тот же Si4732 существует как модуль для установки (лист K05)."
+],
+"2732f8a209de": [
+"Il y en a 4 sur la photo, au cas où…",
+"На фото их 4 шт., если что…"
+],
+"2738c26a7fe6": [
+"<b>Chercher une fréquence active</b> : centre le VFO sur la bande (par exemple 145,500 MHz), garde AUTO NORM, attends quelques balayages : les pics qui reviennent sont des émetteurs.",
+"<b>Искать активную частоту</b>: отцентрируй VFO на диапазоне (например, 145,500 МГц), оставь AUTO NORM, подожди несколько проходов: возвращающиеся пики — это передатчики."
+],
+"273b00d24f25": [
+"Luminosité minimale / maximale du rétroéclairage (en %).",
+"Минимальная / максимальная яркость подсветки (в %)."
+],
+"273c05ae76f9": [
+"144,800 MHz, FM étroite, squelch ouvert ou bas : courtes rafales de « crissement » de 0,5 à 1 s.",
+"144,800 МГц, узкая FM, squelch открыт или низкий: короткие пакеты «скрежета» по 0,5 - 1 с."
+],
+"273e9bb6cedb": [
+"≈ 0,2 à 0,3 V",
+"≈ 0,2 - 0,3 В"
+],
+"273ff405c3b1": [
+"OFF, sauf correspondant qui l'utilise",
+"OFF, если корреспондент им не пользуется"
+],
+"2741ae178f49": [
+"Lest",
+"Балласт"
+],
+"274ed588a52e": [
+"/ ... >",
+"/ ... >"
+],
+"2750f58e0a98": [
+"UV Studio (fiche 8) et CHIRP (fiche 7)",
+"UV Studio (лист 8) и CHIRP (лист 7)"
+],
+"2753b3c645d1": [
+"Interface web auto_rx",
+"Веб-интерфейс auto_rx"
+],
+"2759258ab4a2": [
+"oui (édition ApeXLabs, F + 7)",
+"да (редакция ApeXLabs, F + 7)"
+],
+"275ab0f5516e": [
+"coupe en cas de surintensité",
+"размыкает при перегрузке по току"
+],
+"275e0ba19c21": [
+"<b>FirstAid</b> : gestes de premiers secours (ERC 2025) et métronome de RCP",
+"<b>FirstAid</b>: действия первой помощи (ERC 2025) и метроном СЛР"
+],
+"276b337953bd": [
+"Long : scan de la liste du canal, avec les fréquences Monitor (ou de la plage entre A et B en mode fréquence). F + : scan rapide (FastScan) de toutes les mémoires, ou depuis la fréquence du VFO",
+"Долго: сканирование списка канала с частотами Monitor (или диапазона между A и B в режиме частоты). F + : быстрое сканирование (FastScan) всей памяти или от частоты VFO"
+],
+"2774e91fe8e5": [
+"Créneaux de 60 s : 46,8 s d'émission ; décode jusqu'à -25 dB",
+"Слоты по 60 с: 46,8 с передачи; декодирует до -25 дБ"
+],
+"277ea254c6f2": [
+"Regarde l'étiquette et la boîte : « V3 » doit y figurer. Au doute, UV Studio ou CHIRP-next (fiche 7) affichent le modèle détecté à la connexion. Ouvert, le microcontrôleur de la V3 est un PY32F071 (la V1 et la V2 ont un autre)",
+"Посмотри на этикетку и коробку: там должно быть «V3». В случае сомнения UV Studio или CHIRP-next (лист 7) показывают модель, обнаруженную при соединении. Если открыть, микроконтроллер V3 — PY32F071 (у V1 и V2 другой)"
+],
+"2783895cc701": [
+"167,9",
+"167,9"
+],
+"27872517e87a": [
+"10-62",
+"10-62"
+],
+"278dab8a3b80": [
+"156,8",
+"156,8"
+],
+"279166039f7d": [
+"<b>ATIS et VOLMET</b> : ATIS en AM sur la fréquence de l'aérodrome (portée de ligne de vue). VOLMET HF en USB avec le Si4732 (UV-K1 modifié) ; la voix est lue vite, en anglais : note l'aéroport, l'heure UTC, le vent et le QNH.",
+"<b>ATIS и VOLMET</b>: ATIS в AM на частоте аэродрома (дальность прямой видимости). HF VOLMET в USB с Si4732 (модифицированная UV-K1); голос читает быстро, по-английски: запиши аэропорт, время UTC, ветер и QNH."
+],
+"279eed2272cd": [
+"Intermet Systems",
+"Intermet Systems"
+],
+"27a0b00c7e9c": [
+"Décoder FT8, RTTY, SSTV, fax, APRS",
+"Декодировать FT8, RTTY, SSTV, факс, APRS"
+],
+"27a1bf807b67": [
+"Repérage avec la rondelle crantée.",
+"Отметка шайбой с насечкой."
+],
+"27a3f23e9172": [
+"518 · 490 kHz",
+"518 · 490 kHz"
+],
+"27ad1839dd40": [
+"tutoriel IOTCU, traduit",
+"туториал IOTCU, переведённый"
+],
+"27bed13a88c6": [
+"Signal",
+"Signal"
+],
+"27cb4473936f": [
+"Canaux",
+"Каналы"
+],
+"27cd5a817ae9": [
+"Relevé du 20 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.",
+"Состояние на 20 ноября 2026. Эти проекты быстро меняются: прошивка может сменить название, автора или совместимость. Лицензии указаны не все: проверь перед распространением."
+],
+"27ce449243d1": [
+"Compteurs",
+"Счётчики"
+],
+"27d384608fd5": [
+"Module Mini GPS/BDS (U032) ou Unit GPS v1.1 (U032-V11) sur le port Grove A : position envoyée à la radio",
+"Модуль Mini GPS/BDS (U032) или Unit GPS v1.1 (U032-V11) на порту Grove A: позиция отправляется в рацию"
+],
+"27d763b3057b": [
+"Comment faire",
+"Как сделать"
+],
+"27d8ca5cc1e0": [
+"Écoute et décodage du DSC",
+"Прослушивание и декодирование DSC"
+],
+"27d962f22af6": [
+"RS41-SG, RS41-SGP, RS41-SGM ; RS92-SGP, RS92-NGP",
+"RS41-SG, RS41-SGP, RS41-SGM; RS92-SGP, RS92-NGP"
+],
+"27e788a661bd": [
+"Le guide des touches dans la radio, écran par écran. Utile sans le manuel, ou quand on prête la radio.",
+"Справочник клавиш в рации, экран за экраном. Полезно без руководства или когда одалживаешь рацию."
+],
+"27ee52fbe9b2": [
+"En radio",
+"В радио"
+],
+"27f57a83d733": [
+"BNC, SMA ou SO-239 selon la radio",
+"BNC, SMA или SO-239 в зависимости от рации"
+],
+"27f6b1d10aa8": [
+"Puissance réfléchie",
+"Отражённая мощность"
+],
+"27f6e9352fc0": [
+"2N3904, BC547, 2N2222 (NPN) ; 2N3906, BC557 (PNP)",
+"2N3904, BC547, 2N2222 (NPN); 2N3906, BC557 (PNP)"
+],
+"27ff2a784f84": [
+"DSC, appel sélectif numérique",
+"DSC, цифровой избирательный вызов"
+],
+"2805d91f5772": [
+"Radioamateur HF",
+"Любительский HF"
+],
+"28076f68761f": [
+"AM, 118 - 137 MHz, pas de 25 kHz (8,33 kHz sur les canaux récents), squelch bas",
+"AM, 118 - 137 МГц, шаг 25 кГц (8,33 кГц на новых каналах), низкий squelch"
+],
+"280955efd76d": [
+"pointe (point)",
+"кончик (точка)"
+],
+"280ad13156b6": [
+"Limites usuelles",
+"Обычные границы"
+],
+"280b425a48c2": [
+"Le LM317 : choisir R2 et le câbler",
+"LM317: выбрать R2 и подключить"
+],
+"2810e213c9b3": [
+"En ligne",
+"Онлайн"
+],
+"28177298b43c": [
+"× 10 M",
+"× 10 M"
+],
+"28198cc9aa88": [
+"Une charge fictive est une résistance de 50 Ω qui remplace l'antenne pendant les essais d'un émetteur (modèle E de la fiche DIY18, réglages d'APRS ou de CW).",
+"Эквивалент нагрузки — резистор 50 Ом, заменяющий антенну при испытаниях передатчика (модель E с листа DIY18, настройка APRS или CW)."
+],
+"281bddf6a6bb": [
+"B. Laiton et chêne",
+"B. Латунь и дуб"
+],
+"281cd803ce51": [
+"Économie de batterie (rapport veille / écoute)",
+"Экономия батареи (соотношение сон / прослушивание)"
+],
+"2822eb9da549": [
+"100 Hz à quelques kHz",
+"100 Гц - несколько кГц"
+],
+"2824282f9212": [
+"Petits points partout",
+"Мелкие точки повсюду"
+],
+"28255f41f7c9": [
+"Même famille que le Buzzer, rares messages vocaux",
+"То же семейство, что и Buzzer, редкие голосовые сообщения"
+],
+"282725d7c793": [
+"2 W",
+"2 W"
+],
+"282ea674982a": [
+"Fréquence de résonance (fiche 53)",
+"Резонансная частота (лист 53)"
+],
+"282ff0230864": [
+"Monte le niveau de squelch.",
+"Поднимает уровень squelch."
+],
+"283bd8f266fa": [
+"Prise jack femelle miniature",
+"Миниатюрное гнездо jack"
+],
+"283cec40e15e": [
+"Modèle C : « Twin paddle CW key by EA7HVO », Printables (modèle 1228467, réupload).",
+"Модель C: «Twin paddle CW key by EA7HVO», Printables (модель 1228467, повторная загрузка)."
+],
+"28428f57e36d": [
+"QRSS : le Morse qu'on lit à l'écran",
+"QRSS: морзянка, которую читают с экрана"
+],
+"28579bbab6b0": [
+"Preçue = Pémise + Ge + Gr - A - pertes",
+"Pприём = Pпер + Gп + Gпр - A - потери"
+],
+"285fe477a715": [
+"17 V",
+"17 V"
+],
+"286275f52cc0": [
+"Avec 2 spires : 95 Ω seulement, trop peu",
+"С 2 витками: только 95 Ом, слишком мало"
+],
+"2862d587f891": [
+"Démonstration graphique : un cube en 3D qui tourne en temps réel",
+"Графическая демонстрация: 3D-куб, вращающийся в реальном времени"
+],
+"2867b12a8603": [
+"3580 (RTTY) · 3730 (SSTV)",
+"3580 (RTTY) · 3730 (SSTV)"
+],
+"2868c794e6ba": [
+"CW : Morse",
+"CW: морзянка"
+],
+"286b63a6e51f": [
+"Sur les épaulements en T du vibrateur, on enfile de petits paliers lisses en forme de tonnelet (sur le dessin ci-dessous, ils sont blancs, les boutons orange), et on les place dans la « base ».",
+"На Т-плечи вибратора одеваем небольшие бочоночки-подшипники скольжения (на рисунке ниже они белого цвета, кнопки — оранжевые) и вставляем в «основу»."
+],
+"2874fbcc86e1": [
+"fer à souder",
+"паяльник"
+],
+"287f6cb9f0b3": [
+"5 à 15 W",
+"5 - 15 Вт"
+],
+"288515401c7a": [
+"canaux Bluetooth LE (2 MHz)",
+"каналы Bluetooth LE (2 МГц)"
+],
+"2887915b2386": [
+"Décision",
+"Решение"
+],
+"2888f997e5d2": [
+"-55",
+"-55"
+],
+"288a1e4dde74": [
+"Menus et listes. F + : squelch",
+"Меню и списки. F + : squelch"
+],
+"28918d695032": [
+"Relais de message",
+"Ретрансляция сообщения"
+],
+"2896fe7f2807": [
+"Pertes de retour",
+"Обратные потери"
+],
+"289a0e69bbc7": [
+"CW et modes lents",
+"CW и медленные режимы"
+],
+"289f45a64af3": [
+"<b>Long</b> : volume dynamique (D s'affiche ; aide parfois à adoucir le souffle ou le « pschitt » de fin d'émission). <b>F + court</b> : ajout du canal à la liste prioritaire du scan (2 canaux dans ScList1 et 2 dans ScList2, scannés tous les 3 pas de la liste) ; un troisième F + 9 coupe les canaux prioritaires. Rien ne s'affiche à l'écran. Ajouter deux fois le même canal peut le faire « coller » pendant le scan.",
+"<b>Долго</b>: динамическая громкость (показывается D; иногда помогает смягчить шум или «пшшш» в конце передачи). <b>F + коротко</b>: добавление канала в приоритетный список сканирования (2 канала в ScList1 и 2 в ScList2, сканируются каждые 3 шага списка); третье F + 9 отключает приоритетные каналы. На экране ничего не показывается. Если дважды добавить один и тот же канал, он может «залипать» при сканировании."
+],
+"289fd6dd86c7": [
+"CLIENT",
+"CLIENT"
+],
+"28a4ba02c12a": [
+"<b>Numérique</b> : HD Radio, ATSC et ISDB sont numériques ; l'UV-K1 n'en tire que du bruit, il faut un SDR ou un récepteur dédié.",
+"<b>Цифровые</b>: HD Radio, ATSC и ISDB — цифровые; UV-K1 получает от них только шум, нужен SDR или специальный приёмник."
+],
+"28a50c49b75e": [
+"Spires maximales en une couche",
+"Максимум витков в один слой"
+],
+"28b315b5d020": [
+"≈ 20 200 km",
+"≈ 20 200 km"
+],
+"28b6d6aa1a1e": [
+"Usage dans ce guide",
+"Использование в этом руководстве"
+],
+"28b8655a27a1": [
+"Commande SEN, SCLK, SDIO, RST",
+"Управление SEN, SCLK, SDIO, RST"
+],
+"28c27031fe71": [
+"C1",
+"C1"
+],
+"28c47987480b": [
+"Stries, bruit",
+"Полосы, шум"
+],
+"28c5e361b63d": [
+"065",
+"065"
+],
+"28ca09fe8155": [
+"<b>SetCfg</b>, dans le menu, fait utiliser au firmware en service une autre banque (<b>CFG M</b>, <b>CFG 1</b> à <b>CFG 4</b>). Il demande confirmation, puis redémarre la radio sur la nouvelle banque.",
+"<b>SetCfg</b> в меню заставляет текущую прошивку использовать другой банк (<b>CFG M</b>, <b>CFG 1</b> - <b>CFG 4</b>). Он просит подтверждения, затем перезапускает рацию с новым банком."
+],
+"28caa3670797": [
+"<font name=\"DVM\">x4</font>",
+"<font name=\"DVM\">x4</font>"
+],
+"28cda4506dcc": [
+"Illisible, téléphone-moi",
+"Неразборчиво, позвони мне"
+],
+"28cfb21dcc8e": [
+"Coupe par petits pas et remesure : un millimètre compte en VHF et en UHF.",
+"Отрезай маленькими шагами и измеряй снова: на VHF и UHF миллиметр имеет значение."
+],
+"28d929aed700": [
+"rtl_433 -f 868.3M -S unknown",
+"rtl_433 -f 868.3M -S unknown"
 ]
 }
