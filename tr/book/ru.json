@@ -37398,5 +37398,445 @@
 "cf07e78b0035": [
 "-111",
 "-111"
+],
+"cf08adf6e03b": [
+"<a href=\"#18\" color=\"#1A5FB4\"><u>18</u></a>",
+"<a href=\"#18\" color=\"#1A5FB4\"><u>18</u></a>"
+],
+"cf0bf13f95ab": [
+"Vitesse sol, route, vitesse verticale",
+"Путевая скорость, курс, вертикальная скорость"
+],
+"cf0e145c482e": [
+"V76 · 15 novembre 2026 ; V77 SPOC (POCSAG) · 18 novembre 2026 (décodeur FLEX en préparation)",
+"V76 · 15 ноября 2026; V77 SPOC (POCSAG) · 18 ноября 2026 (декодер FLEX готовится)"
+],
+"cf16050ec740": [
+"D'après l'annuaire des stations de SondeHub repris par liveearthviewer.com/balloons (lu le 14 juillet 2026) : c'est une sélection, pas la liste complète (les autres sites de Météo-France et Payerne n'y sont pas). Les heures sont celles de l'observation : le ballon part environ une heure avant.",
+"По справочнику станций SondeHub, перенесённому на liveearthviewer.com/balloons (прочитано 14 июля 2026): это выборка, а не полный список (других площадок Météo-France и Payerne там нет). Время — это время наблюдения: шар стартует примерно на час раньше."
+],
+"cf1c85adba54": [
+"Position",
+"Position"
+],
+"cf2977b45e99": [
+"13,1 cm",
+"13,1 cm"
+],
+"cf2f328d2485": [
+"466",
+"466"
+],
+"cf3a1a14346b": [
+"Parabole, SDR, SatDump ; très bas sur l'horizon depuis l'ouest de l'Europe",
+"Парабола, SDR, SatDump; очень низко над горизонтом с запада Европы"
+],
+"cf3f42caf443": [
+"0 : écoute. Adaptateur passif seulement, jamais sur chargeur ni ordinateur",
+"0: прослушивание. Только пассивный переходник, никогда на зарядном устройстве или компьютере"
+],
+"cf41e615a06e": [
+"Commandes : LTRS 11111 · FIGS 11011 · espace 00100 · CR 01000 · LF 00010. En jeu FIGS, les touches Q W E R T Y U I O P donnent 1 2 3 4 5 6 7 8 9 0. Test classique : RYRYRY.",
+"Команды: LTRS 11111 · FIGS 11011 · пробел 00100 · CR 01000 · LF 00010. В наборе FIGS клавиши Q W E R T Y U I O P дают 1 2 3 4 5 6 7 8 9 0. Классический тест: RYRYRY."
+],
+"cf4a4804f33b": [
+"9 kHz (10 kHz aux Amériques)",
+"9 кГц (10 кГц в Америке)"
+],
+"cf4c6fcbc809": [
+"51,8 cm à 137 MHz ; 49,1 cm à 145 MHz ; 16,4 cm à 433 MHz",
+"51,8 см на 137 МГц; 49,1 см на 145 МГц; 16,4 см на 433 МГц"
+],
+"cf4e5b0b4a17": [
+"Merci à tous ceux qui, en publiant ce qu'ils savent, rendent possible ce genre d'ouvrage. Si tu relèves une erreur ou si tu as une meilleure information, partage-la à ton tour : c'est ainsi que ce guide s'améliorera.",
+"Спасибо всем, кто, публикуя то, что знает, делает возможным такой труд. Если ты заметишь ошибку или у тебя есть лучшая информация, поделись ею и ты: именно так это руководство будет становиться лучше."
+],
+"cf50c9d6cdf8": [
+"<a href=\"#47\" color=\"#1A5FB4\"><u>47</u></a>",
+"<a href=\"#47\" color=\"#1A5FB4\"><u>47</u></a>"
+],
+"cf6365135439": [
+"SDR large bande (Airspy, SDRplay, HackRF...)",
+"Широкополосный SDR (Airspy, SDRplay, HackRF...)"
+],
+"cf64afbce35d": [
+"01101",
+"01101"
+],
+"cf6722ff5178": [
+"Indicatif, carré locator (4 caractères), puissance en dBm (30 dBm = 1 W, 23 dBm = 200 mW)",
+"Позывной, квадрат локатора (4 символа), мощность в дБм (30 дБм = 1 Вт, 23 дБм = 200 мВт)"
+],
+"cf682ffa3b37": [
+"1336 Hz",
+"1336 Hz"
+],
+"cf6b25616650": [
+"silencieux doux FM",
+"мягкий squelch FM"
+],
+"cf70075e1c86": [
+"Valeur usuelle",
+"Обычное значение"
+],
+"cf7ef6c40f3c": [
+"Canal 10",
+"Канал 10"
+],
+"cf8047577149": [
+"Déplié.",
+"Разложено."
+],
+"cf85ff7bc3a0": [
+"Comparer des niveaux, chercher un brouillage, régler une antenne à l'oreille et à l'œil",
+"Сравнивать уровни, искать помехи, настраивать антенну на слух и на глаз"
+],
+"cf8f5eae912e": [
+"PH",
+"PH"
+],
+"cf935c3e4b10": [
+"ATIS voies navigables",
+"ATIS внутренних водных путей"
+],
+"cf9d0a365c12": [
+"Active / désactive le VOX.",
+"Включает / выключает VOX."
+],
+"cf9ed706398d": [
+"Un balayage : chaque barre est mesurée à son tour. Un signal permanent est toujours vu ; un signal très bref n'est vu que si la radio passe sur sa fréquence au bon moment.",
+"Развёртка: каждый столбец измеряется по очереди. Постоянный сигнал виден всегда; очень короткий сигнал виден, только если рация попадёт на его частоту в нужный момент."
+],
+"cfa017362e75": [
+"La clé SDR numérise une large bande et décode, mais n'a ni squelch pratique ni autonomie : elle reste à la maison ou dans le sac avec un ordinateur.",
+"SDR-донгл оцифровывает широкую полосу и декодирует, но у него нет ни практичного squelch, ни автономности: он остаётся дома или в сумке с компьютером."
+],
+"cfa9111c7161": [
+"Le programme du kit",
+"Программа набора"
+],
+"cfbed09c601b": [
+"Sources : documentation M5Stack (docs.m5stack.com) et Espressif (ESP Launchpad, esptool), consultées le 4 novembre 2026. Texte écrit pour ce guide ; détails des ports à vérifier sur la page de chaque appareil.",
+"Источники: документация M5Stack (docs.m5stack.com) и Espressif (ESP Launchpad, esptool), просмотрено 4 ноября 2026. Текст написан для этого руководства; подробности портов проверь на странице каждого устройства."
+],
+"cfbf5d4a78a0": [
+"Classe B (CS)",
+"Класс B (CS)"
+],
+"cfc4e0440d59": [
+"Commuter du courant avec une sortie logique",
+"Коммутировать ток логическим выходом"
+],
+"cfcc49865bad": [
+"Touche tenue 500 ms (ou Shift)",
+"Клавиша удерживается 500 мс (или Shift)"
+],
+"cfd1e0d84469": [
+"F9",
+"F9"
+],
+"cfd813fa2ccd": [
+"10 × 10⁴ pF = 100 nF",
+"10 × 10⁴ pF = 100 nF"
+],
+"cfdc7cb9d60b": [
+"f (MHz)",
+"f (MHz)"
+],
+"cfe21c6800c8": [
+"225",
+"225"
+],
+"cfe9fe5c7da5": [
+"12,5 ou 25 kHz en VHF/UHF ; 8,33 kHz sur certains canaux aviation (régler au pas le plus proche, 6,25 kHz) ; 9 kHz (Europe) ou 10 kHz pour les PO ; 5 kHz en ondes courtes.",
+"12,5 или 25 кГц в VHF/UHF; 8,33 кГц на некоторых авиационных каналах (настрой на ближайший шаг, 6,25 кГц); 9 кГц (Европа) или 10 кГц для СВ; 5 кГц на коротких волнах."
+],
+"cff3f20ff045": [
+"Continu, Baudot 5 bits",
+"Непрерывный, Бодо 5 бит"
+],
+"cffd1f282c4b": [
+"19. TxTime",
+"19. TxTime"
+],
+"d0016fc9f9bf": [
+"Jaune, clignote toutes les 5 s",
+"Жёлтый, мигает каждые 5 с"
+],
+"d001fdd15fbd": [
+"28,000 - 29,700 MHz",
+"28,000 - 29,700 MHz"
+],
+"d006375512ee": [
+"1209 Hz",
+"1209 Hz"
+],
+"d00bb3f3b7c7": [
+"AS",
+"AS"
+],
+"d00db3e5021e": [
+"Corse",
+"Корсика"
+],
+"d00edd88290e": [
+"rtl_433",
+"rtl_433"
+],
+"d014f548d62d": [
+"Autres firmwares et projets liés",
+"Другие прошивки и связанные проекты"
+],
+"d01caa5ff1e7": [
+"Créneau de fréquence (slot)",
+"Частотный слот (slot)"
+],
+"d01f8e480346": [
+"Électrolytique aluminium",
+"Алюминиевый электролитический"
+],
+"d0262a1e0b58": [
+"Baleines, cachalots, dauphins : sons sous-marins",
+"Киты, кашалоты, дельфины: подводные звуки"
+],
+"d02aa8cd6764": [
+"Après un flashage raté : revenir en mode DFU",
+"После неудачной прошивки: вернуться в режим DFU"
+],
+"d03458142652": [
+"F2Long",
+"F2Long"
+],
+"d0380192b013": [
+"Qui m'appelle ?",
+"Кто меня вызывает?"
+],
+"d03ad9871fa8": [
+"IPS couleur de 1,9 pouce, luminosité réglable",
+"Цветной IPS 1,9 дюйма, регулируемая яркость"
+],
+"d040577a582b": [
+"Commande ou méthode",
+"Команда или метод"
+],
+"d05025dd7747": [
+"7. SATCOM EA1HBX",
+"7. SATCOM EA1HBX"
+],
+"d061a3df3093": [
+"pack de Dim0s (PrepperRadio) ; s'installe avec le programme de l'auteur, PrepperDock",
+"пакет Dim0s (PrepperRadio); устанавливается программой автора, PrepperDock"
+],
+"d0637f870ca1": [
+"Trépied de la 3e variante replié.",
+"Сложенный штатив 3-го варианта."
+],
+"d078d31404de": [
+"Type 1, MMSI 477553000 (MID 477, Hong Kong), statut 5 (à quai), vitesse 0,0 nœud, position 47,58283 N et 122,34583 O, route fond 51,0 degrés, cap 181 degrés, heure UTC : seconde 15",
+"Тип 1, MMSI 477553000 (MID 477, Гонконг), статус 5 (у причала), скорость 0,0 узла, позиция 47,58283 N и 122,34583 W, путевой угол 51,0 градуса, курс 181 градус, время UTC: секунда 15"
+],
+"d07ec09c15a7": [
+"Par deux condensateurs de 1 µF",
+"Через два конденсатора 1 мкФ"
+],
+"d082c65334d2": [
+"TPMS EU",
+"TPMS EU"
+],
+"d08354f5a1ec": [
+"<font size=\"6\">CR</font> <font size=\"5.6\" color=\"#6B6B7B\">13</font>",
+"<font size=\"6\">CR</font> <font size=\"5.6\" color=\"#6B6B7B\">13</font>"
+],
+"d08f88df745f": [
+"#",
+"#"
+],
+"d093763146a2": [
+"Les liaisons utilisées",
+"Используемые каналы связи"
+],
+"d094700e379f": [
+"174",
+"174"
+],
+"d0ab5c8e524e": [
+"Le même câble double jack, avec un module CH340, CP210x, PL2303, FT232 ou CDC-ACM, relie aussi la radio à une tablette M5Stack Tab5 qui l'affiche et la pilote avec K1Viewer, à 38 400 bauds (fiche K17, Fusion v7).",
+"Тот же кабель с двумя джеками и модулем CH340, CP210x, PL2303, FT232 или CDC-ACM также соединяет рацию с планшетом M5Stack Tab5, который показывает её и управляет ею через K1Viewer на 38 400 Бод (лист K17, Fusion v7)."
+],
+"d0acd322a670": [
+"WSJT-X (mode JT65)",
+"WSJT-X (режим JT65)"
+],
+"d0af3c855d8d": [
+"b7",
+"b7"
+],
+"d0b664ec15b1": [
+"La trame",
+"Кадр"
+],
+"d0b9a57d471c": [
+"Teste les diodes, les ponts (fiche 60) et les jonctions des transistors",
+"Проверяет диоды, мосты (лист 60) и переходы транзисторов"
+],
+"d0ba69ba1b4b": [
+"2300 - 2450 MHz",
+"2300 - 2450 MHz"
+],
+"d0c28735f9f0": [
+"Dipôle λ/2",
+"Диполь λ/2"
+],
+"d0c89b04f455": [
+"C5, R6, R7",
+"C5, R6, R7"
+],
+"d0d452fed853": [
+"120 lignes/min (2 par seconde), la plus courante ; 60, 90 et 240 existent",
+"120 строк/мин (2 в секунду), самое распространённое; есть также 60, 90 и 240"
+],
+"d0d6b75e5b6c": [
+"<b>Le signal.</b> La porteuse est allumée et éteinte point par point : chaque lettre est une colonne de 14 points, balayée de bas en haut (245 points par seconde). <b>Waterfall.</b> Sur le waterfall, un trait haché ; c'est l'écran du logiciel (fldigi) qui redessine les lettres. Un crépitement doux à l'oreille (fiche 30).",
+"<b>Сигнал.</b> Несущая включается и выключается точка за точкой: каждая буква — столбец из 14 точек, развёртывающийся снизу вверх (245 точек в секунду). <b>Водопад.</b> В водопаде — рубленая черта; буквы перерисовывает экран программы (fldigi). На слух — мягкое потрескивание (лист 30)."
+],
+"d0dc25f484c7": [
+"Ce que l'on y trouve",
+"Что там есть"
+],
+"d0e169dc6ec5": [
+"Basculer A / B",
+"Переключать A / B"
+],
+"d0e77ccc866a": [
+"Fréquences VHF classiques",
+"Классические частоты VHF"
+],
+"d0ea0d3f6c26": [
+"CW Tx Rx (émission) 1.3",
+"CW Tx Rx (передача) 1.3"
+],
+"d0ec3a19ea20": [
+"arrêté au premier centimètre",
+"остановлено на первом сантиметре"
+],
+"d0f6d992f375": [
+"UHF, Wi-Fi, GPS",
+"UHF, Wi-Fi, GPS"
+],
+"d10cb0e49258": [
+"filtre secteur AM (bruit à 50 Hz)",
+"сетевой фильтр AM (шум 50 Гц)"
+],
+"d10f75fc8287": [
+"À l'eau",
+"В воде"
+],
+"d1100d1ec7a9": [
+"Bandes radioamateurs, bas de bande",
+"Любительские диапазоны, нижняя часть диапазона"
+],
+"d11559c863ed": [
+"118,0000",
+"118,0000"
+],
+"d117e06b2396": [
+"Tonalité ~5 s (300 Hz en IOC 576, 675 Hz en IOC 288), puis phasage ~30 s",
+"Тон ~5 с (300 Гц в IOC 576, 675 Гц в IOC 288), затем фазирование ~30 с"
+],
+"d11cbf50b4c6": [
+"Stations de référence dans le monde",
+"Эталонные станции в мире"
+],
+"d1213367e245": [
+"Antenne et récepteur stables, enregistrement de la force du bruit pendant des jours",
+"Стабильные антенна и приёмник, запись уровня шума в течение дней"
+],
+"d12158abf927": [
+"Motif de points (dot pattern)",
+"Точечный узор (dot pattern)"
+],
+"d123edb630bc": [
+"Position + heure",
+"Позиция + время"
+],
+"d12da04922ba": [
+"<b>FN2</b> : saute la fréquence, si on appuie pendant la réception (seulement pour ce tour de scan : au tour suivant, la fréquence est à nouveau scannée) ; éteint / rallume l'écran en mode spectre (appui sans réception).",
+"<b>FN2</b>: пропускает частоту, если нажать во время приёма (только на этот цикл сканирования: на следующем цикле частота снова сканируется); выключает / включает экран в режиме спектра (нажатие без приёма)."
+],
+"d12ed70f207c": [
+"<font name=\"DVM\">xE</font>",
+"<font name=\"DVM\">xE</font>"
+],
+"d12feae4e28b": [
+"Ce que ça ne permet pas",
+"Чего это не даёт"
+],
+"d132fd995f19": [
+"En service, à l'écoute",
+"В работе, на прослушивании"
+],
+"d13676458425": [
+"<font size=\"6\">ESC</font> <font size=\"5.6\" color=\"#6B6B7B\">27</font>",
+"<font size=\"6\">ESC</font> <font size=\"5.6\" color=\"#6B6B7B\">27</font>"
+],
+"d13a476b91d6": [
+"<b><font name=\"DVM\">E</font></b> <font size=\"5.6\" color=\"#6B6B7B\">69</font>",
+"<b><font name=\"DVM\">E</font></b> <font size=\"5.6\" color=\"#6B6B7B\">69</font>"
+],
+"d13cdb247521": [
+"BLU incompréhensible : bonne bande latérale (F : LSB sous 10 MHz, USB au-dessus), puis BFO aux touches latérales (fiche 11).",
+"Неразборчивая SSB: правильная боковая полоса (F: LSB ниже 10 МГц, USB выше), затем BFO боковыми клавишами (лист 11)."
+],
+"d14bc171381c": [
+"144 - 146 MHz",
+"144 - 146 MHz"
+],
+"d14c373b6fc6": [
+"Savoir où la bande est ouverte, en écoutant des émetteurs qui disent seulement « je suis là »",
+"Знать, где диапазон открыт, слушая передатчики, которые говорят только «я здесь»"
+],
+"d14e392247a7": [
+"Z2 / Z1 = (N2 / N1)²",
+"Z2 / Z1 = (N2 / N1)²"
+],
+"d14f1a4a6a12": [
+"Réglage",
+"Настройка"
+],
+"d14fe78109a2": [
+"APRS TX",
+"APRS TX"
+],
+"d160e0986aca": [
+"L",
+"L"
+],
+"d166e6536e3a": [
+"Porte NON-ET (NAND)",
+"Вентиль И-НЕ (NAND)"
+],
+"d1736a7793f7": [
+"Profil audio de réception en FM / en AM (SetRxA suivait avant la modulation du VFO). AM AUDIO n'est plus dans les paramètres du scanner.",
+"Аудиопрофиль приёма в FM / AM (SetRxA раньше следовал за модуляцией VFO). AM AUDIO больше нет в параметрах сканера."
+],
+"d175aea9affb": [
+"Firmwares Fusion, Service, Multiboot, K1Viewer",
+"Прошивки Fusion, Service, Multiboot, K1Viewer"
+],
+"d17bb082e04f": [
+"HS",
+"HS"
+],
+"d17e3525dd2f": [
+"16. Light",
+"16. Light"
+],
+"d19f2d5632f2": [
+"À gauche, carte B (K1-V8.0 et avant) ; à droite, carte A (K1-V9.0 et après). Le numéro est dans le cadre rouge.",
+"Слева плата B (K1-V8.0 и более ранние); справа плата A (K1-V9.0 и более поздние). Номер — в красной рамке."
+],
+"d1a571e98bb2": [
+"DCF77",
+"DCF77"
 ]
 }
