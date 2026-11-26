@@ -33878,5 +33878,445 @@
 "bb1a9d68f122": [
 "fiche K02",
 "лист K02"
+],
+"bb1b38004d2e": [
+"EXIT",
+"EXIT"
+],
+"bb2186ee6bc9": [
+"chimique : respecter le +",
+"химический: соблюдать +"
+],
+"bb218de3140d": [
+"FM (bande II)",
+"FM (диапазон II)"
+],
+"bb36d25674a6": [
+"4FSK étroit (FDMA)",
+"Узкий 4FSK (FDMA)"
+],
+"bb3af5214be3": [
+"3 spires et 21 spires. Primaire : 9,7 µH, X = 213 Ω à 3,5 MHz",
+"3 витка и 21 виток. Первичная: 9,7 мкГн, X = 213 Ом на 3,5 МГц"
+],
+"bb3c44d6dfd5": [
+"0 : écoute",
+"0: прослушивание"
+],
+"bb5408312f40": [
+"LOGMAG sur S11",
+"LOGMAG на S11"
+],
+"bb546ab12b55": [
+"1 fois : réglages · 2 fois : aide des appuis courts · 3 fois : aide des appuis longs",
+"1 раз: настройки · 2 раза: справка коротких нажатий · 3 раза: справка долгих нажатий"
+],
+"bb5d2b325afa": [
+"Décodé",
+"Декодировано"
+],
+"bb5d8f7f9ca1": [
+"41 m",
+"41 m"
+],
+"bb6ddc1775cd": [
+"90 Hz à gauche, 150 Hz à droite (vu de l'approche)",
+"90 Гц слева, 150 Гц справа (со стороны захода на посадку)"
+],
+"bb6fb1441418": [
+"Débuter, usage de tous les jours",
+"Начало, повседневное использование"
+],
+"bb755f0dae8e": [
+"Choisir un AUTO CHECK périodique envoie le premier PING tout de suite. Son emplacement dans la barre d'état (celui du VOX) reste vide jusqu'au premier résultat. Une icône de maillon reste fixe après un PONG ; la même icône clignote chaque seconde si la fenêtre de réponse de 12 secondes se termine sans réponse. Les contrôles suivants gardent le dernier résultat affiché jusqu'au suivant. Si le VOX est actif, son icône passe avant et la marque AUTO CHECK est masquée.",
+"Выбор периодического AUTO CHECK сразу отправляет первый PING. Его место в строке состояния (место VOX) остаётся пустым до первого результата. Значок звена остаётся неподвижным после PONG; тот же значок мигает каждую секунду, если 12-секундное окно ответа заканчивается без ответа. Следующие проверки показывают последний результат до следующего. Если VOX активен, его значок имеет приоритет, а отметка AUTO CHECK скрыта."
+],
+"bb786cbadbbf": [
+"Un récepteur compact à écran : câblage, bibliothèque, antennes et réglages",
+"Компактный приёмник с экраном: соединения, библиотека, антенны и настройки"
+],
+"bb7c6fbcae0f": [
+"Remets l'écran (tous les ergots clipsés) et refais le test AM en touchant cette fois la broche de l'embase SMA.",
+"Поставь экран на место (все выступы защёлкнуты) и повтори проверку AM, коснувшись на этот раз вывода гнезда SMA."
+],
+"bb85acafcf4d": [
+"Clavier du Cardputer",
+"Клавиатура Cardputer"
+],
+"bb867be1d6ea": [
+"des contrôles de fréquence d'émission, F Lock, modulation et règles de canal avant chaque message, nouvelle tentative, ACK, PING ou PONG ;",
+"проверки частоты передачи, F Lock, модуляции и правил канала перед каждым сообщением, повторной попыткой, ACK, PING или PONG;"
+],
+"bb86ab471e8a": [
+"Saute la fréquence · rétroéclairage · scan rapide ou lent",
+"Пропускает частоту · подсветка · быстрое или медленное сканирование"
+],
+"bb8ed0332ec8": [
+"14,230 MHz",
+"14,230 MHz"
+],
+"bba0a557f5d5": [
+"LED et phototransistor isolés",
+"Изолированные светодиод и фототранзистор"
+],
+"bba1413bc7fc": [
+"<b>Courbe.</b> La fréquence passe du noir au blanc en continu, 120 lignes par minute. <b>Waterfall.</b> Deux bandes fixes à 1500 et 2300 Hz (800 Hz d'écart), un « tic-tac » régulier. Les fréquences publiées sont celles de la porteuse : écoute en USB 1,9 kHz plus bas (fiche 39).",
+"<b>Кривая.</b> Частота непрерывно переходит от чёрного к белому, 120 строк в минуту. <b>Водопад.</b> Две неподвижные полосы на 1500 и 2300 Гц (разнос 800 Гц), равномерное «тик-так». Опубликованные частоты — это частоты несущей: слушай в USB на 1,9 кГц ниже (лист 39)."
+],
+"bba80dd7bb4e": [
+"118,000 - 136,975 MHz",
+"118,000 - 136,975 MHz"
+],
+"bbb1037232f8": [
+"Capacité d'une batterie",
+"Ёмкость батареи"
+],
+"bbb10dd69fd9": [
+"Pile (un élément)",
+"Батарейка (один элемент)"
+],
+"bbb59acd844d": [
+"X-ray",
+"X-ray"
+],
+"bbb85d274e62": [
+"Ajouter des clés ou prendre un SDR large bande",
+"Добавить донглы или взять широкополосный SDR"
+],
+"bbc51ae93d2c": [
+"3. La forme",
+"3. Форма"
+],
+"bbc675396c24": [
+"10-32",
+"10-32"
+],
+"bbc91b8ed79b": [
+"OFF, 1 à 63",
+"OFF, 1 - 63"
+],
+"bbcbb1e84426": [
+"303",
+"303"
+],
+"bbcf0f251468": [
+"Radiosondes météo (fiche 22)",
+"Метеорологические радиозонды (лист 22)"
+],
+"bbd12141eaae": [
+"1. Qui",
+"1. Кто"
+],
+"bbd8e99df802": [
+"<b>Attention</b> : cette étape demande patience et soin ; évite qu'une forte chaleur reste longtemps sur la carte, qui pourrait abîmer les pastilles ou les composants voisins.",
+"<b>Внимание</b>: этот этап требует терпения и тщательности; избегай длительного сильного нагрева платы, который может повредить площадки или соседние компоненты."
+],
+"bbdb945e3eeb": [
+"Timage = nombre de lignes x T",
+"Tизображения = количество строк x T"
+],
+"bbdfb1dfd3fd": [
+"3,4 - 4,2 GHz",
+"3,4 - 4,2 GHz"
+],
+"bbe0cc5f288e": [
+"3. Mode Falcon",
+"3. Режим Falcon"
+],
+"bbe5a4667f94": [
+"Diodes Schottky, MOSFET, gros condensateurs, tores, ventilateur, fils de couleur",
+"Диоды Шоттки, MOSFET, большие конденсаторы, тороиды, вентилятор, цветные провода"
+],
+"bbe5b9347788": [
+"Break-in : la manipulation commande l'émetteur pendant l'envoi (comportement full break-in / QSK), sans appuyer sur le PTT.",
+"Break-in: манипуляция управляет передатчиком во время отправки (поведение full break-in / QSK), без нажатия PTT."
+],
+"bbeda5a69964": [
+"03t",
+"03t"
+],
+"bbef02153835": [
+"Variante du firmware principal",
+"Вариант главной прошивки"
+],
+"bbefd2d429b5": [
+"La chaîne dans la radio",
+"Цепочка в рации"
+],
+"bbefde1398f5": [
+"Scottie S1 / S2",
+"Scottie S1 / S2"
+],
+"bbf515fcd3f5": [
+"kattach ou kissattach (paquet ax25-tools) crée une interface réseau ax0 à partir du lien KISS",
+"kattach или kissattach (пакет ax25-tools) создаёт сетевой интерфейс ax0 из канала KISS"
+],
+"bbfb9e5641f8": [
+"156,525 MHz (canal 70)",
+"156,525 МГц (канал 70)"
+],
+"bbfd6c0c239d": [
+"Shannon VOLMET (Irlande)",
+"Shannon VOLMET (Ирландия)"
+],
+"bc06f3073e17": [
+"Sentinel, Full Watch, veille multiliste, messages, mode discret",
+"Sentinel, Full Watch, дежурство по нескольким спискам, сообщения, незаметный режим"
+],
+"bc0950b807ef": [
+"<b>4. L'antenne.</b> Branche l'antenne : note la tension <b>V</b>. Calcule <b>Γ = V / V0</b>, puis lis le ROS dans le tableau.",
+"<b>4. Антенна.</b> Подключи антенну: запиши напряжение <b>V</b>. Вычисли <b>Γ = V / V0</b>, затем прочитай КСВ в таблице."
+],
+"bc115a9ef984": [
+"Radio libre : PMR446, CB, LPD433, LoRa",
+"Свободное радио: PMR446, CB, LPD433, LoRa"
+],
+"bc140e7c5aec": [
+"Émet le signal de mesure et mesure la réflexion S11 : antenne, charge, bobine, câble ouvert ou en court-circuit",
+"Излучает измерительный сигнал и измеряет отражение S11: антенна, нагрузка, катушка, открытый или закороченный кабель"
+],
+"bc146f1e231c": [
+"2. Tiens <b>M</b> (la touche MENU) et allume la radio.",
+"2. Удерживай <b>M</b> (клавишу MENU) и включи рацию."
+],
+"bc300121e83d": [
+"10 140,15",
+"10 140,15"
+],
+"bc33ea4e26e5": [
+"27",
+"27"
+],
+"bc394a575cc8": [
+"Dessouder et réparer",
+"Выпаивать и ремонтировать"
+],
+"bc39f79b05c4": [
+"Compromis",
+"Компромисс"
+],
+"bc3f752329c1": [
+"Balise NDB : radiophare non directionnel",
+"Маяк NDB: ненаправленный радиомаяк"
+],
+"bc421cd2c511": [
+"LSB. Les bandes 80 et 75 m sont réunies",
+"LSB. Диапазоны 80 и 75 м объединены"
+],
+"bc475237c2cc": [
+"<b>Règles du Multilist Watch</b>",
+"<b>Правила Multilist Watch</b>"
+],
+"bc490e49c3b8": [
+"<b>3. Activer le mode développeur</b> : menu Aide (Help), « Developer Mode » (de mémoire) ; un nouveau menu apparaît après avoir confirmé, et un redémarrage de CHIRP peut être demandé.",
+"<b>3. Включить режим разработчика</b>: меню Help, «Developer Mode» (по памяти); после подтверждения появляется новое меню, и может понадобиться перезапуск CHIRP."
+],
+"bc4e87fd036c": [
+"Schéma de principe : tout passe par le BMS ; le régulateur de charge et les sorties se branchent sur le même bus (+ et −) que les bornes.",
+"Принципиальная схема: всё проходит через BMS; контроллер заряда и выходы подключаются к той же шине (+ и −), что и клеммы."
+],
+"bc5351ffae3e": [
+"Jack",
+"Jack"
+],
+"bc5396fcf3ec": [
+"OFF, 1 à 24, ALL",
+"OFF, 1 - 24, ALL"
+],
+"bc541cbf95d3": [
+"SATCOM d'EA1HBX",
+"SATCOM от EA1HBX"
+],
+"bc56db7352ac": [
+"33 cm",
+"33 cm"
+],
+"bc77012dda3a": [
+"Chuintement de données, deux canaux",
+"Шипение данных, два канала"
+],
+"bc7d8ae4e627": [
+"Jusqu'à 64",
+"До 64"
+],
+"bc80f87fe9ec": [
+"1 µH à 7 MHz : 44 Ω",
+"1 мкГн на 7 МГц: 44 Ом"
+],
+"bc81524a554d": [
+"Direct",
+"Прямой"
+],
+"bc8407e1887a": [
+"Bande",
+"Диапазон"
+],
+"bc856d57836c": [
+"<b>Clé RTL-SDR</b> : un waterfall centré sur 869,5 MHz (SDR++ ou GQRX) montre les paquets sous forme de petits traits inclinés. Ils ne se décodent pas avec rtl_433 (fiche 23) ; on les lit avec un nœud Meshtastic.",
+"<b>RTL-SDR-донгл</b>: водопад с центром на 869,5 МГц (SDR++ или GQRX) показывает пакеты в виде маленьких наклонных чёрточек. Они не декодируются rtl_433 (лист 23); их читают узлом Meshtastic."
+],
+"bc86f96032a5": [
+"≈ 133 h",
+"≈ 133 h"
+],
+"bc8f3ed663ad": [
+"Affichage",
+"Показ"
+],
+"bc9211b5e47e": [
+"Réseau de balises de la marine russe ; une lettre par station",
+"Сеть маяков российского флота; одна буква на станцию"
+],
+"bc9679f36d25": [
+"1 bit de départ (space) + 5 bits (poids faible d'abord) + 1,5 bit d'arrêt (mark) : 7,5 bits par caractère",
+"1 стартовый бит (space) + 5 битов (младший первым) + 1,5 стопового бита (mark): 7,5 бита на символ"
+],
+"bc977149aaf6": [
+"11000",
+"11000"
+],
+"bc9c67808053": [
+"-108",
+"-108"
+],
+"bc9ce7beb9f0": [
+"Ajout de la fréquence actuelle à la liste noire (la diode RX/TX clignote en rouge pour confirmer : il n'y a pas d'émission, c'est une indication !!!)",
+"Добавление текущей частоты в чёрный список (светодиод RX/TX мигает красным для подтверждения: передачи нет, это только индикация!!!)"
+],
+"bca4458262e8": [
+"<b>Pas d'accord</b> : en PO, les canaux sont espacés de 9 kHz en Europe ; en OC, de 5 kHz. Règle le pas du firmware en conséquence.",
+"<b>Шаг настройки</b>: на СВ каналы разнесены на 9 кГц в Европе; на КВ — на 5 кГц. Настрой шаг прошивки соответственно."
+],
+"bca85831d200": [
+"X (Ω) = 2π × f (Hz) × L (H)",
+"X (Ω) = 2π × f (Hz) × L (H)"
+],
+"bcabcd820c91": [
+"50 - 54 MHz",
+"50 - 54 MHz"
+],
+"bcaf442ff227": [
+"Transfert fiable d'une station à une autre, avec accusé de réception",
+"Надёжная передача от станции к станции с подтверждением приёма"
+],
+"bcb40276daa5": [
+"Mémoire vive (RAM)",
+"Оперативная память (RAM)"
+],
+"bcb88bc40fc5": [
+"Falcon (en plus de Fusion)",
+"Falcon (в дополнение к Fusion)"
+],
+"bcb92ab43301": [
+"Port+Btn Iambic *",
+"Port+Btn Iambic *"
+],
+"bcbabe7d76e4": [
+"Ø ext. / Ø int. / haut. (mm)",
+"Ø наруж. / Ø внутр. / выс. (мм)"
+],
+"bcbfcf0e4d1b": [
+"-45",
+"-45"
+],
+"bcc0971775fa": [
+"Valeurs indicatives (OACI et AESA), les règles exactes dépendent du pays et de l'exploitant. La catégorie réellement utilisable dépend à la fois de l'installation au sol, de l'équipement de l'avion et de la qualification de l'équipage.",
+"Ориентировочные значения (ИКАО и EASA), точные правила зависят от страны и эксплуатанта. Фактически доступная категория зависит одновременно от наземной установки, оборудования самолёта и квалификации экипажа."
+],
+"bcc5a065ba63": [
+"Canaux 100 à 140",
+"Каналы 100 - 140"
+],
+"bcc9a9ab73f8": [
+"Reçoit, décode et parcourt les paquets APRS sur le VFO de réception (fiche 36)",
+"Принимает, декодирует и просматривает пакеты APRS на VFO приёма (лист 36)"
+],
+"bcce5a074f06": [
+"<b>Filtre</b> : calibrage complet, filtre entre CH0 et CH1, S21 en LOGMAG. Lis la bande passante à −3 dB et l'atténuation hors bande (fiches 53 et 58).",
+"<b>Фильтр</b>: полная калибровка, фильтр между CH0 и CH1, S21 в LOGMAG. Читай полосу пропускания на −3 дБ и ослабление вне полосы (листы 53 и 58)."
+],
+"bcd1229c8429": [
+"Site communautaire qui agrège les messages reçus par des volontaires",
+"Сайт сообщества, собирающий сообщения, принятые волонтёрами"
+],
+"bcd25c30bd16": [
+"4125 · 6215 · 8291 · 12290 · 16420 kHz",
+"4125 · 6215 · 8291 · 12290 · 16420 kHz"
+],
+"bcd358e70127": [
+"7 078 (40 m) ; 14 078 (20 m)",
+"7 078 (40 m) ; 14 078 (20 m)"
+],
+"bcd92039bc4f": [
+"NORMAL → FREQ LOCK → MONITOR.",
+"NORMAL → FREQ LOCK → MONITOR."
+],
+"bcdba092185e": [
+"<b>Dans quelle modulation le signal devient-il clair ?</b> Voix claire en AM ou FM : parole. Sifflements ou grésillements : données.",
+"<b>В какой модуляции сигнал становится чётким?</b> Чистый голос в AM или FM: речь. Свисты или треск: данные."
+],
+"bcde82489f1a": [
+"<b>Choisir quoi copier</b>, la même chose sur les deux radios : une des huit tranches de 128 mémoires (MEM 001-128 à 897-1024), Settings (réglages, noms des listes de scan) ou All (Mem+Set).",
+"<b>Выбрать, что копировать</b>, одно и то же на обеих рациях: один из восьми блоков по 128 ячеек памяти (MEM 001-128 - 897-1024), Settings (настройки, названия списков сканирования) или All (Mem+Set)."
+],
+"bce1e8ef6edf": [
+"19,8 V vers 12 V à 1 A : 8 W, il faut un gros radiateur",
+"19,8 В на 12 В при 1 А: 8 Вт, нужен большой радиатор"
+],
+"bce76e7d1315": [
+"Boucle magnétique / active",
+"Магнитная / активная рамка"
+],
+"bce8acfdf9e4": [
+"3-Logiciels",
+"3-Программы"
+],
+"bce8bfc0b44b": [
+"Sur l'UV-K5 V3 / UV-K1, <b>CWdisp</b> règle combien de temps ton texte envoyé reste affiché après la fin de la manipulation : environ 1, 5 ou 10 secondes, ou jusqu'à ce qu'il soit effacé.",
+"На UV-K5 V3 / UV-K1 <b>CWdisp</b> задаёт, сколько времени твой отправленный текст остаётся на экране после окончания манипуляции: примерно 1, 5 или 10 секунд или пока его не сотрут."
+],
+"bcebb7120b17": [
+"FM, AM, USB (AM et USB : écoute)",
+"FM, AM, USB (AM и USB: прослушивание)"
+],
+"bcf38f369f55": [
+"Si un PING, manuel ou automatique, ne peut pas partir (règle du canal ou de la fréquence, modulation, batterie), le même avertissement « émission bloquée » s'affiche, avec une tonalité d'erreur courte-longue à 650 Hz (« dit, diit »). Un AUTO CHECK bloqué est alors annulé, au lieu de sembler toujours actif.",
+"Если PING, ручной или автоматический, не может выйти (правило канала или частоты, модуляция, батарея), показывается то же предупреждение «передача заблокирована» с коротко-длинным тоном ошибки на 650 Гц («дит, диит»). Заблокированный AUTO CHECK тогда отменяется, а не кажется по-прежнему активным."
+],
+"bcf549750aad": [
+"Détection seule ; les décodeurs de balises classiques ne la décodent pas",
+"Только обнаружение; классические декодеры маяков его не декодируют"
+],
+"bcfd2abc87f1": [
+"Display : l'écran",
+"Display: экран"
+],
+"bd123aa9c358": [
+"Sortie audio stéréo analogique vers l'amplificateur de la radio. Une sortie numérique (DOUT, DFS) existe aussi.",
+"Аналоговый стереоаудиовыход к усилителю рации. Есть также цифровой выход (DOUT, DFS)."
+],
+"bd2130cbc423": [
+"Oscillateur local 9,75 / 10,6 GHz ; Astra 19,2 E, Hotbird 13 E.",
+"Гетеродин 9,75 / 10,6 ГГц; Astra 19,2 E, Hotbird 13 E."
+],
+"bd23bbbc28f1": [
+"Peigne de raies régulières, souvent tous les 20 à 200 kHz, qui dérive",
+"Гребёнка равномерных линий, часто каждые 20 - 200 кГц, дрейфующая"
+],
+"bd2836d6e549": [
+"Pucheng (Chine)",
+"Пучэн (Китай)"
+],
+"bd307a3ec329": [
+"13",
+"13"
+],
+"bd32b6e1393a": [
+"Colliers de cuivre",
+"Медные хомуты"
+],
+"bd386242b297": [
+"218,1",
+"218,1"
 ]
 }
