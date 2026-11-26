@@ -2638,5 +2638,445 @@
 "0eadf10e5b23": [
 "<b>Fusible et BMS</b> : toujours, au plus près du pack. Ne contourne jamais le BMS.",
 "<b>Предохранитель и BMS</b>: всегда, как можно ближе к сборке. Никогда не обходи BMS."
+],
+"0eaf6505df9a": [
+"5 novembre 2026",
+"5 ноября 2026"
+],
+"0eb23f56a080": [
+"Le « Bloop » (1997)",
+"«Bloop» (1997)"
+],
+"0eb39073ae59": [
+"<a href=\"#29\" color=\"#1A5FB4\"><u>29</u></a>, <a href=\"#45\" color=\"#1A5FB4\"><u>45</u></a>",
+"<a href=\"#29\" color=\"#1A5FB4\"><u>29</u></a>, <a href=\"#45\" color=\"#1A5FB4\"><u>45</u></a>"
+],
+"0ec08d659668": [
+"<b>Le signal.</b> À chaque seconde, la porteuse est à pleine puissance pendant 0,8 s (bit 0), 0,5 s (bit 1) ou 0,2 s (repère), puis tombe à 10 %. C'est l'inverse de DCF77, qui baisse au début de la seconde. <b>Waterfall.</b> Un trait fixe qui s'affaiblit à la fin de chaque seconde, plus ou moins tôt. Émetteurs de Fukushima (40 kHz) et de Saga-Fukuoka (60 kHz), pour les horloges radio-pilotées du Japon (fiche 40).",
+"<b>Сигнал.</b> Каждую секунду несущая имеет полную мощность в течение 0,8 с (бит 0), 0,5 с (бит 1) или 0,2 с (метка), затем падает до 10 %. Это противоположность DCF77, которая снижается в начале секунды. <b>Водопад.</b> Неподвижная линия, которая ослабевает в конце каждой секунды, раньше или позже. Передатчики в Фукусиме (40 кГц) и Сага-Фукуоке (60 кГц), для радиоуправляемых часов Японии (лист 40)."
+],
+"0ec7b7e4109e": [
+"Câble RG58",
+"Кабель RG58"
+],
+"0ecbec47899c": [
+"-65",
+"-65"
+],
+"0ecf1825bfeb": [
+"Fusion, allumée",
+"Fusion, включена"
+],
+"0ed54864865c": [
+"InvAudio",
+"InvAudio"
+],
+"0ed8670d3969": [
+"Rail",
+"Rail"
+],
+"0ed950c50447": [
+"Sonde MRZ",
+"Sonde MRZ"
+],
+"0ed9624f69c8": [
+"<a href=\"#2\" color=\"#1A5FB4\"><u>2</u></a>, <a href=\"#11\" color=\"#1A5FB4\"><u>11</u></a>, <a href=\"#13\" color=\"#1A5FB4\"><u>13</u></a>, <a href=\"#14\" color=\"#1A5FB4\"><u>14</u></a>",
+"<a href=\"#2\" color=\"#1A5FB4\"><u>2</u></a>, <a href=\"#11\" color=\"#1A5FB4\"><u>11</u></a>, <a href=\"#13\" color=\"#1A5FB4\"><u>13</u></a>, <a href=\"#14\" color=\"#1A5FB4\"><u>14</u></a>"
+],
+"0ee3613b1079": [
+"Fréquence(s)",
+"Частота(-ы)"
+],
+"0ee4f36c3fa6": [
+"2 (F puis 2) : mode audio",
+"2 (F, затем 2): аудиорежим"
+],
+"0ee7737e2634": [
+"Segments numériques (ex. 14 063)",
+"Цифровые сегменты (напр. 14 063)"
+],
+"0eedce46c575": [
+"Bande (UIT)",
+"Диапазон (МСЭ)"
+],
+"0eefaedb7f06": [
+"<b>Antenne</b> : une petite antenne patch active (alimentée en 3 à 5 V par le module) posée à plat, avec une vue dégagée du ciel. Dans un bâtiment ou sous un arbre dense, la position se perd.",
+"<b>Антенна</b>: небольшая активная патч-антенна (питание 3 - 5 В от модуля), положенная плашмя, с открытым видом на небо. В здании или под густым деревом позиция теряется."
+],
+"0ef01ff01880": [
+"(3,3 - 0,7) / 0,0015 = 1,7 kΩ : prends 1,5 kΩ",
+"(3,3 - 0,7) / 0,0015 = 1,7 кОм: возьми 1,5 кОм"
+],
+"0ef61bc98f0a": [
+"La version <b>RS232</b> utilise le câble Kenwood ; la version <b>USB</b> utilise un câble USB-C.",
+"Версия <b>RS232</b> использует кабель Kenwood; версия <b>USB</b> использует кабель USB-C."
+],
+"0efe6fc45a34": [
+"Les trois régions",
+"Три региона"
+],
+"0f01c4167441": [
+"<b>Où chercher</b> : les bandes aéronautiques HF (vers 5,5 · 6,6 · 8,9 · 10,0 · 11,3 · 13,3 · 17,9 MHz). La nuit, les basses fréquences ; le jour, les hautes.",
+"<b>Где искать</b>: авиационные диапазоны HF (около 5,5 · 6,6 · 8,9 · 10,0 · 11,3 · 13,3 · 17,9 МГц). Ночью — низкие частоты; днём — высокие."
+],
+"0f0cf6682374": [
+"La calibration et le logo de démarrage restent communs.",
+"Калибровка и стартовый логотип остаются общими."
+],
+"0f1cc6423e19": [
+"<b>Ne jamais ouvrir.</b> <b>Four à micro-ondes</b> (condensateur haute tension mortel, même débranché), <b>télévision ou écran à tube</b> (très haute tension), <b>flash d'appareil photo</b> (300 V), <b>appareils avec de l'amiante</b> ou des liquides inconnus. Les produits électroniques jetés se déposent ensuite en déchetterie.",
+"<b>Никогда не открывать.</b> <b>Микроволновую печь</b> (смертельно опасный высоковольтный конденсатор, даже отключённый от сети), <b>телевизор или монитор с кинескопом</b> (очень высокое напряжение), <b>фотовспышку</b> (300 В), <b>приборы с асбестом</b> или неизвестными жидкостями. Выброшенную электронику затем сдают в пункт приёма отходов."
+],
+"0f1f77f8e730": [
+"Cœur",
+"Сердце"
+],
+"0f2bccc3d08f": [
+"Entre dans la radio FM / revient au VFO.",
+"Включает FM-радио / возвращает к VFO."
+],
+"0f2f7348a212": [
+"31,5 kbit/s (D8PSK)",
+"31,5 kbit/s (D8PSK)"
+],
+"0f2f9957ee7f": [
+"Bobine pour une fréquence",
+"Катушка для одной частоты"
+],
+"0f33efda0f5d": [
+"Fusion (F4HWN) et ses éditions : chaque réglage, ses valeurs et le réglage conseillé pour l'écoute",
+"Fusion (F4HWN) и его редакции: каждая настройка, её значения и рекомендуемая настройка для прослушивания"
+],
+"0f3769e851ee": [
+"Je n'ai rien pour toi",
+"У меня для тебя ничего нет"
+],
+"0f52b97203ff": [
+"(UV-K5 V3 / UV-K1) Ce que la touche PROPER ROGER envoie avant son R à trait long : Normal = R (di-daaaah-dit) ; Stutter = E E R (dit dit di-daaaah-dit) ; Skipping = E S R (dit dididit di-daaaah-dit). Chaque type laisse 3 points d'espace avant le trait long ; CWrgr règle sa longueur.",
+"(UV-K5 V3 / UV-K1) Что клавиша PROPER ROGER отправляет перед своим R с длинным тире: Normal = R (ди-дааааа-дит); Stutter = E E R (дит дит ди-дааааа-дит); Skipping = E S R (дит дидидит ди-дааааа-дит). Каждый тип оставляет промежуток в 3 точки перед длинным тире; CWrgr задаёт его длину."
+],
+"0f5d2fb00c47": [
+"Power / Volume Switch",
+"Power / Volume Switch"
+],
+"0f5e35f3a034": [
+"la référence : spectre, Full Watch, APRS, applications overlay (fiches K08 et K10) ; Service pour copier une radio (AirCopy) et entretenir la flash",
+"эталон: спектр, Full Watch, APRS, приложения overlay (листы K08 и K10); Service, чтобы скопировать рацию (AirCopy) и обслуживать флеш-память"
+],
+"0f6a1b1d344d": [
+"Les bobinages des montages du guide",
+"Катушки из схем руководства"
+],
+"0f6a68aefef6": [
+"Bruit galactique",
+"Галактический шум"
+],
+"0f6f46402d00": [
+"méthodes usuelles",
+"обычные методы"
+],
+"0f6ff9167519": [
+"Ondes moyennes",
+"Средние волны"
+],
+"0f72d477eec2": [
+"Dépannage rapide",
+"Быстрое устранение неисправностей"
+],
+"0f797182a36a": [
+"Aucune nouvelle version publiée (Fusion 6.3.0, Sonic V75, GOGUFW 3.6.0, Falcon 3.1.1, Karina 2026.11.02). Falcon retire de son dépôt une ancienne version anglaise de ce guide. Pack de Dim0s : nouveaux fichiers IJV seulement",
+"Ни одной новой версии не опубликовано (Fusion 6.3.0, Sonic V75, GOGUFW 3.6.0, Falcon 3.1.1, Karina 2026.11.02). Falcon убирает из своего репозитория старую английскую версию этого руководства. Пакет Dim0s: только новые файлы IJV"
+],
+"0f7a2c63a600": [
+"Nouveautés de la 3.6.0 (d'après le CHANGELOG)",
+"Новое в 3.6.0 (по CHANGELOG)"
+],
+"0f7bc1138b1d": [
+"CW QSO Auto (émission)",
+"CW QSO Auto (передача)"
+],
+"0f8cc4f34d7f": [
+"Protection",
+"Защита"
+],
+"0f94a59ef006": [
+"Des points qui sautent d'une fréquence à l'autre, en salves",
+"Точки, прыгающие с частоты на частоту, пакетами"
+],
+"0f95ef2eb650": [
+"Décode les radiosondes Graw DFM17 et DFM09 (fiche 22) : numéro de série, position GPS, altitude, vitesses, cap, température de l'air et tension de la pile. VFO en FM large sur la fréquence de la sonde (400 à 406 MHz). Réception seule. Écrite pour Fusion v7.0.0 (API 3).",
+"Декодирует радиозонды Graw DFM17 и DFM09 (лист 22): серийный номер, позиция GPS, высота, скорости, курс, температура воздуха и напряжение батареи. VFO в широкой FM на частоте зонда (400 - 406 МГц). Только приём. Написано для Fusion v7.0.0 (API 3)."
+],
+"0f96a57140c1": [
+"-25",
+"-25"
+],
+"0f96b0afa302": [
+"<b>Boîtier métallique</b> relié à la masse pour un oscillateur ou un récepteur : moins de dérive et de bruit.",
+"<b>Металлический корпус</b>, соединённый с массой, для генератора или приёмника: меньше дрейфа и шума."
+],
+"0fa28bd3160e": [
+"M : efface",
+"M: стирает"
+],
+"0fa2b9007398": [
+"Correction de fréquence de l'oscillateur de référence.",
+"Коррекция частоты опорного генератора."
+],
+"0fa38c040348": [
+"<b>Le signal.</b> Une aurore boréale renvoie les ondes VHF, mais en les agitant très vite : chaque signal est étalé sur plusieurs centaines de Hz. <b>Waterfall.</b> La CW devient un souffle râpeux, comme chuchotée ; on n'entend plus de note. Sur 50 et 144 MHz, en visant le nord pendant les orages magnétiques (fiche 1).",
+"<b>Сигнал.</b> Полярное сияние отражает VHF-волны, но очень быстро их «трясёт»: каждый сигнал размазывается на несколько сотен Гц. <b>Водопад.</b> CW превращается в шершавый шум, похожий на шёпот; тона больше не слышно. На 50 и 144 МГц, направив антенну на север во время магнитных бурь (лист 1)."
+],
+"0fa3e71af605": [
+"120 604 / 120 832 octets · 99,81 % · 228 octets libres, image de chargement multiboot de 920 octets comprise",
+"120 604 / 120 832 байта · 99,81 % · 228 свободных байтов, включая 920-байтовый загрузочный образ multiboot"
+],
+"0fa69b95e59f": [
+"7074",
+"7074"
+],
+"0fad55a9e543": [
+"fermeture de la tête, verrous des pales",
+"закрытие головы, фиксаторы лопастей"
+],
+"0fae14ed0346": [
+"<b>À savoir.</b> Émettre est une autre affaire que recevoir : il faut un équipement agréé et un MMSI attribué, et diffuser de fausses positions ou de fausses balises est illégal et dangereux. Les données sont saisies par les équipages : elles peuvent être erronées ou absentes (AIS éteint), il ne faut pas s'y fier seul pour naviguer.",
+"<b>Полезно знать.</b> Передавать — совсем другое дело, чем принимать: нужно сертифицированное оборудование и присвоенный MMSI, а распространение ложных координат или ложных маяков незаконно и опасно. Данные вводят экипажи: они могут быть ошибочными или отсутствовать (AIS выключен), поэтому нельзя полагаться только на них в навигации."
+],
+"0fae175763cb": [
+"Radar transhorizon (OTH)",
+"Загоризонтный радар (OTH)"
+],
+"0fd4844adb2c": [
+"11101",
+"11101"
+],
+"0fdf919403e1": [
+"Aviation (tours, approches)",
+"Авиация (вышки, подходы)"
+],
+"0fe052e1777d": [
+"Appel type : CQ CQ CQ DE F4ABC F4ABC K ; réponse : F4ABC DE DL1XYZ K.",
+"Типичный вызов: CQ CQ CQ DE F4ABC F4ABC K; ответ: F4ABC DE DL1XYZ K."
+],
+"0fe2cfe293d8": [
+"sauts par défaut / maximum",
+"скачки по умолчанию / максимум"
+],
+"0fe33b053766": [
+"Fichier de canaux",
+"Файл каналов"
+],
+"0fe3c48b4cb1": [
+"Boîtier en aluminium, étiquette « V4 », tuner R828D, connecteur SMA femelle. Elle reçoit la HF directement (convertisseur intégré, environ 0,5 à 28,8 MHz) sans mode « direct sampling », et filtre la FM broadcast, la DAB et la bande AM",
+"Алюминиевый корпус, этикетка «V4», тюнер R828D, разъём SMA «мама». Принимает HF напрямую (встроенный конвертер, примерно 0,5 - 28,8 МГц) без режима «direct sampling» и фильтрует FM-вещание, DAB и диапазон AM"
+],
+"0fecba3eefb5": [
+"Signal « Wow! » (1977)",
+"Сигнал «Wow!» (1977)"
+],
+"0ff43cc55422": [
+"<b>Transformateur et déphaseur (le cœur de l'antenne).</b> Le dessin donné plus haut indique les longueurs des morceaux de câble et le câblage de la partie HF de l'antenne. Une remarque : les dimensions sont données sans le coefficient de raccourcissement des câbles, qui diffère pour chacun ; par exemple, pour le RG-58, il vaut 0,66. Mais en pratique, il faut ajouter encore quelques particularités.",
+"<b>Трансформатор и фазовращатель (сердце антенны).</b> На чертеже, приведённом выше, указаны размеры отрезков кабелей и как распаивается ВЧ-часть антенны. Тут есть замечание: размеры указаны без учёта коэффициента укорочения кабелей, он у всех разный, например, у кабеля RG-58 он составляет 0,66. Но практически нужно добавить ещё некоторые особенности."
+],
+"0ff676fc942c": [
+"LIGHT",
+"LIGHT"
+],
+"0ff9bf9d4906": [
+"Limites",
+"Ограничения"
+],
+"0ffd890fa25c": [
+"<b>Mélangeur tout fait</b> : un mélangeur à diodes en boîtier (types SBL-1 ou TUF-1) remplace l'anneau de diodes et ses deux tores ; il est plus équilibré, donc moins de ronflement et de stations AM parasites.",
+"<b>Готовый смеситель</b>: диодный смеситель в корпусе (типа SBL-1 или TUF-1) заменяет диодное кольцо и два его тороида; он лучше сбалансирован, поэтому меньше фона и паразитных AM-станций."
+],
+"10005e205ac9": [
+"Liaisons, ATV, EME",
+"Связь, ATV, EME"
+],
+"100aea4dd967": [
+"Mainflingen (Allemagne)",
+"Майнфлинген (Германия)"
+],
+"1013f0df2f49": [
+"Mode principal",
+"Основной режим"
+],
+"101716d1351e": [
+"Affectation par défaut des touches",
+"Назначение клавиш по умолчанию"
+],
+"101ada919628": [
+"<b>⚠ ⚠ À lire absolument ⚠ ⚠</b> Avant usage, lis attentivement les « <b>Notes du firmware ondes courtes F4HWN Si4732 et de ses mises à jour</b> ». Pour les menus et l'utilisation de la radio UV, vois le manuel original anglais du firmware F4HWN : github.com/armel/uv-k1-k5v3-firmware-custom/wiki. Pour <b>émettre en VHF/UHF</b>, il faut <b>retirer l'antenne de réception ondes courtes</b> ou la <b>replier</b> à l'écart de l'antenne UV : une antenne ondes courtes dressée parallèlement à côté de l'antenne UV perturbe son ROS ; à l'émission, la radio peut mal fonctionner, et dans le pire des cas la puissance réfléchie peut griller des composants internes. Si le chargement du Si4732 ou du Bluetooth échoue, coupe et redémarre. Sans son, vérifie le modèle de radio dans le menu caché (PTT + touche latérale 1). Le Bluetooth allumé peut perturber le <b>Si4732</b> ou les <b>appareils audio</b> : 1. un <b>léger bourdonnement</b> continu dans l'audio ; 2. des parasites <b>continus</b> ou en <b>impulsions</b> sur le Si4732. Garde le <b>Bluetooth éteint</b> quand tu ne t'en sers pas, pour réduire les <b>parasites</b> et la <b>consommation</b>.",
+"<b>⚠ ⚠ Обязательно прочитать ⚠ ⚠</b> Перед использованием внимательно прочитай «<b>Примечания к коротковолновой прошивке F4HWN Si4732 и её обновлениям</b>». О меню и использовании UV-рации см. оригинальное английское руководство прошивки F4HWN: github.com/armel/uv-k1-k5v3-firmware-custom/wiki. Чтобы <b>передавать в VHF/UHF</b>, нужно <b>снять коротковолновую приёмную антенну</b> или <b>сложить</b> её подальше от UV-антенны: коротковолновая антенна, поднятая параллельно рядом с UV-антенной, нарушает её КСВ; при передаче рация может работать плохо, а в худшем случае отражённая мощность может сжечь внутренние компоненты. Если загрузка Si4732 или Bluetooth не удаётся, выключи и перезапусти. Если нет звука, проверь модель рации в скрытом меню (PTT + боковая клавиша 1). Включённый Bluetooth может мешать <b>Si4732</b> или <b>аудиоустройствам</b>: 1. <b>лёгкое гудение</b> в аудио; 2. <b>постоянные</b> или <b>импульсные</b> помехи на Si4732. Держи <b>Bluetooth выключенным</b>, когда им не пользуешься, чтобы уменьшить <b>помехи</b> и <b>потребление</b>."
+],
+"101dfeb60d03": [
+"README du dépôt (version 3.6.3 du 9 novembre 2026, consulté le 12 novembre 2026) et notes de version du CHANGELOG. Les compteurs du dépôt (vues, téléchargements, étoiles) ne sont pas repris.",
+"README репозитория (версия 3.6.3 от 9 ноября 2026, просмотрено 12 ноября 2026) и примечания к версиям из CHANGELOG. Счётчики репозитория (просмотры, загрузки, звёзды) не приводятся."
+],
+"101ee19408e0": [
+"Ne relaie pas le trafic des autres. Deux companions à portée se parlent directement",
+"Не ретранслирует чужой трафик. Два companion в зоне досягаемости говорят напрямую"
+],
+"1024b38de301": [
+"•——•",
+"•——•"
+],
+"1026a4edfe0b": [
+"SCN",
+"SCN"
+],
+"10337ba00aa5": [
+"Signal faible, fading : change de fréquence (jour / nuit)",
+"Слабый сигнал, замирания: смени частоту (день / ночь)"
+],
+"103a043ef1a3": [
+"112 bits",
+"112 бит"
+],
+"104847a26ed5": [
+"Fil de 75 cm ; ferrite ou long fil",
+"Провод 75 см; феррит или длинный провод"
+],
+"1053106b7dee": [
+"Voir les points 36 et 37 du manuel de Karina [note du guide : dans cette version, ce sont les points 38 F Lock et 39 Tx All du menu caché].",
+"См. пункты 36 и 37 руководства Karina [примечание руководства: в этой версии это пункты 38 F Lock и 39 Tx All скрытого меню]."
+],
+"1053e44f6c83": [
+"Inverse : 0 donne 1, 1 donne 0",
+"Инверсия: 0 даёт 1, 1 даёт 0"
+],
+"1055c455a5c6": [
+"<b>Banques de réglages.</b> Chaque emplacement a sa propre banque de réglages : canaux, réglages du menu et affectations de touches, réglages CW et messages compris. L'emplacement M utilise la zone de réglages d'origine de la radio, et les emplacements 1 à 4 ont chacun la leur : un firmware ne lit jamais les réglages qu'un autre a écrits dans son propre format.",
+"<b>Банки настроек.</b> Каждый слот имеет собственный банк настроек: каналы, настройки меню и назначение клавиш, включая настройки и сообщения CW. Слот M использует оригинальную зону настроек рации, а слоты 1 - 4 имеют каждый свою: прошивка никогда не читает настроек, которые другая записала в своём формате."
+],
+"1064d3081296": [
+"18 086",
+"18 086"
+],
+"1072de1826f1": [
+"environ 300 g",
+"примерно 300 г"
+],
+"10757c3f2646": [
+"Armel / F4HWN",
+"Armel / F4HWN"
+],
+"107c510748e9": [
+"Effacement",
+"Стирание"
+],
+"108020f571ce": [
+"UI / UIR",
+"UI / UIR"
+],
+"108c40b3c5b8": [
+"SOUND BOOST",
+"SOUND BOOST"
+],
+"1095212d3d7b": [
+"<b>UV Studio</b> (armel.github.io/uvstudio, version 2.7.0, à jour pour la v7, <a href=\"#8\" color=\"#1A5FB4\"><u>fiche 8</u></a>), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
+"<b>UV Studio</b> (armel.github.io/uvstudio, версия 2.7.0, обновлённая для v7, <a href=\"#8\" color=\"#1A5FB4\"><u>лист 8</u></a>), в Chrome, Edge, Brave, Opera или Firefox 151 и новее, на компьютере: прошивка в режиме DFU, резервная копия калибровки, Live Viewer (экран рации на компьютере), страница Apps для приложений."
+],
+"1096222a2066": [
+"Changer d'ampoule, essayer un autre modèle",
+"Заменить лампу, попробовать другую модель"
+],
+"1096ae8a3ba4": [
+"OFF, LOGO, LOGO+, MATRIX",
+"OFF, LOGO, LOGO+, MATRIX"
+],
+"10992969ea9c": [
+"-53",
+"-53"
+],
+"109d74bd990d": [
+"Cassure (break)",
+"Разрыв (break)"
+],
+"10a15dfd6229": [
+"RXMOD enchaîne Single → Dual → Full Watch → ML Watch → Single ; les modes indisponibles sont sautés.",
+"RXMOD переключает Single → Dual → Full Watch → ML Watch → Single; недоступные режимы пропускаются."
+],
+"10a2bb0a13a7": [
+"Écoute HF et OC multi-bandes, discrète",
+"Прослушивание HF и КВ на нескольких диапазонах, незаметное"
+],
+"10a31d60a8b5": [
+"ALS162 (France, Allouis)",
+"ALS162 (Франция, Аллуи)"
+],
+"10adcd5664e6": [
+"Change la puissance d'émission (LOW 1–5, MID, HIGH).",
+"Меняет мощность передачи (LOW 1–5, MID, HIGH)."
+],
+"10b04756f53b": [
+"22 m",
+"22 m"
+],
+"10b4c43b64bf": [
+"Sources : documentation Airframes (« Introduction to HFDL », liste des stations sol) ; Signal Identification Wiki (HFDL). Consultés le 7 novembre 2026. Fréquences des bandes aéronautiques de mémoire, à vérifier.",
+"Источники: документация Airframes («Introduction to HFDL», список наземных станций); Signal Identification Wiki (HFDL). Просмотрено 7 ноября 2026. Частоты авиационных диапазонов по памяти, нужно проверить."
+],
+"10b916f28c0e": [
+"D'après le plan de bandes IARU région 3 (révision 2, 2024). Les allocations varient beaucoup d'un pays à l'autre (Japon, Chine, Inde, Australie...) : vérifie la réglementation nationale.",
+"По плану диапазонов IARU региона 3 (редакция 2, 2024). Распределение частот сильно отличается от страны к стране (Япония, Китай, Индия, Австралия...): проверь национальные правила."
+],
+"10cdb845a2b1": [
+"28 120,15",
+"28 120,15"
+],
+"10d95f99fc08": [
+"106, 107",
+"106, 107"
+],
+"10d99849ec0d": [
+"Modes lents, balise et messagerie de secours",
+"Медленные режимы, маяк и аварийный обмен сообщениями"
+],
+"10dc686c7f02": [
+"173,8",
+"173,8"
+],
+"10de7a209b9a": [
+"forment deux dipôles croisés",
+"образуют два скрещённых диполя"
+],
+"10ea0e980ca3": [
+"2500 bauds",
+"2500 Бод"
+],
+"10fd2f5be2e3": [
+"Ajustement de la largeur de réception (pour les signaux non standard) (origine = 2).",
+"Настройка ширины приёма (для нестандартных сигналов) (начальное = 2)."
+],
+"110439ef129c": [
+"<b>Il n'y a pas de menu caché dans ce firmware.</b>",
+"<b>В этой прошивке нет скрытого меню.</b>"
+],
+"111e41b5e80d": [
+"Trame AX.25 à émettre, ou reçue",
+"Кадр AX.25 для передачи или принятый"
+],
+"112b21a6f2d9": [
+"SMA mâle ou femelle ?",
+"SMA «папа» или «мама»?"
+],
+"1133c695148e": [
+"La clé SDR : un récepteur piloté par un ordinateur",
+"SDR-донгл: приёмник, управляемый компьютером"
+],
+"1148a5bfc6c1": [
+"JS8Call et WSPR se reçoivent comme FT8 : audio du récepteur USB vers WSJT-X (WSPR) ou JS8Call. Winlink et VARA demandent un échange à deux sens (une passerelle répond) : à ne pas utiliser sans indicatif.",
+"JS8Call и WSPR принимаются как FT8: аудио приёмника в USB в WSJT-X (WSPR) или JS8Call. Winlink и VARA требуют двустороннего обмена (отвечает шлюз): не используй их без позывного."
+],
+"115a20e82eb4": [
+"« Si tout tombe et que tout s'écroule » : un savoir résumé <b>pour reconstruire</b>, en fiches courtes, pratiques, qu'on peut imprimer et utiliser sans Internet.",
+"«Если всё рухнет и всё развалится»: сжатое знание <b>для восстановления</b>, в коротких практических листах, которые можно распечатать и использовать без Интернета."
+],
+"1169f8e55e04": [
+"<b>FMorse</b> : messages en Morse, à la lampe ou par radio (anciennement Morse)",
+"<b>FMorse</b>: сообщения азбукой Морзе, фонарём или по радио (бывший Morse)"
 ]
 }
