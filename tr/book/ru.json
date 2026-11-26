@@ -26398,5 +26398,445 @@
 "91b7a2fc6c71": [
 "<b>Courbe.</b> Une FSK adoucie (GMSK) en salves de 26 ms, une fois sur 161,975 MHz, une fois sur 162,025 MHz (échelle réduite). <b>Waterfall.</b> Deux colonnes de petits traits brefs, 50 kHz d'écart, un claquement régulier ; plus il y a de navires, plus c'est serré (fiche 19).",
 "<b>Кривая.</b> Мягкая FSK (GMSK) пакетами по 26 мс, то на 161,975 МГц, то на 162,025 МГц (уменьшенный масштаб). <b>Водопад.</b> Два столбца коротких чёрточек с разносом 50 кГц, равномерное щёлканье; чем больше судов, тем плотнее (лист 19)."
+],
+"91b9fa19f664": [
+"Disque + cône, couvre ~25 à 1300 MHz",
+"Диск + конус, охватывает ~25 - 1300 МГц"
+],
+"91c7f9b554d8": [
+"Quel mode pour quoi ?",
+"Какой режим для чего?"
+],
+"91cb531bf24b": [
+"FM, parfois CTCSS 67 Hz",
+"FM, иногда CTCSS 67 Гц"
+],
+"91d625b389bd": [
+"HFDL sur le waterfall (simulation, fiche 6) : des salves PSK d'environ 2,4 kHz autour de 1440 Hz.",
+"HFDL в водопаде (моделирование, лист 6): пакеты PSK шириной около 2,4 кГц вокруг 1440 Гц."
+],
+"91d90c3a7de2": [
+"Trouver la résonance d'une antenne",
+"Найти резонанс антенны"
+],
+"91dcf73d9398": [
+"Le câble passe par le trou carré du haut.",
+"Кабель проходит через квадратное отверстие вверху."
+],
+"91dfde1d6e00": [
+"132",
+"132"
+],
+"91e1798de772": [
+"principe classique, valeurs à contrôler",
+"классический принцип, значения проверь"
+],
+"91f2c4f61b6f": [
+"864.02500 – 869.00000",
+"864.02500 – 869.00000"
+],
+"91f3ca6bbe72": [
+"Retour au VFO.",
+"Возврат к VFO."
+],
+"91f4dbe2e742": [
+"Quansheng UV-K1 / UV-K5 V3",
+"Quansheng UV-K1 / UV-K5 V3"
+],
+"91f52237a7ed": [
+"code correcteur BCH (31,21) et un bit de parité par mot",
+"код исправления ошибок BCH (31,21) и бит чётности на слово"
+],
+"91f732fd3a65": [
+"Bascule MR / VFO · MR : numéro de liste du canal",
+"Переключает MR / VFO · MR: номер списка канала"
+],
+"91fac5cfadc5": [
+"<b>Long</b> : bascule entre la fréquence du haut (A) et du bas (B). <b>F + très long</b> : balise automatique FM (RXTX ; la radio répond à un appel par le « crépitement du Predator ») ; n'importe quelle touche l'arrête pendant l'émission. <b>F + très long une seconde fois</b> : balise qui règle son sous-ton DCS selon le niveau du signal reçu (tableau ci-dessous). Pratique pour essayer et comparer des antennes : elle montre non seulement que le signal arrive à la balise, mais aussi sa force. Sortie par EXIT.",
+"<b>Долго</b>: переключает между верхней (A) и нижней (B) частотой. <b>F + очень долго</b>: автоматический FM-маяк (RXTX; рация отвечает на вызов «треском Хищника»); любая клавиша останавливает его во время передачи. <b>F + очень долго второй раз</b>: маяк, задающий свой субтон DCS в зависимости от уровня принятого сигнала (таблица ниже). Удобно, чтобы испытывать и сравнивать антенны: он показывает не только, что сигнал доходит до маяка, но и его силу. Выход через EXIT."
+],
+"91fed750bffb": [
+"Sous-ton analogique (CTCSS) en réception : le squelch ne s'ouvre qu'à la réception de ce sous-ton. FM seulement.",
+"Аналоговый субтон (CTCSS) на приём: squelch открывается только при приёме этого субтона. Только FM."
+],
+"91ff0b772e86": [
+"Le niveau de prise en charge varie selon le modèle et la mesure (certains n'envoient pas la pression).",
+"Уровень поддержки зависит от модели и измерения (некоторые не отправляют давление)."
+],
+"91ff5be2c9f2": [
+"Ferrites, signaler à l'installateur",
+"Ферриты, сообщить монтажнику"
+],
+"920bea1e1a1f": [
+"Channels : le canal ou le VFO en cours",
+"Channels: текущий канал или VFO"
+],
+"92118dfcf899": [
+"Émettre : licences, bandes libres et procédures",
+"Передача: лицензии, диапазоны свободного пользования и процедуры"
+],
+"9216eed3a39d": [
+"9600 bit/s",
+"9600 bit/s"
+],
+"921a689f453c": [
+"Trafic civil (répartition indicative, à vérifier dans l'AIP)",
+"Гражданский трафик (ориентировочное распределение, проверь в AIP)"
+],
+"921bf0076139": [
+"5 W, 1 dB de pertes, 2,15 dBi : 5 W × 0,79 × 1,64 = 6,5 W PIRE",
+"5 Вт, 1 дБ потерь, 2,15 dBi: 5 Вт × 0,79 × 1,64 = 6,5 Вт ЭИИМ"
+],
+"921eac0b0ac2": [
+"Hors tension",
+"Обесточено"
+],
+"922224addc9b": [
+"Retour de la parole",
+"Возврат голоса"
+],
+"922b15384908": [
+"Fil de cuivre Ø 2 mm",
+"Медный провод Ø 2 мм"
+],
+"9233a9af8029": [
+"Technique",
+"Техника"
+],
+"923ee2574647": [
+"Ouvre le Spectre sur ±800 kHz autour de la fréquence du VFO, au pas de 25 kHz ; la plage enregistrée revient ensuite.",
+"Открывает Спектр на ±800 кГц вокруг частоты VFO с шагом 25 кГц; затем возвращается сохранённый диапазон."
+],
+"923fe6ca7479": [
+"ToneCall",
+"ToneCall"
+],
+"9243ed95da81": [
+"-74",
+"-74"
+],
+"924fe23bf25e": [
+"Il glisse facilement : prévois une base antidérapante en caoutchouc, ou un tissu à crochets collé dessous pour le porter au genou.",
+"Он легко скользит: предусмотри противоскользящее резиновое основание или приклей снизу ткань-липучку, чтобы держать на колене."
+],
+"925696e90129": [
+"Téléphone sous-marin (UQC, « Gertrude »)",
+"Подводный телефон (UQC, «Gertrude»)"
+],
+"925972f346c8": [
+"Les réseaux Wi-Fi et leurs canaux",
+"Сети Wi-Fi и их каналы"
+],
+"925d51217e81": [
+"BC547 (NPN) ou 2N2222 / 2N3904",
+"BC547 (NPN) или 2N2222 / 2N3904"
+],
+"9265146070f3": [
+"Le protocole des bipeurs : signal, structure, où l'entendre, décodage dans la radio et avec une clé SDR",
+"Протокол пейджеров: сигнал, структура, где услышать, декодирование в рации и SDR-донглом"
+],
+"9266128ac36e": [
+"5 à 8",
+"5 - 8"
+],
+"92739d3d8bc3": [
+"L au NanoVNA ; plage du VFO au récepteur",
+"L на NanoVNA; диапазон VFO на приёмнике"
+],
+"9275c4ab8c2f": [
+"Un appui long sur un chiffre annule la saisie en cours avant d'agir. En SINGLE, Long 2 est sans effet. Dans la barre d'état, SW / DW / FW / MW indique le mode de réception (Single, Dual, Full Watch, ML Watch) et VX indique que le VOX est actif.",
+"Долгое нажатие цифры отменяет текущий ввод перед действием. В SINGLE долгое 2 не действует. В строке состояния SW / DW / FW / MW указывает режим приёма (Single, Dual, Full Watch, ML Watch), а VX — что VOX активен."
+],
+"927d4e11fe2a": [
+"4. Appui long sur 5 NOAA, EXIT ou un changement de VFO quitte le mode ScnRng.",
+"4. Долгое нажатие 5 NOAA, EXIT или смена VFO выходит из режима ScnRng."
+],
+"927fc75e1369": [
+"Le <b>VOR</b> (VHF Omnidirectional Range) est une balise au sol qui permet à un avion de connaître son <b>azimut</b> : l'angle sous lequel il voit la balise, compté de 0 à 360° depuis le nord magnétique (un <b>radial</b>). Deux ou trois VOR suffisent à se repérer sur une carte ; les routes aériennes se croisent souvent sur un VOR. Il vit dans la même bande que le localizer ILS.",
+"<b>VOR</b> (VHF Omnidirectional Range) — наземный маяк, позволяющий самолёту узнать свой <b>азимут</b>: угол, под которым он видит маяк, от 0 до 360° от магнитного севера (<b>радиал</b>). Двух-трёх VOR хватит, чтобы определиться на карте; воздушные трассы часто пересекаются на VOR. Он работает в том же диапазоне, что и курсовой маяк ILS."
+],
+"92856d8859c5": [
+"DVB-T / DVB-T2, canaux de 7 et 8 MHz",
+"DVB-T / DVB-T2, каналы по 7 и 8 МГц"
+],
+"928ece4039f7": [
+"<a href=\"#3\" color=\"#1A5FB4\"><u>3</u></a>, <a href=\"#diy12\" color=\"#1A5FB4\"><u>DIY12</u></a>",
+"<a href=\"#3\" color=\"#1A5FB4\"><u>3</u></a>, <a href=\"#diy12\" color=\"#1A5FB4\"><u>DIY12</u></a>"
+],
+"929d6438fa9a": [
+"Portée de quelques kilomètres, entre navires et sous-marins",
+"Дальность несколько километров, между судами и подводными лодками"
+],
+"929f153e1f8b": [
+"AirCopy (copie des canaux et réglages d'une radio à l'autre, par radio ou par câble ; PTT + touche latérale 2 à l'allumage), Beam (envoi d'un canal), sauvegarde et restauration de la flash externe, retour au firmware d'usine avec UV Studio. Pas d'applications. Utile pour un club.",
+"AirCopy (копирование каналов и настроек с одной рации на другую, по радио или кабелем; PTT + боковая клавиша 2 при включении), Beam (отправка канала), резервное копирование и восстановление внешней флеш-памяти, возврат к заводской прошивке через UV Studio. Без приложений. Полезно для клуба."
+],
+"929fb18fb052": [
+"Quelques Hz à 50 Hz",
+"От нескольких Гц до 50 Гц"
+],
+"92a517c726cf": [
+"4 à 6 tons, soit ~0,5 à 0,6 s pour 5 tons à 100 ms",
+"4 - 6 тонов, то есть ~0,5 - 0,6 с для 5 тонов по 100 мс"
+],
+"92af38b3be9e": [
+"11 / 13",
+"11 / 13"
+],
+"92b7a6397cc2": [
+"Éruptions (rayons X)",
+"Вспышки (рентгеновское излучение)"
+],
+"92b882370bdb": [
+"<b>Émettre</b> en WSPR demande une licence radioamateur ; 200 mW suffisent souvent pour être entendu sur un continent.",
+"<b>Передача</b> в WSPR требует любительской лицензии; 200 мВт часто хватает, чтобы тебя услышали на другом континенте."
+],
+"92c8b8b7648b": [
+"Rétroéclairage maintenu, ou temporisation normale",
+"Постоянная подсветка или обычная задержка"
+],
+"92c92fa3ebda": [
+"Annuler / retour",
+"Отменить / назад"
+],
+"92d120da2b3f": [
+"Le cuivre sert à souder l'écrou en laiton ; presque pas de gravure",
+"Медь служит для пайки латунной гайки; травления почти нет"
+],
+"92d16b30fddb": [
+"90,4 cm",
+"90,4 cm"
+],
+"92d91fa3ea0f": [
+"Le plus pratiqué des micro-ondes",
+"Самый распространённый из микроволновых"
+],
+"92e652f3dd21": [
+"n'utilise que la puissance nécessaire : Medium pose beaucoup moins de problèmes que High ;",
+"используй только нужную мощность: Medium создаёт гораздо меньше проблем, чем High;"
+],
+"92e72d56bc40": [
+"226 123456 : MID 226 = France",
+"226 123456: MID 226 = Франция"
+],
+"92ec483e21aa": [
+"Projets et logiciels",
+"Проекты и программы"
+],
+"92ef110930d4": [
+"revient au dernier appareil audio connecté",
+"возвращается к последнему подключённому аудиоустройству"
+],
+"92fbf643f542": [
+"Légère, énergie élevée, très répandue ; module de charge TP4056 pour un élément (fiche DIY13)",
+"Лёгкая, высокая энергия, очень распространена; модуль зарядки TP4056 для одного элемента (лист DIY13)"
+],
+"92fc3927d1a7": [
+"github.com/esp32-si4732/esp32-si4732-oshwhub",
+"github.com/esp32-si4732/esp32-si4732-oshwhub"
+],
+"9306eaae2328": [
+"Code Q, RST, code CB (codes 10)",
+"Q-код, RST, код CB (коды 10)"
+],
+"93084e75179c": [
+"Écouter le WSPR",
+"Слушать WSPR"
+],
+"930939a49e6c": [
+"METAR LFPG 081930Z 24012KT 9999 FEW040 BKN090 18/12 Q1015 NOSIG",
+"METAR LFPG 081930Z 24012KT 9999 FEW040 BKN090 18/12 Q1015 NOSIG"
+],
+"931d019646d2": [
+"EU_866",
+"EU_866"
+],
+"932a19be1fdd": [
+"VFO",
+"VFO"
+],
+"932a2b6f0349": [
+"FM, aviation, ADS-B, PMR, sondes",
+"FM, авиация, ADS-B, PMR, зонды"
+],
+"932eaa1e1525": [
+"Programmer les canaux de ma radio (CHIRP)",
+"Программировать каналы моей рации (CHIRP)"
+],
+"933197c529d7": [
+"6,5 cm ; 7 cm",
+"6,5 cm ; 7 cm"
+],
+"93430593cf44": [
+"VHF 108 - 112 MHz (ILS), AM",
+"VHF 108 - 112 MHz (ILS), AM"
+],
+"9346f47deeef": [
+"Dans les données, 0xC0 devient 0xDB 0xDC et 0xDB devient 0xDB 0xDD (échappement).",
+"В данных 0xC0 становится 0xDB 0xDC, а 0xDB становится 0xDB 0xDD (экранирование)."
+],
+"9348543ae593": [
+"Son, antenne, mesure",
+"Звук, антенна, измерения"
+],
+"9351223ab7dc": [
+"GPIO 21",
+"GPIO 21"
+],
+"93561fd4c76f": [
+"121,5 MHz en AM : tonalité balayée descendante, en continu, pour les sauveteurs avec goniomètre",
+"121,5 МГц в AM: непрерывный тон, спускающийся развёрткой, для спасателей с пеленгатором"
+],
+"935de55312eb": [
+"Si la radio ne démarre plus (écran noir, logo figé) après un flash interrompu ou un mauvais fichier, elle est en général récupérable : le programme de démarrage (bootloader) reste intact.",
+"Если рация больше не запускается (чёрный экран, зависший логотип) после прерванной прошивки или неправильного файла, её обычно можно восстановить: программа загрузки (bootloader) остаётся целой."
+],
+"93648b44fdd8": [
+"CTCSS : sous-ton sous la voix",
+"CTCSS: субтон под голосом"
+],
+"936d22d4e760": [
+"Le point de prise du câble se règle en le faisant glisser (3 à 6 cm du bas en VHF), à l'analyseur. Soude une fois le ROS minimal, puis protège la soudure (gaine thermo, silicone) et bouche le haut du tube.",
+"Точку отвода кабеля подбирают, передвигая её (3 - 6 см от низа на VHF), по анализатору. Припаяй, когда КСВ минимален, затем защити пайку (термоусадка, силикон) и закрой верх трубы."
+],
+"936ed5509ace": [
+"<b>FM</b> : en Amérique, les stations sont sur les fréquences impaires (88,1 - 88,3 - 88,5...) ; règle le pas sur 200 kHz si le firmware le propose. Au Japon, la bande 76 - 87,5 MHz n'est pas dans la plage FM habituelle : vérifie que le firmware l'accepte.",
+"<b>FM</b>: в Америке станции на нечётных частотах (88,1 - 88,3 - 88,5...); установи шаг 200 кГц, если прошивка это предлагает. В Японии диапазон 76 - 87,5 МГц не входит в обычный FM-диапазон: проверь, принимает ли его прошивка."
+],
+"9378dd5c335b": [
+"CW 1800-1830 · CW/bande étroite 1830-1840 · tous modes 1840-2000",
+"CW 1800-1830 · CW/узкая полоса 1830-1840 · все виды 1840-2000"
+],
+"937bb86b854b": [
+"Armel (F4HWN) et muzkr",
+"Armel (F4HWN) и muzkr"
+],
+"937ce19815fe": [
+"RG58 ou plus fin et souple pour la main",
+"RG58 или тоньше и гибче для руки"
+],
+"938e4c225c8e": [
+"F + EXIT sur un canal mémoire (jusqu'à 50)",
+"F + EXIT на канале памяти (до 50)"
+],
+"939503369405": [
+"Fichiers 3.6.3",
+"Файлы 3.6.3"
+],
+"939aa82d5ba9": [
+"<b>Long</b> : bascule entre le mode fréquence (VFO) et le mode canaux (MR). <b>F + court</b> : (en MR) passage en VFO avec copie de la fréquence actuelle de MR vers VFO ; en VFO, F + court 3 → passage en MR. <b>F + très long</b> : balise automatique AM (RXTX ; la radio répond à un appel par un signal en modulation d'amplitude) ; n'importe quelle touche l'arrête pendant l'émission. Sortie par EXIT.",
+"<b>Долго</b>: переключает между режимом частоты (VFO) и режимом каналов (MR). <b>F + коротко</b>: (в MR) переход в VFO с копированием текущей частоты MR в VFO; в VFO F + коротко 3 → переход в MR. <b>F + очень долго</b>: автоматический AM-маяк (RXTX; рация отвечает на вызов сигналом с амплитудной модуляцией); любая клавиша останавливает его во время передачи. Выход через EXIT."
+],
+"939ddc1df198": [
+"Une puce de 2 Mo à côté (25Q16) : réglages, calibration, logo, journaux, applications overlay, emplacements du multiboot et, en v7, ressources des firmwares (fiche K02)",
+"Микросхема на 2 МБ рядом (25Q16): настройки, калибровка, логотип, журналы, приложения overlay, слоты multiboot и, в v7, ресурсы прошивок (лист K02)"
+],
+"93a2ed1e547f": [
+"<b>Puissance minimale</b> : juste ce qu'il faut pour être entendu : tu économises la batterie (fiche DIY16) et tu gênes moins les autres.",
+"<b>Минимальная мощность</b>: ровно столько, чтобы тебя услышали: экономишь батарею (лист DIY16) и меньше мешаешь другим."
+],
+"93a6b5af6ea0": [
+"boîte de 100 × 50 × 38 mm",
+"коробка 100 × 50 × 38 мм"
+],
+"93aba5064ad3": [
+"Japon, Chine, Inde, Corée, Australie, Nouvelle-Zélande, Nouvelle-Calédonie, Polynésie française",
+"Япония, Китай, Индия, Корея, Австралия, Новая Зеландия, Новая Каледония, Французская Полинезия"
+],
+"93ac2aa52fad": [
+"Liste ou bande précédente / suivante ; en RANGE, décale la plage de sa largeur",
+"Предыдущий / следующий список или диапазон; в RANGE сдвигает промежуток на его ширину"
+],
+"93c652da4444": [
+"schéma du fabricant",
+"схема производителя"
+],
+"93cdef5b8863": [
+"94,8",
+"94,8"
+],
+"93d784aa71f4": [
+"Gardé quand on quitte avec EXIT",
+"Сохраняется при выходе через EXIT"
+],
+"93de97e7db0b": [
+"T ≥ 1 / df ; prendre 1,5 à 2 fois plus pour une image nette",
+"T ≥ 1 / df; для чёткого изображения бери в 1,5 - 2 раза больше"
+],
+"93edf5afa015": [
+"Démarrage",
+"Запуск"
+],
+"93ee0a23139d": [
+"Sans objet",
+"Не применяется"
+],
+"93fdaa4fc43c": [
+"Les valeurs « de mémoire » doivent être vérifiées avant usage ; les fiches indiquent ce qui a été confirmé en ligne.",
+"Значения «по памяти» нужно проверить перед использованием; листы указывают, что подтверждено онлайн."
+],
+"9400745e39a1": [
+"Sources : NASA Radio JOVE et INSPIRE ; réseau e-Callisto (ETH Zurich) ; AAVSO, programme SID ; Union radio-scientifique internationale (URSI). Fréquences usuelles, de mémoire, à vérifier avant un projet.",
+"Источники: NASA Radio JOVE и INSPIRE; сеть e-Callisto (ETH Цюрих); AAVSO, программа SID; Международный научный радиосоюз (URSI). Обычные частоты, по памяти, проверь перед проектом."
+],
+"940a5d15be6b": [
+"<b>Bande latérale</b> : LSB sous 10 MHz (160, 80, 40 m), USB à partir de 10 MHz. Exception : 60 m en USB.",
+"<b>Боковая полоса</b>: LSB ниже 10 МГц (160, 80, 40 м), USB от 10 МГц. Исключение: 60 м в USB."
+],
+"940eb7fd48fc": [
+"Position sans horodatage ni messagerie",
+"Позиция без временной метки и обмена сообщениями"
+],
+"9423f6249f5d": [
+"Argent",
+"Серебряный"
+],
+"942919caedc7": [
+"1, 3",
+"1, 3"
+],
+"942e7c6af987": [
+"IC1",
+"IC1"
+],
+"943125b93bb7": [
+"Gain du premier étage LNA : plus haut = signal plus fort mais plus de brouillage.",
+"Усиление первого каскада LNA: выше = сильнее сигнал, но больше помех."
+],
+"9431330970aa": [
+"Préf.",
+"Преф."
+],
+"94315bb66b62": [
+"Indice K (et A)",
+"Индекс K (и A)"
+],
+"9433218be901": [
+"▲ ▼",
+"▲ ▼"
+],
+"9445b700f311": [
+"Remonter",
+"Подняться"
+],
+"944b030599eb": [
+"github.com/Robby69400/Sonic · Telegram t.me/SonicFw · YouTube @robby_69400",
+"github.com/Robby69400/Sonic · Telegram t.me/SonicFw · YouTube @robby_69400"
+],
+"944ff68a05e9": [
+"manchon",
+"гильза"
+],
+"9451700cf915": [
+"18, 24",
+"18, 24"
+],
+"9471066c5b72": [
+"<b>F7 – Listes de scan</b> : balaye les fréquences des listes de scan, définies en VFO ou dans CHIRP. 50 listes sont disponibles, chacune avec son nom.",
+"<b>F7 – Списки сканирования</b>: сканирует частоты списков сканирования, заданных в VFO или в CHIRP. Доступно 50 списков, каждый со своим названием."
+],
+"947b6b31ae27": [
+"Transport des trames entre TNC et logiciel",
+"Передача кадров между TNC и программой"
 ]
 }
