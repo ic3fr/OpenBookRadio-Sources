@@ -43998,5 +43998,445 @@
 "f310dab95f35": [
 "Réglages et UV-K1",
 "Настройки и UV-K1"
+],
+"f313cecf9956": [
+"Météo",
+"Погода"
+],
+"f31e10ccb883": [
+"CODE PRACTICE",
+"CODE PRACTICE"
+],
+"f323cbb1555f": [
+"Remarque 1 : si l'on lance le scan avec VFO2 actif, il se fait hors des bornes, et à l'arrêt la fréquence ne revient pas à sa valeur de départ. Remarque 2 : le pas de scan est celui de la voie A (point 2 du menu).",
+"Замечание 1: если запустить сканирование с активным VFO2, оно выполняется вне границ, а после остановки частота не возвращается к исходному значению. Замечание 2: шаг сканирования — это шаг канала A (пункт 2 меню)."
+],
+"f32bd77abe85": [
+"OFDM, 4FSK, VARA",
+"OFDM, 4FSK, VARA"
+],
+"f32c3373e17d": [
+"Enregistrer, effacer, nommer un canal mémoire",
+"Сохранить, стереть, назвать канал памяти"
+],
+"f3306a6f3f65": [
+"<a href=\"#38\" color=\"#1A5FB4\"><u>38</u></a>",
+"<a href=\"#38\" color=\"#1A5FB4\"><u>38</u></a>"
+],
+"f33213e036ae": [
+"FM : FLAT, CLEAN, MID, BOOST, MAX · AM : SHARP, STOCK, OPEN",
+"FM: FLAT, CLEAN, MID, BOOST, MAX · AM: SHARP, STOCK, OPEN"
+],
+"f34197a774c9": [
+"Niveau de filtrage des parasites pour la partie hybride du spectre.",
+"Уровень фильтрации помех для гибридной части спектра."
+],
+"f347e44a0482": [
+"Repeater (répéteur)",
+"Repeater (ретранслятор)"
+],
+"f356874fb2a8": [
+"Le livre ne détaille pas le décodage des réseaux professionnels. Sources : spécifications ETSI (DMR, dPMR, TETRA), documentations de DSD-FME, SDRTrunk et du projet M17.",
+"Книга не детализирует декодирование профессиональных сетей. Источники: спецификации ETSI (DMR, dPMR, TETRA), документация DSD-FME, SDRTrunk и проекта M17."
+],
+"f36b2f8ed5b7": [
+"croisés sur un moyeu de circuit imprimé",
+"скрещённые на ступице из печатной платы"
+],
+"f374a16c3771": [
+"Court : efface le dernier chiffre. Long : nouvelle saisie de fréquence. F + EXIT (canal mémoire) : ajoute ou retire sa fréquence du groupe Monitor (50 max.)",
+"Коротко: стирает последнюю цифру. Долго: новый ввод частоты. F + EXIT (канал памяти): добавляет или убирает его частоту из группы Monitor (макс. 50)"
+],
+"f384c8a0ab09": [
+"2 × 8 spires bifilaires. 57 µH par enroulement, X = 1,2 kΩ à 3,5 MHz",
+"2 × 8 бифилярных витков. 57 мкГн на обмотку, X = 1,2 кОм на 3,5 МГц"
+],
+"f3854bbf809b": [
+"à partir de 40 s",
+"от 40 с"
+],
+"f392ad8df6cd": [
+"HF 3 à 30 MHz · moyenne",
+"HF 3 - 30 МГц · средняя"
+],
+"f3951739788d": [
+"Pacifique Nord-Ouest, Asie ; de nuit en Europe, avec de la chance",
+"Северо-западная часть Тихого океана, Азия; ночью в Европе, если повезёт"
+],
+"f3a71705262c": [
+"{ \"type\":\"RS41\", \"serial\":\"S1234567\", \"frame\":3120, \"datetime\":\"2026-10-15T11:02:14Z\",",
+"{ \"type\":\"RS41\", \"serial\":\"S1234567\", \"frame\":3120, \"datetime\":\"2026-10-15T11:02:14Z\","
+],
+"f3a7d3a0830c": [
+"3,8 cm",
+"3,8 cm"
+],
+"f3ab4be9d470": [
+"bipolaire, flèche entrante",
+"биполярный, стрелка внутрь"
+],
+"f3ad87488679": [
+"Signal horaire WWV (Colorado)",
+"Сигнал времени WWV (Колорадо)"
+],
+"f3b24cdd53c1": [
+"11234",
+"11234"
+],
+"f3b74fd0bf80": [
+"Échappement",
+"Escape"
+],
+"f3c1a2d24016": [
+"Modulation",
+"Modulation"
+],
+"f3c391a4137f": [
+"Décimal, binaire, hexadécimal, octal",
+"Десятичная, двоичная, шестнадцатеричная, восьмеричная"
+],
+"f3c7b5a5dd1b": [
+"Appel radioamateur UHF, réseaux de secours",
+"Любительский вызов UHF, аварийные сети"
+],
+"f3cb82af6c82": [
+"Contenu",
+"Содержимое"
+],
+"f3e2eab5f0e1": [
+"Robot 36",
+"Robot 36"
+],
+"f4029324f180": [
+"* (F puis *) : couleur suivante / précédente",
+"* (F, затем *): следующий / предыдущий цвет"
+],
+"f4074697d97a": [
+"Ne soude jamais directement le fer sur une cellule : la chaleur l'abîme. Le soudage par points se fait avec une soudeuse dédiée",
+"Никогда не паяй паяльником прямо к элементу: тепло его портит. Точечную сварку делают специальным аппаратом"
+],
+"f410e0466ae4": [
+"standard",
+"стандартный"
+],
+"f4191c3a64f1": [
+"Active ou coupe le cross-mode SSB.",
+"Включает или выключает cross-mode SSB."
+],
+"f41ce6bcc824": [
+"Répétition client (EU)",
+"Повтор клиентом (ЕС)"
+],
+"f427621fb0f9": [
+"Room Server (salon)",
+"Room Server (комната)"
+],
+"f42a1d5df6ad": [
+"Portée",
+"Дальность"
+],
+"f430fbbb9dee": [
+"Registres bas niveau : LNA, PGA, MIX... (navigation avec 2 et 8)",
+"Низкоуровневые регистры: LNA, PGA, MIX... (навигация через 2 и 8)"
+],
+"f430ff690093": [
+"recherche sur toute la gamme · dans la bande",
+"поиск по всему диапазону · в пределах полосы"
+],
+"f4373ddf52de": [
+"406,0 - 406,1 MHz",
+"406,0 - 406,1 MHz"
+],
+"f4432ff8bd38": [
+"LSB",
+"LSB"
+],
+"f445f586a8e7": [
+"240 à 265 MHz (RX), 290 à 315 MHz (TX)",
+"240 - 265 МГц (RX), 290 - 315 МГц (TX)"
+],
+"f4469c09b3ef": [
+"Mission terminée",
+"Миссия выполнена"
+],
+"f448cf96419a": [
+"10-9",
+"10-9"
+],
+"f450a04dbc9c": [
+"226 mm",
+"226 mm"
+],
+"f454ef8dd1b6": [
+"HHMM ; 8888 = heure non disponible",
+"ЧЧММ; 8888 = время недоступно"
+],
+"f456cc4ccec4": [
+"F4HWN 6.3.0 + une partie de F4HWN 7.0",
+"F4HWN 6.3.0 + часть F4HWN 7.0"
+],
+"f45daf1a4a6d": [
+"Réception seulement. Un canal voisin plus fort peut se mêler (récepteur AM large). Si ton firmware propose un pas de 8,33 kHz (à vérifier), saisis la valeur réelle.",
+"Только приём. Более сильный соседний канал может смешиваться (широкий AM-приёмник). Если твоя прошивка предлагает шаг 8,33 кГц (проверь), введи реальное значение."
+],
+"f45f4e5d082b": [
+"Céramique C0G / NP0",
+"Керамический C0G / NP0"
+],
+"f4704a065445": [
+"BLTime · BLMin · BLMax",
+"BLTime · BLMin · BLMax"
+],
+"f472a20454ec": [
+"Sources : NATO CMRE (norme JANUS), NOAA (hydrophones, Bloop), DOSITS (Discovery of Sound in the Sea, université de Rhode Island). Fréquences des stations VLF : listes d'écouteurs, à vérifier avant un essai.",
+"Источники: NATO CMRE (стандарт JANUS), NOAA (гидрофоны, Bloop), DOSITS (Discovery of Sound in the Sea, Университет Род-Айленда). Частоты VLF-станций: списки слушателей, проверь перед попыткой."
+],
+"f472a2f552af": [
+"<b>Qui</b> : liste les personnes à joindre (famille, voisins, groupe), avec <b>un rôle</b> (« station relais », « veilleur ») et la radio de chacun.",
+"<b>Кто</b>: перечисли людей, с которыми нужно связаться (семья, соседи, группа), с <b>ролью</b> («ретрансляционная станция», «дежурный») и рацией каждого."
+],
+"f479a4d28210": [
+"Bascule VFO A ↔ B (non proposé pour M Long).",
+"Переключает VFO A ↔ B (недоступно для M Long)."
+],
+"f47a19a3223a": [
+"-92",
+"-92"
+],
+"f47aea8bdcbd": [
+"143",
+"143"
+],
+"f4853edcd8fd": [
+"5 à 500 pF",
+"5 - 500 пФ"
+],
+"f489baa53cc1": [
+"0,70",
+"0,70"
+],
+"f48af8a1758d": [
+"<b>Félicitations, la modification est terminée !</b> Avec les « Notes du firmware ondes courtes F4HWN Si4732 et de ses mises à jour » et le « Mode d'emploi du Bluetooth » de ta radio, profite pleinement de l'écoute améliorée.",
+"<b>Поздравляем, модификация завершена!</b> С «Примечаниями к коротковолновой прошивке F4HWN Si4732 и её обновлениям» и «Инструкцией по Bluetooth» твоей рации в полной мере наслаждайся улучшенным прослушиванием."
+],
+"f48e3712dde5": [
+"Bulgarie",
+"Болгария"
+],
+"f48e5e69367a": [
+"Compagnon",
+"Companion"
+],
+"f48ec8619694": [
+"En FOLLOW, le pic mémorisé redescend à vitesse choisie : si l'écart en dB s'agrandit, on s'éloigne. En SWEEP, le pic reste figé jusqu'à ce qu'on appuie sur M.",
+"В FOLLOW запомненный пик спадает с выбранной скоростью: если разница в дБ растёт, ты удаляешься. В SWEEP пик остаётся неподвижным, пока не нажмёшь M."
+],
+"f49110572d5e": [
+"Mode du filtre à quartz : filtre (réduit le bruit, mais peut déformer).",
+"Режим кварцевого фильтра: фильтр (уменьшает шум, но может искажать)."
+],
+"f491724c8ef3": [
+"802.11ac",
+"802.11ac"
+],
+"f4930e514e25": [
+"BLU, USB",
+"BLU, USB"
+],
+"f49774fad520": [
+"Décodage sur smartphone ou PC",
+"Декодирование на смартфоне или ПК"
+],
+"f4b169be2a5f": [
+"<font name=\"DVM\">6</font>",
+"<font name=\"DVM\">6</font>"
+],
+"f4b24a882f86": [
+"<b>Le signal.</b> Un satellite en orbite basse s'approche puis s'éloigne : la fréquence reçue baisse pendant le passage, d'environ ±3 kHz à 145 MHz et ±10 kHz à 435 MHz. <b>Waterfall.</b> Un trait qui descend en forme de S : lentement au début, vite quand le satellite passe au plus près, puis de nouveau lentement (fiche 42).",
+"<b>Сигнал.</b> Спутник на низкой орбите приближается, затем удаляется: принятая частота понижается во время пролёта, примерно на ±3 кГц на 145 МГц и ±10 кГц на 435 МГц. <b>Водопад.</b> Черта, спускающаяся в форме S: сначала медленно, быстро, когда спутник проходит ближе всего, затем снова медленно (лист 42)."
+],
+"f4b763c7bee7": [
+"EXIT maintenu : écran normal",
+"EXIT удерживать: обычный экран"
+],
+"f4b7ed05ff0a": [
+"Porte-fusible lame ou verre, 15 A (à adapter)",
+"Держатель предохранителя ножевого или стеклянного, 15 А (адаптировать)"
+],
+"f4c01d5d284b": [
+"Attributions (IARU région 1 / France), sous-bandes, modes et fréquences repères",
+"Распределение (IARU регион 1 / Франция), поддиапазоны, режимы и опорные частоты"
+],
+"f4d2ed3cd3c5": [
+"••—•",
+"••—•"
+],
+"f4dc5af23d15": [
+"Unun 9:1 et contrepoids",
+"Унун 9:1 и противовес"
+],
+"f4e24ab7d5be": [
+"Le microcontrôleur lit et écrit les registres de la puce par une liaison série.",
+"Микроконтроллер читает и записывает регистры микросхемы через последовательный канал."
+],
+"f4e663b32fc3": [
+"Change la largeur du récepteur utilisée pour écouter un signal",
+"Меняет ширину приёмника, используемую для прослушивания сигнала"
+],
+"f4f708ad330f": [
+"Côté gauche, R1 et R3 divisent toujours la tension de A par deux. Côté droit, R2 et l'antenne la divisent par deux <b>seulement si l'antenne fait 50 Ω</b>. La tension entre B et C vaut la moitié de la tension en A multipliée par Γ, le coefficient de réflexion : Γ = (Z - 50) / (Z + 50). Prise ouverte, Γ = 1, d'où la référence V0. Le pont ne voit pas le signe de Γ : 25 Ω et 100 Ω donnent la même lecture (ROS de 2).",
+"С левой стороны R1 и R3 всегда делят напряжение A пополам. С правой стороны R2 и антенна делят его пополам, <b>только если у антенны 50 Ом</b>. Напряжение между B и C равно половине напряжения в A, умноженной на Γ, коэффициент отражения: Γ = (Z - 50) / (Z + 50). С открытым гнездом Γ = 1, отсюда опорное V0. Мост не видит знака Γ: 25 Ом и 100 Ом дают одинаковые показания (КСВ 2)."
+],
+"f4fbd4b62d10": [
+"Émission déclenchée par la voix (1 à 10 : sensibilité du micro). En entrant dans le menu « M », le VOX est bloqué pour ne pas se déclencher à l'appui des touches.",
+"Передача, запускаемая голосом (1 - 10: чувствительность микрофона). При входе в меню «M» VOX блокируется, чтобы не срабатывать от нажатия клавиш."
+],
+"f4fe5d1bc5c1": [
+"La 2e variante sur le terrain.",
+"2-й вариант на местности."
+],
+"f512eceb3c44": [
+"Ouvre le Code Practice Oscillator.",
+"Открывает Code Practice Oscillator."
+],
+"f514e6b52b5f": [
+"30 ms chacun",
+"по 30 мс"
+],
+"f51a07e22f35": [
+"Variante",
+"Variante"
+],
+"f51ae8d6acea": [
+"<b>Pourquoi le préparer maintenant</b> : c'est la seule voie légale pour émettre sur les bandes radioamateur : en VHF/UHF avec une radio comme l'UV-K1 (qui ne fait que recevoir en HF), et en HF avec un émetteur-récepteur HF. Les réseaux de secours radioamateurs (3760, 7110 et 14 300 kHz) sont déjà organisés (fiche 28).",
+"<b>Почему готовиться уже сейчас</b>: это единственный законный путь передавать на любительских диапазонах: в VHF/UHF рацией вроде UV-K1 (которая на HF только принимает) и на HF — HF-трансивером. Аварийные радиолюбительские сети (3760, 7110 и 14 300 кГц) уже организованы (лист 28)."
+],
+"f51b88a3eb90": [
+"Apache 2.0 (fichiers LICENSE et NOTICE du dépôt). Falcon dérive de Sonic (Robby69400 et contributeurs) et reprend des travaux d'Armel F4HWN, Dual Tachyon, egzumer et nToivola ; ce n'est pas une version officielle des projets Sonic ou F4HWN.",
+"Apache 2.0 (файлы LICENSE и NOTICE репозитория). Falcon происходит от Sonic (Robby69400 и участники) и использует работы Armel F4HWN, Dual Tachyon, egzumer и nToivola; это не официальная версия проектов Sonic или F4HWN."
+],
+"f51f6ae500c8": [
+"<b>DSSS</b> (étalement de spectre à séquence directe) : chaque bit est multiplié par un code pseudo-aléatoire beaucoup plus rapide (les « chips »). L'énergie s'étale sur une grande largeur et peut passer <b>sous le bruit</b> ; seul un récepteur qui connaît le code la regroupe. Exemples : <b>GPS</b> L1 C/A (1023 chips par milliseconde, environ 2 MHz de large sur 1575,42 MHz, 20 dB sous le bruit : on ne le voit pas sans traitement, fiche 27), Wi-Fi 802.11b (11 chips par bit, 22 MHz), balise 406 MHz de deuxième génération (fiche 29).",
+"<b>DSSS</b> (расширение спектра прямой последовательностью): каждый бит умножается на гораздо более быстрый псевдослучайный код («чипы»). Энергия распределяется на большую ширину и может пройти <b>ниже уровня шума</b>; только приёмник, знающий код, собирает её вместе. Примеры: <b>GPS</b> L1 C/A (1023 чипа в миллисекунду, ширина около 2 МГц на 1575,42 МГц, на 20 дБ ниже шума: без обработки его не видно, лист 27), Wi-Fi 802.11b (11 чипов на бит, 22 МГц), маяк 406 МГц второго поколения (лист 29)."
+],
+"f52126e90078": [
+"Des gazouillis qui montent, comme des oiseaux au petit matin",
+"Щебет, поднимающийся, как птицы на рассвете"
+],
+"f528224f5beb": [
+"Débit",
+"Скорость"
+],
+"f53093fedb5f": [
+"À cette étape, il faut que les pièces imprimées en 3D soient déjà disponibles. On a déjà traité la « butée » et « l'écrou » du réflecteur à l'étape de préparation. Le travail porte maintenant sur la « tête », la fixation du boom et le mécanisme d'appui, ou trépied.",
+"На этом этапе нужно, чтобы распечатанные на 3D-принтере детали были уже в наличии. С «упором» и «гайкой» рефлектора мы уже разобрались на этапе подготовки. Сейчас работа будет с «головой» и креплением бума, а также опорным механизмом, или штативом."
+],
+"f5354c576bb8": [
+"723",
+"723"
+],
+"f53699ddab64": [
+"<font size=\"6\">NUL</font> <font size=\"5.6\" color=\"#6B6B7B\">0</font>",
+"<font size=\"6\">NUL</font> <font size=\"5.6\" color=\"#6B6B7B\">0</font>"
+],
+"f54163b885c8": [
+"Vent de provenance 240°, 12 nœuds (G25 = rafales à 25 kt ; VRB = variable)",
+"Ветер с направления 240°, 12 узлов (G25 = порывы до 25 kt; VRB = переменный)"
+],
+"f544fb304c83": [
+"TCP",
+"TCP"
+],
+"f54b40769805": [
+"PPM, 1 Mbit/s",
+"PPM, 1 Mbit/s"
+],
+"f5513ca82a8c": [
+"Identifiant incorrect, tons trop courts ou niveau trop faible",
+"Неправильный идентификатор, слишком короткие тоны или слишком низкий уровень"
+],
+"f56087f4ce66": [
+"Remets la batterie et la nappe, boîtier ouvert, et allume. <b>F + 0</b> ouvre la radio Si4732.",
+"Вставь батарею и шлейф на место, корпус открыт, и включи. <b>F + 0</b> открывает радио Si4732."
+],
+"f575487450ad": [
+"<b>SetRxG</b> (nouveau réglage, venu de F4HWN 7.0) : porte audio de réception du BK4829. Le compandeur en réception l'impose ; sinon, la couper laisse passer les modulations plus faibles, avec plus de souffle entre les mots. Réglages du compandeur corrigés pour le BK4829.",
+"<b>SetRxG</b> (новая настройка с F4HWN 7.0): аудиоворота приёма BK4829. Компандер на приёме их навязывает; иначе их выключение пропускает более слабые модуляции, с большим шумом между словами. Настройка компандера исправлена для BK4829."
+],
+"f577eba04f50": [
+"Les capteurs de pression des pneus (TPMS)",
+"Датчики давления в шинах (TPMS)"
+],
+"f58f1e04cbe3": [
+"<b>Le signal.</b> Deux tonalités, 1000 et 2000 Hz, à 2000 bauds, en trames de 72 ms répétées sans arrêt : chaque passage de météore en laisse passer quelques-unes. <b>Waterfall.</b> Des salves de 0,1 à 1 s, d'environ 2,4 kHz de large, qui apparaissent puis s'éteignent avec le « ping » du météore. Sur 50 et 144 MHz, avec WSJT-X (fiche 30).",
+"<b>Сигнал.</b> Два тона, 1000 и 2000 Гц, на 2000 Бод, в кадрах по 72 мс, непрерывно повторяющихся: каждый пролёт метеора пропускает несколько из них. <b>Водопад.</b> Пакеты от 0,1 до 1 с шириной около 2,4 кГц, появляющиеся и гаснущие вместе с «пингом» метеора. На 50 и 144 МГц, с WSJT-X (лист 30)."
+],
+"f59b1fc8766e": [
+"le cuivre sert au montage",
+"медь служит для монтажа"
+],
+"f59db1fad4ae": [
+"<b>Premier essai</b> sur charge fictive ou à puissance minimale, avec un récepteur SDR pour contrôler le signal : l'application prévient qu'elle émet dès qu'un contact se ferme après l'armement.",
+"<b>Первая попытка</b> на эквиваленте нагрузки или на минимальной мощности, с SDR-приёмником для контроля сигнала: приложение предупреждает, что передаёт, как только контакт замыкается после взвода."
+],
+"f5a119e89153": [
+"accord d'un récepteur",
+"настройка приёмника"
+],
+"f5a1d328ba5a": [
+"Un message contient jusqu'à 64 caractères. La page MESSAGES de l'historique affiche les 32 messages les plus récents, gardés après extinction.",
+"Сообщение содержит до 64 символов. Страница MESSAGES истории показывает 32 самых новых сообщения, сохраняемых после выключения."
+],
+"f5a8cf36bb31": [
+"5. Premier essai sous tension (avant le remontage)",
+"5. Первая попытка под напряжением (до повторной сборки)"
+],
+"f5b64339e901": [
+"<b>Passer le câble</b> : fais entrer le câble de la prise SMA par le <b>grand trou carré en haut du bloc</b>, et fais-le ressortir <b>sous la prise casque K</b> (tu peux t'aider d'une pince sous le trou du casque).",
+"<b>Провести кабель</b>: заведи кабель от гнезда SMA через <b>большое квадратное отверстие вверху блока</b> и выведи его <b>под гнездом наушников K</b> (можно помочь себе пинцетом под отверстием наушников)."
+],
+"f5c2032b07d7": [
+"En mode VFO, on choisit 16, 32, 64, 128, 256, 512 ou 1024 échantillons. Jusqu'à 128, une mesure par colonne, comme chez Armel. Les modes plus larges remplissent le balayage en cours dans un tampon caché et n'affichent que des images complètes de 128 colonnes : un balayage partiel ou d'anciens pics de bruit ne peuvent plus aplatir ni trouer le graphe.",
+"В режиме VFO выбирают 16, 32, 64, 128, 256, 512 или 1024 отсчёта. До 128 — одно измерение на столбец, как у Armel. Более широкие режимы заполняют текущую развёртку в скрытом буфере и показывают только полные изображения из 128 столбцов: частичная развёртка или старые пики шума больше не могут сплющить или продырявить график."
+],
+"f5c42b5b7d3d": [
+"Pas 6,25 kHz",
+"Шаг 6,25 кГц"
+],
+"f5ce2cdc7e3b": [
+"Radio à cristal (fiche DIY11)",
+"Детекторный приёмник (лист DIY11)"
+],
+"f5ce88d91bed": [
+"Identification d'un ILS ou d'une balise de navigation",
+"Идентификация ILS или навигационного маяка"
+],
+"f5d1d46088b7": [
+"trait (dah)",
+"тире (dah)"
+],
+"f5d205a080d5": [
+"1616 - 1626,5 MHz",
+"1616 - 1626,5 MHz"
+],
+"f5d72c6147ca": [
+"12 Ah",
+"12 Ah"
+],
+"f5db551e7f04": [
+"Compatibilité et téléchargements",
+"Совместимость и загрузка"
+],
+"f5dd01d4b438": [
+"Morse",
+"Morse"
+],
+"f5e511bf0a70": [
+"-f 433.92M -f 868.3M -H 30",
+"-f 433.92M -f 868.3M -H 30"
+],
+"f5ecb5951991": [
+"35,4 cm",
+"35,4 cm"
 ]
 }
