@@ -43558,5 +43558,445 @@
 "f0c299dd9eca": [
 "Pourquoi une bobine et un condensateur choisissent une station, fabriquent une fréquence ou filtrent",
 "Почему катушка и конденсатор выбирают станцию, создают частоту или фильтруют"
+],
+"f0ccea451d97": [
+"<b>quansheng_toolkit</b> (libre, Apache 2.0) : lecture et écriture des canaux, calibration et flash DFU avec liste de firmwares compatibles.",
+"<b>quansheng_toolkit</b> (свободный, Apache 2.0): чтение и запись каналов, калибровка и прошивка DFU со списком совместимых прошивок."
+],
+"f0d79913982b": [
+"••",
+"••"
+],
+"f0e45c792fbc": [
+"Décodeur RTTY (écart et débit selon l'identification) : fiche 33",
+"Декодер RTTY (разнос и скорость по результату идентификации): лист 33"
+],
+"f0e782b96f71": [
+"Réponse de veille (all-call)",
+"Ответ дежурства (all-call)"
+],
+"f0f524ff3b9c": [
+"Guadeloupe",
+"Гваделупа"
+],
+"f0fa5745ccc9": [
+"Fichier",
+"Файл"
+],
+"f0fda424c5c0": [
+"DSC",
+"DSC"
+],
+"f100912e60c6": [
+"<b><font name=\"DVM\">F</font></b> <font size=\"5.6\" color=\"#6B6B7B\">70</font>",
+"<b><font name=\"DVM\">F</font></b> <font size=\"5.6\" color=\"#6B6B7B\">70</font>"
+],
+"f106234b0f1f": [
+"1488 Ω",
+"1488 Ω"
+],
+"f1076f3fc4b6": [
+"30 - 300 kHz",
+"30 - 300 kHz"
+],
+"f107d4c7b5f3": [
+"GMSK, canaux de 25 kHz",
+"GMSK, каналы по 25 кГц"
+],
+"f107f9d97251": [
+"Applications fournies",
+"Комплектные приложения"
+],
+"f113636b68df": [
+"Après la mise à jour, n'utilise que le module CHIRP v2.0 : il refuse d'écrire dans un firmware v1.x, et un module v1.x écrirait les réglages CW et les messages là où la v2.0 ne les lit plus. Si tu sautes l'étape CHIRP sur une radio qui avait des messages enregistrés, CHIRP peut montrer jusqu'à 12 entrées sans queue ni tête aux canaux 449 à 460, où la v1.x rangeait les messages : efface-les, ou fais les étapes ci-dessus.",
+"После обновления используй только модуль CHIRP v2.0: он отказывается записывать в прошивку v1.x, а модуль v1.x записал бы настройки CW и сообщения туда, где v2.0 их больше не читает. Если пропустить шаг CHIRP на рации, у которой были сохранённые сообщения, CHIRP может показать до 12 бессмысленных записей на каналах 449 - 460, где v1.x хранила сообщения: сотри их или выполни приведённые выше шаги."
+],
+"f119c3839706": [
+"La référence : spectre, APRS, multiboot, applications overlay (F + 7), pilote CHIRP livré",
+"Эталон: спектр, APRS, multiboot, приложения overlay (F + 7), комплектный драйвер CHIRP"
+],
+"f11f58885450": [
+"Fréquences du dial (USB)",
+"Частоты шкалы (USB)"
+],
+"f11f786b0582": [
+"Fondé sur F4HWN : la page de téléchargement de k1.iotcu.cn propose maintenant la <b>7.0.0 b00</b> (relevée le 19 novembre 2026), qui suit Fusion v7 ; la liste des fichiers ci-dessus est celle de la 6.3.0 b02 (14 novembre 2026) : vérifie les noms sur la page. Il existe une version normale et une version multiboot. UV Studio sert à l'installer, ressources comprises en v7 (fiches 8 et K08).",
+"На основе F4HWN: страница загрузки k1.iotcu.cn теперь предлагает <b>7.0.0 b00</b> (записано 19 ноября 2026), соответствующую Fusion v7; приведённый выше список файлов — для 6.3.0 b02 (14 ноября 2026): проверь названия на странице. Есть обычная версия и версия multiboot. Для установки служит UV Studio, в v7 вместе с ресурсами (листы 8 и K08)."
+],
+"f121d5fc4806": [
+"tube PVC ou manche en bois",
+"ПВХ-труба или деревянный черенок"
+],
+"f1241990ae57": [
+"Mise à jour",
+"Обновление"
+],
+"f12517fbfe4e": [
+"Ondes courtes (OC / SW)",
+"Короткие волны (КВ / SW)"
+],
+"f134cfd97f84": [
+"<b>Filtre de bande à l'entrée</b> : deux circuits LC accordés sur la bande (par exemple 7,0 à 7,2 MHz pour le 40 m, fiche 53), entre l'antenne et le mélangeur. Il arrête les stations puissantes hors bande, qui saturent un mélangeur à diodes le soir.",
+"<b>Полосовой фильтр на входе</b>: два LC-контура, настроенные на диапазон (например, 7,0 - 7,2 МГц для 40 м, лист 53), между антенной и смесителем. Он задерживает мощные станции вне диапазона, которые вечером перегружают диодный смеситель."
+],
+"f13dd38c600d": [
+"Touches latérales PTT, FN1 et FN2.",
+"Боковые клавиши PTT, FN1 и FN2."
+],
+"f141f9e1be4a": [
+"<b>4.</b> Attends la fin sans toucher à rien ni débrancher le câble. La radio redémarre seule.",
+"<b>4.</b> Дождись конца, ничего не трогая и не отсоединяя кабель. Рация перезапустится сама."
+],
+"f14880c9bf9e": [
+"OFF ou 1750 Hz : SK2 envoie la tonalité pendant l'émission.",
+"OFF или 1750 Гц: SK2 отправляет тон во время передачи."
+],
+"f1496f9880d9": [
+"245 mm",
+"245 mm"
+],
+"f14d614bba5e": [
+"Image coupée en haut",
+"Изображение обрезано вверху"
+],
+"f153e2f2b5d6": [
+"RxDCS",
+"RxDCS"
+],
+"f16070070e4b": [
+"Partie",
+"Том"
+],
+"f165dc9dcb4b": [
+"36 s",
+"36 s"
+],
+"f16b54b6cb69": [
+"Affiche les codes DTMF reçus au milieu de l'écran",
+"Показывает принятые коды DTMF посередине экрана"
+],
+"f16fb98df3f6": [
+"règle la borne de début (VFO1) et de fin (VFO2) ;",
+"задаёт начальную (VFO1) и конечную (VFO2) границу;"
+],
+"f1702b468627": [
+"Messages",
+"Сообщения"
+],
+"f18c4d3a30f1": [
+"CW 10 110-10 130 · bande étroite numérique 10 130-10 150",
+"CW 10 110-10 130 · узкополосные цифровые 10 130-10 150"
+],
+"f196a552c6f4": [
+"Code DTMF de début · de fin d'émission",
+"Код DTMF начала · конца передачи"
+],
+"f197fca26dd3": [
+"Images numériques haute résolution",
+"Цифровые изображения высокого разрешения"
+],
+"f19e0113c9a4": [
+"W/N",
+"W/N"
+],
+"f1abd670358e": [
+"15",
+"15"
+],
+"f1b19416c0fd": [
+"9,2 - 9,5 GHz",
+"9,2 - 9,5 GHz"
+],
+"f1b5ea4b8d0d": [
+"chape ou matériau lourd dans la base",
+"стяжка или тяжёлый материал в основании"
+],
+"f1bbb2a86dc1": [
+"4,0 cm",
+"4,0 cm"
+],
+"f1bbbdb96c70": [
+"HEARD et Range Check",
+"HEARD и Range Check"
+],
+"f1bce4a1fdd9": [
+"<a href=\"#11\" color=\"#1A5FB4\"><u>11</u></a>",
+"<a href=\"#11\" color=\"#1A5FB4\"><u>11</u></a>"
+],
+"f1c1a0d2a42d": [
+"Touche latérale 2",
+"Боковая клавиша 2"
+],
+"f1c7d17f2535": [
+"CTCSS : un ton continu sous la voix",
+"CTCSS: непрерывный тон под голосом"
+],
+"f1cca6dcebdb": [
+"135,7 - 137,8 kHz",
+"135,7 - 137,8 kHz"
+],
+"f1d989afa092": [
+"Le chemin de l'alerte",
+"Путь тревоги"
+],
+"f1d99faf5106": [
+"protéger les soudures contre l'eau",
+"защитить пайку от воды"
+],
+"f1dbb7d9c505": [
+"Chapitres et annexes",
+"Разделы и приложения"
+],
+"f1dcf6629aaf": [
+"88,5 Hz",
+"88,5 Hz"
+],
+"f1ddfb48987a": [
+"Fin de séquence (EOS)",
+"Конец последовательности (EOS)"
+],
+"f1e0802d4390": [
+"Fréquence <b>f</b> (en Hz : oscillations par seconde) et longueur d'onde <b>λ</b> (distance parcourue pendant une oscillation) sont liées par <b>λ = c / f</b>. Plus la fréquence monte, plus la longueur d'onde diminue, donc plus les antennes sont petites.",
+"Частота <b>f</b> (в Гц: колебаний в секунду) и длина волны <b>λ</b> (расстояние, пройденное за одно колебание) связаны формулой <b>λ = c / f</b>. Чем выше частота, тем меньше длина волны, а значит, тем меньше антенны."
+],
+"f1e8f69709a0": [
+"MAIN ONLY, DUAL RX RESPOND, CROSS BAND, MAIN TX DUAL RX, FULL RX RESPOND, MAIN TX FULL RX",
+"MAIN ONLY, DUAL RX RESPOND, CROSS BAND, MAIN TX DUAL RX, FULL RX RESPOND, MAIN TX FULL RX"
+],
+"f1ee0c15fa04": [
+"L = 1 / ((2π f)² × C)",
+"L = 1 / ((2π f)² × C)"
+],
+"f1ef32de159e": [
+"Décodeur ACARS VHF classique (ligne de commande)",
+"Классический декодер VHF ACARS (командная строка)"
+],
+"f1f836cb4ea6": [
+"34",
+"34"
+],
+"f2025c217d30": [
+"Inmarsat-C, SafetyNET",
+"Inmarsat-C, SafetyNET"
+],
+"f202b251ff29": [
+"2 : 1 bit / tramé",
+"2: 1 бит / растрированный"
+],
+"f20488d227e4": [
+"Relèvement depuis un point fixe",
+"Пеленг из фиксированной точки"
+],
+"f206b1265aa0": [
+"Normal pour certains modèles",
+"Нормально для некоторых моделей"
+],
+"f2074e2df5ba": [
+"612 mm",
+"612 mm"
+],
+"f207568dd74e": [
+"Meteomodem",
+"Meteomodem"
+],
+"f20823371f38": [
+"Chaque ligne a quatre groupes séparés : identifiant de la station avec la tension, barre de RSSI avec la valeur, type de paquet et âge, dans une petite police alignée sur l'identifiant.",
+"Каждая строка имеет четыре отдельные группы: идентификатор станции с напряжением, полоску RSSI со значением, тип пакета и возраст, мелким шрифтом, выровненным по идентификатору."
+],
+"f209c229ecbb": [
+"Il existe des fréquences civiles libres d'usage. En général : CB (25,165 – 29,445 MHz) avec 4,0 à 12,0 W ; LPD (433,075 – 434,775 MHz) avec 0,01 W ; PMR (446,00625 – 446,19375) avec 0,5 W. Certains pays utilisent aussi les bandes FRS et GMRS.",
+"Существуют гражданские частоты свободного пользования. В целом: CB (25,165 – 29,445 МГц) с 4,0 - 12,0 Вт; LPD (433,075 – 434,775 МГц) с 0,01 Вт; PMR (446,00625 – 446,19375) с 0,5 Вт. Некоторые страны используют также диапазоны FRS и GMRS."
+],
+"f20ef2a8c634": [
+"Service (F4HWN)<br/>fiche K08",
+"Service (F4HWN)<br/>лист K08"
+],
+"f216a1bfaf98": [
+"Chili",
+"Чили"
+],
+"f21d1e32285b": [
+"Décodeur 868 MHz",
+"Декодер 868 МГц"
+],
+"f22426e116e4": [
+"118,010",
+"118,010"
+],
+"f22ad2e4859b": [
+"Reçoit et parcourt les messages ACARS VHF des avions (fiche 16)",
+"Принимает и просматривает сообщения VHF ACARS самолётов (лист 16)"
+],
+"f2332f42b3f7": [
+"≈ 0,7 à 1 V",
+"≈ 0,7 - 1 В"
+],
+"f23d3aafee7f": [
+"Dipôle en V",
+"V-диполь"
+],
+"f2405d464f80": [
+"1,5 kΩ",
+"1,5 kΩ"
+],
+"f24ef4ddba4e": [
+"1. <b>Avant de flasher la v2.0</b>, pendant que la radio tourne encore en v1.x, utilise CHIRP avec le module de ta version v1.x (par exemple nr7y.k1-k5v3.chirp.v1.4a.py). Lis la radio et <b>enregistre l'image</b> (.img). Garde ce fichier : c'est ta sauvegarde.",
+"1. <b>Прежде чем прошивать v2.0</b>, пока рация ещё работает на v1.x, воспользуйся CHIRP с модулем твоей версии v1.x (например, nr7y.k1-k5v3.chirp.v1.4a.py). Прочитай рацию и <b>сохрани образ</b> (.img). Храни этот файл: это твоя резервная копия."
+],
+"f25210113509": [
+"Nœuds qui ne doivent pas charger le réseau",
+"Узлы, которые не должны нагружать сеть"
+],
+"f25249e1721d": [
+"Boom en bois",
+"Деревянный бум"
+],
+"f255980d0739": [
+"Partage avec le Wi-Fi 5 GHz",
+"Совместное использование с Wi-Fi 5 ГГц"
+],
+"f257836d909c": [
+"Radio FM / AM / OC avec Si4732 et ESP32",
+"FM / AM / КВ-радио с Si4732 и ESP32"
+],
+"f25794111525": [
+"<b><font name=\"DVM\">0</font></b> <font size=\"5.6\" color=\"#6B6B7B\">48</font>",
+"<b><font name=\"DVM\">0</font></b> <font size=\"5.6\" color=\"#6B6B7B\">48</font>"
+],
+"f258afd0536e": [
+"Transpondeurs de 33 à 36 MHz (débit typique 27,5 Msym/s)",
+"Транспондеры от 33 до 36 МГц (типичная скорость 27,5 Мсимв/с)"
+],
+"f25fe6bf0397": [
+"CW Keyer (émission)",
+"CW Keyer (передача)"
+],
+"f265b739c27b": [
+"<font size=\"6\">DEL</font> <font size=\"5.6\" color=\"#6B6B7B\">127</font>",
+"<font size=\"6\">DEL</font> <font size=\"5.6\" color=\"#6B6B7B\">127</font>"
+],
+"f26d304a9778": [
+"Meshtastic : Kevin Hester et la communauté",
+"Meshtastic: Kevin Hester и сообщество"
+],
+"f284b53ba387": [
+"Détresse, urgence, sécurité",
+"Бедствие, срочность, безопасность"
+],
+"f28b833ff196": [
+"Choix entre STOCK, OPEN et SHARP.",
+"Выбор между STOCK, OPEN и SHARP."
+],
+"f28d3f46c2f2": [
+"Routage",
+"Маршрутизация"
+],
+"f290a0b130e5": [
+"Envoyer le son de la radio dans un casque, et programmer ou flasher sans fil (version SPP)",
+"Отправлять звук рации в наушники и программировать или прошивать без проводов (версия SPP)"
+],
+"f299ce06a09f": [
+"241,8",
+"241,8"
+],
+"f2a1a52e6364": [
+"Saute la réception en cours / met la fréquence en liste noire",
+"Пропускает текущий приём / добавляет частоту в чёрный список"
+],
+"f2a59f35b451": [
+"indices, pas certitudes",
+"подсказки, а не уверенность"
+],
+"f2a6fc248295": [
+"•••———•••",
+"•••———•••"
+],
+"f2ad3870d763": [
+"Horaires",
+"Расписания"
+],
+"f2b1bd660fda": [
+"Rapport de station de base (heure UTC et position)",
+"Отчёт базовой станции (время UTC и позиция)"
+],
+"f2b43145043b": [
+"varie avec la lumière",
+"меняется со светом"
+],
+"f2b4d82e5d2a": [
+"<b>Régler l'horloge à la main</b> : écoute le top de la minute (WWV, CHU) ou le silence de la 59e seconde (DCF77), et ajuste l'heure du PC ou du téléphone à la seconde. Pour le FT8, ±1 s suffit.",
+"<b>Настроить часы вручную</b>: слушай метку минуты (WWV, CHU) или тишину 59-й секунды (DCF77) и подстрой время ПК или телефона до секунды. Для FT8 достаточно ±1 с."
+],
+"f2b557262014": [
+"2 × 51,8 cm (λ/4 × 0,95)",
+"2 × 51,8 cm (λ/4 × 0,95)"
+],
+"f2b7f822f9c5": [
+"1. Comment ça marche",
+"1. Как это работает"
+],
+"f2c5307d779c": [
+"Service, allumée",
+"Service, включена"
+],
+"f2c8dffa39b5": [
+"Manuels M01 à M07 : Sonic, GOGUFW, Brass, Falcon, TarSat, IOTCU, Karina",
+"Руководства M01 - M07: Sonic, GOGUFW, Brass, Falcon, TarSat, IOTCU, Karina"
+],
+"f2ca2b0e6d44": [
+"Action réglée dans le menu « M Long » (par défaut : lampe ; appuis répétés en moins de 3 s pour changer de mode).",
+"Действие, заданное в меню «M Long» (по умолчанию: фонарик; повторные нажатия в течение 3 с меняют режим)."
+],
+"f2daf1499197": [
+"Signal d'une ligne",
+"Сигнал строки"
+],
+"f2de48c10e1a": [
+"Codes CTCSS / DCS affichés à la place de AM / FM quand c'est utile ; rafraîchissement de l'écran façon F4HWN.",
+"Коды CTCSS / DCS показываются вместо AM / FM, когда это полезно; обновление экрана в стиле F4HWN."
+],
+"f2edd41f6ee5": [
+"Change la modulation : FM, AM, USB",
+"Меняет модуляцию: FM, AM, USB"
+],
+"f2ee8315a00e": [
+"Exemple d'ouverture",
+"Пример открытия"
+],
+"f2f0ac796fe2": [
+"Descente 435 - 438 MHz ; montée 145 MHz",
+"Вниз 435 - 438 МГц; вверх 145 МГц"
+],
+"f2f21e875bea": [
+"manuel V72, traduit",
+"руководство V72, переведённое"
+],
+"f2f26d7ba0b3": [
+"9. Radio FM",
+"9. FM-радио"
+],
+"f2f68521b141": [
+"AF Scope",
+"AF Scope"
+],
+"f2f7e45ee9ff": [
+"Exemple : trois radios",
+"Пример: три рации"
+],
+"f2fcfa0b80e1": [
+"Du récepteur au décodeur",
+"От приёмника к декодеру"
+],
+"f2febbc3debc": [
+"Pour quelle fiche",
+"Для какого листа"
+],
+"f3056d59b4a8": [
+"<b>HF</b>",
+"<b>HF</b>"
+],
+"f310dab95f35": [
+"Réglages et UV-K1",
+"Настройки и UV-K1"
 ]
 }
