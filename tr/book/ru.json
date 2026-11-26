@@ -43118,5 +43118,445 @@
 "eea7503e1a76": [
 "Tonalité 450 Hz ~5 s, puis ligne noire",
 "Тон 450 Гц ~5 с, затем чёрная линия"
+],
+"eeb4d0a44d84": [
+"Nouvelle-Calédonie",
+"Новая Каледония"
+],
+"eeb8c5d65e1c": [
+"14,230 MHz, 28,680 MHz...",
+"14,230 MHz, 28,680 MHz..."
+],
+"eec13909f080": [
+"Court : active F +. Long : verrouille le clavier (SetLck choisit ce qui est verrouillé)",
+"Коротко: активирует F +. Долго: блокирует клавиатуру (SetLck выбирает, что блокируется)"
+],
+"eec5db41ec46": [
+"Alaska, Pacifique Nord",
+"Аляска, север Тихого океана"
+],
+"eec6165be7de": [
+"« Tac » régulier",
+"Равномерное «так»"
+],
+"eeca92393ff9": [
+"Terres australes (TAAF)",
+"Южные земли (TAAF)"
+],
+"eecb207faf26": [
+"Réglage du niveau DYNSQL : seuil des pics de RSSI pour capter un pic instantané. Pour les signaux faibles et flous, augmente-le ou désactive-le.",
+"Настройка уровня DYNSQL: порог пиков RSSI, чтобы уловить мгновенный пик. Для слабых и размытых сигналов увеличь его или выключи."
+],
+"eecc8d7312de": [
+"Sierra",
+"Sierra"
+],
+"eecca326fd3d": [
+"dump1090 --interactive --net : tableau des avions reçus. rtl_adsb affiche les trames brutes en hexadécimal",
+"dump1090 --interactive --net: таблица принятых самолётов. rtl_adsb показывает сырые кадры в шестнадцатеричном виде"
+],
+"eecd23542598": [
+"ATIS",
+"ATIS"
+],
+"eed195cbab78": [
+"3 piles AAA (4,5 V), clé en série",
+"3 батарейки AAA (4,5 В), ключ последовательно"
+],
+"eed72925afaa": [
+"Liaison audio, découplage, antenne (option)",
+"Аудиосвязь, развязка, антенна (опционально)"
+],
+"eed7904e7068": [
+"Code à 7 bits (CCIR 476) : chaque caractère contient 4 bits à 1 et 3 bits à 0, ce qui détecte les erreurs. Chaque caractère est envoyé deux fois : direct (DX), puis répété (RX) 4 caractères plus tard (diversité dans le temps)",
+"7-битный код (CCIR 476): каждый символ содержит 4 бита 1 и 3 бита 0, что обнаруживает ошибки. Каждый символ отправляется дважды: напрямую (DX), затем повторно (RX) через 4 символа (разнесение во времени)"
+],
+"eee04705203b": [
+"2 : haut-parleur",
+"2: громкоговоритель"
+],
+"eef21586e1c2": [
+"<a href=\"#19\" color=\"#1A5FB4\"><u>19</u></a>",
+"<a href=\"#19\" color=\"#1A5FB4\"><u>19</u></a>"
+],
+"eef70f90f965": [
+"Change la largeur du filtre.",
+"Меняет ширину фильтра."
+],
+"eefa619d3762": [
+"ISS (station spatiale)",
+"МКС (космическая станция)"
+],
+"ef0066a0ac79": [
+"Les satellites captent les mêmes signaux (AIS satellite). En zone très dense, les émissions se chevauchent dans leur champ de vue, ce qui limite la détection. Le message 27 a été défini pour la longue portée.",
+"Спутники ловят те же сигналы (спутниковый AIS). В очень плотной зоне передачи накладываются в их поле зрения, что ограничивает обнаружение. Сообщение 27 определено для большой дальности."
+],
+"ef0159bf3969": [
+"Organisation de la mémoire flash",
+"Организация флеш-памяти"
+],
+"ef078a46cc45": [
+"121,6 - 121,975 MHz",
+"121,6 - 121,975 MHz"
+],
+"ef09a48c6437": [
+"Fabriquer une antenne, une radio, son alimentation, un câble ou un manipulateur",
+"Изготовить антенну, радио, его питание, кабель или ключ"
+],
+"ef136800d221": [
+"250 kHz",
+"250 kHz"
+],
+"ef1402930cab": [
+"8D4840D6202CC371C32CE0576098",
+"8D4840D6202CC371C32CE0576098"
+],
+"ef153daa486d": [
+"<b>Note du guide.</b> L'auteur a conçu l'antenne pour émettre et recevoir sur les satellites. Ces satellites sont militaires : émettre dessus est interdit. Dans ce guide, l'antenne sert uniquement à <b>écouter</b> (fiches 42 et DIY10).",
+"<b>Примечание руководства.</b> Автор разработал антенну для передачи и приёма через спутники. Эти спутники военные: передавать через них запрещено. В этом руководстве антенна служит только для <b>прослушивания</b> (листы 42 и DIY10)."
+],
+"ef154a32262e": [
+"Dynamo, câbles, gaines",
+"Динамо, кабели, изоляционные трубки"
+],
+"ef17ef0abb97": [
+"Coupe le continu, puis réglage du niveau (0 à 100 mV environ)",
+"Отсекает постоянную составляющую, затем регулировка уровня (примерно 0 - 100 мВ)"
+],
+"ef1af1b46b76": [
+"151,4",
+"151,4"
+],
+"ef1dc9dbaeb6": [
+"Remet le pic à zéro ; en SWEEP, démarre un nouveau balayage",
+"Сбрасывает пик; в SWEEP запускает новую развёртку"
+],
+"ef208820de04": [
+"474,2 kHz (WSPR, dial)",
+"474,2 кГц (WSPR, шкала)"
+],
+"ef279c368ac6": [
+"<b>Attention.</b> Ouvrir la radio et y souder annule la garantie. Le PTT d'un micro externe ne fonctionnera plus ; le micro interne marche quand le paddle est débranché, mais il est coupé quand le paddle est branché : débranche le paddle en phonie.",
+"<b>Внимание.</b> Вскрытие рации и пайка в ней аннулирует гарантию. PTT внешнего микрофона больше не будет работать; внутренний микрофон работает, когда paddle отсоединён, но отключается, когда paddle подключён: отсоединяй paddle для телефонии."
+],
+"ef2afd226e33": [
+"332",
+"332"
+],
+"ef2ca76f0818": [
+"90 Hz au-dessus, 150 Hz en dessous",
+"90 Гц выше, 150 Гц ниже"
+],
+"ef2fef854459": [
+"LNB Ku + SDR, parabole 60 à 90 cm",
+"LNB Ku + SDR, парабола 60 - 90 см"
+],
+"ef33304d4ffd": [
+"Moyenne",
+"Средняя"
+],
+"ef3e0e616196": [
+"VE8AT",
+"VE8AT"
+],
+"ef5e19986977": [
+"Symbole : table primaire + code > = voiture",
+"Символ: первичная таблица + код > = автомобиль"
+],
+"ef5ff7cc8f2d": [
+"Firmware Sonic (Robby69400)",
+"Firmware Sonic (Robby69400)"
+],
+"ef627fe00578": [
+"Éloigner le téléphone d'un mètre, ferrite sur le câble audio ; ce n'est pas la radio qui reçoit, c'est l'audio qui redresse l'émission",
+"Отодвинуть телефон на метр, феррит на аудиокабеле; принимает не рация, а аудиотракт выпрямляет передачу"
+],
+"ef6f35c91e4e": [
+"<b>2. Récupérer le pilote</b> : un fichier .py dans l'archive de la version du firmware (par exemple celui de F4HWN, de GOGUFW, ou le dossier « chirp » de l'archive Falcon), à enregistrer sur ton ordinateur.",
+"<b>2. Получить драйвер</b>: файл .py в архиве версии прошивки (например, F4HWN, GOGUFW или папка «chirp» в архиве Falcon), который нужно сохранить на компьютере."
+],
+"ef6fecc16925": [
+"Oscillateur astable, signal carré",
+"Астабильный генератор, прямоугольный сигнал"
+],
+"ef70ced19ae0": [
+"LSB par convention. En USB, mark et space sont inversés : active « Reverse » dans le décodeur",
+"LSB по договорённости. В USB mark и space меняются местами: включи «Reverse» в декодере"
+],
+"ef71005b96db": [
+"Vieux poste radio, autoradio",
+"Старый радиоприёмник, автомагнитола"
+],
+"ef75992f81c3": [
+"MENU maintenu à l'allumage",
+"MENU удерживать при включении"
+],
+"ef7de0b7dedd": [
+"271",
+"271"
+],
+"ef8098cce50c": [
+"pour tendre le fil à 5 m de haut ou plus, en pente",
+"чтобы натянуть провод на высоте 5 м или выше, наклонно"
+],
+"ef81583d47d7": [
+"82,19 m",
+"82,19 m"
+],
+"ef854d94ee76": [
+"Choke de coaxial",
+"Коаксиальный дроссель"
+],
+"ef8ba4517fb8": [
+"-94",
+"-94"
+],
+"ef8c3e21fb09": [
+"Mon lieu ou ma position",
+"Моё место или моя позиция"
+],
+"ef8f01219a56": [
+"Paramètres",
+"Параметры"
+],
+"ef9967c703ca": [
+"iMS-100, RS11G",
+"iMS-100, RS11G"
+],
+"efa4f6094ecc": [
+"Porteuse continue ; l'heure est codée en modulation de phase, inaudible : il faut un décodeur. Arrêt de maintenance le mardi matin",
+"Непрерывная несущая; время закодировано фазовой модуляцией, неслышной на слух: нужен декодер. Остановка на техобслуживание во вторник утром"
+],
+"efa5a216d9ee": [
+"14 novembre 2026",
+"14 ноября 2026"
+],
+"efa6e44dfa01": [
+"115",
+"115"
+],
+"efad914457db": [
+"Montage 2 : chargeur USB à dynamo de vélo",
+"Схема 2: USB-зарядное устройство от велосипедного динамо"
+],
+"efb021e3964c": [
+"T37-2",
+"T37-2"
+],
+"efb1816a4ff4": [
+"<b><font name=\"DVM\">N</font></b> <font size=\"5.6\" color=\"#6B6B7B\">78</font>",
+"<b><font name=\"DVM\">N</font></b> <font size=\"5.6\" color=\"#6B6B7B\">78</font>"
+],
+"efcd3093ad4a": [
+"<b>Consommables.</b>",
+"<b>Расходные материалы.</b>"
+],
+"efd4406cd473": [
+"EU_433",
+"EU_433"
+],
+"efd8934f6974": [
+"Fréquence de fin du scan : on peut décaler toute la plage avec ▲/▼, ou taper la fin : appuie sur 5, choisis f end avec F et tape les MHz, *, les kHz et les Hz, puis M (en « saisie libre », la fin est corrigée selon le nombre et la taille des pas, par multiples de 16/32/64/128 ; en édition des préréglages, la fréquence exacte est gardée).",
+"Конечная частота сканирования: весь диапазон можно сдвинуть через ▲/▼ или ввести конец: нажми 5, выбери f end через F и введи МГц, *, кГц и Гц, затем M (при «свободном вводе» конец исправляется по количеству и размеру шагов, кратно 16/32/64/128; при редактировании пресетов точная частота сохраняется)."
+],
+"efe450a23a93": [
+"Ce guide est <b>gratuit</b> et à <b>but non commercial</b>. Il ne doit être ni vendu, ni revendu, ni proposé contre rémunération, sous quelque forme que ce soit. Il est publié sous la licence <b>Creative Commons BY-NC-SA 4.0</b> : tu peux le lire, le copier, le partager et l'adapter, à condition de citer sa source, de ne jamais en faire un usage commercial et de partager tes versions sous la même licence (creativecommons.org/licenses/by-nc-sa/4.0/deed.fr).",
+"Это руководство <b>бесплатное</b> и <b>некоммерческое</b>. Его нельзя продавать, перепродавать или предлагать за вознаграждение в любой форме. Оно опубликовано под лицензией <b>Creative Commons BY-NC-SA 4.0</b>: ты можешь его читать, копировать, распространять и адаптировать при условии, что указываешь источник, никогда не используешь его коммерчески и распространяешь свои версии под той же лицензией (creativecommons.org/licenses/by-nc-sa/4.0/deed.ru)."
+],
+"efeeee0b9e3b": [
+"Sig Finder ou Scan 406 (applications Fusion), AM sur 121,5 ou 243 MHz",
+"Sig Finder или Scan 406 (приложения Fusion), AM на 121,5 или 243 МГц"
+],
+"efef92ccfe61": [
+"03 F0",
+"03 F0"
+],
+"effce7b3c11b": [
+"Reste à l'écoute",
+"Оставайся на приёме"
+],
+"f002454262e2": [
+"Ampoules basse consommation, ballasts",
+"Энергосберегающие лампы, балласты"
+],
+"f006e2fedaf6": [
+"Météo DWD ; certaines émissions peuvent être arrêtées",
+"Погода DWD; некоторые передачи могут быть прекращены"
+],
+"f0078a551d20": [
+"trait long : le +",
+"длинное тире: +"
+],
+"f00e94e1ac47": [
+"4 · 8",
+"4 · 8"
+],
+"f010dcac1080": [
+"<b>1. Trier et tester</b> : charge toutes les cellules, mesure leur tension au repos (elles doivent être à moins de 0,05 V les unes des autres avant de les mettre en parallèle) et leur capacité si ton chargeur le permet.",
+"<b>1. Отсортировать и проверить</b>: заряди все элементы, измерь их напряжение в покое (оно должно различаться менее чем на 0,05 В, прежде чем соединять их параллельно) и ёмкость, если твоё зарядное устройство это позволяет."
+],
+"f017389cdcdf": [
+"118,0083",
+"118,0083"
+],
+"f01770484676": [
+"Énergie (≈ 11,1 V)",
+"Энергия (≈ 11,1 В)"
+],
+"f01b859b32a7": [
+"44,0 / 87,9 / 132 cm",
+"44,0 / 87,9 / 132 cm"
+],
+"f01cd91eaeff": [
+"<b>Résonance juste mais ROS élevé</b> : c'est l'impédance qui ne va pas (R loin de 50 Ω sur l'abaque). Change l'angle des radiaux ou des brins, ou ajoute une adaptation (balun, unun, fiche DIY02).",
+"<b>Резонанс правильный, но КСВ высокий</b>: не подходит импеданс (R далеко от 50 Ом на диаграмме). Измени угол радиалов или плеч или добавь согласование (балун, унун, лист DIY02)."
+],
+"f01f8f1c15d8": [
+"41. F_Corr",
+"41. F_Corr"
+],
+"f02a4935f87f": [
+"Gain du micro · barre de niveau à l'émission",
+"Усиление микрофона · полоска уровня на передаче"
+],
+"f02bf68f6496": [
+"19,52 m",
+"19,52 m"
+],
+"f02c39877431": [
+"14,080 - 14,100 MHz (20 m)",
+"14,080 - 14,100 MHz (20 m)"
+],
+"f02e44d05fe5": [
+"InvAudio 1.2.1",
+"InvAudio 1.2.1"
+],
+"f032e5893073": [
+"743",
+"743"
+],
+"f0373b381a5e": [
+"QRSS en double fréquence (DFCW) sur dix minutes (simulation, fiche 6) : les points et les traits sont sur deux fréquences voisines, à quelques Hz.",
+"QRSS на двух частотах (DFCW) в течение десяти минут (моделирование, лист 6): точки и тире на двух соседних частотах, в нескольких Гц друг от друга."
+],
+"f03b34fc17b0": [
+"EPIRB, PLB, ELT : Cospas-Sarsat (fiche 29)",
+"EPIRB, PLB, ELT: Cospas-Sarsat (лист 29)"
+],
+"f03e5122d4f5": [
+"Blanc",
+"Белый"
+],
+"f0407193d401": [
+"<b>Firmwares et applications, déjà dans le ZIP</b> : dossier <b>Kit</b> à côté du livre : <b>Firmwares</b> (F4HWN Fusion et Service v7.0.0, Sonic, Falcon, N7SIX ApeXLabs, deltafw), <b>Apps</b> (applications F4HWN sans les jeux, et applications Falcon), <b>CHIRP</b> (pilotes de F4HWN v7.0.0, Sonic, Falcon, GOGUFW, Brass et N7SIX ApeXLabs) et <b>Outils</b> (quansheng_toolkit, flash.py de Sonic), sous licence Apache 2.0, ou GPL avec le texte de la licence et les sources (deltafw, pilote CHIRP de F4HWN), avec les empreintes SHA-256, <b>dans la version décrite par ce livre</b> (la dernière publiée à sa date de génération) ; les anciennes versions restent sur les dépôts des auteurs. Restent à télécharger avant la panne, car publiés seulement dans les « Releases » de leurs dépôts : les fichiers .bin de GOGUFW, de Brass et de Karina. Les applications des contributeurs (onglet Community) n'ont pas de licence : elles ne sont pas dans le ZIP.",
+"<b>Прошивки и приложения, уже в ZIP</b>: папка <b>Kit</b> рядом с книгой: <b>Firmwares</b> (F4HWN Fusion и Service v7.0.0, Sonic, Falcon, N7SIX ApeXLabs, deltafw), <b>Apps</b> (приложения F4HWN без игр и приложения Falcon), <b>CHIRP</b> (драйверы F4HWN v7.0.0, Sonic, Falcon, GOGUFW, Brass и N7SIX ApeXLabs) и <b>Outils</b> (инструменты: quansheng_toolkit, flash.py от Sonic), под лицензией Apache 2.0 или GPL с текстом лицензии и исходным кодом (deltafw, драйвер CHIRP от F4HWN), с отпечатками SHA-256, <b>в версии, описанной в этой книге</b> (последняя опубликованная на дату её генерации); старые версии остаются в репозиториях авторов. До аварии нужно ещё скачать, потому что их публикуют только в «Releases» их репозиториев: файлы .bin GOGUFW, Brass и Karina. Приложения участников (вкладка Community) не имеют лицензии: их нет в ZIP."
+],
+"f04393b982f3": [
+"WSPR : le principe",
+"WSPR: принцип"
+],
+"f04c19c8450c": [
+"Falcon<br/>fiche K11",
+"Falcon<br/>лист K11"
+],
+"f053a9035833": [
+"21 360 (secours)",
+"21 360 (аварийная)"
+],
+"f054302bc119": [
+"156,300 MHz (canal 6)",
+"156,300 МГц (канал 6)"
+],
+"f058a2d66cd1": [
+"L (m) = 178 / f (MHz) (avec 0,95)",
+"L (м) = 178 / f (МГц) (с 0,95)"
+],
+"f05e39bd4e03": [
+"heures d'observation",
+"время наблюдений"
+],
+"f0602822b9f4": [
+"Wi-Fi 4",
+"Wi-Fi 4"
+],
+"f0679fc615f3": [
+"<b>Fusible</b> sur le fil positif, près de la batterie : calibre un peu au-dessus du courant maximal du circuit.",
+"<b>Предохранитель</b> на плюсовом проводе, у батареи: номинал немного выше максимального тока цепи."
+],
+"f0694dc692d2": [
+"Fréquence appariée à chaque fréquence du localizer",
+"Частота, спаренная с каждой частотой курсового маяка"
+],
+"f06b55977232": [
+"<b><font name=\"DVM\">6</font></b> <font size=\"5.6\" color=\"#6B6B7B\">54</font>",
+"<b><font name=\"DVM\">6</font></b> <font size=\"5.6\" color=\"#6B6B7B\">54</font>"
+],
+"f07198cca5a1": [
+"Exemple illustratif, valeurs inventées. Les champs varient selon le capteur ; -M level ajoute le niveau de signal.",
+"Иллюстративный пример, вымышленные значения. Поля различаются в зависимости от датчика; -M level добавляет уровень сигнала."
+],
+"f089b28f1a71": [
+"1000 MHz",
+"1000 MHz"
+],
+"f08e98bf1c22": [
+"Allumer avec PTT + SK2 maintenus (écran d'avertissement, tenir 4 secondes).",
+"Включить, удерживая PTT + SK2 (экран предупреждения, держать 4 секунды)."
+],
+"f0955314c526": [
+"Début",
+"Начало"
+],
+"f09b830ed704": [
+"B1, S1, C1",
+"B1, S1, C1"
+],
+"f09f367ab238": [
+"Spectre étalé (DSSS, O-QPSK), environ 300 bit/s",
+"Расширенный спектр (DSSS, O-QPSK), примерно 300 бит/с"
+],
+"f0a345b98a7b": [
+"<b>3.</b> Ouvre UV Studio dans Chrome ou Edge, choisis le flash en mode DFU, connecte la radio et sélectionne un firmware <b>fait pour ton modèle</b> (de préférence Fusion, la référence).",
+"<b>3.</b> Открой UV Studio в Chrome или Edge, выбери прошивку в режиме DFU, подключи рацию и выбери прошивку, <b>сделанную для твоей модели</b> (желательно Fusion, эталонную)."
+],
+"f0a4ff8209ac": [
+"Hawaï",
+"Гавайи"
+],
+"f0a5aceb448c": [
+"Mode de réglage des registres : M / EXIT.",
+"Режим настройки регистров: M / EXIT."
+],
+"f0ad90ee3969": [
+"145 MHz, 100 km : 32,4 + 43,2 + 40 = 115,7 dB",
+"145 МГц, 100 км: 32,4 + 43,2 + 40 = 115,7 дБ"
+],
+"f0af54bfe563": [
+"<b>Coupe le Wi-Fi et les données</b>, puis ouvre UV Studio depuis la clé, connecte la radio et fais une sauvegarde de calibration : si ça marche, le kit est bon.",
+"<b>Выключи Wi-Fi и мобильные данные</b>, затем открой UV Studio с флешки, подключи рацию и сделай резервную копию калибровки: если это работает, набор в порядке."
+],
+"f0b40fc1189a": [
+"<b>Une option plus complète</b> : un ESP32 avec écran OLED lit la tension par un pont diviseur (deux résistances) et la sonde NTC, et affiche les deux ; il peut aussi couper les sorties en cas d'excès de température. À réserver à qui sait programmer.",
+"<b>Более полный вариант</b>: ESP32 с OLED-экраном читает напряжение через делитель (два резистора) и датчик NTC и показывает оба значения; он также может отключить выходы в случае превышения температуры. Для тех, кто умеет программировать."
+],
+"f0b607385c65": [
+"Frise des ondes, en échelle logarithmique (chaque graduation multiplie la fréquence par 10). Le son est une vibration de la matière : l'oreille entend de 20 Hz à 20 kHz. Les ondes radio, la lumière et les rayons X sont toutes des ondes électromagnétiques : seule une petite fenêtre est visible. Plus la fréquence monte, plus l'onde est courte (λ = 300 / f, en mètres et MHz).",
+"Шкала волн в логарифмическом масштабе (каждое деление умножает частоту на 10). Звук — колебание вещества: ухо слышит от 20 Гц до 20 кГц. Радиоволны, свет и рентгеновские лучи — всё это электромагнитные волны: видимо лишь маленькое окно. Чем выше частота, тем короче волна (λ = 300 / f, в метрах и МГц)."
+],
+"f0b8093fb0cc": [
+"Matériel / décodage",
+"Оборудование / декодирование"
+],
+"f0bb79442f34": [
+"100 kHz (grille européenne)",
+"100 кГц (европейская сетка)"
+],
+"f0be42746b19": [
+"<b>Par câble</b> : sur l'écran prêt, * SCAN bascule entre radio et câble (liaison série directe entre les deux radios, sans émission). L'option Flash 2M du mode câble recopie toute la flash externe sauf la calibration : emplacements de firmware, configurations, applications et logo de la radio qui reçoit sont écrasés.",
+"<b>Кабелем</b>: на экране готовности * SCAN переключает между радио и кабелем (прямая последовательная связь между двумя рациями, без передачи). Опция Flash 2M в режиме кабеля копирует всю внешнюю флеш-память, кроме калибровки: слоты прошивок, конфигурации, приложения и логотип рации-приёмника перезаписываются."
+],
+"f0c299dd9eca": [
+"Pourquoi une bobine et un condensateur choisissent une station, fabriquent une fréquence ou filtrent",
+"Почему катушка и конденсатор выбирают станцию, создают частоту или фильтруют"
 ]
 }
