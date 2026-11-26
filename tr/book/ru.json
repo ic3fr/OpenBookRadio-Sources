@@ -32558,5 +32558,445 @@
 "b400c4ef8068": [
 "Bip de fin d'émission (OFF, STARWARS, R2D2, FALCON, ROGGER, OURO) ; émission Roger automatique toutes les 10 s, 30 s, 2, 5, 10 ou 30 min.",
 "Сигнал конца передачи (OFF, STARWARS, R2D2, FALCON, ROGGER, OURO); автоматическая передача Roger каждые 10 с, 30 с, 2, 5, 10 или 30 мин."
+],
+"b41483432058": [
+"M (Main)",
+"M (Main)"
+],
+"b418102e7763": [
+"<b>Outils</b> : un fer à souder standard de type crayon suffit pour retirer les résistances sans abîmer les composants voisins ; panne conique, ciseau ou biseau conviennent. Une goutte de soudure au bout de la panne aide si elle est très fine.",
+"<b>Инструменты</b>: обычного паяльника-карандаша хватит, чтобы снять резисторы, не повредив соседних компонентов; подойдут коническое жало, жало-лопатка или скошенное. Капля припоя на конце жала помогает, если оно очень тонкое."
+],
+"b4182bff4b3c": [
+"128",
+"128"
+],
+"b4286efbe3b4": [
+"3 / 7",
+"3 / 7"
+],
+"b4293687fd30": [
+"~31 Hz",
+"~31 Hz"
+],
+"b433e33481b2": [
+"Fork de F4HWN 6.3.0, avec une partie des services et corrections de F4HWN 7.0, pour UV-K1 et UV-K5 V3 (PY32F071 et BK4829 seulement). Version stable : <b>3.6.3</b> (9 novembre 2026).",
+"Форк F4HWN 6.3.0 с частью служб и исправлений F4HWN 7.0 для UV-K1 и UV-K5 V3 (только PY32F071 и BK4829). Стабильная версия: <b>3.6.3</b> (9 ноября 2026)."
+],
+"b436c3c82231": [
+"Roger",
+"Roger"
+],
+"b437d963aa75": [
+"Bas \\ Haut",
+"Низ \\ Верх"
+],
+"b43b82738009": [
+"10-3",
+"10-3"
+],
+"b4402be0176e": [
+"Les étapes",
+"Этапы"
+],
+"b446d5df6baa": [
+"30 2E 30 30 45 3E 54 65 73 74 C0",
+"30 2E 30 30 45 3E 54 65 73 74 C0"
+],
+"b447f149fbfe": [
+"<b>Chapitre 10 : DIY, antennes, radios, énergie (fiches DIY01 à DIY21)</b> : ce qu'on peut fabriquer, de l'antenne à la batterie, et les modules M5Stack (fiche DIY14).",
+"<b>Раздел 10: DIY, антенны, радио, энергия (листы DIY01 - DIY21)</b>: что можно изготовить, от антенны до батареи, и модули M5Stack (лист DIY14)."
+],
+"b44af71b227d": [
+"SDR++, SDR# ou GQRX pour écouter, Audacity ou un script Python (FFT) pour mesurer",
+"SDR++, SDR# или GQRX для прослушивания, Audacity или скрипт Python (FFT) для измерения"
+],
+"b44f3e41302c": [
+"5A : 174,928 MHz ; 13F : 239,200 MHz.",
+"5A: 174,928 МГц; 13F: 239,200 МГц."
+],
+"b4521a0ba8ec": [
+"FM, 12.5, , Low",
+"FM, 12.5, , Low"
+],
+"b4522afe7ab7": [
+"87,5 - 108 MHz en Australie et Nouvelle-Zélande ; Japon : 76 - 95 MHz",
+"87,5 - 108 МГц в Австралии и Новой Зеландии; Япония: 76 - 95 МГц"
+],
+"b45dd04525ff": [
+"<b>En bref.</b> Quand on ne peut plus rien acheter, les appareils hors service deviennent un magasin. Débranche toujours l'appareil depuis longtemps, décharge les condensateurs (fiche 57), dessoude proprement (fiche 62) et teste chaque pièce avant de la réutiliser (fiche 61).",
+"<b>Кратко.</b> Когда больше ничего нельзя купить, неисправные устройства становятся магазином. Всегда отключай устройство заранее, разряжай конденсаторы (лист 57), аккуратно выпаивай (лист 62) и проверяй каждую деталь перед повторным использованием (лист 61)."
+],
+"b462a2f82842": [
+"tube polypropylène armé Ø 25 × 450 mm (boom) ;",
+"труба полипропиленовая армированная Ø 25 × 450 мм (бум);"
+],
+"b46d0172433d": [
+"variable",
+"переменный"
+],
+"b46e3abdf2a8": [
+"8 / R long",
+"8 / долгое R"
+],
+"b4767b74b858": [
+"KISS TNC",
+"KISS TNC"
+],
+"b47729039cf8": [
+"chaque partie a sa page de titre, sa numérotation de pages (qui repart à 1) et sa version, pour qu'on puisse la découper ; le livre se lit seul, les annexes y renvoient sans répéter ; tous les renvois restent écrits et cliquables ; on ne met à jour que la partie qui change",
+"у каждой части своя титульная страница, своя нумерация страниц (начинающаяся с 1) и своя версия, чтобы её можно было отделить; книгу читают отдельно, приложения отсылают к ней без повторов; все ссылки остаются написанными и кликабельными; обновляют только ту часть, которая меняется"
+],
+"b4786289e298": [
+"câble HF de 75 Ω (pas plus de 5 mm d'épaisseur, pour le transformateur d'adaptation) ;",
+"кабель ВЧ сопротивлением 75 Ω (не более 5 мм толщиной, для трансформатора согласования);"
+],
+"b47d38b60546": [
+"NAV : défile, puis trame suivante (5 gardées)",
+"NAV: прокручивает, затем следующий кадр (хранится 5)"
+],
+"b47e0e915ffc": [
+"Suivre et récupérer",
+"Следить и найти"
+],
+"b48d7d3b356e": [
+"RIG / ANT",
+"RIG / ANT"
+],
+"b48dd2fff16f": [
+"indication principale",
+"главная индикация"
+],
+"b4a7b9668e2b": [
+"<b>Nouveautés de la v7 (18 novembre 2026).</b> <b>Neuf nouvelles applications</b> : ChannelBook, CW Mem, CW Mem Edit, CW QSO Auto, CW Trainer, GeoNav, QR Map, Scan 406 et Sonde MRZ (49 en tout). <b>Beacon</b> et <b>FoxHunt</b>, qui étaient des fonctions de l'édition FieldOps, sont maintenant des applications de Fusion ; elles émettent au choix en F2A (porteuse modulée par une tonalité) ou en A1A (porteuse manipulée, Morse pur), avec une correction du quartz (XTAL, en ppm), et Beacon ne démarre plus tout seul sur une activité PTT ou série de la prise accessoires. <b>Sig Finder</b> : touche 7, sortie série sur l'USB-C des mesures pour un ordinateur (un câble USB branché peut monter le bruit jusqu'à 15 dB). <b>EPIRB 406</b> : la lampe clignote après un décodage jusqu'à l'appui sur une touche. <b>Spectrum3D</b> : son et persistance corrigés. Plusieurs applications sont près de la limite de 4 Ko.",
+"<b>Новое в v7 (18 ноября 2026).</b> <b>Девять новых приложений</b>: ChannelBook, CW Mem, CW Mem Edit, CW QSO Auto, CW Trainer, GeoNav, QR Map, Scan 406 и Sonde MRZ (всего 49). <b>Beacon</b> и <b>FoxHunt</b>, бывшие функциями редакции FieldOps, теперь стали приложениями Fusion; они передают на выбор в F2A (несущая, модулированная тоном) или в A1A (манипулированная несущая, чистая морзянка), с исправлением кварца (XTAL, в ppm), и Beacon больше не запускается сам от активности PTT или последовательного порта гнезда аксессуаров. <b>Sig Finder</b>: клавиша 7, последовательный вывод измерений на USB-C для компьютера (подключённый USB-кабель может поднять шум до 15 дБ). <b>EPIRB 406</b>: фонарик мигает после декодирования до нажатия клавиши. <b>Spectrum3D</b>: исправлены звук и послесвечение. Несколько приложений близки к пределу 4 КБ."
+],
+"b4a880526d3b": [
+"<b>L1 et C1</b> forment un circuit accordé : il laisse passer la fréquence f = 1 / (2π√(L·C)) et affaiblit les autres. La prise à 10 tours adapte l'antenne au circuit sans trop l'amortir.",
+"<b>L1 и C1</b> образуют колебательный контур: он пропускает частоту f = 1 / (2π√(L·C)) и ослабляет другие. Отвод на 10 витках согласует антенну с контуром, не слишком его демпфируя."
+],
+"b4af40dea9e1": [
+"Segments usuels",
+"Обычные сегменты"
+],
+"b4b33ca2c127": [
+"Compandeur : filtre audio doux pour un son plus clair ; améliore le rapport signal sur bruit. Doit être activé sur les deux radios.",
+"Компандер: мягкий аудиофильтр для более чистого звука; улучшает отношение сигнал/шум. Нужно включить на обеих рациях."
+],
+"b4b561879d51": [
+"CDMA : même fréquence, codes différents",
+"CDMA: та же частота, разные коды"
+],
+"b4bd1716be0b": [
+"Surcharge du récepteur : réduire le gain, ajouter un filtre, changer d'emplacement",
+"Перегрузка приёмника: уменьшить усиление, добавить фильтр, сменить место"
+],
+"b4c00356d1b5": [
+"<a href=\"#diy06\" color=\"#1A5FB4\"><u>DIY06</u></a>",
+"<a href=\"#diy06\" color=\"#1A5FB4\"><u>DIY06</u></a>"
+],
+"b4c1722be163": [
+"La couche radio",
+"Радиослой"
+],
+"b4c200bb0d1f": [
+"Delay",
+"Delay"
+],
+"b4c33b6a5a7b": [
+"187 s",
+"187 s"
+],
+"b4c5bf0dd578": [
+"Phrases simples, tutoiement ; des chiffres, des touches, des fréquences : ce qui sert sur le terrain.",
+"Простые предложения, обращение на «ты»; цифры, клавиши, частоты: то, что нужно в поле."
+],
+"b4c944452eba": [
+"126 s",
+"126 s"
+],
+"b4cde637ba0f": [
+"F1Shrt, F1Long, F2Shrt, F2Long, M Long",
+"F1Shrt, F1Long, F2Shrt, F2Long, M Long"
+],
+"b4ce6066f17b": [
+"LIST et NAME",
+"LIST и NAME"
+],
+"b4d242f2d3d5": [
+"D 0,6 m à 12 GHz : environ 35 dBi",
+"D 0,6 м на 12 ГГц: примерно 35 dBi"
+],
+"b4d520cd2352": [
+"Active ou coupe le son du haut-parleur, ouvert par le squelch",
+"Включает или выключает звук громкоговорителя, открытый squelch"
+],
+"b4d9dd5eed09": [
+"Vérifie, enregistre et quitte. En cas d'erreur, l'éditeur reste ouvert pour corriger.",
+"Проверяет, сохраняет и выходит. В случае ошибки редактор остаётся открытым для исправления."
+],
+"b4de62cc336e": [
+"69 canaux de 25 kHz de 433,075 à 434,775 MHz, FM, 10 mW. Canal 1 : 433,075 MHz.",
+"69 каналов по 25 кГц от 433,075 до 434,775 МГц, FM, 10 мВт. Канал 1: 433,075 МГц."
+],
+"b4eb1a942b47": [
+"Remise à zéro, à déclarer dans le programme (évite GPIO 12 : broche de démarrage de l'ESP32)",
+"Сброс, объявить в программе (избегай GPIO 12: вывод загрузки ESP32)"
+],
+"b4ef7df17d3d": [
+"247",
+"247"
+],
+"b4efc2aebdba": [
+"Écoute large bande 25 à 1300 MHz : aviation, marine, PMR, urgences",
+"Широкополосное прослушивание 25 - 1300 МГц: авиация, море, PMR, аварийные службы"
+],
+"b4f028409b40": [
+"EFHW (fil de λ/2)",
+"EFHW (провод λ/2)"
+],
+"b4fa183080ad": [
+"Le signal en bref",
+"Сигнал вкратце"
+],
+"b4fb590bbeb3": [
+"Le préréglage Fusion demande CMake, Ninja et la chaîne de compilation ARM GNU Embedded (arm-none-eabi-gcc) :",
+"Пресет Fusion требует CMake, Ninja и цепочки компиляции ARM GNU Embedded (arm-none-eabi-gcc):"
+],
+"b4fbb9f16a36": [
+"Long : puissance (LOW 1 à 5, MID, HIGH). F + : Sentinel (LIST / BAND / RANGE)",
+"Долго: мощность (LOW 1 - 5, MID, HIGH). F + : Sentinel (LIST / BAND / RANGE)"
+],
+"b50649a3efb4": [
+"Le livre ne garde que la version en cours de chaque firmware. Le <b>livret AltFw</b> est le suivi de tous les firmwares existants : ce qu'ils font, leur historique et leurs anciennes versions. Chercher sur le web à chaque version pour l'enrichir (nouveaux firmwares, nouvelles versions, dépôts, compatibilités).",
+"Книга хранит только текущую версию каждой прошивки. <b>Брошюра AltFw</b> отслеживает все имеющиеся прошивки: что они делают, их историю и старые версии. Искать в сети при каждой версии, чтобы её дополнять (новые прошивки, новые версии, репозитории, совместимость)."
+],
+"b50df1fcb146": [
+"3,1 dB",
+"3,1 dB"
+],
+"b51a60734da6": [
+"N",
+"N"
+],
+"b51c09c1b4e7": [
+"Depuis 2018, un canal de 25 kHz est découpé en trois canaux de 8,33 kHz. Les contrôleurs et les cartes donnent le <b>nom du canal</b> (6 chiffres, comme 124,835), qui n'est pas la fréquence réelle émise. Une radio qui ne règle que des pas de 25, 12,5 ou 6,25 kHz ne peut pas afficher ce nom : il faut le convertir.",
+"С 2018 года канал 25 кГц разделён на три канала по 8,33 кГц. Диспетчеры и карты дают <b>название канала</b> (6 цифр, как 124,835), которое не является реальной частотой передачи. Рация, настраивающаяся только с шагом 25, 12,5 или 6,25 кГц, не может показать это название: его нужно преобразовать."
+],
+"b52320dc413b": [
+"Moyeu de circuit imprimé",
+"Ступица из печатной платы"
+],
+"b52d29d04d9b": [
+"<b>Détection seule</b> : l'UV-K1 n'entend au mieux qu'un souffle bref. Pour décoder, il faut un SDR ou un module LoRa (SX127x) configuré sur les mêmes réglages (SF, BW).",
+"<b>Только обнаружение</b>: UV-K1 слышит самое большее короткий шум. Чтобы декодировать, нужен SDR или модуль LoRa (SX127x), настроенный на те же параметры (SF, BW)."
+],
+"b5330bf00c16": [
+"LFPG",
+"LFPG"
+],
+"b538d31e68f7": [
+"Liste : NAV choisit le préréglage (1 à 4), M ou PTT envoie, F modifie. Éditeur : 0 à 9 chiffres (8 max.), F efface, * norme (ZVEI-1 / 2, CCIR-1 / 2), M garde",
+"Список: NAV выбирает пресет (1 - 4), M или PTT отправляет, F меняет. Редактор: 0 - 9 цифры (макс. 8), F стирает, * стандарт (ZVEI-1 / 2, CCIR-1 / 2), M сохраняет"
+],
+"b53d6f27cfcc": [
+"Intrus divers",
+"Разные непрошеные гости"
+],
+"b54804f49f75": [
+"(MR et VFO) Change la puissance (L / M / H).",
+"(MR и VFO) Меняет мощность (L / M / H)."
+],
+"b54b89516099": [
+"Type de verrouillage du clavier, avec ou sans le PTT.",
+"Тип блокировки клавиатуры, с PTT или без."
+],
+"b54d3a70d155": [
+"Ampli opérationnel",
+"Операционный усилитель"
+],
+"b55e45fadc10": [
+"norme américaine",
+"американский стандарт"
+],
+"b56dabd68423": [
+"F + 1 à F + 4",
+"F + 1 - F + 4"
+],
+"b56f11913dd8": [
+"Recharger avec le soleil",
+"Заряжать от солнца"
+],
+"b5723d07fd12": [
+"Falcon se programme avec CHIRP (chirp-next) grâce à son propre pilote, un par édition : falcon4k.chirp.v4.0.0.py pour Falcon 4K, falcon1k.chirp.v4.0.0.py pour Falcon 1K. Les deux éditions ne rangent pas leurs canaux au même endroit : chaque pilote vérifie la version annoncée par la radio et refuse l'autre édition.",
+"Falcon программируется в CHIRP (chirp-next) благодаря собственному драйверу, по одному на редакцию: falcon4k.chirp.v4.0.0.py для Falcon 4K, falcon1k.chirp.v4.0.0.py для Falcon 1K. Две редакции хранят каналы в разных местах: каждый драйвер проверяет версию, которую объявляет рация, и отказывает другой редакции."
+],
+"b575e87a0092": [
+"11. Scrambl",
+"11. Scrambl"
+],
+"b57e69de0bb7": [
+"≈ 288 à 300 Ω",
+"≈ 288 - 300 Ом"
+],
+"b580c235ca75": [
+"CWkmod",
+"CWkmod"
+],
+"b58ae841cff1": [
+"<b>Four à micro-ondes</b> (≈ 2,45 GHz), <b>Zigbee, Thread et Matter</b> (canaux 11 à 26, de 2405 à 2480 MHz), caméras et interphones sans fil, drones et liaisons vidéo, claviers et souris sans fil.",
+"<b>Микроволновая печь</b> (≈ 2,45 ГГц), <b>Zigbee, Thread и Matter</b> (каналы 11 - 26, от 2405 до 2480 МГц), беспроводные камеры и домофоны, дроны и видеолинии, беспроводные клавиатуры и мыши."
+],
+"b5912f071115": [
+"Les signaux sont en <b>3,3 V</b> : un module 5 V sur un fil de signal peut abîmer l'ESP32 (fiche 59 pour les niveaux logiques).",
+"Сигналы имеют уровень <b>3,3 В</b>: модуль на 5 В на сигнальном проводе может повредить ESP32 (лист 59 о логических уровнях)."
+],
+"b594ab8e094e": [
+"Balun 1:1 ou choke de coaxial",
+"Балун 1:1 или коаксиальный дроссель"
+],
+"b59f5c2c3dd6": [
+"Rétroéclairage ON / OFF, ou à la demande.",
+"Подсветка ON / OFF или по запросу."
+],
+"b5a338fc678e": [
+"Vérifie que chaque installeur s'ouvre et que les fichiers ne sont pas abîmés : note leur empreinte <b>SHA-256</b> dans un fichier texte à côté (sha256sum sous Linux, certutil -hashfile sous Windows).",
+"Проверь, что каждый установщик открывается и файлы не повреждены: запиши их отпечаток <b>SHA-256</b> в текстовый файл рядом (sha256sum в Linux, certutil -hashfile в Windows)."
+],
+"b5aec4f4f60c": [
+"Courant (A)",
+"Ток (А)"
+],
+"b5b5316eb61e": [
+"-112",
+"-112"
+],
+"b5b81bc6431d": [
+"Résistance (Ω)",
+"Сопротивление (Ом)"
+],
+"b5b98ecb2d20": [
+"Spectre",
+"Спектр"
+],
+"b5c2ebc93e0e": [
+"Préamplificateur et filtre passe-bande recommandés, de bons résultats sont possibles sans",
+"Рекомендуются предусилитель и полосовой фильтр, хорошие результаты возможны и без них"
+],
+"b5c61355187c": [
+"2 m / APRS",
+"2 m / APRS"
+],
+"b5cb394c9574": [
+"Segments numériques (ex. 14 070 - 14 099)",
+"Цифровые сегменты (напр. 14 070 - 14 099)"
+],
+"b5dca85720bd": [
+"Canal 14",
+"Канал 14"
+],
+"b5e18f5026de": [
+"18 fiches pour compléter le <b>Guide d'écoute radio</b> (FrOpenBookRadio).",
+"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+],
+"b5e6aacab301": [
+"<b>ATTENTION</b> En éditant les préréglages, il est important de garder leur ordre d'origine (évite de transformer la plage 144-148 MHz en 27-50 MHz) et d'éviter que les plages se chevauchent (avec des préréglages 144-149 / 146-200 / 188-205, il y aura conflit).",
+"<b>ВНИМАНИЕ</b> Редактируя пресеты, важно сохранять их исходный порядок (чтобы не превратить диапазон 144-148 МГц в 27-50 МГц) и избегать перекрытия диапазонов (с пресетами 144-149 / 146-200 / 188-205 будет конфликт)."
+],
+"b5ee2fd4de9c": [
+"(heure UTC 09:27:50 ; latitude 48°07,038 N ; longitude 11°31,000 E ; 10 satellites ; altitude 545,4 m)",
+"(время UTC 09:27:50; широта 48°07,038 N; долгота 11°31,000 E; 10 спутников; высота 545,4 м)"
+],
+"b5ef2ef6c8f2": [
+"Lance / arrête le scan des fréquences de l'Historique.",
+"Запускает / останавливает сканирование частот Истории."
+],
+"b60271816eb3": [
+"0 à 9 : couleur",
+"0 - 9: цвет"
+],
+"b603ec222431": [
+"Japon",
+"Япония"
+],
+"b60d50ffc353": [
+"Câble clipsé sur la prise IPEX.",
+"Кабель защёлкнут на разъёме IPEX."
+],
+"b6132a264f15": [
+"41 mm de large, 4 × ≈ 240 à 290 mm",
+"ширина 41 мм, 4 × ≈ 240 - 290 мм"
+],
+"b61c6ddb1ec0": [
+"14 dB",
+"14 dB"
+],
+"b6207be61ef9": [
+"Installer K1Viewer",
+"Установить K1Viewer"
+],
+"b626ef1cfeef": [
+"Radiosondes",
+"Радиозонды"
+],
+"b62ae862d4bc": [
+"Ajoute / retire l'entrée en surbrillance de la sélection multiple.",
+"Добавляет / убирает выделенную запись из множественного выбора."
+],
+"b635fe50a136": [
+"18 160 (secours) · 18 100 (FT8)",
+"18 160 (аварийная) · 18 100 (FT8)"
+],
+"b637dcba83bd": [
+"SITOR-A : le télex maritime en ARQ",
+"SITOR-A: морской телекс в ARQ"
+],
+"b637fc682e96": [
+"Unités : un AL donné en « µH pour 100 spires » (anciens catalogues de poudre de fer) vaut le même nombre en nH par spire². Pour la ferrite, un AL en « mH pour 1000 spires » vaut aussi le même nombre en nH par spire².",
+"Единицы: AL, заданный в «мкГн на 100 витков» (старые каталоги железного порошка), равен тому же числу в нГн на виток². Для феррита AL в «мГн на 1000 витков» также равен тому же числу в нГн на виток²."
+],
+"b63b418846b3": [
+"E entrée, M masse, S sortie",
+"E вход, M масса, S выход"
+],
+"b63be0db1405": [
+"tôle d'aluminium de 4 mm, 100 × 200 mm (ensemble de pliage) ;",
+"алюминиевый прокат, лист 4 мм, 100 × 200 мм (для узла складывания);"
+],
+"b640ba075d3a": [
+"LSB. 7200-7300 : amateurs en région 2 seulement",
+"LSB. 7200-7300: любители только в регионе 2"
+],
+"b6544b80143f": [
+"Dipôle V : chaque brin",
+"V-диполь: каждое плечо"
+],
+"b655dc367f08": [
+"-26",
+"-26"
+],
+"b6589fc6ab0d": [
+"0",
+"0"
+],
+"b65ff291ff3a": [
+"PTT : émettre",
+"PTT: передавать"
+],
+"b6670f97b32b": [
+"Long : reverse (TX sur la fréquence RX). F + : rétroéclairage manuel on/off",
+"Долго: реверс (TX на частоте RX). F + : ручная подсветка вкл./выкл."
+],
+"b6692ea5df92": [
+"33",
+"33"
+],
+"b66b276bc29a": [
+"15 (rouge et blanc)",
+"15 (красно-белый)"
+],
+"b66b3a270fb7": [
+"470 - 694 MHz (France)",
+"470 - 694 МГц (Франция)"
 ]
 }
