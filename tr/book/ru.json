@@ -36078,5 +36078,445 @@
 "c81b79df3c64": [
 "Installation",
 "Installation"
+],
+"c8235d2ce780": [
+"Lobe principal",
+"Основной лепесток"
+],
+"c82802648205": [
+"La radio naturelle VLF (0,3 à 30 kHz)",
+"Природное радио VLF (0,3 - 30 кГц)"
+],
+"c829dc2137b6": [
+"074",
+"074"
+],
+"c82db2a29eea": [
+"Données HF modernes : VARA, Pactor, ARDOP",
+"Современные данные на HF: VARA, Pactor, ARDOP"
+],
+"c83484e36eb1": [
+"Mode expérimental CLOSE CALL",
+"Экспериментальный режим CLOSE CALL"
+],
+"c836bab12f40": [
+"recherche et mémorisation automatiques des stations",
+"автоматический поиск и запоминание станций"
+],
+"c84d8a3249fa": [
+"Récepteur : mélangeurs, 2 ADC, Filter / Demod / RSSI",
+"Приёмник: смесители, 2 АЦП, Filter / Demod / RSSI"
+],
+"c84fcd7e3931": [
+"Plutôt pour",
+"Скорее для"
+],
+"c8502e81143a": [
+"Usage habituel",
+"Обычное использование"
+],
+"c8509dc1bac8": [
+"-41",
+"-41"
+],
+"c857f42168f6": [
+"R2",
+"R2"
+],
+"c859897e9661": [
+"Satellites NOAA : images APT (historique)",
+"Спутники NOAA: изображения APT (исторически)"
+],
+"c861345dfa63": [
+"abrite l'unun",
+"вмещает унун"
+],
+"c86b9723d066": [
+"C. Imprimé 3D magnétique",
+"C. Магнитная, напечатанная на 3D-принтере"
+],
+"c872a017e4d4": [
+"0 à 2 dBi, vertical",
+"0 - 2 dBi, вертикальная"
+],
+"c873f5cd89f3": [
+"Signaux horaires (DCF77, ALS162, WWV, CHU, RWM)",
+"Сигналы времени (DCF77, ALS162, WWV, CHU, RWM)"
+],
+"c8753dc0b9ed": [
+"Northwood GYA (Royaume-Uni)",
+"Northwood GYA (Великобритания)"
+],
+"c8786db64a14": [
+"<font size=\"6\">DC3</font> <font size=\"5.6\" color=\"#6B6B7B\">19</font>",
+"<font size=\"6\">DC3</font> <font size=\"5.6\" color=\"#6B6B7B\">19</font>"
+],
+"c87b42a20015": [
+"0,50",
+"0,50"
+],
+"c87cf9693912": [
+"W6WX",
+"W6WX"
+],
+"c88294a7414d": [
+"~-14 dB",
+"~-14 dB"
+],
+"c8910b26f572": [
+"MENU",
+"MENU"
+],
+"c89515c5f8f1": [
+"<b>Souder la carte</b> : place la carte en face des pastilles de la carte mère. Il y a <b>10 soudures</b> à faire solidement : les <b>8 points</b> qui remplacent la puce BK1080 d'origine ; un <b>point de détection des touches</b>, soudé avec la pastille ronde du dessus ; un <b>point de détection du squelch</b>, soudé avec le bas de la résistance du dessus.",
+"<b>Припаять плату</b>: расположи плату напротив площадок материнской платы. Нужно надёжно выполнить <b>10 паек</b>: <b>8 точек</b>, заменяющих оригинальную микросхему BK1080; <b>точку обнаружения клавиш</b>, припаянную к круглой площадке выше; <b>точку обнаружения squelch</b>, припаянную к нижнему краю резистора выше."
+],
+"c89b34756e69": [
+"Dave, G8PTN",
+"Dave, G8PTN"
+],
+"c89ff3da897d": [
+"<b>Ouvrir</b> : double-clic sur <b>index.html</b>, dans Chrome, Edge, Brave, Opera, Chromium ou Firefox 151 et plus (il faut l'API Web Serial). Sous Linux, ajoute ton utilisateur au groupe <b>dialout</b> pour accéder au port série.",
+"<b>Открыть</b>: двойной щелчок на <b>index.html</b> в Chrome, Edge, Brave, Opera, Chromium или Firefox 151 и новее (нужен API Web Serial). В Linux добавь своего пользователя в группу <b>dialout</b>, чтобы иметь доступ к последовательному порту."
+],
+"c8aee70ce23e": [
+"<b>4.3.2. Édition des préréglages.</b> Pour changer la plage d'un préréglage, appuie sur 5 : la fenêtre de saisie de la fréquence de début s'ouvre (---------). Avec F, choisis le paramètre à changer : début (f start) et / ou fin (f end) du préréglage. Tape les MHz, le point avec *, les Hz, puis M (les changements sont perdus au redémarrage s'ils ne sont pas enregistrés par le menu supplémentaire). En plus de la fréquence, on peut changer le nombre et la taille des pas de scan. S'il faut changer le pas en plus de la fréquence, change D'ABORD le début, puis le pas, puis la fin ; ensuite, tu peux faire SAVE.",
+"<b>4.3.2. Редактирование пресетов.</b> Чтобы изменить диапазон пресета, нажми 5: открывается окно ввода начальной частоты (---------). Через F выбери параметр, который нужно изменить: начало (f start) и / или конец (f end) пресета. Введи МГц, точку через *, Гц, затем M (изменения теряются после перезапуска, если их не сохранить через дополнительное меню). Кроме частоты, можно изменить количество и размер шагов сканирования. Если нужно изменить шаг в дополнение к частоте, СНАЧАЛА измени начало, затем шаг, затем конец; после этого можно сделать SAVE."
+],
+"c8b65021c77e": [
+"Versions, dates, radios et liens",
+"Версии, даты, рации и ссылки"
+],
+"c8c0477d9811": [
+"F + 5",
+"F + 5"
+],
+"c8d3d87ba622": [
+"1294,5 (appel FM) · 1296,100 (appel SSB)",
+"1294,5 (вызов FM) · 1296,100 (вызов SSB)"
+],
+"c8daed01da51": [
+"Après avoir quitté une application ou la saisie d'une fréquence VFO, la CW et l'USB reviennent en écoute (silencieux ouvert, LED RX verte).",
+"После выхода из приложения или ввода частоты VFO CW и USB возвращаются на прослушивание (squelch открыт, зелёный светодиод RX)."
+],
+"c8ded0f145fa": [
+"Garde un câble court et de bonne qualité, et un de rechange dans le kit hors ligne (fiche 9). Marque-le (adhésif de couleur) pour ne pas le confondre avec un câble de charge.",
+"Держи короткий качественный кабель и запасной в офлайн-наборе (лист 9). Пометь его (цветной лентой), чтобы не перепутать с зарядным кабелем."
+],
+"c8edfff0eb94": [
+"PSK (BPSK, QPSK ou 8-PSK) à 1800 bauds, sur une sous-porteuse de 1440 Hz",
+"PSK (BPSK, QPSK или 8-PSK) на 1800 Бод, на поднесущей 1440 Гц"
+],
+"c8fccb890b95": [
+"1 (F puis 1) : mode d'émission",
+"1 (F, затем 1): режим передачи"
+],
+"c8fce1ee1850": [
+"Entendre ses propres tonalités DTMF",
+"Слышать собственные тоны DTMF"
+],
+"c906f89ba737": [
+"Fin de contact",
+"Конец связи"
+],
+"c9163be2c3ef": [
+"Mesurer l'écart entre tons plutôt que leur valeur absolue",
+"Измерять разницу между тонами, а не их абсолютное значение"
+],
+"c91c15eb1477": [
+"1 / 7",
+"1 / 7"
+],
+"c91d149749ab": [
+"<b>SDR++</b> ou <b>SDR#</b> en NFM, sortie audio sans désaccentuation ni filtre, vers un décodeur : <b>DSD-FME</b> (DMR, D-STAR, NXDN, dPMR, P25, YSF, M17), <b>DSDPlus</b> (Windows) ou <b>SDRTrunk</b> (DMR, P25, suit les réseaux à ressources partagées).",
+"<b>SDR++</b> или <b>SDR#</b> в NFM, аудиовыход без коррекции предыскажений и без фильтра, в декодер: <b>DSD-FME</b> (DMR, D-STAR, NXDN, dPMR, P25, YSF, M17), <b>DSDPlus</b> (Windows) или <b>SDRTrunk</b> (DMR, P25, следит за транкинговыми сетями)."
+],
+"c91feabf6fc7": [
+"<b>No FSK TX</b> bloque l'émission Messenger et Range Check sur un canal mémoire, tout en laissant disponibles l'émission vocale normale et la réception FSK.",
+"<b>No FSK TX</b> блокирует передачу Messenger и Range Check на канале памяти, оставляя доступными обычную голосовую передачу и приём FSK."
+],
+"c920def84e6f": [
+"21 000 - 21 450 kHz",
+"21 000 - 21 450 kHz"
+],
+"c92247d9c97b": [
+"Avant de mettre à jour",
+"Перед обновлением"
+],
+"c927a65860b1": [
+"Balaie les canaux d'une liste mémoire nommée POCSAG, 1200 et 512 bauds, messages jusqu'à 512 caractères, gardés dans la page POCSAG de l'historique (touche *) ; 5 : HOLD, 0 : canal suivant, 7 : haut-parleur (fiches K11 et M04).",
+"Сканирует каналы списка памяти с названием POCSAG, 1200 и 512 Бод, сообщения до 512 символов, сохраняемые на странице POCSAG истории (клавиша *); 5: HOLD, 0: следующий канал, 7: громкоговоритель (листы K11 и M04)."
+],
+"c9299efa5714": [
+"••••",
+"••••"
+],
+"c932ab54cf6d": [
+"LSB. AM permise (6 kHz max)",
+"LSB. AM разрешена (макс. 6 кГц)"
+],
+"c93ed73bd306": [
+"M : dump en lecture seule",
+"M: дамп только для чтения"
+],
+"c947ae5a6dfd": [
+"Le scan manuel, le Spectre, la Sentinelle, la radio FM, les menus et les apps prennent la main ; le ML Watch reprend au retour sur l'écran du VFO.",
+"Ручное сканирование, Спектр, Часовой, FM-радио, меню и приложения перехватывают управление; ML Watch возобновляется при возврате на экран VFO."
+],
+"c951ec00f123": [
+"Ukraine",
+"Ukraine"
+],
+"c95d03cd3faf": [
+"7200 - 7450",
+"7200 - 7450"
+],
+"c95fc3fde2af": [
+"<b>Prise microphone ou ports latéraux : ce que la documentation ne dit pas.</b> La documentation décrit les touches latérales SIDE1 et SIDE2 comme un port possible (touche 7), mais ne décrit aucun câblage d'une prise jack ou de la prise microphone de la radio. Le seul chemin documenté pour un manipulateur externe est le <b>USB-C</b>. Pour passer par la prise microphone sans l'application, utilise le modèle E (section 3) : il produit lui-même la tonalité.",
+"<b>Гнездо микрофона или боковые порты: чего не говорит документация.</b> Документация описывает боковые клавиши SIDE1 и SIDE2 как возможный порт (клавиша 7), но не описывает никакого соединения с гнездом jack или гнездом микрофона рации. Единственный документированный путь для внешнего ключа — <b>USB-C</b>. Чтобы идти через гнездо микрофона без приложения, используй модель E (раздел 3): она сама создаёт тон."
+],
+"c962adb0b78e": [
+"CCIR",
+"CCIR"
+],
+"c962cb9ece8d": [
+"20,1 m pour le 40 m",
+"20,1 м для 40 м"
+],
+"c97290aa35c1": [
+"Ton, ta",
+"Твой, твоя"
+],
+"c9741d58dbff": [
+"Port Iambic Reversed *",
+"Port Iambic Reversed *"
+],
+"c975e66a53eb": [
+"Quelle batterie choisir",
+"Какую батарею выбрать"
+],
+"c97d54d25378": [
+"Nom, adresse, RSSI ; ne lit pas le contenu chiffré",
+"Название, адрес, RSSI; не читает зашифрованное содержимое"
+],
+"c97e06810333": [
+"240 à 290 MHz · moyenne",
+"240 - 290 МГц · средняя"
+],
+"c98f01105028": [
+"Image penchée",
+"Наклонное изображение"
+],
+"c99951a520dd": [
+"Ce que fait chaque changement :",
+"Что делает каждое изменение:"
+],
+"c99b5a42f046": [
+"FT240-43",
+"FT240-43"
+],
+"c99c9d4616cb": [
+"Le port Type-C de la radio sert seulement à charger la batterie. Le flashage se fait avec un câble programmateur spécial à prise de type KENWOOD (celui des radios analogiques Baofeng, etc. convient).",
+"Порт Type-C рации служит только для зарядки батареи. Прошивка выполняется специальным кабелем-программатором со штекером типа KENWOOD (подходит кабель аналоговых раций Baofeng и т. п.)."
+],
+"c99cf10a595f": [
+"Pour qui",
+"Для кого"
+],
+"c9a79682447f": [
+"<a href=\"#36\" color=\"#1A5FB4\"><u>36</u></a>",
+"<a href=\"#36\" color=\"#1A5FB4\"><u>36</u></a>"
+],
+"c9adb7db0a50": [
+"Recherche de la station suivante (FM et AM)",
+"Поиск следующей станции (FM и AM)"
+],
+"c9b217668ec8": [
+"Aiguille de pente en bas",
+"Стрелка глиссады внизу"
+],
+"c9c9ce8f9708": [
+"4 × 25,4 × 3,81 cm",
+"4 × 25,4 × 3,81 cm"
+],
+"c9c9e01cc6ed": [
+"La plus répandue en Europe, trame avec correction d'erreurs (Reed-Solomon)",
+"Самый распространённый в Европе, кадр с исправлением ошибок (Рида-Соломона)"
+],
+"c9ce5ca854fe": [
+"Touche",
+"Клавиша"
+],
+"c9d159a57f14": [
+"2. Retire seulement les deux vis derrière la batterie, au bord inférieur du boîtier. Les vis de la face avant et celles près du bouton de déverrouillage de la batterie ne comptent pas.",
+"2. Выкрути только два винта под батареей, на нижнем краю корпуса. Винты передней панели и у кнопки фиксатора батареи не в счёт."
+],
+"c9d50d9485bc": [
+"SN",
+"SN"
+],
+"c9d5a750a743": [
+"HF, bonnes conditions",
+"HF, хорошие условия"
+],
+"c9d617a3682a": [
+"<b>Filtres</b> : un répéteur ignore un paquet qu'il a déjà vu ou dont le chemin atteint sa limite <i>flood_max</i> (réglable de 0 à 64). Un délai aléatoire, lié au temps d'émission, décale les retransmissions (ordre exact à vérifier dans la documentation MeshCore) ; entendre un doublon annule sa propre retransmission.",
+"<b>Фильтры</b>: ретранслятор игнорирует пакет, который уже видел или путь которого достиг предела <i>flood_max</i> (настраивается от 0 до 64). Случайная задержка, связанная со временем передачи, сдвигает ретрансляции (точный порядок проверь в документации MeshCore); услышанный дубликат отменяет собственную ретрансляцию."
+],
+"c9de9e956f27": [
+"On vérifie comment se replie le réflecteur ; on doit obtenir ceci :",
+"Проверяют, как складывается рефлектор; должно получиться так:"
+],
+"c9df75d8f71b": [
+"Modèles pris en charge",
+"Поддерживаемые модели"
+],
+"c9e36554971d": [
+"1 A et 1 V d'ondulation : 10 000 µF",
+"1 А и 1 В пульсаций: 10 000 мкФ"
+],
+"c9e464ae55b9": [
+"Station spatiale (ISS) : voix en FM",
+"Космическая станция (МКС): голос в FM"
+],
+"c9e974527d3c": [
+"FT8, FT4, WSPR, JT65, MSK144, Q65",
+"FT8, FT4, WSPR, JT65, MSK144, Q65"
+],
+"c9ec658e444d": [
+"Onde de sol",
+"Земная волна"
+],
+"c9ee5681d3c5": [
+"V",
+"V"
+],
+"c9f03840da44": [
+"<a href=\"#14\" color=\"#1A5FB4\"><u>14</u></a>",
+"<a href=\"#14\" color=\"#1A5FB4\"><u>14</u></a>"
+],
+"c9f2b468ea43": [
+"<b>L'enregistreur</b> : un enregistreur numérique, ou l'entrée micro d'un ordinateur à 48 kHz ; puis un logiciel de spectrogramme (Audacity, Spectrum Lab).",
+"<b>Записывающее устройство</b>: цифровой диктофон или микрофонный вход компьютера на 48 кГц; затем программа спектрограммы (Audacity, Spectrum Lab)."
+],
+"c9f4ea92b8d1": [
+"<b>Pour aller plus loin.</b> qrpedia.com (en anglais) : calculateurs de spires pour poudre de fer et ferrite, données complètes des tores, filtres LC. Il faut Internet : les valeurs utiles sont recopiées dans cette fiche.",
+"<b>Чтобы идти дальше.</b> qrpedia.com (на английском): калькуляторы витков для железного порошка и феррита, полные данные тороидов, LC-фильтры. Нужен Интернет: полезные значения переписаны на этот лист."
+],
+"c9f646e9f384": [
+"<b>Cross-mode SSB</b> : décale ta fréquence CW émise de la valeur de la tonalité (CWfreq), pour qu'elle tombe dans la bande passante d'un opérateur en BLU sur la même fréquence. Exemple : il écoute 144,200 en USB et ta tonalité est réglée à 600 Hz : en émettant sur 144,200 avec le cross-mode, ta radio émet en fait sur 144,2006 puis revient sur ,200 pour l'écouter ; il entend une note de 600 Hz. Sans cross-mode, ton signal CW est à 0 Hz de sa fréquence et le filtre audio BLU l'empêche de t'entendre. Pendant le cross-mode, l'indicateur de modulation affiche CWx. Par défaut : coupé, et il revient à coupé à chaque allumage.",
+"<b>Cross-mode SSB</b>: сдвигает твою передаваемую частоту CW на значение тона (CWfreq), чтобы она попала в полосу пропускания оператора в SSB на той же частоте. Пример: он слушает 144,200 в USB, а твой тон настроен на 600 Гц: передавая на 144,200 в cross-mode, твоя рация на самом деле передаёт на 144,2006, затем возвращается на ,200, чтобы его слушать; он слышит ноту 600 Гц. Без cross-mode твой CW-сигнал на 0 Гц от его частоты, и аудиофильтр SSB не даёт ему тебя услышать. Во время cross-mode индикатор модуляции показывает CWx. По умолчанию: выключено, и возвращается в выключенное состояние при каждом включении."
+],
+"ca00d034a331": [
+"UV-K1, UV-K5 V3 (version 8 Ko)",
+"UV-K1, UV-K5 V3 (версия 8 КБ)"
+],
+"ca0308227c9c": [
+"DTMF : appeler avec des chiffres",
+"DTMF: вызывать цифрами"
+],
+"ca06d276e926": [
+"Plusieurs sondes à la fois",
+"Несколько зондов одновременно"
+],
+"ca0bc1596657": [
+"Clé SDR à distance ou derrière un fort atténuateur, jamais branchée directement",
+"SDR-донгл на расстоянии или за сильным аттенюатором, никогда не подключённый напрямую"
+],
+"ca0e982ac186": [
+"Qu'est-ce qu'un sous-ton ?",
+"Что такое субтон?"
+],
+"ca0f84506384": [
+"TxODir",
+"TxODir"
+],
+"ca287ec2904f": [
+"<b>4.3.3. Paramètres supplémentaires de l'analyseur de spectre.</b> Appuie sur M : le premier paramètre du menu supplémentaire apparaît en haut (Mult: OFF) ; chaque nouvel appui sur M fait défiler les paramètres en boucle. Arrêté sur le paramètre voulu, choisis sa valeur ou son état avec ▲ (accepter ou marche) / ▼ (annuler ou arrêt).",
+"<b>4.3.3. Дополнительные параметры анализатора спектра.</b> Нажми M: вверху появляется первый параметр дополнительного меню (Mult: OFF); каждое новое нажатие M прокручивает параметры по кругу. Остановившись на нужном параметре, выбери его значение или состояние через ▲ (принять или вкл.) / ▼ (отменить или выкл.)."
+],
+"ca29abe6f569": [
+"à régler",
+"настроить"
+],
+"ca32d4d28afa": [
+"<a href=\"#43\" color=\"#1A5FB4\"><u>43</u></a>, <a href=\"#45\" color=\"#1A5FB4\"><u>45</u></a>",
+"<a href=\"#43\" color=\"#1A5FB4\"><u>43</u></a>, <a href=\"#45\" color=\"#1A5FB4\"><u>45</u></a>"
+],
+"ca3612c0a461": [
+"Guide d'écoute radio · Gratuit, non commercial, ne pas vendre · Licence CC BY-NC-SA 4.0",
+"Руководство по радиоприёму · Бесплатно, некоммерчески, не продавать · Лицензия CC BY-NC-SA 4.0"
+],
+"ca36bd09085e": [
+"Mode d'emploi",
+"Инструкция по использованию"
+],
+"ca4121c012af": [
+"Pour approfondir : résonance (fiche 53), condensateurs (fiche 57), bobines (fiche 58), diodes et transistors (fiche 59).",
+"Чтобы углубиться: резонанс (лист 53), конденсаторы (лист 57), катушки (лист 58), диоды и транзисторы (лист 59)."
+],
+"ca4689a8f847": [
+"Périmètre de 306 / f (MHz)",
+"Периметр 306 / f (МГц)"
+],
+"ca4a16833f58": [
+"Porte de bruit de l'audio de réception",
+"Шумовые ворота аудио приёма"
+],
+"ca510d4b2e93": [
+"Masse commune avec l'écran, l'encodeur et l'ampli",
+"Общая масса с экраном, энкодером и усилителем"
+],
+"ca56cf4909c7": [
+"Bit de départ",
+"Стартовый бит"
+],
+"ca58c63b9dea": [
+"Détection d'une salve seulement",
+"Только обнаружение пакета"
+],
+"ca5c027138de": [
+"Mode / vue",
+"Режим / вид"
+],
+"ca5c96383abc": [
+"<b>Courbe.</b> La fréquence ne bouge pas, c'est la phase qui s'inverse ; l'amplitude se creuse à chaque inversion. <b>Waterfall.</b> Un trait très fin d'environ 60 Hz, un peu « tressé ». Des dizaines de stations tiennent dans 3 kHz (fiche 30).",
+"<b>Кривая.</b> Частота не меняется, инвертируется фаза; амплитуда проваливается при каждой инверсии. <b>Водопад.</b> Очень тонкая чёрточка примерно 60 Гц, немного «плетёная». Десятки станций умещаются в 3 кГц (лист 30)."
+],
+"ca6162d5ab49": [
+"de mémoire, à vérifier",
+"по памяти, проверить"
+],
+"ca65a4a4d95d": [
+"module 3.6.3 correspondant : 1024 mémoires, réglages Messenger, noms FM et toutes les règles de canal",
+"соответствующий модуль 3.6.3: 1024 ячейки памяти, настройки Messenger, названия FM и все правила каналов"
+],
+"ca70b861454a": [
+"Radio dans quel état",
+"Рация в каком состоянии"
+],
+"ca7255f2b912": [
+"TxODir / TxOffs",
+"TxODir / TxOffs"
+],
+"ca73ab65568c": [
+"I",
+"I"
+],
+"ca7912eadc27": [
+"4583 · 7646 · 10 100,8 kHz",
+"4583 · 7646 · 10 100,8 kHz"
+],
+"ca7de692a9e1": [
+"4 / 6 (NAME)",
+"4 / 6 (NAME)"
+],
+"ca826562cbe5": [
+"5 GHz (5470 - 5725)",
+"5 GHz (5470 - 5725)"
+],
+"ca8d3f18affe": [
+"Revient directement au balayage en direct et vide la vue de consultation.",
+"Возвращает сразу к живой развёртке и очищает вид просмотра."
 ]
 }
