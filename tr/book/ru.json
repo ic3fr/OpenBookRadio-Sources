@@ -27718,5 +27718,445 @@
 "99ac6e6d9877": [
 "Schéma de l'écran du spectre (dessiné pour ce guide : la disposition exacte change selon la version du firmware).",
 "Схема экрана спектра (нарисована для этого руководства: точное расположение меняется в зависимости от версии прошивки)."
+],
+"99b4d81b4eb5": [
+"L'émission est très gourmande : garde-la brève (fiche R01)",
+"Передача очень прожорлива: делай её короткой (лист R01)"
+],
+"99b6b401044e": [
+"Fil nécessaire",
+"Нужный провод"
+],
+"99bafdd8e8e2": [
+"Bruit permanent",
+"Постоянный шум"
+],
+"99bb0d6efbaa": [
+"Limites de réception valides, FSTOP strictement supérieur à FSTART.",
+"Допустимые пределы приёма, FSTOP строго больше FSTART."
+],
+"99c8ded108e7": [
+"Horus RX 0.3",
+"Horus RX 0.3"
+],
+"99cf431b55b8": [
+"MENU : efface l'historique",
+"MENU: стирает историю"
+],
+"99d66c13870a": [
+"La balise émet deux signaux de 30 Hz. Le signal de <b>référence</b> est le même dans toutes les directions (sous-porteuse de 9960 Hz modulée en fréquence à 30 Hz). Le signal <b>variable</b> tourne avec le diagramme d'antenne : son déphasage par rapport à la référence est égal à l'azimut de l'avion",
+"Маяк передаёт два сигнала 30 Гц. <b>Опорный</b> сигнал одинаков во всех направлениях (поднесущая 9960 Гц, частотно модулированная на 30 Гц). <b>Переменный</b> сигнал вращается вместе с диаграммой антенны: его фазовый сдвиг относительно опорного равен азимуту самолёта"
+],
+"99d8d4605272": [
+"Environ 0,3 à 0,8 W",
+"Примерно 0,3 - 0,8 Вт"
+],
+"99db9b2af219": [
+"Spectre VFO de 16 à <b>1024 échantillons</b> (bande observée plus large, n'affiche que des balayages complets) ; <b>ACARS RX</b> s'ouvre directement sur 131,725 MHz en AM sans toucher au canal ; profils APRS corrigés ; réglage <b>SetRxG</b> (porte audio de réception du BK4829, venu de F4HWN 7.0) ; Scrambler par canal rétabli (à ne pas utiliser sur les bandes amateurs, L02) ; plus de mise en veille au retour d'une application ; Messenger : un AUTO CHECK qui ne peut pas émettre s'arrête et l'affiche.",
+"Спектр VFO от 16 до <b>1024 отсчётов</b> (более широкий наблюдаемый диапазон, показывает только полные развёртки); <b>ACARS RX</b> открывается сразу на 131,725 МГц в AM, не трогая канала; исправлены профили APRS; настройка <b>SetRxG</b> (аудиоворота приёма BK4829, из F4HWN 7.0); восстановлен Scrambler для каждого канала (не использовать в любительских диапазонах, L02); больше нет перехода в сон при возврате из приложения; Messenger: AUTO CHECK, который не может передавать, останавливается и показывает это."
+],
+"99dc19db4a9b": [
+"UP / DOWN choisit Inbox, Compose, Sent ou Drafts ; MENU ouvre ; EXIT revient à la radio.",
+"UP / DOWN выбирает Inbox, Compose, Sent или Drafts; MENU открывает; EXIT возвращает к радио."
+],
+"99e1f46a55e4": [
+"Tonalité du modèle E de la fiche DIY18",
+"Тон модели E с листа DIY18"
+],
+"99e62adf2374": [
+"Aucune action.",
+"Никакого действия."
+],
+"99e9818a3378": [
+"Réglages utiles et courbes",
+"Полезные настройки и кривые"
+],
+"99facf60cf13": [
+"Formules de base",
+"Базовые формулы"
+],
+"99fae7d12e3c": [
+"<b><font name=\"DVM\">.</font></b> <font size=\"5.6\" color=\"#6B6B7B\">46</font>",
+"<b><font name=\"DVM\">.</font></b> <font size=\"5.6\" color=\"#6B6B7B\">46</font>"
+],
+"99fcaf5d0297": [
+"Les symboles des composants du guide, avec leur repère sur les schémas",
+"Символы компонентов руководства с их обозначениями на схемах"
+],
+"9a08cee5dd82": [
+"631 mm",
+"631 mm"
+],
+"9a119a406b7b": [
+"Force des signaux (1 à 5)",
+"Сила сигналов (1 - 5)"
+],
+"9a1530984a49": [
+"Règle d'un transformateur",
+"Правило трансформатора"
+],
+"9a162789afa4": [
+"50 185",
+"50 185"
+],
+"9a1d7b8ba4d4": [
+"320 x 256",
+"320 x 256"
+],
+"9a2fdacc8822": [
+"0 (ouvert) à 9",
+"0 (открыт) - 9"
+],
+"9a34bd691a91": [
+"Version stable",
+"Стабильная версия"
+],
+"9a39f1299aa0": [
+"Sens des données : position, message, météo",
+"Направление данных: позиция, сообщения, погода"
+],
+"9a3df8ddaf3c": [
+"Advert Flood",
+"Advert Flood"
+],
+"9a3fce0be28f": [
+"ATIS RX sur UV-K1 / UV-K5 V3 (application de Fusion)",
+"ATIS RX на UV-K1 / UV-K5 V3 (приложение Fusion)"
+],
+"9a41f03b0b35": [
+"4346 · 8682 · 12 786 · 17 151,2 · 22 527",
+"4346 · 8682 · 12 786 · 17 151,2 · 22 527"
+],
+"9a5fe6701222": [
+"Mélange la voix et les tons (CTCSS, CDCSS, SELCALL, DTMF, FSK) puis module la porteuse produite par la PLL ; l'étage de puissance suit.",
+"Смешивает голос и тоны (CTCSS, CDCSS, SELCALL, DTMF, FSK), затем модулирует несущую, производимую PLL; далее идёт каскад мощности."
+],
+"9a6b2e75d845": [
+"La radio garde la position 15 secondes en mémoire vive (service <b>gps_position</b> de l'API 4, fiche K10) : <b>APRS TX</b> l'utilise à chaque émission, <b>GeoNav</b> s'en sert comme position « maison » (fiches 36 et 22).",
+"Рация держит позицию 15 секунд в оперативной памяти (служба <b>gps_position</b> API 4, лист K10): <b>APRS TX</b> использует её при каждой передаче, <b>GeoNav</b> берёт её как «домашнюю» позицию (листы 36 и 22)."
+],
+"9a6ce0eac48f": [
+"Écran principal et rôle des touches 1 à 5 (image du manuel d'origine).",
+"Главный экран и роль клавиш 1 - 5 (изображение из оригинального руководства)."
+],
+"9a8480696e7b": [
+"Mode DFU, flash raté",
+"Режим DFU, неудачная прошивка"
+],
+"9a8600aabf7c": [
+"<b>2. Former les 3 groupes</b> : 4 cellules <b>dans le même sens</b> en parallèle (tous les + ensemble, tous les − ensemble) pour chaque groupe. Un groupe fait 3,7 V.",
+"<b>2. Сформировать 3 группы</b>: 4 элемента <b>в одном направлении</b> параллельно (все + вместе, все − вместе) для каждой группы. Группа даёт 3,7 В."
+],
+"9a8e2526511e": [
+"3A",
+"3A"
+],
+"9a912329a5e7": [
+"F puis 2 ou 3 : en arrière",
+"F, затем 2 или 3: назад"
+],
+"9a9504c13f90": [
+"Le câble USB-C qui marche, et un câble double jack à fabriquer avec un module USB-série",
+"USB-C кабель, который работает, и двойной jack-кабель, который нужно изготовить с модулем USB-последовательный порт"
+],
+"9a96cd3447a8": [
+"Indication de batterie en plus de l'icône",
+"Показ батареи в дополнение к значку"
+],
+"9aa06aab420b": [
+"Sens et valeur du décalage d'émission (relais)",
+"Направление и значение сдвига передачи (ретранслятор)"
+],
+"9aa5d2cfb743": [
+"B1I 1561,098 ; B1C 1575,42 ; B2a 1176,45 ; B2b 1207,14 ; B3 1268,52 MHz",
+"B1I 1561,098; B1C 1575,42; B2a 1176,45; B2b 1207,14; B3 1268,52 МГц"
+],
+"9aaa0b523023": [
+"368",
+"368"
+],
+"9aae6037dffa": [
+"Les principaux modes",
+"Основные режимы"
+],
+"9ab0ecb3e2e4": [
+"MIC / SP jack",
+"MIC / SP jack"
+],
+"9ab3dd316aae": [
+"Yagi",
+"Yagi"
+],
+"9ab9c01d4d14": [
+"Type de batterie (Li-ion, NiMH…) et capacité.",
+"Тип батареи (Li-ion, NiMH…) и ёмкость."
+],
+"9abdf88009db": [
+"865,6 - 867,6 MHz",
+"865,6 - 867,6 MHz"
+],
+"9abe9999a7cd": [
+"-39",
+"-39"
+],
+"9ac753ce5aa8": [
+"CTCSS réception",
+"CTCSS приёма"
+],
+"9aca1276f7a5": [
+"<b>1. Lire d'abord la radio</b> : Radio → Télécharger depuis la radio (modèle et port), puis <b>enregistre l'image</b> (.img) avant toute modification. C'est ta sauvegarde.",
+"<b>1. Сначала прочитай рацию</b>: Radio → Download From Radio (модель и порт), затем <b>сохрани образ</b> (.img) перед любым изменением. Это твоя резервная копия."
+],
+"9acebf76cd88": [
+"Calibration (UV Studio)",
+"Calibration (UV Studio)"
+],
+"9ad0930af4cb": [
+"Gazouillis régulier, début aux secondes 00 / 15 / 30 / 45 ; horloge à ±1 s (NTP ou GPS)",
+"Равномерное щебетание, начало на секундах 00 / 15 / 30 / 45; часы с точностью ±1 с (NTP или GPS)"
+],
+"9ad36208accd": [
+"En parallèle",
+"Параллельно"
+],
+"9ae1cbe4e0ab": [
+"un canal",
+"один канал"
+],
+"9ae246a202e2": [
+"7035,15",
+"7035,15"
+],
+"9ae64633e426": [
+"Mode habituel de l'ISS",
+"Обычный режим МКС"
+],
+"9aee47add107": [
+"RR9O",
+"RR9O"
+],
+"9af57f39b9ec": [
+"Supports ou bande de nickel",
+"Держатели или никелевая лента"
+],
+"9afe2f88cffc": [
+"Filtre la porteuse après la diode",
+"Фильтрует несущую после диода"
+],
+"9b00c1fcab43": [
+"3 spires et 21 spires (2 et 14 à partir du 40 m)",
+"3 витка и 21 виток (2 и 14 от 40 м)"
+],
+"9b0229139229": [
+"Ce guide",
+"Это руководство"
+],
+"9b02543f25b4": [
+"Augmente la puissance",
+"Увеличивает мощность"
+],
+"9b071dfb6021": [
+"Si tout s'est bien passé, que les vibrateurs se replient et se déplient normalement, que rien ne coince, que les lamelles ne cassent pas et que tout sonne au testeur comme sur le schéma, on peut considérer que l'étape de la tête est terminée.",
+"Если всё прошло удачно, вибраторы складываются-раскладываются нормально, ничего не заедает, ламели не ломаются, всё по схеме прозванивается, то этап с головой можно считать завершённым."
+],
+"9b09282dd97a": [
+"Tone, 88.5",
+"Tone, 88.5"
+],
+"9b0f03ff02f3": [
+"<b>À savoir.</b> Les messages ADS-B sont publics, mais ils restent sensibles : des programmes de protection de la vie privée existent (LADD aux États-Unis, adresse ICAO temporaire PIA) et certains pays restreignent ou surveillent les récepteurs ADS-B. Renseigne-toi sur la législation locale. <b>N'émets jamais sur 1090 MHz</b> : cette fréquence sert à la sécurité aérienne (radars, anticollision), et diffuser de fausses positions est illégal et dangereux.",
+"<b>Полезно знать.</b> Сообщения ADS-B публичные, но остаются чувствительными: существуют программы защиты приватности (LADD в США, временный адрес ICAO PIA), а некоторые страны ограничивают или контролируют приёмники ADS-B. Узнай о местном законодательстве. <b>Никогда не передавай на 1090 МГц</b>: эта частота служит безопасности полётов (радары, предотвращение столкновений), а распространение ложных позиций незаконно и опасно."
+],
+"9b10a254ba52": [
+"<b>Application overlay pour le Si4732</b> : <b>HF Receiver</b> (Kosta, version 1.2.4, application des utilisateurs, fiche K16) reprend l'application radio FM de F4HWN pour piloter le Si4732 d'une radio modifiée : AM et ondes courtes depuis Fusion, sans le firmware d'IOTCU. Sur une radio non modifiée, elle affiche un code d'erreur. Elle a été publiée pour F4HWN v6.3.0 : vérifie dans UV Studio qu'elle est proposée pour ta version.",
+"<b>Приложение overlay для Si4732</b>: <b>HF Receiver</b> (Kosta, версия 1.2.4, пользовательское приложение, лист K16) берёт за основу FM-радиоприложение F4HWN, чтобы управлять Si4732 модифицированной рации: AM и короткие волны из Fusion, без прошивки IOTCU. На немодифицированной рации оно показывает код ошибки. Оно опубликовано для F4HWN v6.3.0: проверь в UV Studio, предлагают ли его для твоей версии."
+],
+"9b1831006e91": [
+"Reçoit les messages P2000 néerlandais (bipeurs des secours, protocole FLEX, proche du POCSAG : fiche 46).",
+"Принимает нидерландские сообщения P2000 (пейджеры спасательных служб, протокол FLEX, близкий к POCSAG: лист 46)."
+],
+"9b1c59491fed": [
+"Sénégal",
+"Сенегал"
+],
+"9b221bab22eb": [
+"Sursaut radio rapide (FRB)",
+"Быстрый радиовсплеск (FRB)"
+],
+"9b26c6a8202c": [
+"Long : VOX on/off. F + : lanceur d'applications overlay (fiche K10)",
+"Долго: VOX вкл./выкл. F + : лаунчер приложений overlay (лист K10)"
+],
+"9b27c726eab0": [
+"Agitation du champ magnétique terrestre, de 0 à 9 (A est la moyenne du jour)",
+"Возмущение магнитного поля Земли, от 0 до 9 (A — среднее за сутки)"
+],
+"9b281eb8941f": [
+"7m",
+"7m"
+],
+"9b2cded6453d": [
+"Fréquence et stabilité",
+"Частота и стабильность"
+],
+"9b3cbed5c490": [
+"Zoom",
+"Zoom"
+],
+"9b44486c80ea": [
+"9 kHz",
+"9 kHz"
+],
+"9b4f503ce4d8": [
+"Le spectre des mémoires utilise la même échelle et le même tampon de balayage complet quand plus de 128 canaux enregistrés sont balayés.",
+"Спектр памяти использует ту же шкалу и тот же буфер полной развёртки, когда сканируются более 128 сохранённых каналов."
+],
+"9b58bb9386a2": [
+"11 m",
+"11 m"
+],
+"9b5968ddfd63": [
+"<b>Annexes</b>, dans les tomes 2 et 4 (applications overlay, fiche K16 : tome 3) ; les numéros de page ci-dessous sont ceux de chaque tome.",
+"<b>Приложения</b>, в томах 2 и 4 (приложения overlay, лист K16: том 3); номера страниц ниже — это номера в каждом томе."
+],
+"9b5aeff40667": [
+"Canal 9",
+"Канал 9"
+],
+"9b5df015e052": [
+"* Les entrées « Port » demandent la modification matérielle ; sur l'UV-K5 V3 / UV-K1, le menu les appelle « TRS » (TRS HandKey, TRS Iambic…), pour ne pas les confondre avec les entrées USB Port. ** Les entrées « USB Port » demandent un câble USB-C vers TRS ; dans les trois modes USB Port, le PTT sert aussi de manipulateur droit, pour envoyer un roger à la main (ou autre chose) sans quitter le mode paddle, et un appui arrête un message en cours de relecture, comme le paddle. Par défaut : PTT HandKey.",
+"* Входы «Port» требуют аппаратной модификации; на UV-K5 V3 / UV-K1 меню называет их «TRS» (TRS HandKey, TRS Iambic…), чтобы не путать со входами USB Port. ** Входы «USB Port» требуют кабеля USB-C - TRS; в трёх режимах USB Port PTT также служит прямым ключом, чтобы отправить roger вручную (или что-то другое), не выходя из режима paddle, а нажатие останавливает воспроизводимое сообщение, как и paddle. По умолчанию: PTT HandKey."
+],
+"9b68a0d0edc4": [
+"7 / 9 (NAME)",
+"7 / 9 (NAME)"
+],
+"9b725d2769af": [
+"<b>À l'oreille</b> : un gazouillis rapide et aigu d'une à deux secondes, qui peut se répéter sur plusieurs fréquences voisines.",
+"<b>На слух</b>: быстрое и высокое щебетание длительностью одну - две секунды, которое может повторяться на нескольких соседних частотах."
+],
+"9b7e75c58afe": [
+"Premier essai",
+"Первая попытка"
+],
+"9b9174ca644e": [
+"Spéciales",
+"Специальные"
+],
+"9b9fd44bb0b2": [
+"Parcourt les canaux mémoire par liste de scan, par lettre ou par numéro, puis règle le VFO sur le canal choisi. Demande la V7 (API 4)",
+"Перебирает каналы памяти по списку сканирования, по букве или по номеру, затем настраивает VFO на выбранный канал. Требует V7 (API 4)"
+],
+"9ba7b72cca1f": [
+"Rapports RST et abréviations CW",
+"Рапорты RST и сокращения CW"
+],
+"9ba923c3521a": [
+"Modification de l'UV-K5 V3",
+"Модификация UV-K5 V3"
+],
+"9bae0dbb5312": [
+"Identifier un signal radio par ses tons (UV-K1, UV-K5 V3)",
+"Распознать радиосигнал по его тонам (UV-K1, UV-K5 V3)"
+],
+"9bb754757e35": [
+"QRG",
+"QRG"
+],
+"9bbd0bf71788": [
+"Radio FM",
+"FM-радио"
+],
+"9bc6ee08e547": [
+"Envoie un fichier à plusieurs stations à la fois, et renvoie seulement les morceaux manqués",
+"Отправляет файл нескольким станциям одновременно и повторно отправляет только пропущенные части"
+],
+"9bc70351f1c7": [
+"À l'oreille",
+"На слух"
+],
+"9bca16ec434d": [
+"SWEEP pour relever une direction, puis FOLLOW pour avancer vers la source.",
+"SWEEP, чтобы определить направление, затем FOLLOW, чтобы двигаться к источнику."
+],
+"9bcbc2afd037": [
+"DCS",
+"DCS"
+],
+"9bd3db2432f0": [
+"Base de code pour piloter un Si4732 avec un ESP32 : un point de départ, pas un firmware complet",
+"Кодовая база для управления Si4732 с ESP32: отправная точка, а не полная прошивка"
+],
+"9bd9c4ecb2b6": [
+"Résistances, condensateurs, bobines",
+"Резисторы, конденсаторы, катушки"
+],
+"9be18d8a2246": [
+"LU4AA",
+"LU4AA"
+],
+"9be2905dfe38": [
+"secondes · OFF, SOUND, VISUAL, ALL",
+"секунды · OFF, SOUND, VISUAL, ALL"
+],
+"9be5f4c3091d": [
+"Déduit des déplacements GPS",
+"Вычисляется из перемещений GPS"
+],
+"9be91a2a6577": [
+"1 Call",
+"1 Call"
+],
+"9beb42307659": [
+"année de création",
+"год создания"
+],
+"9bf1329becaf": [
+"<font size=\"6\">ETX</font> <font size=\"5.6\" color=\"#6B6B7B\">3</font>",
+"<font size=\"6\">ETX</font> <font size=\"5.6\" color=\"#6B6B7B\">3</font>"
+],
+"9bfb721ce7f6": [
+"<b>CB</b> : 26,965 - 27,405 MHz en AM ou BLU avec le récepteur HF (Si4732, modification de l'UV-K1). La FM CB n'est reçue que si le firmware descend assez bas en VHF.",
+"<b>CB</b>: 26,965 - 27,405 МГц в AM или SSB с HF-приёмником (Si4732, модификация UV-K1). CB в FM принимается, только если прошивка опускается достаточно низко в VHF."
+],
+"9c02c3c77929": [
+"Sens (+ ou −) du décalage d'émission.",
+"Направление (+ или −) сдвига передачи."
+],
+"9c26cfaf37f9": [
+"Ce que j'entends en VHF, UHF et au-delà",
+"Что я слышу на VHF, UHF и выше"
+],
+"9c26e4f38edb": [
+"Ne reçoit ni n'envoie de messages personnels ; à poser en hauteur (toit, fenêtre), avec alimentation et antenne",
+"Не принимает и не отправляет личных сообщений; устанавливают высоко (крыша, окно), с питанием и антенной"
+],
+"9c2b3e9b14ca": [
+"595 mm",
+"595 mm"
+],
+"9c2d00ae424b": [
+"FM, 156 - 162 MHz, canal 16 en veille",
+"FM, 156 - 162 МГц, дежурство на канале 16"
+],
+"9c352ebb31e2": [
+"Constructeur",
+"Производитель"
+],
+"9c39358c053c": [
+"Les profilés conviennent en deux modèles. Ils sont vendus en 900 mm, il faut les couper en 4 morceaux de 240 mm (238 mm au final). Plus « avancé », pour une bande plus large (et plus solide), le « Kant laminé 40 mm 0,9 m chêne Bomont LP 06.900.4052 » (pour la version TarSat STE-300) : mais il a à l'intérieur des nervures profilées spéciales pour la fixation. Ce sont elles qu'il faut couper, presque à ras, en laissant environ 0,5 mm vers la future fixation dans la « tête ». Plus simple (pour la version TarSat STE-260) : sans nervures intérieures, mais plus plat et plus étroit.",
+"Сами порожки подходят двух видов. Идут они по 900 мм, их надо нарезать на 4 куска по 240 мм (238 мм в итоге будет). Более «продвинутый», под более широкую полосу (и более прочный), — это «Кант ламинированный 40 мм 0,9 м Дуб бомонт ЛР 06.900.4052» (для версии TarSat STE-300), но у него есть внутри специальные профильные выступы для крепления. Вот их нужно срезать почти заподлицо, оставив где-то 0,5 мм в районе будущего крепления в «голове». Попроще (для версии TarSat STE-260) — это без внутренних профильных выступов, но они более плоские и более узкие."
+],
+"9c3f72e69444": [
+"<b>Fiche jack</b> : stéréo pour un paddle. Une fiche mono ne convient qu'en mode STRAIGHT : en mode PADDLE elle court-circuite la bague en permanence.",
+"<b>Штекер jack</b>: стерео для paddle. Моноштекер подходит только в режиме STRAIGHT: в режиме PADDLE он постоянно замыкает кольцо."
+],
+"9c47047459b0": [
+"Phonie",
+"Телефония"
+],
+"9c4ba7d047eb": [
+"Hotel",
+"Hotel"
 ]
 }
