@@ -33438,5 +33438,445 @@
 "b8e98b9a501d": [
 "SetNav",
 "SetNav"
+],
+"b8edb7544f84": [
+"Va au message le plus récent ou le plus ancien.",
+"Переходит к самому новому или самому старому сообщению."
+],
+"b8ee06656407": [
+"scie, perceuse, taraud 4-40, lime",
+"пила, дрель, метчик 4-40, напильник"
+],
+"b8f016c1dcb5": [
+"Réglage de la fréquence, choix du mode",
+"Настройка частоты, выбор режима"
+],
+"b8f24ac3ca8a": [
+"Ce firmware est fourni tel quel. Chacun est responsable du respect des règles de licence, de fréquences, de puissance et d'émission de son pays.",
+"Эта прошивка предоставляется как есть. Каждый отвечает за соблюдение правил своей страны в отношении лицензий, частот, мощности и передачи."
+],
+"b902a62ff9c7": [
+"Le site du livre et les pages des projets",
+"Сайт книги и страницы проектов"
+],
+"b903ea6300ff": [
+"516",
+"516"
+],
+"b9074169e2f6": [
+"Lancements (heure UTC)",
+"Запуски (время UTC)"
+],
+"b911ed6bb3ce": [
+"93 / 99",
+"93 / 99"
+],
+"b913528ce0c0": [
+"Brass : NR7Y",
+"Brass: NR7Y"
+],
+"b919e2a9bb6d": [
+"Moins de 1 km",
+"Меньше 1 км"
+],
+"b921f7f77432": [
+"Environ 0,3 à 1 W",
+"Примерно 0,3 - 1 Вт"
+],
+"b9225152aba9": [
+"Karina en détail",
+"Karina подробно"
+],
+"b92c3725328b": [
+"121,5 et 243 MHz, AM",
+"121,5 и 243 МГц, AM"
+],
+"b92f86665604": [
+"210,7",
+"210,7"
+],
+"b933b4ef8986": [
+"<b>Annexe UV-K1 / UV-K5 V3 (fiches K01 à K18)</b> : la radio, ses firmwares (Fusion, Service, Sonic, GOGUFW, Brass, Falcon…), le menu, les applications overlay, K1Viewer et le Bluetooth.",
+"<b>Приложение UV-K1 / UV-K5 V3 (листы K01 - K18)</b>: рация, её прошивки (Fusion, Service, Sonic, GOGUFW, Brass, Falcon…), меню, приложения overlay, K1Viewer и Bluetooth."
+],
+"b938bb044732": [
+"Antenne dédiée",
+"Отдельная антенна"
+],
+"b93b7f8fad69": [
+"Petits satellites, ISS et sons historiques",
+"Малые спутники, МКС и исторические звуки"
+],
+"b93eb802611a": [
+"Un exemple de plan à quatre niveaux",
+"Пример плана на четыре уровня"
+],
+"b94738551772": [
+"Mobile, base",
+"Мобильная, база"
+],
+"b9490d497f1e": [
+"Pour approfondir : formules de base (fiche 52), diviseur de tension et thermistance (fiches 52 et 56), soudure (fiche 62), cellules de récupération (fiche 63).",
+"Чтобы углубиться: базовые формулы (лист 52), делитель напряжения и термистор (листы 52 и 56), пайка (лист 62), восстановленные элементы (лист 63)."
+],
+"b956d51f1efb": [
+"La modification matérielle du paddle",
+"Аппаратная модификация для paddle"
+],
+"b95eba689f3c": [
+"FMESSAGE",
+"FMESSAGE"
+],
+"b95fc23ea0a1": [
+"Valeurs d'impédance usuelles, qui varient avec la hauteur, le sol et les conducteurs voisins : mesure avec un analyseur (type nanoVNA) avant de t'y fier.",
+"Обычные значения импеданса, меняющиеся с высотой, грунтом и соседними проводниками: измерь анализатором (типа nanoVNA), прежде чем на них полагаться."
+],
+"b96225523e3d": [
+"Séquence de phasage (phasing)",
+"Последовательность фазирования (phasing)"
+],
+"b96420b54bd4": [
+"Liaisons, ATV, satellites",
+"Связь, ATV, спутники"
+],
+"b968fd212578": [
+"121,500 MHz",
+"121,500 MHz"
+],
+"b9693c1231fc": [
+"8C 68 82 84 86 40 72",
+"8C 68 82 84 86 40 72"
+],
+"b96b979c56b7": [
+"ChSave",
+"ChSave"
+],
+"b96fa78d63e4": [
+"Activer",
+"Включить"
+],
+"b9765851e4b3": [
+"<b>Pour un paddle</b> : un manipulateur automatique à ATtiny85, comme le TinyKeyer de PP5VX (iambic B, 12 à 40 mots par minute, tonalité de 500 Hz, 5 V, licence CC BY-SA-NC 3.0, non commerciale), peut fournir la tonalité à la place de l'oscillateur : sa sortie de tonalité va vers C2 et R3. Sa page ne décrit pas de sortie PTT : pilote Q1 par la sortie de tonalité à travers une diode 1N4148, ou utilise la fonction VOX de la radio (adaptation proposée, non essayée).",
+"<b>Для paddle</b>: автоматический ключ на ATtiny85, как TinyKeyer от PP5VX (iambic B, 12 - 40 слов в минуту, тон 500 Гц, 5 В, лицензия CC BY-SA-NC 3.0, некоммерческая), может давать тон вместо генератора: его тональный выход идёт на C2 и R3. Его страница не описывает выхода PTT: управляй Q1 тональным выходом через диод 1N4148 или используй функцию VOX рации (предложенная адаптация, не проверена)."
+],
+"b9790cfc7422": [
+"<b>Pont ou anneau ?</b> Le mélangeur de la radio multibande (fiche DIY12) utilise aussi 4 diodes, mais montées en anneau, avec des transformateurs : il mélange deux signaux au lieu de redresser. Ce n'est pas un pont, même si le dessin y ressemble.",
+"<b>Мост или кольцо?</b> Смеситель многодиапазонного приёмника (лист DIY12) также использует 4 диода, но включённые кольцом, с трансформаторами: он смешивает два сигнала, а не выпрямляет. Это не мост, хоть рисунок похож."
+],
+"b98588970154": [
+"4 chiffres UTC",
+"4 цифры UTC"
+],
+"b989f0782af0": [
+"Le bloc sorti.",
+"Вынутый блок."
+],
+"b99514e2a26a": [
+"Chaîne de réception avec une clé SDR : l'antenne compte autant que la clé ; le même logiciel peut tourner sur un ordinateur ou sur un Raspberry Pi.",
+"Тракт приёма с SDR-донглом: антенна важна так же, как донгл; та же программа может работать на компьютере или на Raspberry Pi."
+],
+"b997064fea0c": [
+"GPIO 32, 33, 27",
+"GPIO 32, 33, 27"
+],
+"b9a372acf699": [
+"FLEX RX (application des utilisateurs)",
+"FLEX RX (пользовательское приложение)"
+],
+"b9ba2eb457e7": [
+"VHF / UHF en FM (talkies, relais)",
+"VHF / UHF в FM (рации, ретрансляторы)"
+],
+"b9bd9fcc455e": [
+"L1 1575,42 MHz ; L2 1227,60 MHz ; L5 1176,45 MHz",
+"L1 1575,42 МГц; L2 1227,60 МГц; L5 1176,45 МГц"
+],
+"b9be1cf4523a": [
+"<b>Avant de brancher</b> : au multimètre en continuité, vérifie que pointe et manchon se touchent seulement quand tu presses le côté « point », que bague et manchon se touchent seulement du côté « trait », et que pointe et bague ne se touchent jamais.",
+"<b>Перед подключением</b>: мультиметром в режиме прозвонки проверь, что кончик и гильза замыкаются только тогда, когда нажимаешь сторону «точки», кольцо и гильза — только со стороны «тире», а кончик и кольцо не замыкаются никогда."
+],
+"b9d22c33958a": [
+"<a href=\"#k15\" color=\"#1A5FB4\"><u>K15</u></a>",
+"<a href=\"#k15\" color=\"#1A5FB4\"><u>K15</u></a>"
+],
+"b9d3621863a2": [
+"Activation",
+"Включение"
+],
+"b9de5f862eb5": [
+"Sferics",
+"Sferics"
+],
+"b9e599e548c8": [
+"ROUTER",
+"ROUTER"
+],
+"b9ecfa2d0b89": [
+"Le firmware a une radio FM simplifiée. Les flèches cherchent automatiquement la station disponible la plus proche ; la touche * passe de la recherche automatique à la recherche manuelle.",
+"Прошивка имеет упрощённое FM-радио. Стрелки автоматически ищут ближайшую доступную станцию; клавиша * переключает с автоматического поиска на ручной."
+],
+"b9f681ee511d": [
+"20 à 22",
+"20 - 22"
+],
+"b9f72af7efdb": [
+"AM (VOR : 30 Hz)",
+"AM (VOR: 30 Гц)"
+],
+"b9f74eb018f1": [
+"ATIS DSC RX",
+"ATIS DSC RX"
+],
+"b9f7575e885a": [
+"GPS et GNSS : se repérer par satellite",
+"GPS и GNSS: ориентироваться по спутникам"
+],
+"ba07a177a8c6": [
+"Fn + 1 · Fn + 2",
+"Fn + 1 · Fn + 2"
+],
+"ba0e0bb468a5": [
+"Je veux voir...",
+"Я хочу увидеть..."
+],
+"ba29df4be6eb": [
+"Le réflecteur fraisé et son octogone.",
+"Фрезерованный рефлектор и его восьмиугольник."
+],
+"ba30fd97b412": [
+"250",
+"250"
+],
+"ba386f82597f": [
+"<b>UP / DOWN</b> parcourt les entrées ; <b>EXIT</b> revient à la radio.",
+"<b>UP / DOWN</b> перебирает записи; <b>EXIT</b> возвращает к радио."
+],
+"ba3e464a0c0d": [
+"Interrupteur à bascule 20 A, ou coupe-circuit",
+"Перекидной выключатель 20 А или выключатель-разъединитель"
+],
+"ba3ea6a0f2fd": [
+"1 Kio (kibioctet ; 1 ko = 1 000 octets)",
+"1 КиБ (кибибайт; 1 кБ = 1 000 байтов)"
+],
+"ba3eaa438d2f": [
+"406 MHz ; 121,5 MHz (anciennes : 243 MHz)",
+"406 МГц; 121,5 МГц (старые: 243 МГц)"
+],
+"ba3f62a7f9cf": [
+"<b>À l'oreille</b> : un chuintement de modem qui part et revient, plus large qu'un signal BLU. Sur le waterfall, il ressemble à un petit radar, en plus étroit (fiche 44).",
+"<b>На слух</b>: шипение модема, которое исчезает и возвращается, шире сигнала SSB. В водопаде оно похоже на маленький радар, только уже (лист 44)."
+],
+"ba49474bb4b8": [
+"<b>Notations</b> de l'hexadécimal : <font name=\"DVM\">0x3F</font> (langage C, firmwares), <font name=\"DVM\">3Fh</font>, <font name=\"DVM\">$3F</font> ; du binaire : <font name=\"DVM\">0b1010</font>, <font name=\"DVM\">%1010</font>. Sans préfixe, 10 peut valoir dix, deux ou seize : précise toujours la base.",
+"<b>Записи</b> шестнадцатеричных чисел: <font name=\"DVM\">0x3F</font> (язык C, прошивки), <font name=\"DVM\">3Fh</font>, <font name=\"DVM\">$3F</font>; двоичных: <font name=\"DVM\">0b1010</font>, <font name=\"DVM\">%1010</font>. Без префикса 10 может означать десять, два или шестнадцать: всегда указывай основание."
+],
+"ba525f435de1": [
+"Pays-Bas",
+"Нидерланды"
+],
+"ba573964a6ad": [
+"Aspect",
+"Вид"
+],
+"ba58a23bdef8": [
+"MeshCore",
+"MeshCore"
+],
+"ba60c1dc4e7d": [
+"Usages typiques :",
+"Типичные применения:"
+],
+"ba61dbd58a7a": [
+"La radio vers les sous-marins : VLF et ELF",
+"Радио для подводных лодок: VLF и ELF"
+],
+"ba6319a9c6d2": [
+"Réseau maillé de messages courts (fiches 24 et 25)",
+"Mesh-сеть коротких сообщений (листы 24 и 25)"
+],
+"ba67411eff22": [
+"Yagi (ordres de grandeur)",
+"Yagi (порядки величин)"
+],
+"ba6deda15b30": [
+"<a href=\"#22\" color=\"#1A5FB4\"><u>22</u></a>",
+"<a href=\"#22\" color=\"#1A5FB4\"><u>22</u></a>"
+],
+"ba6ef93d4f14": [
+"Temps de repli",
+"Время отхода"
+],
+"ba70c411380f": [
+"<b><font name=\"DVM\">2</font></b> <font size=\"5.6\" color=\"#6B6B7B\">50</font>",
+"<b><font name=\"DVM\">2</font></b> <font size=\"5.6\" color=\"#6B6B7B\">50</font>"
+],
+"ba7513c529e3": [
+"Envoie un paquet de position APRS depuis le VFO d'émission (fiche 36)",
+"Отправляет пакет позиции APRS с VFO передачи (лист 36)"
+],
+"ba75686f5e87": [
+"Génératrice du cône (m) = 71,25 / fmin (MHz)",
+"Образующая конуса (м) = 71,25 / fmin (МГц)"
+],
+"ba77de67fde0": [
+"—••—•",
+"—••—•"
+],
+"ba7bb2080349": [
+"Convertir et écrire",
+"Преобразовать и записать"
+],
+"ba7f7d238c3a": [
+"Les bits modulent une sous-porteuse audio (tons de 1200 et 2400 Hz), transmise en AM sur la porteuse VHF.",
+"Биты модулируют аудиоподнесущую (тоны 1200 и 2400 Гц), передаваемую в AM на несущей VHF."
+],
+"ba84d2f575cf": [
+"1, pour régler",
+"1, чтобы настроить"
+],
+"ba8740cdc1bd": [
+"TXLock",
+"TXLock"
+],
+"ba88612ff0fc": [
+"118,0125",
+"118,0125"
+],
+"ba8a577e760c": [
+"USB. Secondaire, puissance limitée",
+"USB. Второстепенный, ограниченная мощность"
+],
+"ba8d7ba4539e": [
+"PDW",
+"PDW"
+],
+"ba8f2f9d3218": [
+"Horus RX (application des utilisateurs)",
+"Horus RX (пользовательское приложение)"
+],
+"baa10d44c959": [
+"Travaux de fond hérités par la lignée des firmwares, dont la correction AM et les bases radio bas niveau.",
+"Фундаментальная работа, унаследованная семейством прошивок, в частности исправления AM и низкоуровневые радиоосновы."
+],
+"baa1a1e5c7b5": [
+"Firmware libre (F4HWN et dérivés)",
+"Свободная прошивка (F4HWN и производные)"
+],
+"baa43229849a": [
+"Transformateur",
+"Трансформатор"
+],
+"baa91e5a1484": [
+"radioamateurs (relais Wires-X)",
+"радиолюбители (ретрансляторы Wires-X)"
+],
+"bab44e32157e": [
+"Deux façons de trier les appels avec trois radios sur la même fréquence : par sous-ton (CTCSS) et par identifiant (DTMF).",
+"Два способа сортировать вызовы с тремя рациями на одной частоте: по субтону (CTCSS) и по идентификатору (DTMF)."
+],
+"babaa7230ccd": [
+"GMSK, 9600 bit/s",
+"GMSK, 9600 bit/s"
+],
+"bac19a3f0d52": [
+"OFF ou un code",
+"OFF или код"
+],
+"bac63d44bf34": [
+"MESSENGER",
+"MESSENGER"
+],
+"baca7d447aac": [
+"<b>Précautions</b> : une rallonge USB éloigne la clé du bruit de l'ordinateur ; un filtre FM broadcast évite la saturation près d'un émetteur ; la clé chauffe, laisse-la respirer.",
+"<b>Предосторожности</b>: USB-удлинитель отодвигает донгл от шума компьютера; фильтр FM-вещания предотвращает перегрузку рядом с передатчиком; донгл греется, дай ему «дышать»."
+],
+"bad6187363bb": [
+"Une balise envoie sa position issue d'un GPS ; avec l'application APRS Edit de l'UV-K1, on y saisit la position à la main.",
+"Маяк отправляет свою позицию с GPS; в приложении APRS Edit на UV-K1 позицию вводят вручную."
+],
+"bad628dc8eae": [
+"Applications overlay (une par une) : tome 3, FrOpenBookRadioLiteOverlayT3",
+"Приложения overlay (по одному): том 3, RuOpenBookRadioLiteOverlayT3"
+],
+"bad7e82f2eff": [
+"RX : l'écran s'allume quand ça parle",
+"RX: экран включается, когда кто-то говорит"
+],
+"bad99202835a": [
+"Affichage des canaux",
+"Показ каналов"
+],
+"bade64d0b929": [
+"Boucle onde entière",
+"Полноволновая рамка"
+],
+"badf1d9f4de6": [
+"BLU / SSB : bande latérale unique",
+"SSB: одна боковая полоса"
+],
+"bae15ba90c4c": [
+"Détresse imprimante HF",
+"Бедствие, HF-телетайп"
+],
+"bae838746d73": [
+"Dialogue entre avions proches",
+"Диалог между близкими самолётами"
+],
+"baf23c566060": [
+"Attendre un lancement proche (00 et 12 UTC), antenne dehors, vérifier TCXO et correction ppm",
+"Ждать близкого запуска (00 и 12 UTC), антенна снаружи, проверить TCXO и исправление ppm"
+],
+"baf292d72cb2": [
+"<b>Régulateur de charge</b> : indispensable. Le type <b>MPPT</b> récupère plus d'énergie que le type PWM, surtout avec un gros panneau ; pour 5 à 20 W, un PWM suffit. Utilise celui qui correspond à ta batterie (plomb, lithium).",
+"<b>Контроллер заряда</b>: обязателен. Тип <b>MPPT</b> добывает больше энергии, чем тип PWM, особенно с большой панелью; для 5 - 20 Вт хватит PWM. Используй тот, который соответствует твоей батарее (свинцовая, литиевая)."
+],
+"baf2b81295a9": [
+"Tolérance",
+"Допуск"
+],
+"bafbfba73ab9": [
+"Fréquence",
+"Частота"
+],
+"bb07d6af2815": [
+"Touche 0 : active ou coupe l'écoute de la fréquence du VFO (RX MON affiché ou retiré).",
+"Клавиша 0: включает или выключает прослушивание частоты VFO (показ RX MON появляется или исчезает)."
+],
+"bb0c2b856491": [
+"« Au point de repli nord, sain et sauf »",
+"«На северной точке отхода, живы и здоровы»"
+],
+"bb0c706cf952": [
+"Principe du pont de Wheatstone, appliqué à la HF (pont de mesure des pertes de retour, ou « return-loss bridge »). Texte et schéma faits pour ce guide. Pour aller plus loin : la bibliothèque de montages de qrpedia.com (rubrique Test gear) et le livre <i>Experimental Methods in RF Design</i> (ARRL), qui décrivent des versions à transformateur, plus précises.",
+"Принцип моста Уитстона, применённый к HF (мост измерения обратных потерь, или «return-loss bridge»). Текст и схема сделаны для этого руководства. Чтобы идти дальше: библиотека схем на qrpedia.com (рубрика Test gear) и книга <i>Experimental Methods in RF Design</i> (ARRL), описывающие более точные версии с трансформатором."
+],
+"bb0d4b12faec": [
+"État du projet",
+"Состояние проекта"
+],
+"bb101e7ce238": [
+"Scanner CB pour l'UV-K1.",
+"Сканер CB для UV-K1."
+],
+"bb118281f870": [
+"fldigi",
+"fldigi"
+],
+"bb13376e712f": [
+"Fax météo (radiofax)",
+"Метеофакс (радиофакс)"
+],
+"bb17f667bf0f": [
+"6. IOio (EA4CYQ)",
+"6. IOio (EA4CYQ)"
+],
+"bb19f85b719e": [
+"bourdonnement haché, rafales à 30 ms ; bloc plein sur 12,5 kHz",
+"рубленое гудение, пакеты по 30 мс; сплошной блок на 12,5 кГц"
+],
+"bb1a9d68f122": [
+"fiche K02",
+"лист K02"
 ]
 }
