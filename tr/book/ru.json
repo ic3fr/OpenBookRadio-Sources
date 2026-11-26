@@ -27278,5 +27278,445 @@
 "96c7c362936f": [
 "G, O, B, W, X · P · I · K",
 "G, O, B, W, X · P · I · K"
+],
+"96d562cf18f5": [
+"F1Shrt … M Long",
+"F1Shrt … M Long"
+],
+"96d63e69373f": [
+"<b>3.6.3, applications</b> : extension de capacités GOGU niveau 5, avec une cible de réception AM non enregistrée : <b>ACARS RX 0.2</b> (nom installé « ACARS RX GOGU ») s'ouvre directement sur <b>131,725 MHz AM</b> sans toucher au canal choisi, puis rétablit la radio à la sortie. Sélection du profil APRS corrigée (fréquence et puissance lues dans le profil GOGU APRS TX seulement). FM VFO, FM Memory et Search sont inchangées.",
+"<b>3.6.3, приложения</b>: расширение возможностей GOGU уровня 5 с несохраняемой целью приёма AM: <b>ACARS RX 0.2</b> (установленное название «ACARS RX GOGU») открывается сразу на <b>131,725 МГц AM</b>, не трогая выбранный канал, затем восстанавливает радио при выходе. Исправлен выбор профиля APRS (частота и мощность читаются только из профиля GOGU APRS TX). FM VFO, FM Memory и Search не изменились."
+],
+"96dd91cdcbe7": [
+"Gain",
+"Gain"
+],
+"96ddab953766": [
+"EFHW (alimentée par le bout)",
+"EFHW (питание с конца)"
+],
+"96ddb9841b05": [
+"manuel F4HWN, vérifié en ligne",
+"руководство F4HWN, проверено онлайн"
+],
+"96e0d3959b15": [
+"sensibilité de la recherche : DX (maximale), NORMAL, LOCAL",
+"чувствительность поиска: DX (максимальная), NORMAL, LOCAL"
+],
+"96e1f991ddb0": [
+"▲/▼ changent le sens du scan ;",
+"▲/▼ меняют направление сканирования;"
+],
+"96e21b354331": [
+"<b>2.5.0</b> : après un flash, UV Studio attend que la radio redémarre et la retrouve tout seul. Si le navigateur demande « Sélectionner la radio », choisis son port USB (absente de la liste : débranche et rebranche le câble). Si elle ne répond pas, éteins-la puis rallume-la normalement, sans PTT.",
+"<b>2.5.0</b>: после прошивки UV Studio ждёт, пока рация перезапустится, и сам её находит. Если браузер просит «Выбрать рацию», выбери её USB-порт (нет в списке: отсоедини и снова подсоедини кабель). Если она не отвечает, выключи и снова включи её обычно, без PTT."
+],
+"96e7629cda45": [
+"sur un morceau de circuit imprimé ou une plaque de métal",
+"на куске печатной платы или металлической пластине"
+],
+"96e8402e56e0": [
+"SSTV : Copthorne Macdonald",
+"SSTV: Copthorne Macdonald"
+],
+"96fc5a4d3860": [
+"Réglage manuel de la fréquence d'inversion du brouilleur, quand il est en marche (par défaut = 5150).",
+"Ручная настройка частоты инверсии скремблера, когда он включён (по умолчанию = 5150)."
+],
+"96fead3f061e": [
+"radioamateurs (réseau Brandmeister…), entreprises, transports ; PMR446 numérique (DMR Tier 1)",
+"радиолюбители (сеть Brandmeister…), предприятия, транспорт; цифровой PMR446 (DMR Tier 1)"
+],
+"96fefc260671": [
+"Active ou désactive une liste de scan.",
+"Включает или выключает список сканирования."
+],
+"9707970b9c0e": [
+"Tension alternative (V~)",
+"Переменное напряжение (V~)"
+],
+"970dcbcb2672": [
+"Ce que le mode développeur ajoute",
+"Что добавляет режим разработчика"
+],
+"971442b2f4a3": [
+"1 appui · 2 appuis rapides",
+"1 нажатие · 2 быстрых нажатия"
+],
+"971d871ea159": [
+"Sentinelle",
+"Часовой"
+],
+"972a03f2bb95": [
+"300 à 1800 bit/s",
+"300 - 1800 бит/с"
+],
+"972a67c48192": [
+"35",
+"35"
+],
+"97431008c4a1": [
+"<b>Lecture.</b> Depuis la v7, les applications sont dans <b>Fusion</b> : elles se lancent par <b>F + 7</b>, après avoir réglé le VFO de réception (fiche K10). Prends toujours celles qui sont publiées avec ta version du firmware. Cette fiche les donne toutes par ordre alphabétique, sans les jeux. Plus bas, chaque application radio ou outil a son pavé : écran, touches et rôle. Les applications « émission » exigent un indicatif radioamateur ou un usage autorisé.",
+"<b>Чтение.</b> С v7 приложения содержатся в <b>Fusion</b>: они запускаются через <b>F + 7</b> после настройки VFO приёма (лист K10). Всегда бери те, что опубликованы с твоей версией прошивки. Этот лист приводит их все по алфавиту, без игр. Ниже каждое радиоприложение или инструмент имеет свой блок: экран, клавиши и роль. Приложения «передача» требуют любительского позывного или разрешённого использования."
+],
+"97436895cbb4": [
+"FEND (0xC0) ouvre et ferme chaque trame. Deux FEND consécutifs sont ignorés : on peut en envoyer un de plus pour se resynchroniser.",
+"FEND (0xC0) открывает и закрывает каждый кадр. Два FEND подряд игнорируются: можно отправить ещё один, чтобы пересинхронизироваться."
+],
+"9743f5b1d179": [
+"243,000 MHz reste la veille d'urgence militaire : programme-la en mémoire avec 121,500 MHz.",
+"243,000 МГц остаётся военной аварийной частотой дежурства: запрограммируй её в память вместе с 121,500 МГц."
+],
+"97500c1b8220": [
+"Wi-Fi 6",
+"Wi-Fi 6"
+],
+"975019ba18e9": [
+"Des « pings » de quelques dixièmes de seconde, parfois des traînées de plusieurs secondes, sur une fréquence qu'on n'entend pas autrement",
+"«Пинги» длительностью несколько десятых секунды, иногда шлейфы на несколько секунд, на частоте, которую иначе не слышно"
+],
+"975a8a8c7953": [
+"Large bande",
+"Широкополосный"
+],
+"975bbd196b0e": [
+"Lancement",
+"Запуск"
+],
+"976540e84915": [
+"CW 7000-7030 · CW/bande étroite 7030-7040 · tous modes 7040-7200",
+"CW 7000-7030 · CW/узкая полоса 7030-7040 · все виды 7040-7200"
+],
+"976604b0d050": [
+"446,11875",
+"446,11875"
+],
+"976f694265c2": [
+"VHF (ACARS classique)",
+"VHF (классический ACARS)"
+],
+"977fd9e0443a": [
+"APRS-IS",
+"APRS-IS"
+],
+"977ffbf98a4c": [
+"Joe Taylor (K1JT) et Steve Franke (K9AN)",
+"Joe Taylor (K1JT) и Steve Franke (K9AN)"
+],
+"978146c3cfcd": [
+"1 MΩ",
+"1 MΩ"
+],
+"979b1f54276e": [
+"439,9875 MHz",
+"439,9875 MHz"
+],
+"979d92c58e78": [
+"Ces réglages apparaissent comme des colonnes normales de la liste des mémoires et sous <b>Properties → Extra</b> dans le module CHIRP personnalisé.",
+"Эти настройки появляются как обычные столбцы списка памяти и в <b>Properties → Extra</b> в пользовательском модуле CHIRP."
+],
+"979e429291f3": [
+"Écran principal",
+"Главный экран"
+],
+"979e49e6354a": [
+"GM / GA / GE",
+"GM / GA / GE"
+],
+"97a99c5121ea": [
+"<b>AIS-SART</b> (161,975 / 162,025 MHz) : pas décodable à l'UV-K1 ; SDR + décodeur AIS (fiche 19).",
+"<b>AIS-SART</b> (161,975 / 162,025 МГц): не декодируется UV-K1; SDR + декодер AIS (лист 19)."
+],
+"97b50841c8a9": [
+"Durée maximale d'émission avec le PTT (en secondes) : protège d'un PTT bloqué.",
+"Максимальная длительность передачи с PTT (в секундах): защищает от заблокированного PTT."
+],
+"97c660575b0b": [
+"~2,4 kHz",
+"~2,4 kHz"
+],
+"97c89a4d6630": [
+"Action",
+"Действие"
+],
+"97d601e9b561": [
+"108 - 118 MHz",
+"108 - 118 MHz"
+],
+"97e35876ea4c": [
+"1090 MHz, SDR",
+"1090 MHz, SDR"
+],
+"97e9644549aa": [
+"Brancher un paddle : câble ou modification ?",
+"Подключить paddle: кабель или модификация?"
+],
+"97f57404d58f": [
+"BMS 3S",
+"BMS 3S"
+],
+"97f72bdac7c8": [
+"docs/BUILDING.md dans le dépôt GitHub merbanan/rtl_433",
+"docs/BUILDING.md в репозитории GitHub merbanan/rtl_433"
+],
+"97f8db5617bd": [
+"Gain du mélangeur : plus haut = meilleure dynamique mais plus de bruit.",
+"Усиление смесителя: выше = лучше динамический диапазон, но больше шума."
+],
+"97f907feb1b6": [
+"Condensateur variable",
+"Переменный конденсатор"
+],
+"9801e952018d": [
+"<b>Mêmes réglages pour tous</b> : même fréquence, même mode, même sous-ton (CTCSS) ; note-les sur une carte plastifiée rangée avec la radio et sur un papier gardé à côté de la radio (fiche 2).",
+"<b>Одинаковые настройки для всех</b>: та же частота, тот же режим, тот же субтон (CTCSS); запиши их на заламинированную карточку, хранящуюся с рацией, и на бумажку рядом с рацией (лист 2)."
+],
+"980233fe345a": [
+"<b>4.1. Mode principal du spectre (silencieux hybride).</b> Entrée : 5 long, analyseur avec silencieux hybride ; F + 5 court, spectre qui suit la fréquence du VFO.",
+"<b>4.1. Главный режим спектра (гибридный squelch).</b> Вход: долгое 5, анализатор с гибридным squelch; короткое F + 5, спектр, следящий за частотой VFO."
+],
+"980969bd7079": [
+"balayage (UW ou spectre)",
+"развёртка (UW или спектр)"
+],
+"980ab368e395": [
+"acide orthophosphorique (flux pour souder l'acier et les alliages) ;",
+"ортофосфорная кислота (флюс для пайки стали и сплавов);"
+],
+"98195f158bd6": [
+"Des appels très graves, inaudibles sans accélérer l'enregistrement ; les « signaux à 20 Hz » du rorqual commun ont longtemps intrigué les marines",
+"Очень низкие вызовы, неслышимые без ускорения записи; «сигналы 20 Гц» финвала долго интриговали военные флоты"
+],
+"981bfce45636": [
+"Pour approfondir : charge fictive (fiche 61), NE555 et transistors (fiche 59), soudure (fiche 62) ; calculs et charge fictive sur qrpedia.com.",
+"Чтобы углубиться: эквивалент нагрузки (лист 61), NE555 и транзисторы (лист 59), пайка (лист 62); расчёты и эквивалент нагрузки на qrpedia.com."
+],
+"98204b5c1ae0": [
+"Mini-perceuse (Dremel) avec un jeu de fraises ;",
+"мини-дрель (бормашинка, дремель) с набором насадок-фрез;"
+],
+"982544b8be84": [
+"Record new?, Play, Repeat",
+"Record new?, Play, Repeat"
+],
+"9828e175c120": [
+"1 × λ/4 × 0,95",
+"1 × λ/4 × 0,95"
+],
+"9832c1590cef": [
+"Décodage intermittent",
+"Прерывистое декодирование"
+],
+"9847762b059d": [
+"1 µF à plusieurs dizaines de mF",
+"1 мкФ - несколько десятков мФ"
+],
+"9853170f16b4": [
+"Modèle",
+"Модель"
+],
+"98569726db3e": [
+"Break (break 19)",
+"Break (break 19)"
+],
+"9858e6a76822": [
+"<b>Courbe.</b> Une FSK à ±4,5 kHz ; un préambule 1010… puis les données (échelle réduite). <b>Waterfall.</b> Deux traits nets pendant le préambule, puis une bande pleine ; un « brrrrt » strident. 466,075 MHz, DAPNET 439,9875 MHz (fiche 46).",
+"<b>Кривая.</b> FSK на ±4,5 кГц; преамбула 1010…, затем данные (уменьшенный масштаб). <b>Водопад.</b> Две чёткие чёрточки во время преамбулы, затем сплошная полоса; пронзительное «бррррт». 466,075 МГц, DAPNET 439,9875 МГц (лист 46)."
+],
+"985a313a38b8": [
+"<b>Clé RTL-SDR</b> : tout ce qui demande un décodage (ADS-B, ACARS, AIS, radiosondes, rtl_433, satellites). Voir les fiches 3, 15, 16, 19, 22, 23 et 42.",
+"<b>RTL-SDR-донгл</b>: всё, что требует декодирования (ADS-B, ACARS, AIS, радиозонды, rtl_433, спутники). См. листы 3, 15, 16, 19, 22, 23 и 42."
+],
+"986117e2f628": [
+"Priorité à la position / à la télémétrie",
+"Приоритет позиции / телеметрии"
+],
+"98625cd65969": [
+"Sur quelles fréquences peut-on émettre ?",
+"На каких частотах можно передавать?"
+],
+"986aa915e45d": [
+"× 100 k",
+"× 100 k"
+],
+"9879ecb65f6a": [
+"20,83 bd ; créneaux de 7,5 s (émission d'environ 5 s)",
+"20,83 Бод; слоты по 7,5 с (передача около 5 с)"
+],
+"98825db570e5": [
+"Bip de fin d'émission (2 variantes au choix). Roger 3 à 55 : fonctions d'essai, à ne pas parcourir sans besoin. Roger 3 : capture automatique de plus longue portée (voir « Fonctions des touches ») ; Roger 4 : atténuateur automatique coupé (OFF) ; Roger 5 : économie d'énergie améliorée et accélération (bascule DW, mesure des sous-tons, contrôle du silencieux en powersave), autre algorithme ; Roger 6 : correction inverse de la fréquence TX par l'AFC (correction Doppler) ; Roger 7 : correction directe de la fréquence TX par l'AFC (après une réception, la radio retient l'écart de fréquence et corrige l'émission ; EXIT annule la correction) ; Roger 8 : CAG logicielle de l'AM fix en FM.",
+"Сигнал конца передачи (2 варианта на выбор). Roger 3 - 55: тестовые функции, не перебирай их без надобности. Roger 3: автоматический захват с большей дальностью (см. «Функции клавиш»); Roger 4: автоматический аттенюатор выключен (OFF); Roger 5: улучшенная экономия энергии и ускорение (переключение DW, измерение субтонов, контроль squelch в powersave), другой алгоритм; Roger 6: обратное исправление частоты TX через АПЧ (исправление Доплера); Roger 7: прямое исправление частоты TX через АПЧ (после приёма рация запоминает отклонение частоты и исправляет передачу; EXIT отменяет исправление); Roger 8: программная АРУ AM fix в FM."
+],
+"98897b67d05f": [
+"Informations sur le firmware, le matériel, la batterie, la mémoire et les canaux",
+"Информация о прошивке, оборудовании, батарее, памяти и каналах"
+],
+"988cb4ef7e0c": [
+"Électrolytique",
+"Электролитический"
+],
+"988db02da795": [
+"ON pour lire les codes entendus (fiche 10)",
+"ON, чтобы читать услышанные коды (лист 10)"
+],
+"989137e783c7": [
+"e.i.r.p. max. à 2,4 GHz",
+"макс. ЭИИМ на 2,4 ГГц"
+],
+"989491839d6f": [
+"<b>Break-in</b> : même réglage que CWbkin dans le menu. Un indicateur BKIN apparaît en haut de l'écran quand le break-in est actif en CW.",
+"<b>Break-in</b>: та же настройка, что и CWbkin в меню. Вверху экрана появляется индикатор BKIN, когда break-in активен в CW."
+],
+"989a7222a543": [
+"En alternatif : réactance et constante de temps",
+"На переменном токе: реактивное сопротивление и постоянная времени"
+],
+"989c29cce14f": [
+"Données statiques et de voyage : nom, indicatif, type de navire, dimensions, tirant d'eau, destination, ETA (2 créneaux)",
+"Статические и рейсовые данные: название, позывной, тип судна, размеры, осадка, пункт назначения, ETA (2 слота)"
+],
+"98aa2812cd53": [
+"Spectre : seuil de squelch en dBm plus ou moins ; Sentinel : squelch relatif",
+"Спектр: порог squelch в дБм больше или меньше; Sentinel: относительный squelch"
+],
+"98b3f38d20bb": [
+"Répète",
+"Повторяет"
+],
+"98bec0363f89": [
+"4U1UN",
+"4U1UN"
+],
+"98bfc5c106f5": [
+"Sondeur ionosphérique (chirp)",
+"Ионозонд (chirp)"
+],
+"98c6b1dbac5e": [
+"Étain au plomb (60/40)",
+"Оловянно-свинцовый припой (60/40)"
+],
+"98d576482f08": [
+"<b>Dehors</b> : un ponton, une jetée, un port, un lac. Descends le capteur à 1 ou 2 m, loin des coques et des pompes, et ne bouge plus le câble : chaque frottement fait un bruit énorme.",
+"<b>Снаружи</b>: понтон, пирс, порт, озеро. Опусти датчик на 1 - 2 м, далеко от корпусов и насосов, и больше не трогай кабель: каждое трение даёт огромный шум."
+],
+"98d73a634c7e": [
+"902,100 et 903,100 (appel)",
+"902,100 и 903,100 (вызов)"
+],
+"98f93d56e8b9": [
+"3. Fais passer le fil 2 à droite des pastilles des touches, pour qu'il ne gêne pas l'appui sur les touches.",
+"3. Проведи провод 2 справа от площадок клавиш, чтобы он не мешал нажатию клавиш."
+],
+"98fbc42faedc": [
+"44",
+"44"
+],
+"98fcc378d7f5": [
+"252",
+"252"
+],
+"990b7da0b6ba": [
+"Une balise toutes les 1 à 10 min, plus vite en mouvement (smart beaconing)",
+"Маяк каждые 1 - 10 мин, чаще при движении (smart beaconing)"
+],
+"9913cdf871cb": [
+"FG",
+"FG"
+],
+"9913da99d88c": [
+"Active ou coupe le bip de fin d'émission (roger beep).",
+"Включает или выключает сигнал конца передачи (roger beep)."
+],
+"991698f837f9": [
+"CHU",
+"CHU"
+],
+"9922f766c0b6": [
+"Plan italien d'auteur non précisé. La fréquence n'est pas donnée : les cotes correspondent à environ 435 MHz (boucle de périmètre ≈ λ, tige ≈ λ/2).",
+"Итальянский чертёж неизвестного автора. Частота не указана: размеры соответствуют примерно 435 МГц (петля периметром ≈ λ, стержень ≈ λ/2)."
+],
+"99252af5e933": [
+"117 : accusé de réception demandé ; 122 : accusé de réception ; 127 : fin sans accusé",
+"117: запрос подтверждения приёма; 122: подтверждение приёма; 127: конец без подтверждения"
+],
+"9930f2759633": [
+"1 / 3 (F puis : sens inverse) : ±6,25 kHz, plage",
+"1 / 3 (F, затем: обратное направление): ±6,25 кГц, диапазон"
+],
+"993ae409707a": [
+"Intérieur (IM)",
+"Внутренний (IM)"
+],
+"993e590b495f": [
+"FDMA historique : une fréquence par satellite (CDMA ajouté sur les récents)",
+"Исторический FDMA: одна частота на спутник (CDMA добавлен на новых)"
+],
+"9942b09f8322": [
+"27,065 MHz",
+"27,065 MHz"
+],
+"994852521924": [
+"10-4",
+"10-4"
+],
+"994cd2763d51": [
+"Antenne de réception basse et directive (boucle), filtre étroit ; les cartes de foudre en ligne (Blitzortung) montrent d'où il vient",
+"Низкая направленная приёмная антенна (рамка), узкий фильтр; онлайн-карты молний (Blitzortung) показывают, откуда он идёт"
+],
+"99506bdeef98": [
+"Notes personnelles (firmware installé, version, emplacements multiboot)",
+"Личные заметки (установленная прошивка, версия, слоты multiboot)"
+],
+"9950ae56ec84": [
+"0,25 %",
+"0,25 %"
+],
+"9969b824670b": [
+"La méthode : cinq regards sur le waterfall",
+"Метод: пять взглядов на водопад"
+],
+"996dceb3cdde": [
+"En MANUEL, la courbe est dessinée sans lissage : les pics étroits correspondent mieux au RSSI réel utilisé pour le déclenchement.",
+"В MANUEL кривая рисуется без сглаживания: узкие пики лучше соответствуют реальному RSSI, используемому для срабатывания."
+],
+"996dd7e929d9": [
+"Chiffres à l'international : Zero, Wun, Too, Tree, Fower, Fife, Six, Seven, Ait, Niner.",
+"Цифры по-международному: Zero, Wun, Too, Tree, Fower, Fife, Six, Seven, Ait, Niner."
+],
+"9975fa5a0ac5": [
+"VOX",
+"VOX"
+],
+"9980e91b52c9": [
+"OE",
+"OE"
+],
+"998e98022e4e": [
+"Menu de l'historique : Clear history (efface l'historique), Clear blacklist (efface toutes les entrées en liste noire), Clear non blacklist (efface les entrées hors liste noire), Save history (enregistre l'historique), Save hist to ch (enregistre toutes les entrées dans des canaux libres ; astuce : évite les trous).",
+"Меню истории: Clear history (стирает историю), Clear blacklist (стирает все записи чёрного списка), Clear non blacklist (стирает записи вне чёрного списка), Save history (сохраняет историю), Save hist to ch (сохраняет все записи в свободные каналы; совет: избегает пропусков)."
+],
+"9995b23e383e": [
+"FoxHunt",
+"FoxHunt"
+],
+"999d0cd62b8e": [
+"F2",
+"F2"
+],
+"999d3ca453da": [
+"F-Droid, GitHub ou sites des auteurs",
+"F-Droid, GitHub или сайты авторов"
+],
+"99a773ab46da": [
+"Région 2 seulement. Décalage 25 MHz",
+"Только регион 2. Сдвиг 25 МГц"
+],
+"99ac32f85700": [
+"faible chute de tension",
+"малое падение напряжения"
+],
+"99ac6e6d9877": [
+"Schéma de l'écran du spectre (dessiné pour ce guide : la disposition exacte change selon la version du firmware).",
+"Схема экрана спектра (нарисована для этого руководства: точное расположение меняется в зависимости от версии прошивки)."
 ]
 }
