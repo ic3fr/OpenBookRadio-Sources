@@ -119,6 +119,10 @@
 "JT65",
 "JT65"
 ],
+"00a95058edd7": [
+"<b>Elle forme le tome 2</b> (RuOpenBookRadioLiteUvkT2), à part du livre (tome 1, RuOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (RuOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (<font color=\"#5F6B76\"><i>лист K16</i></font>) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
 "00ae293b7e60": [
 "Choix du registre à modifier",
 "Выбор регистра для изменения"
@@ -6475,6 +6479,10 @@
 "<b>Listes de scan.</b> Falcon a 30 listes. Leurs noms (6 caractères) se règlent dans Settings > Scan Lists et apparaissent ensuite dans le choix Scanlists des canaux sous la forme « NOM [n] ». Un canal appartient à une seule liste. Default Scan Lists (SList) choisit les listes utilisées par le scan des mémoires. Les listes se créent et se modifient aussi sur la radio (9. Éditeurs de canaux, de listes et de bandes).",
 "<b>Списки сканирования.</b> Falcon имеет 30 списков. Их названия (6 символов) задаются в Settings > Scan Lists и затем появляются в выборе Scanlists каналов в виде «НАЗВАНИЕ [n]». Канал принадлежит только одному списку. Default Scan Lists (SList) выбирает списки, которые использует сканирование памяти. Списки также создают и изменяют на рации (9. Редакторы каналов, списков и диапазонов)."
 ],
+"231e59a8fad2": [
+"<b>Elle forme le tome 4</b> (RuOpenBookRadioLiteManT4), à part du livre (tome 1, RuOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
+"<b>Он образует том 4</b> (RuOpenBookRadioLiteManT4), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы)."
+],
 "2325b8b7727c": [
 "Butée et écrou (1 de chaque)",
 "Упор и гайка (по 1)"
@@ -11710,6 +11718,10 @@
 "408ca6591063": [
 "(MR et VFO) Change la largeur de bande.",
 "(MR и VFO) Меняет ширину полосы."
+],
+"409f13ec6f85": [
+"<b>Liste des modifications</b> : publiée à part, dans le fichier EN-listofchange-OBRadio.pdf (en anglais), qui accompagne le livre. <b>Firmwares alternatifs</b> (hors famille F4HWN, compatibilités multiboot et applications) : livret à part, RuBookUVK1-K5V3-AltFw (même version que le livre).",
+"<b>Список изменений</b>: опубликован отдельно, в файле EN-listofchange-OBRadio.pdf (на английском), сопровождающем книгу. <b>Альтернативные прошивки</b> (вне семейства F4HWN, совместимость с multiboot и приложениями): отдельная брошюра, RuBookUVK1-K5V3-AltFw (та же версия, что и книга)."
 ],
 "409fd977aac4": [
 "Étalons OPEN, SHORT et LOAD (50 Ω) en SMA, deux câbles courts, un raccord SMA femelle-femelle (THRU)",
@@ -19806,6 +19818,10 @@
 "6cf2b4c5f45b": [
 "SQLSCN règle le seuil d'ouverture du scan ; SQLHYS ajoute une marge de maintien de 0 à 8 dBm (ouvre au seuil, ferme sous seuil − SQLHYS).",
 "SQLSCN задаёт порог открытия сканирования; SQLHYS добавляет запас удержания от 0 до 8 дБм (открывается на пороге, закрывается ниже порога − SQLHYS)."
+],
+"6d092a75d62f": [
+"Applications overlay (une par une) : tome 3, RuOpenBookRadioLiteOverlayT3",
+"Приложения overlay (по одному): том 3, RuOpenBookRadioLiteOverlayT3"
 ],
 "6d0b17d80444": [
 "FSK, BLU (J2B)",
@@ -31275,6 +31291,10 @@
 "Transmission",
 "Передача"
 ],
+"ace2f8864723": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, RuOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Страницы этого приложения. <b>Книга</b>: листы 1 - 64, DIY01 - DIY21, R01 и R02, благодарности (том 1, RuOpenBookRadioLiteT1). <b>Список изменений</b>: EN-listofchange-OBRadio.pdf (на английском)."
+],
 "ace4b25b263c": [
 "CTCSS / DCS numérotés dans le menu.",
 "CTCSS / DCS, пронумерованные в меню."
@@ -35423,6 +35443,10 @@
 "Tantale",
 "Танталовый"
 ],
+"c2ecec4eab32": [
+"<b>Elle forme le tome 2</b> (RuOpenBookRadioLiteUvkT2), à part du livre (tome 1, RuOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (RuOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (лист K16) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
 "c2f35c47cec6": [
 "<b><font name=\"DVM\">[</font></b> <font size=\"5.6\" color=\"#6B6B7B\">91</font>",
 "<b><font name=\"DVM\">[</font></b> <font size=\"5.6\" color=\"#6B6B7B\">91</font>"
@@ -35638,6 +35662,10 @@
 "c41516b6a50c": [
 "Kevin Hester",
 "Kevin Hester"
+],
+"c41a84bd5d59": [
+"{Lg}OpenBookRadioAIO-V7.0.PDF (poids normal ; AIO = all in one, tout en un) et {Lg}OpenBookRadioAIO-V7.0.epub (liseuses), avec les annexes et les manuels dedans ; les quatre tomes allégés {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 et LiteManT4-V7.0, chacun en PDF et en .epub ; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 pages à afficher : fiches 1, 6, 11, 12, 28, 29, 51) ; <b>tous les PDF sauf le livre en poids normal sont allégés</b>, sans « Lite » dans le nom (seul le livre allégé garde « Lite ») ; livret Overlay aussi en .epub ; livrets à part {Lg}BookUVK1-K5V3-Overlay-V… et {Lg}BookUVK1-K5V3-AltFw-V… ; fichier texte README-OBRadio.txt en 13 langues (composition du livre, noms de fichiers, découpage) ; à chaque génération, un ZIP {Lg}OpenBookRadio-V7.0.zip (livre, Lite, livrets, liste des modifications, README) et, pour le français seulement, le ZIP des sources RuOpenBookRadio-V7.0-Sources.zip ; {Lg} = Fr, En, Es… (deuxième lettre en minuscule) ; pas de date",
+"{Lg}OpenBookRadioAIO-V7.0.PDF (обычный вес; AIO = all in one, всё в одном) и {Lg}OpenBookRadioAIO-V7.0.epub (читалки), с приложениями и руководствами внутри; четыре облегчённых тома {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 и LiteManT4-V7.0, каждый в PDF и .epub; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 страницы, чтобы повесить на стену: листы 1, 6, 11, 12, 28, 29, 51); <b>все PDF, кроме книги обычного веса, облегчены</b>, без «Lite» в названии (только облегчённая книга сохраняет «Lite»); брошюра Overlay также в .epub; отдельные брошюры {Lg}BookUVK1-K5V3-Overlay-V… и {Lg}BookUVK1-K5V3-AltFw-V…; текстовый файл README-OBRadio.txt на 13 языках (состав книги, названия файлов, разделение); при каждой генерации ZIP {Lg}OpenBookRadio-V7.0.zip (книга, Lite, брошюры, список изменений, README) и, только для французского, ZIP исходных файлов FrOpenBookRadio-V7.0-Sources.zip; {Lg} = Fr, En, Es… (вторая буква строчная); без даты"
 ],
 "c41c6102f1bd": [
 "Répétition du 5, puis 0, 2, 1",
@@ -45111,6 +45139,10 @@
 "43. r.Close",
 "43. r.Close"
 ],
+"f834cd8911d0": [
+"18 fiches pour compléter le <b>Guide d'écoute radio</b> (RuOpenBookRadio).",
+"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+],
 "f8356046fc05": [
 "Couverture mondiale ; messagerie courte intégrée, propre au BeiDou",
 "Мировое покрытие; встроенный обмен короткими сообщениями, свой для BeiDou"
@@ -45274,6 +45306,10 @@
 "f921506630bb": [
 "1 : scanne l'historique · 2 : enregistre sur un canal libre · 3 : supprime · 5 : menu · 6 : close call · 8 : sauvegarde en flash",
 "1: сканирует историю · 2: сохраняет в свободный канал · 3: удаляет · 5: меню · 6: close call · 8: сохранение во флеш-память"
+],
+"f9216e034d38": [
+"5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (RuOpenBookRadio).",
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
 ],
 "f92bcb6a06d2": [
 "Madagascar",
@@ -46218,6 +46254,10 @@
 "fe5dbbcea5ce": [
 "8",
 "8"
+],
+"fe5fd63a175a": [
+"<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. Détails, versions et liens : livret des firmwares alternatifs (RuBookUVK1-K5V3-AltFw).",
+"<b>Не идут в multiboot</b>: Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK и Matoz. Они <b>заменяют всю прошивку</b>, включая multiboot: слоты остаются в памяти, но их больше нельзя выбрать, пока не перепрошить прошивку с multiboot. <b>Не проверено</b>: BD1AHN, deltafw, E25WOP. Подробности, версии и ссылки: брошюра альтернативных прошивок (RuBookUVK1-K5V3-AltFw)."
 ],
 "fe636d7e5345": [
 "<b>Programmer soi-même</b> : Arduino IDE ou PlatformIO avec les bibliothèques M5Stack ; ou UIFlow, programmation par blocs, pour débuter.",
