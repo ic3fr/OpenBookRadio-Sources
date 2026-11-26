@@ -38278,5 +38278,445 @@
 "d459a1ed0d52": [
 "35. Preset",
 "35. Preset"
+],
+"d45c3e58ea20": [
+"0A",
+"0A"
+],
+"d461a894e3e0": [
+"Il faudra ensuite y souder le contour extérieur en fil multibrin souple (chez l'auteur, à isolant noir) d'une section totale de 0,4 à 0,75 mm².",
+"А вот далее надо будет напаять на него внешний контур из многожильного гибкого провода (у автора — в чёрной изоляции) с общим сечением жил 0,4 - 0,75 мм²."
+],
+"d47757ac15b1": [
+"les fiches K01 à K18 (dont les fiches de chaque firmware) dans l'annexe UV-K1 / UV-K5 V3.",
+"листы K01 - K18 (в том числе листы каждой прошивки) в приложении UV-K1 / UV-K5 V3."
+],
+"d479532bb1e4": [
+"Signal horaire DCF77 (77,5 kHz)",
+"Сигнал времени DCF77 (77,5 кГц)"
+],
+"d4887a7bfbaf": [
+"Les firmwares modifiés se flashent : UV-K5, K5(8), K5+ avec k5prog-win (version 1.26 conseillée) ; UV-K5+ (avec port Type-C) avec k5tools.",
+"Модифицированные прошивки прошивают: UV-K5, K5(8), K5+ через k5prog-win (советуют версию 1.26); UV-K5+ (с портом Type-C) через k5tools."
+],
+"d48ab1388aeb": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (début du fichier). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Страницы этого приложения. <b>Книга</b>: листы 1 - 64, DIY01 - DIY21, R01 и R02, благодарности (начало файла). <b>Список изменений</b>: EN-listofchange-OBRadio.pdf (на английском)."
+],
+"d49006c59229": [
+"QRX",
+"QRX"
+],
+"d490204e8815": [
+"Capteur sans fil (météo, sonde)",
+"Беспроводной датчик (метео, зонд)"
+],
+"d490a3c7ad39": [
+"446,13125",
+"446,13125"
+],
+"d4937168401d": [
+"EXIT : interrompt. VFO en FM",
+"EXIT: прерывает. VFO в FM"
+],
+"d49c7562a3b8": [
+"SO-239 sur le boîtier",
+"SO-239 на корпусе"
+],
+"d49cd7648587": [
+"226, 227, 228",
+"226, 227, 228"
+],
+"d49f8423decb": [
+"ChaseMapper",
+"ChaseMapper"
+],
+"d4a0d5a59126": [
+"0*5C",
+"0*5C"
+],
+"d4a27f70fff8": [
+"Comme ROUTER mais masqué ; déprécié depuis la 2.7.11",
+"Как ROUTER, но скрытый; устарел с 2.7.11"
+],
+"d4b7ee2f9fc4": [
+"<b>Radioamateurs</b> (réseau HFLink) : exemples de canaux en USB, 3596 · 7102 · 14 109 · 28 146 kHz (liste de la région 2, à vérifier pour l'Europe sur hflink.com).",
+"<b>Радиолюбители</b> (сеть HFLink): примеры каналов в USB, 3596 · 7102 · 14 109 · 28 146 кГц (список региона 2, для Европы проверь на hflink.com)."
+],
+"d4bd60212ce6": [
+"Connecteur SO-239",
+"Разъём SO-239"
+],
+"d4ca2590420d": [
+"CW 24 890-24 915 · bande étroite 24 915-24 930 · CW/phonie 24 930-24 990",
+"CW 24 890-24 915 · узкая полоса 24 915-24 930 · CW/телефония 24 930-24 990"
+],
+"d4cf596ea7ee": [
+"TPMS EU (application des utilisateurs)",
+"TPMS EU (пользовательское приложение)"
+],
+"d4d978b0b2fa": [
+"T37-2 : 20 spires",
+"T37-2: 20 витков"
+],
+"d4ee814f2c60": [
+"Créneau de 10 min par station, lettre A à 00:00 UTC, toutes les 4 h ; phasage d'au moins 10 s puis ZCZC",
+"Слот 10 мин на станцию, буква A в 00:00 UTC, каждые 4 ч; фазирование не менее 10 с, затем ZCZC"
+],
+"d4f4639e0fbd": [
+"<b>EXIT long</b> : double veille VHF/UHF et Si4732, avec « SI » en haut à gauche de l'écran normal.",
+"<b>Долгое EXIT</b>: двойное дежурство VHF/UHF и Si4732, с «SI» вверху слева на обычном экране."
+],
+"d4f84f4165fa": [
+"Rythme",
+"Ритм"
+],
+"d4f97466b745": [
+"Tweeks : les « ping » de la nuit en VLF",
+"Твики: ночные «пинги» в VLF"
+],
+"d5034d456e4d": [
+"<b>⚠ Vérifie la version du matériel.</b> Deux versions sont en vente : <b>après le démontage</b>, regarde le numéro de version de la carte mère et suis les étapes de ta version. À gauche : <b>ancienne carte B</b>, carte mère <b>K1-V8.0 et avant</b>. À droite : <b>nouvelle carte A</b>, carte mère <b>K1-V9.0 et après</b>.",
+"<b>⚠ Проверь версию оборудования.</b> В продаже две версии: <b>после разборки</b> посмотри номер версии материнской платы и следуй шагам для своей версии. Слева: <b>старая плата B</b>, материнская плата <b>K1-V8.0 и более ранние</b>. Справа: <b>новая плата A</b>, материнская плата <b>K1-V9.0 и более поздние</b>."
+],
+"d504ad15ca46": [
+"1 : audio",
+"1: аудио"
+],
+"d5085cc16058": [
+"UV-K1 : FM (ou BLU en HF avec le Si4732) sur la fréquence du réseau, squelch bas pour ne pas rater l'appel. La radio ne décode pas le selcall.",
+"UV-K1: FM (или SSB на HF с Si4732) на частоте сети, низкий squelch, чтобы не пропустить вызов. Рация не декодирует selcall."
+],
+"d50d76779d03": [
+"Direct (partiel)",
+"Прямой (частичный)"
+],
+"d50f827a874e": [
+"UV Studio (sauvegarde et restauration)",
+"UV Studio (резервное копирование и восстановление)"
+],
+"d5155d043a8e": [
+"526",
+"526"
+],
+"d516b9cecbb3": [
+"Ajoute la liste prioritaire « MON » à toutes les listes de scan.",
+"Добавляет приоритетный список «MON» ко всем спискам сканирования."
+],
+"d52381db778d": [
+"Perce un trou de <b>6,5 mm</b> sur le dessus du boîtier, derrière la lampe, pour une embase SMA (la rondelle crantée aide à centrer).",
+"Просверли отверстие <b>6,5 мм</b> на верху корпуса, позади фонарика, для гнезда SMA (зубчатая шайба помогает отцентровать)."
+],
+"d531de4b4942": [
+"Point de levier de l'écran (flèche rouge).",
+"Точка поддевания экрана (красная стрелка)."
+],
+"d532b4349e27": [
+"Carte de modification IOTCU (Si4732 ondes courtes, AM, BLU, FM + Bluetooth), versions V1.2B et V2.0B, qui remplace la puce radio BK1080 de l'UV-K1 ou de l'UV-K18. Fiches du guide : K05 (la modification), K15 (firmware F4HWN Si4732 IOTCU) et K18 (module Bluetooth).",
+"Плата модификации IOTCU (Si4732 короткие волны, AM, SSB, FM + Bluetooth), версии V1.2B и V2.0B, заменяющая радиомикросхему BK1080 в UV-K1 или UV-K18. Листы руководства: K05 (модификация), K15 (прошивка F4HWN Si4732 IOTCU) и K18 (модуль Bluetooth)."
+],
+"d536e555cb54": [
+"CS3B",
+"CS3B"
+],
+"d536f567865a": [
+"PVC Ø 20 à 32 mm, 4 à 6 cm, ou boîte de pellicule",
+"ПВХ Ø 20 - 32 мм, 4 - 6 см, или коробочка от фотоплёнки"
+],
+"d53df6f7b98a": [
+"Mise en marche de la correction automatique de la fréquence de réception.",
+"Включение автоматической подстройки частоты приёма."
+],
+"d53f7b666cd1": [
+"Délai après la fin de la trame (obsolète)",
+"Задержка после конца кадра (устарело)"
+],
+"d5464f9eb661": [
+"<b>Pour écouter</b> : le CTCSS est masqué par le squelch ; si tu n'entends rien alors que le S-mètre bouge, désactive le ton à la réception ou utilise la touche de moniteur (fiche 2).",
+"<b>Чтобы слушать</b>: CTCSS — скрытый squelch; если ты ничего не слышишь, хотя S-метр движется, выключи тон на приём или воспользуйся клавишей монитора (лист 2)."
+],
+"d54ad009d179": [
+"76",
+"76"
+],
+"d54ebe7d252b": [
+"2 × L1, Ø 5 mm au plus",
+"2 × L1, не более Ø 5 мм"
+],
+"d54f3a8b3b0d": [
+"Robby69400 ; Gogu-Qs ; NR7Y",
+"Robby69400; Gogu-Qs; NR7Y"
+],
+"d551e4b8f068": [
+"<b>Sauvegarde de la calibration tout de suite après le premier flash.</b> Elle est propre à ta radio et se restaure avant de revenir au firmware d'origine.",
+"<b>Резервная копия калибровки сразу после первой прошивки.</b> Она своя для твоей рации и восстанавливается перед возвратом к оригинальной прошивке."
+],
+"d55ae1eab42c": [
+"Choisit un préréglage.",
+"Выбирает пресет."
+],
+"d55c68dc3c3a": [
+"Réception et bonnes pratiques",
+"Приём и хорошие практики"
+],
+"d55c750479c2": [
+"De la sonde à tes données",
+"От зонда к твоим данным"
+],
+"d55d795f810a": [
+"Chiffres 1124 à 1981 Hz, répétition 2110 Hz",
+"Цифры 1124 - 1981 Гц, повтор 2110 Гц"
+],
+"d560359f6e3a": [
+"auto_rx, SondeHub : Mark Jessop (VK5QI)",
+"auto_rx, SondeHub: Mark Jessop (VK5QI)"
+],
+"d5633342c132": [
+"Les bandes 70 cm, 23 cm et 60 m sont en usage secondaire dans une grande partie de la région 3 : le droit de les utiliser varie beaucoup.",
+"Диапазоны 70 см, 23 см и 60 м имеют вторичное использование в большей части региона 3: право ими пользоваться сильно различается."
+],
+"d565b7a7175b": [
+"Mémoire flash externe",
+"Внешняя флеш-память"
+],
+"d57bf4f5c6cc": [
+"double blindage ; une liaison par boucle",
+"двойное экранирование; связь через петлю"
+],
+"d5823417f3fc": [
+"<b>Pas de 8,33 kHz</b> : depuis 2018, beaucoup de canaux ont ce pas. Le nom du canal n'est pas la fréquence exacte : règle l'UV-K1 au plus proche (pas de 6,25 kHz), méthode ci-dessous.",
+"<b>Шаг 8,33 кГц</b>: с 2018 года у многих каналов такой шаг. Название канала — не точная частота: настрой UV-K1 как можно ближе (шаг 6,25 кГц), метод ниже."
+],
+"d58490c3dac5": [
+"Transmets plus lentement",
+"Передавай медленнее"
+],
+"d58495146cb1": [
+"80 m",
+"80 m"
+],
+"d585da0e8fa1": [
+"Spectre : CTCSS / DCS reçu affiché sous le nom ; corrigé : changement de liste, de bande ou de plage pendant une réception ; chaque liste ou bande retrouve sa modulation d'origine après un changement ; corrigé : lecture du niveau en dBm en réception.",
+"Спектр: принятый CTCSS / DCS показывается под названием; исправлено: смена списка, диапазона или промежутка во время приёма; каждый список или диапазон возвращает свою исходную модуляцию после смены; исправлено: чтение уровня в дБм на приёме."
+],
+"d593ce9fdddb": [
+"2 s à 3 min selon vitesse et manœuvres",
+"От 2 с до 3 мин в зависимости от скорости и манёвров"
+],
+"d5abe5183147": [
+"Santé, besoin urgent",
+"Здоровье, срочная потребность"
+],
+"d5ac812b1911": [
+"* : vue",
+"*: вид"
+],
+"d5bf76a36c2e": [
+"01 à 24, ALL, MIX (plusieurs listes)",
+"01 - 24, ALL, MIX (несколько списков)"
+],
+"d5c3bba6403d": [
+"Fiche 26",
+"Лист 26"
+],
+"d5c63691b84a": [
+"États-Unis, Canada, Mexique, Brésil, Argentine, Hawaï, Antilles françaises, Guyane",
+"США, Канада, Мексика, Бразилия, Аргентина, Гавайи, Французские Антильские острова, Гвиана"
+],
+"d5c744977f1a": [
+"50,15",
+"50,15"
+],
+"d5ca047deb5e": [
+"Seuls les sujets traités dans cette annexe sont repris ; l'index complet est dans le livre.",
+"Здесь даны только темы, рассмотренные в этом приложении; полный указатель — в книге."
+],
+"d5d810733df5": [
+"Mot de jargon",
+"Жаргонное слово"
+],
+"d5d8c87d2209": [
+"Écriture",
+"Запись"
+],
+"d5dbd4330df6": [
+"Touches de commande",
+"Клавиши управления"
+],
+"d5ee617fe2cd": [
+"&lt; 20 mW à 5 W",
+"&lt; 20 мВт - 5 Вт"
+],
+"d5f12cd48731": [
+"FT140-61, FT240-61",
+"FT140-61, FT240-61"
+],
+"d5f67fa3d24f": [
+"80 m, 40 m (2e harmonique), 20 m, 15 m",
+"80 м, 40 м (2-я гармоника), 20 м, 15 м"
+],
+"d5fa3c1bd847": [
+"Envoie du Morse avec un manipulateur ou un paddle passif sur l'USB-C (fiches 51 et DIY18)",
+"Отправляет морзянку манипулятором или пассивным paddle через USB-C (листы 51 и DIY18)"
+],
+"d608d893f1ab": [
+"nylon, polyamide et plastique en fil pour l'imprimante 3D ;",
+"капрон, нейлон и пластик в нитях для 3D-принтера;"
+],
+"d619f10927e2": [
+"Fin de transmission, je reste à l'écoute",
+"Конец передачи, остаюсь на приёме"
+],
+"d62c41e49c6d": [
+"<b>.bin</b> (selon le projet)",
+"<b>.bin</b> (в зависимости от проекта)"
+],
+"d62d39f9a3a4": [
+"Gain d'environ 46 (33 dB) pour le son ; gain 1 pour le continu, la sortie reste à 4,5 V",
+"Усиление около 46 (33 дБ) для звука; усиление 1 для постоянного тока, выход остаётся на 4,5 В"
+],
+"d62e9d271c6b": [
+"POWERSAVE",
+"POWERSAVE"
+],
+"d632a2e05bd1": [
+"Puissance limitée, appareils agréés",
+"Ограниченная мощность, сертифицированные устройства"
+],
+"d6344b26f9b0": [
+"Étiquettes derrière la batterie : UV-K5 V3 (à gauche) et UV-K1 (à droite). Photos du manuel d'origine.",
+"Этикетки под батареей: UV-K5 V3 (слева) и UV-K1 (справа). Фото из оригинального руководства."
+],
+"d636a5b6bdc2": [
+"Étain sans plomb (SAC, SnCu)",
+"Бессвинцовый припой (SAC, SnCu)"
+],
+"d6371d364f11": [
+"13 cm",
+"13 cm"
+],
+"d6386f4d021b": [
+"ASN / DSC : appel sélectif numérique sur le canal 70",
+"ЦИВ / DSC: цифровой избирательный вызов на канале 70"
+],
+"d63a5d158f2e": [
+"Émission et réception du Morse dans une seule application : texte tapé envoyé en CW, vitesse en mots par minute.",
+"Передача и приём морзянки в одном приложении: напечатанный текст отправляется в CW, скорость в словах в минуту."
+],
+"d63b8fa47003": [
+"Décode les radiosondes MRZ-N1 / MP3-H1 : identifiant, position, altitude, température, humidité, vitesse et cap (fiche 22)",
+"Декодирует радиозонды MRZ-N1 / MP3-H1: идентификатор, позиция, высота, температура, влажность, скорость и курс (лист 22)"
+],
+"d63ccb4b1f16": [
+"3. <b>F + 5</b> : le spectre s'ouvre directement sur cette plage (sinon, appui long sur * SCAN lance un balayage classique de la plage).",
+"3. <b>F + 5</b>: спектр открывается сразу на этом диапазоне (иначе долгое нажатие * SCAN запускает классическую развёртку диапазона)."
+],
+"d63faf3cec57": [
+"esp32-si4732",
+"esp32-si4732"
+],
+"d6403ccee04a": [
+"Écouter avec l'UV-K1 / UV-K5 V3 et la clé SDR",
+"Слушать с UV-K1 / UV-K5 V3 и SDR-донглом"
+],
+"d640550555e3": [
+"Appui long",
+"Долгое нажатие"
+],
+"d6495c88977c": [
+"<b>Le signal.</b> Les satellites météo russes Meteor-M envoient leurs images en numérique : une modulation de phase à quatre états (QPSK), 72 000 symboles par seconde, sur environ 120 kHz de large. <b>Waterfall.</b> Un bloc plein aux bords arrondis qui glisse lentement pendant le passage (effet Doppler) ; à l'oreille, un simple souffle. Sur 137,9 ou 137,1 MHz, décodé avec SatDump (fiche 42).",
+"<b>Сигнал.</b> Российские метеоспутники «Метеор-М» отправляют свои изображения в цифровом виде: четырёхпозиционная фазовая модуляция (QPSK), 72 000 символов в секунду, шириной около 120 кГц. <b>Водопад.</b> Сплошной блок со скруглёнными краями, медленно скользящий во время пролёта (эффект Доплера); на слух — просто шум. На 137,9 или 137,1 МГц, декодируется SatDump (лист 42)."
+],
+"d65467e204e0": [
+"Images géostationnaires",
+"Геостационарные изображения"
+],
+"d6579e963540": [
+"Analyses de surface (isobares, fronts), prévisions à 24, 48, 72 et 96 h.",
+"Приземные анализы (изобары, фронты), прогнозы на 24, 48, 72 и 96 ч."
+],
+"d65a6dac5854": [
+"1 / R = 1 / R1 + 1 / R2 + ... (deux : R1 × R2 / (R1 + R2))",
+"1 / R = 1 / R1 + 1 / R2 + ... (для двух: R1 × R2 / (R1 + R2))"
+],
+"d65d506761a0": [
+"Dans des cas exceptionnels, seulement en cas de danger immédiat pour la vie et la santé, et faute d'autre moyen de communication, on peut lancer un signal de détresse SOS ou MAYDAY.",
+"В исключительных случаях, только при непосредственной угрозе жизни и здоровью и при отсутствии другого средства связи, можно подать сигнал бедствия SOS или MAYDAY."
+],
+"d65ffabb25b6": [
+"Envoie l'entrée au VFO en mode fréquence, avec sa modulation, sa bande passante et son code, et ferme le scanner.",
+"Отправляет запись в VFO в режиме частоты, с её модуляцией, полосой и кодом, и закрывает сканер."
+],
+"d666f118b327": [
+"<b>Long</b> : mode inverse, les fréquences de réception et d'émission sont échangées (R s'affiche à côté de la largeur de bande). <b>F + très long</b> : randomiseur de fréquence et de puissance (r s'affiche) ; PTT avec F actif et randomiseur en marche : émission micro coupé.",
+"<b>Долго</b>: реверсный режим, частоты приёма и передачи меняются местами (R показывается рядом с шириной полосы). <b>F + очень долго</b>: рандомизатор частоты и мощности (показывается r); PTT с активным F и включённым рандомизатором: передача с выключенным микрофоном."
+],
+"d673d9410121": [
+"ACS",
+"ACS"
+],
+"d67a0d10c646": [
+"<b>Appel sélectif</b> : tu composes l'identifiant d'une radio ; seule celle qui porte cet identifiant réagit (sonnerie, réponse). Les autres l'entendent, mais ne font rien.",
+"<b>Избирательный вызов</b>: ты набираешь идентификатор рации; реагирует только та, у которой этот идентификатор (звонок, ответ). Другие его слышат, но ничего не делают."
+],
+"d67e728419a4": [
+"OFF ou une tonalité, séparément pour la réception et l'émission ; remplace un code DCS dans le même sens.",
+"OFF или тон, отдельно для приёма и передачи; заменяет код DCS в том же направлении."
+],
+"d684f80bb737": [
+"Usage normal avec le téléphone (par défaut)",
+"Обычное использование с телефоном (по умолчанию)"
+],
+"d69b4ae41948": [
+"STANAG 4285",
+"STANAG 4285"
+],
+"d6a507ae59c0": [
+"26,965 MHz",
+"26,965 MHz"
+],
+"d6a50e7f728d": [
+"Les outils web dialoguent avec la radio par WebSerial, qui ne fonctionne que dans certains navigateurs récents.",
+"Веб-инструменты общаются с рацией через WebSerial, который работает только в некоторых новых браузерах."
+],
+"d6a55d645ad8": [
+"Température 18 °C, point de rosée 12 °C",
+"Температура 18 °C, точка росы 12 °C"
+],
+"d6ac022931a6": [
+"Mike",
+"Mike"
+],
+"d6ac2a9b3eab": [
+"-107",
+"-107"
+],
+"d6ae0202a42b": [
+"Ondes courtes, fréquences militaires",
+"Короткие волны, военные частоты"
+],
+"d6b04a8e4bd0": [
+"869,525 MHz",
+"869,525 MHz"
+],
+"d6b060a763a2": [
+"Il n'existe pas de fréquences de détresse universelles. Il y a des fréquences maritimes, fluviales, de secours en montagne, etc., qui changent selon la région et le pays. Avant de partir dans une région, renseigne-toi au moins sur ses fréquences de secours. Il existe aussi des fréquences d'appel courantes où l'on a plus de chances d'être entendu : 433,500, fréquence d'appel de la bande 70 cm ; 446,09375, fréquence d'appel PMR ; 145,500, fréquence d'appel des radioamateurs (pour les radioamateurs licenciés). Elles peuvent aussi varier selon la région. Ne les occupe pas pour de longues conversations : on peut toujours s'y contacter, puis passer d'un commun accord sur une autre fréquence.",
+"Универсальных частот бедствия не существует. Есть морские, речные, горноспасательные частоты и т. д., которые меняются в зависимости от региона и страны. Прежде чем отправляться в регион, узнай хотя бы его спасательные частоты. Есть также распространённые вызывные частоты, где больше шансов быть услышанным: 433,500 — вызывная частота диапазона 70 см; 446,09375 — вызывная частота PMR; 145,500 — вызывная частота радиолюбителей (для лицензированных радиолюбителей). Они тоже могут различаться в зависимости от региона. Не занимай их долгими разговорами: на них всегда можно связаться, а затем по взаимному согласию перейти на другую частоту."
+],
+"d6ba71b5f6cd": [
+"Réception de 3 à 30 MHz",
+"Приём от 3 до 30 МГц"
+],
+"d6c81010612a": [
+"0x02",
+"0x02"
+],
+"d6cb3c525aaf": [
+"<b>Elle fait partie du même fichier que le livre</b>, à la suite du livre, et a sa propre numérotation de pages et sa propre version (en bas de page). On peut la découper pour l'imprimer ou l'emporter seule : elle commence à sa page de titre et finit à sa 4e de couverture (tableau « Les parties de ce fichier », dans le sommaire du livre).",
+"<b>Оно входит в тот же файл, что и книга</b>, после книги, и имеет собственную нумерацию страниц и собственную версию (внизу страницы). Его можно отделить, чтобы распечатать или взять с собой отдельно: оно начинается с собственной титульной страницы и заканчивается собственной четвёртой страницей обложки (таблица «Части этого файла» в содержании книги)."
+],
+"d6d3ab59cbf4": [
+"5900 - 6200",
+"5900 - 6200"
 ]
 }
