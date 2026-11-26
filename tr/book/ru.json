@@ -41358,5 +41358,445 @@
 "e528d55549f3": [
 "<b>3. Apporter l'étain</b> sur la pièce chaude, pas sur la panne ; il doit couler tout seul autour de la patte.",
 "<b>3. Подавать припой</b> на горячую деталь, а не на жало; он должен сам растечься вокруг вывода."
+],
+"e52a076baeb9": [
+"CARRIER 2 à 3 s",
+"CARRIER 2 - 3 с"
+],
+"e532ec3e6d6d": [
+"12,7 / 7,7 / 4,8",
+"12,7 / 7,7 / 4,8"
+],
+"e5372a8c453f": [
+"Reflasher avec UV Studio en mode DFU (fiche K03)",
+"Перепрошить через UV Studio в режиме DFU (лист K03)"
+],
+"e53b87b2dafa": [
+"Police de l'interface et des chiffres",
+"Шрифт интерфейса и цифр"
+],
+"e544b9b72088": [
+"150 Hz",
+"150 Hz"
+],
+"e546c0e227c3": [
+"Tension de référence Vréf = 4,5 V (le milieu de la pile)",
+"Опорное напряжение Vоп = 4,5 В (середина батареи)"
+],
+"e54a02d81cb1": [
+"Élément",
+"Элемент"
+],
+"e5512c4299db": [
+"CW KEY INPUT",
+"CW KEY INPUT"
+],
+"e55472a8baaf": [
+"Pour le transport, les directeurs de la « Iolka » se replient le long du boom, et la longueur totale des pièces repliées est un peu inférieure à celle de l'antenne repliée, ce qui permet de les porter dans le même étui, en augmentant à peine l'encombrement total (épaisseur et largeur) de l'ensemble.",
+"Для транспортировки директора «Ёлки» складываются вдоль бума, и общая длина сложенных деталей несколько меньше, чем длина сложенной антенны, что позволяет носить их в одном чехле-подсумке, лишь ненамного увеличив общий габарит (толщина - ширина) комплекта."
+],
+"e56017a58840": [
+"LM317 sur radiateur ; R1 = 240 Ω ; R2 = 2 kΩ + ajustable 500 Ω",
+"LM317 на радиаторе; R1 = 240 Ом; R2 = 2 кОм + подстроечный 500 Ом"
+],
+"e569e2dd90fd": [
+"Fin de message",
+"Конец сообщения"
+],
+"e56c19ac07bc": [
+"Occupé, attends",
+"Занято, жди"
+],
+"e56dc37d930e": [
+"VHF canal 70",
+"VHF канал 70"
+],
+"e570842502d7": [
+"Passe en mode historique : affiche les fréquences reçues, les canaux, le code et la durée en secondes.",
+"Переходит в режим истории: показывает принятые частоты, каналы, код и длительность в секундах."
+],
+"e570d1b491d2": [
+"402.00000 – 403.60000",
+"402.00000 – 403.60000"
+],
+"e571a4d41657": [
+"Notes personnelles (matériel, canal, réglages de ton réseau local)",
+"Личные заметки (оборудование, канал, настройки твоей местной сети)"
+],
+"e57386141ecf": [
+"F : efface",
+"F: стирает"
+],
+"e57b01ad2c76": [
+"Fusible",
+"Предохранитель"
+],
+"e581f3dd0c02": [
+"Squelch numérique codé (DCS) : le squelch ne s'ouvre qu'à la réception de ce code. FM seulement.",
+"Цифровой кодированный squelch (DCS): squelch открывается только при приёме этого кода. Только FM."
+],
+"e58724901585": [
+"<b><font name=\"DVM\">9</font></b> <font size=\"5.6\" color=\"#6B6B7B\">57</font>",
+"<b><font name=\"DVM\">9</font></b> <font size=\"5.6\" color=\"#6B6B7B\">57</font>"
+],
+"e58e5b1bb75b": [
+"Les trois niveaux d'appel vocal (dits trois fois)",
+"Три уровня голосового вызова (произносят трижды)"
+],
+"e59127bb2370": [
+"<b>1. Flasher le firmware modifié.</b>",
+"<b>1. Прошить модифицированную прошивку.</b>"
+],
+"e5913bb6a817": [
+"6. Réglages gardés à la sortie",
+"6. Настройки, сохраняемые при выходе"
+],
+"e59bb073f8ce": [
+"<b>Zones critiques</b> : les véhicules et avions doivent rester derrière les points d'attente, car ils réfléchissent les faisceaux et les déforment.",
+"<b>Критические зоны</b>: транспортные средства и самолёты должны оставаться за местами ожидания, потому что они отражают лучи и искажают их."
+],
+"e5a27763016d": [
+"Réglages fins en mode spectre (touche MENU)",
+"Точные настройки в режиме спектра (клавиша MENU)"
+],
+"e5b39f9b0627": [
+"Modulation en émission (préréglage du registre Tx3k). 0 : origine ; 1 : réduite (optimal) ; 2, 3 : augmentée, avec risque de sifflement et de claquement du silencieux chez le correspondant. En cas de problème, mets les points 30 et 31 à 1, redémarre la radio, puis remets à 0.",
+"Модуляция на передачу (пресет регистра Tx3k). 0: оригинал; 1: уменьшенная (оптимально); 2, 3: увеличенная, с риском свиста и щелчков squelch у корреспондента. В случае проблем поставь пункты 30 и 31 на 1, перезапусти рацию, затем верни на 0."
+],
+"e5bd88a99a0b": [
+"~316 Hz",
+"~316 Hz"
+],
+"e5bf96a40c49": [
+"<b>ACARS-APRS-Apps.zip</b> : ACARS RX, fixé sur 131,725 MHz en AM, et le jeu d'applications APRS Edit / RX / TX / Digi correspondant. APRS RX utilise la fréquence enregistrée dans APRS Edit ; APRS TX et APRS Digi utilisent sa fréquence et sa puissance d'émission enregistrées, sans changer le VFO de la radio ;",
+"<b>ACARS-APRS-Apps.zip</b>: ACARS RX, зафиксированный на 131,725 МГц в AM, и соответствующий набор приложений APRS Edit / RX / TX / Digi. APRS RX использует частоту, сохранённую в APRS Edit; APRS TX и APRS Digi используют его сохранённые частоту и мощность передачи, не меняя VFO рации;"
+],
+"e5c06f1c939e": [
+"Portage commun UV-K1 / UV-K5 V3 sur PY32F071, support de la carte, pilotes et travail sur la flash SPI externe et les réglages.",
+"Совместный перенос UV-K1 / UV-K5 V3 на PY32F071, поддержка платы, драйверы и работа с внешней SPI-флеш-памятью и настройками."
+],
+"e5c34aee74a0": [
+"19 m",
+"19 m"
+],
+"e5cb7e979b50": [
+":  \"  '  @",
+":  \"  '  @"
+],
+"e5ce501b4fb1": [
+"4X",
+"4X"
+],
+"e5d20d45f994": [
+"196 mm",
+"196 mm"
+],
+"e5e1ee18861a": [
+"<b>Fenêtres de veille</b> : un exemple simple, une écoute de 10 minutes à heures fixes (par exemple 8 h, 12 h et 18 h). Hors fenêtre, on économise la batterie (fiche DIY16). Si personne ne répond, on retente à la fenêtre suivante, puis on passe au niveau d'après.",
+"<b>Окна дежурства</b>: простой пример — прослушивание 10 минут в определённое время (например, в 8, 12 и 18 ч). Вне окна экономят батарею (лист DIY16). Если никто не отвечает, повторяют в следующем окне, затем переходят на следующий уровень."
+],
+"e5e221e33f34": [
+"Dans l'historique (9 dans le scanner, ou action HISTORY), touche * (MESSAGES, puis POCSAG) ; ou action MESSAGES",
+"В истории (9 в сканере или действие HISTORY), клавиша * (MESSAGES, затем POCSAG); или действие MESSAGES"
+],
+"e5e7b96fd21d": [
+"2 / F puis 2 : vitesse",
+"2 / F, затем 2: скорость"
+],
+"e5f03eb7fc01": [
+"encoche : repère de la patte 1",
+"выемка: отметка вывода 1"
+],
+"e5f0e2a32cdd": [
+"Menu RxMode = FULL WATCH ou ML WATCH ; canaux prioritaires PRICH1 à PRICH4 (F + 1 à F + 4)",
+"Меню RxMode = FULL WATCH или ML WATCH; приоритетные каналы PRICH1 - PRICH4 (F + 1 - F + 4)"
+],
+"e5f1e183d835": [
+"Quand",
+"Когда"
+],
+"e5f809afbbc4": [
+"10 à 40 Hz · 18 à 25 Hz",
+"10 - 40 Гц · 18 - 25 Гц"
+],
+"e5f851ec81af": [
+"Guide détaillé",
+"Подробное руководство"
+],
+"e5f95b0de4ac": [
+"<b>Pas d'émission avec l'UV-K1 ou l'UV-K5 V3 sur ces services.</b> Ces radios savent émettre bien au-delà des bandes radioamateur avec un firmware déverrouillé, mais <b>ce ne sont pas des appareils agréés</b> pour la PMR446, la CB ou les bandes marine et aviation. Avec elles, n'émets que sur les bandes radioamateur et avec un indicatif. Pour les bandes libres, utilise un appareil prévu pour elles.",
+"<b>Никакой передачи с UV-K1 или UV-K5 V3 в этих службах.</b> Эти рации умеют передавать далеко за пределами любительских диапазонов с разблокированной прошивкой, но <b>они не являются сертифицированными устройствами</b> для PMR446, CB или морских и авиационных диапазонов. С ними передавай только на любительских диапазонах и с позывным. Для свободных диапазонов используй устройство, предназначенное для них."
+],
+"e604162f9cfe": [
+"Tourne C1 lentement : chaque station apparaît sur un point précis. Prévois plusieurs prises sur la bobine (5, 10, 15 et 20 tours) et essaie-les pour trouver le meilleur compromis entre volume et sélectivité.",
+"Медленно вращай C1: каждая станция появляется в определённой точке. Предусмотри несколько отводов на катушке (5, 10, 15 и 20 витков) и попробуй их, чтобы найти лучший компромисс между громкостью и избирательностью."
+],
+"e605f79b8319": [
+"Capteurs sans fil : rtl_433",
+"Беспроводные датчики: rtl_433"
+],
+"e614812246a9": [
+"VFO A/B",
+"VFO A/B"
+],
+"e625ed10d3d0": [
+"Tokyo VOLMET (Japon)",
+"Tokyo VOLMET (Япония)"
+],
+"e626fb82bf16": [
+"433,92 MHz en Europe (315 MHz en Amérique du Nord et en Asie)",
+"433,92 МГц в Европе (315 МГц в Северной Америке и Азии)"
+],
+"e62972fe9b3e": [
+"Météo et infos d'un aérodrome en boucle : piste en service, vent, visibilité, nuages, température, QNH. Identifié par une lettre (Alpha, Bravo...).",
+"Погода и информация аэродрома по кругу: рабочая ВПП, ветер, видимость, облака, температура, QNH. Обозначается буквой (Alpha, Bravo...)."
+],
+"e634d2f87dea": [
+"F puis 5 long",
+"F, затем долгое 5"
+],
+"e6385f365fee": [
+"<b>Sécurité.</b> Un gros condensateur reste chargé après l'arrêt : jusqu'à 400 V dans une alimentation à découpage, 300 V dans un flash photo. Décharge-le avec une résistance de 1 à 10 kΩ de quelques watts tenue par une pince isolée, jamais avec un tournevis. Ne touche jamais un condensateur de micro-ondes ou de télévision à tube.",
+"<b>Безопасность.</b> Большой конденсатор остаётся заряженным после выключения: до 400 В в импульсном блоке питания, 300 В в фотовспышке. Разряжай его резистором 1 - 10 кОм на несколько ватт, зажатым изолированным зажимом, никогда — отвёрткой. Никогда не касайся конденсатора микроволновой печи или кинескопного телевизора."
+],
+"e639991e9674": [
+"Le bloc tenu sur la tranche, prise SMA en place.",
+"Блок, поставленный на ребро, гнездо SMA на месте."
+],
+"e64b543c72b7": [
+"Noms de fichiers",
+"Названия файлов"
+],
+"e652cd84c985": [
+"Pour regarder une bande précise (par exemple 446,000 à 446,200 MHz pour la PMR446), le spectre peut utiliser la plage de balayage du VFO :",
+"Чтобы посмотреть определённый диапазон (например, 446,000 - 446,200 МГц для PMR446), спектр может использовать диапазон развёртки VFO:"
+],
+"e65892d2f72b": [
+"EU_N_868",
+"EU_N_868"
+],
+"e65cf83d6776": [
+"Imprime toutes les pièces, y compris les quatre supports d'aimants en porte-à-faux. Les hauteurs des capots varient selon l'imprimante : essaie-les avant de coller. La base de 19,5 mm de haut loge des pièces de 1 centime d'euro (20,5 mm pour des cents américains) comme lest.",
+"Распечатай все детали, включая четыре консольных держателя магнитов. Высота крышек различается в зависимости от принтера: примерь их, прежде чем клеить. Основание высотой 19,5 мм вмещает монеты по 1 евроценту (20,5 мм для американских центов) как балласт."
+],
+"e65e69cd99d0": [
+"(MR et VFO) Active ou coupe le rétroéclairage permanent.",
+"(MR и VFO) Включает или выключает постоянную подсветку."
+],
+"e661662225c7": [
+"Entre dans la radio FM / la quitte.",
+"Вход в FM-радио / выход из него."
+],
+"e66a8c1021d2": [
+"Aide à la navigation (AtoN) : bouée, balise, y compris virtuelle",
+"Средство навигации (AtoN): буй, маяк, в том числе виртуальный"
+],
+"e674ff7383d8": [
+"AIS, positions des navires",
+"AIS, позиции судов"
+],
+"e677afe154ea": [
+"RTTY et NAVTEX proches",
+"Близкие RTTY и NAVTEX"
+],
+"e680ff3c131e": [
+"Sifflement en paquets de 1 à 2 secondes",
+"Свист пакетами по 1 - 2 секунды"
+],
+"e6873c3e6319": [
+"Fonction de l'appui long sur la touche M.",
+"Функция долгого нажатия клавиши M."
+],
+"e68bd208c16d": [
+"BPC (Chine)",
+"BPC (Китай)"
+],
+"e6949f827458": [
+"Reprend l'application radio FM pour piloter le récepteur Si4732 ajouté par modification (fiches K05 et K15) : AM et ondes courtes. Sur une radio non modifiée, elle affiche un code d'erreur.",
+"Берёт за основу FM-радиоприложение, чтобы управлять приёмником Si4732, добавленным модификацией (листы K05 и K15): AM и короткие волны. На немодифицированной рации оно показывает код ошибки."
+],
+"e695e819adaa": [
+"CTCSS, DCS, sous-tons, squelch à tonalité",
+"CTCSS, DCS, субтоны, тональный squelch"
+],
+"e69767118f84": [
+"•••—•—",
+"•••—•—"
+],
+"e69895af7b37": [
+"235 mm",
+"235 mm"
+],
+"e698e5304bd1": [
+"4. Choisis un emplacement avec <b>Up</b> / <b>Down</b> et appuie sur <b>M</b>. La radio demande <b>Restore slot N?</b> (ou <b>Restore Main?</b>). Appuie encore sur <b>M</b> pour confirmer.",
+"4. Выбери слот через <b>Up</b> / <b>Down</b> и нажми <b>M</b>. Рация спрашивает <b>Restore slot N?</b> (или <b>Restore Main?</b>). Ещё раз нажми <b>M</b>, чтобы подтвердить."
+],
+"e69b7d1358e2": [
+"Capteurs, montres, balises (beacons), traceurs, nœuds Meshtastic et MeshCore (fiches 24 et 25)",
+"Датчики, часы, маяки (beacons), трекеры, узлы Meshtastic и MeshCore (листы 24 и 25)"
+],
+"e69c004c2c8c": [
+"Olivia",
+"Olivia"
+],
+"e69f20e9f683": [
+"F",
+"F"
+],
+"e6a0f63bd763": [
+"Récepteur HF en AM ou BLU, dipôle ; réseau e-Callisto pour comparer",
+"HF-приёмник в AM или SSB, диполь; сеть e-Callisto для сравнения"
+],
+"e6a134ba8db3": [
+"Fichiers pour l'impression 3D (STL) : Tripod V2 complect.rar. Comme on le voit sur la photo, cette variante demande en plus des tubes aluminium de 8 mm ; la longueur des morceaux (il en faut 6 dans cette variante) se choisit selon la commodité de rangement dans l'étui avec l'antenne, en général 40 à 45 cm. Comment s'assemble l'ensemble n'est pas difficile à comprendre en regardant la photo, ou la vidéo de l'antenne elle-même (la vidéo montre justement cette variante d'ensemble de fixation et d'élévation) : youtu.be/zJf6NAx0lh0",
+"Файлы для 3D-печати (STL): Tripod V2 complect.rar. К этому варианту, как видно на фото, потребуются ещё трубки 8 мм из алюминия; длину отрезков (их в этом варианте нужно 6 шт.) выбираете по удобству укладки в чехол с антенной, обычно это 40 - 45 см. Как собирается вся конструкция — несложно понять из вида на фото или из видео про саму антенну (на видео именно этот вариант узла крепления и элевации): youtu.be/zJf6NAx0lh0"
+],
+"e6a79d3381d0": [
+"3,330 · 7,850 · 14,670 MHz",
+"3,330 · 7,850 · 14,670 MHz"
+],
+"e6ad8fe0daf1": [
+"Les deux appareils",
+"Оба устройства"
+],
+"e6c612738b2e": [
+"C4FM / System Fusion",
+"C4FM / System Fusion"
+],
+"e6c6bd8654ec": [
+"« Prochaine écoute à 18 h, PMR canal 1 puis 145,500 »",
+"«Следующее прослушивание в 18 ч, PMR канал 1, затем 145,500»"
+],
+"e6c830cf16e6": [
+"<b>Le signal.</b> Chaque éclair est un émetteur très puissant qui couvre toutes les fréquences à la fois. En ondes moyennes et courtes, on entend des orages à des milliers de kilomètres, surtout l'été et sur les bandes basses. <b>Waterfall.</b> Des traits horizontaux sur toute la largeur, irréguliers ; des craquements secs à l'oreille. Le limiteur de bruit (NB) aide un peu, une antenne boucle davantage (fiche 1).",
+"<b>Сигнал.</b> Каждая молния — очень мощный передатчик, покрывающий все частоты одновременно. На средних и коротких волнах слышны грозы за тысячи километров, особенно летом и на низких диапазонах. <b>Водопад.</b> Неровные горизонтальные черты во всю ширину; на слух — сухой треск. Ограничитель шума (NB) немного помогает, рамочная антенна — больше (лист 1)."
+],
+"e6c834928313": [
+"Oscillateur, temporisation",
+"Генератор, выдержка времени"
+],
+"e6cce06d19cc": [
+"545 pF",
+"545 pF"
+],
+"e6d5fffa2136": [
+"readsb ou dump1090 (dont la variante dump1090-fa) pour décoder, tar1090 pour la carte web",
+"readsb или dump1090 (в том числе вариант dump1090-fa) для декодирования, tar1090 для веб-карты"
+],
+"e6d8caaa43f0": [
+"Saute la fréquence pendant le balayage.",
+"Пропускает частоту во время развёртки."
+],
+"e6da4b0a82b1": [
+"Synchronisation des bits : 200 bits en MF/HF, 20 bits en VHF",
+"Синхронизация битов: 200 бит на MF/HF, 20 бит на VHF"
+],
+"e6e332a6e49e": [
+"Lna",
+"Lna"
+],
+"e6e70e8240e8": [
+"* : FSK / OOK / AUTO",
+"*: FSK / OOK / AUTO"
+],
+"e6ef7e140de2": [
+"Après un flash v7, menus vides ou caractères manquants",
+"После прошивки v7 меню пустые или не хватает символов"
+],
+"e6f68449c9ff": [
+"Balises de filets de pêche, liaisons militaires, radiodiffusion hors bande : l'IARU les recense",
+"Маяки рыболовных сетей, военная связь, вещание вне диапазона: IARU их учитывает"
+],
+"e6f74407f1e5": [
+"Q de 50 à 200 pour une bonne bobine à air ; plus Q est grand, plus le circuit est sélectif",
+"Q от 50 до 200 для хорошей воздушной катушки; чем больше Q, тем избирательнее контур"
+],
+"e6f886db9466": [
+"ferme le haut du tube",
+"закрывает верх трубы"
+],
+"e6f99930db3f": [
+"40. Sat",
+"40. Sat"
+],
+"e6ff4d999c2a": [
+"Attraper à coup sûr une émission très brève (télécommande, capteur, rafale de données)",
+"Наверняка поймать очень короткую передачу (пульт, датчик, пакет данных)"
+],
+"e70cc9ade529": [
+"ATS Mini V4 (Si4732 + ESP32-S3)<br/>fiche DIY15",
+"ATS Mini V4 (Si4732 + ESP32-S3)<br/>лист DIY15"
+],
+"e71d78cb14ef": [
+"couteau, ciseaux ;",
+"нож, ножницы;"
+],
+"e72184f55cc0": [
+"Or",
+"Or"
+],
+"e728f450c50c": [
+"<b>Relief et obstacles</b> : les réflexions sur le sol ou les bâtiments créent des ondulations de l'axe ou de la pente.",
+"<b>Рельеф и препятствия</b>: отражения от грунта или зданий создают колебания оси или глиссады."
+],
+"e72f473dbfaf": [
+"CTCSS, CDCSS, SELCALL, DTMF, FSK Demod.",
+"CTCSS, CDCSS, SELCALL, DTMF, FSK Demod."
+],
+"e734067f3ac3": [
+"Et aussi : de la patience, de l'attention, et une montagne de temps :)",
+"А также — терпение, внимательность и времени — гора :)"
+],
+"e7346b34191f": [
+"Foxtrot",
+"Foxtrot"
+],
+"e737ff0a9339": [
+"<b>Mesurer son antenne : le NanoVNA.</b> Le <b>NanoVNA</b>, petit analyseur de réseau portable et peu cher, trace en quelques secondes la courbe d'adaptation d'une antenne : fréquence de résonance, ROS et impédance. On coupe, on mesure, on corrige. Calibrage, réglage d'une antenne, mesure d'un câble, d'un filtre ou d'un choke, abaque de Smith et précautions : <b>fiche 64</b>.",
+"<b>Измерить свою антенну: NanoVNA.</b> <b>NanoVNA</b>, маленький портативный и недорогой анализатор цепей, за несколько секунд чертит кривую согласования антенны: резонансная частота, КСВ и импеданс. Отрезаем, измеряем, исправляем. Калибровка, настройка антенны, измерение кабеля, фильтра или дросселя, диаграмма Смита и предостережения: <b>лист 64</b>."
+],
+"e738c7d89afb": [
+"Echo",
+"Echo"
+],
+"e74ba732f957": [
+"Bande L : au-dessus de la plage de la radio, mais dans celle d'une clé RTL-SDR (jusqu'à environ 1,7 GHz) avec une antenne active adaptée.",
+"Диапазон L: выше диапазона рации, но в диапазоне RTL-SDR-донгла (примерно до 1,7 ГГц) с подходящей активной антенной."
+],
+"e756f1efa3bc": [
+"N7SIX ApeXLabs<br/>livret AltFw",
+"N7SIX ApeXLabs<br/>брошюра AltFw"
+],
+"e758b3d6a3ab": [
+"Modèle B : laiton et chêne, pour environ 5 dollars",
+"Модель B: латунь и дуб, примерно за 5 долларов"
+],
+"e764dc09f4f6": [
+"Branche le module <b>Mini GPS/BDS (U032)</b> ou <b>Unit GPS v1.1 (U032-V11)</b> sur le port Grove A de la Tab5 : aucun réglage, la vitesse du module est trouvée seule (9600 bauds pour l'ancien, 115 200 pour le v1.1, et d'autres vitesses courantes). Chaque position valide est envoyée à la radio tant que le câble est branché. Après un changement de module, redémarre la Tab5.",
+"Подключи модуль <b>Mini GPS/BDS (U032)</b> или <b>Unit GPS v1.1 (U032-V11)</b> к порту Grove A планшета Tab5: никаких настроек, скорость модуля определяется сама (9600 Бод для старого, 115 200 для v1.1 и другие распространённые скорости). Каждая действительная позиция отправляется в рацию, пока кабель подключён. После замены модуля перезапусти Tab5."
+],
+"e76badcc3aad": [
+"QRN, QSB, fading, aurore, météores, EME",
+"QRN, QSB, замирания, полярное сияние, метеоры, EME"
+],
+"e76bf37431ae": [
+"<a href=\"#39\" color=\"#1A5FB4\"><u>39</u></a>",
+"<a href=\"#39\" color=\"#1A5FB4\"><u>39</u></a>"
+],
+"e76db8501327": [
+"OFF, ROGER, MDC",
+"OFF, ROGER, MDC"
+],
+"e76f918d8190": [
+"Changement de la valeur du registre",
+"Изменение значения регистра"
+],
+"e77117469a19": [
+"<b>À quoi ça sert</b> : savoir si une bande est ouverte (avec le SFI et l'indice K de la fiche 1) ; comparer avec ta réception : si un récepteur proche entend la station et pas toi, c'est ton antenne ou le bruit chez toi (« Bruit permanent » plus haut) ; écouter loin ; envoyer l'audio vers un décodeur sur l'ordinateur (fiche 50).",
+"<b>Зачем это</b>: знать, открыт ли диапазон (с SFI и индексом K из листа 1); сравнить со своим приёмом: если близкий приёмник слышит станцию, а ты нет, дело в твоей антенне или шуме у тебя («Постоянный шум» выше); слушать далеко; отправлять аудио в декодер на компьютере (лист 50)."
+],
+"e779bd49a105": [
+"Régler la réception",
+"Настроить приём"
 ]
 }
