@@ -24198,5 +24198,445 @@
 "8538a2ae1a48": [
 "multimon-ng",
 "multimon-ng"
+],
+"85395df1080f": [
+"Ce tutoriel",
+"Этот туториал"
+],
+"85436a790416": [
+"Conseils",
+"Советы"
+],
+"8547b03507af": [
+"La Réunion",
+"Реюньон"
+],
+"854c4a2a0d70": [
+"RST",
+"RST"
+],
+"854fd7199c8c": [
+"2 × 62 cm, en croix",
+"2 × 62 см, накрест"
+],
+"8566cfba8eaf": [
+"Les calculs utiles",
+"Полезные расчёты"
+],
+"8566db42b7de": [
+"Automatique à l'impact ou manuelle",
+"Автоматический при ударе или ручной"
+],
+"85670e10d3b7": [
+"-118",
+"-118"
+],
+"85682c9ffbc5": [
+"225 - 400 MHz",
+"225 - 400 MHz"
+],
+"85745cccb5c9": [
+"OFF, 1:1 à 1:5",
+"OFF, 1:1 - 1:5"
+],
+"857d5182f33c": [
+"La radio ouverte, la carte IOTCU et l'antenne ondes courtes.",
+"Открытая рация, плата IOTCU и коротковолновая антенна."
+],
+"8589b3c3ad4d": [
+"<b>Fixe le câble au ruban adhésif</b> : il ne doit <b>ni gêner les trous de fixation de l'écran, ni toucher les composants du dessous</b> ; câble à plat et bien tenu.",
+"<b>Закрепи кабель скотчем</b>: он <b>не должен мешать крепёжным отверстиям экрана или касаться компонентов снизу</b>; кабель плоско и надёжно закреплён."
+],
+"858df4b32560": [
+"Voie ② : ondes courtes, BLU et CW",
+"Тракт ②: короткие волны, SSB и CW"
+],
+"8590af69dd25": [
+"FM et AM sur les bandes prévues",
+"FM и AM на предусмотренных диапазонах"
+],
+"859299a25dc5": [
+"<a href=\"#49\" color=\"#1A5FB4\"><u>49</u></a>",
+"<a href=\"#49\" color=\"#1A5FB4\"><u>49</u></a>"
+],
+"859913967641": [
+"Décode la télégraphie par porteuse (A1A) avec correction de quartz et écoute USB (fiche 51)",
+"Декодирует телеграфию несущей (A1A) с коррекцией кварца и прослушиванием USB (лист 51)"
+],
+"85b2cd22acf5": [
+"7,035 - 7,045 MHz (40 m)",
+"7,035 - 7,045 MHz (40 m)"
+],
+"85b3cdbea6d7": [
+"Images communautaires (projet rtl_433_docker de hertzg)",
+"Образы сообщества (проект rtl_433_docker от hertzg)"
+],
+"85b6ebe03475": [
+"Ton dominant",
+"Доминирующий тон"
+],
+"85b7c9066284": [
+"7030",
+"7030"
+],
+"85b99a507a74": [
+"≈ 8 µH (bobine ou tore)",
+"≈ 8 мкГн (катушка или тороид)"
+],
+"85bc0129e183": [
+"F + 8 : toujours allumé, toujours éteint, réglage enregistré",
+"F + 8: всегда включено, всегда выключено, настройка сохранена"
+],
+"85bf91e9c169": [
+"F + 7 / 8 / 9 : Spectre LIST / BAND / RANGE ; F + 6 : Sentinelle. Le cycle SPECTRUM / ULTRA WATCH / SMOOTH SPECTRUM et le changement de vue par la touche 8 sont supprimés.",
+"F + 7 / 8 / 9: Спектр LIST / BAND / RANGE; F + 6: Часовой. Цикл SPECTRUM / ULTRA WATCH / SMOOTH SPECTRUM и смена вида клавишей 8 убраны."
+],
+"85cda815c6fd": [
+"MESSAGES",
+"MESSAGES"
+],
+"85d09dddc033": [
+"VFO stable, filtres 10 à 50 MHz",
+"Стабильный VFO, фильтры 10 - 50 МГц"
+],
+"85d10ee520fd": [
+"(PTT HandKey)",
+"(PTT HandKey)"
+],
+"85d34a420c04": [
+"Spectre à ~300 canaux/s avec 50 listes de scan et 50 bandes personnalisées (CHIRP), ULTRA WATCH ~600 canaux/s, historique de 200 détections, close call, pas de menu caché.",
+"Спектр ~300 каналов/с с 50 списками сканирования и 50 пользовательскими диапазонами (CHIRP), ULTRA WATCH ~600 каналов/с, история 200 обнаружений, close call, без скрытого меню."
+],
+"85e3f777fbc8": [
+"Réflecteur + source au foyer",
+"Рефлектор + облучатель в фокусе"
+],
+"85e70d8edd86": [
+"Apache 2.0 (dépôt du projet).",
+"Apache 2.0 (репозиторий проекта)."
+],
+"85e7133e929f": [
+"Passe en surveillance détaillée de la dernière fréquence reçue (n'émet pas)",
+"Переходит в подробное наблюдение за последней принятой частотой (не передаёт)"
+],
+"85e72d9c536d": [
+"Base du firmware ouvert d'origine de l'UV-K5, pilotes matériels et mécanique AirCopy / FSK que la couche radio de Messenger adapte sur la plateforme BK4829.",
+"Основа оригинальной открытой прошивки UV-K5, аппаратные драйверы и механизм AirCopy / FSK, который радиослой Messenger адаптирует под платформу BK4829."
+],
+"85ecdfa70bf3": [
+"<b>Le signal.</b> La porteuse des anciennes grandes ondes de France Inter ; l'heure est codée par de petites modulations de phase, inaudibles. <b>Waterfall.</b> Un trait fixe, très fort en France, à peine élargi au début de chaque seconde ; il faut un décodeur pour lire l'heure (fiche 40).",
+"<b>Сигнал.</b> Несущая бывших длинных волн France Inter; время закодировано небольшими фазовыми модуляциями, неслышимыми на слух. <b>Водопад.</b> Неподвижная линия, очень сильная во Франции, чуть расширенная в начале каждой секунды; чтобы прочитать время, нужен декодер (лист 40)."
+],
+"85fb3d92b4fe": [
+"AL (nH/spire²)",
+"AL (нГн/виток²)"
+],
+"85fc644488df": [
+"Les trois premiers chiffres (MID) donnent le pays",
+"Первые три цифры (MID) указывают страну"
+],
+"860e56a201d9": [
+"5. Spectre et Sentinelle",
+"5. Спектр и Часовой"
+],
+"860f110085e7": [
+"Utilise le module CHIRP de la même version que le firmware. Les modules récents vérifient la radio avant l'envoi et refusent d'écrire dans une radio qui tourne avec un firmware plus ancien, car cela brouillerait ses réglages de canaux CW et USB. Si CHIRP dit que le firmware de la radio est trop ancien, flashe d'abord le nouveau firmware, puis envoie. Une image enregistrée avec un ancien firmware s'ouvre encore et est convertie au chargement.",
+"Используй модуль CHIRP той же версии, что и прошивка. Новые модули проверяют рацию перед отправкой и отказываются записывать в рацию с более старой прошивкой, потому что это испортило бы её настройки каналов CW и USB. Если CHIRP говорит, что прошивка рации слишком старая, сначала прошей новую прошивку, затем отправляй. Образ, сохранённый со старой прошивкой, ещё открывается и конвертируется при загрузке."
+],
+"86156a151925": [
+"Firmware CW (Morse) de NR7Y, nommé Brass depuis la v2.0, basé sur le code v6.x de F4HWN : multiboot et applications overlay. UV-K1 et UV-K5 V3, version 2.0.",
+"CW-прошивка (морзянка) от NR7Y, с v2.0 называется Brass, на основе кода v6.x от F4HWN: multiboot и приложения overlay. UV-K1 и UV-K5 V3, версия 2.0."
+],
+"86179315ca0f": [
+"51,8 cm ; 52 cm",
+"51,8 cm ; 52 cm"
+],
+"8622ea4db923": [
+"Décalage d'émission et direction OFF, + ou −.",
+"Сдвиг передачи и направление OFF, + или −."
+],
+"8633d8748f4a": [
+"MENU / Confirm, flèches, EXIT",
+"MENU / Confirm, стрелки, EXIT"
+],
+"863cfc97e796": [
+"Règle d'abord le VFO de réception (modulation, fréquence). <b>F + 7</b> ouvre le lanceur : tape le numéro affiché de l'emplacement (un deuxième chiffre dans la seconde pour un numéro à deux chiffres), ou choisis avec NAV puis M. EXIT revient en arrière et rend le VFO d'avant.",
+"Сначала настрой VFO приёма (модуляция, частота). <b>F + 7</b> открывает лаунчер: введи показанный номер слота (вторую цифру в течение секунды для двузначного номера) или выбери NAV, затем M. EXIT возвращает назад и восстанавливает предыдущий VFO."
+],
+"86492906d27a": [
+"1N5711 ou BAT43 (Schottky)",
+"1N5711 или BAT43 (Шоттки)"
+],
+"864cf3322101": [
+"Réglage manuel du seuil d'OUVERTURE du silencieux par le bruit.",
+"Ручная настройка порога ОТКРЫТИЯ шумоподавителя по шуму."
+],
+"865081cb1cce": [
+"Les fichiers (relevés sur la 6.3.0)",
+"Файлы (зафиксировано на 6.3.0)"
+],
+"867bc4f77e40": [
+"8 µH sur T50-6 (AL 4,0) : √(8000 / 4,0) = 44,7, soit 45 spires",
+"8 мкГн на T50-6 (AL 4,0): √(8000 / 4,0) = 44,7, то есть 45 витков"
+],
+"867e9994b563": [
+"<b>Discrétion</b> : pas de noms privés ni de lieux sensibles sur une fréquence ouverte à tous ; la radio est publique.",
+"<b>Сдержанность</b>: никаких личных имён или чувствительных мест на частоте, открытой для всех; радио публично."
+],
+"868b50fd6c56": [
+"Le spectre du firmware de base : principe, lecture de l'écran, touches, réglages et bons usages",
+"Спектр базовой прошивки: принцип, чтение экрана, клавиши, настройки и хорошие практики"
+],
+"86965d3c25d3": [
+"CWhang",
+"CWhang"
+],
+"86967c922d57": [
+"48°52,00' N, 002°20,00' E",
+"48°52,00' N, 002°20,00' E"
+],
+"86a11538ceda": [
+"<b>ITDMA</b> : réservation ponctuelle, par exemple à l'entrée dans le réseau ou pour des messages plus longs.",
+"<b>ITDMA</b>: разовое резервирование, например при входе в сеть или для более длинных сообщений."
+],
+"86cc99e6338f": [
+"<b>Fréquence</b> : 434,000 MHz par défaut, à très faible puissance ; tu peux taper une autre fréquence permise avant de commencer.",
+"<b>Частота</b>: по умолчанию 434,000 МГц на очень малой мощности; перед началом можно ввести другую разрешённую частоту."
+],
+"86d05d964206": [
+"<b>Ensuite</b> : Service n'a pas les applications ; repasse en Fusion (UV Studio, ou multiboot si tu as rangé l'autre édition dans un emplacement, fiche K02).",
+"<b>Дальше</b>: у Service нет приложений; возвращайся на Fusion (UV Studio или multiboot, если ты положил другую редакцию в слот, лист K02)."
+],
+"86d695cbc750": [
+"<a href=\"https://github.com/G8PTN/ATS_MINI\" color=\"#1A5FB4\"><u>github.com/G8PTN/ATS_MINI</u></a>",
+"<a href=\"https://github.com/G8PTN/ATS_MINI\" color=\"#1A5FB4\"><u>github.com/G8PTN/ATS_MINI</u></a>"
+],
+"86dbf0bda1bc": [
+"<b>PTT + EXIT</b> : effacement complet de la mémoire (calibrations, configuration, tous les réglages) ; à faire câble DÉBRANCHÉ ; après la mise en marche, garde les touches au moins 2 s.",
+"<b>PTT + EXIT</b>: полное стирание памяти (калибровка, конфигурация, все настройки); делать с ОТСОЕДИНЁННЫМ кабелем; после включения держи клавиши не менее 2 с."
+],
+"86dc02b8306a": [
+"Chiffres (fréquence)",
+"Цифры (частота)"
+],
+"86dec5974370": [
+"Suisse",
+"Швейцария"
+],
+"86e0fd623700": [
+"Un code binaire continu à 134,4 bit/s",
+"Непрерывный двоичный код 134,4 бит/с"
+],
+"86e2ca1da95e": [
+"* SCAN",
+"* SCAN"
+],
+"86eaa33fac4f": [
+"ACARS : AM et données MSK",
+"ACARS: AM и данные MSK"
+],
+"86ee41d70ab5": [
+"Faibles pertes ; mélangeurs (fiche DIY12), détection",
+"Малые потери; смесители (лист DIY12), детектирование"
+],
+"871590ae3ed0": [
+"22 µF ; 47 kΩ",
+"22 µF ; 47 kΩ"
+],
+"8715c0a635e4": [
+"Il faut aussi remarquer que les soudures des lamelles avec les sorties sont couvertes de gaine thermo. C'est fait pour assurer la solidité mécanique de la liaison et protéger la soudure elle-même d'une oxydation excessive.",
+"Обратить ещё внимание надо на то, что место пайки ламели с выводами обтянуто термоусадкой. Это сделано для того, чтобы обеспечить и механическую прочность соединения, и защиту самого места пайки от излишнего окисления."
+],
+"87164bd8e915": [
+"Urgence par convention en CB, veille non garantie",
+"Аварийный по договорённости в CB, дежурство не гарантировано"
+],
+"8719d317754e": [
+"28 124,6",
+"28 124,6"
+],
+"871a557ba53e": [
+"Fichier station.cfg : position de la station, plage de fréquences, envoi vers SondeHub (activé par défaut)",
+"Файл station.cfg: позиция станции, диапазон частот, отправка на SondeHub (по умолчанию включена)"
+],
+"8727bd4ccf75": [
+"AIS RX",
+"AIS RX"
+],
+"8730b5ef3d00": [
+"Bonne écoute, et 73 !",
+"Хорошего прослушивания и 73!"
+],
+"8738c437c6d7": [
+"MBHG",
+"MBHG"
+],
+"87427fc61a37": [
+"Une radio sans circuit intégré : principe, oscillateur et mise au point par étapes",
+"Приёмник без интегральных схем: принцип, генератор и поэтапная наладка"
+],
+"87446a28bf6d": [
+"432,100 (appel SSB/CW)",
+"432,100 (вызов SSB/CW)"
+],
+"874651e39ab7": [
+"118,0167",
+"118,0167"
+],
+"874661f8664c": [
+"Un fichier .csv se partage et se lit sur n'importe quel ordinateur ; un .img ne s'ouvre qu'avec CHIRP et le bon pilote. Écouter est libre : n'écris jamais dans la radio une fréquence où tu n'as pas le droit d'émettre (fiche R01).",
+"Файлом .csv можно поделиться и прочитать его на любом компьютере; .img открывается только в CHIRP с правильным драйвером. Слушать свободно: никогда не записывай в рацию частоту, на которой ты не имеешь права передавать (лист R01)."
+],
+"87577692be52": [
+"L2 = L4",
+"L2 = L4"
+],
+"8758553fbcb4": [
+"20 résistances de 1 kΩ en parallèle = 50 Ω : une charge fictive (fiche 61)",
+"20 резисторов 1 кОм параллельно = 50 Ом: эквивалент нагрузки (лист 61)"
+],
+"875fd48e2321": [
+"Prise jack stéréo",
+"Стереогнездо jack"
+],
+"8763a3619f6b": [
+"5R",
+"5R"
+],
+"87660e5a9a30": [
+"<b>Courbe.</b> Il ne reste qu'une bande latérale, sans porteuse : rien quand on se tait. <b>Waterfall.</b> Pas de trait central, une seule bande d'environ 2,7 kHz qui ne vit que quand on parle. USB au-dessus de 10 MHz, LSB en dessous (radioamateurs). Mal calée, la voix devient « canard » (fiches 11 et 30).",
+"<b>Кривая.</b> Остаётся только одна боковая полоса, без несущей: ничего, когда молчишь. <b>Водопад.</b> Нет центральной линии, только одна полоса около 2,7 кГц, которая живёт лишь во время речи. USB выше 10 МГц, LSB ниже (радиолюбители). Плохо настроенный голос становится «утиным» (листы 11 и 30)."
+],
+"87698b11b37b": [
+"32. Del_ch",
+"32. Del_ch"
+],
+"87699982a2af": [
+"Carte V1.2B soudée : détection du squelch, détection des touches, 8 points de soudure.",
+"Припаянная плата V1.2B: обнаружение squelch, обнаружение клавиш, 8 точек пайки."
+],
+"8772936bef5f": [
+"80 m, trafic régional",
+"80 м, региональный трафик"
+],
+"8782c8697628": [
+"Search Frequency",
+"Search Frequency"
+],
+"878599c6b221": [
+"<b>Écouter</b> la VHF marine ne demande rien : seule l'émission exige le certificat.",
+"<b>Слушать</b> морской VHF можно без ничего: только передача требует сертификата."
+],
+"878bbc165cf0": [
+"Recherche de fréquence et de ton",
+"Поиск частоты и тона"
+],
+"879053923c10": [
+"Les recevoir",
+"Принимать их"
+],
+"8792553a6eed": [
+"−100 Hz / +100 Hz",
+"−100 Hz / +100 Hz"
+],
+"8796da502635": [
+"Économie d'énergie : Off, 200 ms, 500 ms, 1 s, 2 s, 5 s.",
+"Экономия энергии: Off, 200 мс, 500 мс, 1 с, 2 с, 5 с."
+],
+"8797b4d5e59e": [
+"13 novembre 2026",
+"13 ноября 2026"
+],
+"87a322e608d4": [
+"Détresse aviation, guidage final des balises",
+"Авиационное бедствие, конечное наведение маяков"
+],
+"87a39dce9ed3": [
+"<b>Exit</b>, dans la liste, continue le démarrage du firmware actuel. Si un emplacement est inutilisable (vide, incomplet ou abîmé), la radio affiche <b>SLOT NOT VALID</b> et une raison, et ne touche pas à la flash interne.",
+"<b>Exit</b> в списке продолжает запуск текущей прошивки. Если слот непригоден (пустой, неполный или повреждённый), рация показывает <b>SLOT NOT VALID</b> с причиной и не трогает внутреннюю флеш-память."
+],
+"87b5b65eb650": [
+"M : ouvre le groupe, choisit le canal",
+"M: открывает группу, выбирает канал"
+],
+"87b5cb2e2b29": [
+"<b>Matériel</b> : choix du récepteur et clé SDR : fiche 3 ; l'UV-K1, ses firmwares et ses puces : fiches K01 à K14.",
+"<b>Оборудование</b>: выбор приёмника и SDR-донгл: лист 3; UV-K1, её прошивки и микросхемы: листы K01 - K14."
+],
+"87bdcd58b040": [
+"Break-in CW",
+"CW break-in"
+],
+"87c006cdbcfd": [
+"3 à 20 (9)",
+"3 - 20 (9)"
+],
+"87c09bccdcf0": [
+"Ampli (PAM8403) ou prise casque",
+"Усилитель (PAM8403) или гнездо наушников"
+],
+"87c5058e219d": [
+"<b>Mise à jour depuis la v1.x.</b> La v2.0 change l'organisation des réglages. Enregistre une image CHIRP avec ton module v1.x <b>avant</b> de flasher, sinon tes réglages CW, tes messages et tes affectations de touches reviennent à leurs valeurs par défaut. Suis les étapes « Avant de mettre à jour » des notes de version.",
+"<b>Обновление с v1.x.</b> v2.0 меняет организацию настроек. Сохрани образ CHIRP своим модулем v1.x <b>прежде чем</b> прошивать, иначе твои настройки CW, сообщения и назначение клавиш вернутся к значениям по умолчанию. Выполни шаги «Before updating» из примечаний к версии."
+],
+"87cbe1ae4339": [
+"Spectre : monte / baisse le squelch en dBm (ligne pointillée). Sentinelle : monte / baisse le squelch relatif (valeurs en boucle).",
+"Спектр: повышает / понижает squelch в дБм (пунктирная линия). Часовой: повышает / понижает относительный squelch (значение по кругу)."
+],
+"87ddf8850c04": [
+"87,5 - 108 MHz",
+"87,5 - 108 MHz"
+],
+"87de9543b571": [
+"F + : bascule fréquence / mémoire",
+"F + : переключает частота / память"
+],
+"87e02b07c016": [
+"<a href=\"#k14\" color=\"#1A5FB4\"><u>K14</u></a>",
+"<a href=\"#k14\" color=\"#1A5FB4\"><u>K14</u></a>"
+],
+"87e4ba567c22": [
+"~180 Hz",
+"~180 Hz"
+],
+"87eb1ae3ebf7": [
+"Bip des touches",
+"Звук клавиш"
+],
+"87ec53d6c564": [
+"Inondation une fois, puis chemin mémorisé ; retour à l'inondation si l'ACK manque",
+"Лавина один раз, затем запомненный маршрут; возврат к лавине, если нет ACK"
+],
+"87f07a3a2385": [
+"0 : rétroéclairage",
+"0: подсветка"
+],
+"87fbdd848629": [
+"Retour à UW ou au SPECTRE.",
+"Возврат к UW или SPECTRE."
+],
+"87ff768845b3": [
+"<b>Aviation et pas de 8,33 kHz</b> : les versions récentes arrondissent mieux les fréquences au pas aviation.",
+"<b>Авиация и шаг 8,33 кГц</b>: новые версии лучше округляют частоты до авиационного шага."
+],
+"8800a0bd9bbc": [
+"Allume ou éteint le rétroéclairage",
+"Включает или выключает подсветку"
+],
+"8801a1ec65a6": [
+"Affiche la chute de tension : 0,2 à 0,7 V dans le bon sens",
+"Показывает падение напряжения: 0,2 - 0,7 В в прямом направлении"
+],
+"8809dbe9305c": [
+"CB 27 MHz",
+"CB 27 MHz"
+],
+"880d9beaa57e": [
+"! ou =",
+"! или ="
+],
+"8813fe03d430": [
+"QRK",
+"QRK"
 ]
 }
