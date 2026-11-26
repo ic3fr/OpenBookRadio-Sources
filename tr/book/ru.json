@@ -18918,5 +18918,445 @@
 "686102db4387": [
 "<b>CW</b> :",
 "<b>CW</b> :"
+],
+"687284a33f95": [
+"loin des masses métalliques",
+"подальше от металлических масс"
+],
+"687b89db16e6": [
+"<b>Onde de sol</b> (sous ~3 MHz) : suit la courbure de la Terre, mieux au-dessus de la mer. De jour, la couche D absorbe les MF : seule l'onde de sol porte (quelques centaines de km). La nuit, la couche D disparaît et l'onde de ciel apporte des stations lointaines en PO.",
+"<b>Земная волна</b> (ниже ~3 МГц): следует кривизне Земли, лучше над морем. Днём слой D поглощает MF: работает только земная волна (несколько сотен км). Ночью слой D исчезает, и пространственная волна приносит дальние станции на СВ."
+],
+"6886438be060": [
+"NAV : centre",
+"NAV: центр"
+],
+"6888ef232ad5": [
+"Touches actives",
+"Активные клавиши"
+],
+"688b4eae78db": [
+"Orbcomm",
+"Orbcomm"
+],
+"6897b3c1bd7f": [
+"FM étroite (GFSK)",
+"Узкая FM (GFSK)"
+],
+"689b1d06495d": [
+"Un récepteur GNSS dans la pratique",
+"Приёмник GNSS на практике"
+],
+"689caa430cb3": [
+"Couverture mondiale",
+"Глобальное покрытие"
+],
+"68a25f2ad793": [
+"131,725 / 131,525 / 131,825 MHz",
+"131,725 / 131,525 / 131,825 MHz"
+],
+"68aacfd56ea4": [
+"<b>Choisis l'édition</b> : Fusion pour commencer et pour tous les jours ; Service seulement pour copier une radio ou entretenir la flash. Avec le multiboot (fiche K02), plusieurs firmwares cohabitent dans la radio et se choisissent à l'allumage.",
+"<b>Выбери редакцию</b>: Fusion для начала и повседневного использования; Service — только чтобы скопировать рацию или обслуживать флеш-память. С multiboot (лист K02) несколько прошивок сосуществуют в рации и выбираются при включении."
+],
+"68b34c763b9a": [
+"Plus mat, c'est normal",
+"Более матовое, это нормально"
+],
+"68ba768b6746": [
+"Varicode, sans FEC",
+"Varicode, без FEC"
+],
+"68c2512e3108": [
+"6 dB",
+"6 dB"
+],
+"68c9bba94901": [
+"4 / 6 : rotation",
+"4 / 6: вращение"
+],
+"68cc8aee9acd": [
+"2 : vitesse (WPM)",
+"2: скорость (WPM)"
+],
+"68ccb930ba1e": [
+"GOGUFW peut tourner comme firmware principal ou depuis un emplacement, et utilise le format d'image multiboot officiel de F4HWN.",
+"GOGUFW может работать как основная прошивка или из слота и использует официальный формат образа multiboot от F4HWN."
+],
+"68ce583f0ebf": [
+"-9",
+"-9"
+],
+"68d7849989db": [
+"122,0 - 123,65 MHz",
+"122,0 - 123,65 MHz"
+],
+"68d92bd6b1e7": [
+"18 Ah",
+"18 Ah"
+],
+"68f0c7292091": [
+"F + 6",
+"F + 6"
+],
+"68f22f6df4c8": [
+"DCF77 sur le waterfall (simulation, fiche 6) : la porteuse baisse une fois par seconde, 0,1 s pour un bit 0, 0,2 s pour un bit 1.",
+"DCF77 в водопаде (моделирование, лист 6): несущая снижается раз в секунду, 0,1 с для бита 0, 0,2 с для бита 1."
+],
+"68f4145fee7d": [
+"Message",
+"Сообщения"
+],
+"68f92b0dd425": [
+"Valeur",
+"Значение"
+],
+"68fd09cb49c6": [
+"Sources : BIPM, « Time signals » (rapport annuel 2025) ; British Astronomical Association, liste des signaux horaires ; article Wikipédia « ALS162 time signal ». Consultés le 6 novembre 2026.",
+"Источники: BIPM, «Time signals» (годовой отчёт 2025); British Astronomical Association, список сигналов точного времени; статья Википедии «ALS162 time signal». Просмотрено 6 ноября 2026."
+],
+"69172c1323bf": [
+"5 texte",
+"5 текст"
+],
+"691a7d8b05d4": [
+"<b>Balun 4:1</b> : divise l'impédance par 4. Il sert à passer de 200 à 300 Ω (dipôle replié, antenne symétrique) vers 50 à 75 Ω.",
+"<b>Балун 4:1</b>: делит импеданс на 4. Служит для перехода с 200 - 300 Ом (петлевой диполь, симметричная антенна) на 50 - 75 Ом."
+],
+"6921c3113c19": [
+"Réémet après tous les autres",
+"Ретранслирует после всех остальных"
+],
+"69246ce42eb1": [
+"Fais un essai : sur l'UV-K1, il faut souvent raboter la base métallique de l'embase SMA ; sur l'UV-K18, parfois la rondelle crantée.",
+"Попробуй: на UV-K1 часто нужно подрезать металлическое основание разъёма SMA; на UV-K18 иногда шайбу с насечкой."
+],
+"693120229d08": [
+"6 / F puis 6 : correction du quartz",
+"6 / F, затем 6: коррекция кварца"
+],
+"693a5f9d6966": [
+"Sifflements VLF (whistlers)",
+"VLF-свисты (whistlers)"
+],
+"693dcb0ef1b9": [
+"28 180",
+"28 180"
+],
+"693ea9a83038": [
+"-30",
+"-30"
+],
+"69419565fce8": [
+"Tant que le réseau marche",
+"Пока сеть работает"
+],
+"6949b1fcb092": [
+"T68-2",
+"T68-2"
+],
+"695ed6fbf095": [
+"Évanouissements (fading)",
+"Замирание (fading)"
+],
+"69636da434f8": [
+"WSPR et balises de propagation",
+"WSPR и маяки распространения"
+],
+"6965395bd189": [
+"Ce guide rassemble le travail de beaucoup de personnes : celles qui écrivent les firmwares, les logiciels et les applications qu'il décrit, et celles dont les projets, les documents ou les schémas ont servi de source aux fiches. Merci à toutes, citées ici dans la mesure où leur nom est connu.",
+"Это руководство собирает труд многих людей: тех, кто пишет описанные в нём прошивки, программы и приложения, и тех, чьи проекты, документы или схемы стали источниками для листов. Спасибо всем, названным здесь, насколько их имена известны."
+],
+"69660870d7a1": [
+"Écran principal (L = appui long)",
+"Главный экран (L = долгое нажатие)"
+],
+"6969df5630a0": [
+"Les fréquences repères FT8, FT4 et WSPR sont presque les mêmes dans le monde entier (tableau de la fiche 11) ; exception notable : PSK31 sur 40 m se trouve vers 7070 kHz en régions 2 et 3.",
+"Ориентировочные частоты FT8, FT4 и WSPR почти одинаковы во всём мире (таблица на листе 11); заметное исключение: PSK31 на 40 м находится около 7070 кГц в регионах 2 и 3."
+],
+"697a7a14ed88": [
+"FCatch 1.7 : EXIT ramène au menu Apps.",
+"FCatch 1.7: EXIT возвращает в меню Apps."
+],
+"697ba25add8d": [
+"Choisis une entrée USB Port dans CWkin. Si D+ et D− sont inversés à cause de couleurs non standard, choisis simplement le mode Reversed. Les fonctions USB intégrées (port série…) ne marchent pas tant que la radio est en CW avec une entrée USB Port ; elles reviennent en quittant ce mode. Le port série de la prise casque continue de fonctionner.",
+"Выбери вход USB Port в CWkin. Если D+ и D− перепутаны из-за нестандартных цветов, просто выбери режим Reversed. Встроенные функции USB (последовательный порт…) не работают, пока рация в CW со входом USB Port; они возвращаются после выхода из этого режима. Последовательный порт гнезда наушников продолжает работать."
+],
+"69816c2467d7": [
+"≈ 0,2 à 0,45 V",
+"≈ 0,2 - 0,45 В"
+],
+"6982e4e86a57": [
+"Remarque",
+"Примечание"
+],
+"69883a314285": [
+"<b>3.</b> Monte le mélangeur, puis le filtre passe-bas : en laissant le VFO près d'une station BLU ou CW, tu dois entendre un son qui varie quand tu tournes C5.",
+"<b>3.</b> Собери смеситель, затем фильтр нижних частот: если держать VFO рядом со станцией SSB или CW, ты должен услышать звук, который меняется, когда вращаешь C5."
+],
+"699383f73f51": [
+"Portée mondiale. Alertes répétées toutes les 3,5 à 4,5 min jusqu'à l'accusé de réception.",
+"Глобальная дальность. Тревоги повторяются каждые 3,5 - 4,5 мин до подтверждения."
+],
+"69981d3a5bbf": [
+"1075",
+"1075"
+],
+"699b014de62d": [
+"Visserie, étain, gaine thermo",
+"Крепление, припой, термоусадка"
+],
+"699b0ef28b58": [
+"Falcon : appui long, puis F +",
+"Falcon: долгое нажатие, затем F +"
+],
+"69a0a86b2f34": [
+"La V4 et la V4a avaient un effet « thérémine » en BLU, corrigé sur la V4b, qui limite aussi les parasites du câble de casque",
+"У V4 и V4a был эффект «терменвокса» в SSB, исправленный в V4b, которая также ограничивает помехи от кабеля наушников"
+],
+"69acef6cc88a": [
+"utilise une antenne symétrique, ou éloigne l'antenne de la radio avec un câble coaxial ; un opérateur a réussi en ajoutant un contrepoids (« queue de rat ») à son antenne ;",
+"используй симметричную антенну или отодвинь антенну от рации коаксиальным кабелем; одному оператору удалось, добавив к антенне противовес («крысиный хвост»);"
+],
+"69ad08358649": [
+"Cause probable",
+"Вероятная причина"
+],
+"69ae7e3ec706": [
+"Très courant en Europe",
+"Очень распространён в Европе"
+],
+"69af0a88ebc9": [
+"<font name=\"DVM\">xF</font>",
+"<font name=\"DVM\">xF</font>"
+],
+"69b322f37197": [
+"TETRA : π/4-DQPSK, 4 voies TDMA ; TETRAPOL : GMSK",
+"TETRA: π/4-DQPSK, 4 канала TDMA; TETRAPOL: GMSK"
+],
+"69b3b6e598d6": [
+"UV-K1 en émission",
+"UV-K1 на передачу"
+],
+"69ba1be0f902": [
+"<b>Gogufw_3.6.3_chirp_module.py</b> : le module CHIRP personnalisé correspondant ;",
+"<b>Gogufw_3.6.3_chirp_module.py</b>: соответствующий собственный модуль CHIRP;"
+],
+"69cef5a6768a": [
+"Audio, filtres basse fréquence",
+"Аудио, низкочастотные фильтры"
+],
+"69cfd04cbc49": [
+"Pistes",
+"Подсказки"
+],
+"69dbea3f8c7c": [
+"Un message type en quatre lignes",
+"Типовое сообщение в четыре строки"
+],
+"69e104488333": [
+"ScanLst Up / Dw",
+"ScanLst Up / Dw"
+],
+"69e19bd5e7c5": [
+"Fait défiler les lettres (maintenir pour répéter).",
+"Прокручивает буквы (удерживай, чтобы повторять)."
+],
+"69e766bb060c": [
+"Une sonde reste sur la même fréquence pendant tout le vol, avec une légère dérive : c'est ce qui permet à auto_rx de la suivre. Plusieurs sondes sont souvent actives ensemble.",
+"Зонд остаётся на одной и той же частоте весь полёт, с небольшим дрейфом: именно это позволяет auto_rx следить за ним. Часто одновременно активны несколько зондов."
+],
+"69efaa95a791": [
+"VHF marine",
+"Морской VHF"
+],
+"69f3d9cdbbc9": [
+"En attendant la radio, la Tab5 affiche alternativement les deux façons de la brancher (câble USB-C ou câble à double jack) et la version de K1Viewer (1.2.5 avec la v7.0.0).",
+"Ожидая рацию, Tab5 поочерёдно показывает оба способа её подключения (кабель USB-C или кабель с двумя джеками) и версию K1Viewer (1.2.5 с v7.0.0)."
+],
+"69fbfe62ceb7": [
+"Les dimensions des directeurs et la longueur totale du boom depuis les vibrateurs sont indiquées sur le schéma du début du document. Les parties s'assemblent entre elles et avec la tête de la TarSat STE-300 par un connecteur rapide :",
+"Размеры директоров и общая длина бума от вибраторов указаны на схеме в начале документа. Соединяются части между собой и с головной частью TarSat STE-300 с помощью быстроразъёмного коннектора:"
+],
+"6a005ecfd42c": [
+"<b>Ouvrir et parcourir le menu.</b> <b>M</b> ouvre le menu sur la liste des <b>catégories</b> (Channels, Scan, Keys, Power, Display, Timers, Audio, Radio, DTMF, puis All). UP / DOWN choisit (LEFT / RIGHT sur UV-K1 selon SetNav), <b>M</b> ouvre la catégorie puis le réglage, <b>M</b> valide, <b>EXIT</b> remonte. La catégorie <b>All</b> garde l'ordre numéroté d'origine : sur l'écran des catégories, taper le numéro d'un réglage y mène directement. L'édition Service, GOGUFW et Brass reprennent ce menu et y ajoutent leurs propres réglages (fiches K08, K13 et K14). Sonic et Falcon ont un menu à eux (fiches K12 et K11).",
+"<b>Открыть меню и перемещаться по нему.</b> <b>M</b> открывает меню на списке <b>категорий</b> (Channels, Scan, Keys, Power, Display, Timers, Audio, Radio, DTMF, затем All). UP / DOWN выбирает (LEFT / RIGHT на UV-K1 в зависимости от SetNav), <b>M</b> открывает категорию, затем настройку, <b>M</b> подтверждает, <b>EXIT</b> возвращает на уровень выше. Категория <b>All</b> сохраняет оригинальный нумерованный порядок: на экране категорий ввод номера настройки ведёт прямо к ней. Редакция Service, GOGUFW и Brass используют это меню и добавляют к нему собственные настройки (листы K08, K13 и K14). Sonic и Falcon имеют собственное меню (листы K12 и K11)."
+],
+"6a009498bf3c": [
+"Lancer",
+"Запуск"
+],
+"6a0afb052d0f": [
+"CALLTX (mélodie d'appel)",
+"CALLTX (мелодия вызова)"
+],
+"6a0b24219f9b": [
+"Relie APRSdroid ou un autre client KISS par USB-C (fiche 37)",
+"Соединяет APRSdroid или другой клиент KISS через USB-C (лист 37)"
+],
+"6a0f3648f731": [
+"TarSat STE-300 avec la « Iolka ».",
+"TarSat STE-300 с «Ёлкой»."
+],
+"6a122a22113e": [
+"27,185",
+"27,185"
+],
+"6a153e7911ae": [
+"Câble RG223",
+"Кабель RG223"
+],
+"6a171c58390e": [
+"50 (500 ms)",
+"50 (500 ms)"
+],
+"6a1bffc6e1ee": [
+"1 coude 180° (ou 2 × 90°) + 1 té",
+"1 колено 180° (или 2 × 90°) + 1 тройник"
+],
+"6a1e8e73d27e": [
+"CHIRP : programmer les canaux de la radio",
+"CHIRP: программировать каналы рации"
+],
+"6a2223b2e775": [
+"oui (depuis v2.0)",
+"да (с v2.0)"
+],
+"6a25bdb56b89": [
+"Réglage manuel du seuil de FERMETURE du silencieux par le RSSI.",
+"Ручная настройка порога ЗАКРЫТИЯ шумоподавителя по RSSI."
+],
+"6a26b55aa152": [
+"Câbles",
+"Кабели"
+],
+"6a2af35fd1cc": [
+"Avec une position de référence proche (récepteur ou précédente), une seule trame peut suffire.",
+"С близкой опорной позицией (приёмника или предыдущей) может хватить одного кадра."
+],
+"6a2d614779aa": [
+"New Orleans NMG (États-Unis)",
+"New Orleans NMG (США)"
+],
+"6a31d7deefb3": [
+"Salves courtes de données toutes les quelques secondes ; la fréquence glisse de +10 à -10 kHz (Doppler) pendant le passage",
+"Короткие пакеты данных каждые несколько секунд; частота скользит от +10 до -10 кГц (Доплер) во время пролёта"
+],
+"6a342dcb5011": [
+"Appui long sur 7 en SINGLE ou DUAL",
+"Долгое нажатие 7 в SINGLE или DUAL"
+],
+"6a379e50e20c": [
+"MFSK 4 à 64 tons avec FEC",
+"MFSK 4 - 64 тона с FEC"
+],
+"6a3dc0e8f11c": [
+"L'idée de ce livre est née d'un besoin simple : réunir en quelques fiches claires de quoi comprendre, écouter et se débrouiller avec la radio. Il a été conçu par son auteur et rédigé avec l'aide de Claude, l'assistant d'Anthropic. Il doit aussi beaucoup à la communauté open source et à toutes celles et ceux qui partagent leurs connaissances : développeurs de firmwares, auteurs de logiciels libres, radioamateurs, documentalistes et passionnés qui publient leurs plans, leurs notices et leurs retours d'expérience. Les projets cités (firmwares, applications, outils) restent la propriété de leurs auteurs et de leurs licences : reporte-toi à leurs dépôts pour les connaître.",
+"Идея этой книги родилась из простой потребности: собрать в нескольких понятных листах то, что нужно, чтобы понимать, слушать и справляться с радио. Её задумал автор и написал с помощью Claude, ассистента от Anthropic. Она также многим обязана сообществу открытого кода и всем, кто делится знаниями: разработчикам прошивок, авторам свободных программ, радиолюбителям, документалистам и энтузиастам, которые публикуют свои чертежи, инструкции и опыт. Упомянутые проекты (прошивки, приложения, инструменты) остаются собственностью своих авторов и подпадают под свои лицензии: чтобы узнать их, обратись к их репозиториям."
+],
+"6a50f08df137": [
+"Avec ScnRng, la liste des fréquences exclues du spectre est limitée à 15. Ouvrir le spectre depuis ScnRng ne change plus le pas et le nombre de barres enregistrés : c'est la plage qui fixe la fenêtre.",
+"С ScnRng список частот, исключённых из спектра, ограничен 15. Открытие спектра с ScnRng больше не меняет сохранённых шага и количества полос: окно задаёт диапазон."
+],
+"6a5d9ac9f3d4": [
+"10 MHz",
+"10 MHz"
+],
+"6a6515a2e0e5": [
+"RIT / XIT",
+"RIT / XIT"
+],
+"6a659943b87c": [
+"FSK 100 bd",
+"FSK 100 bd"
+],
+"6a69845c9296": [
+"1240 - 1300 MHz",
+"1240 - 1300 MHz"
+],
+"6a6ecda5c667": [
+"Étape 2 : ajustage et assemblage",
+"Этап 2. Подгонка и сборка"
+],
+"6a6f8c3af583": [
+"3 sauts ; puissance 0 = maximum légal par défaut de la région",
+"3 прыжка; мощность 0 = законный максимум региона по умолчанию"
+],
+"6a7046b01dc0": [
+"<b>Courbe.</b> Quatre tonalités espacées de 1,46 Hz, 0,68 s par symbole, pendant 110,6 s. <b>Waterfall.</b> Un trait très fin d'environ 6 Hz qui dure presque deux minutes, toutes les deux minutes paires : il faut zoomer très fort (fiche 30).",
+"<b>Кривая.</b> Четыре тона с шагом 1,46 Гц, 0,68 с на символ, в течение 110,6 с. <b>Водопад.</b> Очень тонкая чёрточка шириной около 6 Гц, длящаяся почти две минуты, каждые чётные две минуты: нужно очень сильно увеличить масштаб (лист 30)."
+],
+"6a7935d6a94d": [
+"Radeaux et embarcations de survie",
+"Спасательные плоты и шлюпки"
+],
+"6a7d916835b6": [
+"Encombrement dépliée (en service)",
+"Размеры в разложенном виде (в работе)"
+],
+"6a7d96ea686a": [
+"21,080 - 21,100 / 28,080 - 28,100 MHz",
+"21,080 - 21,100 / 28,080 - 28,100 MHz"
+],
+"6a80d50e3a22": [
+"6x",
+"6x"
+],
+"6a82454f71e9": [
+"<b>Ensemble de fixation et d'élévation.</b> Il existe une variante « va-nu-pieds » de fixation du tube-boom : des clips de câble pour le bâtiment, de 25 mm. Mais elle n'est pas fiable sur le terrain, et comme le bras de levier de l'antenne est assez grand, le clip finit par la laisser échapper. On fait donc une fixation plus fiable, en 3 variantes. Le choix dépend des possibilités et des préférences de chacun, mais dans tous les cas il faudra une bague d'adaptation pour la fixation sur un trépied photo (bague 3/8\" vers 1/4\", modèle LS010, 8 mm, acier, 1,6 g).",
+"<b>Узел крепления и элевации.</b> Есть самый «босяцко-нищебродский» вариант крепления трубы-бума — из строительных кабельных клипс на 25 мм. Но он ненадёжен в полевой эксплуатации, и поскольку рычаг из антенны довольно большой, то из клипсы её вырвет. Поэтому делается крепление понадёжней, но в 3-х вариантах. Выбор этого варианта зависит от личных возможностей и предпочтений, но в любом случае потребуется переходная муфта под крепление на фотоштатив (кольцо 3/8\" на 1/4\", модель LS010, 8 мм, сталь, 1,6 г)."
+],
+"6a84bc300c69": [
+"117, 122 ou 127",
+"117, 122 или 127"
+],
+"6a86c08b1d7e": [
+"3 à 6 dBi",
+"3 - 6 dBi"
+],
+"6a9b793d55fd": [
+"On découpe un trou de Ø 32 mm à la mini-perceuse.",
+"Врезаем отверстие бормашинкой Ø 32 мм."
+],
+"6aa1f8e801a9": [
+"<b>Espacement Farnsworth</b> : on apprend mieux à lire avec des caractères rapides et plus d'espace entre eux. En copie, les caractères sont joués à la vitesse du manipulateur (UP / DOWN) et les blancs s'allongent pour une vitesse effective plus lente : 8 élargit d'un mot par minute effectif à la fois (jusqu'à 5), 2 réduit ; réduire jusqu'à la vitesse du manipulateur supprime l'espacement. La ligne du bas affiche par exemple 25(12) : caractères à 25 mots par minute, vitesse effective 12. Le firmware utilise la méthode Farnsworth de l'ARRL (KE3Z) : à 25 mots par minute, le blanc entre caractères passe de 144 ms à 238, 396, 554 et 712 ms pour 20, 15, 12 et 10 mots par minute effectifs. Seul l'indicatif de l'exercice est espacé.",
+"<b>Интервалы Фарнсворта</b>: читать лучше учиться с быстрыми символами и большими промежутками между ними. В приёме символы воспроизводятся со скоростью манипулятора (UP / DOWN), а паузы удлиняются для более медленной эффективной скорости: 8 увеличивает на одно эффективное слово в минуту за раз (до 5), 2 уменьшает; уменьшение до скорости манипулятора убирает интервалы. Нижняя строка показывает, например, 25(12): символы на 25 слов в минуту, эффективная скорость 12. Прошивка использует метод Фарнсворта от ARRL (KE3Z): на 25 словах в минуту пауза между символами растёт со 144 мс до 238, 396, 554 и 712 мс для 20, 15, 12 и 10 эффективных слов в минуту. Интервалы добавляются только к позывному упражнения."
+],
+"6aa65d6601b9": [
+"Un TNC peut être un boîtier (Mobilinkd, OpenTracker, Kantronics), une carte (TNC-Pi) ou un logiciel : Direwolf transforme la carte son d'un ordinateur en TNC et expose une interface KISS.",
+"TNC может быть коробкой (Mobilinkd, OpenTracker, Kantronics), платой (TNC-Pi) или программой: Direwolf превращает звуковую карту компьютера в TNC и предоставляет интерфейс KISS."
+],
+"6aa6a6881b32": [
+"SatDump, gr-satellites",
+"SatDump, gr-satellites"
+],
+"6aa79dc6d35b": [
+"Exemples ci-dessous",
+"Примеры ниже"
+],
+"6aabff8a7d88": [
+"Ouvre l'historique (le plus récent en premier).",
+"Открывает историю (самое новое первым)."
+],
+"6aaf230b2aea": [
+"<font size=\"6\">SI</font> <font size=\"5.6\" color=\"#6B6B7B\">15</font>",
+"<font size=\"6\">SI</font> <font size=\"5.6\" color=\"#6B6B7B\">15</font>"
+],
+"6ab63a9c1b00": [
+"Quand tu changes de stations ou de réglages",
+"Когда меняешь станции или настройки"
+],
+"6ac790660ef5": [
+"AM ; HAVE QUICK",
+"AM; HAVE QUICK"
+],
+"6ace11a67527": [
+"Un trait fixe (la porteuse) avec, de chaque côté, deux petits traits qui s'allument au rythme du Morse, à ±400 ou ±1020 Hz",
+"Неподвижная линия (несущая) и с каждой стороны две маленькие чёрточки, загорающиеся в ритме морзянки, на ±400 или ±1020 Гц"
+],
+"6ad00d5d6c8c": [
+"Petites ondes (PO / MW)",
+"Средние волны (СВ / MW)"
 ]
 }
