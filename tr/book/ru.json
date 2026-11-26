@@ -6158,5 +6158,445 @@
 "21a336eb3025": [
 "4-Téléphone",
 "4-Телефон"
+],
+"21ac782fbe1c": [
+"<b><font name=\"DVM\">u</font></b> <font size=\"5.6\" color=\"#6B6B7B\">117</font>",
+"<b><font name=\"DVM\">u</font></b> <font size=\"5.6\" color=\"#6B6B7B\">117</font>"
+],
+"21b49c69d2e0": [
+"Broadcast FM",
+"Broadcast FM"
+],
+"21c20e5c2170": [
+"Hauteur de décision",
+"Высота принятия решения"
+],
+"21c69fbf984c": [
+"Porteuse au centre, deux côtés pareils",
+"Несущая в центре, обе стороны одинаковые"
+],
+"21cac73aae7a": [
+"1, 2, 3",
+"1, 2, 3"
+],
+"21cb0f163f69": [
+"0 : mode",
+"0: режим"
+],
+"21d70f280d96": [
+"LNA et AGC",
+"LNA и AGC"
+],
+"21da40b9ed13": [
+"AE 92 88 8A 62 40 62",
+"AE 92 88 8A 62 40 62"
+],
+"21dd39d31fbe": [
+"<b>Pas de cellule abîmée</b> : enveloppe déchirée, bosse, fuite ou chauffe anormale : on l'écarte et on l'isole.",
+"<b>Ни одного повреждённого элемента</b>: порванная оболочка, вмятина, утечка или ненормальный нагрев: его откладывают и изолируют."
+],
+"21f6ca6a6bf6": [
+"-f 868.3M",
+"-f 868.3M"
+],
+"21f99804c7b3": [
+"Nouveautés 2.0",
+"Новое в 2.0"
+],
+"220ce3a4b821": [
+"<b>Facteur de vélocité (VF)</b> : coaxial plein 0,66 ; coaxial à diélectrique mousse 0,80 ; ligne bifilaire 0,90 à 0,95. Pour un brin de fil dans l'air, le coefficient 0,95 de « raccourcissement » est déjà inclus dans les longueurs 142,5 et 71,25 ci-dessus.",
+"<b>Коэффициент укорочения (VF)</b>: сплошной коаксиал 0,66; коаксиал со вспененным диэлектриком 0,80; двухпроводная линия 0,90 - 0,95. Для отрезка провода в воздухе коэффициент «укорочения» 0,95 уже учтён в длинах 142,5 и 71,25 выше."
+],
+"2212ddf45d47": [
+"Grincement qui change de hauteur, plus d'une minute",
+"Скрип, меняющий высоту тона, больше минуты"
+],
+"22132f2a0c9a": [
+"CWmrpt",
+"CWmrpt"
+],
+"2216925e6733": [
+"Change de fréquence",
+"Меняет частоту"
+],
+"2216de7b019d": [
+"Utilisé par les horloges radio-pilotées en Europe.",
+"Используется радиоуправляемыми часами в Европе."
+],
+"221792f3008d": [
+"un indicatif de station commun, <b>CllSgn</b>, utilisé par Messenger et par les applications APRS TX / Beacon compatibles, avec des réglages de réception, d'ACK, de bip d'alerte et de LED ;",
+"общий позывной станции, <b>CllSgn</b>, который используют Messenger и совместимые приложения APRS TX / Beacon, с настройками приёма, ACK, звукового сигнала тревоги и светодиода;"
+],
+"2219fecb861a": [
+"1,2",
+"1,2"
+],
+"2225ed13e0f6": [
+"UV-K1 / UV-K5 V3 : firmware <b>Sonic V77 SPOC</b>",
+"UV-K1 / UV-K5 V3: прошивка <b>Sonic V77 SPOC</b>"
+],
+"222ab4d06057": [
+"version Europe de la carte",
+"европейская версия платы"
+],
+"222b8cd04f10": [
+"trois pattes, curseur",
+"три вывода, ползунок"
+],
+"222fde5bbcb7": [
+"Active ou coupe le rétroéclairage : actif, il suit BLTime du menu principal pour rester allumé et s'allume en réception et à l'appui des touches ; inactif, il reste éteint jusqu'à un nouvel appui sur 2 dans l'écran spectre.",
+"Включает или выключает подсветку: включённая, она следует BLTime главного меню, чтобы оставаться включённой, и загорается при приёме и нажатии клавиш; выключенная, она остаётся тёмной до нового нажатия 2 на экране спектра."
+],
+"2240e807d7a6": [
+"Depuis une v1.x : lis la radio avec le module CHIRP v1.x et <b>enregistre l'image</b> ; flashe la v2.0 ; Reset → ALL dans le menu caché (PTT + latérale 1 à l'allumage) ; ouvre l'image avec le module v2.0, qui la convertit ; envoie à la radio. Sans cela, réglages CW, messages et touches reviennent par défaut (détail : fiche M03).",
+"С v1.x: прочитай рацию модулем CHIRP v1.x и <b>сохрани образ</b>; прошей v2.0; Reset → ALL в скрытом меню (PTT + боковая 1 при включении); открой образ модулем v2.0, который его конвертирует; отправь в рацию. Без этого настройки CW, сообщения и клавиши возвращаются к значениям по умолчанию (подробно: лист M03)."
+],
+"22469c557dca": [
+"Mode et réglage",
+"Режим и настройки"
+],
+"224afc254d95": [
+"Urgence : situation grave sans danger immédiat",
+"Срочность: серьёзная ситуация без непосредственной опасности"
+],
+"22522abf3b83": [
+"<b>Faisceau arrière</b> : le localizer rayonne aussi vers l'arrière, avec des indications inversées si on le suit sans précaution.",
+"<b>Обратный луч</b>: курсовой маяк излучает и назад, с обратными показаниями, если неосторожно идти по нему."
+],
+"225310255cfa": [
+"VE",
+"VE"
+],
+"2256098c30a8": [
+"Rapport d'impédance",
+"Отношение импедансов"
+],
+"225bf478172c": [
+"14 070,15",
+"14 070,15"
+],
+"2269bccfcfac": [
+"Utile aux hautes latitudes ; souvent combiné au GPS",
+"Полезно в высоких широтах; часто сочетается с GPS"
+],
+"226b7ddb3d58": [
+"Bandes broadcast : radio et télévision",
+"Диапазоны вещания: радио и телевидение"
+],
+"226d6b24eea6": [
+"Usages, appels et conventions",
+"Применение, вызовы и договорённости"
+],
+"2271b14edc45": [
+"ALE",
+"ALE"
+],
+"227425a5037d": [
+"Où se place le TNC",
+"Где размещается TNC"
+],
+"22786d42cc30": [
+"Altitude",
+"Высота"
+],
+"227b7bf2155b": [
+"<a href=\"#7\" color=\"#1A5FB4\"><u>7</u></a>",
+"<a href=\"#7\" color=\"#1A5FB4\"><u>7</u></a>"
+],
+"227f1c2f7deb": [
+"fréquences à relever au spectre (fiche K07) ou au waterfall ; contenu privé",
+"частоты нужно найти в спектре (лист K07) или в водопаде; содержимое частное"
+],
+"228841ff9faf": [
+"386 pF",
+"386 pF"
+],
+"228cb7d521d5": [
+"Fréquences repères : fiche 11",
+"Ориентировочные частоты: лист 11"
+],
+"228dd02e128a": [
+"Thyristor",
+"Тиристор"
+],
+"229520ddeaf6": [
+"EXIT : retour à l'application",
+"EXIT: возврат в приложение"
+],
+"229822366d76": [
+"<b>Attention.</b> <b>3,3 V, pas 5 V</b> : le microcontrôleur de la radio travaille en 3,3 V ; un module réglé en 5 V peut abîmer son entrée série. <b>Ne relie jamais VCC ni 3V3</b> à la radio : elle a sa batterie. Le manchon du jack 3,5 mm sert aussi au <b>PTT</b> sur ces prises : si la radio passe en émission quand tu branches le câble, débranche tout et vérifie le câblage (fil TXD relié à la masse par erreur, ou module non alimenté). Fais tes essais avec une charge fictive (fiche 61) ou l'antenne d'origine et une fréquence permise.",
+"<b>Внимание.</b> <b>3,3 В, а не 5 В</b>: микроконтроллер рации работает от 3,3 В; модуль, настроенный на 5 В, может повредить его последовательный вход. <b>Никогда не подключай VCC или 3V3</b> к рации: у неё есть собственная батарея. Гильза джека 3,5 мм на этих гнёздах служит также для <b>PTT</b>: если рация переходит на передачу, когда ты подключаешь кабель, отсоедини всё и проверь распайку (провод TXD ошибочно соединён с массой или модуль без питания). Делай испытания с эквивалентом нагрузки (лист 61) или с родной антенной на разрешённой частоте."
+],
+"229a22d9c76c": [
+"80 pF",
+"80 pF"
+],
+"229e7ea14601": [
+"3x",
+"3x"
+],
+"22a18a8cbfef": [
+"Entrée à très haute impédance : le piézo ne fournit presque pas de courant",
+"Вход с очень высоким импедансом: пьезо почти не даёт тока"
+],
+"22a4868df0dc": [
+"Ton",
+"Ton"
+],
+"22aa3443b920": [
+"44 / 40",
+"44 / 40"
+],
+"22b05bbbfddb": [
+"non vérifié",
+"не проверено"
+],
+"22b5e9a03f3c": [
+"14,2 MHz : 306 / 14,2 = 21,5 m de périmètre",
+"14,2 МГц: 306 / 14,2 = 21,5 м периметра"
+],
+"22ba9af94288": [
+"tore FT140-43 ou FT240-43 ; 3 spires / 21 spires pour le 80 m, 2 / 14 possibles à partir du 40 m (calcul : fiche 58)",
+"тороид FT140-43 или FT240-43; 3 витка / 21 виток для 80 м, 2 / 14 возможно от 40 м (расчёт: лист 58)"
+],
+"22bb38a0220e": [
+"0 : audio",
+"0: аудио"
+],
+"22be8abbfcab": [
+"Meshtastic ou MeshCore ?",
+"Meshtastic или MeshCore?"
+],
+"22bf94774d3c": [
+"Station régulée de 40 à 60 W, panne biseautée de 2 mm, support et éponge en laiton",
+"Регулируемая станция 40 - 60 Вт, скошенное жало 2 мм, подставка и латунная губка"
+],
+"22c46355d05d": [
+"33. Reset",
+"33. Reset"
+],
+"22cb41976b69": [
+"F : approche / éloignement",
+"F: приближение / отдаление"
+],
+"22d1e287158d": [
+"Régulateur interne : la puce se contente d'une alimentation 3 V.",
+"Внутренний стабилизатор: микросхеме хватает питания 3 В."
+],
+"22d200f8670d": [
+"30",
+"30"
+],
+"22d7669f84eb": [
+"40 m, 20 m, 10 m",
+"40 m, 20 m, 10 m"
+],
+"22e523afbe40": [
+"<b><font name=\"DVM\">T</font></b> <font size=\"5.6\" color=\"#6B6B7B\">84</font>",
+"<b><font name=\"DVM\">T</font></b> <font size=\"5.6\" color=\"#6B6B7B\">84</font>"
+],
+"22e5da2fb861": [
+"HF et LF dans un espace restreint, écoute",
+"HF и LF в ограниченном пространстве, прослушивание"
+],
+"22e70f75d344": [
+"porte les dipôles et les réflecteurs",
+"держит диполи и рефлекторы"
+],
+"22ea87c6ea1f": [
+"Selcall CCIR : tonalités en séquence",
+"Selcall CCIR: последовательные тоны"
+],
+"22ee76551544": [
+"<b>Fréquences du livre, déjà dans le ZIP</b> : dossier <b>Kit/Frequences</b>, en CSV au format de CHIRP : les canaux de 18 à 1300 MHz (plage de l'UV-K1 et de l'UV-K5 V3), les canaux HF sous 18 MHz, et les bandes avec leur début et leur fin. Ouvre le fichier dans CHIRP, copie les lignes voulues et colle-les dans l'image de ta radio (fiche 7). Noms de 10 caractères, émission bloquée (Duplex « off »).",
+"<b>Частоты книги, уже в ZIP</b>: папка <b>Kit/Frequencies</b>, в CSV в формате CHIRP: каналы от 18 до 1300 МГц (диапазон UV-K1 и UV-K5 V3), каналы HF ниже 18 МГц и диапазоны с их началом и концом. Открой файл в CHIRP, скопируй нужные строки и вставь их в образ своей рации (лист 7). Названия по 10 символов, передача заблокирована (Duplex «off»)."
+],
+"22eea01fdb3b": [
+"Repère",
+"Обозначение"
+],
+"22f0117e0412": [
+"Documentation : CC BY-NC-SA 4.0, © 2026 NR7Y et contributeurs (même licence que ce livre). Firmware : Apache 2.0. Schéma de modification d'origine : MentalDetector.",
+"Документация: CC BY-NC-SA 4.0, © 2026 NR7Y и участники (та же лицензия, что и у этой книги). Прошивка: Apache 2.0. Оригинальная схема модификации: MentalDetector."
+],
+"22f7d4d0aaf5": [
+"List M04 · guide FR v4.0.0",
+"Лист M04 · руководство FR v4.0.0"
+],
+"22f8a3121d2b": [
+"SetVol",
+"SetVol"
+],
+"22fb8302ab0d": [
+"Règle 12 V à vide au multimètre avant de brancher la radio",
+"Без нагрузки выставить мультиметром 12 В, прежде чем подключать рацию"
+],
+"2306f5e8796a": [
+"Sauvegarde",
+"Резервная копия"
+],
+"2311a8e45d33": [
+"1 Mio",
+"1 МиБ"
+],
+"231b2791852b": [
+"<b>Listes de scan.</b> Falcon a 30 listes. Leurs noms (6 caractères) se règlent dans Settings > Scan Lists et apparaissent ensuite dans le choix Scanlists des canaux sous la forme « NOM [n] ». Un canal appartient à une seule liste. Default Scan Lists (SList) choisit les listes utilisées par le scan des mémoires. Les listes se créent et se modifient aussi sur la radio (9. Éditeurs de canaux, de listes et de bandes).",
+"<b>Списки сканирования.</b> Falcon имеет 30 списков. Их названия (6 символов) задаются в Settings > Scan Lists и затем появляются в выборе Scanlists каналов в виде «НАЗВАНИЕ [n]». Канал принадлежит только одному списку. Default Scan Lists (SList) выбирает списки, которые использует сканирование памяти. Списки также создают и изменяют на рации (9. Редакторы каналов, списков и диапазонов)."
+],
+"2325b8b7727c": [
+"Butée et écrou (1 de chaque)",
+"Упор и гайка (по 1)"
+],
+"2328f952daf2": [
+"UV-K1 : base de la prise retaillée.",
+"UV-K1: подрезанное основание разъёма."
+],
+"2330b9cb864b": [
+"FM, AFSK",
+"FM, AFSK"
+],
+"2332eaeeb582": [
+"Phasage manqué : recale ou attends la carte suivante",
+"Фазирование не удалось: подстрой или жди следующей карты"
+],
+"23359a3e2a7b": [
+"Manuelle ou automatique",
+"Ручной или автоматический"
+],
+"233a9982ff67": [
+"Radionavigation : des bips en séquence, sans message",
+"Радионавигация: последовательности сигналов, без сообщений"
+],
+"23443965fe2a": [
+"Édition Service : copier une radio (AirCopy)",
+"Редакция Service: скопировать рацию (AirCopy)"
+],
+"23506730ffcf": [
+"Le Soleil, Jupiter, la Voie lactée, l'hydrogène, les pulsars, et les sifflements de la magnétosphère : ce qu'un amateur peut capter",
+"Солнце, Юпитер, Млечный Путь, водород, пульсары и свисты магнитосферы: что может уловить любитель"
+],
+"237dee4049e6": [
+"SK1",
+"SK1"
+],
+"23839b76bb5c": [
+"3 : intervalle de balise 1 / 5 / 15 / 30 / 60 min (F puis 3 : arrêt)",
+"3: интервал маяка 1 / 5 / 15 / 30 / 60 мин (F, затем 3: остановка)"
+],
+"2383df19591b": [
+"UHF militaire",
+"Военный UHF"
+],
+"2385647775da": [
+"Tout le temps, surtout l'été et l'après-midi",
+"Всё время, особенно летом и после полудня"
+],
+"2385b86dabb9": [
+"Sources : dépôt github.com/armel/fusion-community et sa liste apps.json ; les auteurs gardent les droits de leur application.",
+"Источники: репозиторий github.com/armel/fusion-community и его список apps.json; авторы сохраняют права на свои приложения."
+],
+"2387dd2910c3": [
+"Débit élevé : échantillonnage 1000 à 1200 kHz ; données parfois chiffrées",
+"Высокая скорость: дискретизация 1000 - 1200 кГц; данные иногда зашифрованы"
+],
+"238ac4a07885": [
+"Module GNSS (fiche 27)",
+"Модуль GNSS (лист 27)"
+],
+"2394d26238f1": [
+"Schéma illustratif : chaque mode laisse une empreinte différente dans le plan temps / fréquence audio.",
+"Иллюстративная схема: каждый режим оставляет свой отпечаток на плоскости время / звуковая частота."
+],
+"239f7b713b25": [
+"Réactances calculées à partir de l'AL : au-dessus de 10 à 20 MHz, la ferrite 43 devient surtout résistive et l'impédance réelle d'un choke est plus faible que le calcul. Elle reste bonne pour bloquer le courant parasite, mais se mesure au NanoVNA. Les fiches DIY02 et DIY06 reprennent ces valeurs : 3 / 21 spires pour le 80 m, 2 / 14 à partir du 40 m.",
+"Реактивные сопротивления рассчитаны по AL: выше 10 - 20 МГц феррит 43 становится преимущественно резистивным, и реальный импеданс дросселя ниже расчётного. Он по-прежнему хорошо блокирует паразитный ток, но это измеряют NanoVNA. Листы DIY02 и DIY06 используют эти значения: 3 / 21 виток для 80 м, 2 / 14 от 40 м."
+],
+"239f99f8e326": [
+"Mobilinkd TNC",
+"Mobilinkd TNC"
+],
+"23a5fd0ea5ac": [
+"b3",
+"b3"
+],
+"23a84d37c949": [
+"BW 125 kHz, SF7 à SF12",
+"BW 125 кГц, SF7 - SF12"
+],
+"23ac03e6ab09": [
+"0,01 à 500 kHz",
+"0,01 - 500 кГц"
+],
+"23b3f245fbc4": [
+"VOLTAGE",
+"VOLTAGE"
+],
+"23b99a83f1b4": [
+"Link-11",
+"Link-11"
+],
+"23bbe71b734d": [
+"5. La radio affiche <b>DO NOT POWER OFF</b> pendant qu'elle écrit le firmware, puis redémarre dessus.",
+"5. Рация показывает <b>DO NOT POWER OFF</b>, пока записывает прошивку, затем перезагружается в неё."
+],
+"23bca783e86c": [
+"Vue d'ensemble",
+"Общий вид"
+],
+"23c2802dca10": [
+"Boulons de pivot",
+"Шарнирные болты"
+],
+"23c868841ba2": [
+"70 cm",
+"70 cm"
+],
+"23d1110e35b7": [
+"cuivre à souder ; plie en J : petit côté λ/4, grand côté λ/2",
+"медь для пайки; согни в форме J: короткая сторона λ/4, длинная λ/2"
+],
+"23d172d93b3a": [
+"10-70",
+"10-70"
+],
+"23d8952efbf3": [
+"Sources : tableau des tores de qrpedia.com (valeurs AL, dimensions, couleurs et plages, tolérance de ±20 % pour le mélange 43 et ±25 % pour le 61) ; formules classiques du bobinage et du filtre de Butterworth ; calculs faits pour ce guide.",
+"Источники: таблица тороидов qrpedia.com (значения AL, размеры, цвета и диапазоны, допуск ±20 % для смеси 43 и ±25 % для 61); классические формулы намотки и фильтра Баттерворта; расчёты сделаны для этого руководства."
+],
+"23dafd4121c1": [
+"C1, C5",
+"C1, C5"
+],
+"23e7b00dcfaf": [
+"≈ 21 500 km (plus des satellites géostationnaires)",
+"≈ 21 500 км (плюс геостационарные спутники)"
+],
+"23ea13f616a3": [
+"CW PRACTICE 1.2",
+"CW PRACTICE 1.2"
+],
+"23eb4d3f4155": [
+"Y",
+"Y"
+],
+"23f15bc0c706": [
+"Supports à ressorts (sans soudure) ou bande de nickel pure soudée par points",
+"Пружинные держатели (без пайки) или чистая никелевая полоска, приваренная точечной сваркой"
+],
+"23f95bae0a19": [
+"ROS = (1 + |Γ|) / (1 - |Γ|)",
+"КСВ = (1 + |Γ|) / (1 - |Γ|)"
+],
+"240ce85d68f5": [
+"Jour",
+"День"
+],
+"240def736235": [
+"222,100 (appel SSB/CW)",
+"222,100 (вызов SSB/CW)"
+],
+"2412e507f5a4": [
+"CW et USB ont de nouveau un filtre large et un filtre étroit. F puis appui long sur 4, l'action FILTER WIDTH et le menu Filter passent de l'un à l'autre, et la ligne d'état montre W ou N. Un canal passé en CW démarre en étroit ; l'USB et les autres modes démarrent en large.",
+"CW и USB снова имеют широкий и узкий фильтры. F, затем долгое нажатие 4, действие FILTER WIDTH и меню Filter переключают их, а строка состояния показывает W или N. Канал, переведённый в CW, стартует с узким; USB и другие режимы стартуют с широким."
 ]
 }
