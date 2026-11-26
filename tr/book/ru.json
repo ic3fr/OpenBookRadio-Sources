@@ -40918,5 +40918,445 @@
 "e2986c0bb81f": [
 "radioamateurs",
 "радиолюбители"
+],
+"e29be1c61efe": [
+"P = U × I = R × I² = U² / R",
+"P = U × I = R × I² = U² / R"
+],
+"e29be3c5544e": [
+"identifiant MMSI (fiche 20)",
+"идентификатор MMSI (лист 20)"
+],
+"e29c5d1e602f": [
+"7.0.0 b00 · vue le 19 novembre 2026 (6.3.0 b02 du 14 novembre dans le pack)",
+"7.0.0 b00 · замечено 19 ноября 2026 (6.3.0 b02 от 14 ноября в пакете)"
+],
+"e2a133853182": [
+"Image du firmware",
+"Образ прошивки"
+],
+"e2a6ed4ef1a6": [
+"<b>Le capteur</b> : un disque piézo de buzzer (27 à 35 mm), soudé à un câble blindé, noyé dans un petit tube en plastique rempli de résine époxy ou de silicone, sans bulle d'air : la bulle renvoie le son au lieu de le laisser passer.",
+"<b>Датчик</b>: пьезодиск от зуммера (27 - 35 мм), припаянный к экранированному кабелю, залитый в маленькую пластиковую трубку, наполненную эпоксидной смолой или силиконом, без пузырьков воздуха: пузырёк отражает звук, а не пропускает его."
+],
+"e2b2db47824c": [
+"DSC (Digital Selective Calling) : signaux par bande",
+"DSC (Digital Selective Calling): сигналы по диапазонам"
+],
+"e2b2f3f6f6b9": [
+"<b>2.4. Menu caché.</b>",
+"<b>2.4. Скрытое меню.</b>"
+],
+"e2c013b68c57": [
+"Deuxième édition de la v7 : maintenance et copie (remplace Transfer).",
+"Вторая редакция v7: обслуживание и копирование (заменяет Transfer)."
+],
+"e2d0898fa841": [
+"AM, DRM, HD Radio (Amériques)",
+"AM, DRM, HD Radio (Америка)"
+],
+"e2d662a6a588": [
+"Heure d'Ottawa, annonces en voix et signal FSK.",
+"Время Оттавы, голосовые объявления и сигнал FSK."
+],
+"e2dc2d3acd4d": [
+"Mexique",
+"Мексика"
+],
+"e2dfd2b99ae9": [
+"Scan : le balayage",
+"Scan: развёртка"
+],
+"e2edb8e7aaea": [
+"Au-dessus de 20 MHz, partout, dans un lieu calme",
+"Выше 20 МГц, где угодно, в тихом месте"
+],
+"e2f0284a9654": [
+"Fréquences repères pour les modes numériques (kHz, USB sauf indication)",
+"Опорные частоты для цифровых режимов (кГц, USB, если не указано иное)"
+],
+"e2f6a84415e6": [
+"LongFast : BW 250 kHz, SF11",
+"LongFast: BW 250 кГц, SF11"
+],
+"e2f7cee094bd": [
+"2<super>10</super>",
+"2<super>10</super>"
+],
+"e2fe7ae5eb39": [
+"Signal horaire JJY (Japon, 40 et 60 kHz)",
+"Сигнал времени JJY (Япония, 40 и 60 кГц)"
+],
+"e302d2e24b7d": [
+"TxCTCS",
+"TxCTCS"
+],
+"e30fcdb52ac3": [
+"Écoute avec l'UV-K1 / UV-K5 V3",
+"Прослушивание с UV-K1 / UV-K5 V3"
+],
+"e3104c398c4b": [
+"433,500 MHz",
+"433,500 MHz"
+],
+"e3112e953c59": [
+"<b>Réglage</b> : mets P2 au minimum, règle le potentiomètre de R2 sur la note voulue à l'oreille avec un récepteur, puis monte P2 jusqu'à une tonalité propre. Trop de niveau sature le micro et élargit le signal : reste le plus bas possible.",
+"<b>Настройка</b>: поставь P2 на минимум, настрой потенциометр R2 на нужную ноту на слух с помощью приёмника, затем повышай P2 до чистого тона. Слишком высокий уровень перегружает микрофон и расширяет сигнал: оставайся как можно ниже."
+],
+"e31ca0066739": [
+"Fusion : F4HWN (Armel) et muzkr",
+"Fusion: F4HWN (Armel) и muzkr"
+],
+"e31d972229de": [
+"Option",
+"Option"
+],
+"e332245a7929": [
+"mod de fagci v1.2.1",
+"мод fagci v1.2.1"
+],
+"e332d37bc62a": [
+"<b>3.6.2</b> : réglage Scrambler par canal rétabli dans l'édition Fusion de GOGUFW, appliqué à la réception FM et à l'émission vocale (DTMF, FSK, tonalités, Roger et MDC partent sans inversion), petit « S » dans la barre d'état ; retour d'une application : le compte à rebours d'économie d'énergie repart, la radio ne se met plus en veille dès le retour à l'écran normal.",
+"<b>3.6.2</b>: восстановлена настройка Scrambler для каждого канала в редакции Fusion GOGUFW, применяемая к приёму FM и голосовой передаче (DTMF, FSK, тоны, Roger и MDC идут без инверсии), маленькая «S» в строке состояния; возврат из приложения: обратный отсчёт энергосбережения начинается заново, рация больше не засыпает сразу после возврата на обычный экран."
+],
+"e33307f315c0": [
+"Schéma fonctionnel du Beken BK1080 (récepteur FM 65 à 108 MHz), tel que fourni.",
+"Функциональная схема Beken BK1080 (FM-приёмник 65 - 108 МГц) в предоставленном виде."
+],
+"e3375a1f54d2": [
+"Les applications officielles de la v7.0.0, sans les jeux (Sonde M10, M20 et RS41 sont trois applications réunies sur une ligne). Les deux démonstrations graphiques n'ont pas de pavé. Logos : catalogue d'applications d'UV Studio (F4HWN).",
+"Официальные приложения v7.0.0, без игр (Sonde M10, M20 и RS41 — три приложения, объединённые в одну строку). У двух графических демонстраций нет блока. Логотипы: каталог приложений UV Studio (F4HWN)."
+],
+"e33783a137a0": [
+"Alimentation sur batterie",
+"Питание от батареи"
+],
+"e33d69927ef0": [
+"<a href=\"#34\" color=\"#1A5FB4\"><u>34</u></a>",
+"<a href=\"#34\" color=\"#1A5FB4\"><u>34</u></a>"
+],
+"e3418073b1fb": [
+"Sans accusé de réception : appelle le CROSS au 196 (en mer) ou le 112, par téléphone.",
+"Без подтверждения приёма: звони в CROSS (во Франции) по номеру 196 (в море) или 112 по телефону."
+],
+"e34235b29e80": [
+"Communication suivante",
+"Следующая связь"
+],
+"e34c427e7918": [
+"Europe / France",
+"Европа / Франция"
+],
+"e34c92c8d3b6": [
+"largeur de bande (FM : AUTO à 40 kHz · AM : 6 à 1 kHz, EQ · BLU : 4 à 0,5 kHz)",
+"ширина полосы (FM: от AUTO до 40 кГц · AM: от 6 до 1 кГц, EQ · SSB: от 4 до 0,5 кГц)"
+],
+"e34d84983330": [
+"~25 mW, 1 % d'émission",
+"~25 мВт, 1 % передачи"
+],
+"e354c494ff3f": [
+"En HF, il faut davantage d'impédance : des perles ou un tore de ferrite (mélange 31 pour les basses fréquences HF, 43 pour le haut de la HF et le bas de la VHF, 61 pour la VHF). Quelques spires de coaxial sur un tore FT240 ou FT140 donnent un bon choke.",
+"На HF нужен больший импеданс: ферритовые бусины или тороид (смесь 31 для низких частот HF, 43 для верха HF и низа VHF, 61 для VHF). Несколько витков коаксиала на тороиде FT240 или FT140 дают хороший дроссель."
+],
+"e35c582e6a14": [
+"<b>AM, ondes longues et moyennes</b> : pas de 9 kHz en Europe ; ondes courtes : pas de 5 kHz.",
+"<b>AM, длинные и средние волны</b>: шаг 9 кГц в Европе; короткие волны: шаг 5 кГц."
+],
+"e35d2bbf1f06": [
+"AIS-SART",
+"AIS-SART"
+],
+"e370c05989ae": [
+"sensibilité de recherche",
+"чувствительность поиска"
+],
+"e3717df795a7": [
+"Caractère de contrôle",
+"Управляющий символ"
+],
+"e37335745c5a": [
+"Surtout régions tropicales",
+"Преимущественно тропические регионы"
+],
+"e3772ac4b4db": [
+"France",
+"Франция"
+],
+"e37d8f2523f9": [
+"GSMu",
+"GSMu"
+],
+"e38015513b93": [
+"Rosnay (Indre, France)",
+"Rosnay (Эндр, Франция)"
+],
+"e38a5373e8dc": [
+"VHF 131,5 à 131,9 MHz environ, AM",
+"VHF примерно 131,5 - 131,9 МГц, AM"
+],
+"e38da9d9710b": [
+"VHF 118 - 137 MHz, AM",
+"VHF 118 - 137 MHz, AM"
+],
+"e392a606488d": [
+"Contrepoids",
+"Противовес"
+],
+"e39d76bc11e0": [
+"Au repos, A et B affichent leur fréquence d'origine. Une réception affiche le canal reçu sur son VFO, puis l'affichage revient à la fin de la réception.",
+"В покое A и B показывают свои исходные частоты. Приём показывает принятый канал на своём VFO, затем после окончания приёма показ возвращается."
+],
+"e3a49402e87d": [
+"AM, FM, DAMA 25 kHz, chiffrement",
+"AM, FM, DAMA 25 кГц, шифрование"
+],
+"e3a5c9fa7ada": [
+"144.00000 – 146.00000",
+"144.00000 – 146.00000"
+],
+"e3bd3bb7b71e": [
+"2 diodes en série : 1,4 V (Schottky : environ 0,8 V)",
+"2 диода последовательно: 1,4 В (Шоттки: примерно 0,8 В)"
+],
+"e3c2f8239628": [
+"Quelle antenne pour quoi ?",
+"Какая антенна для чего?"
+],
+"e3c582189c43": [
+"Canal 6",
+"Канал 6"
+],
+"e3d37107d129": [
+"KH6RS",
+"KH6RS"
+],
+"e3d808883447": [
+"Quand et où",
+"Когда и где"
+],
+"e3d908980aa1": [
+"Reçoit et décode les messages des balises Cospas-Sarsat 406 MHz de première génération (fiche 29)",
+"Принимает и декодирует сообщения маяков Cospas-Sarsat 406 МГц первого поколения (лист 29)"
+],
+"e3d94329d8c9": [
+"Tension lissée à vide",
+"Сглаженное напряжение без нагрузки"
+],
+"e3e0c5ec8a3b": [
+"Données",
+"Данные"
+],
+"e3e337afdf5e": [
+"Guide FR 4.0.0",
+"Руководство FR 4.0.0"
+],
+"e3e508913756": [
+"KISS : Mike Chepponis (K3MC), Phil Karn (KA9Q)",
+"KISS: Mike Chepponis (K3MC), Phil Karn (KA9Q)"
+],
+"e3e5e88e14dc": [
+"README 3.6.3, traduit",
+"README 3.6.3, перевод"
+],
+"e3e9e6c23a5e": [
+"BPSK, 400 bit/s",
+"BPSK, 400 bit/s"
+],
+"e3ea82b95579": [
+"TNC (le logiciel lit les adresses dans la trame)",
+"TNC (программа читает адреса в кадре)"
+],
+"e3ec53e2b281": [
+"Sonar actif",
+"Активный сонар"
+],
+"e3ef658aa471": [
+"≈ 200 Wh",
+"≈ 200 Wh"
+],
+"e3f29954899f": [
+"446,16875",
+"446,16875"
+],
+"e3f2cd9020fb": [
+"<b>Retirer les résistances audio</b> : au fer à souder, retire les <b>deux résistances audio</b> de la photo (<b>⚡</b> attention au condensateur vertical juste en dessous, ne le fais pas tomber : c'est très important, s'il est abîmé, il n'y a plus de son).",
+"<b>Снять аудиорезисторы</b>: паяльником сними <b>два аудиорезистора</b>, показанные на фото (<b>⚡</b> осторожно с вертикальным конденсатором сразу под ними, не сбей его: это очень важно, если его повредить, звука больше не будет)."
+],
+"e4025d1cafc3": [
+"Messages texte en FSK entre radios GOGUFW.",
+"Текстовые сообщения в FSK между рациями GOGUFW."
+],
+"e406fbe90882": [
+"FTA",
+"FTA"
+],
+"e408d89ae85c": [
+"506",
+"506"
+],
+"e417fbb0ddb1": [
+"Grandeur",
+"Величина"
+],
+"e4194ff3e2c3": [
+"2. Menu",
+"2. Menu"
+],
+"e42339dee64b": [
+"<b>En bref.</b> Un <b>balun</b> (balanced-unbalanced) relie une antenne <b>symétrique</b> (un dipôle : deux brins identiques) à un câble <b>asymétrique</b> (le coaxial : une âme et une tresse). Un <b>unun</b> (unbalanced-unbalanced) change seulement l'impédance, comme le transformateur 49:1 de l'antenne EFHW (fiche DIY06). Sans eux, la tresse du coaxial se met à rayonner : le diagramme se déforme, le bruit entre dans la radio, et le ROS dépend de la longueur de câble.",
+"<b>Кратко.</b> <b>Балун</b> (balanced-unbalanced) соединяет <b>симметричную</b> антенну (диполь: два одинаковых плеча) с <b>несимметричным</b> кабелем (коаксиал: жила и оплётка). <b>Унун</b> (unbalanced-unbalanced) меняет только импеданс, как трансформатор 49:1 антенны EFHW (лист DIY06). Без них оплётка коаксиала начинает излучать: диаграмма искажается, шум попадает в рацию, а КСВ зависит от длины кабеля."
+],
+"e424f82e29bd": [
+"Notes personnelles (module utilisé, port, pilote CHIRP)",
+"Личные заметки (использованный модуль, порт, драйвер CHIRP)"
+],
+"e4266392bd1a": [
+"Publication 1.16.0 (6 juin 2026) : variables flood.max.unscoped et flood.max.advert, préambule plus long aux faibles SF, ACK étendus sur 6 octets (mets à jour les <b>répéteurs d'abord</b>), économies d'énergie, nouvelles cartes (T-Echo Card, T-Impulse Plus, Station G3, Heltec Mesh Node T1, nouvelles variantes XIAO S3), annonce inondée toutes les 47 h.",
+"Публикация 1.16.0 (6 июня 2026): переменные flood.max.unscoped и flood.max.advert, более длинная преамбула на малых SF, расширенные ACK на 6 байт (обновляй <b>сначала ретрансляторы</b>), энергосбережение, новые платы (T-Echo Card, T-Impulse Plus, Station G3, Heltec Mesh Node T1, новые варианты XIAO S3), объявления лавинной рассылкой каждые 47 ч."
+],
+"e42aac728fb2": [
+"ANNEXE",
+"ПРИЛОЖЕНИЕ"
+],
+"e42c7afe6e86": [
+"200 mW e.i.r.p.",
+"200 mW e.i.r.p."
+],
+"e42e4b66fb22": [
+"Pause sur le casque",
+"Пауза на наушниках"
+],
+"e43bfd2d0bed": [
+"Un message de position",
+"Сообщение о позиции"
+],
+"e440417ea12b": [
+"7110 kHz (LSB) en journée, 3760 kHz la nuit, 14 300 kHz (USB)",
+"7110 кГц (LSB) днём, 3760 кГц ночью, 14 300 кГц (USB)"
+],
+"e44fa71c6803": [
+"Identification des navires par radio VHF : AIS et ATIS",
+"Идентификация судов через VHF-радио: AIS и ATIS"
+],
+"e4516cd4bd37": [
+"Ronflement régulier : filtre secteur (M puis 8) ; bruit de l'écran : 4, ou # long pour tout éteindre.",
+"Равномерное гудение: сетевой фильтр (M, затем 8); шум экрана: 4 или долгое #, чтобы выключить всё."
+],
+"e466b9932216": [
+"Canal 2",
+"Канал 2"
+],
+"e46a505ac4d9": [
+"accord au pas choisi (en recherche : change de sens)",
+"настройка с выбранным шагом (во время поиска: меняет направление)"
+],
+"e47584c93c9e": [
+"NanoVNA, ROS, mesure d'antenne",
+"NanoVNA, КСВ, измерение антенны"
+],
+"e4797fd61121": [
+"Sonic : Robby69400",
+"Sonic: Robby69400"
+],
+"e47ac83be9ec": [
+"Réussir une soudure, dessouder, construire proprement en radio, et l'outillage minimal",
+"Удачно паять, выпаивать, аккуратно собирать радиоаппаратуру и минимальный инструмент"
+],
+"e47d8a28ba1f": [
+"446,09375",
+"446,09375"
+],
+"e4824b6fdc2c": [
+"Pas de balayage (en kHz) : 0,01 ; 0,05 ; 0,1 ; 0,5 ; 1,0 ; 2,0 ; 5,0 ; 6,25 ; 10,0 ; 12,5 ; 20,0 ; 25,0 ; 50,0 ; 100,0.",
+"Шаг развёртки (в кГц): 0,01; 0,05; 0,1; 0,5; 1,0; 2,0; 5,0; 6,25; 10,0; 12,5; 20,0; 25,0; 50,0; 100,0."
+],
+"e4884ec7c283": [
+"Stations régionales",
+"Региональные станции"
+],
+"e48c45bb4488": [
+"Réglage propre au matériel du TNC",
+"Настройка, своя для оборудования TNC"
+],
+"e48ca35341fc": [
+"100 kHz",
+"100 kHz"
+],
+"e495c2547baf": [
+"<b>Capture en arrière-plan</b> (1 long, symbole x) : la radio repère une fréquence active pendant que tu écoutes autre chose.",
+"<b>Фоновый захват</b> (долгое 1, символ x): рация замечает активную частоту, пока ты слушаешь что-то другое."
+],
+"e49d5e8fa908": [
+"Découpées pour un style « Bencher »",
+"Вырезанные в стиле «Bencher»"
+],
+"e4a50b34d49c": [
+"<b>2. Comment ça vit dans le temps ?</b> En continu (porteuse, radio, radiosonde, OFDM), au rythme de la voix (BLU, FM), en salves brèves (APRS, AIS, ACARS, DMR), ou en cycles réguliers : 15 s pour le FT8, 2 minutes pour le WSPR, 50 s pour une balise 406 MHz.",
+"<b>2. Как он живёт во времени?</b> Непрерывно (несущая, радио, радиозонд, OFDM), в ритме голоса (SSB, FM), короткими пакетами (APRS, AIS, ACARS, DMR) или равномерными циклами: 15 с для FT8, 2 минуты для WSPR, 50 с для маяка 406 МГц."
+],
+"e4b103a12e03": [
+"Durée d'affichage des fenêtres (en ms) ; 0 = désactivé.",
+"Длительность показа окон (в мс); 0 = выключено."
+],
+"e4cc5f875368": [
+"LDO, alimentation VDD 2,7 à 3,6 V",
+"LDO, питание VDD 2,7 - 3,6 В"
+],
+"e4d2eba3f549": [
+"Tourner l'encodeur",
+"Вращать энкодер"
+],
+"e4dc16f077aa": [
+"<b>Retirer le cache des prises</b> : enlève le <b>cache plastique des prises casque</b> du bloc et range-le pour le remonter à la fin.",
+"<b>Снять крышку гнёзд</b>: сними <b>пластиковую крышку гнёзд наушников</b> с блока и отложи, чтобы в конце поставить её на место."
+],
+"e4ddbbdc0d14": [
+"<b><i>Nouvelle version A</i> (carte mère K1-V9.0 et après)</b>",
+"<b><i>Новая версия A</i> (материнская плата K1-V9.0 и более поздние)</b>"
+],
+"e4e02a289bdf": [
+"Trouver la source : la méthode",
+"Найти источник: метод"
+],
+"e4e8472c3465": [
+"-110",
+"-110"
+],
+"e4ee2ed176d9": [
+"en parallèle, retour vers le connecteur",
+"параллельно, возврат к разъёму"
+],
+"e4ee825fc865": [
+"cmake --build --preset Fusion",
+"cmake --build --preset Fusion"
+],
+"e4f08a4e81bd": [
+"ATS Mini (V4) : récepteur de poche Si4732 et ses firmwares",
+"ATS Mini (V4): карманный приёмник Si4732 и его прошивки"
+],
+"e50bd4516691": [
+"QRP",
+"QRP"
+],
+"e50c672f62a6": [
+"QRV",
+"QRV"
+],
+"e50c8f49090f": [
+"Oscilloscope, ou application AF Scope / AF Spectro de la radio",
+"Осциллограф или приложение AF Scope / AF Spectro рации"
+],
+"e513f672d629": [
+"Un vieil écouteur de poste à galène convient. Un piézo ne laisse pas passer le courant continu : ajoute une résistance de 47 à 100 kΩ à ses bornes (4,7 à 10 kΩ quand il sert de charge au transistor)",
+"Подойдёт старый наушник от детекторного приёмника. Пьезо не пропускает постоянный ток: добавь резистор 47 - 100 кОм на его выводы (4,7 - 10 кОм, когда он служит нагрузкой транзистора)"
+],
+"e5224c3f1550": [
+"<b>Enregistreur</b> : un enregistreur numérique, un téléphone avec un adaptateur jack, ou l'entrée micro d'un ordinateur à 48 kHz. Coupe le contrôle automatique de gain s'il existe.",
+"<b>Записывающее устройство</b>: цифровой диктофон, телефон с переходником jack или микрофонный вход компьютера на 48 кГц. Выключи автоматическую регулировку усиления, если она есть."
+],
+"e528d55549f3": [
+"<b>3. Apporter l'étain</b> sur la pièce chaude, pas sur la panne ; il doit couler tout seul autour de la patte.",
+"<b>3. Подавать припой</b> на горячую деталь, а не на жало; он должен сам растечься вокруг вывода."
 ]
 }
