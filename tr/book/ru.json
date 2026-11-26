@@ -10558,5 +10558,445 @@
 "3aa47b22f312": [
 "Salve très courte (quelques millisecondes) en FSK ou en OOK, codage Manchester, environ 10 à 20 kbit/s ; identifiant du capteur sur 28 à 32 bits, pression, température, état de la pile, CRC",
 "Очень короткий пакет (несколько миллисекунд) в FSK или OOK, манчестерское кодирование, примерно 10 - 20 кбит/с; идентификатор датчика 28 - 32 бита, давление, температура, состояние батарейки, CRC"
+],
+"3aa7d6fefadc": [
+"Spectre : cascade ON / OFF.",
+"Спектр: водопад ON / OFF."
+],
+"3aaff43b4038": [
+"UH",
+"UH"
+],
+"3ab5dbe6e7bc": [
+"Photorésistance",
+"Фоторезистор"
+],
+"3ae8f349a074": [
+"BeiDou (Chine)",
+"BeiDou (Китай)"
+],
+"3aed9b0313f9": [
+"245",
+"245"
+],
+"3af0af21718a": [
+"452",
+"452"
+],
+"3af1ef43eb96": [
+"Signal horaire RWM (Moscou)",
+"Сигнал точного времени RWM (Москва)"
+],
+"3afe59caf1e2": [
+"Mode conseillé",
+"Рекомендуемый режим"
+],
+"3b0121d3255f": [
+"Famille",
+"Семейство"
+],
+"3b01a3aa3e55": [
+"<b>Annexe Manuels (M01 à M07)</b> : les manuels d'origine de Sonic, GOGUFW, Brass, Falcon et Karina, la notice de l'antenne TarSat et le tutoriel IOTCU, traduits en français.",
+"<b>Приложение Руководства (M01 - M07)</b>: оригинальные руководства Sonic, GOGUFW, Brass, Falcon и Karina, инструкция к антенне TarSat (оригинал на русском) и туториал IOTCU, на русском языке."
+],
+"3b0377b2b89c": [
+"8 R",
+"8 R"
+],
+"3b0455c9c6e2": [
+"146,2",
+"146,2"
+],
+"3b0cfe431798": [
+"Même site que MSF (signal horaire, fiche 40)",
+"Тот же объект, что и MSF (сигнал точного времени, лист 40)"
+],
+"3b0d1f7f706f": [
+"port TCP KISS de Direwolf",
+"TCP-порт KISS в Direwolf"
+],
+"3b0ec4a57e09": [
+"Manuel d'origine du firmware Sonic, traduit : touches, spectre, Ultra Watch, Close Call, menus, CHIRP",
+"Оригинальное руководство прошивки Sonic, переведённое: клавиши, спектр, Ultra Watch, Close Call, меню, CHIRP"
+],
+"3b18e8e33250": [
+"Volume",
+"Громкость"
+],
+"3b1e8127dadf": [
+"Je demande la parole (sur le canal 19, par exemple)",
+"Прошу слова (например, на канале 19)"
+],
+"3b1f2e77c7fa": [
+"Touche « appuie et parle » : l'appui met en émission ; avec une touche avant, émet le code DTMF.",
+"Клавиша «нажми и говори»: нажатие включает передачу; вместе с передней клавишей передаёт код DTMF."
+],
+"3b25c07dcee8": [
+"Effet",
+"Эффект"
+],
+"3b2da561f276": [
+"Verrouille / déverrouille le clavier.",
+"Блокирует / разблокирует клавиатуру."
+],
+"3b36be3ed9a4": [
+"Après un flash, « Sélectionner la radio »",
+"После прошивки — «Выбрать рацию»"
+],
+"3b38d55f64a5": [
+"<b>Interférences.</b> Allumé, le module Bluetooth peut ajouter un léger sifflement dans l'audio et des parasites sur le Si4732. Éteins-le quand tu ne t'en sers pas : moins de bruit et moins de consommation. Sur la petite carte du module, les deux rangées de broches du haut et de droite sont reliées entre elles : c'est voulu, ce n'est pas un court-circuit.",
+"<b>Помехи.</b> Включённый модуль Bluetooth может добавить лёгкий свист в аудио и помехи на Si4732. Выключай его, когда не пользуешься: меньше шума и меньше потребление. На маленькой плате модуля два ряда выводов вверху и справа соединены между собой: так задумано, это не короткое замыкание."
+],
+"3b39904397a8": [
+"Cardputer",
+"Cardputer"
+],
+"3b4379bf0bf5": [
+"tube aluminium Ø 8 mm (trépied intégré) ;",
+"труба алюминиевая Ø 8 мм (для встроенного штатива);"
+],
+"3b473bf2d9bf": [
+"thyristor dans les deux sens",
+"тиристор в обе стороны"
+],
+"3b4bcd4f9298": [
+"multitrajets forts (FM) : son haché",
+"сильная многолучёвость (FM): прерывистый звук"
+],
+"3b4f14403e70": [
+"bon",
+"хорошо"
+],
+"3b4f32f9c0c6": [
+"Idem ; annonce souvent un orage géomagnétique un ou deux jours après (fiche 1)",
+"То же; часто предвещает геомагнитную бурю через один-два дня (лист 1)"
+],
+"3b50fe40238b": [
+"Cadence d'émission",
+"Темп передачи"
+],
+"3b67ff300fee": [
+"DAB+ (Australie), DRM (Inde)",
+"DAB+ (Австралия), DRM (Индия)"
+],
+"3b6c0d418888": [
+"MT63-1000, Olivia",
+"MT63-1000, Olivia"
+],
+"3b7031b75afd": [
+"Une seule lettre en Morse (S, D, P, C…), répétée sans arrêt",
+"Одна буква морзянкой (S, D, P, C…), безостановочно повторяющаяся"
+],
+"3b726c5d7dd2": [
+"Réglages d'usine de ta radio",
+"Заводские настройки твоей рации"
+],
+"3b7a2158f0cb": [
+"Les sons des animaux et des navires sont simulés en fiche 6 et dans la page VSISA du kit (fiche 9) : treize sons sous-marins à écouter, avec leur waterfall.",
+"Звуки животных и судов смоделированы на листе 6 и на странице VSISA из набора (лист 9): тринадцать подводных звуков, которые можно послушать, с их водопадом."
+],
+"3b7ac83bee88": [
+"casque ou enceinte connectés",
+"подключённые наушники или колонка"
+],
+"3b80a36fda65": [
+"pointe",
+"кончик"
+],
+"3b8599ce683e": [
+"<b>En bref.</b> Une radiosonde est un petit instrument à pile, emporté par un ballon météo, qui mesure l'atmosphère et envoie ses mesures par radio. Environ 800 à 900 sites dans le monde lancent des ballons, surtout pour les observations de 00 et 12 UTC (lancement environ une heure avant). La sonde mesure température, humidité et, selon le modèle, pression ; son GPS donne la position et, par ses déplacements, le vent. Elle émet en UHF vers 400 à 406 MHz (certains modèles à 1680 MHz). Le logiciel libre radiosonde_auto_rx scanne la bande, identifie les sondes, décode la télémétrie et publie les positions sur SondeHub.",
+"<b>Кратко.</b> Радиозонд — небольшой прибор на батарейке, который несёт метеозонд; он измеряет атмосферу и отправляет измерения по радио. Около 800 - 900 станций в мире запускают зонды, в основном для наблюдений в 00 и 12 UTC (запуск примерно за час до этого). Зонд измеряет температуру, влажность и, в зависимости от модели, давление; его GPS даёт позицию, а по перемещениям — ветер. Он передаёт в UHF около 400 - 406 МГц (некоторые модели на 1680 МГц). Свободная программа radiosonde_auto_rx сканирует диапазон, распознаёт зонды, декодирует телеметрию и публикует позиции на SondeHub."
+],
+"3b89dca8e29e": [
+"10-7",
+"10-7"
+],
+"3b9cb1d05655": [
+"Automatique (hydrostatique) ou manuelle",
+"Автоматический (гидростатический) или ручной"
+],
+"3ba24c781766": [
+"M4 × 35, M2,5, M3 ; ressorts Ø 6 × 25 mm",
+"М4 × 35, M2,5, M3; пружины Ø 6 × 25 мм"
+],
+"3ba3397bb1cd": [
+"CAT IIIB",
+"CAT IIIB"
+],
+"3bad115c81c9": [
+"<b>2.3. Menu principal.</b>",
+"<b>2.3. Главное меню.</b>"
+],
+"3bb0b8ba3bd7": [
+"100 tours serrés, prise à 10 tours du côté masse (le dessin montre moins de spires pour rester lisible).",
+"100 плотных витков, отвод на 10-м витке со стороны массы (на чертеже витков меньше, для понятности)."
+],
+"3bb3b2b9eeb5": [
+"<a href=\"#diy02\" color=\"#1A5FB4\"><u>DIY02</u></a>",
+"<a href=\"#diy02\" color=\"#1A5FB4\"><u>DIY02</u></a>"
+],
+"3bbfdd24453c": [
+"Près de l'axe, la DDM croît linéairement avec l'écart : c'est ce qui donne un guidage proportionnel. Au-delà de la pleine échelle, elle continue d'augmenter lentement, ce qui garde le sens de la correction jusqu'aux grands écarts.",
+"Вблизи оси DDM линейно растёт с отклонением: именно это даёт пропорциональное наведение. За пределами полной шкалы она продолжает медленно расти, что сохраняет направление коррекции даже при больших отклонениях."
+],
+"3bc1200374bb": [
+"ΔU ≈ I / (100 × C) (secteur 50 Hz)",
+"ΔU ≈ I / (100 × C) (сеть 50 Гц)"
+],
+"3bc15c8aae3e": [
+"-",
+"-"
+],
+"3bccfcab91b6": [
+"(MR et VFO) Active ou coupe le clignotement de la lampe à la réception d'un signal.",
+"(MR и VFO) Включает или выключает мигание фонарика при приёме сигнала."
+],
+"3bcfbb6869c6": [
+"Pression QNH 1015 hPa",
+"Давление QNH 1015 гПа"
+],
+"3bd8de6cf9e9": [
+"-, 0.600000",
+"-, 0.600000"
+],
+"3bdb363e1c06": [
+"Lecture",
+"Чтение"
+],
+"3be15754b1d4": [
+"18,3 et 21,75 kHz",
+"18,3 и 21,75 кГц"
+],
+"3bf6f16ca764": [
+"79,7",
+"79,7"
+],
+"3bf8e61a1acd": [
+"Les renvois <font color='#1A5FB4'><u>soulignés en bleu</u></font> sont des liens dans ce tome ; les renvois vers un autre tome restent écrits en gris : ouvre l'autre tome à la fiche indiquée.",
+"Ссылки, <font color='#1A5FB4'><u>подчёркнутые синим</u></font>, — это линки в этом томе; ссылки на другой том написаны серым: открой другой том на указанном листе."
+],
+"3bfa1821c369": [
+"Portée et limites",
+"Дальность и ограничения"
+],
+"3c0240644101": [
+"-96",
+"-96"
+],
+"3c0911cb1fb1": [
+"Zone à surélever sous l'antenne Bluetooth.",
+"Зона, которую нужно поднять под антенной Bluetooth."
+],
+"3c0a7be5317f": [
+"<a href=\"#26\" color=\"#1A5FB4\"><u>26</u></a>",
+"<a href=\"#26\" color=\"#1A5FB4\"><u>26</u></a>"
+],
+"3c1fd403eaf2": [
+"<b>Multiboot.</b> Depuis la v2.0, le firmware UV-K5 V3 / UV-K1 peut garder plusieurs images de firmware dans la radio et passer de l'une à l'autre à l'allumage. Flasher avec l'un de ces outils met aussi à jour l'emplacement Main du multiboot. Lis la partie « Multiboot » (fonctions F4HWN, plus bas) avant de flasher par-dessus une installation multiboot ou de mettre un firmware dans un emplacement.",
+"<b>Multiboot.</b> С v2.0 прошивка UV-K5 V3 / UV-K1 может хранить в рации несколько образов прошивок и переключаться между ними при включении. Прошивка одним из этих инструментов также обновляет слот Main в multiboot. Прочитай раздел «Multiboot» (функции F4HWN, ниже), прежде чем прошивать поверх установки multiboot или записывать прошивку в слот."
+],
+"3c251509f111": [
+"Le câble n'est pas enfoncé à fond dans la radio (la première fois, il entre très dur, souvent jusqu'à un déclic) ; ou les pilotes du câble ne sont pas installés, ou pas les bons.",
+"Кабель не вставлен до конца в рацию (в первый раз он входит очень туго, часто до щелчка); или драйверы кабеля не установлены или установлены не те."
+],
+"3c321fba9d2d": [
+"Le programme du microcontrôleur : menus, spectre, applications, fonctions",
+"Программа микроконтроллера: меню, спектр, приложения, функции"
+],
+"3c32b68c3319": [
+"Fiches de survie : eau, feu, abri, froid et chaleur, foudre, signalisation, se perdre, animaux, et fréquences radio utiles.",
+"Листы выживания: вода, огонь, укрытие, холод и жара, молния, сигнализация, если заблудился, животные и полезные радиочастоты."
+],
+"3c3395e76c52": [
+"90 × 80 × 420 mm",
+"90 × 80 × 420 mm"
+],
+"3c33bc23859f": [
+"21 074",
+"21 074"
+],
+"3c3446b65250": [
+"40.00000 – 43.00000",
+"40.00000 – 43.00000"
+],
+"3c3cfdbf1ef0": [
+"Le livre et ses annexes forment quatre fichiers, chacun avec sa page de titre, sa numérotation de pages, sa version et sa 4e de couverture. Le fichier « AIO » (tout en un) les réunit tous, avec les images en tête des fiches.",
+"Книга и её приложения образуют четыре файла, каждый со своим титульным листом, нумерацией страниц, версией и 4-й страницей обложки. Файл «AIO» (всё в одном) объединяет их все, с иллюстрациями в начале листов."
+],
+"3c488637c180": [
+"Bluetooth et Wi-Fi",
+"Bluetooth и Wi-Fi"
+],
+"3c4ac80912b2": [
+"Heure UTC, secondes et tons de service.",
+"Время UTC, секунды и служебные тоны."
+],
+"3c54d45607b7": [
+"Le mode CPO transforme la radio en oscillateur d'entraînement : ni réception, ni émission, seulement la tonalité locale et le décodage à l'écran de ce que tu manipules en mode iambique. Il sert à s'entraîner à la lecture et à l'envoi sans émettre. Comme il n'émet pas, il ne demande pas de licence, sauf dans les pays où posséder un appareil radio en demande une.",
+"Режим CPO превращает рацию в тренировочный генератор: ни приёма, ни передачи, только местный тон и декодирование на экране того, что ты манипулируешь в ямбическом режиме. Он служит для тренировки чтения и передачи без выхода в эфир. Поскольку он не передаёт, лицензия не нужна, кроме стран, где лицензия нужна даже для владения радиоустройством."
+],
+"3c5bf776f5ef": [
+"November",
+"November"
+],
+"3c5c52d3973e": [
+"Vert",
+"Зелёный"
+],
+"3c6e090726d2": [
+"Ces valeurs s'appliquent sur une radio neuve ou après un Reset ALL, et seulement aux touches jamais réglées : une action affectée depuis le menu ou CHIRP est gardée, et une radio mise à jour depuis un ancien firmware garde ses actions.",
+"Эти значения действуют на новой рации или после Reset ALL и только для клавиш, которые никогда не настраивались: действие, назначенное через меню или CHIRP, сохраняется, а рация, обновлённая со старой прошивки, сохраняет свои действия."
+],
+"3c6f360d1e60": [
+"VHF",
+"VHF"
+],
+"3c74f286c34d": [
+"Montage pas à pas",
+"Сборка шаг за шагом"
+],
+"3c7b87217cd5": [
+"Riv2",
+"Riv2"
+],
+"3c7f7b02f968": [
+"SetPwr",
+"SetPwr"
+],
+"3c7f9e875bf9": [
+"4 : image / informations",
+"4: изображение / информация"
+],
+"3c803d876bc0": [
+"recherche rapide vers le haut / vers le bas",
+"быстрый поиск вверх / вниз"
+],
+"3c85c1bafe8f": [
+"Ce qu'il fait",
+"Что он делает"
+],
+"3c900678a070": [
+"court (1 à 5 m)",
+"короткий (1 - 5 м)"
+],
+"3c96267cbbb8": [
+"CW complète, manipulateur iambique, paddle (fiche K14)",
+"Полноценный CW, ямбический манипулятор, paddle (лист K14)"
+],
+"3c9665580f2e": [
+"232 à 235",
+"232 - 235"
+],
+"3c996de94499": [
+"Repère (anglais)",
+"Обозначение (на английском)"
+],
+"3ca7b060f2c9": [
+"M : remise à zéro",
+"M: сброс"
+],
+"3caa93667033": [
+"189 mm",
+"189 mm"
+],
+"3cafe02f8e28": [
+"30 listes (noms de 6 caractères) et 30 bandes (8 caractères) dans les mémoires 4067 à 4096.",
+"30 списков (названия по 6 символов) и 30 диапазонов (8 символов) в ячейках 4067 - 4096."
+],
+"3cb3b049813d": [
+"Tutoriel IOTCU : carte Si4732 et Bluetooth",
+"Туториал IOTCU: плата Si4732 и Bluetooth"
+],
+"3cbc0007d9ef": [
+"La 3e variante a été conçue pour supprimer ces défauts. C'est la plus avancée et la plus complexe. Elle comprend tout un ensemble de pièces variées à imprimer en 3D, demande son propre assemblage et son réglage, ainsi que deux ressorts de compression de Ø 6 × 60 × 0,3 à 0,5 mm. Elle se compose de l'ensemble d'élévation proprement dit, où l'on peut régler n'importe quel angle, jusqu'à la verticale vers le ciel, ou le visser sur un trépied photo, mais il faudra alors d'abord détacher le trépied intégré.",
+"Для устранения этих недостатков и был разработан 3-й вариант. 3-й вариант наиболее продвинутый и сложно-составной. Он включает в себя целый набор разнообразных деталей для 3D-печати, требует своей сборки и настройки, а также ещё пару пружин сжатия Ø 6 × 60 × 0,3 - 0,5 мм. Состоит он из непосредственно узла элевации, где можно выставить какой угодно угол, хоть вертикально в небо, или привернуть его на фотоштатив, но для этого предварительно надо будет отсоединить сам интегрированный штатив."
+],
+"3cc0e806a92b": [
+"Retour arrière",
+"Возврат назад"
+],
+"3cc4c8bcd745": [
+"10-26",
+"10-26"
+],
+"3cc616860f75": [
+"Rouge en émission, verte en réception, jaune clignotante pendant un scan ou un close call.",
+"Красный при передаче, зелёный при приёме, жёлтый мигает при сканировании или close call."
+],
+"3ccb4ba931fd": [
+"<b>(Pas obligatoire)</b> Comme sur la photo, couvre la partie LNA de la petite carte d'un blindage (feuille de cuivre, papier d'aluminium ou autre métal) relié à la masse.",
+"<b>(Необязательно)</b> Как на фото, накрой часть LNA маленькой платы экраном (медная фольга, алюминиевая фольга или другой металл), соединённым с массой."
+],
+"3cd029f9d4e6": [
+"406 MHz ; guidage 121,5 MHz",
+"406 МГц; наведение 121,5 МГц"
+],
+"3cd0581c2b30": [
+"On entend les bips de l'autre",
+"Слышать сигналы другого"
+],
+"3cd830c8a1ab": [
+"<a href=\"#diy02\" color=\"#1A5FB4\"><u>DIY02</u></a>, <a href=\"#diy03\" color=\"#1A5FB4\"><u>DIY03</u></a>",
+"<a href=\"#diy02\" color=\"#1A5FB4\"><u>DIY02</u></a>, <a href=\"#diy03\" color=\"#1A5FB4\"><u>DIY03</u></a>"
+],
+"3cdb14de02e6": [
+"Thermistance NTC 10 kΩ (température, fiche DIY17), photorésistance (lumière), résistances non inductives à couche métallique pour la HF",
+"Термистор NTC 10 кОм (температура, лист DIY17), фоторезистор (свет), безындуктивные металлоплёночные резисторы для HF"
+],
+"3ce514c27901": [
+"T50 : 14,7 mm par spire ; 45 spires ≈ 66 cm + 5 cm",
+"T50: 14,7 мм на виток; 45 витков ≈ 66 см + 5 см"
+],
+"3ce6182b5626": [
+"En plus",
+"Кроме того"
+],
+"3ce651746371": [
+"Sainte-Assise (France)",
+"Сент-Ассиз (Франция)"
+],
+"3cee9f7a7a38": [
+"2 A/B",
+"2 A/B"
+],
+"3cf2f1750ef8": [
+"Porteuse continue ; identification de 2 ou 3 lettres en Morse, par une tonalité de 400 ou 1020 Hz modulée en AM (classe A2A), répétée toutes les 10 à 30 s",
+"Непрерывная несущая; опознавательный сигнал из 2 или 3 букв морзянкой, тоном 400 или 1020 Гц с AM-модуляцией (класс A2A), повторяющийся каждые 10 - 30 с"
+],
+"3cf3d79d5698": [
+"Modèle A : Iacopo Giangrandi, « A CW iambic paddle made with PCB boards », giangrandi.org (2013).",
+"Модель A: Iacopo Giangrandi, «A CW iambic paddle made with PCB boards», giangrandi.org (2013)."
+],
+"3cf968fd1137": [
+"La V4 change l'organisation de la mémoire externe. Sur une même radio, tous les Falcon installés en multiboot doivent passer en V4 ensemble ; un Falcon 3.x dans un autre slot perdrait ses modules. Les apps POCSAG Scan, FCatch, FKeys et FMessage doivent être mises à jour avec la V4 : leurs anciennes versions perdent leurs fonctions propres à Falcon, et POCSAG Scan 2.1F ne fonctionne qu'en V4. Les canaux et réglages sont conservés ; utiliser les pilotes CHIRP 4.0.0.",
+"V4 меняет организацию внешней памяти. На одной рации все Falcon, установленные в multiboot, должны перейти на V4 вместе; Falcon 3.x в другом слоте потерял бы свои модули. Приложения POCSAG Scan, FCatch, FKeys и FMessage нужно обновить вместе с V4: их старые версии теряют функции, присущие Falcon, а POCSAG Scan 2.1F работает только в V4. Каналы и настройки сохраняются; используй драйверы CHIRP 4.0.0."
+],
+"3cf9ee3b23f0": [
+"Balise 406 MHz : salve BPSK",
+"Маяк 406 МГц: пакет BPSK"
+],
+"3d0435174a04": [
+"Basculent sur l'émetteur de secours ou coupent l'émission si le signal sort des tolérances",
+"Переключаются на резервный передатчик или выключают передачу, если сигнал выходит за допуски"
+],
+"3d0584a74cbe": [
+"Ouvre le Spectre en mode LIST / BAND / RANGE.",
+"Открывает Спектр в режиме LIST / BAND / RANGE."
+],
+"3d1e9350460c": [
+"Le firmware UV-K5 V3 / UV-K1 est construit sur le code v6.x d'Armel F4HWN, et il en garde plusieurs fonctions en plus des ajouts CW. Cette partie donne un court aperçu de chacune, dit où elle interagit avec le travail en CW, et renvoie au wiki d'Armel pour le détail (github.com/armel/uv-k1-k5v3-firmware-custom/wiki).",
+"Прошивка UV-K5 V3 / UV-K1 построена на коде v6.x от Armel F4HWN и, кроме дополнений CW, сохраняет несколько его функций. Этот раздел кратко описывает каждую, указывает, где она взаимодействует с работой в CW, и отсылает к вики Armel за подробностями (github.com/armel/uv-k1-k5v3-firmware-custom/wiki)."
+],
+"3d1f68889f79": [
+"Charlie",
+"Charlie"
+],
+"3d2f4f6239f9": [
+"Composants nécessaires (turnstile I6IBE)",
+"Нужные компоненты (турникет I6IBE)"
+],
+"3d2fd67d6a89": [
+"AIS-SART / MOB AIS / EPIRB-AIS",
+"AIS-SART / MOB AIS / EPIRB-AIS"
 ]
 }
