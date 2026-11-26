@@ -1807,6 +1807,10 @@
 "CW, numérique et phonie sur la plage étroite",
 "CW, цифровые режимы и телефония на узком диапазоне"
 ],
+"0a13425249bd": [
+"<b>Elle forme le tome 4</b> (CzOpenBookRadioLiteManT4), à part du livre (tome 1, CzOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
+"<b>Он образует том 4</b> (RuOpenBookRadioLiteManT4), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы)."
+],
 "0a13be0c1d6c": [
 "Search Tone",
 "Search Tone"
@@ -2254,6 +2258,10 @@
 "0c9b85f56357": [
 "STEP",
 "STEP"
+],
+"0ca5278866f0": [
+"<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. Détails, versions et liens : livret des firmwares alternatifs (PtBookUVK1-K5V3-AltFw).",
+"<b>Не идут в multiboot</b>: Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK и Matoz. Они <b>заменяют всю прошивку</b>, включая multiboot: слоты остаются в памяти, но их больше нельзя выбрать, пока не перепрошить прошивку с multiboot. <b>Не проверено</b>: BD1AHN, deltafw, E25WOP. Подробности, версии и ссылки: брошюра альтернативных прошивок (RuBookUVK1-K5V3-AltFw)."
 ],
 "0ca820607f48": [
 "<b>Ce que ça fait</b> : ça trie, ça ne protège pas. Une radio sans CTCSS (ou avec un autre ton) qui est réglée sur la fréquence entend tout, sauf si son propre squelch est réglé sur un ton.",
@@ -3831,6 +3839,10 @@
 "F + *",
 "F + *"
 ],
+"15cefbf20316": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, NlOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Страницы этого приложения. <b>Книга</b>: листы 1 - 64, DIY01 - DIY21, R01 и R02, благодарности (том 1, RuOpenBookRadioLiteT1). <b>Список изменений</b>: EN-listofchange-OBRadio.pdf (на английском)."
+],
 "15d5c7d8ce1f": [
 "55°, 6 plans",
 "55°, 6 плоскостей"
@@ -4811,6 +4823,10 @@
 "Plus étroit que Meshtastic LONG_FAST (250 kHz)",
 "Уже, чем Meshtastic LONG_FAST (250 кГц)"
 ],
+"1ac458aa9b75": [
+"{Lg}OpenBookRadioAIO-V7.0.PDF (poids normal ; AIO = all in one, tout en un) et {Lg}OpenBookRadioAIO-V7.0.epub (liseuses), avec les annexes et les manuels dedans ; les quatre tomes allégés {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 et LiteManT4-V7.0, chacun en PDF et en .epub ; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 pages à afficher : fiches 1, 6, 11, 12, 28, 29, 51) ; <b>tous les PDF sauf le livre en poids normal sont allégés</b>, sans « Lite » dans le nom (seul le livre allégé garde « Lite ») ; livret Overlay aussi en .epub ; livrets à part {Lg}BookUVK1-K5V3-Overlay-V… et {Lg}BookUVK1-K5V3-AltFw-V… ; fichier texte README-OBRadio.txt en 13 langues (composition du livre, noms de fichiers, découpage) ; à chaque génération, un ZIP {Lg}OpenBookRadio-V7.0.zip (livre, Lite, livrets, liste des modifications, README) et, pour le français seulement, le ZIP des sources CzOpenBookRadio-V7.0-Sources.zip ; {Lg} = Fr, En, Es… (deuxième lettre en minuscule) ; pas de date",
+"{Lg}OpenBookRadioAIO-V7.0.PDF (обычный вес; AIO = all in one, всё в одном) и {Lg}OpenBookRadioAIO-V7.0.epub (читалки), с приложениями и руководствами внутри; четыре облегчённых тома {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 и LiteManT4-V7.0, каждый в PDF и .epub; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 страницы, чтобы повесить на стену: листы 1, 6, 11, 12, 28, 29, 51); <b>все PDF, кроме книги обычного веса, облегчены</b>, без «Lite» в названии (только облегчённая книга сохраняет «Lite»); брошюра Overlay также в .epub; отдельные брошюры {Lg}BookUVK1-K5V3-Overlay-V… и {Lg}BookUVK1-K5V3-AltFw-V…; текстовый файл README-OBRadio.txt на 13 языках (состав книги, названия файлов, разделение); при каждой генерации ZIP {Lg}OpenBookRadio-V7.0.zip (книга, Lite, брошюры, список изменений, README) и, только для французского, ZIP исходных файлов FrOpenBookRadio-V7.0-Sources.zip; {Lg} = Fr, En, Es… (вторая буква строчная); без даты"
+],
 "1ac73cd45fe9": [
 "plusieurs éléments en série",
 "несколько элементов последовательно"
@@ -4886,6 +4902,10 @@
 "1afe69cce416": [
 "<b>Attention.</b> N'émets jamais de radioralliement d'essai sur 121,5, 243 ou 406 MHz : ce sont des fréquences de détresse surveillées. Sig Finder est un outil de réception.",
 "<b>Внимание.</b> Никогда не передавай тестовое радионаведение на 121,5, 243 или 406 МГц: это контролируемые частоты бедствия. Sig Finder — инструмент для приёма."
+],
+"1b101afb01e2": [
+"<b>Elle forme le tome 2</b> (NlOpenBookRadioLiteUvkT2), à part du livre (tome 1, NlOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (NlOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (лист K16) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
 ],
 "1b1522fde8db": [
 "Vent",
@@ -4994,6 +5014,10 @@
 "1b743dbae0ef": [
 "127,44375",
 "127,44375"
+],
+"1b75c8ebb58d": [
+"<b>Elle forme le tome 2</b> (PtOpenBookRadioLiteUvkT2), à part du livre (tome 1, PtOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (PtOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (лист K16) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
 ],
 "1b88923a6838": [
 "Bruit large et peigne, le jour seulement",
@@ -5635,6 +5659,10 @@
 "202",
 "202"
 ],
+"1e7d52cb9eda": [
+"<b>Elle forme le tome 2</b> (EnOpenBookRadioLiteUvkT2), à part du livre (tome 1, EnOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (EnOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (лист K16) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
 "1e83183f11c3": [
 "Colliers, gaine thermo, silicone",
 "Хомуты, термоусадка, силикон"
@@ -5642,6 +5670,10 @@
 "1e86cf1a2062": [
 "9. Éditeurs de canaux, de listes et de bandes",
 "9. Редакторы каналов, списков и диапазонов"
+],
+"1e882800181f": [
+"5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (PtOpenBookRadio).",
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
 ],
 "1e945ece31fb": [
 "Les radios UV-K n'ont pas été conçues pour recevoir directement un paddle dans la prise 3,5 mm, mais avec une petite modification et le firmware, elles peuvent lire directement les contacts du paddle. Il faut ouvrir la radio (très facile sur ces modèles) et souder un peu. La modification est réversible en théorie, mais elle demande de retirer deux toutes petites résistances CMS, qui disparaîtront dès qu'elles seront dessoudées. On retire deux résistances et on ajoute deux fils ; leur position diffère un peu selon le modèle.",
@@ -6587,6 +6619,10 @@
 "ROS = (1 + |Γ|) / (1 - |Γ|)",
 "КСВ = (1 + |Γ|) / (1 - |Γ|)"
 ],
+"24096dd5983a": [
+"<b>Liste des modifications</b> : publiée à part, dans le fichier EN-listofchange-OBRadio.pdf (en anglais), qui accompagne le livre. <b>Firmwares alternatifs</b> (hors famille F4HWN, compatibilités multiboot et applications) : livret à part, EsBookUVK1-K5V3-AltFw (même version que le livre).",
+"<b>Список изменений</b>: опубликован отдельно, в файле EN-listofchange-OBRadio.pdf (на английском), сопровождающем книгу. <b>Альтернативные прошивки</b> (вне семейства F4HWN, совместимость с multiboot и приложениями): отдельная брошюра, RuBookUVK1-K5V3-AltFw (та же версия, что и книга)."
+],
 "240ce85d68f5": [
 "Jour",
 "День"
@@ -6835,6 +6871,10 @@
 "Nom de la station",
 "Название станции"
 ],
+"25838cf2be71": [
+"<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. Détails, versions et liens : livret des firmwares alternatifs (EsBookUVK1-K5V3-AltFw).",
+"<b>Не идут в multiboot</b>: Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK и Matoz. Они <b>заменяют всю прошивку</b>, включая multiboot: слоты остаются в памяти, но их больше нельзя выбрать, пока не перепрошить прошивку с multiboot. <b>Не проверено</b>: BD1AHN, deltafw, E25WOP. Подробности, версии и ссылки: брошюра альтернативных прошивок (RuBookUVK1-K5V3-AltFw)."
+],
 "25929a665077": [
 "4 : conserve les pages à tonalité seule (FM large, 10 pages)",
 "4: сохраняет только тональные вызовы (широкая FM, 10 страниц)"
@@ -6974,6 +7014,10 @@
 "267d0ba022fe": [
 "La fonction RESET n'est pas disponible dans UV Studio.",
 "Функция RESET недоступна в UV Studio."
+],
+"267d1607f45b": [
+"{Lg}OpenBookRadioAIO-V7.0.PDF (poids normal ; AIO = all in one, tout en un) et {Lg}OpenBookRadioAIO-V7.0.epub (liseuses), avec les annexes et les manuels dedans ; les quatre tomes allégés {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 et LiteManT4-V7.0, chacun en PDF et en .epub ; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 pages à afficher : fiches 1, 6, 11, 12, 28, 29, 51) ; <b>tous les PDF sauf le livre en poids normal sont allégés</b>, sans « Lite » dans le nom (seul le livre allégé garde « Lite ») ; livret Overlay aussi en .epub ; livrets à part {Lg}BookUVK1-K5V3-Overlay-V… et {Lg}BookUVK1-K5V3-AltFw-V… ; fichier texte README-OBRadio.txt en 13 langues (composition du livre, noms de fichiers, découpage) ; à chaque génération, un ZIP {Lg}OpenBookRadio-V7.0.zip (livre, Lite, livrets, liste des modifications, README) et, pour le français seulement, le ZIP des sources UaOpenBookRadio-V7.0-Sources.zip ; {Lg} = Fr, En, Es… (deuxième lettre en minuscule) ; pas de date",
+"{Lg}OpenBookRadioAIO-V7.0.PDF (обычный вес; AIO = all in one, всё в одном) и {Lg}OpenBookRadioAIO-V7.0.epub (читалки), с приложениями и руководствами внутри; четыре облегчённых тома {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 и LiteManT4-V7.0, каждый в PDF и .epub; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 страницы, чтобы повесить на стену: листы 1, 6, 11, 12, 28, 29, 51); <b>все PDF, кроме книги обычного веса, облегчены</b>, без «Lite» в названии (только облегчённая книга сохраняет «Lite»); брошюра Overlay также в .epub; отдельные брошюры {Lg}BookUVK1-K5V3-Overlay-V… и {Lg}BookUVK1-K5V3-AltFw-V…; текстовый файл README-OBRadio.txt на 13 языках (состав книги, названия файлов, разделение); при каждой генерации ZIP {Lg}OpenBookRadio-V7.0.zip (книга, Lite, брошюры, список изменений, README) и, только для французского, ZIP исходных файлов FrOpenBookRadio-V7.0-Sources.zip; {Lg} = Fr, En, Es… (вторая буква строчная); без даты"
 ],
 "26814ec76ce8": [
 "<b><font name=\"DVM\">U</font></b> <font size=\"5.6\" color=\"#6B6B7B\">85</font>",
@@ -7674,6 +7718,10 @@
 "29ccc316ff75": [
 "LU",
 "LU"
+],
+"29cd105eab96": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, DeOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Страницы этого приложения. <b>Книга</b>: листы 1 - 64, DIY01 - DIY21, R01 и R02, благодарности (том 1, RuOpenBookRadioLiteT1). <b>Список изменений</b>: EN-listofchange-OBRadio.pdf (на английском)."
 ],
 "29d24e03d518": [
 "UPCode · DWCode",
@@ -8462,6 +8510,10 @@
 "2e3f60bc0d47": [
 "Schéma de principe : onde de sol, onde de ciel réfléchie par l'ionosphère, vue directe.",
 "Принципиальная схема: земная волна, пространственная волна, отражённая ионосферой, прямая видимость."
+],
+"2e434e4f556b": [
+"18 fiches pour compléter le <b>Guide d'écoute radio</b> (DeOpenBookRadio).",
+"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
 ],
 "2e435b6644f8": [
 "Liste non exhaustive : l'usage varie selon les compagnies.",
@@ -9591,6 +9643,10 @@
 "Reconnaître un signal à l'oreille",
 "Распознать сигнал на слух"
 ],
+"3566ee027d2f": [
+"<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. Détails, versions et liens : livret des firmwares alternatifs (DeBookUVK1-K5V3-AltFw).",
+"<b>Не идут в multiboot</b>: Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK и Matoz. Они <b>заменяют всю прошивку</b>, включая multiboot: слоты остаются в памяти, но их больше нельзя выбрать, пока не перепрошить прошивку с multiboot. <b>Не проверено</b>: BD1AHN, deltafw, E25WOP. Подробности, версии и ссылки: брошюра альтернативных прошивок (RuBookUVK1-K5V3-AltFw)."
+],
 "35674b8f27ef": [
 "Très durable (milliers de cycles), plus sûre",
 "Очень долговечная (тысячи циклов), безопаснее"
@@ -10291,6 +10347,10 @@
 "Sous-ton analogique en réception (Continuous Tone-Coded Squelch System) : s'il est activé, le silencieux ne s'ouvre qu'à la réception de ce sous-ton (en FM seulement).",
 "Аналоговый субтон на приём (Continuous Tone-Coded Squelch System): если он включён, шумоподавитель открывается только при приёме этого субтона (только в FM)."
 ],
+"391aced8d371": [
+"18 fiches pour compléter le <b>Guide d'écoute radio</b> (NlOpenBookRadio).",
+"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+],
 "391b6a446bab": [
 "1090 MHz",
 "1090 MHz"
@@ -10342,6 +10402,10 @@
 "396f0233e44d": [
 "V-dipôle 52 cm ; RTL-SDR ; satdump, WXtoImg",
 "V-диполь 52 см; RTL-SDR; satdump, WXtoImg"
+],
+"39707c76f698": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, EnOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Страницы этого приложения. <b>Книга</b>: листы 1 - 64, DIY01 - DIY21, R01 и R02, благодарности (том 1, RuOpenBookRadioLiteT1). <b>Список изменений</b>: EN-listofchange-OBRadio.pdf (на английском)."
 ],
 "3981c50d03ff": [
 "Voir le tableau des ununs",
@@ -11499,6 +11563,10 @@
 "Tutoriel partagé librement par son auteur (IOTCU), qui accepte qu'on le reprenne ; photos du document d'origine.",
 "Туториал свободно распространяется автором (IOTCU), который соглашается на его использование; фото из оригинального документа."
 ],
+"3f8388604bfd": [
+"<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. Détails, versions et liens : livret des firmwares alternatifs (EnBookUVK1-K5V3-AltFw).",
+"<b>Не идут в multiboot</b>: Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK и Matoz. Они <b>заменяют всю прошивку</b>, включая multiboot: слоты остаются в памяти, но их больше нельзя выбрать, пока не перепрошить прошивку с multiboot. <b>Не проверено</b>: BD1AHN, deltafw, E25WOP. Подробности, версии и ссылки: брошюра альтернативных прошивок (RuBookUVK1-K5V3-AltFw)."
+],
 "3f8c00a5139e": [
 "20 novembre 2026",
 "20 ноября 2026"
@@ -11618,6 +11686,10 @@
 "406110f61a5c": [
 "Fin de bande",
 "Конец диапазона"
+],
+"40668776fb10": [
+"<b>Elle forme le tome 2</b> (CzOpenBookRadioLiteUvkT2), à part du livre (tome 1, CzOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (CzOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (<font color=\"#5F6B76\"><i>лист K16</i></font>) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
 ],
 "406dadd2f407": [
 "<b>Ce qu'on retire</b> : l'identification permet de reconnaître la balise (les lettres figurent sur les cartes aéronautiques) et donc d'estimer ta distance à un aéroport ou à une route aérienne.",
@@ -12494,6 +12566,10 @@
 "456ae3ec7354": [
 "Bande instantanée de 20 MHz environ : un canal à la fois",
 "Мгновенная полоса около 20 МГц: один канал за раз"
+],
+"456cc8942b98": [
+"<b>Elle forme le tome 4</b> (EsOpenBookRadioLiteManT4), à part du livre (tome 1, EsOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
+"<b>Он образует том 4</b> (RuOpenBookRadioLiteManT4), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы)."
 ],
 "457de41d8623": [
 "Dans Copy Callsigns, réduit ou élargit l'espacement Farnsworth.",
@@ -13403,6 +13479,10 @@
 "Polynésie française",
 "Французская Полинезия"
 ],
+"4a386d82cbae": [
+"<b>Liste des modifications</b> : publiée à part, dans le fichier EN-listofchange-OBRadio.pdf (en anglais), qui accompagne le livre. <b>Firmwares alternatifs</b> (hors famille F4HWN, compatibilités multiboot et applications) : livret à part, UaBookUVK1-K5V3-AltFw (même version que le livre).",
+"<b>Список изменений</b>: опубликован отдельно, в файле EN-listofchange-OBRadio.pdf (на английском), сопровождающем книгу. <b>Альтернативные прошивки</b> (вне семейства F4HWN, совместимость с multiboot и приложениями): отдельная брошюра, RuBookUVK1-K5V3-AltFw (та же версия, что и книга)."
+],
 "4a389f82f4f8": [
 "531 - 1602 kHz, pas de 9 kHz dans la plupart des pays (Australie : jusqu'à 1701 kHz)",
 "531 - 1602 кГц, шаг 9 кГц в большинстве стран (Австралия: до 1701 кГц)"
@@ -13534,6 +13614,10 @@
 "4ac2e1ee237e": [
 "Tout satellite en orbite basse : la fréquence reçue baisse pendant le passage",
 "Любой низкоорбитальный спутник: принятая частота снижается во время пролёта"
+],
+"4ac3ee2a35ef": [
+"<b>Elle forme le tome 2</b> (UaOpenBookRadioLiteUvkT2), à part du livre (tome 1, UaOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (UaOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (лист K16) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
 ],
 "4ac5949161aa": [
 "Bluetooth Low Energy (BLE)",
@@ -14795,6 +14879,10 @@
 "Signal horaire BPM (Chine)",
 "Сигнал точного времени BPM (Китай)"
 ],
+"51a0e289b02f": [
+"18 fiches pour compléter le <b>Guide d'écoute radio</b> (UaOpenBookRadio).",
+"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+],
 "51a4e3be0185": [
 "Du papier d'aluminium convient aussi",
 "Подойдёт и алюминиевая фольга"
@@ -15743,6 +15831,10 @@
 "Change le mode de l'analyseur : listes de scan, bandes, plage. En mode plage, saisie des fréquences START et STOP.",
 "Меняет режим анализатора: списки сканирования, диапазоны, промежуток. В режиме промежутка — ввод частот START и STOP."
 ],
+"573d5e190a2f": [
+"<b>Liste des modifications</b> : publiée à part, dans le fichier EN-listofchange-OBRadio.pdf (en anglais), qui accompagne le livre. <b>Firmwares alternatifs</b> (hors famille F4HWN, compatibilités multiboot et applications) : livret à part, CzBookUVK1-K5V3-AltFw (même version que le livre).",
+"<b>Список изменений</b>: опубликован отдельно, в файле EN-listofchange-OBRadio.pdf (на английском), сопровождающем книгу. <b>Альтернативные прошивки</b> (вне семейства F4HWN, совместимость с multiboot и приложениями): отдельная брошюра, RuBookUVK1-K5V3-AltFw (та же версия, что и книга)."
+],
 "5740cc5e838e": [
 "10,0 m",
 "10,0 m"
@@ -16494,6 +16586,10 @@
 "5adffbefb89e": [
 "L'analyseur de spectre utilise un silencieux hybride : quand on baisse le seuil, il ne s'ouvre que sur des signaux qui ressemblent plus à des canaux, de largeur et de fréquence normales.",
 "Анализатор спектра использует гибридный шумоподавитель: когда порог снижают, он открывается только на сигналах, больше похожих на каналы, обычной ширины и частоты."
+],
+"5ae0b08b655e": [
+"5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (EnOpenBookRadio).",
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
 ],
 "5ae988c89409": [
 "Listes ou bandes scannées · menu d'options (valeurs avec 1 et 3) · change de mode listes / bandes / plage",
@@ -17295,6 +17391,10 @@
 "Le PTT sert de manipulateur droit. Pas de manipulateur iambique.",
 "PTT служит прямым ключом. Без ямбического манипулятора."
 ],
+"5f590577b665": [
+"<b>Elle forme le tome 2</b> (EnOpenBookRadioLiteUvkT2), à part du livre (tome 1, EnOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (EnOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (<font color=\"#5F6B76\"><i>лист K16</i></font>) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
 "5f5a487463a3": [
 "<b>Le signal.</b> Un bruit large émis par les électrons de la plasmasphère, qui monte et descend avec l'activité magnétique. <b>Waterfall.</b> Une bande de souffle de quelques centaines de Hz à quelques kHz, sans motif, qui enfle et retombe lentement (fiche 49).",
 "<b>Сигнал.</b> Широкий шум, излучаемый электронами плазмосферы, который растёт и спадает с магнитной активностью. <b>Водопад.</b> Полоса шума от нескольких сотен Гц до нескольких кГц, без узора, медленно нарастающая и спадающая (лист 49)."
@@ -17979,6 +18079,10 @@
 "boucle 238 × 108 mm",
 "петля 238 × 108 мм"
 ],
+"639fdff19797": [
+"18 fiches pour compléter le <b>Guide d'écoute radio</b> (CzOpenBookRadio).",
+"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+],
 "63a2c498c862": [
 "<b>5. Fusible puis interrupteur</b> sur le fil positif, puis les <b>bornes de moto</b>.",
 "<b>5. Предохранитель, затем выключатель</b> на плюсовом проводе, затем <b>мотоциклетные клеммы</b>."
@@ -18546,6 +18650,10 @@
 "6683a4458cd3": [
 "fil multibrin souple isolé de 0,4 à 0,75 mm², 2 m (réflecteur) ;",
 "провод многожильный гибкий сечением 0,4 - 0,75 мм² в изоляции, 2 м (для рефлектора);"
+],
+"66852aa2fbfa": [
+"18 fiches pour compléter le <b>Guide d'écoute radio</b> (EsOpenBookRadio).",
+"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
 ],
 "6687faa328a5": [
 "16,5 MHz",
@@ -19767,6 +19875,10 @@
 "SAME : AFSK 520,83 bd",
 "SAME: AFSK 520,83 Бод"
 ],
+"6d4a303b2d3a": [
+"<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. Détails, versions et liens : livret des firmwares alternatifs (UaBookUVK1-K5V3-AltFw).",
+"<b>Не идут в multiboot</b>: Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK и Matoz. Они <b>заменяют всю прошивку</b>, включая multiboot: слоты остаются в памяти, но их больше нельзя выбрать, пока не перепрошить прошивку с multiboot. <b>Не проверено</b>: BD1AHN, deltafw, E25WOP. Подробности, версии и ссылки: брошюра альтернативных прошивок (RuBookUVK1-K5V3-AltFw)."
+],
 "6d54d72cb8d4": [
 "Un contrepoids de 2 à 3 m part de l'unun ; sinon, le coaxial sert de contrepoids, avec quelques ferrites près de l'unun. Tends le fil à 5 m de haut ou plus, en pente vers un arbre ou un mât.",
 "Противовес 2 - 3 м идёт от унуна; иначе противовесом служит коаксиал, с несколькими ферритами у унуна. Натяни провод на высоте 5 м или выше, наклонно к дереву или мачте."
@@ -19931,9 +20043,17 @@
 "890.02500 – 915.00000",
 "890.02500 – 915.00000"
 ],
+"6e16b3596620": [
+"<b>Elle forme le tome 2</b> (UaOpenBookRadioLiteUvkT2), à part du livre (tome 1, UaOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (UaOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (<font color=\"#5F6B76\"><i>лист K16</i></font>) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
 "6e1b8184b828": [
 "127,4417",
 "127,4417"
+],
+"6e26e0e4756e": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, UaOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Страницы этого приложения. <b>Книга</b>: листы 1 - 64, DIY01 - DIY21, R01 и R02, благодарности (том 1, RuOpenBookRadioLiteT1). <b>Список изменений</b>: EN-listofchange-OBRadio.pdf (на английском)."
 ],
 "6e28476d424b": [
 "Long : largeur de bande large / étroite (la FM étroite suit SetNFM). F + : menu des applications",
@@ -19954,6 +20074,10 @@
 "6e30cae9422e": [
 "Meteor-M2-3 / M2-4 LRPT",
 "Meteor-M2-3 / M2-4 LRPT"
+],
+"6e3dc64a6ac7": [
+"5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (UaOpenBookRadio).",
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
 ],
 "6e3f8e3cacac": [
 "Clé SDR + multimon-ng",
@@ -21415,6 +21539,10 @@
 "Inverse le sens des touches UP et DOWN.",
 "Инвертирует направление клавиш UP и DOWN."
 ],
+"7621af7e736f": [
+"<b>Elle forme le tome 4</b> (PtOpenBookRadioLiteManT4), à part du livre (tome 1, PtOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
+"<b>Он образует том 4</b> (RuOpenBookRadioLiteManT4), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы)."
+],
 "7628cb000315": [
 "Des « ping » brefs qui finissent en petite note vers 1,8 kHz",
 "Короткие «пинги», заканчивающиеся маленькой нотой около 1,8 кГц"
@@ -21482,6 +21610,10 @@
 "76982028ec2b": [
 "Adresse et catégorie",
 "Адрес и категория"
+],
+"76998987afea": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, PtOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Страницы этого приложения. <b>Книга</b>: листы 1 - 64, DIY01 - DIY21, R01 и R02, благодарности (том 1, RuOpenBookRadioLiteT1). <b>Список изменений</b>: EN-listofchange-OBRadio.pdf (на английском)."
 ],
 "76b43d31236b": [
 "7 novembre 2026",
@@ -21975,6 +22107,10 @@
 "Les canaux 975 à 1024 contiennent les réglages de bandes personnalisées pour Sonic 1K ; les canaux 4047 à 4096 pour Sonic 4K.",
 "Каналы 975 - 1024 содержат настройки пользовательских диапазонов для Sonic 1K; каналы 4047 - 4096 — для Sonic 4K."
 ],
+"78f87ec5613e": [
+"<b>Elle forme le tome 2</b> (DeOpenBookRadioLiteUvkT2), à part du livre (tome 1, DeOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (DeOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (лист K16) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
 "78f92781cf95": [
 "Environ 28 à 30",
 "Примерно 28 - 30"
@@ -22022,6 +22158,10 @@
 "794c9c62aec7": [
 "Les satellites passent vite et changent de direction : une antenne directive demande de la suivre à la main. Les antennes de ce chapitre sont donc <b>légères</b>, à tenir en main ou à poser sur un trépied, et plusieurs ont une <b>polarisation circulaire</b> (turnstile), qui évite les évanouissements dus à la rotation du satellite. Les cotes viennent de plans d'amateurs redessinés pour ce guide, non construits ni essayés. Pour les fréquences et le contenu des liaisons, voir la fiche 42. <b>L'écoute est libre ; n'émets jamais</b> sur les satellites militaires.",
 "Спутники пролетают быстро и меняют направление: за направленной антенной приходится следить вручную. Поэтому антенны этого раздела <b>лёгкие</b>, их держат в руке или ставят на штатив, а некоторые имеют <b>круговую поляризацию</b> (турникет), которая избегает замираний из-за вращения спутника. Размеры взяты из любительских чертежей, перерисованных для этого руководства, не изготовленных и не испытанных. О частотах и содержимом связи см. лист 42. <b>Слушать свободно; никогда не передавай</b> на военные спутники."
+],
+"794f868d6636": [
+"<b>Liste des modifications</b> : publiée à part, dans le fichier EN-listofchange-OBRadio.pdf (en anglais), qui accompagne le livre. <b>Firmwares alternatifs</b> (hors famille F4HWN, compatibilités multiboot et applications) : livret à part, DeBookUVK1-K5V3-AltFw (même version que le livre).",
+"<b>Список изменений</b>: опубликован отдельно, в файле EN-listofchange-OBRadio.pdf (на английском), сопровождающем книгу. <b>Альтернативные прошивки</b> (вне семейства F4HWN, совместимость с multiboot и приложениями): отдельная брошюра, RuBookUVK1-K5V3-AltFw (та же версия, что и книга)."
 ],
 "7950da46febc": [
 "10 (100 ms)",
@@ -22203,9 +22343,17 @@
 "NARROW_FAST / SLOW (62,5 kHz) pour EU_N_868 ; LITE_FAST / SLOW (125 kHz) pour EU_866 ; TINY (15,6 kHz) réservé aux régions radioamateur 2 m et aux cartes à TCXO",
 "NARROW_FAST / SLOW (62,5 кГц) для EU_N_868; LITE_FAST / SLOW (125 кГц) для EU_866; TINY (15,6 кГц) зарезервирован для любительских регионов 2 м и плат с TCXO"
 ],
+"7a5ed9b4e658": [
+"<b>Elle forme le tome 2</b> (EsOpenBookRadioLiteUvkT2), à part du livre (tome 1, EsOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (EsOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (лист K16) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
 "7a655f068db3": [
 "Manuel Falcon 4K",
 "Руководство Falcon 4K"
+],
+"7a68d44733c3": [
+"<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. Détails, versions et liens : livret des firmwares alternatifs (CzBookUVK1-K5V3-AltFw).",
+"<b>Не идут в multiboot</b>: Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK и Matoz. Они <b>заменяют всю прошивку</b>, включая multiboot: слоты остаются в памяти, но их больше нельзя выбрать, пока не перепрошить прошивку с multiboot. <b>Не проверено</b>: BD1AHN, deltafw, E25WOP. Подробности, версии и ссылки: брошюра альтернативных прошивок (RuBookUVK1-K5V3-AltFw)."
 ],
 "7a6932abcb53": [
 "bague",
@@ -23535,6 +23683,10 @@
 "Ouvre l'Historique.",
 "Открывает Историю."
 ],
+"818926ce216c": [
+"{Lg}OpenBookRadioAIO-V7.0.PDF (poids normal ; AIO = all in one, tout en un) et {Lg}OpenBookRadioAIO-V7.0.epub (liseuses), avec les annexes et les manuels dedans ; les quatre tomes allégés {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 et LiteManT4-V7.0, chacun en PDF et en .epub ; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 pages à afficher : fiches 1, 6, 11, 12, 28, 29, 51) ; <b>tous les PDF sauf le livre en poids normal sont allégés</b>, sans « Lite » dans le nom (seul le livre allégé garde « Lite ») ; livret Overlay aussi en .epub ; livrets à part {Lg}BookUVK1-K5V3-Overlay-V… et {Lg}BookUVK1-K5V3-AltFw-V… ; fichier texte README-OBRadio.txt en 13 langues (composition du livre, noms de fichiers, découpage) ; à chaque génération, un ZIP {Lg}OpenBookRadio-V7.0.zip (livre, Lite, livrets, liste des modifications, README) et, pour le français seulement, le ZIP des sources EnOpenBookRadio-V7.0-Sources.zip ; {Lg} = Fr, En, Es… (deuxième lettre en minuscule) ; pas de date",
+"{Lg}OpenBookRadioAIO-V7.0.PDF (обычный вес; AIO = all in one, всё в одном) и {Lg}OpenBookRadioAIO-V7.0.epub (читалки), с приложениями и руководствами внутри; четыре облегчённых тома {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 и LiteManT4-V7.0, каждый в PDF и .epub; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 страницы, чтобы повесить на стену: листы 1, 6, 11, 12, 28, 29, 51); <b>все PDF, кроме книги обычного веса, облегчены</b>, без «Lite» в названии (только облегчённая книга сохраняет «Lite»); брошюра Overlay также в .epub; отдельные брошюры {Lg}BookUVK1-K5V3-Overlay-V… и {Lg}BookUVK1-K5V3-AltFw-V…; текстовый файл README-OBRadio.txt на 13 языках (состав книги, названия файлов, разделение); при каждой генерации ZIP {Lg}OpenBookRadio-V7.0.zip (книга, Lite, брошюры, список изменений, README) и, только для французского, ZIP исходных файлов FrOpenBookRadio-V7.0-Sources.zip; {Lg} = Fr, En, Es… (вторая буква строчная); без даты"
+],
 "8191614df511": [
 "FM, sous-porteuse 2400 Hz (AM), 2 lignes/s",
 "FM, поднесущая 2400 Гц (AM), 2 строки/с"
@@ -24203,6 +24355,10 @@
 "Ce tutoriel",
 "Этот туториал"
 ],
+"85410fee45b8": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, CzOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Страницы этого приложения. <b>Книга</b>: листы 1 - 64, DIY01 - DIY21, R01 и R02, благодарности (том 1, RuOpenBookRadioLiteT1). <b>Список изменений</b>: EN-listofchange-OBRadio.pdf (на английском)."
+],
 "85436a790416": [
 "Conseils",
 "Советы"
@@ -24539,6 +24695,10 @@
 "−100 Hz / +100 Hz",
 "−100 Hz / +100 Hz"
 ],
+"879617a4779c": [
+"{Lg}OpenBookRadioAIO-V7.0.PDF (poids normal ; AIO = all in one, tout en un) et {Lg}OpenBookRadioAIO-V7.0.epub (liseuses), avec les annexes et les manuels dedans ; les quatre tomes allégés {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 et LiteManT4-V7.0, chacun en PDF et en .epub ; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 pages à afficher : fiches 1, 6, 11, 12, 28, 29, 51) ; <b>tous les PDF sauf le livre en poids normal sont allégés</b>, sans « Lite » dans le nom (seul le livre allégé garde « Lite ») ; livret Overlay aussi en .epub ; livrets à part {Lg}BookUVK1-K5V3-Overlay-V… et {Lg}BookUVK1-K5V3-AltFw-V… ; fichier texte README-OBRadio.txt en 13 langues (composition du livre, noms de fichiers, découpage) ; à chaque génération, un ZIP {Lg}OpenBookRadio-V7.0.zip (livre, Lite, livrets, liste des modifications, README) et, pour le français seulement, le ZIP des sources PtOpenBookRadio-V7.0-Sources.zip ; {Lg} = Fr, En, Es… (deuxième lettre en minuscule) ; pas de date",
+"{Lg}OpenBookRadioAIO-V7.0.PDF (обычный вес; AIO = all in one, всё в одном) и {Lg}OpenBookRadioAIO-V7.0.epub (читалки), с приложениями и руководствами внутри; четыре облегчённых тома {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 и LiteManT4-V7.0, каждый в PDF и .epub; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 страницы, чтобы повесить на стену: листы 1, 6, 11, 12, 28, 29, 51); <b>все PDF, кроме книги обычного веса, облегчены</b>, без «Lite» в названии (только облегчённая книга сохраняет «Lite»); брошюра Overlay также в .epub; отдельные брошюры {Lg}BookUVK1-K5V3-Overlay-V… и {Lg}BookUVK1-K5V3-AltFw-V…; текстовый файл README-OBRadio.txt на 13 языках (состав книги, названия файлов, разделение); при каждой генерации ZIP {Lg}OpenBookRadio-V7.0.zip (книга, Lite, брошюры, список изменений, README) и, только для французского, ZIP исходных файлов FrOpenBookRadio-V7.0-Sources.zip; {Lg} = Fr, En, Es… (вторая буква строчная); без даты"
+],
 "8796da502635": [
 "Économie d'énergie : Off, 200 ms, 500 ms, 1 s, 2 s, 5 s.",
 "Экономия энергии: Off, 200 мс, 500 мс, 1 с, 2 с, 5 с."
@@ -24599,6 +24759,10 @@
 "~180 Hz",
 "~180 Hz"
 ],
+"87e6e44bb2ce": [
+"Applications overlay (une par une) : tome 3, DeOpenBookRadioLiteOverlayT3",
+"Приложения overlay (по одному): том 3, RuOpenBookRadioLiteOverlayT3"
+],
 "87eb1ae3ebf7": [
 "Bip des touches",
 "Звук клавиш"
@@ -24626,6 +24790,10 @@
 "8801a1ec65a6": [
 "Affiche la chute de tension : 0,2 à 0,7 V dans le bon sens",
 "Показывает падение напряжения: 0,2 - 0,7 В в прямом направлении"
+],
+"88085d75d33b": [
+"<b>Elle forme le tome 2</b> (CzOpenBookRadioLiteUvkT2), à part du livre (tome 1, CzOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (CzOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (лист K16) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
 ],
 "8809dbe9305c": [
 "CB 27 MHz",
@@ -25943,6 +26111,10 @@
 "Polarisé ; brûle en court-circuit s'il est inversé",
 "Полярный; сгорает, если перевёрнут, коротким замыканием"
 ],
+"8f7decc5ca66": [
+"Applications overlay (une par une) : tome 3, NlOpenBookRadioLiteOverlayT3",
+"Приложения overlay (по одному): том 3, RuOpenBookRadioLiteOverlayT3"
+],
 "8f84005e3227": [
 "FM, 1200 bd, quand actif ; Doppler ±3,5 kHz",
 "FM, 1200 Бод, когда активен; Доплер ±3,5 кГц"
@@ -26611,6 +26783,10 @@
 "Le plus pratiqué des micro-ondes",
 "Самый распространённый из микроволновых"
 ],
+"92dce7690be9": [
+"5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (DeOpenBookRadio).",
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+],
 "92e652f3dd21": [
 "n'utilise que la puissance nécessaire : Medium pose beaucoup moins de problèmes que High ;",
 "используй только нужную мощность: Medium создаёт гораздо меньше проблем, чем High;"
@@ -26914,6 +27090,10 @@
 "94b320b6a060": [
 "Type de canal",
 "Тип канала"
+],
+"94b66f30be9f": [
+"{Lg}OpenBookRadioAIO-V7.0.PDF (poids normal ; AIO = all in one, tout en un) et {Lg}OpenBookRadioAIO-V7.0.epub (liseuses), avec les annexes et les manuels dedans ; les quatre tomes allégés {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 et LiteManT4-V7.0, chacun en PDF et en .epub ; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 pages à afficher : fiches 1, 6, 11, 12, 28, 29, 51) ; <b>tous les PDF sauf le livre en poids normal sont allégés</b>, sans « Lite » dans le nom (seul le livre allégé garde « Lite ») ; livret Overlay aussi en .epub ; livrets à part {Lg}BookUVK1-K5V3-Overlay-V… et {Lg}BookUVK1-K5V3-AltFw-V… ; fichier texte README-OBRadio.txt en 13 langues (composition du livre, noms de fichiers, découpage) ; à chaque génération, un ZIP {Lg}OpenBookRadio-V7.0.zip (livre, Lite, livrets, liste des modifications, README) et, pour le français seulement, le ZIP des sources DeOpenBookRadio-V7.0-Sources.zip ; {Lg} = Fr, En, Es… (deuxième lettre en minuscule) ; pas de date",
+"{Lg}OpenBookRadioAIO-V7.0.PDF (обычный вес; AIO = all in one, всё в одном) и {Lg}OpenBookRadioAIO-V7.0.epub (читалки), с приложениями и руководствами внутри; четыре облегчённых тома {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 и LiteManT4-V7.0, каждый в PDF и .epub; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 страницы, чтобы повесить на стену: листы 1, 6, 11, 12, 28, 29, 51); <b>все PDF, кроме книги обычного веса, облегчены</b>, без «Lite» в названии (только облегчённая книга сохраняет «Lite»); брошюра Overlay также в .epub; отдельные брошюры {Lg}BookUVK1-K5V3-Overlay-V… и {Lg}BookUVK1-K5V3-AltFw-V…; текстовый файл README-OBRadio.txt на 13 языках (состав книги, названия файлов, разделение); при каждой генерации ZIP {Lg}OpenBookRadio-V7.0.zip (книга, Lite, брошюры, список изменений, README) и, только для французского, ZIP исходных файлов FrOpenBookRadio-V7.0-Sources.zip; {Lg} = Fr, En, Es… (вторая буква строчная); без даты"
 ],
 "94bb9ddabd6c": [
 "Demande de test de réception",
@@ -27430,6 +27610,10 @@
 "97b50841c8a9": [
 "Durée maximale d'émission avec le PTT (en secondes) : protège d'un PTT bloqué.",
 "Максимальная длительность передачи с PTT (в секундах): защищает от заблокированного PTT."
+],
+"97c53e82e2c6": [
+"5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (CzOpenBookRadio).",
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
 ],
 "97c660575b0b": [
 "~2,4 kHz",
@@ -28182,6 +28366,10 @@
 "9c712a9177b9": [
 "Même modulation que FT8 (8-GFSK), créneaux de 6, 10, 15 ou 30 s selon le sous-mode ; messages libres, relais d'un poste à l'autre",
 "Та же модуляция, что и у FT8 (8-GFSK), слоты по 6, 10, 15 или 30 с в зависимости от подрежима; свободные сообщения, ретрансляция от станции к станции"
+],
+"9c74964bbb97": [
+"5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (EsOpenBookRadio).",
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
 ],
 "9c74ce4bbf17": [
 "10,7 - 12,75 GHz",
@@ -30083,6 +30271,10 @@
 "<b>Long</b> : radio FM en marche / arrêt (sortie possible par EXIT). La réception FM s'arrête quand un signal arrive, et reprend 5 s après sa disparition ; PTT l'interrompt aussi. Commandes en radio FM : ▲/▼ canal ou fréquence ; F + 1 VFO / MR ; F + 3 recherche des stations (pause sur une émission, sans enregistrement ; ▲/▼ reprennent la recherche) ; M efface le canal (en MR), enregistre le canal (en VFO) ; F + 6 CAG (commande automatique de gain) en marche / arrêt. <b>F + très long</b> : réglage automatique du sous-ton de la dernière réception (A s'affiche).",
 "<b>Долго</b>: FM-радио вкл. / выкл. (выход возможен через EXIT). Приём FM останавливается, когда приходит сигнал, и возобновляется через 5 с после его исчезновения; PTT также его прерывает. Управление в FM-радио: ▲/▼ канал или частота; F + 1 VFO / MR; F + 3 поиск станций (пауза на передаче, без сохранения; ▲/▼ возобновляют поиск); M стирает канал (в MR), сохраняет канал (в VFO); F + 6 АРУ (автоматическая регулировка усиления) вкл. / выкл. <b>F + очень долго</b>: автоматическая настройка субтона последнего приёма (появляется A)."
 ],
+"a74d7fb5564a": [
+"<b>Elle forme le tome 4</b> (DeOpenBookRadioLiteManT4), à part du livre (tome 1, DeOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
+"<b>Он образует том 4</b> (RuOpenBookRadioLiteManT4), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы)."
+],
 "a74f34bf39bc": [
 "D'après le plan de bandes IARU région 2 (2020). Les segments sont des recommandations ; les règles nationales (FCC aux États-Unis, ISED au Canada...) prévalent.",
 "По плану диапазонов IARU региона 2 (2020). Сегменты являются рекомендациями; национальные правила (FCC в США, ISED в Канаде...) имеют приоритет."
@@ -30518,6 +30710,10 @@
 "a9e16cdf305c": [
 "Modes DATA (FT8, RTTY, SSTV...)",
 "Режимы DATA (FT8, RTTY, SSTV...)"
+],
+"a9e88de86425": [
+"<b>Elle forme le tome 2</b> (NlOpenBookRadioLiteUvkT2), à part du livre (tome 1, NlOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (NlOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (<font color=\"#5F6B76\"><i>лист K16</i></font>) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
 ],
 "a9e89d693c03": [
 "Inverseur audio, de 2 kHz à 5 kHz.",
@@ -31671,6 +31867,10 @@
 "10 : les 8 du BK1080, la détection des touches (sur le point rond au-dessus), la détection du squelch (sur le bas de la résistance au-dessus), plus un pont audio",
 "10: 8 точек BK1080, обнаружение клавиш (на круглой точке выше), обнаружение squelch (на нижнем краю резистора выше), плюс аудиоперемычка"
 ],
+"af848df251c4": [
+"Applications overlay (une par une) : tome 3, CzOpenBookRadioLiteOverlayT3",
+"Приложения overlay (по одному): том 3, RuOpenBookRadioLiteOverlayT3"
+],
 "af857dcc9a41": [
 "<b>SysInf</b>, dans le menu, montre l'emplacement et la banque en service, par des étiquettes comme <b>SLOT 2</b> et <b>CFG 2</b>.",
 "<b>SysInf</b> в меню показывает используемый слот и банк метками вида <b>SLOT 2</b> и <b>CFG 2</b>."
@@ -32766,6 +32966,10 @@
 "b4fbb9f16a36": [
 "Long : puissance (LOW 1 à 5, MID, HIGH). F + : Sentinel (LIST / BAND / RANGE)",
 "Долго: мощность (LOW 1 - 5, MID, HIGH). F + : Sentinel (LIST / BAND / RANGE)"
+],
+"b50185a827b7": [
+"5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (NlOpenBookRadio).",
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
 ],
 "b50649a3efb4": [
 "Le livre ne garde que la version en cours de chaque firmware. Le <b>livret AltFw</b> est le suivi de tous les firmwares existants : ce qu'ils font, leur historique et leurs anciennes versions. Chercher sur le web à chaque version pour l'enrichir (nouveaux firmwares, nouvelles versions, dépôts, compatibilités).",
@@ -35243,6 +35447,10 @@
 "rtl_fm -f 439.9875M -M fm -s 22050 -g 40 - | multimon-ng -t raw -a POCSAG1200 -f alpha /dev/stdin",
 "rtl_fm -f 439.9875M -M fm -s 22050 -g 40 - | multimon-ng -t raw -a POCSAG1200 -f alpha /dev/stdin"
 ],
+"c306878f7493": [
+"Applications overlay (une par une) : tome 3, UaOpenBookRadioLiteOverlayT3",
+"Приложения overlay (по одному): том 3, RuOpenBookRadioLiteOverlayT3"
+],
 "c3097216b4aa": [
 "Condensateurs",
 "Конденсаторы"
@@ -35339,6 +35547,10 @@
 "Accident de la route",
 "Дорожно-транспортное происшествие"
 ],
+"c3804aeefafe": [
+"<b>Liste des modifications</b> : publiée à part, dans le fichier EN-listofchange-OBRadio.pdf (en anglais), qui accompagne le livre. <b>Firmwares alternatifs</b> (hors famille F4HWN, compatibilités multiboot et applications) : livret à part, NlBookUVK1-K5V3-AltFw (même version que le livre).",
+"<b>Список изменений</b>: опубликован отдельно, в файле EN-listofchange-OBRadio.pdf (на английском), сопровождающем книгу. <b>Альтернативные прошивки</b> (вне семейства F4HWN, совместимость с multiboot и приложениями): отдельная брошюра, RuBookUVK1-K5V3-AltFw (та же версия, что и книга)."
+],
 "c3822e0dff70": [
 "Saute la réception en cours (temporaire, rien n'est supprimé).",
 "Пропускает текущий приём (временно, ничего не удаляется)."
@@ -35434,6 +35646,10 @@
 "c42649d0598a": [
 "CW 24 890-24 915 · CW/numérique 24 915-24 929 · IBP 24 929-24 931 · tous modes 24 931-24 990",
 "CW 24 890-24 915 · CW/цифровые 24 915-24 929 · IBP 24 929-24 931 · все виды 24 931-24 990"
+],
+"c426ef1bbbc6": [
+"<b>Liste des modifications</b> : publiée à part, dans le fichier EN-listofchange-OBRadio.pdf (en anglais), qui accompagne le livre. <b>Firmwares alternatifs</b> (hors famille F4HWN, compatibilités multiboot et applications) : livret à part, EnBookUVK1-K5V3-AltFw (même version que le livre).",
+"<b>Список изменений</b>: опубликован отдельно, в файле EN-listofchange-OBRadio.pdf (на английском), сопровождающем книгу. <b>Альтернативные прошивки</b> (вне семейства F4HWN, совместимость с multiboot и приложениями): отдельная брошюра, RuBookUVK1-K5V3-AltFw (та же версия, что и книга)."
 ],
 "c42b02732d89": [
 "non polarisé",
@@ -35607,6 +35823,10 @@
 "Puissance de l'émetteur : High / Middle / Low.",
 "Мощность передатчика: High / Middle / Low."
 ],
+"c53fcb33ecca": [
+"Applications overlay (une par une) : tome 3, EnOpenBookRadioLiteOverlayT3",
+"Приложения overlay (по одному): том 3, RuOpenBookRadioLiteOverlayT3"
+],
 "c53fff22babf": [
 "36 MHz",
 "36 MHz"
@@ -35731,6 +35951,10 @@
 "Principales stations qu'on peut écouter, avec leurs fréquences : signaux horaires (cercle : portée d'environ 1500 km pour les stations en ondes longues), VOLMET, radiofax, satellites météo géostationnaires, sites de lancement de radiosondes et les 18 balises du projet IBP, l'International Beacon Project de la NCDXF et de l'IARU (fiche 31 ; positions approximatives). Positions et fréquences de mémoire : à vérifier avant usage (CHU, BPC, RWM, VOLMET et radiofax non confirmés en ligne). Les stations de radiodiffusion ne sont pas représentées : leurs fréquences changent selon la saison.",
 "Главные станции, которые можно слушать, с их частотами: сигналы времени (круг: дальность около 1500 км для длинноволновых станций), VOLMET, радиофакс, геостационарные метеоспутники, места запуска радиозондов и 18 маяков проекта IBP, International Beacon Project от NCDXF и IARU (лист 31; позиции приблизительные). Позиции и частоты по памяти: проверь перед использованием (CHU, BPC, RWM, VOLMET и радиофакс не подтверждены онлайн). Вещательные станции не показаны: их частоты меняются по сезонам."
 ],
+"c5d1658c24bc": [
+"18 fiches pour compléter le <b>Guide d'écoute radio</b> (EnOpenBookRadio).",
+"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+],
 "c5e427112714": [
 "GOGUFW 3.6.3",
 "GOGUFW 3.6.3"
@@ -35782,6 +36006,10 @@
 "c61ffb65b4bb": [
 "K/W/N",
 "K/W/N"
+],
+"c622b9ddbb12": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, EsOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Страницы этого приложения. <b>Книга</b>: листы 1 - 64, DIY01 - DIY21, R01 и R02, благодарности (том 1, RuOpenBookRadioLiteT1). <b>Список изменений</b>: EN-listofchange-OBRadio.pdf (на английском)."
 ],
 "c62357b7379f": [
 "Étain et flux à souder ;",
@@ -37243,6 +37471,10 @@
 "En VFO, la fréquence ne se règle pas quand j'essaie de la changer.",
 "В VFO частота не настраивается, когда я пытаюсь её изменить."
 ],
+"ce1984752e1b": [
+"<b>Elle forme le tome 4</b> (EnOpenBookRadioLiteManT4), à part du livre (tome 1, EnOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
+"<b>Он образует том 4</b> (RuOpenBookRadioLiteManT4), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы)."
+],
 "ce1d9cf4f187": [
 "Vis de contact",
 "Контактный винт"
@@ -37698,6 +37930,10 @@
 "d0d6b75e5b6c": [
 "<b>Le signal.</b> La porteuse est allumée et éteinte point par point : chaque lettre est une colonne de 14 points, balayée de bas en haut (245 points par seconde). <b>Waterfall.</b> Sur le waterfall, un trait haché ; c'est l'écran du logiciel (fldigi) qui redessine les lettres. Un crépitement doux à l'oreille (fiche 30).",
 "<b>Сигнал.</b> Несущая включается и выключается точка за точкой: каждая буква — столбец из 14 точек, развёртывающийся снизу вверх (245 точек в секунду). <b>Водопад.</b> В водопаде — рубленая черта; буквы перерисовывает экран программы (fldigi). На слух — мягкое потрескивание (лист 30)."
+],
+"d0dbeb39f37e": [
+"18 fiches pour compléter le <b>Guide d'écoute radio</b> (PtOpenBookRadio).",
+"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
 ],
 "d0dc25f484c7": [
 "Ce que l'on y trouve",
@@ -38230,6 +38466,10 @@
 "d42302314ce0": [
 "<b>Décodeurs</b> : PC-ALE, MARS-ALE et MultiPSK (Windows), Black Cat ALE (Windows, Mac, iOS), Sigmira ; ils affichent les adresses des stations qui s'appellent.",
 "<b>Декодеры</b>: PC-ALE, MARS-ALE и MultiPSK (Windows), Black Cat ALE (Windows, Mac, iOS), Sigmira; они показывают адреса станций, вызывающих друг друга."
+],
+"d427513b3540": [
+"Applications overlay (une par une) : tome 3, PtOpenBookRadioLiteOverlayT3",
+"Приложения overlay (по одному): том 3, RuOpenBookRadioLiteOverlayT3"
 ],
 "d42939962d8a": [
 "Norme de l'OTAN (2017) pour que les appareils de tous les pays se parlent : 80 bit/s en sauts de fréquence",
@@ -38967,6 +39207,10 @@
 "9 · 0",
 "9 · 0"
 ],
+"d7ffda3beda9": [
+"Applications overlay (une par une) : tome 3, EsOpenBookRadioLiteOverlayT3",
+"Приложения overlay (по одному): том 3, RuOpenBookRadioLiteOverlayT3"
+],
 "d80243ddd082": [
 "10 MΩ",
 "10 MΩ"
@@ -39154,6 +39398,10 @@
 "d905353acd97": [
 "<b>Seulement du libre et gratuit.</b> Pas de firmware fermé ou payant (IJV est exclu pour cette raison).",
 "<b>Только свободное и бесплатное.</b> Никакой закрытой или платной прошивки (IJV исключён по этой причине)."
+],
+"d90549d8666c": [
+"<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. Détails, versions et liens : livret des firmwares alternatifs (NlBookUVK1-K5V3-AltFw).",
+"<b>Не идут в multiboot</b>: Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK и Matoz. Они <b>заменяют всю прошивку</b>, включая multiboot: слоты остаются в памяти, но их больше нельзя выбрать, пока не перепрошить прошивку с multiboot. <b>Не проверено</b>: BD1AHN, deltafw, E25WOP. Подробности, версии и ссылки: брошюра альтернативных прошивок (RuBookUVK1-K5V3-AltFw)."
 ],
 "d9098aba3d29": [
 "Fin de ligne CR LF sous Windows, commandes AT et TNC",
@@ -39811,6 +40059,10 @@
 "Spectre à ~300 canaux/s avec 50 listes de scan et 50 bandes personnalisées (CHIRP), ULTRA WATCH ~600 canaux/s, historique de 200 détections, close call, pas de menu caché. Pas d'applications ; logo et calibration à gérer avec F4HWN.",
 "Спектр ~300 каналов/с с 50 списками сканирования и 50 пользовательскими диапазонами (CHIRP), ULTRA WATCH ~600 каналов/с, история 200 обнаружений, close call, без скрытого меню. Без приложений; логотипом и калибровкой управляют через F4HWN."
 ],
+"dc6c827396fa": [
+"<b>Elle forme le tome 2</b> (PtOpenBookRadioLiteUvkT2), à part du livre (tome 1, PtOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (PtOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (<font color=\"#5F6B76\"><i>лист K16</i></font>) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
 "dc6ca9b9b218": [
 "6. Historique",
 "6. История"
@@ -39842,6 +40094,10 @@
 "dc98cc1c3c2c": [
 "<b>Antenne</b> : à 2,44 GHz, un quart d'onde mesure environ 2,9 cm (formule de la fiche 1, coefficient 0,95) ; à 5,5 GHz, environ 1,3 cm.",
 "<b>Антенна</b>: на 2,44 ГГц четверть волны составляет примерно 2,9 см (формула листа 1, коэффициент 0,95); на 5,5 ГГц — примерно 1,3 см."
+],
+"dc9bb51568b9": [
+"<b>Elle forme le tome 4</b> (NlOpenBookRadioLiteManT4), à part du livre (tome 1, NlOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
+"<b>Он образует том 4</b> (RuOpenBookRadioLiteManT4), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы)."
 ],
 "dc9bcaadea6f": [
 "La lampe LED clignote au rythme de la manipulation, ou non.",
@@ -40350,6 +40606,10 @@
 "df0eccb3ddb8": [
 "Rien d'audible mais des impulsions au SDR",
 "Ничего не слышно, но есть импульсы на SDR"
+],
+"df0efa000583": [
+"{Lg}OpenBookRadioAIO-V7.0.PDF (poids normal ; AIO = all in one, tout en un) et {Lg}OpenBookRadioAIO-V7.0.epub (liseuses), avec les annexes et les manuels dedans ; les quatre tomes allégés {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 et LiteManT4-V7.0, chacun en PDF et en .epub ; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 pages à afficher : fiches 1, 6, 11, 12, 28, 29, 51) ; <b>tous les PDF sauf le livre en poids normal sont allégés</b>, sans « Lite » dans le nom (seul le livre allégé garde « Lite ») ; livret Overlay aussi en .epub ; livrets à part {Lg}BookUVK1-K5V3-Overlay-V… et {Lg}BookUVK1-K5V3-AltFw-V… ; fichier texte README-OBRadio.txt en 13 langues (composition du livre, noms de fichiers, découpage) ; à chaque génération, un ZIP {Lg}OpenBookRadio-V7.0.zip (livre, Lite, livrets, liste des modifications, README) et, pour le français seulement, le ZIP des sources EsOpenBookRadio-V7.0-Sources.zip ; {Lg} = Fr, En, Es… (deuxième lettre en minuscule) ; pas de date",
+"{Lg}OpenBookRadioAIO-V7.0.PDF (обычный вес; AIO = all in one, всё в одном) и {Lg}OpenBookRadioAIO-V7.0.epub (читалки), с приложениями и руководствами внутри; четыре облегчённых тома {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 и LiteManT4-V7.0, каждый в PDF и .epub; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 страницы, чтобы повесить на стену: листы 1, 6, 11, 12, 28, 29, 51); <b>все PDF, кроме книги обычного веса, облегчены</b>, без «Lite» в названии (только облегчённая книга сохраняет «Lite»); брошюра Overlay также в .epub; отдельные брошюры {Lg}BookUVK1-K5V3-Overlay-V… и {Lg}BookUVK1-K5V3-AltFw-V…; текстовый файл README-OBRadio.txt на 13 языках (состав книги, названия файлов, разделение); при каждой генерации ZIP {Lg}OpenBookRadio-V7.0.zip (книга, Lite, брошюры, список изменений, README) и, только для французского, ZIP исходных файлов FrOpenBookRadio-V7.0-Sources.zip; {Lg} = Fr, En, Es… (вторая буква строчная); без даты"
 ],
 "df145cbbbfb8": [
 "Éruption solaire vue en VLF (SID)",
@@ -41843,6 +42103,10 @@
 "muzkr",
 "muzkr"
 ],
+"e7ae724265a2": [
+"<b>Elle forme le tome 2</b> (EsOpenBookRadioLiteUvkT2), à part du livre (tome 1, EsOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (EsOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (<font color=\"#5F6B76\"><i>лист K16</i></font>) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
 "e7b5448933b7": [
 "aussi ≥1 OU, =1 XOR, 1 NON",
 "также ≥1 ИЛИ, =1 XOR, 1 НЕ"
@@ -42715,6 +42979,10 @@
 "Moins de 15 m, ou aucune",
 "Меньше 15 м или ничего"
 ],
+"ec7704636cc7": [
+"<b>Liste des modifications</b> : publiée à part, dans le fichier EN-listofchange-OBRadio.pdf (en anglais), qui accompagne le livre. <b>Firmwares alternatifs</b> (hors famille F4HWN, compatibilités multiboot et applications) : livret à part, PtBookUVK1-K5V3-AltFw (même version que le livre).",
+"<b>Список изменений</b>: опубликован отдельно, в файле EN-listofchange-OBRadio.pdf (на английском), сопровождающем книгу. <b>Альтернативные прошивки</b> (вне семейства F4HWN, совместимость с multiboot и приложениями): отдельная брошюра, RuBookUVK1-K5V3-AltFw (та же версия, что и книга)."
+],
 "ec7916e1d715": [
 "Fil isolé de 2 à 3 m ; cosse ; isolateur",
 "Изолированный провод 2 - 3 м; наконечник; изолятор"
@@ -43362,6 +43630,10 @@
 "efe450a23a93": [
 "Ce guide est <b>gratuit</b> et à <b>but non commercial</b>. Il ne doit être ni vendu, ni revendu, ni proposé contre rémunération, sous quelque forme que ce soit. Il est publié sous la licence <b>Creative Commons BY-NC-SA 4.0</b> : tu peux le lire, le copier, le partager et l'adapter, à condition de citer sa source, de ne jamais en faire un usage commercial et de partager tes versions sous la même licence (creativecommons.org/licenses/by-nc-sa/4.0/deed.fr).",
 "Это руководство <b>бесплатное</b> и <b>некоммерческое</b>. Его нельзя продавать, перепродавать или предлагать за вознаграждение в любой форме. Оно опубликовано под лицензией <b>Creative Commons BY-NC-SA 4.0</b>: ты можешь его читать, копировать, распространять и адаптировать при условии, что указываешь источник, никогда не используешь его коммерчески и распространяешь свои версии под той же лицензией (creativecommons.org/licenses/by-nc-sa/4.0/deed.ru)."
+],
+"efebe54a97e0": [
+"{Lg}OpenBookRadioAIO-V7.0.PDF (poids normal ; AIO = all in one, tout en un) et {Lg}OpenBookRadioAIO-V7.0.epub (liseuses), avec les annexes et les manuels dedans ; les quatre tomes allégés {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 et LiteManT4-V7.0, chacun en PDF et en .epub ; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 pages à afficher : fiches 1, 6, 11, 12, 28, 29, 51) ; <b>tous les PDF sauf le livre en poids normal sont allégés</b>, sans « Lite » dans le nom (seul le livre allégé garde « Lite ») ; livret Overlay aussi en .epub ; livrets à part {Lg}BookUVK1-K5V3-Overlay-V… et {Lg}BookUVK1-K5V3-AltFw-V… ; fichier texte README-OBRadio.txt en 13 langues (composition du livre, noms de fichiers, découpage) ; à chaque génération, un ZIP {Lg}OpenBookRadio-V7.0.zip (livre, Lite, livrets, liste des modifications, README) et, pour le français seulement, le ZIP des sources NlOpenBookRadio-V7.0-Sources.zip ; {Lg} = Fr, En, Es… (deuxième lettre en minuscule) ; pas de date",
+"{Lg}OpenBookRadioAIO-V7.0.PDF (обычный вес; AIO = all in one, всё в одном) и {Lg}OpenBookRadioAIO-V7.0.epub (читалки), с приложениями и руководствами внутри; четыре облегчённых тома {Lg}OpenBookRadioLiteT1, LiteUvkT2, LiteOverlayT3 и LiteManT4-V7.0, каждый в PDF и .epub; {Lg}OpenBookRadioEssentialPrint-V7.0.PDF (23 страницы, чтобы повесить на стену: листы 1, 6, 11, 12, 28, 29, 51); <b>все PDF, кроме книги обычного веса, облегчены</b>, без «Lite» в названии (только облегчённая книга сохраняет «Lite»); брошюра Overlay также в .epub; отдельные брошюры {Lg}BookUVK1-K5V3-Overlay-V… и {Lg}BookUVK1-K5V3-AltFw-V…; текстовый файл README-OBRadio.txt на 13 языках (состав книги, названия файлов, разделение); при каждой генерации ZIP {Lg}OpenBookRadio-V7.0.zip (книга, Lite, брошюры, список изменений, README) и, только для французского, ZIP исходных файлов FrOpenBookRadio-V7.0-Sources.zip; {Lg} = Fr, En, Es… (вторая буква строчная); без даты"
 ],
 "efeeee0b9e3b": [
 "Sig Finder ou Scan 406 (applications Fusion), AM sur 121,5 ou 243 MHz",
@@ -44931,6 +45203,10 @@
 "Recherche et sauvetage aéronautique",
 "Авиационный поиск и спасание"
 ],
+"f8a22f4ede7e": [
+"<b>Elle forme le tome 2</b> (DeOpenBookRadioLiteUvkT2), à part du livre (tome 1, DeOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (<font color=\"#5F6B76\"><i>fiche K16</i></font>) sont dans le tome 3 (DeOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (<font color=\"#5F6B76\"><i>лист K16</i></font>) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
 "f8a89b9cc53a": [
 "En Europe, la limite est de 10 % : abaisse-le (voir le schéma de la fiche 24)",
 "В Европе предел составляет 10 %: уменьши его (см. схему листа 24)"
@@ -46034,6 +46310,10 @@
 "fecd130c1b46": [
 "Modification de l'UV-K1",
 "Модификация UV-K1"
+],
+"fed28f6aaa09": [
+"<b>Elle forme le tome 4</b> (UaOpenBookRadioLiteManT4), à part du livre (tome 1, UaOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
+"<b>Он образует том 4</b> (RuOpenBookRadioLiteManT4), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы)."
 ],
 "fed3b90728ea": [
 "-37",
