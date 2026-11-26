@@ -42238,5 +42238,445 @@
 "ea200453e7bf": [
 "Zulu",
 "Zulu"
+],
+"ea24289f3a6f": [
+"<b>Les 38 tons CTCSS standard (Hz)</b>",
+"<b>38 стандартных тонов CTCSS (Гц)</b>"
+],
+"ea2461db1250": [
+"241 mm",
+"241 mm"
+],
+"ea29e989fb31": [
+"K1Viewer n'émet rien par lui-même : c'est la radio qui émet, avec ses réglages et dans le cadre de ta licence.",
+"K1Viewer сам ничего не передаёт: передаёт рация, с её настройками и в пределах твоей лицензии."
+],
+"ea2e4b7a9826": [
+"Danemark",
+"Дания"
+],
+"ea2fa52e2d95": [
+"San Francisco, Molokai (Hawaï), <b>Reykjavik</b> (Islande), Riverhead (New York), Auckland, Hat Yai (Thaïlande), <b>Shannon</b> (Irlande), Johannesburg, Barrow (Alaska), Muan (Corée du Sud), Albrook (Panama), Santa Cruz (Bolivie), Krasnoïarsk (Russie), Al Muharraq (Bahreïn), Agana (Guam) et <b>Canarias</b> (Espagne). Depuis la France, Shannon, Reykjavik et les Canaries s'entendent le mieux. Les fréquences du moment sont publiées par les stations elles-mêmes (trames « squitter ») et tenues à jour par des sites comme hfdl.observer.",
+"Сан-Франциско, Молокаи (Гавайи), <b>Рейкьявик</b> (Исландия), Riverhead (Нью-Йорк), Окленд, Хатъяй (Таиланд), <b>Shannon</b> (Ирландия), Йоханнесбург, Барроу (Аляска), Муан (Южная Корея), Albrook (Панама), Санта-Крус (Боливия), Красноярск (Россия), Эль-Мухаррак (Бахрейн), Агана (Гуам) и <b>Canarias</b> (Испания). Из Франции лучше всего слышны Shannon, Рейкьявик и Канары. Текущие частоты публикуют сами станции (кадры «squitter»), а обновляют сайты вроде hfdl.observer."
+],
+"ea313a657142": [
+"R2 calculée (R1 = 240 Ω)",
+"Рассчитанный R2 (R1 = 240 Ом)"
+],
+"ea36ebb39a35": [
+"<font size=\"6\">ENQ</font> <font size=\"5.6\" color=\"#6B6B7B\">5</font>",
+"<font size=\"6\">ENQ</font> <font size=\"5.6\" color=\"#6B6B7B\">5</font>"
+],
+"ea3e7465e55b": [
+"10 nF · 1 nF · 470 pF",
+"10 nF · 1 nF · 470 pF"
+],
+"ea434dc5ff16": [
+"-46",
+"-46"
+],
+"ea4fa883309e": [
+"<b>Court</b> : atténuateur sur la fréquence ou le canal actuel (ATT1, puis ATT2, ATT3, et arrêt au quatrième appui). <b>Long</b> : en mode fréquence, scan des fréquences ; en mode canaux, scan des canaux (selon la liste choisie au point 24 SList ; si la liste est vide, la radio peut se figer) ; arrêt par EXIT. Pour sauter un canal ou une fréquence pendant le scan, mets-y ATT1, ATT2 ou ATT3. <b>F + court</b> : scan des sous-tons CTCSS de la fréquence actuelle ; à la fin, M règle le sous-ton trouvé en émission pour la voie VFO active.",
+"<b>Коротко</b>: аттенюатор на текущей частоте или канале (ATT1, затем ATT2, ATT3 и выключение на четвёртом нажатии). <b>Долго</b>: в режиме частоты — сканирование частот; в режиме каналов — сканирование каналов (по списку, выбранному в пункте 24 SList; если список пуст, рация может зависнуть); остановка через EXIT. Чтобы пропустить канал или частоту во время сканирования, поставь на них ATT1, ATT2 или ATT3. <b>F + коротко</b>: сканирование субтонов CTCSS текущей частоты; в конце M задаёт найденный субтон на передачу для активного канала VFO."
+],
+"ea56fa59f3b7": [
+"Bobine à noyau",
+"Катушка с сердечником"
+],
+"ea58215f4ba2": [
+"Mode audio suivant ou précédent : coupé, bips de proximité, écoute normale, écoute USB",
+"Следующий или предыдущий аудиорежим: выключено, бипы приближения, обычное прослушивание, прослушивание USB"
+],
+"ea58ed689eb1": [
+"Grandes stations des marines, antennes de plusieurs centaines de mètres, messages chiffrés et lents",
+"Крупные станции военных флотов, антенны на несколько сотен метров, медленные зашифрованные сообщения"
+],
+"ea6277e1a09e": [
+"Radiofax HF : cartes météo par radio",
+"HF-радиофакс: метеокарты по радио"
+],
+"ea64f2f212a0": [
+"Qui peut émettre où",
+"Кто где может передавать"
+],
+"ea6c8d3c7a42": [
+"Étain de 0,8 mm avec flux, flux en stylo, tresse et pompe à dessouder, gaine thermorétractable",
+"Припой 0,8 мм с флюсом, флюс-карандаш, оплётка и оловоотсос для выпаивания, термоусадка"
+],
+"ea7896921075": [
+"Les diodes",
+"Диоды"
+],
+"ea7ed10e1a96": [
+"<b>Raspberry Pi</b> : une station qui tourne seule, par exemple un récepteur ADS-B ou rtl_433 relié au réseau ; compte quelques watts de consommation (fiche DIY16).",
+"<b>Raspberry Pi</b>: станция, работающая сама, например приёмник ADS-B или rtl_433, подключённый к сети; рассчитывай на потребление в несколько ватт (лист DIY16)."
+],
+"ea8534fcabe3": [
+"Filtres RF",
+"ВЧ-фильтры"
+],
+"ea8efa694cf9": [
+"Câble d'antenne TV",
+"Кабель телевизионной антенны"
+],
+"ea9630be8b8c": [
+"1420,405752 MHz (21 cm)",
+"1420,405752 MHz (21 cm)"
+],
+"ea967e2f74b8": [
+"Comportement de la LED",
+"Поведение светодиода"
+],
+"ea9a71b40aa5": [
+"L'ordinateur ne voit pas la radio.",
+"Компьютер не видит рацию."
+],
+"ea9d40b76185": [
+"tutoriel traduit",
+"переведённое руководство"
+],
+"eaab034b37f1": [
+"<b>Important.</b> Ce câble n'est <b>pas</b> un « adaptateur audio USB-C » ni aucun adaptateur USB-C vers jack 3,5 mm du commerce. C'est un câble passif, sans électronique, qui ne correspond à aucun câble standard : il faut le fabriquer.",
+"<b>Важно.</b> Этот кабель <b>не является</b> «аудиопереходником USB-C» или каким-либо магазинным переходником USB-C - jack 3,5 мм. Это пассивный кабель без электроники, не соответствующий ни одному стандартному кабелю: его нужно изготовить."
+],
+"eaac7c52c4a6": [
+"correction automatique de fréquence en cours",
+"автоматическая подстройка частоты продолжается"
+],
+"eaace70953a6": [
+"Aide à la chasse au renard : force du signal, historique, atténuation et guidage sonore (fiche 45)",
+"Помощь в охоте на лис: сила сигнала, история, ослабление и звуковое наведение (лист 45)"
+],
+"eab3103fbcdb": [
+"Qualité (circuit série)",
+"Добротность (последовательный контур)"
+],
+"eac19cb22caa": [
+"0,4 à 0,75 mm², ≈ 2 m",
+"0,4 - 0,75 мм², ≈ 2 м"
+],
+"eac88d6bb58c": [
+"<b>FMessage + FMessageOption</b> : messagerie entre radios et ses réglages (installer les deux)",
+"<b>FMessage + FMessageOption</b>: обмен сообщениями между рациями и его настройки (устанавливать оба)"
+],
+"eac8e154602b": [
+"NAME + FREQ",
+"NAME + FREQ"
+],
+"eacc0a087aa6": [
+"France métropolitaine",
+"Континентальная Франция"
+],
+"eaccc3e33a83": [
+"Plan à remplir",
+"План, который нужно заполнить"
+],
+"eacd52d229c7": [
+"Golf",
+"Golf"
+],
+"eacdaf75cb04": [
+"relevé le 19 novembre 2026",
+"записано 19 ноября 2026"
+],
+"eace9b9395f8": [
+"<b>Créer ou modifier un canal.</b> Depuis un VFO en mode fréquence, F + MENU crée un canal à partir des réglages en cours. Depuis une mémoire, F + MENU propose EDIT CH, NEW CH et DEL CH : choisir avec les flèches et valider avec MENU (DEL demande une seconde confirmation). Un nouveau canal attribué à une liste est placé après les canaux de cette liste s'il reste de la place.",
+"<b>Создать или изменить канал.</b> Из VFO в режиме частоты F + MENU создаёт канал из текущих настроек. Из памяти F + MENU предлагает EDIT CH, NEW CH и DEL CH: выбери стрелками и подтверди через MENU (DEL просит второго подтверждения). Новый канал, назначенный списку, размещается после каналов этого списка, если есть место."
+],
+"ead20b853f9c": [
+"DX · NOR · LOC",
+"DX · NOR · LOC"
+],
+"eade846780cc": [
+"Éteint par défaut et inutile pour décoder ; le réglage est enregistré",
+"По умолчанию выключено и не нужно для декодирования; настройка сохраняется"
+],
+"eae7724fbf19": [
+"R1, R2, C2",
+"R1, R2, C2"
+],
+"eae806d8efe4": [
+"montage à contrôler",
+"схему проверить"
+],
+"eae8be71ddf4": [
+"NAV : défile (sept sections : firmware, système, batterie, mémoire, identité, code, wiki)",
+"NAV: прокручивает (семь разделов: прошивка, система, батарея, память, идентификатор, код, вики)"
+],
+"eafc74fcfd4d": [
+"Messenger envoie et reçoit de courts messages texte directement entre radios GOGUFW compatibles, en FSK. Il fonctionne à côté de l'usage analogique normal : recevoir des messages ne demande pas de laisser l'écran Messenger ouvert.",
+"Messenger отправляет и принимает короткие текстовые сообщения напрямую между совместимыми рациями GOGUFW в FSK. Он работает наряду с обычным аналоговым использованием: чтобы принимать сообщения, не нужно держать экран Messenger открытым."
+],
+"eafe171e0144": [
+"1. Retirer <b>R72</b> déconnecte le corps (sleeve) de la prise TRS du PTT : il devient la masse du manipulateur, créée en mettant à l'état bas la sortie SERIAL_TX. Conséquence : le PTT d'un micro externe ne marche plus.",
+"1. Снятие <b>R72</b> отсоединяет гильзу (sleeve) гнезда TRS от PTT: она становится массой манипулятора, которую создают, переводя выход SERIAL_TX в низкое состояние. Следствие: PTT внешнего микрофона больше не работает."
+],
+"eafeb1aefaa9": [
+"Batterie et charge",
+"Батарея и зарядка"
+],
+"eb077e0b761f": [
+"Schéma dessiné pour ce guide. Seuls trois contacts servent : le manchon du jack 3,5 mm, la bague et le manchon du jack 2,5 mm.",
+"Схема нарисована для этого руководства. Используются только три контакта: гильза jack 3,5 мм, кольцо и гильза jack 2,5 мм."
+],
+"eb1473f13325": [
+"pack de Dim0s (BD1AHN) ; deux fichiers : celui de l'auteur et une version « fast-RX » refaite par Dim0s",
+"пакет Dim0s (BD1AHN); два файла: авторский и версия «fast-RX», переработанная Dim0s"
+],
+"eb1ce4a642ad": [
+"KN",
+"KN"
+],
+"eb1df8432f35": [
+"Batterie",
+"Батарея"
+],
+"eb21d1413371": [
+"TxTOut · SetTOT",
+"TxTOut · SetTOT"
+],
+"eb24f2c0d3c6": [
+"4 modes",
+"4 режима"
+],
+"eb2745d17ce1": [
+"valeurs normalisées",
+"нормализованные значения"
+],
+"eb3091903aec": [
+"5 : bip de décodage",
+"5: бип декодирования"
+],
+"eb309d5a3057": [
+"Bloc",
+"Блок"
+],
+"eb34489ee7b0": [
+"Scanner une bande depuis le VFO",
+"Сканировать диапазон из VFO"
+],
+"eb39710c0254": [
+"Canaux trouvés du « menu butin » : défilement 1 / 7 ; ajout à la liste noire : 4.",
+"Найденные каналы «меню добычи»: прокрутка 1 / 7; добавить в чёрный список: 4."
+],
+"eb48953eafba": [
+"× 100",
+"× 100"
+],
+"eb4ee276fbbd": [
+"220 - 225 MHz (222 - 225 aux États-Unis)",
+"220 - 225 МГц (222 - 225 в США)"
+],
+"eb55ffa794d4": [
+"Yankee",
+"Yankee"
+],
+"eb5632047f32": [
+"Quand la mécanique fonctionne bien, on passe à l'opération la plus émouvante : on ajuste la longueur du boom, on fixe le connecteur, et on soude le « cœur » (les câbles avec le transformateur et le déphaseur) aux lamelles des vibrateurs.",
+"Когда добились исправной работы механики, приступаем к самому волнительному процессу: подгоняем длину бума, закрепляем разъём и припаиваем «сердце» (кабели с трансформатором и фазовращателем) к ламелям вибраторов."
+],
+"eb5d70a6efd0": [
+"Apache 2.0 pour le firmware ; les composants tiers gardent leur licence (Arm CMSIS et CherryUSB : Apache 2.0 ; printf de mpaland : MIT).",
+"Apache 2.0 для прошивки; сторонние компоненты сохраняют свою лицензию (Arm CMSIS и CherryUSB: Apache 2.0; printf от mpaland: MIT)."
+],
+"eb5ea2dc06e7": [
+"s(t) = somme Ak sin(2π fk t + φk), Ak = luminosité",
+"s(t) = сумма Ak sin(2π fk t + φk), Ak = яркость"
+],
+"eb5eae4b2182": [
+"161,975 et 162,025 MHz",
+"161,975 и 162,025 МГц"
+],
+"eb61eaa2cb91": [
+"non connectés",
+"не подключено"
+],
+"eb671f023ed5": [
+"Couvrir une zone d'ombre locale",
+"Покрыть местную зону тени"
+],
+"eb69e249e5b6": [
+"rtl_433 (clé SDR, réglage par défaut sur 433,92 MHz) reconnaît une vingtaine de familles (Schrader, Toyota, Ford, Renault, Citroën…) ; sur l'UV-K1, l'application TPMS EU (fiche K16)",
+"rtl_433 (SDR-донгл, настройка по умолчанию 433,92 МГц) распознаёт около двадцати семейств (Schrader, Toyota, Ford, Renault, Citroën…); на UV-K1 — приложение TPMS EU (лист K16)"
+],
+"eb6d2257f26e": [
+"Reconnaître et brancher le bon matériel",
+"Распознать и подключить правильное оборудование"
+],
+"eb81069f3ad8": [
+"145,500 MHz",
+"145,500 MHz"
+],
+"eb81dbc3aeef": [
+"Recherche de fréquence, identification du ton et spectre des canaux mémoire.",
+"Поиск частоты, определение тона и спектр каналов памяти."
+],
+"eb8245303a0f": [
+"123,100 MHz",
+"123,100 MHz"
+],
+"eb92b73063af": [
+"pince coupante, cisaille ;",
+"кусачки, бокорезы;"
+],
+"eb9956855a6c": [
+"<b>4. Vérifier</b> sur la radio ; si le comportement est étrange, restaure l'image sauvegardée.",
+"<b>4. Проверить</b> на рации; если поведение странное, восстанови сохранённый образ."
+],
+"eb9a4bc1c0c1": [
+"Date",
+"Дата"
+],
+"eb9cdb2f3d19": [
+"Longueur d'un appel",
+"Длительность вызова"
+],
+"eba31ed1ab75": [
+"Cycle de 450 ms : un bloc de 210 ms (3 caractères), puis 240 ms de silence pendant lesquels l'autre station répond par un signal de 70 ms",
+"Цикл 450 мс: блок 210 мс (3 символа), затем 240 мс тишины, в течение которых другая станция отвечает сигналом 70 мс"
+],
+"ebb538ead482": [
+"<b>Pour S11</b> : CAL, RESET, CALIBRATE, puis OPEN (rien ou l'étalon ouvert), SHORT (court-circuit), LOAD (50 Ω), chacun suivi de son bouton.",
+"<b>Для S11</b>: CAL, RESET, CALIBRATE, затем OPEN (ничего или открытый эталон), SHORT (короткое замыкание), LOAD (50 Ом), каждый — с нажатием своей кнопки."
+],
+"ebb9daa6f4f8": [
+"À l'oreille, sur le waterfall",
+"На слух, в водопаде"
+],
+"ebc316e0e881": [
+"SelCall (application des utilisateurs)",
+"SelCall (пользовательское приложение)"
+],
+"ebc78d832074": [
+"<b>Appui court sur 4</b> : coupe les communications habituelles et le rafraîchissement de l'écran. <b>Appui long sur #</b> : mode économie d'énergie, écran éteint, seule la petite carte fonctionne.",
+"<b>Короткое нажатие 4</b>: выключает обычный обмен и обновление экрана. <b>Долгое нажатие #</b>: режим энергосбережения, экран выключен, работает только маленькая плата."
+],
+"ebcfb7ea5a90": [
+"T68-15",
+"T68-15"
+],
+"ebd053ecd508": [
+"Analyseur de spectre d'origine, repris et adapté par egzumer puis F4HWN.",
+"Оригинальный анализатор спектра, перенятый и адаптированный egzumer, а затем F4HWN."
+],
+"ebd43d60677b": [
+"Autres balises à écouter",
+"Другие маяки для прослушивания"
+],
+"ebd48cba046b": [
+"Rorqual bleu · rorqual commun",
+"Синий кит · финвал"
+],
+"ebdb60f425b4": [
+"Le kit hors ligne",
+"Офлайн-набор"
+],
+"ebdc6f3b9ade": [
+"Change le pas d'atténuation et passe en manuel ; F puis 3 : pas précédent",
+"Меняет шаг ослабления и переходит в ручной режим; F, затем 3: предыдущий шаг"
+],
+"ebe4bfd1a5a0": [
+"Parasites",
+"Помехи"
+],
+"ebeb9a8c4be8": [
+"MSF (Royaume-Uni)",
+"MSF (Великобритания)"
+],
+"ebecdefeb0b1": [
+"618 mm",
+"618 mm"
+],
+"ebf1f0c3ca7c": [
+"10 à 20 fois plus qu'en écoute",
+"В 10 - 20 раз больше, чем на приёме"
+],
+"ebf6049fb695": [
+"Puissance maximale d'émission",
+"Максимальная мощность передачи"
+],
+"ec0023c852e8": [
+"Des points brefs, souvent en double ou en triple, un peu partout autour de 433,92 MHz ; une voiture qui passe en laisse quatre groupes (une par roue)",
+"Короткие точки, часто двойные или тройные, повсюду вокруг 433,92 МГц; проезжающий автомобиль оставляет четыре группы (по одной на колесо)"
+],
+"ec029b23702c": [
+"RXMOD",
+"RXMOD"
+],
+"ec02f14b0e77": [
+"Chaque emplacement utilise par défaut sa propre banque de réglages, réglages et brouillons Messenger et noms des stations FM compris. SetCfg peut associer volontairement un emplacement à une banque de réglages compatible.",
+"Каждый слот по умолчанию использует собственный банк настроек, включая настройки и черновики Messenger и названия FM-станций. SetCfg может намеренно связать слот с совместимым банком настроек."
+],
+"ec04fb73d6fe": [
+"Non réglable, la sensation est « à peu près bonne »",
+"Не регулируется, ощущение «примерно правильное»"
+],
+"ec06d9f55f02": [
+"Montage de mesure (à gauche) et abaque de Smith (à droite) : plus la courbe passe près du centre (50 Ω), mieux l'antenne est adaptée.",
+"Схема измерения (слева) и диаграмма Смита (справа): чем ближе кривая проходит к центру (50 Ом), тем лучше согласована антенна."
+],
+"ec07df0983c1": [
+"un mot de 32 bits (0 à FFFF FFFF)",
+"32-битное слово (0 - FFFF FFFF)"
+],
+"ec10e901d46c": [
+"Montre l'audio démodulé en fonction du temps, ou accorde une tonalité stable (fiche 43)",
+"Показывает демодулированное аудио во времени или настраивает стабильный тон (лист 43)"
+],
+"ec10f580c839": [
+"Multi-préréglage : scan tour à tour de tous les préréglages choisis (3/9 : choix du préréglage ; 4 : ajout ou retrait du préréglage du scan, les ajoutés sont marqués fc ; 4 long : retrait de tous les préréglages du multiscan ; ▲ : lancement ; pour couper le multi-préréglage : M + ▼, ou EXIT).",
+"Мультипресет: сканирование по очереди всех выбранных пресетов (3/9: выбор пресета; 4: добавить или убрать пресет из сканирования, добавленные помечены fc; долгое 4: убрать все пресеты из мультисканирования; ▲: запуск; чтобы выключить мультипресет: M + ▼ или EXIT)."
+],
+"ec2d4fe89f01": [
+"Sous l'eau : sonar, téléphone sous-marin (UQC), modems JANUS, hydrophone",
+"Под водой: сонар, подводный телефон (UQC), модемы JANUS, гидрофон"
+],
+"ec2d9ef199c7": [
+"Porte les deux palettes",
+"Держит оба рычага"
+],
+"ec32781806ea": [
+"2 à 4 ; 0 pour les signaux très faibles",
+"2 - 4; 0 для очень слабых сигналов"
+],
+"ec3675759b0e": [
+"Régler une antenne, comparer à la radio",
+"Настроить антенну, сравнить с рацией"
+],
+"ec38baf6bdc5": [
+"<b>Fréquences pour s'entraîner</b> : CW autour de 7030 kHz, BLU (LSB) autour de 7090 kHz, FT8 sur 7074 kHz (fiche 11).",
+"<b>Частоты для тренировки</b>: CW около 7030 кГц, SSB (LSB) около 7090 кГц, FT8 на 7074 кГц (лист 11)."
+],
+"ec3f55f6b972": [
+"Touche latérale de fonction (valeurs par défaut) : appui court, puissance HIGH / MID / LOW ; appui long, balise d'émission sur la fréquence choisie (avec le point 17 DW coupé ; arrêt par EXIT) ; appui avec PTT tenu, ton 1750 Hz.",
+"Боковая функциональная клавиша (значения по умолчанию): короткое нажатие — мощность HIGH / MID / LOW; долгое нажатие — маяк передачи на выбранной частоте (с выключенным пунктом 17 DW; остановка через EXIT); нажатие с удерживаемым PTT — тон 1750 Гц."
+],
+"ec4d346931e7": [
+"Position, trame impaire : même avion, latitude CPR 74158, longitude CPR 50194",
+"Позиция, нечётный кадр: тот же самолёт, широта CPR 74158, долгота CPR 50194"
+],
+"ec4dadc631df": [
+"BPSK + FEC",
+"BPSK + FEC"
+],
+"ec4f7333e333": [
+"Positions des avions sur 1090 MHz : impulsions, trame, décodage, réception",
+"Позиции самолётов на 1090 МГц: импульсы, кадр, декодирование, приём"
+],
+"ec571470c50e": [
+"Horizontale",
+"Горизонтальная"
+],
+"ec5c9654aa12": [
+"Saut de la fréquence pour ce tour de scan (pendant la réception) ; couper / rallumer l'écran (sans réception)",
+"Пропуск частоты на этот цикл сканирования (во время приёма); выключить / включить экран (без приёма)"
+],
+"ec5d3a6d7bc7": [
+"Les pavés d'applications affichent un lien vers le manuel de l'application.",
+"Блоки приложений показывают ссылку на руководство приложения."
+],
+"ec5e101ff20b": [
+"7.0.0 · 18 novembre 2026 (Labs, FieldOps et Transfer arrêtées)",
+"7.0.0 · 18 ноября 2026 (Labs, FieldOps и Transfer прекращены)"
 ]
 }
