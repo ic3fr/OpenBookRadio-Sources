@@ -26838,5 +26838,445 @@
 "947b6b31ae27": [
 "Transport des trames entre TNC et logiciel",
 "Передача кадров между TNC и программой"
+],
+"947b75869097": [
+"<b>2. Modifier</b> : une ligne par canal (numéro, nom, fréquence, décalage, tons, mode, puissance). On copie-colle depuis un tableur ou on importe un .csv.",
+"<b>2. Изменить</b>: одна строка на канал (номер, название, частота, сдвиг, тоны, режим, мощность). Копируют и вставляют из электронной таблицы или импортируют .csv."
+],
+"947bde16f329": [
+"<b>En bref.</b> Le guide repose sur deux outils. L'<b>UV-K1</b> et l'<b>UV-K5 V3</b> (microcontrôleur PY32F071, puce radio BK4829) écoutent le VHF/UHF, et la HF avec le Si4732 quand le matériel et le firmware la gèrent. <b>Les modèles UV-K5 V1 et V2 ne sont pas compatibles</b> avec les firmwares de ce guide. Un firmware libre lui ajoute des applications, un analyseur de spectre et des outils de réglage. La <b>clé SDR</b> prend le relais pour tout ce qui se décode : ADS-B, ACARS, AIS, radiosondes, capteurs. Les fiches suivantes ne répètent pas ces bases : elles renvoient ici.",
+"<b>Кратко.</b> Руководство опирается на два инструмента. <b>UV-K1</b> и <b>UV-K5 V3</b> (микроконтроллер PY32F071, радиомикросхема BK4829) слушают VHF/UHF, а также HF с Si4732, когда это поддерживают оборудование и прошивка. <b>Модели UV-K5 V1 и V2 не совместимы</b> с прошивками этого руководства. Свободная прошивка добавляет приложения, анализатор спектра и инструменты настройки. <b>SDR-донгл</b> берёт на себя всё, что декодируется: ADS-B, ACARS, AIS, радиозонды, датчики. Следующие листы не повторяют этих основ: они отсылают сюда."
+],
+"947f7af0aeb4": [
+"Cette antenne est une solution mécanique pour la fabrication artisanale d'un problème assez complexe, qui demande au constructeur (puisqu'il s'agit d'une fabrication amateur et non industrielle) beaucoup d'attention, de patience, de soin et de temps. Bien sûr, si quelque chose de ce genre était fabriqué industriellement, le résultat serait plus simple, moins cher et sans doute plus fiable.",
+"Данная антенна — это механическое решение для кустарного производства этой достаточно сложной задачи, требующей от изготовителя (имеется в виду не промышленного, а любительского) достаточно большого внимания, терпения и аккуратности, а также времени. Разумеется, если бы что-то такое изготавливали промышленным способом, то результат был бы и проще, и дешевле, и, скорее всего, надёжней."
+],
+"947fa34d835d": [
+"5 ou F puis 5",
+"5 или F, затем 5"
+],
+"94826f64eaae": [
+"Début manqué (entête VIS non reçu)",
+"Пропущено начало (заголовок VIS не принят)"
+],
+"9484b5e6e8a7": [
+"Pose l'antenne dégagée (rien à moins de 2 à 3 m) et branche un analyseur ou un ROS-mètre. Si la résonance est trop basse, raccourcis un peu les pales ; si l'adaptation est mauvaise, retouche L1.",
+"Установи антенну на открытом месте (ничего ближе 2 - 3 м) и подключи анализатор или КСВ-метр. Если резонанс слишком низкий, немного укороти лопасти; если согласование плохое, подправь L1."
+],
+"948773383bdc": [
+"Croatie",
+"Хорватия"
+],
+"948ff8160a34": [
+"20,9 kHz",
+"20,9 kHz"
+],
+"94919699da24": [
+"ALL · BAND",
+"ALL · BAND"
+],
+"9493c22f9ccf": [
+"20 m",
+"20 m"
+],
+"94952e8e7243": [
+"VOR / ILS (aviation)",
+"VOR / ILS (авиация)"
+],
+"949d46ccad18": [
+"Scan accéléré (marche ▲ / arrêt ▼) : moins de précision et de sensibilité, mais plus de vitesse ; les signaux faibles peuvent être manqués. Peut être enregistré par save:on.",
+"Ускоренное сканирование (вкл. ▲ / выкл. ▼): меньше точность и чувствительность, но больше скорость; слабые сигналы можно пропустить. Можно сохранить через save:on."
+],
+"949fd933593b": [
+"<b>Bruit local</b> : alimentations à découpage, chargeurs, écrans et LED rayonnent du bruit. Éloigner l'antenne et le récepteur, ajouter des ferrites sur les câbles.",
+"<b>Местный шум</b>: импульсные блоки питания, зарядные устройства, экраны и светодиоды излучают шум. Отодвинь антенну и приёмник, добавь ферриты на кабели."
+],
+"94a13d46dd94": [
+"<font size=\"6\">DC1</font> <font size=\"5.6\" color=\"#6B6B7B\">17</font>",
+"<font size=\"6\">DC1</font> <font size=\"5.6\" color=\"#6B6B7B\">17</font>"
+],
+"94a544e43738": [
+"Verrouille la fréquence (FL), puis moniteur · liste noire (# dans l'historique)",
+"Блокирует частоту (FL), затем монитор · чёрный список (# в истории)"
+],
+"94ab686a8a25": [
+"Fusion, Service, UV Studio : F4HWN (Armel)",
+"Fusion, Service, UV Studio: F4HWN (Armel)"
+],
+"94b04d4c1866": [
+"Préfléchie / P = Γ<super>2</super>",
+"Pотр / P = Γ<super>2</super>"
+],
+"94b1d500370f": [
+"Voyant : rouge en émission, vert en réception, bleu pendant la charge et éteint quand la batterie est pleine.",
+"Индикатор: красный при передаче, зелёный при приёме, синий при зарядке и гаснет, когда батарея полная."
+],
+"94b320b6a060": [
+"Type de canal",
+"Тип канала"
+],
+"94bb9ddabd6c": [
+"Demande de test de réception",
+"Запрос проверки приёма"
+],
+"94bf039c407a": [
+"Rétroéclairage ON / OFF. ON : suit BLTime et s'allume en réception et à l'appui des touches. OFF : reste éteint jusqu'au prochain appui sur 2 ou à la réouverture du scan.",
+"Подсветка ON / OFF. ON: следует BLTime и включается при приёме и нажатии клавиш. OFF: остаётся выключенной до следующего нажатия 2 или повторного открытия сканирования."
+],
+"94c26457fac8": [
+"Paddle sur le port plus la touche latérale 1 : les deux envoient point et trait. Manipulateur iambique actif.",
+"Paddle на порту плюс боковая клавиша 1: оба отправляют точку и тире. Ямбический манипулятор активен."
+],
+"94d23c538b45": [
+"chêne de 12,7 mm d'épaisseur, environ 38 mm de côté",
+"дуб толщиной 12,7 мм, сторона примерно 38 мм"
+],
+"94d8ed4cd83a": [
+"Un exemple décodé pas à pas",
+"Декодированный пример шаг за шагом"
+],
+"94da2ccaa048": [
+"Vérifie qu'aucun sous-ton de réception n'est réglé (R-DCS et R-CTCS) ; vérifie que les deux radios ont la même modulation (en particulier FM).",
+"Проверь, не задан ли субтон приёма (R-DCS и R-CTCS); проверь, что обе рации имеют одинаковую модуляцию (особенно FM)."
+],
+"94db131d6a07": [
+"MOB AIS / EPIRB-AIS",
+"MOB AIS / EPIRB-AIS"
+],
+"94de86265f2c": [
+"≈ 0,7 V",
+"≈ 0,7 V"
+],
+"94e862850680": [
+"Veille et spectre",
+"Дежурство и спектр"
+],
+"94e88aec019f": [
+"Fusion, F + 7 (fiches K10 et K16) : 512 et 1200 bauds, 10 pages gardées, vue compacte, détails et statistiques, option pour garder les pages à tonalité seule. VFO en <b>FM large</b> sur la fréquence.",
+"Fusion, F + 7 (листы K10 и K16): 512 и 1200 Бод, хранятся 10 вызовов, компактный вид, подробности и статистика, опция сохранять только тональные вызовы. VFO в <b>широкой FM</b> на частоте."
+],
+"94e9ab7b5069": [
+"Même principe que sur l'UV-K5, mais la carte est un peu différente. Vérifie que tu travailles bien sur une UV-K1 et relis les remarques générales ci-dessus.",
+"Тот же принцип, что и на UV-K5, но плата немного другая. Проверь, что работаешь именно с UV-K1, и перечитай общие замечания выше."
+],
+"94ea605b1b52": [
+"Waterfall : reconnaître un signal à l'œil",
+"Водопад: распознать сигнал на глаз"
+],
+"94ee1ea2c6b0": [
+"Long F",
+"Long F"
+],
+"94f3fdc67019": [
+"4FSK : DMR, C4FM (Fusion), NXDN, dPMR",
+"4FSK: DMR, C4FM (Fusion), NXDN, dPMR"
+],
+"94f573b27cb2": [
+"TxDCS / TxCTCS",
+"TxDCS / TxCTCS"
+],
+"950153d17caa": [
+"<b>En bref.</b> L'ILS est un système d'atterrissage aux instruments : il guide l'avion avec précision, latéralement (localizer) et verticalement (glide), jusqu'à la piste, même sans visibilité. Le principe repose sur deux faisceaux radio modulés en amplitude par deux tons, 90 Hz et 150 Hz. L'avion mesure la différence de profondeur de modulation (DDM) entre ces deux tons : elle est nulle sur l'axe et change de signe de part et d'autre. Le pilote, ou le pilote automatique, corrige pour ramener l'aiguille au centre. Le système est normalisé par l'OACI (annexe 10).",
+"<b>Кратко.</b> ILS — система инструментальной посадки: она точно наводит самолёт сбоку (курсовой маяк) и по вертикали (глиссадный маяк) вплоть до ВПП, даже без видимости. Принцип основан на двух радиолучах с амплитудной модуляцией двумя тонами, 90 Гц и 150 Гц. Самолёт измеряет разность глубины модуляции (DDM) между этими двумя тонами: на оси она нулевая и меняет знак по обе стороны. Пилот или автопилот корректирует, чтобы вернуть стрелку в центр. Система стандартизована ИКАО (приложение 10)."
+],
+"950179fa9d26": [
+"1. Courant de base",
+"1. Ток базы"
+],
+"950b96506a4a": [
+"Échos de météores sur le radar GRAVES (143,050 MHz)",
+"Отражения от метеоров на радаре GRAVES (143,050 МГц)"
+],
+"9518115540de": [
+"10 116",
+"10 116"
+],
+"951bc0dc9b85": [
+"Spectrum Lab, SDR++",
+"Spectrum Lab, SDR++"
+],
+"9524614efbfc": [
+"Coupe l'AFC.",
+"Выключает АПЧ."
+],
+"9532446b84ba": [
+"Possible : UV Studio sait remettre le firmware d'origine, depuis l'édition Service (fiche 8)",
+"Возможно: UV Studio умеет возвращать оригинальную прошивку из редакции Service (лист 8)"
+],
+"95355e8d4cc6": [
+"BT",
+"BT"
+],
+"953823e0fe42": [
+"4, 5",
+"4, 5"
+],
+"953ce2bf419d": [
+"En haut du corps de l'ensemble de pliage du trépied se trouve une molette (en vert sur le dessin), qui serre la pince à pinces sur le pied « principal » de Ø 10 mm et fixe la hauteur de l'ensemble.",
+"Наверху корпуса узла складывания штатива имеется вороток (на рисунке зелёный), который зажимает цанговый зажим на «основной» ноге Ø 10 мм, фиксируя высоту узла."
+],
+"953fecfe1189": [
+"10-2",
+"10-2"
+],
+"9544e14a872c": [
+"On y branche un ROS-mètre (ou mieux, un analyseur d'antenne) et on regarde les fréquences de résonance. Selon ces données, soit on ne fait rien aux vibrateurs (on ne peut que les raccourcir, d'ailleurs, si la résonance est plus basse en fréquence qu'il ne faut), et au transformateur (là, il faut tout démonter et raccourcir en conséquence, ou souder des morceaux de câble 75 Ω plus longs). Mais en général, des réglages aussi lourds ne sont pas nécessaires. Il faut surtout trouver la position optimale du réflecteur. La pièce butée tient encore serrée sur le tube, mais n'est pas fixée. En la faisant glisser sur le tube, on cherche, par la résonance ou par le ROS minimal, la position optimale. Elle est en général d'environ 18 à 19 cm des vibrateurs. Une fois trouvée, on fixe cette butée à demeure, à la colle. Mais à ce moment, il faut veiller à ce que les encoches des rayons du réflecteur, en position repliée, tombent en face sur la butée du réflecteur et sur la tête. Ainsi, au repli, les rayons s'y logeront et s'y tiendront nettement.",
+"Подключаем к ней КСВ-метр (а лучше антенный анализатор) и смотрим частоты резонанса. Соответственно данным либо ничего не делаем с вибраторами (а мы их можем только укорачивать, кстати, это если резонанс ниже по частоте, чем надо) и трансформатором (тут надо всё разбирать и соответственно укорачивать или припаивать более длинные куски кабеля 75 Ω). Но обычно таких тяжёлых настроек не требуется. А требуется найти оптимальное положение рефлектора. Деталь упора сейчас ещё ходит по трубе туго, но не зафиксирована. Вот, двигая её по трубе, ищется по резонансу или минимальному КСВ оптимальное положение. Обычно оно около 18 - 19 см от вибраторов. После того как оно найдено, мы сажаем этот упор намертво на клей. Но в этот момент нужно последить, чтобы выемки под спицы рефлектора в сложенном виде совпали по положению и на упоре рефлектора, и на голове. Тогда при сборке спицы будут чётко в них вставляться и держаться."
+],
+"954bbc8c7693": [
+"Pièce",
+"Деталь"
+],
+"954fc8ee7dd3": [
+"1 à 0 : régions (config, calibration, logo, journal, firmware, apps, Sonic 4K...)",
+"1 - 0: области (config, калибровка, логотип, журнал, прошивка, приложения, Sonic 4K...)"
+],
+"9551862393c6": [
+"F + : puissance du canal",
+"F + : мощность канала"
+],
+"956cdbfbcd6d": [
+"Trois choses à ne pas confondre",
+"Три вещи, которые не нужно путать"
+],
+"956f901dfcce": [
+"Poids, encombrement",
+"Вес, габариты"
+],
+"95701e0664df": [
+"port série connecté (programmation, flashage)",
+"подключённый последовательный порт (программирование, прошивка)"
+],
+"95717bb941a2": [
+"2 piles AA (3 V) + interrupteur",
+"2 батарейки AA (3 В) + выключатель"
+],
+"957564cffe02": [
+"Packet radio, BBS, Winlink VHF",
+"Пакетное радио, BBS, Winlink VHF"
+],
+"9581341c86f6": [
+"Action des touches latérales (court, long) et de M long",
+"Действие боковых клавиш (коротко, долго) и долгого M"
+],
+"9588ad70fb49": [
+"Une seule antenne, trois voies : AM, ondes courtes en conversion directe, FM par module séparé.",
+"Одна антенна, три тракта: AM, короткие волны с прямым преобразованием, FM отдельным модулем."
+],
+"95982ebc71c0": [
+"XL = 2π × f × L",
+"XL = 2π × f × L"
+],
+"959be03684d3": [
+"Bandes réservées entre 4 et 45 MHz (vers 4,5 · 5,3 · 13,5 · 16,1 · 24,5 MHz…)",
+"Зарезервированные диапазоны между 4 и 45 МГц (около 4,5 · 5,3 · 13,5 · 16,1 · 24,5 МГц…)"
+],
+"95a5890eb208": [
+"Traduction française intégrale réalisée pour ce guide, fidèle au texte chinois d'origine. Les noms de touches et les messages de l'écran restent comme sur la radio. En cas de doute, le texte d'origine fait foi.",
+"Русский перевод, выполненный для этого руководства, верный оригинальному китайскому тексту. Названия клавиш и сообщения на экране остаются как на рации. В случае сомнения приоритет имеет оригинальный текст."
+],
+"95a7a00ac715": [
+"MPF102 (JFET ; n'est plus fabriqué : J310, 2N5484 ou BF245)",
+"MPF102 (JFET; больше не производится: J310, 2N5484 или BF245)"
+],
+"95aeb51cd649": [
+"Réseau mobile ou Wi-Fi",
+"Мобильная сеть или Wi-Fi"
+],
+"95beb19e81f3": [
+"0 : écoute du pic",
+"0: прослушивание пика"
+],
+"95c33c1dc25b": [
+"Les formats autres que DF 17 et 18 dépendent d'interrogations radar : un récepteur passif en capte surtout les réponses, pas toujours leur contexte.",
+"Форматы, отличные от DF 17 и 18, зависят от радарных запросов: пассивный приёмник ловит в основном ответы, не всегда их контекст."
+],
+"95ca20af8eca": [
+"Active ou coupe le break-in, comme 7 long. L'icône BKIN montre le résultat.",
+"Включает или выключает break-in, как долгое 7. Значок BKIN показывает результат."
+],
+"95ced8b1219b": [
+"R1",
+"R1"
+],
+"95e096055261": [
+"glide (UHF)",
+"glide (UHF)"
+],
+"95e0c32d9bad": [
+"1,08 m",
+"1,08 m"
+],
+"95e3644440f2": [
+"Fréquence de réception actuelle, ou dernière trouvée (où un signal a été détecté) : elle change quand un signal dépasse le seuil du silencieux (10).",
+"Текущая частота приёма или последняя найденная (где обнаружен сигнал): она меняется, когда сигнал превышает порог squelch (10)."
+],
+"95e6384ac17f": [
+"Liaisons expérimentales",
+"Экспериментальные связи"
+],
+"95e775d9d3bf": [
+"Anneau du mélangeur",
+"Кольцо смесителя"
+],
+"95e815d1541b": [
+"134",
+"134"
+],
+"95e925cdcb63": [
+"Aide à la radiogoniométrie : retour relatif du signal et détection d'un radioralliement de détresse (fiche 45)",
+"Помощь в радиопеленгации: относительный возврат сигнала и обнаружение аварийного приводного маяка (лист 45)"
+],
+"95ebbd9dc976": [
+"Combien consomme chaque appareil",
+"Сколько потребляет каждое устройство"
+],
+"95ed8704f249": [
+"Soudé côté cuivre de chaque palette",
+"Припаяно со стороны меди каждой пластины"
+],
+"95f24d0a652f": [
+"Vs = Ve × R2 / (R1 + R2)",
+"Vs = Ve × R2 / (R1 + R2)"
+],
+"95f576e5ef5a": [
+"Gain / impédance",
+"Усиление / импеданс"
+],
+"95f797c27ee0": [
+"Multiboot : plusieurs firmwares dans la même radio",
+"Multiboot: несколько прошивок в одной рации"
+],
+"9602b2cf8825": [
+"3 : sensibilité",
+"3: чувствительность"
+],
+"96035b737584": [
+"1 à 2 huitièmes",
+"1 - 2 октанта"
+],
+"960f2b049a5d": [
+"10-23",
+"10-23"
+],
+"960fe3688228": [
+"jusqu'à 16 caractères",
+"до 16 символов"
+],
+"961511344115": [
+"3 à 5 m",
+"3 - 5 м"
+],
+"9616da14612a": [
+"WX",
+"WX"
+],
+"9620fc68c405": [
+"16,5 cm",
+"16,5 cm"
+],
+"962cb3e071c7": [
+"-86",
+"-86"
+],
+"962e2703ec94": [
+"Réécrit seulement les ressources d'un firmware v7 si l'étape a été coupée : choisis le même .bin. Sans elles, textes et caractères restent vides.",
+"Перезаписывает только ресурсы прошивки v7, если шаг был прерван: выбери тот же .bin. Без них тексты и символы остаются пустыми."
+],
+"9642c6711371": [
+"<b>Ouvrir le dos</b> : dévisse toutes les vis du dos, puis ouvre doucement le boîtier par le <b>bas</b> de la radio avec un levier.",
+"<b>Открыть заднюю крышку</b>: выкрути все винты задней крышки, затем осторожно открой корпус с <b>низа</b> рации рычагом."
+],
+"96460daaf54a": [
+"Mode de démodulation : FM par défaut ; AM et USB ne servent qu'à l'écoute.",
+"Режим демодуляции: по умолчанию FM; AM и USB служат только для прослушивания."
+],
+"964a48156488": [
+"4 Kio (taille de la mémoire d'une app UV-K)",
+"4 КиБ (размер памяти приложения UV-K)"
+],
+"96518afa61ba": [
+"Collinéaire / 5/8 λ",
+"Коллинеарная / 5/8 λ"
+],
+"9653282342a7": [
+"Mesure de la batterie, rappels I2C si les modules n'en ont pas, découplage, anti-rebond de l'encodeur (option)",
+"Измерение батареи, подтягивающие резисторы I2C, если их нет в модулях, развязка, антидребезг энкодера (опционально)"
+],
+"9658c26f608b": [
+"Bloc de 10 à plus de 160 kHz, strié, parfois qui se déplace",
+"Блок от 10 до более чем 160 кГц, полосатый, иногда движется"
+],
+"965b9380cb38": [
+"Rafales d'une à quelques secondes ; « sounding » : chaque station se signale régulièrement sur ses fréquences",
+"Пакеты от одной до нескольких секунд; «sounding»: каждая станция регулярно объявляет себя на своих частотах"
+],
+"965f9916483a": [
+"Plaque d'aluminium",
+"Алюминиевый прокат, лист"
+],
+"9662ced19c84": [
+"Canaux de 25 kHz, modulation d'amplitude (AM). Les fréquences varient selon les régions et évoluent avec le temps : vérifier les attributions locales avant de programmer un récepteur.",
+"Каналы по 25 кГц, амплитудная модуляция (AM). Частоты отличаются в зависимости от региона и меняются со временем: проверь местные назначения, прежде чем программировать приёмник."
+],
+"9667e8ea5791": [
+"H1",
+"H1"
+],
+"967a0bd38434": [
+"<b>4</b> : fige l'affichage, pour supprimer un bruit régulier venu de l'écran. <b>#</b> long : économie d'énergie, écran éteint et plus aucun échange interne (le bruit le plus faible) ; n'importe quelle touche longue réveille.",
+"<b>4</b>: замораживает экран, чтобы убрать равномерный шум от экрана. Долгое <b>#</b>: экономия энергии, экран выключен и внутреннего обмена больше нет (наименьший шум); любое долгое нажатие будит."
+],
+"967ce367d89d": [
+"India",
+"India"
+],
+"967f1152719b": [
+"sortie ; colle cyanoacrylate",
+"выход; цианоакрилатный клей"
+],
+"96826cc293c4": [
+"Historique (200 entrées)",
+"История (200 записей)"
+],
+"968c7ed36903": [
+"Choix du récepteur, activité, mode VFO/MR.",
+"Выбор приёмника, активность, режим VFO/MR."
+],
+"9693496463b3": [
+"<font name=\"DVM\">0010</font>",
+"<font name=\"DVM\">0010</font>"
+],
+"9696c2910a62": [
+"Largeur du filtre large / étroit en CW et USB : F puis long 4 (W ou N sur la ligne d'état)",
+"Ширина фильтра широкий / узкий в CW и USB: F, затем долгое 4 (W или N в строке состояния)"
+],
+"969a5a911899": [
+"ACARS (fiche 16)",
+"ACARS (лист 16)"
+],
+"96ab2f7a728e": [
+"Carte des sondes en vol d'après SondeHub (montée, descente ou plafond, par la vitesse verticale) et annuaire de 61 stations de lancement avec leurs heures ; la page d'une station donne la sonde la plus proche, sa distance et sa direction : liveearthviewer.com/balloons",
+"Карта зондов в полёте по SondeHub (подъём, спуск или потолок, по вертикальной скорости) и справочник 61 станции запуска с их временем; страница станции показывает ближайший зонд, расстояние до него и направление: liveearthviewer.com/balloons"
+],
+"96ae0d6c4e3d": [
+"<a href=\"#12\" color=\"#1A5FB4\"><u>12</u></a>, <a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a>",
+"<a href=\"#12\" color=\"#1A5FB4\"><u>12</u></a>, <a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a>"
+],
+"96bb3b47f837": [
+"Quelques caractères par minute, jusqu'aux sous-marins en plongée profonde",
+"Несколько символов в минуту, вплоть до подводных лодок на большой глубине"
+],
+"96bdc5fe8e16": [
+"NAVTEX : avis, détresse et SAR relayés (fiche 20)",
+"NAVTEX: предупреждения, бедствие и SAR ретранслированные (лист 20)"
+],
+"96bff4d42b42": [
+"L'outillage minimal",
+"Минимальный инструмент"
+],
+"96c7c362936f": [
+"G, O, B, W, X · P · I · K",
+"G, O, B, W, X · P · I · K"
 ]
 }
