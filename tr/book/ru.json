@@ -44878,5 +44878,445 @@
 "f85cba37effe": [
 "Claviers, terminaux",
 "Клавиатуры, терминалы"
+],
+"f85e69bff9a5": [
+"Lumières alignées sur l'axe, avant le seuil",
+"Огни, выровненные по оси, перед порогом"
+],
+"f86edfd79a7c": [
+"<b>1. Écoute sur piles.</b> Une radio portative en AM, sur une fréquence libre en PO ou en ondes courtes, ou l'UV-K1 avec NOISE FIND (fiche K16). Note l'heure : un bruit qui suit le soleil, la nuit ou le chauffage donne déjà un indice.",
+"<b>1. Прослушивание на батарейках.</b> Портативный приёмник в AM на свободной частоте СВ или коротких волн, или UV-K1 с NOISE FIND (лист K16). Запиши время: шум, который следует за солнцем, ночью или отоплением, уже даёт подсказку."
+],
+"f87320bf2e6c": [
+"<b>En bref.</b> Le <b>NanoVNA</b> est un petit analyseur de réseau vectoriel (VNA) portable, peu cher, avec écran tactile et batterie. Il envoie un signal très faible, balaie une plage de fréquences et mesure ce qui revient (<b>S11</b>, réflexion) et ce qui passe (<b>S21</b>, transmission). C'est l'outil des fiches d'antennes (DIY01 à DIY10), des baluns et chokes (DIY02), des tores (fiche 58) et des circuits accordés (fiche 53) : on coupe, on mesure, on corrige.",
+"<b>Кратко.</b> <b>NanoVNA</b> — маленький портативный векторный анализатор цепей (VNA), недорогой, с сенсорным экраном и батареей. Он посылает очень слабый сигнал, проходит диапазон частот и измеряет, что возвращается (<b>S11</b>, отражение) и что проходит (<b>S21</b>, передача). Это инструмент листов антенн (DIY01 - DIY10), балунов и дросселей (DIY02), тороидов (лист 58) и колебательных контуров (лист 53): отрезаем, измеряем, исправляем."
+],
+"f877b6ccb357": [
+"Fil de λ/2 sur la bande basse, unun 49:1, multi-bande (harmoniques)",
+"Провод λ/2 на нижнем диапазоне, унун 49:1, многодиапазонная (гармоники)"
+],
+"f883c022ba99": [
+"suite de KA50 et KA52",
+"продолжение KA50 и KA52"
+],
+"f885ee75b088": [
+"(MR) Change le numéro de liste du canal.",
+"(MR) Меняет номер списка канала."
+],
+"f889459d03be": [
+"2<super>32</super>",
+"2<super>32</super>"
+],
+"f88f86327f61": [
+"3575",
+"3575"
+],
+"f892b89538d3": [
+"« PAN-PAN, PAN-PAN, PAN-PAN. À tous… »",
+"«PAN-PAN, PAN-PAN, PAN-PAN. Всем…»"
+],
+"f89b861c638d": [
+"Bruit large tant que le moteur tourne",
+"Широкий шум, пока работает двигатель"
+],
+"f89bb7cf380f": [
+"2 (F puis 2) : twist 2200 Hz",
+"2 (F, затем 2): twist 2200 Гц"
+],
+"f8a143f6f065": [
+"<b>Radio FM.</b> Settings > FM Broadcast Receiver contient les neuf favoris de la radio FM (Ch 1 à 9, 87,5 à 108 MHz) et la liste des stations FM avec leurs noms. Ils sont séparés des canaux de la radio.",
+"<b>FM-радио.</b> Settings > FM Broadcast Receiver содержит девять избранных FM-радио (Ch 1 - 9, 87,5 - 108 МГц) и список FM-станций с их названиями. Они отдельно от каналов рации."
+],
+"f8a1cc359859": [
+"Recherche et sauvetage aéronautique",
+"Авиационный поиск и спасание"
+],
+"f8a89b9cc53a": [
+"En Europe, la limite est de 10 % : abaisse-le (voir le schéma de la fiche 24)",
+"В Европе предел составляет 10 %: уменьши его (см. схему листа 24)"
+],
+"f8ad2eecdbfb": [
+"11,7 MHz",
+"11,7 MHz"
+],
+"f8b5f622dcf9": [
+"465",
+"465"
+],
+"f8b83dde53d5": [
+"Bravo",
+"Bravo"
+],
+"f8ba29e9058b": [
+"HF",
+"HF"
+],
+"f8c024c4ad95": [
+"430",
+"430"
+],
+"f8c4c8e73013": [
+"Le numérique (dPMR, DMR) n'est pas décodé par l'UV-K1 : tu entends un « buzz » ou rien (fiche 47).",
+"Цифровые режимы (dPMR, DMR) UV-K1 не декодирует: ты слышишь «жужжание» или ничего (лист 47)."
+],
+"f8c6c75ffadc": [
+"Audio (casques, enceintes), voiture, manettes",
+"Аудио (наушники, колонки), автомобиль, геймпады"
+],
+"f8ccd7c331fc": [
+"Qui appelle qui, sur quoi, à quelle heure, et comment passer au moyen suivant",
+"Кто кого вызывает, на чём, во сколько и как перейти к следующему средству"
+],
+"f8e569f2a2f1": [
+"Liste des principaux composants",
+"Список основных компонентов"
+],
+"f8ea73f3a64c": [
+"2. Choisis Gogufw_3.6.3_chirp_module.py.",
+"2. Выбери Gogufw_3.6.3_chirp_module.py."
+],
+"f8efaeaa054f": [
+"RTTY RX",
+"RTTY RX"
+],
+"f8f8a2f77e1a": [
+"Pour vérifier la radio avant de partir, et savoir quoi indiquer en demandant de l'aide.",
+"Чтобы проверить рацию перед выходом и знать, что указать, прося о помощи."
+],
+"f905abca1d6d": [
+"Montage 3 : protection contre l'inversion de polarité",
+"Схема 3: защита от перепутанной полярности"
+],
+"f9083af8fb94": [
+"Positions et messages utilisés en secours",
+"Позиции и сообщения, используемые в чрезвычайных ситуациях"
+],
+"f91ea2e004ce": [
+"<b>Courbe.</b> Des impulsions de 0,5 µs dont la position porte les bits (PPM) ; ici l'échelle de temps est très ralentie. <b>Waterfall.</b> Des traits horizontaux très courts sur toute la largeur, des centaines par seconde près d'un aéroport ; il faut une clé SDR (fiche 15).",
+"<b>Кривая.</b> Импульсы по 0,5 мкс, положение которых несёт биты (PPM); здесь шкала времени сильно замедлена. <b>Водопад.</b> Очень короткие горизонтальные черты во всю ширину, сотни в секунду вблизи аэропорта; нужен SDR-донгл (лист 15)."
+],
+"f921506630bb": [
+"1 : scanne l'historique · 2 : enregistre sur un canal libre · 3 : supprime · 5 : menu · 6 : close call · 8 : sauvegarde en flash",
+"1: сканирует историю · 2: сохраняет в свободный канал · 3: удаляет · 5: меню · 6: close call · 8: сохранение во флеш-память"
+],
+"f92bcb6a06d2": [
+"Madagascar",
+"Мадагаскар"
+],
+"f92de34c7a4c": [
+"ET (AND)",
+"И (AND)"
+],
+"f92e13200197": [
+"PWR",
+"PWR"
+],
+"f92fe114f3b7": [
+"Remise à zéro",
+"Сброс"
+],
+"f93e0ca4d0cd": [
+"La trame KISS",
+"Кадр KISS"
+],
+"f941da5812ec": [
+"1 à 100 kHz selon l'usage (vers 3,5 kHz pour les sonars de frégates)",
+"1 - 100 кГц в зависимости от использования (около 3,5 кГц для сонаров фрегатов)"
+],
+"f94834bf8761": [
+"centre de la sous-bande UE (869,4 - 869,65)",
+"центр поддиапазона ЕС (869,4 - 869,65)"
+],
+"f94fd67452ba": [
+"Dans la voix des liaisons NASA des années 1960 et 1970",
+"В голосе связи NASA 1960-х и 1970-х годов"
+],
+"f95a803db760": [
+"446,00625 - 446,19375 MHz (16 canaux)",
+"446,00625 - 446,19375 МГц (16 каналов)"
+],
+"f962fdad9f6f": [
+"câble HF de 50 Ω (par exemple RG-58, pour le déphaseur) ;",
+"кабель ВЧ сопротивлением 50 Ω (например, RG-58, для фазовращателя);"
+],
+"f96eb074756a": [
+"Envoie du Morse avec la lampe ou en tonalité radio.",
+"Отправляет морзянку фонарём или радиотоном."
+],
+"f9728f33bd15": [
+"Dans le spectre / ULTRA WATCH",
+"В спектре / ULTRA WATCH"
+],
+"f97de4097e3d": [
+"Uniquement le décodeur 105 (wM-Bus mode S)",
+"Только декодер 105 (wM-Bus режим S)"
+],
+"f984cf7b48aa": [
+"signaux simulés, allures à valider",
+"смоделированные сигналы, вид подтвердить"
+],
+"f98d153fde97": [
+"Effet Doppler",
+"Эффект Доплера"
+],
+"f99046783d01": [
+"PTT mal câblé, TXDELAY trop court, canal occupé (P et SlotTime)",
+"Неправильно подключённый PTT, слишком короткий TXDELAY, занятый канал (P и SlotTime)"
+],
+"f9937eeeb9eb": [
+"34. Re-name",
+"34. Re-name"
+],
+"f9ace21ed85e": [
+"largeur AM automatique",
+"автоматическая ширина AM"
+],
+"f9ae10397ed6": [
+"Smartphone",
+"Smartphone"
+],
+"f9b34a740551": [
+"JT65 : 65 tonalités, très lent",
+"JT65: 65 тонов, очень медленно"
+],
+"f9b47c151611": [
+"SystemInfo",
+"SystemInfo"
+],
+"f9b4e2c4d108": [
+"Notes personnelles (version de CHIRP, pilotes utilisés, sauvegardes d'images)",
+"Личные заметки (версия CHIRP, использованные драйверы, сохранённые образы)"
+],
+"f9b74f8b0eb0": [
+"Polarise l'entrée sur Vréf sans charger le piézo (en dessous, les sons graves disparaissent)",
+"Смещает вход на Vоп, не нагружая пьезо (ниже низкие звуки исчезают)"
+],
+"f9b97821fc99": [
+"118,00625",
+"118,00625"
+],
+"f9bd6d2822a6": [
+"<font size=\"6\">SUB</font> <font size=\"5.6\" color=\"#6B6B7B\">26</font>",
+"<font size=\"6\">SUB</font> <font size=\"5.6\" color=\"#6B6B7B\">26</font>"
+],
+"f9be854d453c": [
+"7078",
+"7078"
+],
+"f9c266c96b31": [
+"Si4732 (récepteur HF)",
+"Si4732 (HF-приёмник)"
+],
+"f9cd1036ee1b": [
+"Mini GPS/BDS (U032)",
+"Mini GPS/BDS (U032)"
+],
+"f9d547454f7a": [
+"Le <b>NDB</b> (Non-Directional Beacon, radiophare non directionnel) émet une porteuse en ondes longues et moyennes, dans toutes les directions. Dans l'avion, le radiocompas (<b>ADF</b>) tourne son antenne cadre vers la balise et indique simplement « elle est par là ». Beaucoup ont fermé, mais il en reste des centaines en Europe, et chercher les plus lointaines est un loisir à part entière (le « NDB DX »).",
+"<b>NDB</b> (Non-Directional Beacon, ненаправленный радиомаяк) передаёт несущую на длинных и средних волнах во всех направлениях. В самолёте радиокомпас (<b>ADF</b>) поворачивает свою рамочную антенну к маяку и просто показывает «он там». Многие закрыты, но в Европе их остаются сотни, а поиск самых дальних — отдельное увлечение («NDB DX»)."
+],
+"f9dd007e68d9": [
+"Comportement",
+"Поведение"
+],
+"f9e1160eb079": [
+"Entrée USB-C traitée comme un manipulateur droit sur l'un ou l'autre contact du paddle, sans manipulateur iambique.",
+"Вход USB-C, обрабатываемый как прямой ключ на любом контакте paddle, без ямбического манипулятора."
+],
+"f9efd2f79ade": [
+"SetRxG (v7)",
+"SetRxG (v7)"
+],
+"f9f14a71e001": [
+"Bus de commande du microcontrôleur et remise à zéro. Le firmware envoie ici fréquence, mode et volume.",
+"Шина управления микроконтроллера и сброс. Прошивка отправляет сюда частоту, режим и громкость."
+],
+"fa002a202b6e": [
+"Unit Glass (U158, U158-B)",
+"Unit Glass (U158, U158-B)"
+],
+"fa09a42eab19": [
+"Valeur précédente / suivante. Sur NAME : déplace le curseur.",
+"Предыдущее / следующее значение. На NAME: перемещает курсор."
+],
+"fa0c21fdda56": [
+"Plan de I6IBE (Ivo Brugnera, 2009), prévu pour la réception et l'émission des satellites militaires UHF. Pour ce guide, il sert à écouter seulement.",
+"Чертёж I6IBE (Ivo Brugnera, 2009), предназначенный для приёма и передачи через военные UHF-спутники. В этом руководстве он служит только для прослушивания."
+],
+"fa1c9dd409fd": [
+"Lot (batch)",
+"Пакет (batch)"
+],
+"fa1cf889dc7c": [
+"Plaisance, pêche, petits navires",
+"Прогулочные, рыболовные, малые суда"
+],
+"fa1d8c32d4fb": [
+"Échelle du S-mètre.",
+"Шкала S-метра."
+],
+"fa229689bdf1": [
+"Réduis la puissance / faible puissance",
+"Уменьши мощность / малая мощность"
+],
+"fa2312603310": [
+"Câblage USB-C : documentation de l'application CW USB et de CW Keyer, wiki de armel/uv-k1-k5v3-firmware-custom sur GitHub (pages App-CW-USB et App-CW-Keyer).",
+"Соединение USB-C: документация приложений CW USB и CW Keyer, вики armel/uv-k1-k5v3-firmware-custom на GitHub (страницы App-CW-USB и App-CW-Keyer)."
+],
+"fa270503a581": [
+"Annoncer sa présence localement",
+"Объявить о своём присутствии локально"
+],
+"fa2c8587f141": [
+"Centre 1900 Hz ; noir 1500 Hz ; blanc 2300 Hz (±400 Hz)",
+"Центр 1900 Гц; чёрный 1500 Гц; белый 2300 Гц (±400 Гц)"
+],
+"fa35e192121e": [
+"14",
+"14"
+],
+"fa3638235cfd": [
+"Pourquoi la liaison est-elle mauvaise en voiture ?",
+"Почему связь плохая в автомобиле?"
+],
+"fa383e6b9209": [
+"PMR canal 1 (à convenir), CB canal 19 ou autre canal convenu",
+"PMR канал 1 (по договорённости), CB канал 19 или другой согласованный канал"
+],
+"fa3b6e4c5b21": [
+"Accès aux scans",
+"Доступ к сканированиям"
+],
+"fa41b18ace66": [
+"Touches",
+"Клавиши"
+],
+"fa4d106ca013": [
+"42. r.Open",
+"42. r.Open"
+],
+"fa5bfb49ed4a": [
+"3. Charge le module : <b>File → Load Module</b>, puis choisis le fichier .py téléchargé. CHIRP avertit que les modules peuvent exécuter du code sur l'ordinateur : accepte pour continuer.",
+"3. Загрузи модуль: <b>File → Load Module</b>, затем выбери загруженный файл .py. CHIRP предупреждает, что модули могут выполнять код на компьютере: согласись, чтобы продолжить."
+],
+"fa6170f4dd6d": [
+"Alimentation",
+"Питание"
+],
+"fa66e2383e2c": [
+"Slow-Scan Television : fiche d'écoute et de décodage",
+"Slow-Scan Television: лист прослушивания и декодирования"
+],
+"fa6bc01daa3f": [
+"câble micro blindé, 1 conducteur + blindage, 3 à 10 m",
+"экранированный микрофонный кабель, 1 проводник + экран, 3 - 10 м"
+],
+"fa6d78422f4a": [
+"Schéma de l'alimentation redessiné pour ce guide. Le tableau du schéma de la notice se lit ainsi :",
+"Схема питания перерисована для этого руководства. Таблица на схеме инструкции читается так:"
+],
+"fa7bcfe67558": [
+"SO-239 ou BNC, âme sur un brin, masse sur l'autre",
+"SO-239 или BNC, жила на одно плечо, масса на другое"
+],
+"fa7f98054642": [
+"Messageurs professionnels",
+"Профессиональные пейджеры"
+],
+"fa80df3d8330": [
+"Il faut une radio avec entrée et sortie « données » non filtrées : l'audio d'un portatif ne passe pas",
+"Нужна рация с нефильтрованными входом и выходом «данных»: аудио портативной не подходит"
+],
+"fa8362315c99": [
+"1100 Hz = 1 / 1300 Hz = 0",
+"1100 Hz = 1 / 1300 Hz = 0"
+],
+"fa8a22ae0ffe": [
+"<b>mode-s.org</b> : livre en ligne sur le Mode S et l'ADS-B (formats de trames, décodage détaillé).",
+"<b>mode-s.org</b>: онлайн-книга о Mode S и ADS-B (форматы кадров, подробное декодирование)."
+],
+"fa91ed525a62": [
+"18 104",
+"18 104"
+],
+"faa1456ef340": [
+"<b>6.</b> Si la radio n'entre pas du tout en mode DFU, le bootloader est peut-être endommagé : c'est rare et il faut alors un programmateur SWD (demande de l'aide à un club ou sur les forums des projets).",
+"<b>6.</b> Если рация совсем не входит в режим DFU, возможно, повреждён bootloader: это редко, и тогда нужен программатор SWD (попроси помощи в клубе или на форумах проектов)."
+],
+"faa459e02af4": [
+"Graw DFM-06, DFM-09, DFM-17",
+"Graw DFM-06, DFM-09, DFM-17"
+],
+"faa759ba27b4": [
+"SELCAL : l'appel sélectif des avions en ondes courtes",
+"SELCAL: избирательный вызов самолётов на коротких волнах"
+],
+"faab4b7488f4": [
+"Résistance variable",
+"Переменный резистор"
+],
+"fab2ccc5fe74": [
+"Clé RTL-SDR, en mode AM (fiche 3)",
+"RTL-SDR-донгл в режиме AM (лист 3)"
+],
+"fabce7386466": [
+"Fin de message, la parole est à toi ; « out » : fin de contact",
+"Конец сообщения, слово тебе; «out»: конец связи"
+],
+"fabcfbf6338d": [
+"Le trou de 6,5 mm, derrière la lampe.",
+"Отверстие 6,5 мм позади фонарика."
+],
+"fac183671729": [
+"fldigi, flmsg et MT63 : envoyer un bilan, une liste de besoins ou un message écrit par n'importe quelle radio",
+"fldigi, flmsg и MT63: отправить отчёт, список потребностей или письменное сообщение любой рацией"
+],
+"fac188e56a14": [
+"Bouton du dessus : tourné vers la droite il allume la radio et monte le volume ; vers la gauche il baisse le volume puis éteint.",
+"Верхняя ручка: повёрнутая вправо, включает рацию и увеличивает громкость; влево — уменьшает громкость, затем выключает."
+],
+"face70e69989": [
+"<b>Sur le waterfall</b> : un bloc de 2 kHz fait de petits points, en rafales (fiche 6).",
+"<b>В водопаде</b>: блок 2 кГц из маленьких точек, пакетами (лист 6)."
+],
+"facf7f150aaf": [
+"DVB-S, FM analogique",
+"DVB-S, аналоговая FM"
+],
+"fad7e5504fae": [
+"Russie",
+"Россия"
+],
+"fad87a108f14": [
+"<b>Tonalité 1750 Hz</b> : un ton bref (environ 0,5 à 1 s) au début de l'émission ouvre encore certains relais européens ; sur l'UV-K1, PTT + SK2 (fiche K08).",
+"<b>Тон 1750 Гц</b>: короткий тон (примерно 0,5 - 1 с) в начале передачи до сих пор открывает некоторые европейские ретрансляторы; на UV-K1 — PTT + SK2 (лист K08)."
+],
+"fad8b7670128": [
+"Un message peut se répéter automatiquement.",
+"Сообщение может повторяться автоматически."
+],
+"fad97778c7df": [
+"107,2",
+"107,2"
+],
+"fae6ef2fd168": [
+"<b>Copy Callsigns</b> : l'indicatif est joué et reste caché. Juste : OK, il s'affiche, la radio envoie « dit dit » et passe au suivant. Faux : MISS et il est rejoué ; après la troisième erreur, il s'affiche 3 secondes et le suivant arrive. Manipule « ? » ou appuie sur 5 pour le réentendre sans pénalité. Comme sur l'air, tu peux manipuler le début dont tu es sûr suivi de « ? » (par exemple W1A?) : ce début reste noté jusqu'à l'indicatif suivant.",
+"<b>Copy Callsigns</b>: позывной воспроизводится и остаётся скрытым. Правильно: OK, он показывается, рация отправляет «дит дит» и переходит к следующему. Неправильно: MISS, и он воспроизводится снова; после третьей ошибки он показывается 3 секунды и приходит следующий. Отманипулируй «?» или нажми 5, чтобы услышать его снова без штрафа. Как в эфире, можно отманипулировать определённое начало, а за ним «?» (например, W1A?): это начало остаётся записанным до следующего позывного."
+],
+"fb01072a9e07": [
+"Augmente / diminue le pas utilisé pour déplacer la fenêtre avec UP / DOWN",
+"Увеличивает / уменьшает шаг, с которым окно сдвигается через UP / DOWN"
+],
+"fb065a38d616": [
+"131,550 MHz",
+"131,550 MHz"
+],
+"fb06a4261912": [
+"269 s",
+"269 s"
+],
+"fb0b3a6aa758": [
+"Le NAVTEX utilise le <b>SITOR-B</b> : une diffusion, sans réponse, où chaque caractère est envoyé deux fois. Le <b>SITOR-A</b> (mode ARQ, aussi appelé AMTOR-A chez les radioamateurs) relie <b>deux</b> stations : la station qui émet envoie un bloc de 3 caractères, l'autre répond aussitôt par un court accusé de réception, ou demande de répéter.",
+"NAVTEX использует <b>SITOR-B</b>: вещание без ответа, где каждый символ отправляется дважды. <b>SITOR-A</b> (режим ARQ, у радиолюбителей также AMTOR-A) соединяет <b>две</b> станции: передающая станция отправляет блок из 3 символов, другая сразу отвечает коротким подтверждением приёма или просит повторить."
 ]
 }
