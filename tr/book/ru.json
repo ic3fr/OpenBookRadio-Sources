@@ -1,0 +1,442 @@
+{
+"00038f29d2af": [
+"Signification usuelle",
+"Обычное значение"
+],
+"0007bec84e33": [
+"Satellites radioamateur FM",
+"Любительские FM-спутники"
+],
+"00081a3a39da": [
+"Composants",
+"Компоненты"
+],
+"000c4df793fd": [
+"2<super>12</super>",
+"2<super>12</super>"
+],
+"000c4ebfe96e": [
+"10 µF, 1 kΩ, 100 kΩ",
+"10 µF, 1 kΩ, 100 kΩ"
+],
+"000eb2e171e1": [
+"Modulation FM / AM / SSB (FM par défaut ; AM et SSB en réception seulement).",
+"Модуляция FM / AM / SSB (по умолчанию FM; AM и SSB только на приём)."
+],
+"0012f8e0db6f": [
+"QSB : fading",
+"QSB: замирания"
+],
+"00130b2bfa91": [
+"VU",
+"VU"
+],
+"001af868352f": [
+"AUTO, peu sensible",
+"AUTO, низкая чувствительность"
+],
+"001fa4317dd6": [
+"Quelques km, plus avec la propagation",
+"Несколько км, больше благодаря распространению"
+],
+"0026476a20bf": [
+"351",
+"351"
+],
+"002a89d43d66": [
+"FT8, WSPR : Joe Taylor (K1JT), Steve Franke (K9AN)",
+"FT8, WSPR: Joe Taylor (K1JT), Steve Franke (K9AN)"
+],
+"002fbb816cce": [
+"18 160 (secours)",
+"18 160 (резерв)"
+],
+"00383ee63755": [
+"Une 1N4148 au silicium marche moins bien : elle conduit mal sur les signaux faibles",
+"Кремниевый 1N4148 работает хуже: он плохо проводит на слабых сигналах"
+],
+"00486ba7b306": [
+"Trame",
+"Кадр"
+],
+"005156a05a8e": [
+"24 950",
+"24 950"
+],
+"005421d03fa7": [
+"Résistances",
+"Резисторы"
+],
+"0055a0847b09": [
+"1 m - 10 cm",
+"1 m - 10 cm"
+],
+"005611989a65": [
+"Puissance max.",
+"Макс. мощность"
+],
+"005a3801a915": [
+"Gravé à part, il n'est pas effacé par un flash : c'est lui qui répond en mode DFU (PTT maintenu à l'allumage, fiche 8). En dernier recours, un programmateur SWD réécrit la puce (fiche K03)",
+"Записанный отдельно, он не стирается при прошивке: именно он отвечает в режиме DFU (PTT удерживается при включении, лист 8). В крайнем случае программатор SWD перезаписывает микросхему (лист K03)"
+],
+"005a88555815": [
+"DR",
+"DR"
+],
+"005dd091f0d3": [
+"5 : scan",
+"5: сканирование"
+],
+"006a4d85101c": [
+"<b>Sécurité.</b> Ne travaille que du côté basse tension du transformateur ; le 230 V reste dans un boîtier fermé, avec fusible et prise de terre. Décharge les gros condensateurs avant d'y toucher (fiche 57).",
+"<b>Безопасность.</b> Работай только со стороны низкого напряжения трансформатора; 230 В остаются в закрытом корпусе, с предохранителем и заземлением. Разряжай большие конденсаторы, прежде чем к ним прикасаться (лист 57)."
+],
+"00700ed23853": [
+"Peu utilisée",
+"Мало используется"
+],
+"008451a05e1e": [
+"127",
+"127"
+],
+"00868496fbd5": [
+"<b>Légalité.</b> Ce sont des émissions : la sous-bande 869,4 - 869,65 MHz impose 10 % de cycle d'émission et 500 mW e.r.p. (27 dBm) ; gain d'antenne et pertes de câble comptent. Un indicatif radioamateur ne donne aucun droit supplémentaire sur cette bande ; les messages chiffrés ne sont pas admis sur les bandes radioamateur. Vérifie les règles de ton régulateur.",
+"<b>Законность.</b> Это передача: поддиапазон 869,4 - 869,65 МГц ограничивает рабочий цикл передачи 10 % и мощность 500 мВт e.r.p. (27 дБм); усиление антенны и потери в кабеле учитываются. Любительский позывной не даёт никаких дополнительных прав в этом диапазоне; шифрованные сообщения в любительских диапазонах не допускаются. Проверь правила своего регулятора."
+],
+"00896ac5151a": [
+"10-18",
+"10-18"
+],
+"008be6d88451": [
+"À l'appui sur PTT, la radio affiche DISABLE : que faire ?",
+"При нажатии PTT рация показывает DISABLE: что делать?"
+],
+"008c4ece2b54": [
+"Deux boucles rectangulaires, chacune avec sa tige réflectrice, sur un tube PVC de Ø 25 mm tenu à la main : une pour le 145 MHz, une pour le 435 MHz. Un duplexeur V/U réunit les deux sur un seul câble.",
+"Две прямоугольные рамки, каждая со своим стержнем-рефлектором, на трубе из ПВХ Ø 25 мм, которую держат в руке: одна для 145 МГц, одна для 435 МГц. Дуплексер V/U объединяет обе в один кабель."
+],
+"00a5f504b60b": [
+"JT65",
+"JT65"
+],
+"00ae293b7e60": [
+"Choix du registre à modifier",
+"Выбор регистра для изменения"
+],
+"00b2b35e8646": [
+"Image Raspberry Pi",
+"Образ для Raspberry Pi"
+],
+"00b310fe13b1": [
+"<b>Identifiant d'émission (PTT ID)</b> : la radio envoie automatiquement son identifiant au début ou à la fin de chaque émission.",
+"<b>Идентификатор передачи (PTT ID)</b>: рация автоматически отправляет свой идентификатор в начале или в конце каждой передачи."
+],
+"00b4c3addae4": [
+"CDMA",
+"CDMA"
+],
+"00bfa7a74d76": [
+"Pas de VHF/UHF aviation ni marine ; pas d'émission ; firmware libre à choisir (fiche DIY15)",
+"Нет авиационного и морского VHF/UHF; нет передачи; свободную прошивку выбираешь сам (лист DIY15)"
+],
+"00c750182a93": [
+"POnMsg",
+"POnMsg"
+],
+"00d0187b2bef": [
+"<b>Apps.zip</b> : le lot qui réunit Search, FM VFO et FM Memory ;",
+"<b>Apps.zip</b>: набор, объединяющий Search, FM VFO и FM Memory;"
+],
+"00dc648b049f": [
+"Ou un simple casque sur la sortie du module",
+"Или простые наушники на выходе модуля"
+],
+"00dd8bbd8df3": [
+"Transistors et circuits intégrés",
+"Транзисторы и интегральные схемы"
+],
+"00dde746a577": [
+"Ailleurs sur la carte, l'adhésif double face est conseillé mais pas obligatoire.",
+"В других местах платы двусторонний скотч желателен, но не обязателен."
+],
+"00e05ecac2f6": [
+"Carte IOTCU",
+"Плата IOTCU"
+],
+"00f0c01528e6": [
+"194 mm",
+"194 mm"
+],
+"00fa69fd42a2": [
+"Raccourcis (README 3.6.3)",
+"Сокращения (README 3.6.3)"
+],
+"010321989558": [
+"PTT ou M : envoie une trame",
+"PTT или M: отправляет кадр"
+],
+"0103c7b2288b": [
+"Sig Finder",
+"Sig Finder"
+],
+"0104fd5bb9e5": [
+"Fréquence / canal",
+"Частота / канал"
+],
+"0108d99327b6": [
+"Changement de la valeur du paramètre",
+"Изменение значения параметра"
+],
+"010d729cae33": [
+"10,1476 MHz",
+"10,1476 MHz"
+],
+"011037f653f3": [
+"Largeur de bande",
+"Полоса пропускания"
+],
+"011875e71c5d": [
+"API des apps niveau 4, compatible F4HWN v7 : lecture des mémoires et des listes, puissance d'émission propre à l'app, touches latérales.",
+"API приложений уровня 4, совместимый с F4HWN v7: чтение памяти и списков, собственная мощность передачи приложения, боковые клавиши."
+],
+"01264e39da0d": [
+"Balises de détresse (fiche 29)",
+"Аварийные маяки (лист 29)"
+],
+"012a82bfa5fc": [
+"TETRA : réseau numérique professionnel",
+"TETRA: цифровая профессиональная сеть"
+],
+"012b23851205": [
+"—•—•",
+"—•—•"
+],
+"0137b9ad82f9": [
+"FOLLOW",
+"FOLLOW"
+],
+"0145dad532e4": [
+"Satellites météo 137 MHz",
+"Метеоспутники 137 МГц"
+],
+"0147c942dc98": [
+"appui long",
+"долгое нажатие"
+],
+"014cb3db9140": [
+"<b><font name=\"DVM\">*</font></b> <font size=\"5.6\" color=\"#6B6B7B\">42</font>",
+"<b><font name=\"DVM\">*</font></b> <font size=\"5.6\" color=\"#6B6B7B\">42</font>"
+],
+"014e989cc4c8": [
+"CHIRP",
+"CHIRP"
+],
+"0152413ab6d7": [
+"394 Ω",
+"394 Ω"
+],
+"0155a16fb2b6": [
+"deltafw détaillé : organisation OpenTaiko, éditions prêtes à compiler (dont Survive), version 1.8.7 et messagerie Hermes en préparation ; rien de neuf ailleurs (UV Studio 2.6.0, Fusion 6.3.0 ; Sonic V75, avec un décodeur POCSAG en préparation)",
+"deltafw подробно: организация OpenTaiko, готовые к сборке редакции (в том числе Survive), версия 1.8.7 и обмен сообщениями Hermes в подготовке; больше ничего нового (UV Studio 2.6.0, Fusion 6.3.0; Sonic V75 с декодером POCSAG в подготовке)"
+],
+"01592d51db5a": [
+"244",
+"244"
+],
+"015ab9cd7117": [
+"Le signal est transposé à une fréquence intermédiaire basse, puis numérisé.",
+"Сигнал переносится на низкую промежуточную частоту, а затем оцифровывается."
+],
+"015cf1d5c265": [
+"47. g.Close",
+"47. g.Close"
+],
+"0164a9361a6f": [
+"Connecteur rapide.",
+"Быстрый разъём."
+],
+"016963d17885": [
+"Signal horaire ALS162 (Allouis, 162 kHz)",
+"Сигнал точного времени ALS162 (Аллуи, 162 кГц)"
+],
+"0173a5bc8ff0": [
+"97,4",
+"97,4"
+],
+"017791de76b6": [
+"Suède",
+"Швеция"
+],
+"017bffad436a": [
+"HF 3 à 30 MHz",
+"HF 3 - 30 МГц"
+],
+"017f82149965": [
+"Les marqueurs",
+"Маркеры"
+],
+"0187fee12dda": [
+"Touches de navigation.",
+"Клавиши навигации."
+],
+"0196b7980af6": [
+"Entrée du manipulateur",
+"Вход манипулятора"
+],
+"019baf57f9af": [
+"LNAS",
+"LNAS"
+],
+"019d0e6f926e": [
+"-19",
+"-19"
+],
+"01b2f7650591": [
+"118,01875",
+"118,01875"
+],
+"01b7ad1a386a": [
+"Menus SQLSCN et SQLHYS, ou F + gauche / droite",
+"Меню SQLSCN и SQLHYS, или F + влево / вправо"
+],
+"01b8d5169e10": [
+"Index de l'annexe",
+"Указатель приложения"
+],
+"01ba4625b749": [
+"<b>Passé en application, ou retiré</b>, pour faire de la place aux fonctions CW : la radio FM et l'analyseur de spectre ne sont plus intégrés ; ce sont maintenant des applications overlay, à installer avec UV Studio si tu t'en sers. L'action de touche latérale FM RADIO et F puis appui long sur 0 FM ouvrent l'application FM, avec le bip d'erreur si elle n'est pas installée. Les DTMF et les plages de scan sont retirés de ce firmware. L'AM est en réception seulement, comme dans F4HWN : la v1.4 pouvait émettre en « AM », ce qui n'était pas vraiment de l'AM (et, attention, divulgâchage : la « SSB » n'émet pas de BLU non plus).",
+"<b>Перенесено в приложение или удалено</b>, чтобы освободить место для функций CW: FM-радио и анализатор спектра больше не встроены; теперь это приложения overlay, которые устанавливают через UV Studio, если ты ими пользуешься. Действие боковой клавиши FM RADIO и F, затем долгое нажатие 0 FM открывают приложение FM, со звуковым сигналом ошибки, если оно не установлено. DTMF и диапазоны сканирования из этой прошивки удалены. AM только на приём, как и в F4HWN: v1.4 могла передавать «AM», которая на самом деле не была AM (и, внимание, спойлер: «SSB» тоже не передаёт SSB)."
+],
+"01c8d46ae91b": [
+"<b>Créer ou modifier une bande.</b> En mode BAND du Spectre ou de la Sentinelle, Long MENU dans la sélection propose EDIT BND, NEW BND et DEL BND. Les mêmes actions s'ouvrent avec F + MENU sur les mémoires 4067 à 4096, qui contiennent les 30 définitions de bandes.",
+"<b>Создание или изменение диапазона.</b> В режиме BAND Спектра или Часового долгое MENU в выборе предлагает EDIT BND, NEW BND и DEL BND. Те же действия открываются через F + MENU на ячейках памяти 4067 - 4096, которые содержат 30 описаний диапазонов."
+],
+"01cb3f879dfa": [
+"Tchéquie",
+"Чехия"
+],
+"01cd76f022db": [
+"Saint-Martin",
+"Saint-Martin"
+],
+"01cf8ef3e07c": [
+"N'émets jamais sur 406 MHz. Si tu captes une vraie alerte, ce n'est pas un test : préviens le CROSS (196) ou le 112.",
+"Никогда не передавай на 406 МГц. Если ты поймал настоящую тревогу, это не тест: сообщи в CROSS (196, во Франции) или по 112."
+],
+"01e99852391b": [
+"rtl_433 -r capture.cu8",
+"rtl_433 -r capture.cu8"
+],
+"01ef6af6c311": [
+"7 VOX",
+"7 VOX"
+],
+"01ef80c2df10": [
+"Affiche azimut, distance, altitude et élévation entre la position APRS « maison » et une radiosonde décodée (fiche 22)",
+"Показывает азимут, расстояние, высоту и угол места между «домашней» позицией APRS и декодированным радиозондом (лист 22)"
+],
+"01f436769377": [
+"Courbes illustratives : à gauche, le signal BLU (en bleu) à côté du VFO ; au centre, le même signal après le mélangeur ; à droite, la tonalité en CW.",
+"Иллюстративные кривые: слева сигнал SSB (синий) рядом с VFO; в центре тот же сигнал после смесителя; справа тон в CW."
+],
+"01f605331395": [
+"10-21",
+"10-21"
+],
+"01f7fded1733": [
+"fmin 100 MHz : 71 cm",
+"fmin 100 МГц: 71 см"
+],
+"01ff5c3694ab": [
+"<b>Courbe.</b> La fréquence saute entre deux valeurs, une pour 0, une pour 1. <b>Waterfall.</b> Deux traits parallèles : 170 Hz d'écart chez les radioamateurs (45,45 bauds), 450 ou 850 Hz pour les bulletins météo. Un « tidilidi » régulier (fiche 33).",
+"<b>Кривая.</b> Частота прыгает между двумя значениями, одно для 0, одно для 1. <b>Водопад.</b> Две параллельные линии: разнос 170 Гц у радиолюбителей (45,45 Бод), 450 или 850 Гц для метеосводок. Равномерное «тидилиди» (лист 33)."
+],
+"02014d0792ef": [
+"<b>Pays voisins</b> : en Allemagne (Idar-Oberstein et d'autres sites), en Suisse (Payerne), au Royaume-Uni (Herstmonceux), en Espagne et en Italie : une sonde de ces sites peut passer au-dessus de la France.",
+"<b>Соседние страны</b>: в Германии (Идар-Оберштайн и другие места), в Швейцарии (Пайерн), в Великобритании (Херстмонсо), в Испании и Италии: зонд из этих мест может пролететь над Францией."
+],
+"02015e4aefeb": [
+"Démodulateur FM numérique, décodeur stéréo",
+"Цифровой FM-демодулятор, стереодекодер"
+],
+"0202ea32d940": [
+"Voix (SO-50, AO-91...), balises",
+"Голос (SO-50, AO-91...), маяки"
+],
+"0209fc9322d1": [
+"Le code des couleurs",
+"Цветовой код"
+],
+"020f10ae17aa": [
+"4X6TU",
+"4X6TU"
+],
+"021722812275": [
+"Envoie et reçoit de courts messages texte entre radios. Écrite pour Fusion v7.0.0 (API 4). L'écran d'exemple est sur 446,500 MHz : en PMR446, seule une radio agréée peut émettre, ce que ne sont ni l'UV-K1 ni l'UV-K5 V3.",
+"Отправляет и принимает короткие текстовые сообщения между рациями. Написано для Fusion v7.0.0 (API 4). Пример экрана на 446,500 МГц: в PMR446 передавать может только сертифицированная рация, а ни UV-K1, ни UV-K5 V3 такими не являются."
+],
+"02227647368f": [
+"Moins répandu : vérifie que les deux radios le gèrent",
+"Менее распространено: проверь, что обе рации это поддерживают"
+],
+"022843a4d140": [
+"2. Flashe la v2.0 (voir « Télécharger et flasher »).",
+"2. Прошей v2.0 (см. «Скачать и прошить»)."
+],
+"022b02865dda": [
+"ELF (ZEVS)",
+"ELF (ZEVS)"
+],
+"0235c30a653d": [
+"<b>4.3. Réglages de l'analyseur de spectre.</b> On peut travailler en « saisie libre » (d'une plage) ou avec les préréglages. Les réglages de saisie libre ne sont pas gardés et s'effacent à l'arrêt / redémarrage. Les changements des préréglages peuvent être enregistrés si besoin. Préréglages installés par défaut :",
+"<b>4.3. Настройки анализатора спектра.</b> Можно работать в «свободном вводе» (диапазона) или с предустановками. Настройки свободного ввода не сохраняются и стираются после выключения / перезапуска. Изменения предустановок при необходимости можно сохранить. Предустановки, заданные по умолчанию:"
+],
+"023819581be9": [
+"Retour arrière ou `",
+"Backspace или `"
+],
+"0239114c271c": [
+"Quartz",
+"Кварц"
+],
+"023e8a140bda": [
+"<b><font name=\"DVM\">V</font></b> <font size=\"5.6\" color=\"#6B6B7B\">86</font>",
+"<b><font name=\"DVM\">V</font></b> <font size=\"5.6\" color=\"#6B6B7B\">86</font>"
+],
+"023e9cd6c298": [
+"<b>Câble audio</b> : sortie casque ou haut-parleur vers l'entrée ligne ou micro de l'ordinateur, avec un volume moyen. Un signal trop fort distord et fait échouer le décodage.",
+"<b>Аудиокабель</b>: выход наушников или динамика на линейный или микрофонный вход компьютера, со средней громкостью. Слишком сильный сигнал искажается и срывает декодирование."
+],
+"0240bc2a4459": [
+"EF",
+"EF"
+],
+"02444c39410a": [
+"<b>Q1</b> amplifie ce son (courbe 4) pour l'écouteur. R1 lui donne un courant de repos ; C3 bloque le courant continu.",
+"<b>Q1</b> усиливает этот звук (кривая 4) для наушника. R1 задаёт ему ток покоя; C3 блокирует постоянный ток."
+],
+"024771fc22c7": [
+"7 / 8 MHz",
+"7 / 8 MHz"
+],
+"024b383f5446": [
+"Les touches A à D n'existent pas sur toutes les radios (clavier de 12 touches) ; certaines les attribuent à d'autres touches, à vérifier.",
+"Клавиш A - D нет на всех рациях (клавиатура из 12 клавиш); некоторые назначают их другим клавишам, это нужно проверить."
+],
+"0251f231cb73": [
+"OOK",
+"OOK"
+],
+"02678c421409": [
+"9 (dans le scanner)",
+"9 (в сканере)"
+],
+"026db829052e": [
+"1836",
+"1836"
+],
+"026fadfabedc": [
+"01001",
+"01001"
+]
+}
