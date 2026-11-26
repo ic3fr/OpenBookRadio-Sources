@@ -23758,5 +23758,445 @@
 "82cf8b88e18d": [
 "Repère (kHz, USB)",
 "Ориентир (кГц, USB)"
+],
+"82d5c5b4f78f": [
+"gain du préamplificateur (AGC GAIN), −15 à +22 dB par 5 dB",
+"усиление предусилителя (AGC GAIN), −15 - +22 дБ шагом 5 дБ"
+],
+"82d87a84aaa6": [
+"3 à 4 huitièmes",
+"3 - 4 октанта"
+],
+"82e0b9d182fb": [
+"577 mm",
+"577 mm"
+],
+"82e597f33c7a": [
+"Préambule",
+"Преамбула"
+],
+"82e8e92b623a": [
+"11100",
+"11100"
+],
+"82eb5753034a": [
+"DTMF : codes à touches",
+"DTMF: коды клавиш"
+],
+"82f24ada2287": [
+"Exemple : un relais de 50 mA commandé par une sortie de 3,3 V",
+"Пример: реле 50 мА, управляемое выходом 3,3 В"
+],
+"82f871375fee": [
+"Aéronefs",
+"Воздушные суда"
+],
+"8303b4723e01": [
+"Verrou de la nappe du clavier.",
+"Фиксатор шлейфа клавиатуры."
+],
+"83125cc87a7b": [
+"MA",
+"MA"
+],
+"8315d0ac1ff2": [
+"Tube",
+"Tube"
+],
+"831d1b3509b4": [
+"TS / SH",
+"TS / SH"
+],
+"8324dc0bd1e2": [
+"Nouveau menu CWrtyp : ce qu'envoie PROPER ROGER : Normal (R), Stutter (E E R) ou Skipping (E S R). Même réglage dans CHIRP (contribution de dechristopher).",
+"Новое меню CWrtyp: что отправляет PROPER ROGER: Normal (R), Stutter (E E R) или Skipping (E S R). Та же настройка в CHIRP (вклад dechristopher)."
+],
+"832f16e85af0": [
+"<b>Compatibilité</b>",
+"<b>Совместимость</b>"
+],
+"83304fd4dae9": [
+"Pour chaque bande : nom de la bande, fréquences de début et de fin (par le décalage), modulation et pas.",
+"Для каждого диапазона: название диапазона, начальная и конечная частоты (через сдвиг), модуляция и шаг."
+],
+"833137c92ef8": [
+"Ordre de grandeur des services : en vert, des appareils agréés sans licence ; en rouge, il faut un indicatif ; en gris, un certificat et un équipement dédié.",
+"Порядок величин служб: зелёным — сертифицированные устройства без лицензии; красным — нужен позывной; серым — сертификат и специальное оборудование."
+],
+"83327661fa70": [
+"C = C1 + C2 + ...",
+"C = C1 + C2 + ..."
+],
+"833a64c80182": [
+"Pour l'écoute",
+"Для прослушивания"
+],
+"833b5494aebe": [
+"Menu caché (Service)",
+"Скрытое меню (Service)"
+],
+"83405c07b285": [
+"Exemple : 65 = 0x41 = « A »",
+"Пример: 65 = 0x41 = «A»"
+],
+"83440f198cd4": [
+"10. W/N",
+"10. W/N"
+],
+"834ded85d49d": [
+"1. Préparation",
+"1. Подготовка"
+],
+"835064fe4bab": [
+"<b>Double veille</b> (menu DW) : l'autre bande peut aussi balayer la liste de balayage.",
+"<b>Двойное дежурство</b> (меню DW): другой диапазон также может сканировать список сканирования."
+],
+"83631e479061": [
+"SWEEP",
+"SWEEP"
+],
+"83649fcf5274": [
+"BLU",
+"BLU"
+],
+"836b1a859951": [
+"<b>Annexe UV-K10 Pro</b> : à venir. Elle rejoindra ce fichier comme quatrième partie si des firmwares open source sortent pour cette radio.",
+"<b>Приложение UV-K10 Pro</b>: позже. Оно войдёт в этот файл как четвёртая часть, если для этой рации появятся прошивки с открытым кодом."
+],
+"836bcf2f65ec": [
+"<b>4. Installe le pilote</b> du module si l'ordinateur le demande (CP210x, CH34x ou FTDI, sur le site du fabricant de la puce). Sous Linux, il est déjà dans le système ; ajoute ton utilisateur au groupe « dialout ».",
+"<b>4. Установи драйвер</b> модуля, если компьютер его просит (CP210x, CH34x или FTDI, на сайте производителя микросхемы). В Linux он уже есть в системе; добавь своего пользователя в группу «dialout»."
+],
+"8370d576eeae": [
+"Squelch par niveaux (VFO fixe) ; seuil d'ouverture en dBm pour le VFO et ses scans ; marge de maintien de 0–8 dBm.",
+"Squelch по уровням (фиксированный VFO); порог открытия в дБм для VFO и его сканирований; запас удержания 0–8 дБм."
+],
+"83746f8e8a10": [
+"Mic · MicBar",
+"Mic · MicBar"
+],
+"8375dc6c36df": [
+"Corriger avec -p ou prendre une clé TCXO",
+"Исправить через -p или взять донгл с TCXO"
+],
+"8376636f4ee3": [
+"Horizon radio",
+"Радиогоризонт"
+],
+"8382c6589dc3": [
+"1 : audio brut",
+"1: сырое аудио"
+],
+"83949fe387ef": [
+"rouge ≈ 2 V, bleue / blanche ≈ 3 V",
+"красный ≈ 2 В, синий / белый ≈ 3 В"
+],
+"839518002772": [
+"Chaque station émet dans un créneau de 10 minutes, toutes les 4 heures. Le créneau est décalé de 10 minutes par lettre (A à 00h00, B à 00h10, C à 00h20...) pour que deux stations ne se gênent pas. Les côtes françaises de l'Atlantique et de la Manche sont dans la zone NAVAREA II, la Méditerranée dans la zone NAVAREA III",
+"Каждая станция передаёт в 10-минутном слоте каждые 4 часа. Слот сдвинут на 10 минут на букву (A в 00:00, B в 00:10, C в 00:20...), чтобы две станции не мешали друг другу. Французские побережья Атлантики и Ла-Манша — в зоне NAVAREA II, Средиземноморье — в зоне NAVAREA III"
+],
+"839a94588995": [
+"Encodeur rotatif avec bouton",
+"Поворотный энкодер с кнопкой"
+],
+"839beacd996e": [
+"Change la puissance d'émission.",
+"Меняет мощность передачи."
+],
+"839f7f01ac05": [
+"Régulateur de tension",
+"Стабилизатор напряжения"
+],
+"83a9e6a66a91": [
+"Règle le seuil de squelch en dBm du VFO (SQLSCN). La valeur s'affiche un instant.",
+"Задаёт порог squelch VFO в дБм (SQLSCN). Значение на мгновение показывается."
+],
+"83ad8510bbd3": [
+"Linux",
+"Linux"
+],
+"83b66f96fa42": [
+"CW et balises 50,000-50,100 · CW/SSB 50,100-50,400 · tous modes 50,500-51,000 · relais FM 51,1-52,0 · tous modes 52,1-54,0",
+"CW и маяки 50,000-50,100 · CW/SSB 50,100-50,400 · все виды 50,500-51,000 · FM-ретрансляторы 51,1-52,0 · все виды 52,1-54,0"
+],
+"83ba65ff1196": [
+"Paramètre",
+"Параметр"
+],
+"83bd9c01e6b6": [
+"On peut tout de suite « finir » complètement les 4 pièces « vibrateur » : y visser un morceau (25 × 6 mm, rétréci vers le bout, sans trou) de cet acier à ressort ou de lame de mètre ruban, après l'avoir décapé et percé d'un trou pour la vis M2,5. Le bout fin s'étame pour la soudure, et sur le vibrateur on gratte la peinture ou le revêtement pour le contact sous la lamelle. La petite vis M2,5 se coupe à ras en dessous, après l'avoir bien serrée avec la lamelle. Sinon elle gênera le mécanisme de pliage et de verrouillage des vibrateurs (le bouton). Si l'on n'attend pas l'ajustage sous le bouton de verrouillage, on peut tout de suite les peindre de la couleur préférée, en protégeant de la peinture les endroits de contact et de soudure.",
+"Можно сразу деталь «вибратор» в количестве 4 шт. «допилить» до логического завершения: привинтить к нему кусок (25 × 6 мм с сужением к концу, без отверстия) этой самой пружинной стали или рулеточного полотна, предварительно зачистив и просверлив отверстие под винт М2,5. Тонкий конец залудить под пайку, а на самом вибраторе зачистить краску или покрытие для контакта под ламелью. Винтик М2,5 внизу срезать заподлицо, предварительно хорошо его затянув с ламелью. Иначе он будет мешать работе механизма складывания и удержания вибраторов (кнопке). Если не ждать подгонку под кнопку удержания, то можно сразу покрасить в любимый цвет, защитив от покраски места контактов и пайки."
+],
+"83bfd2d685ef": [
+"github.com/G8PTN/ATS_MINI",
+"github.com/G8PTN/ATS_MINI"
+],
+"83c0d793fd37": [
+"Câble USB-A vers USB-C (de données) sur la prise USB-C de la radio, <b>ou</b> câble de programmation à double jack type Kenwood sur la prise accessoires (fiche DIY20 du livre), à 38 400 bauds, avec un convertisseur CH340 / CH341, CP210x, PL2303, FT231 / FT232 ou CDC-ACM. Toujours sur le port USB-A de la Tab5, pas sur son port USB-C de programmation",
+"Кабель USB-A – USB-C (для данных) к гнезду USB-C рации <b>или</b> кабель программирования с двумя джеками типа Kenwood к гнезду аксессуаров (лист DIY20 книги), на 38 400 Бод, с преобразователем CH340 / CH341, CP210x, PL2303, FT231 / FT232 или CDC-ACM. Всегда к порту USB-A Tab5, а не к её порту USB-C для программирования"
+],
+"83c97fd08d27": [
+"Version V2.0B (avec SPP)",
+"Версия V2.0B (с SPP)"
+],
+"83ca822f4702": [
+"Journal RF",
+"RF-журнал"
+],
+"83d3a0e5a137": [
+"Marine nationale ; une des plus fortes en Europe",
+"Военно-морские силы Франции; одна из самых сильных в Европе"
+],
+"83dafbd6f950": [
+"Perturbations HF (RFI)",
+"HF-помехи (RFI)"
+],
+"83e37e96d991": [
+"<b>Ordre de montage</b> : filtre de bande → préampli (option) → mélangeur → filtre passe-bas audio → amplificateur audio. Mets un atténuateur ou un potentiomètre de gain HF avant le mélangeur si les stations fortes déforment le son.",
+"<b>Порядок сборки</b>: полосовой фильтр → предусилитель (опция) → смеситель → аудиофильтр нижних частот → аудиоусилитель. Поставь аттенюатор или потенциометр HF-усиления перед смесителем, если сильные станции искажают звук."
+],
+"83ed77ed8aba": [
+"Q1, R5",
+"Q1, R5"
+],
+"83ed8d987284": [
+"Durée du ton",
+"Длительность тона"
+],
+"83f0b6d6435a": [
+"1. Balise",
+"1. Маяк"
+],
+"83f168e361cc": [
+"131,8",
+"131,8"
+],
+"83fdc3407ccf": [
+"411",
+"411"
+],
+"8407fbfe88cd": [
+"acide phosphorique pour souder l'acier des rayons",
+"ортофосфорная кислота (флюс для пайки стали спиц)"
+],
+"840c12fddd50": [
+"Règle la FM étroite sur Narrow ou Narrower.",
+"Задаёт узкую FM: Narrow или Narrower."
+],
+"840e81cd102b": [
+"240 à 270 MHz",
+"240 - 270 МГц"
+],
+"8411c0316bad": [
+"KA52M (« K-52 ») détaillé : version 7.5, éditions 2 VFO et 3 VFO, sans lettre, H, D et W ; les applications OURO sont revenues dans le pack ; dépôt des sources de KA52 (igimalek)",
+"KA52M («K-52») подробно: версия 7.5, редакции 2 VFO и 3 VFO, без буквы, H, D и W; приложения OURO вернулись в пакет; репозиторий исходников KA52 (igimalek)"
+],
+"8415cff19586": [
+"Fait défiler l'espace, les chiffres et les symboles.",
+"Прокручивает пробел, цифры и символы."
+],
+"841b1164c7be": [
+"<b>Portée</b> : ligne de vue seulement. Un avion à 10 000 m s'entend jusqu'à ~400 km ; au sol, seulement les aéroports proches.",
+"<b>Дальность</b>: только прямая видимость. Самолёт на 10 000 м слышно до ~400 км; на земле — только близкие аэропорты."
+],
+"842081c94a07": [
+"Ou récupère le double jack d'un micro-haut-parleur hors d'usage, à condition qu'il ait 3 contacts sur chaque fiche",
+"Или возьми двойной джек от испорченной микрофонной гарнитуры, если на каждом штекере есть 3 контакта"
+],
+"8423b500994a": [
+"selon plan",
+"по чертежу"
+],
+"843618ccc52f": [
+"Où on le croise",
+"Где встречается"
+],
+"843df4977cab": [
+"1 km - 100 m",
+"1 km - 100 m"
+],
+"8440fc5becd9": [
+"Doppler (application des utilisateurs)",
+"Doppler (пользовательское приложение)"
+],
+"844503934d41": [
+"Tension voulue",
+"Нужное напряжение"
+],
+"84487b9fd1bc": [
+"AM AUDIO",
+"AM AUDIO"
+],
+"844bc742e9d2": [
+"Signal faible, QSB, interférences ou volume trop fort",
+"Слабый сигнал, QSB, помехи или слишком громко"
+],
+"845b34a17ead": [
+"6m",
+"6m"
+],
+"8479e5811dc5": [
+"Lecture et répétition peuvent être affectées à une touche (F1Shrt, F1Long, F2Shrt, F2Long, M Long).",
+"Воспроизведение и повтор можно назначить клавише (F1Shrt, F1Long, F2Shrt, F2Long, M Long)."
+],
+"848260a5e8ad": [
+"Rétroéclairage · vitesse normale / rapide",
+"Подсветка · обычная / быстрая скорость"
+],
+"8489be6a3e59": [
+"Fait tourner le rétroéclairage : plein, moitié, éteint, plein.",
+"Переключает подсветку по кругу: полная, половина, выключена, полная."
+],
+"848bc653fd12": [
+"21 080,15",
+"21 080,15"
+],
+"8494af529d27": [
+"Port 8001 refusé",
+"Порт 8001 отклонён"
+],
+"84a27a2548e6": [
+"PLAY CW MSG 1",
+"PLAY CW MSG 1"
+],
+"84acc428c488": [
+"doc. en ligne",
+"онлайн-документация"
+],
+"84ae92e6de32": [
+"Redresser, lisser, régler : quatre petits montages pour alimenter et protéger",
+"Выпрямить, сгладить, стабилизировать: четыре небольшие схемы для питания и защиты"
+],
+"84b6bb7a01ab": [
+"SMA mâle et femelle, RTL-SDR Blog V4",
+"SMA «папа» и «мама», RTL-SDR Blog V4"
+],
+"84b8642a156e": [
+"Réinitialisation",
+"Сброс"
+],
+"84ba066ce737": [
+"BS170, IRLZ44N (MOSFET)",
+"BS170, IRLZ44N (MOSFET)"
+],
+"84c6e77fd912": [
+"Introduction en CW, balises NCDXF en direct, outils EiBi, outil de commande USB",
+"Введение в CW, маяки NCDXF в реальном времени, инструменты EiBi, инструмент управления через USB"
+],
+"84ca9df527c4": [
+"fldigi, HamFax",
+"fldigi, HamFax"
+],
+"84cae0307a7b": [
+"L'auteur annonce environ 5 dollars de matériel et une technique de manipulation légère à deux doigts, à cause de la taille et de la base magnétique.",
+"Автор объявляет примерно 5 долларов материалов и лёгкую технику манипуляции двумя пальцами благодаря размеру и магнитному основанию."
+],
+"84d52b9963c2": [
+"* : efface un chiffre",
+"*: стирает цифру"
+],
+"84d787f373fc": [
+"fixe une fréquence",
+"фиксирует частоту"
+],
+"84dfd6b11569": [
+"Urgence : situation grave mais sans danger immédiat",
+"Срочность: серьёзная ситуация, но без непосредственной опасности"
+],
+"84e6ece74871": [
+"Manuel du firmware Karina pour UV-K5 (V3), UV-K1 et UV-K1(8), traduit du russe",
+"Руководство прошивки Karina для UV-K5 (V3), UV-K1 и UV-K1(8), оригинальный русский текст"
+],
+"84e8579769ff": [
+"k1.iotcu.cn (tutoriels, firmwares F4HWN Si4732 en chinois et en anglais, outil de flashage). Vidéos : rechercher « iotcu » sur Douyin, Bilibili, Xiaohongshu.",
+"k1.iotcu.cn (туториалы, прошивки F4HWN Si4732 на китайском и английском, инструмент прошивки). Видео: ищи «iotcu» на Douyin, Bilibili, Xiaohongshu."
+],
+"84ec35168fb9": [
+"Des bips courts et rapides, sans fin",
+"Короткие быстрые сигналы, без конца"
+],
+"84ef9904c443": [
+"Logiciel",
+"Программа"
+],
+"84f33a9715bf": [
+"FT4",
+"FT4"
+],
+"84f457cdb6fb": [
+"La fréquence du ton, par exemple 88,5 Hz",
+"Частота тона, например 88,5 Гц"
+],
+"84f5c7de6a2f": [
+"Les trois rôles",
+"Три роли"
+],
+"84fa65705766": [
+"La bande 433 MHz abrite aussi télécommandes, stations météo, sonnettes et capteurs : 433,920 MHz est la fréquence la plus courante. Ils émettent en OOK ou FSK, par courtes salves (fiche 23).",
+"В диапазоне 433 МГц также работают пульты, метеостанции, дверные звонки и датчики: 433,920 МГц — самая распространённая частота. Они передают в OOK или FSK, короткими пакетами (лист 23)."
+],
+"84fc2206282d": [
+"Lourde ; supporte mal les décharges profondes (rester au-dessus de 50 % de charge)",
+"Тяжёлая; плохо переносит глубокие разряды (держать выше 50 % заряда)"
+],
+"8501c528190e": [
+"CODAR (radars des courants marins)",
+"CODAR (радары морских течений)"
+],
+"8502d3ac7146": [
+"Discrétion : la nuit ou quand la radio ne doit pas se voir (chasse, observation de la faune, airsoft, recherche de nuit). L'écran ne s'allume pas et la lampe ne peut pas s'allumer par erreur.",
+"Незаметность: ночью или когда рация не должна быть видна (охота, наблюдение за животными, страйкбол, ночной поиск). Экран не включается, а фонарик не может включиться по ошибке."
+],
+"8507b5a4f982": [
+"Sources : README de tools/m5stack/cardputer-k1viewer et tools/m5stack/tab5-k1viewer, dépôt github.com/armel/uv-k1-k5v3-firmware-custom, étiquette v7.0.0 (18 novembre 2026 ; Tab5 K1Viewer 1.2.5).",
+"Источники: README из tools/m5stack/cardputer-k1viewer и tools/m5stack/tab5-k1viewer, репозиторий github.com/armel/uv-k1-k5v3-firmware-custom, метка v7.0.0 (18 ноября 2026; Tab5 K1Viewer 1.2.5)."
+],
+"850a3574e1b5": [
+"WSPR",
+"WSPR"
+],
+"850b636ae21e": [
+"Se pointe vers le satellite en suivant sa course (application de suivi). Le Doppler demande de corriger la fréquence pendant le passage : ±3 kHz en 2 m, ±10 kHz en 70 cm environ",
+"Наводится на спутник, следя за его движением (приложение слежения). Доплер требует исправлять частоту во время пролёта: примерно ±3 кГц на 2 м, ±10 кГц на 70 см"
+],
+"850c1235cbfd": [
+"9,5 / 5,2 / 3,3",
+"9,5 / 5,2 / 3,3"
+],
+"85184f939f29": [
+"sur F4HWN 5.8.0 · dans le pack depuis le 1er novembre 2026",
+"на F4HWN 5.8.0 · в пакете с 1 ноября 2026"
+],
+"851875a3d5b5": [
+"Une fois les sorties soudées aux vibrateurs, considère que le « cœur » de l'antenne s'est mis à battre, et qu'elle a commencé à « vivre » :) Mais on est encore loin de la fin.",
+"Когда припаяны выводы к вибраторам, считайте, что «сердце» антенны забилось, и она начала «жить» :) Но до финала ещё далеко."
+],
+"85237e5dffc1": [
+"Plan B : le câble double jack à fabriquer",
+"План B: самодельный кабель с двумя джеками"
+],
+"852c81787e4c": [
+"SetLck",
+"SetLck"
+],
+"852faeea9a90": [
+"Par où commencer",
+"С чего начать"
+],
+"85343e9109f6": [
+"vis 4-40 limées en pointe",
+"винты 4-40, заострённые напильником"
+],
+"85356d733f42": [
+"-A et -S unknown, puis demande sur le dépôt GitHub avec la capture",
+"-A и -S unknown, затем запрос в репозитории GitHub со снимком"
+],
+"85381c850e04": [
+"320 x 240",
+"320 x 240"
+],
+"8538a2ae1a48": [
+"multimon-ng",
+"multimon-ng"
 ]
 }
