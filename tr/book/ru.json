@@ -8798,5 +8798,445 @@
 "301f36399138": [
 "50,280 MHz (6 m) ; 144,360 MHz (2 m, région 1), surtout pendant les essaims de météores",
 "50,280 МГц (6 м); 144,360 МГц (2 м, регион 1), особенно во время метеорных потоков"
+],
+"301f90f1f8d3": [
+"Signaux horaires (indicatif)",
+"Сигналы точного времени (позывной)"
+],
+"3024d8f85fac": [
+"La 2e variante permet de poser l'antenne non seulement sur un trépied photo, mais aussi sur son propre trépied, démontable. En effet, emporter un trépied photo en plus, c'est du poids, même faible, et de l'encombrement. En général, le trépied photo est aussi une affaire à part au moment de déployer l'antenne, car il se trouve ailleurs dans le paquetage, et il se déplie un peu plus longtemps qu'un trépied simple et intégré, comme celui de cette variante. La photo ci-dessous montre cette variante assemblée et dépliée en service.",
+"2-й вариант позволяет ставить антенну не только на фотоштатив, но и на свой собственный, составной. Дело в том, что таскать с собой дополнительный фотоштатив — это дополнительный вес, хоть и небольшой, и габарит. В целом фотоштатив — это отдельная суета при разворачивании антенны, поскольку обычно он находится в каком-то другом месте укладки экипировки и раскладывается несколько дольше, чем простой собственный, который используется в этом варианте. На фото ниже видно, как этот вариант выглядит в сборе и в разложенном для работы виде."
+],
+"30256d85cf11": [
+"SITOR-A : le télex maritime avec accusé de réception",
+"SITOR-A: морской телекс с подтверждением приёма"
+],
+"3028f51407d8": [
+"255",
+"255"
+],
+"3039ac73bf30": [
+"1446 - 2110 - 1981 - 1197 - 1124",
+"1446 - 2110 - 1981 - 1197 - 1124"
+],
+"30471b39f1a1": [
+"Alimentation autonome",
+"Автономное питание"
+],
+"304b96aaaca1": [
+"4 294 967 296",
+"4 294 967 296"
+],
+"30511eda53a5": [
+"STEP et FREQ",
+"STEP и FREQ"
+],
+"3054ffa57777": [
+"Par où commencer le flashage ?",
+"С чего начать прошивку?"
+],
+"306099d1d435": [
+"75 µs (États-Unis, Canada, Brésil)",
+"75 мкс (США, Канада, Бразилия)"
+],
+"306ab09563ae": [
+"À toi",
+"Тебе (передаю слово)"
+],
+"306acce4ba7d": [
+"CW/numérique 5351,5-5354 · tous modes 5354-5366",
+"CW/цифровые 5351,5-5354 · все виды 5354-5366"
+],
+"3077ba2ace52": [
+"Encodeur rotatif avec bouton, boutons BOOT et RESET (à vérifier : certains lots ne les ont pas soudés)",
+"Поворотный энкодер с кнопкой, кнопки BOOT и RESET (проверь: в некоторых партиях их не припаяли)"
+],
+"307f0ce7cca7": [
+"<b>Précautions.</b> <b>Ne branche jamais</b> le NanoVNA sur une antenne ou une ligne reliée à un émetteur, ni à la sortie d'une radio : quelques milliwatts suffisent à détruire ses entrées ; pour mesurer un émetteur, il faut un atténuateur de puissance adapté, et ce n'est pas le rôle de cet appareil. <b>Électricité statique</b> : une antenne extérieure ou un long fil se chargent ; décharge-les (court-circuit de l'âme à la tresse, ou à la terre) avant de les brancher. Pas de tension continue sur les voies. Serre les SMA à la main, sans forcer. Les copies de mauvaise qualité existent : vérifie ton appareil avec une charge 50 Ω connue.",
+"<b>Меры предосторожности.</b> <b>Никогда не подключай</b> NanoVNA к антенне или линии, соединённой с передатчиком, или к выходу рации: нескольких милливатт хватит, чтобы уничтожить его входы; для измерения передатчика нужен соответствующий аттенюатор мощности, и это не задача этого прибора. <b>Статическое электричество</b>: наружная антенна или длинный провод заряжаются; разряди их (замкни центральную жилу на оплётку или на землю), прежде чем подключать. Никакого постоянного напряжения на каналах. Затягивай SMA рукой, без усилия. Бывают некачественные копии: проверь свой прибор известной нагрузкой 50 Ом."
+],
+"307f85807a1f": [
+"697 Hz",
+"697 Hz"
+],
+"3083bdc28291": [
+"Codage",
+"Кодирование"
+],
+"3088bff9a93c": [
+"Écrou ou insert",
+"Гайка или вставка"
+],
+"30991c21bf41": [
+"Iridium",
+"Iridium"
+],
+"309aba81a85a": [
+"±10 Hz ; le choix des flèches suit le réglage SetNav.",
+"±10 Гц; выбор стрелок соответствует настройке SetNav."
+],
+"30a17cfdeee9": [
+"Diagonales",
+"Диагонали"
+],
+"30a37e875eab": [
+"Alimentation à découpage (simulation, fiche 6) : un peigne de raies régulières qui dérivent ensemble.",
+"Импульсный блок питания (моделирование, лист 6): гребёнка равномерных линий, дрейфующих вместе."
+],
+"30a4252416be": [
+"Écoute les stations de radio FM",
+"Слушает FM-радиостанции"
+],
+"30a4f3f61948": [
+"<b>4. Charger le module</b> : Fichier → « Load Module » (charger un module), choisis le fichier .py et confirme l'avertissement de sécurité.",
+"<b>4. Загрузить модуль</b>: File → «Load Module» (загрузить модуль), выбери файл .py и подтверди предупреждение безопасности."
+],
+"30a8061c4b19": [
+"27,065 MHz (CB 9)",
+"27,065 MHz (CB 9)"
+],
+"30ac31edd35c": [
+"FG / BR",
+"FG / BR"
+],
+"30b339a27138": [
+"PIRE (dBm) = P (dBm) - pertes câble (dB) + G (dBi) ; PAR = PIRE - 2,15 dB",
+"ЭИИМ (дБм) = P (дБм) - потери в кабеле (дБ) + G (dBi); ЭИМ = ЭИИМ - 2,15 дБ"
+],
+"30bc0562767c": [
+"De 2,9 à 22 MHz ; chaque station au sol en utilise plusieurs, qui changent avec l'heure et la propagation",
+"От 2,9 до 22 МГц; каждая наземная станция использует несколько частот, меняющихся в зависимости от времени суток и распространения"
+],
+"30de5e847c42": [
+"Liaison",
+"Связь"
+],
+"30e0c77e4da9": [
+"Ce qu'on mesure",
+"Что измеряют"
+],
+"30e504c82920": [
+"DOWN",
+"DOWN"
+],
+"30ea04079574": [
+"Câble demi-onde",
+"Полуволновый кабель"
+],
+"30eace62a234": [
+"9,2 - 9,5 GHz (bande X)",
+"9,2 - 9,5 ГГц (диапазон X)"
+],
+"30ebdd109f50": [
+"HFDL : les avions en ondes courtes",
+"HFDL: самолёты на коротких волнах"
+],
+"30f400ddd2f6": [
+"Sol : roulage, clairances au départ",
+"Земля: руление, разрешения на вылет"
+],
+"30f7da96a6ec": [
+"Indicatif source (fictif), SSID 9 = mobile",
+"Позывной отправителя (вымышленный), SSID 9 = мобильный"
+],
+"30fb1f1c39b9": [
+"F puis 1 : changer de bande",
+"F, затем 1: сменить диапазон"
+],
+"31146fd87a0d": [
+"10111",
+"10111"
+],
+"311dc4576606": [
+"Fil souple isolé",
+"Гибкий изолированный провод"
+],
+"311f924cbcab": [
+"144,390 MHz",
+"144,390 MHz"
+],
+"3120894c39a2": [
+"<b>UV-K1 et UV-K5 V3</b> et leurs firmwares open source (Fusion, Service, Brass, Falcon, Sonic, GOGUFW) : écoute VHF/UHF, HF avec le Si4732, applications embarquées. Voir la fiche 3 et l'annexe UV-K1 / UV-K5 V3 (fiches K01 à K18).",
+"<b>UV-K1 и UV-K5 V3</b> и их прошивки с открытым кодом (Fusion, Service, Brass, Falcon, Sonic, GOGUFW): прослушивание VHF/UHF, HF с Si4732, встроенные приложения. См. лист 3 и приложение UV-K1 / UV-K5 V3 (листы K01 - K18)."
+],
+"3126fb700096": [
+"Soleil : sursauts de type III",
+"Солнце: всплески III типа"
+],
+"312c5290da0a": [
+"Débit et écart",
+"Скорость и разнос"
+],
+"312d5bccee0c": [
+"<b>À savoir.</b> Falcon v4.0.0 est testé avec l'architecture mémoire de F4HWN 7.0.0. Une future mise à jour de F4HWN qui la modifierait pourrait perturber le multiboot ou les apps en ligne d'UV Studio.",
+"<b>Полезно знать.</b> Falcon v4.0.0 испытан с архитектурой памяти F4HWN 7.0.0. Будущее обновление F4HWN, которое её изменит, может нарушить работу multiboot или онлайн-приложений UV Studio."
+],
+"3135542ea146": [
+"4207,5 · 6312 · 8414,5 · 12 577 · 16 804,5 kHz (détresse)",
+"4207,5 · 6312 · 8414,5 · 12 577 · 16 804,5 кГц (бедствие)"
+],
+"313e3e250bce": [
+"Australie / Japon",
+"Австралия / Япония"
+],
+"3141616f264f": [
+"Préréglage (plan de fréquences) : 3 / 9.",
+"Пресет (частотный план): 3 / 9."
+],
+"31447e5e70fd": [
+"Où trouver un mode d'emploi détaillé du flashage ?",
+"Где найти подробную инструкцию по прошивке?"
+],
+"314ee24fb7ca": [
+"La tension aux bornes d'une résistance",
+"Напряжение на резисторе"
+],
+"31559f5f2006": [
+"10011",
+"10011"
+],
+"3159ecc1027e": [
+"SELCAL (appel sélectif des avions)",
+"SELCAL (избирательный вызов самолётов)"
+],
+"31629294078b": [
+"Andorre",
+"Андорра"
+],
+"31643bb0407a": [
+"Cellules 18650",
+"Элементы 18650"
+],
+"3165b22c2091": [
+"<b>Note du guide.</b> Karina ouvre l'émission sur toutes les bandes et propose un brouilleur de voix, des balises automatiques et un « randomiseur » d'émission. Ce guide sert à écouter : n'émets que là où ta licence le permet (fiche R01), et le brouillage de la voix est interdit dans beaucoup de pays.",
+"<b>Примечание руководства.</b> Karina открывает передачу на всех диапазонах и предлагает скремблер голоса, автоматические маяки и «рандомизатор» передачи. Это руководство для прослушивания: передавай только там, где позволяет твоя лицензия (лист R01), а скремблирование голоса запрещено во многих странах."
+],
+"31685270b2a8": [
+"Détection seule, décodage possible avec dec406",
+"Только обнаружение, декодирование возможно через dec406"
+],
+"316d62ffe132": [
+"Commence par le calibre le plus haut si le multimètre n'est pas automatique",
+"Начни с самого высокого предела, если мультиметр не автоматический"
+],
+"3177005fe313": [
+"Apprend et fait pratiquer le Morse : manipulation libre avec décodage en direct, exercices de copie et d'écoute-répétition",
+"Обучает и даёт тренировать морзянку: свободная манипуляция с декодированием в реальном времени, упражнения на приём и повторение на слух"
+],
+"317b9a9e019b": [
+"Yagi portative 2 m / 70 cm",
+"Портативная Yagi 2 м / 70 см"
+],
+"317ba34d0529": [
+"Nikita, Goshante",
+"Nikita, Goshante"
+],
+"3188769b3161": [
+"400 - 406 MHz, FM étroite",
+"400 - 406 МГц, узкая FM"
+],
+"3189e7c4a554": [
+"WRCX212 CB-40 0.3",
+"WRCX212 CB-40 0.3"
+],
+"31b1da92d75b": [
+"Active une liste de scan et désactive toutes les autres.",
+"Включает один список сканирования и выключает все остальные."
+],
+"31c05b1553f4": [
+"<b>Courbe.</b> Comme le RTTY : deux fréquences à 170 Hz d'écart, mais à 100 bauds. <b>Waterfall.</b> Deux traits parallèles en continu pendant le bulletin, sur 518 et 490 kHz (NAVTEX) ou 2187,5 kHz (appel sélectif numérique) (fiche 20).",
+"<b>Кривая.</b> Как RTTY: две частоты с разносом 170 Гц, но на 100 Бод. <b>Водопад.</b> Две параллельные линии непрерывно в течение бюллетеня, на 518 и 490 кГц (NAVTEX) или 2187,5 кГц (цифровой избирательный вызов) (лист 20)."
+],
+"31c29e98548e": [
+"<b><font name=\"DVM\">o</font></b> <font size=\"5.6\" color=\"#6B6B7B\">111</font>",
+"<b><font name=\"DVM\">o</font></b> <font size=\"5.6\" color=\"#6B6B7B\">111</font>"
+],
+"31cd91457b12": [
+"Positions fausses ou en retard",
+"Ложные или запоздалые позиции"
+],
+"31ce2bcebe2e": [
+"CWwpm monte jusqu'à 60 mots par minute (au lieu de 45). C'est la limite de ce que ce firmware et ce processeur font de façon fiable, et le rythme n'est pas toujours parfait.",
+"CWwpm достигает 60 слов в минуту (вместо 45). Это предел того, что эта прошивка и этот процессор делают надёжно, и ритм не всегда идеален."
+],
+"31cf40783e17": [
+"Parité (paire) puis bit d'arrêt",
+"Чётность (чётная), затем стоповый бит"
+],
+"31d374ac2196": [
+"Fiches DIY13 et DIY15",
+"Листы DIY13 и DIY15"
+],
+"31d3b9954872": [
+"Mode AUTO / MANUEL · remet le spectre aux réglages par défaut",
+"Режим AUTO / MANUEL · возвращает спектр к настройкам по умолчанию"
+],
+"31d88cf0debd": [
+"Polarisation verticale, gain faible, mais un seul fil pour tout écouter. Pour 108 MHz, cône de 66 cm et disque de 46 cm. Raccord SO-239 ou N, 50 Ω",
+"Вертикальная поляризация, малое усиление, но один провод, чтобы слушать всё. Для 108 МГц конус 66 см и диск 46 см. Разъём SO-239 или N, 50 Ом"
+],
+"31d96f74a45d": [
+"Tops en Morse, sans voix",
+"Сигналы морзянкой, без голоса"
+],
+"31dd10f6ebd9": [
+"Amitiés",
+"Наилучшие пожелания"
+],
+"31e21f9b14b6": [
+"Notes personnelles (V0, valeurs mesurées, longueurs coupées)",
+"Личные заметки (V0, измеренные значения, отрезанные длины)"
+],
+"31ea49fc514c": [
+"Détresse, urgence, sécurité maritimes ; CROSS en veille",
+"Морское бедствие, срочность, безопасность; CROSS на дежурстве"
+],
+"31ee1e3360bf": [
+"87,5 - 108 MHz, pas de 100 kHz (200 kHz selon les pays)",
+"87,5 - 108 МГц, шаг 100 кГц (200 кГц в зависимости от страны)"
+],
+"320254adb9e5": [
+"1. Retire les deux résistances indiquées sur la photo. Chauffe chaque extrémité à tour de rôle jusqu'à ce qu'elle se décolle, ou utilise une panne large qui chauffe toute la résistance d'un coup. Une petite goutte de soudure sur la panne aide à transmettre la chaleur.",
+"1. Сними два резистора, указанные на фото. Нагревай по очереди каждый конец, пока он не отстанет, или используй широкое жало, нагревающее весь резистор сразу. Маленькая капля припоя на жале помогает передать тепло."
+],
+"32050abbdce5": [
+"Beaucoup de trames rejetées",
+"Много отброшенных кадров"
+],
+"3208546fe2e2": [
+"github.com/armel/uv-k1-k5v3-firmware-custom ; UV Studio : armel.github.io/uvstudio",
+"github.com/armel/uv-k1-k5v3-firmware-custom; UV Studio: armel.github.io/uvstudio"
+],
+"32096c2e0eff": [
+"C",
+"C"
+],
+"321f27bbd193": [
+"Secours français (ANTARES, INPT, puis RRF) : SDIS, SAMU, police",
+"Французские спасательные службы (ANTARES, INPT, затем RRF): SDIS, SAMU, полиция"
+],
+"32256a8019b5": [
+"Devient la Sentinelle, avec LIST / BAND / RANGE et un affichage compact.",
+"Становится Часовым, с LIST / BAND / RANGE и компактным отображением."
+],
+"32287c862659": [
+"Antenne n° 3 : J-pole",
+"Антенна № 3: J-pole"
+],
+"322df8d9daa6": [
+"1,25 m",
+"1,25 m"
+],
+"32307678cd16": [
+"Capteurs 433 MHz, pneus (TPMS)",
+"Датчики 433 МГц, шины (TPMS)"
+],
+"323b14479cae": [
+"* : ABC / abc / 123",
+"*: ABC / abc / 123"
+],
+"32420ddb21e0": [
+"Long : modulation FM, AM, USB. F + : radio FM broadcast",
+"Долго: модуляция FM, AM, USB. F + : FM-радио вещания"
+],
+"3246ed337e75": [
+"Turnstiles I6IBE et TarSat STE",
+"Турникеты I6IBE и TarSat STE"
+],
+"325ea957a6e2": [
+"Corriger vers la gauche",
+"Исправить влево"
+],
+"326ff8b0da75": [
+"Numérotation",
+"Нумерация"
+],
+"32704c336193": [
+"Porte OU (OR)",
+"Вентиль ИЛИ (OR)"
+],
+"3273dc348ea0": [
+"-89",
+"-89"
+],
+"3276c208ff44": [
+"(MR) Efface le canal. (VFO) Garde la fréquence.",
+"(MR) Стирает канал. (VFO) Сохраняет частоту."
+],
+"327c6d61131f": [
+"Fil court, comme conseillé.",
+"Короткий провод, как рекомендовано."
+],
+"32873836a88e": [
+"Lors des orages magnétiques (indice K de 5 ou plus), surtout dans le nord de l'Europe, sur 50 et 144 MHz",
+"Во время магнитных бурь (индекс K 5 и выше), особенно в Северной Европе, на 50 и 144 МГц"
+],
+"328a5115d1c2": [
+"Nouveautés 3.6.0 à 3.6.3",
+"Новое в 3.6.0 - 3.6.3"
+],
+"329a33db1983": [
+"Bouton enfoncé à la mise sous tension",
+"Кнопка нажата при включении"
+],
+"329b5d710d76": [
+"3 / F + 3 : atténuation",
+"3 / F + 3: ослабление"
+],
+"329cb8b6ba8c": [
+"Service",
+"Service"
+],
+"329f1c26a2f0": [
+"935.02500 – 960.00000",
+"935.02500 – 960.00000"
+],
+"32a048dfcab0": [
+"Comment les ondes se propagent",
+"Как распространяются волны"
+],
+"32a242f4a67c": [
+"T37-6 : 16 spires",
+"T37-6: 16 витков"
+],
+"32b0d20bdfbf": [
+"<a href=\"#33\" color=\"#1A5FB4\"><u>33</u></a>",
+"<a href=\"#33\" color=\"#1A5FB4\"><u>33</u></a>"
+],
+"32bb63f4880b": [
+"2 modes",
+"2 режима"
+],
+"32c204dfc70d": [
+"SDR++, SDR#",
+"SDR++, SDR#"
+],
+"32d1501926a2": [
+"Direwolf non lancé, ou pare-feu entre l'ordinateur et le téléphone",
+"Direwolf не запущен или брандмауэр между компьютером и телефоном"
+],
+"32d88b6c293e": [
+"Valeur AL d'un tore inconnu",
+"Значение AL неизвестного тороида"
+],
+"32ec35b37ade": [
+"1838,15",
+"1838,15"
+],
+"32f28ea03b1b": [
+"b2",
+"b2"
+],
+"32f2f8059d5e": [
+"valeurs de mémoire",
+"значение из памяти"
+],
+"32fe38a6bba0": [
+"Un récepteur tout fait à base d'ESP32-S3 : ce qu'il y a dedans, firmwares libres et adresses GitHub",
+"Готовый приёмник на основе ESP32-S3: что внутри, свободные прошивки и адреса на GitHub"
+],
+"330799ccee4c": [
+"Pas de fréquence (UP / DOWN avancent de ce pas)",
+"Шаг частоты (UP / DOWN переходят на этот шаг)"
 ]
 }
