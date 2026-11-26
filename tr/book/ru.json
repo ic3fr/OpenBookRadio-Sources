@@ -9238,5 +9238,445 @@
 "330799ccee4c": [
 "Pas de fréquence (UP / DOWN avancent de ce pas)",
 "Шаг частоты (UP / DOWN переходят на этот шаг)"
+],
+"332e663bec78": [
+"20 m, 10 m",
+"20 m, 10 m"
+],
+"333132be138b": [
+"DF",
+"DF"
+],
+"3332f64284f4": [
+"<b>F4HWN v7.0.0</b> (18 novembre) : deux éditions seulement, Fusion (avec les applications overlay, 64 emplacements, 49 applications) et Service (AirCopy, Beam, sauvegarde de la flash, retour au firmware d'usine) ; Labs, FieldOps et Transfer arrêtées ; flash uniquement avec UV Studio à jour (2.7.0), ressources comprises. Sonic V76 et V77 SPOC (balayage POCSAG). IOTCU 7.0.0 b00. Pack de Dim0s : dossier F4HWN v7.0.0 avec les applications officielles et 22 applications des utilisateurs. Falcon 4.0.0 (19 novembre : SKIP MEM, POCSAG Scan, API niveau 4, nouvelle mémoire externe). Rien de neuf pour GOGUFW, Brass, N7SIX, F4HWN 8K, deltafw, Karina, HAWK",
+"<b>F4HWN v7.0.0</b> (18 ноября): только две редакции, Fusion (с приложениями overlay, 64 слота, 49 приложений) и Service (AirCopy, Beam, резервная копия флеш-памяти, возврат к заводской прошивке); Labs, FieldOps и Transfer прекращены; прошивка только через обновлённый UV Studio (2.7.0), включая ресурсы. Sonic V76 и V77 SPOC (сканирование POCSAG). IOTCU 7.0.0 b00. Пакет Dim0s: папка F4HWN v7.0.0 с официальными приложениями и 22 пользовательскими. Falcon 4.0.0 (19 ноября: SKIP MEM, POCSAG Scan, API уровня 4, новая внешняя память). Ничего нового для GOGUFW, Brass, N7SIX, F4HWN 8K, deltafw, Karina, HAWK"
+],
+"33452a4cd3fb": [
+"Sous-ton du signal reçu (s'il y en a un).",
+"Субтон принятого сигнала (если он есть)."
+],
+"334c332acdf1": [
+"rien",
+"ничего"
+],
+"334d002dd749": [
+"Le firmware de référence et son édition Service : installer la v7, touches, copier une radio",
+"Эталонная прошивка и её редакция Service: установить v7, клавиши, скопировать рацию"
+],
+"3353781be34f": [
+"Gaine thermo Ø 3 à 15 mm, étain, flux",
+"Термоусадка Ø 3 - 15 мм, припой, флюс"
+],
+"3353dc8cb3d1": [
+"Pas / canal",
+"Шаг / канал"
+],
+"3355f957762e": [
+"OpenTracker, TNC-Pi",
+"OpenTracker, TNC-Pi"
+],
+"3359902f0d42": [
+"Nuit",
+"Ночь"
+],
+"335e35db7d43": [
+"Le signal est 1400 à 1600 Hz au-dessus de la fréquence du dial, en USB",
+"Сигнал на 1400 - 1600 Гц выше частоты шкалы, в USB"
+],
+"33669b0a667e": [
+"Enregistre l'historique en mémoire flash.",
+"Сохраняет историю во флеш-памяти."
+],
+"336e64cabc39": [
+"<font size=\"6\">DC4</font> <font size=\"5.6\" color=\"#6B6B7B\">20</font>",
+"<font size=\"6\">DC4</font> <font size=\"5.6\" color=\"#6B6B7B\">20</font>"
+],
+"336f5d132e48": [
+"Suivre les ballons météo",
+"Следить за метеозондами"
+],
+"336fd1576451": [
+"3690",
+"3690"
+],
+"3371e49af478": [
+"Réglage des paramètres supplémentaires",
+"Настройки дополнительных параметров"
+],
+"337493cb25eb": [
+"88,5",
+"88,5"
+],
+"338018891d33": [
+"Usages particuliers",
+"Особые применения"
+],
+"33829f629402": [
+"13. Mem_ch",
+"13. Mem_ch"
+],
+"33843ecd7e09": [
+"Chemin demandé : jusqu'à 2 relais",
+"Запрошенный маршрут: до 2 ретрансляторов"
+],
+"339d731a496f": [
+"GOGUFW est prévu uniquement pour les Quansheng <b>UV-K1 / UV-K5 V3</b> construites autour du <b>microcontrôleur PY32F071 et de la puce radio BK4829</b>. Ne l'installe pas sur d'autres radios à puce BK4819. La version actuelle contient :",
+"GOGUFW предназначен только для Quansheng <b>UV-K1 / UV-K5 V3</b>, построенных на <b>микроконтроллере PY32F071 и радиомикросхеме BK4829</b>. Не устанавливай его на другие рации с микросхемой BK4819. Текущая версия содержит:"
+],
+"339fad9ae854": [
+"Une copie du dernier firmware flashé avec un outil de flashage habituel. La radio la tient à jour elle-même.",
+"Копия последней прошивки, записанной обычным инструментом прошивки. Рация сама её обновляет."
+],
+"33a5cbb8145f": [
+"Quel dispositif pour quelle antenne",
+"Какое устройство для какой антенны"
+],
+"33ae1e87f008": [
+"Multimètre en mode diode (fiche 61) : pointe noire sur le -, pointe rouge sur chaque borne ~ : environ 0,5 V. Pointe rouge sur chaque ~, noire sur le + : environ 0,5 V. Dans l'autre sens : rien (OL). Une valeur proche de 0 indique une diode en court-circuit : le pont est à jeter.",
+"Мультиметр в режиме диода (лист 61): чёрный щуп на -, красный на каждый вывод ~: примерно 0,5 В. Красный на каждый ~, чёрный на +: примерно 0,5 В. В обратном направлении: ничего (OL). Значение, близкое к 0, указывает на пробитый диод: мост нужно выбросить."
+],
+"33b71206c0eb": [
+"<b>Le signal.</b> Un ton bref de 1750 Hz (environ 0,5 à 1 s) au début de l'émission ouvre encore certains relais radioamateurs européens ; le relais répond souvent par un bip quand on relâche. <b>Waterfall.</b> Un trait court à 1750 Hz, puis la voix, puis le bip du relais (fiche 10).",
+"<b>Сигнал.</b> Короткий тон 1750 Гц (примерно 0,5 - 1 с) в начале передачи до сих пор открывает некоторые европейские любительские ретрансляторы; ретранслятор часто отвечает сигналом, когда отпускаешь PTT. <b>Водопад.</b> Короткая чёрточка на 1750 Гц, затем голос, затем сигнал ретранслятора (лист 10)."
+],
+"33bff7486014": [
+"Horloges radio-pilotées d'Amérique du Nord.",
+"Радиоуправляемые часы Северной Америки."
+],
+"33c56a1da5ca": [
+"FEND : fin de la trame",
+"FEND: конец кадра"
+],
+"33e456fb4da0": [
+"Aviation et météo aéronautique",
+"Авиация и авиационная метеорология"
+],
+"33e96f02748f": [
+"Sécurité",
+"Безопасность"
+],
+"33f70472797c": [
+"tinyradio (lsongdev)",
+"tinyradio (lsongdev)"
+],
+"33fe7290fce2": [
+"4. Fil demi-onde (EFHW)",
+"4. Полуволновый провод (EFHW)"
+],
+"33fe888d0a91": [
+"5x",
+"5x"
+],
+"340065bad718": [
+"Règle le volume de réception.",
+"Задаёт громкость приёма."
+],
+"34084ebb8d04": [
+"<font size=\"6\">SO</font> <font size=\"5.6\" color=\"#6B6B7B\">14</font>",
+"<font size=\"6\">SO</font> <font size=\"5.6\" color=\"#6B6B7B\">14</font>"
+],
+"34161f8f6d9f": [
+"Écran OLED Unit Glass (U158) ou Glass2 (U158-B) en Grove, qui recopie l'écran de la radio",
+"OLED-экран Unit Glass (U158) или Glass2 (U158-B) на Grove, дублирующий экран рации"
+],
+"34202e70f041": [
+"1,42 m",
+"1,42 m"
+],
+"3423b04afebb": [
+"802.11be",
+"802.11be"
+],
+"3428ca8aafbd": [
+"9A",
+"9A"
+],
+"342c942ade8b": [
+"Émission sans effet",
+"Передача не действует"
+],
+"3435632c7d15": [
+"Pas 12,5 kHz",
+"Шаг 12,5 кГц"
+],
+"343a3112dcd4": [
+"Link-11 : liaison de données navale",
+"Link-11: морская линия передачи данных"
+],
+"344871d1c0e9": [
+"Propagation",
+"Распространение"
+],
+"344f8584666f": [
+"TK",
+"TK"
+],
+"345443bbc7d0": [
+"M : arrête, nouveau silence",
+"M: останавливает, новая тишина"
+],
+"3457883b0fc3": [
+"Lance l'application Close Call.",
+"Запускает приложение Close Call."
+],
+"345be9a7a58b": [
+"J = 5 % · K = 10 % · M = 20 %",
+"J = 5 % · K = 10 % · M = 20 %"
+],
+"345e0d7af952": [
+"Antennes plus grandes, résistant mieux à la pluie.",
+"Более крупные антенны, лучше переносят дождь."
+],
+"3464dc11507c": [
+"246",
+"246"
+],
+"3465d24d2f5d": [
+"mets VFO1 et VFO2 en mode fréquence ;",
+"переведи VFO1 и VFO2 в режим частоты;"
+],
+"3468bd25cc28": [
+"Les quatre vibrateurs en croix.",
+"Четыре вибратора крест-накрест."
+],
+"346d083b8271": [
+"Ce que mesure la sonde",
+"Что измеряет зонд"
+],
+"3473cdb2a03c": [
+"Descente Cospas-Sarsat",
+"Нисходящая линия Cospas-Sarsat"
+],
+"347a7c68a8e3": [
+"Une bande qui descend lentement, en quelques minutes, souvent en double (fondamental et harmonique) : l'onde de choc d'une éjection de masse coronale",
+"Полоса, медленно спускающаяся за несколько минут, часто двойная (основная и гармоника): ударная волна коронального выброса массы"
+],
+"34832d552073": [
+"<b>Antennes</b> : un dipôle accordé se comporte comme un circuit résonant ; on le raccourcit pour monter en fréquence, comme on diminue C (fiche 1).",
+"<b>Антенны</b>: настроенный диполь ведёт себя как резонансный контур; его укорачивают, чтобы повысить частоту, как уменьшают C (лист 1)."
+],
+"3489756c7e66": [
+"Débuter, petit groupe, beaucoup de documentation, GPS et télémétrie",
+"Для начала, малая группа, много документации, GPS и телеметрия"
+],
+"34a25505812b": [
+"Sur le fil positif, au plus près du BMS",
+"На плюсовом проводе, как можно ближе к BMS"
+],
+"34a79f3abb54": [
+"BatSav",
+"BatSav"
+],
+"34b866f3023b": [
+"1 / 3 : RIT",
+"1 / 3: RIT"
+],
+"34c136b53b14": [
+"MAXLISTENTIME",
+"MAXLISTENTIME"
+],
+"34c1971b22bd": [
+"<b>Premier essai</b> : pile branchée, mesure 4,5 V environ sur la broche 1 (fiche 61). Branche un casque ou l'enregistreur, tapote le capteur : chaque tapotement doit claquer fort.",
+"<b>Первая проверка</b>: батарея подключена, измерь примерно 4,5 В на выводе 1 (лист 61). Подключи наушники или записывающее устройство, постучи по датчику: каждое постукивание должно громко щёлкать."
+],
+"34c45cf613b0": [
+"Pourquoi la tension affiche 6,0 V alors que la radio s'éteint déjà ?",
+"Почему напряжение показывает 6,0 В, а рация уже выключается?"
+],
+"34cb675501d8": [
+"Règle bien le <b>gain</b> et la <b>fréquence</b> : un décalage de 1 à 2 kHz suffit à faire échouer le décodage en 4FSK. Corrige le décalage de la clé (PPM, fiche 3).",
+"Хорошо настрой <b>усиление</b> и <b>частоту</b>: сдвига 1 - 2 кГц хватит, чтобы декодирование 4FSK не удалось. Исправь сдвиг донгла (PPM, лист 3)."
+],
+"34d181fdc4ad": [
+"TETRA · TETRAPOL",
+"TETRA · TETRAPOL"
+],
+"34d34ea3c14b": [
+"Pavé numérique",
+"Цифровая клавиатура"
+],
+"34d5f76fc1bb": [
+"Les cartes à processeur nRF52 (RAK4631) consomment le moins ; les cartes ESP32 (Heltec V3) sont moins chères mais s'épuisent plus vite.",
+"Платы с процессором nRF52 (RAK4631) потребляют меньше всего; платы ESP32 (Heltec V3) дешевле, но разряжаются быстрее."
+],
+"34d92d98ee1b": [
+"Comment les capteurs codent leurs bits",
+"Как датчики кодируют свои биты"
+],
+"34df57cbc216": [
+"10 nF céramique",
+"10 нФ керамика"
+],
+"34f2398e9c66": [
+"4700 µF 35 V + 100 nF",
+"4700 µF 35 V + 100 nF"
+],
+"34f27cd042a8": [
+"16 tons espacés de 15,625 Hz, un seul à la fois, 15,625 bd ; FEC et entrelacement",
+"16 тонов с шагом 15,625 Гц, только один за раз, 15,625 Бод; FEC и перемежение"
+],
+"34f3a06a7265": [
+"Historique",
+"История"
+],
+"350697715824": [
+"Baisers",
+"Целую (88)"
+],
+"350721c4376a": [
+"~6,25 bd, tons espacés de ~6,25 Hz",
+"~6,25 Бод, тоны с шагом ~6,25 Гц"
+],
+"3512d1103c9e": [
+"Volume de la tonalité locale entendue pendant l'envoi. Chaque niveau règle aussi le gain du convertisseur audio : les niveaux bas restent discrets même volume monté pour une station faible. Une radio mise à jour depuis un firmware à 6 niveaux garde le même volume sous un autre numéro (anciens 1 à 6 → 6, 11, 12, 13, 14, 15). Sans effet sur le signal émis ; OFF sert surtout avec un manipulateur externe qui a sa propre tonalité.",
+"Громкость местного тона, слышимого при передаче. Каждый уровень также задаёт усиление аудиопреобразователя: низкие уровни остаются тихими даже при поднятой громкости для слабой станции. Рация, обновлённая с прошивки с 6 уровнями, сохраняет ту же громкость под другим номером (бывшие 1 - 6 → 6, 11, 12, 13, 14, 15). Не влияет на передаваемый сигнал; OFF используют в основном с внешним манипулятором, имеющим собственный тон."
+],
+"3518eeff8d86": [
+"<b>Où écouter la CW</b> : bas de chaque bande (fiche 11). Fréquences de rendez-vous QRP (faible puissance) : 1836, 3560, 7030, 10 116, 14 060, 18 086, 21 060, 24 906, 28 060 kHz (plan de bandes IARU région 1) ; 50,096 et 144,060 MHz (qrpedia.com, d'après QRP ARCI). Ce sont des centres d'activité : écoute de part et d'autre.",
+"<b>Где слушать CW</b>: нижняя часть каждого диапазона (лист 11). Частоты встречи QRP (малая мощность): 1836, 3560, 7030, 10 116, 14 060, 18 086, 21 060, 24 906, 28 060 кГц (план диапазонов IARU региона 1); 50,096 и 144,060 МГц (qrpedia.com, по QRP ARCI). Это центры активности: слушай с обеих сторон."
+],
+"352d861e1c0d": [
+"<b>Le signal.</b> Les astronautes parlent avec des écoles et des radioamateurs en FM sur 145,800 MHz. La station file à 28 000 km/h : pendant le passage, la fréquence reçue glisse d'environ +3,5 kHz à −3,5 kHz. <b>Waterfall.</b> Une bande de voix FM qui descend lentement de droite à gauche pendant les 10 minutes du passage (fiche 42).",
+"<b>Сигнал.</b> Астронавты разговаривают со школами и радиолюбителями в FM на 145,800 МГц. Станция мчится со скоростью 28 000 км/ч: во время пролёта принятая частота сдвигается примерно от +3,5 кГц до −3,5 кГц. <b>Водопад.</b> Полоса FM-голоса, медленно спускающаяся справа налево в течение 10 минут пролёта (лист 42)."
+],
+"352f3fc79f1d": [
+"<b>Pour lire un schéma.</b> Deux fils qui se croisent ne sont reliés que s'il y a un <b>point</b>. Les flèches des diodes et des transistors montrent le sens conventionnel du courant (du + vers le −). Le <b>+</b> d'une alimentation est souvent en haut du dessin et la masse en bas. Les valeurs s'écrivent à côté du repère, souvent avec la lettre à la place de la virgule : 4k7 = 4,7 kΩ, 2R2 = 2,2 Ω, 100n = 100 nF (fiches 56 et 57). Les brochages réels (ordre des pattes d'un transistor, d'un régulateur) ne se lisent pas sur le symbole : vérifie la fiche technique du composant (fiche 59).",
+"<b>Как читать схему.</b> Два пересекающихся провода соединены, только если есть <b>точка</b>. Стрелки диодов и транзисторов показывают условное направление тока (от + к −). <b>+</b> питания часто вверху чертежа, а масса внизу. Номиналы пишут рядом с обозначением, часто с буквой вместо запятой: 4k7 = 4,7 кОм, 2R2 = 2,2 Ом, 100n = 100 нФ (листы 56 и 57). Реальную цоколёвку (порядок выводов транзистора, стабилизатора) по символу не прочитать: проверь техническое описание компонента (лист 59)."
+],
+"3539314f053b": [
+"Canal de groupe à faible volume : un bref flash vert montre que quelqu'un émet. Pendant que vous émettez, la LED rouge s'allume 1 s au plus.",
+"Групповой канал с малой громкостью: короткая зелёная вспышка показывает, что кто-то передаёт. Пока вы передаёте, красный светодиод горит не дольше 1 с."
+],
+"353d785833db": [
+"Voltmètre",
+"Вольтметр"
+],
+"353e30fc1c9e": [
+"Images dans le waterfall",
+"Изображение в водопаде"
+],
+"35429105cf4e": [
+"sauts max. (chemin direct)",
+"макс. прыжков (прямой маршрут)"
+],
+"354a493fbb95": [
+"Amplificateur à faible bruit (à la différence de LNA_hi du point 29 du menu principal, son gain est plus élevé, de 10 %).",
+"Малошумящий усилитель (в отличие от LNA_hi из пункта 29 главного меню, его усиление выше на 10 %)."
+],
+"3554c37d6db8": [
+"3V",
+"3V"
+],
+"3554dce55f34": [
+"371",
+"371"
+],
+"3554efd686a7": [
+"Notes personnelles (versions, réglages, astuces)",
+"Личные заметки (версии, настройки, хитрости)"
+],
+"35575f90661c": [
+"Transmets plus vite",
+"Передавай быстрее"
+],
+"35583b8f662f": [
+"3e variante en service, avec trépied intégré.",
+"3-й вариант в рабочем положении с интегрированным штативом."
+],
+"356125774018": [
+"la différence de 19,6 cm = λ/4 dans le câble : déphasage de 90°",
+"разница 19,6 см = λ/4 в кабеле: сдвиг фазы на 90°"
+],
+"35664cb3be7e": [
+"Reconnaître un signal à l'oreille",
+"Распознать сигнал на слух"
+],
+"35674b8f27ef": [
+"Très durable (milliers de cycles), plus sûre",
+"Очень долговечная (тысячи циклов), безопаснее"
+],
+"356a192b7913": [
+"1",
+"1"
+],
+"356b949109c4": [
+"Retour chariot",
+"Возврат каретки"
+],
+"356c20f75d9e": [
+"Qui l'utilise",
+"Кто использует"
+],
+"35721213bf2b": [
+"<b>Par le micro</b> : en l'absence de câble, le micro du smartphone placé près du haut-parleur suffit pour les modes lents, dans une pièce calme.",
+"<b>Через микрофон</b>: если кабеля нет, для медленных режимов хватит микрофона смартфона рядом с громкоговорителем, в тихом помещении."
+],
+"3574035bfde7": [
+"<b>En bref.</b> MeshCore est un autre firmware libre de messagerie LoRa, conçu pour de plus grands réseaux. Au lieu de faire relayer chaque message par tous les nœuds, il sépare les rôles : les <b>appareils personnels (companions)</b> envoient et reçoivent, des <b>répéteurs</b> dédiés relaient, un <b>serveur de salon</b> garde les messages pour les absents. Le premier message à un contact est inondé pour découvrir le chemin ; les suivants le suivent. MeshCore ne parle pas à Meshtastic (fiche 24) : les deux systèmes ne se mélangent pas sur un même réseau.",
+"<b>Кратко.</b> MeshCore — ещё одна свободная прошивка для обмена сообщениями через LoRa, рассчитанная на более крупные сети. Вместо того чтобы каждое сообщение ретранслировали все узлы, она разделяет роли: <b>личные устройства (companions)</b> отправляют и принимают, отдельные <b>ретрансляторы</b> передают дальше, <b>сервер комнаты</b> хранит сообщения для отсутствующих. Первое сообщение контакта распространяется лавиной, чтобы найти маршрут; следующие идут по нему. MeshCore не разговаривает с Meshtastic (лист 24): две системы не смешиваются в одной сети."
+],
+"3575a56717c9": [
+"QSB",
+"QSB"
+],
+"357891229ace": [
+"Modèle C : paddle imprimé en 3D, retour magnétique",
+"Модель C: paddle, напечатанный на 3D-принтере, магнитный возврат"
+],
+"357a2771d786": [
+"Les deux faisceaux sont rayonnés depuis le sol. Le localizer matérialise l'axe de piste, le glide matérialise la pente de descente. Vus depuis l'avion en approche, le 90 Hz domine à gauche (ou au-dessus), le 150 Hz à droite (ou en dessous).",
+"Оба луча излучаются с земли. Курсовой маяк задаёт ось взлётно-посадочной полосы, глиссадный — наклон снижения. С самолёта, заходящего на посадку, 90 Гц преобладает слева (или вверху), 150 Гц — справа (или внизу)."
+],
+"357bf4d8692e": [
+"Personnes",
+"Люди"
+],
+"357f27de869f": [
+"Région",
+"Регион"
+],
+"358659b1d8af": [
+"NAV : accord (correction gardée)",
+"NAV: настройка (поправка сохраняется)"
+],
+"3587610fe9f9": [
+"Personnes (montagne, randonnée, bateau)",
+"Люди (горы, походы, лодка)"
+],
+"359ebee1b532": [
+"NAV : défile, puis navire suivant (8 gardés)",
+"NAV: прокручивает, затем следующее судно (хранится 8)"
+],
+"35ab1c3de6da": [
+"Monaco",
+"Monaco"
+],
+"35ad6688f5cf": [
+"Le <b>DVOR</b> (VOR Doppler) donne le même résultat avec un effet Doppler : plus précis, c'est le type des installations récentes. Côté récepteur, rien ne change",
+"<b>DVOR</b> (доплеровский VOR) даёт тот же результат с помощью эффекта Доплера: он точнее, это тип новых установок. Для приёмника ничего не меняется"
+],
+"35b068d2af86": [
+"Spectre, touche 8 : sous le graphe, une ligne par balayage ; seules les colonnes mesurées sont dessinées, et elle défile pendant les réceptions.",
+"Спектр, клавиша 8: под графиком одна строка на проход; рисуются только измеренные столбцы, и он прокручивается во время приёма."
+],
+"35b4d33e160a": [
+"Formules de calcul",
+"Формулы расчёта"
+],
+"35b5a577bc25": [
+"Antennes et montages du chapitre DIY",
+"Антенны и схемы раздела DIY"
+],
+"35c0ba310bf1": [
+"-10",
+"-10"
+],
+"35c301d2c765": [
+"Quelques milliwatts suffisent à griller le tuner",
+"Нескольких милливатт хватит, чтобы сжечь тюнер"
+],
+"35c5057c94bc": [
+"Une radio qui émet 5 W sur une batterie de 7,4 V en tire environ 1,5 A (rendement d'environ 45 %)",
+"Рация, передающая 5 Вт от батареи 7,4 В, потребляет примерно 1,5 А (КПД около 45 %)"
 ]
 }
