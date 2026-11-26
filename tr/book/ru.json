@@ -25958,5 +25958,445 @@
 "8f8ed680db06": [
 "Construire en radio",
 "Строить в радио"
+],
+"8f9059698ba7": [
+"Les prosignes SK, BK, KA, SN, UR (U et R liés) et SOS s'affichent en lettres soulignées. Ceux qui ont le même code qu'une ponctuation s'affichent en symbole : BT =, AR +, KN ( et AS &.",
+"Просигналы SK, BK, KA, SN, UR (U и R слитно) и SOS показываются подчёркнутыми буквами. Те, у которых тот же код, что и у знака препинания, показываются символом: BT =, AR +, KN ( и AS &."
+],
+"8f91687ed586": [
+"Thaïlande",
+"Таиланд"
+],
+"8f92aafe2710": [
+"Si la radio affiche que le Si4732 ou le Bluetooth n'a pas pu se charger, éteins-la et rallume-la : le module se charge à l'allumage et rate parfois.",
+"Если рация показывает, что Si4732 или Bluetooth не удалось загрузить, выключи и снова включи её: модуль загружается при включении и иногда не удаётся."
+],
+"8f932bdb2fcb": [
+"AIS (fiche 19)",
+"AIS (лист 19)"
+],
+"8fa07f0e1fa6": [
+"` ou '",
+"` или '"
+],
+"8fa322e45af6": [
+"Récepteur de poche prêt à l'emploi : FM 64 à 108 MHz, ondes longues, moyennes et courtes jusqu'à 30 MHz, en AM, LSB et USB, avec RDS ; écran couleur de 1,9 pouce et batterie de 800 mAh",
+"Готовый карманный приёмник: FM 64 - 108 МГц, длинные, средние и короткие волны до 30 МГц, в AM, LSB и USB, с RDS; цветной экран 1,9 дюйма и батарея 800 мА·ч"
+],
+"8fa54c192f76": [
+"Ajouts",
+"Дополнения"
+],
+"8fae04501b72": [
+"Programmer les canaux pas à pas",
+"Программировать каналы шаг за шагом"
+],
+"8fafa3a136c8": [
+"<b>Soudure</b> : brin sur l'âme, radiaux sur la masse de l'embase ; protège ensuite contre l'eau (vernis, silicone, gaine thermo).",
+"<b>Пайка</b>: штырь на центральную жилу, радиалы на массу разъёма; затем защити от воды (лак, силикон, термоусадка)."
+],
+"8fb5f555e7f2": [
+"C2, R3, P2",
+"C2, R3, P2"
+],
+"8fc1bb57c95f": [
+"703",
+"703"
+],
+"8fc3af6de827": [
+"TarSat STE 260/300.",
+"TarSat STE 260/300."
+],
+"8fca7cad2ebd": [
+"reçu à une centaine de mètres",
+"принято на расстоянии около сотни метров"
+],
+"8fcf164bf8bf": [
+"Maintient le PTT environ une demi-seconde entre deux signes",
+"Удерживает PTT примерно полсекунды между знаками"
+],
+"8fd3409a5268": [
+"Touches du choix des bandes",
+"Клавиши выбора диапазонов"
+],
+"8fd3b4f772c6": [
+"au choix",
+"на выбор"
+],
+"8fd4314b9953": [
+"Arbre de décision",
+"Дерево решений"
+],
+"8fd6b0356f62": [
+"<font size=\"6\">HT</font> <font size=\"5.6\" color=\"#6B6B7B\">9</font>",
+"<font size=\"6\">HT</font> <font size=\"5.6\" color=\"#6B6B7B\">9</font>"
+],
+"8fd9ebef5078": [
+"Applications overlay de F4HWN (celles de la v6) plus le waterfall de N7SIX, Morse, Roger MDC-1200",
+"Приложения overlay F4HWN (с v6) плюс водопад N7SIX, морзянка, Roger MDC-1200"
+],
+"8fe007b7af59": [
+"Tropicale",
+"Тропический"
+],
+"8fe72c0fe5ea": [
+"L'Historique garde jusqu'à 200 détections du scanner : fréquence, code reçu, liste noire, durée et nombre de réceptions. Les réceptions du VFO en SINGLE, DUAL ou FULL WATCH n'y sont pas ajoutées. SK2 bascule la liste noire, Long MENU crée un canal prérempli, Long 1 envoie l'entrée au VFO.",
+"История хранит до 200 обнаружений сканера: частота, принятый код, чёрный список, длительность и количество приёмов. Приёмы VFO в SINGLE, DUAL или FULL WATCH туда не добавляются. SK2 переключает чёрный список, долгое MENU создаёт предзаполненный канал, долгое 1 отправляет запись в VFO."
+],
+"8fe758b6ae60": [
+"Si4732-A10 : FM, LW, MW, SW, avec RDS ; la BLU passe par un correctif logiciel",
+"Si4732-A10: FM, LW, MW, SW, с RDS; SSB работает через программное исправление"
+],
+"8fe7a6175ab0": [
+"Récepteur Si4732 : la modification",
+"Приёмник Si4732: модификация"
+],
+"8ff25ecdcfdf": [
+"* et #",
+"* и #"
+],
+"8ff97e88bdde": [
+"<b>Le bon modèle</b> : UV-K1 ou UV-K5 V3 (fiche 3). Un firmware de ce guide sur une autre version peut rendre la radio inutilisable.",
+"<b>Правильная модель</b>: UV-K1 или UV-K5 V3 (лист 3). Прошивка из этого руководства на другой версии может сделать рацию непригодной."
+],
+"900c43412b04": [
+"<b>WebSDR</b> : même idée, souvent sur plusieurs bandes à la fois ; le plus connu est celui de l'université de Twente, aux Pays-Bas (websdr.org pour la liste).",
+"<b>WebSDR</b>: та же идея, часто на нескольких диапазонах одновременно; самый известный — в Университете Твенте в Нидерландах (список: websdr.org)."
+],
+"900c79080308": [
+"touche latérale 1 · touche latérale 2",
+"боковая клавиша 1 · боковая клавиша 2"
+],
+"901426fbb20e": [
+"-32",
+"-32"
+],
+"902b081c12ae": [
+"Canal mémoire → mode fréquence, sur la même fréquence et avec les mêmes réglages.",
+"Канал памяти → режим частоты, на той же частоте с теми же настройками."
+],
+"902ba3cda188": [
+"7",
+"7"
+],
+"903007ba2366": [
+"<b>Solaire</b> : un régulateur solaire MPPT réglé pour une batterie lithium 3S (fin de charge à 12,6 V, floating et égalisation désactivés) ; choisis un modèle qui permet de régler les tensions à la main, beaucoup de régulateurs bon marché n'ont que des profils plomb ; un panneau de 20 à 50 W convient pour recharger lentement (fiche DIY16).",
+"<b>Солнце</b>: солнечный контроллер MPPT, настроенный на литиевую батарею 3S (конец заряда 12,6 В, поддержка и выравнивание выключены); выбери модель, позволяющую задать напряжения вручную, у многих дешёвых контроллеров есть только свинцовые профили; для медленной зарядки подойдёт панель 20 - 50 Вт (лист DIY16)."
+],
+"9036fd59fdcc": [
+"QRZ",
+"QRZ"
+],
+"904e27107863": [
+"GND",
+"GND"
+],
+"90597d41f970": [
+"un commun, deux contacts",
+"общий, два контакта"
+],
+"905cf26c81f3": [
+"monter  ·  descendre",
+"вверх  ·  вниз"
+],
+"905e0d36a846": [
+"5,02 m",
+"5,02 m"
+],
+"9062e429cccd": [
+"Moteurs, ressorts, tiges et vis, petites alimentations",
+"Двигатели, пружины, стержни и винты, небольшие блоки питания"
+],
+"9063be60f376": [
+"durée d'émission max.",
+"макс. длительность передачи"
+],
+"906865692869": [
+"1. Dipôle en V",
+"1. V-диполь"
+],
+"9076d638513c": [
+"LF, MF ET HF (30 kHz à 30 MHz) : rien d'écoutable sous 457 kHz",
+"LF, MF И HF (30 кГц - 30 МГц): ниже 457 кГц слушать нечего"
+],
+"907d9701d2a6": [
+"rtl_433 -f 868.3M -s 1000k -R 105",
+"rtl_433 -f 868.3M -s 1000k -R 105"
+],
+"907f2f99b12d": [
+"Images, cartes, avis (Amériques)",
+"Изображения, карты, предупреждения (Америка)"
+],
+"908432bc8659": [
+"Indicateur de format (×2)",
+"Индикатор формата (×2)"
+],
+"908dded2c2db": [
+"-23",
+"-23"
+],
+"908f880df4cf": [
+"Bruit de machine rythmé par ligne, tons bas et hauts",
+"Шум машины с ритмом строк, низкие и высокие тоны"
+],
+"909a483fa487": [
+"Clique et choisis le port USB de la radio ; si elle ne répond pas, éteins-la et rallume-la normalement (sans PTT)",
+"Нажми и выбери USB-порт рации; если она не отвечает, выключи и снова включи её обычно (без PTT)"
+],
+"909d67307dda": [
+"ROS à l'analyseur, condensateur de 100 à 200 pF à régler",
+"КСВ на анализаторе, конденсатор 100 - 200 пФ подобрать"
+],
+"909f99a779ad": [
+"Z",
+"Z"
+],
+"90bcffa0f58a": [
+"-57",
+"-57"
+],
+"90c90af1959d": [
+"GPIO 22",
+"GPIO 22"
+],
+"90cd77e8b239": [
+"19,6 kHz",
+"19,6 kHz"
+],
+"90d15b0ade08": [
+"GPL-3.0 ou plus (Armel F4HWN)",
+"GPL-3.0 или новее (Armel F4HWN)"
+],
+"90e4535c9252": [
+"Ponctuation et signaux de service",
+"Знаки препинания и служебные сигналы"
+],
+"90ebfa7371ce": [
+"Sans application, la radio sert à entendre la sonde : FM étroite, fréquence relevée sur SondeHub, signal de type « sifflement » à bande étroite. Le décodage complet se fait avec la clé SDR et auto_rx.",
+"Без приложения рация позволяет услышать зонд: узкая FM, частота с SondeHub, узкополосный сигнал вроде «свиста». Полное декодирование — SDR-донглом и auto_rx."
+],
+"90f0e6b4931f": [
+"ChDisp",
+"ChDisp"
+],
+"90f18d9ef869": [
+"Efface le texte décodé. Dans un exercice, recommence l'indicatif (Send Callsigns) ou le rejoue (Copy Callsigns) sans compter d'erreur.",
+"Стирает декодированный текст. В упражнении начинает позывной сначала (Send Callsigns) или воспроизводит его снова (Copy Callsigns) без засчитывания ошибки."
+],
+"90f473330e74": [
+"APRS Edit",
+"APRS Edit"
+],
+"90fb3cb9010f": [
+"FT8, FT4, PSK31, Olivia, Feld Hell, JT65, MSK144, MFSK16 : signal, réglages et décodage",
+"FT8, FT4, PSK31, Olivia, Feld Hell, JT65, MSK144, MFSK16: сигнал, настройка и декодирование"
+],
+"90ffef0aa129": [
+"<b><font name=\"DVM\">!</font></b> <font size=\"5.6\" color=\"#6B6B7B\">33</font>",
+"<b><font name=\"DVM\">!</font></b> <font size=\"5.6\" color=\"#6B6B7B\">33</font>"
+],
+"91022d022016": [
+"Radiosondes : sites de lancement, modulation",
+"Радиозонды: места запуска, модуляция"
+],
+"91032ad7bbcb": [
+"20",
+"20"
+],
+"910659e1c400": [
+"Éloigner la clé de l'ordinateur (rallonge USB), soigner l'alimentation",
+"Отодвинуть донгл от компьютера (USB-удлинитель), позаботиться о питании"
+],
+"9106c672b8c2": [
+"Le Si4732 : schéma de la puce",
+"Si4732: схема микросхемы"
+],
+"9108ecccaf2d": [
+"Reçues en Europe la nuit",
+"Принимаются в Европе ночью"
+],
+"910da5f5ef88": [
+"Change le pas. En mode mémoire, le nouveau pas est enregistré dans le canal.",
+"Меняет шаг. В режиме памяти новый шаг сохраняется в канале."
+],
+"910ea30a3ff1": [
+"Horus RX",
+"Horus RX"
+],
+"9112878ad5e2": [
+"Scanne une plage temporaire ; MENU ouvre SCANRANGE (FSTART, FSTOP, STEP, MOD, BANDW).",
+"Сканирует временный диапазон; MENU открывает SCANRANGE (FSTART, FSTOP, STEP, MOD, BANDW)."
+],
+"91165a5554c3": [
+"Le tableau à garder dans le kit : quel programme décode quoi, sur quel système, et s'il marche sans Internet",
+"Таблица, которую нужно держать в наборе: какая программа что декодирует, на какой системе и работает ли без Интернета"
+],
+"911725cacab3": [
+"À gauche de l'axe",
+"Слева от оси"
+],
+"911750d8b947": [
+"Sur la CB (27 MHz, canaux dans la fiche 13), on utilise les « codes 10 » venus des États-Unis, souvent mêlés au jargon. L'usage varie selon les régions et les groupes : ce sont des repères, pas une norme.",
+"В CB (27 МГц, каналы на листе 13) используют «коды 10», пришедшие из США, часто смешанные с жаргоном. Использование зависит от региона и группы: это ориентиры, а не стандарт."
+],
+"911c0f468429": [
+"APRS (AFSK 1200 bauds) dans le son du récepteur FM : une bande de 1200 à 2200 Hz, en salves (simulation, fiche 6).",
+"APRS (AFSK 1200 Бод) в звуке FM-приёмника: полоса от 1200 до 2200 Гц пакетами (моделирование, лист 6)."
+],
+"911e55118ad1": [
+"Numérique chiffré",
+"Зашифрованный цифровой"
+],
+"911f0b9e8235": [
+"00, 25, 50, 75",
+"00, 25, 50, 75"
+],
+"9127bdfb5fcd": [
+"Spectre lissé (Smooth) à gauche et spectre brut (Raw) à droite.",
+"Сглаженный спектр (Smooth) слева и сырой спектр (Raw) справа."
+],
+"912c4df91620": [
+"Avions en direct, bateaux, sondes, capteurs",
+"Самолёты в реальном времени, суда, зонды, датчики"
+],
+"912d02ecbc29": [
+"<b>Le signal.</b> Des émetteurs de la marine russe répètent sans fin une seule lettre en Morse, chacun à 100 Hz de son voisin : D, P, S, C, A, F, K ou M selon le site. <b>Waterfall.</b> Des lignes pointillées parallèles, très proches, chacune avec son rythme. Vers 4558, 5154, 7039, 10 872, 13 528 et 16 332 kHz, en CW (fiche 44).",
+"<b>Сигнал.</b> Передатчики российского флота бесконечно повторяют одну букву морзянкой, каждый на 100 Гц от соседа: D, P, S, C, A, F, K или M в зависимости от места. <b>Водопад.</b> Параллельные пунктирные линии, очень близкие, каждая со своим ритмом. Около 4558, 5154, 7039, 10 872, 13 528 и 16 332 кГц, в CW (лист 44)."
+],
+"912ff68d26c9": [
+"RTTY météo du DWD (Allemagne)",
+"Метео-RTTY от DWD (Германия)"
+],
+"91326cbeff3b": [
+"Irlande",
+"Ирландия"
+],
+"91329a254cad": [
+"244 à 246",
+"244 - 246"
+],
+"913a8d789853": [
+"FW",
+"FW"
+],
+"913cae3a2563": [
+"Câble de programmation pour UV-K1 et UV-K5 V3",
+"Кабель программирования для UV-K1 и UV-K5 V3"
+],
+"913d383d2416": [
+"environ 30 s (3 min à l'arrêt)",
+"примерно 30 с (3 мин на стоянке)"
+],
+"9143136a89fe": [
+"Quelles sondes ?",
+"Какие зонды?"
+],
+"91472a39a0e0": [
+"≈ 2500 Ω",
+"≈ 2500 Ω"
+],
+"914e37eac200": [
+"Régulateur de charge",
+"Контроллер заряда"
+],
+"914fd65ddda1": [
+"tube aluminium Ø 6 mm (trépied intégré) ;",
+"труба алюминиевая Ø 6 мм (для встроенного штатива);"
+],
+"914ff79593a7": [
+"Petite expérience",
+"Небольшой опыт"
+],
+"91509fe047f2": [
+"2 / 3 / 4 (F puis : en arrière) : vitesse, tonalité, délai",
+"2 / 3 / 4 (F, затем: назад): скорость, тон, задержка"
+],
+"91511b959c5b": [
+"Guide Falcon 4K v4.0.0 : P-E-lab (Apache 2.0)",
+"Руководство Falcon 4K v4.0.0: P-E-lab (Apache 2.0)"
+],
+"9151c91383b1": [
+"Position, vitesse et route sur la piste ou les taxiways",
+"Позиция, скорость и курс на ВПП или рулёжных дорожках"
+],
+"91573166eb42": [
+"LoRaWAN EU868",
+"LoRaWAN EU868"
+],
+"9158c4439ee8": [
+"Entrer en mode DFU (pour flasher)",
+"Войти в режим DFU (для прошивки)"
+],
+"915ab495a80e": [
+"1,536 MHz par bloc",
+"1,536 МГц на блок"
+],
+"915cb4cdb99e": [
+"Voie ① : AM",
+"Тракт ①: AM"
+],
+"915d0f2d7a73": [
+"Alimentation : deux câbles RG58 de 19,3 et 38,9 cm. La différence de 19,6 cm fait un quart d'onde dans le câble et décale les dipôles de 90°. Les quatre âmes sont soudées, puis deux câbles TV 75 Ω de 23,44 cm en parallèle ramènent vers le connecteur SO-239.",
+"Питание: два кабеля RG58 по 19,3 и 38,9 см. Разница 19,6 см составляет четверть волны в кабеле и сдвигает диполи на 90°. Четыре центральные жилы спаяны, затем два ТВ-кабеля 75 Ом по 23,44 см параллельно ведут к разъёму SO-239."
+],
+"915dada3ae4e": [
+"<b>Abaque de Smith</b> : le centre vaut 50 Ω ; l'axe horizontal est la résistance pure (0 Ω à gauche, infini à droite) ; la moitié haute est inductive (X positif), la moitié basse capacitive (X négatif). La courbe coupe l'axe horizontal à la résonance.",
+"<b>Диаграмма Смита</b>: центр равен 50 Ом; горизонтальная ось — чистое сопротивление (0 Ом слева, бесконечность справа); верхняя половина индуктивная (X положительный), нижняя ёмкостная (X отрицательный). Кривая пересекает горизонтальную ось на резонансе."
+],
+"915f641e24d6": [
+"Discône",
+"Дискоконусная"
+],
+"916e58cdbe2c": [
+"fs / N. À 8 kHz avec N = 160 : 50 Hz par canal, une mesure toutes les 20 ms",
+"fs / N. На 8 кГц с N = 160: 50 Гц на канал, одно измерение каждые 20 мс"
+],
+"9172e853d904": [
+"Où",
+"Где"
+],
+"918a896de213": [
+"Règle",
+"Правило"
+],
+"918ee075a17f": [
+"<b>Inondation gérée (managed flooding)</b> : un nœud qui entend un paquet nouveau le réémet une fois, sauf s'il a déjà entendu un autre nœud le faire. Plus un nœud est loin de l'émetteur (signal faible), plus il réémet tôt, pour que le paquet avance vite.",
+"<b>Управляемая лавина (managed flooding)</b>: узел, слышащий новый пакет, ретранслирует его один раз, если ещё не услышал, что это сделал другой узел. Чем дальше узел от передатчика (слабый сигнал), тем раньше он ретранслирует, чтобы пакет продвигался быстро."
+],
+"9197138a0236": [
+"La balise NDB : le plus ancien radiophare",
+"Маяк NDB: самый старый радиомаяк"
+],
+"9199d4d967bf": [
+"identiques",
+"одинаковые"
+],
+"91a07087a575": [
+"LF",
+"LF"
+],
+"91a3f8bde9ce": [
+"bloc de 25 kHz, + 0 kHz",
+"блок 25 кГц, + 0 кГц"
+],
+"91aaae9a17ff": [
+"8,2 cm",
+"8,2 cm"
+],
+"91ab4e1336f2": [
+"Nouveautés v7",
+"Новое в v7"
+],
+"91aed547ab3b": [
+"SetCtr · SetInv",
+"SetCtr · SetInv"
+],
+"91afc680d503": [
+"Réservé aux grandes antennes et aux modes numériques très sensibles (JT65, Q65) ; on peut écouter les grosses stations avec une Yagi et un SDR",
+"Только для больших антенн и очень чувствительных цифровых режимов (JT65, Q65); большие станции можно слушать с Yagi и SDR"
+],
+"91b7a2fc6c71": [
+"<b>Courbe.</b> Une FSK adoucie (GMSK) en salves de 26 ms, une fois sur 161,975 MHz, une fois sur 162,025 MHz (échelle réduite). <b>Waterfall.</b> Deux colonnes de petits traits brefs, 50 kHz d'écart, un claquement régulier ; plus il y a de navires, plus c'est serré (fiche 19).",
+"<b>Кривая.</b> Мягкая FSK (GMSK) пакетами по 26 мс, то на 161,975 МГц, то на 162,025 МГц (уменьшенный масштаб). <b>Водопад.</b> Два столбца коротких чёрточек с разносом 50 кГц, равномерное щёлканье; чем больше судов, тем плотнее (лист 19)."
 ]
 }
