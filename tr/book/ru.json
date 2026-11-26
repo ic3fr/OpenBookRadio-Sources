@@ -5718,5 +5718,445 @@
 "1f094b9af504": [
 "Régulateur fixe 5 V, 12 V",
 "Фиксированный стабилизатор 5 В, 12 В"
+],
+"1f0dd6a771e5": [
+"Module non chargé",
+"Модуль не загружен"
+],
+"1f1633f3c903": [
+"5 à 10 m",
+"5 - 10 м"
+],
+"1f1d882cfb38": [
+"Radio check",
+"Проверка связи (radio check)"
+],
+"1f1f7b5995a6": [
+"La lampe dessinée suit la vraie lampe de la radio, clignotement et SOS compris.",
+"Нарисованный фонарик повторяет настоящий фонарик рации, включая мигание и SOS."
+],
+"1f2bfeda2db7": [
+"Radio numérique",
+"Цифровое радио"
+],
+"1f2cbf36fc79": [
+"Valeurs",
+"Значение"
+],
+"1f2fde7d2d38": [
+"14,2",
+"14,2"
+],
+"1f309bcc29c7": [
+"ACARS",
+"ACARS"
+],
+"1f30fdd407df": [
+"buzzer passif, 27 à 35 mm, avec ses deux fils",
+"пассивный зуммер, 27 - 35 мм, с двумя проводами"
+],
+"1f3494655312": [
+"512, 1200 (le plus courant) ou 2400 bauds",
+"512, 1200 (самая распространённая) или 2400 Бод"
+],
+"1f4009033d5e": [
+"PAN-PAN",
+"PAN-PAN"
+],
+"1f47d0c2a687": [
+"24 915 (FT8)",
+"24 915 (FT8)"
+],
+"1f4d03c4b8ce": [
+"21 34 38 ... 54 65 73 74",
+"21 34 38 ... 54 65 73 74"
+],
+"1f4e3222904f": [
+"générateur, secteur",
+"генератор, сеть"
+],
+"1f565f1be7c1": [
+"* : HEX / TEXT",
+"*: HEX / TEXT"
+],
+"1f661013b994": [
+"MSK à 2000 bauds, deux tonalités de 1000 et 2000 Hz ; trames de 72 ms répétées tant qu'on émet",
+"MSK, 2000 Бод, два тона 1000 и 2000 Гц; кадры по 72 мс, которые повторяются, пока длится передача"
+],
+"1f6622eceeab": [
+"Jusqu'à 100 mW en Bluetooth 5, souvent 1 à 10 mW",
+"До 100 мВт в Bluetooth 5, часто 1 - 10 мВт"
+],
+"1f6b3b27b970": [
+"•—•—•—",
+"•—•—•—"
+],
+"1f78b7a1d6dc": [
+"Raie de l'hydrogène à 21 cm (1420,405 MHz)",
+"Линия водорода 21 см (1420,405 МГц)"
+],
+"1f7b491122b0": [
+"Écrire à une autre radio sans Internet",
+"Написать другой рации без Интернета"
+],
+"1f80305f1f7e": [
+"titre, sous-titre, badge d'état (guide, vérifié, à confirmer…), encadré « En bref », tableaux et listes, sources datées en bas, zone « Notes personnelles »",
+"заголовок, подзаголовок, значок статуса (руководство, проверено, нужно подтвердить…), рамка «Кратко», таблицы и списки, датированные источники внизу, поле «Личные заметки»"
+],
+"1f81aeeeaecb": [
+"Le montage de Guanella met deux lignes 1:1 en parallèle à l'entrée et en série à la sortie. La tension double, le courant diminue de moitié : l'impédance est multipliée par 4.",
+"Схема Гуанеллы соединяет две линии 1:1 параллельно на входе и последовательно на выходе. Напряжение удваивается, ток уменьшается вдвое: импеданс умножается на 4."
+],
+"1f857e9f1b31": [
+"Notes personnelles (tores achetés, spires réelles, mesures)",
+"Личные заметки (купленные тороиды, фактические витки, измерения)"
+],
+"1f8800a39034": [
+"Raspberry Pi 3 ou plus récent, ou tout PC Linux",
+"Raspberry Pi 3 или новее, или любой ПК с Linux"
+],
+"1f88d448316d": [
+"AndFlmsg",
+"AndFlmsg"
+],
+"1f91cb209f2f": [
+"60 m",
+"60 m"
+],
+"1f948c7fba48": [
+"RG58",
+"RG58"
+],
+"1f9bef6dcd50": [
+"Canots et radeaux de survie",
+"Спасательные шлюпки и плоты"
+],
+"1f9fa6c530ba": [
+"Copy, roger",
+"Принято (copy, roger)"
+],
+"1f9fdb2b80e1": [
+"Réel (MHz)",
+"Реальная (МГц)"
+],
+"1fa6f4426d63": [
+"≈ 70° d'ouverture, dont ≈ 30° vraiment utiles : on vise à peu près, sans suivre",
+"Апертура излучения (ширина ДН основного лепестка): 70°, эффективно — 30°; наводят приблизительно, без слежения"
+],
+"1fa83d12ee61": [
+"il tourne en boucle entre les bornes (de VFO1 à VFO2) ;",
+"он работает по кругу между границами (от VFO1 до VFO2);"
+],
+"1fa9ff2287f5": [
+"CW 18 068-18 095 · numérique 18 095-18 110 · balise 18 110 · CW/phonie 18 110-18 168",
+"CW 18 068-18 095 · цифровые 18 095-18 110 · маяк 18 110 · CW/телефония 18 110-18 168"
+],
+"1fb0c4ef489f": [
+"G/M",
+"G/M"
+],
+"1fb28f232b6d": [
+"ZS",
+"ZS"
+],
+"1fb3fadd3d4c": [
+"145 et 435 MHz · difficile",
+"145 и 435 МГц · сложно"
+],
+"1fb6e617551f": [
+"Météo à l'écoute : ATIS, VOLMET et tour",
+"Погода в эфире: ATIS, VOLMET и вышка"
+],
+"1fcb3ad2968f": [
+"DAC gauche / droit, LOUT et ROUT",
+"Левый / правый ЦАП, LOUT и ROUT"
+],
+"1fe2c16f3e33": [
+"1300 Hz, points et tirets alternés",
+"1300 Гц, чередование точек и тире"
+],
+"1fe59390acc1": [
+"Visible",
+"Видимый"
+],
+"1fe8b581cce5": [
+"NAV : défile, puis page suivante",
+"NAV: прокручивает, затем следующая страница"
+],
+"2001a5716e97": [
+"VHF aviation 118 - 137 MHz, AM",
+"Авиационный VHF 118 - 137 МГц, AM"
+],
+"20086dc57a7f": [
+"À utiliser pour",
+"Использовать для"
+],
+"20107747513b": [
+"Watts Vision : 868,3 MHz",
+"Watts Vision: 868,3 МГц"
+],
+"201477306c6e": [
+"github.com/armel/uv-k1-k5v3-firmware-custom (pilote CHIRP : github.com/armel/uv-k5-chirp-driver)",
+"github.com/armel/uv-k1-k5v3-firmware-custom (драйвер CHIRP: github.com/armel/uv-k5-chirp-driver)"
+],
+"20209c3bd259": [
+"<b>Exemple : la tour de ton aérodrome est annoncée sur 124,835.</b> Le reste est 10 : début de bloc 124,825, plus 8,333 kHz = <b>124,8333 MHz</b> réels. Ta radio ne propose pas cette valeur. Pas de 6,25 kHz : tu peux régler <b>124,83125</b> (écart 2,1 kHz, bonne écoute en AM). Pas de 12,5 kHz : <b>124,8375</b> (écart 4,2 kHz, à la limite mais audible). Pas de 25 kHz seulement : 124,825 (écart 8,3 kHz), le son est faible ou déformé. Programme de préférence une mémoire par canal avec le nom en étiquette.",
+"<b>Пример: вышка твоего аэродрома объявлена на 124,835.</b> Остаток — 10: начало блока 124,825, плюс 8,333 кГц = <b>124,8333 МГц</b> реальной частоты. Твоя рация такого значения не предлагает. Шаг 6,25 кГц: можешь установить <b>124,83125</b> (отклонение 2,1 кГц, хорошо слышно в AM). Шаг 12,5 кГц: <b>124,8375</b> (отклонение 4,2 кГц, на пределе, но слышно). Только шаг 25 кГц: 124,825 (отклонение 8,3 кГц), звук слабый или искажённый. Лучше запрограммировать отдельную ячейку памяти для каждого канала с названием в качестве метки."
+],
+"20250f377cdc": [
+"Encombrant",
+"Громоздкий"
+],
+"2028eaf7fcdd": [
+"7 / VOX long",
+"7 / долгое VOX"
+],
+"20392dd5244e": [
+"Port externe à 2 contacts câblé en paddle. Manipulateur iambique actif.",
+"Внешний 2-контактный порт, подключённый как paddle. Ямбический манипулятор активен."
+],
+"203e8efd6f48": [
+"Achetés sur AliExpress (liens dans la notice d'origine) : insert fileté de trépied ; rayons du réflecteur, rayons M3 ; ressorts 1,2 × 6 × 25 mm (durs) ; ressorts 0,8 × 6 × 25 mm (souples) ; vis M4 × 35 ; vis M4 × 40 ; écrous M4 ; écrous M3 ; vis M2,5.",
+"Покупается на Aliexpress.com (ссылки в оригинальной инструкции): штативная резьба-вставка; лучи рефлектора, спицы M3; пружины 1,2 × 6 × 25 мм (жёсткие); пружины 0,8 × 6 × 25 мм (мягкие); винты М4 × 35; винты М4 × 40; гайки М4; гайки М3; винты M2,5."
+],
+"2043b39ae897": [
+"Sur ordinateur : NanoVNA-Saver",
+"На компьютере: NanoVNA-Saver"
+],
+"204d1bfdd0ca": [
+"Tore FT140-43 ; fil émaillé ou câble torsadé ; boîtier ; deux bornes ou SO-239",
+"Тороид FT140-43; эмалированный провод или витой кабель; корпус; две клеммы или SO-239"
+],
+"2050d0e741e4": [
+"9 Call",
+"9 Call"
+],
+"20513b4f48c1": [
+"Idem + RXMOD, ScanLst Up / Dw, HISTORY, VOX, PTT 2, VFO A/B. Par défaut : F1 court ScanLst Up, F1 long MONITOR, F2 court ScanLst Dw, F2 long RXMOD",
+"То же + RXMOD, ScanLst Up / Dw, HISTORY, VOX, PTT 2, VFO A/B. По умолчанию: F1 коротко ScanLst Up, F1 долго MONITOR, F2 коротко ScanLst Dw, F2 долго RXMOD"
+],
+"2053495786af": [
+"C1, C2",
+"C1, C2"
+],
+"20607c466a6c": [
+"Stations de lancement autour de la France",
+"Станции запуска вокруг Франции"
+],
+"2064cb643caa": [
+"SQL",
+"SQL"
+],
+"2068fe6e8132": [
+"JXN",
+"JXN"
+],
+"206a653a502c": [
+"<b>Courbe.</b> Quatre niveaux de fréquence : chaque symbole porte deux bits. <b>Waterfall.</b> Un bloc rectangulaire de 6 à 12,5 kHz, plein comme du bruit, souvent en salves (le DMR partage le canal en deux créneaux). Un « frrr » rauque à l'oreille (fiche 47).",
+"<b>Кривая.</b> Четыре уровня частоты: каждый символ несёт два бита. <b>Водопад.</b> Прямоугольный блок 6 - 12,5 кГц, сплошной, как шум, часто пакетами (DMR делит канал на два слота). На слух — хриплое «фррр» (лист 47)."
+],
+"206d06056e6e": [
+"Mult",
+"Mult"
+],
+"206e0e0c47f2": [
+"PTT : envoyer (long : rappel) · F : effacer · 0 : espace · * : ABC / abc / 123 (long : fréquence)",
+"PTT: отправить (долго: повтор) · F: стереть · 0: пробел · *: ABC / abc / 123 (долго: частота)"
+],
+"206f624491bf": [
+"145 MHz : 178 / 145 = 1,23 m",
+"145 МГц: 178 / 145 = 1,23 м"
+],
+"20826fe8de52": [
+"Compiler depuis les sources",
+"Скомпилировать из исходников"
+],
+"2084aaa53503": [
+"TXDELAY",
+"TXDELAY"
+],
+"20966be11823": [
+"fil généralement vert dans les câbles USB",
+"провод, обычно зелёный в USB-кабелях"
+],
+"209e521db2c3": [
+"Capteurs de pression des pneus (TPMS)",
+"Датчики давления в шинах (TPMS)"
+],
+"20aa9737bc1a": [
+"Base de toute antenne HF, bonne écoute en 40 et 80 m",
+"Основа любой HF-антенны, хорошее прослушивание на 40 и 80 м"
+],
+"20acf84bf70c": [
+"<b>Attention.</b> Il s'ouvre en maintenant <b>PTT + touche latérale 1</b> à l'allumage, puis apparaît dans la catégorie <b>Service</b> et à la fin de All. <b>F Lock</b> règle les bandes où l'émission est autorisée : n'émets que dans le cadre de ta licence (fiche R01). <b>Reset ALL</b> efface aussi tous les canaux : sauvegarde avant (fiche 8).",
+"<b>Внимание.</b> Оно открывается удержанием <b>PTT + боковая клавиша 1</b> при включении, затем появляется в категории <b>Service</b> и в конце All. <b>F Lock</b> задаёт диапазоны, где передача разрешена: передавай только в пределах своей лицензии (лист R01). <b>Reset ALL</b> также стирает все каналы: заранее сделай резервную копию (лист 8)."
+],
+"20b978701e30": [
+"Choix de la liste ou de la bande ; en RANGE, l'éditeur SCANRANGE.",
+"Выбор списка или диапазона; в RANGE — редактор SCANRANGE."
+],
+"20bd8165a11e": [
+"Sources : ARRL News et bulletins IARUMS de la région 1 (radars transhorizon, intrus) ; expérience courante des radioamateurs pour les parasites. Consultés le 6 novembre 2026.",
+"Источники: ARRL News и бюллетени IARUMS региона 1 (загоризонтные радары, нарушители); обычный опыт радиолюбителей в отношении помех. Просмотрено 6 ноября 2026."
+],
+"20cbdc023d02": [
+"adresse ICAO de l'avion",
+"адрес ICAO самолёта"
+],
+"20cca00a935d": [
+"Sur le waterfall : le JT65 forme une échelle de points très fins qui sautent pendant presque une minute ; le MSK144 n'apparaît qu'en éclairs de quelques dixièmes de seconde, à l'instant où un météore passe ; le MFSK16 est une bande étroite où un seul petit trait saute de marche en marche. Les trois sont simulés en fiche 6.",
+"В водопаде: JT65 образует лестницу очень тонких точек, которые прыгают почти минуту; MSK144 появляется только вспышками по несколько десятых секунды, в момент, когда пролетает метеор; MFSK16 — узкая полоса, где одна маленькая чёрточка прыгает со ступеньки на ступеньку. Все три смоделированы на листе 6."
+],
+"20cfc1c005e7": [
+"NAV : message précédent ou suivant",
+"NAV: предыдущее или следующее сообщение"
+],
+"20cfd9415b7a": [
+"Vue directe stricte",
+"Строгая прямая видимость"
+],
+"20d41242cec2": [
+"Porte ET, norme IEC",
+"Вентиль И, стандарт IEC"
+],
+"20e3703fe985": [
+"Environ 20 à 40 milles nautiques entre navires (vue directe, selon la hauteur des antennes)",
+"Примерно 20 - 40 морских миль между судами (прямая видимость, в зависимости от высоты антенн)"
+],
+"20ec9a1511a6": [
+"49,1 / 98,2 / 147 cm",
+"49,1 / 98,2 / 147 cm"
+],
+"20ef443334f5": [
+"<b>Le signal.</b> Un téléphone 2G émet par salves de 0,577 ms, 217 fois par seconde. Un ampli audio mal blindé détecte ces salves et les fait entendre. <b>Waterfall.</b> Un peigne de raies tous les 217 Hz ; le fameux « ta-ta-tatata » juste avant que le téléphone sonne, puis un bourdonnement continu pendant l'appel. De plus en plus rare : les réseaux 2G ferment peu à peu (fiche 44).",
+"<b>Сигнал.</b> Телефон 2G передаёт пакетами по 0,577 мс, 217 раз в секунду. Плохо экранированный аудиоусилитель детектирует эти пакеты и делает их слышимыми. <b>Водопад.</b> Гребёнка линий каждые 217 Гц; знаменитое «та-та-татата» прямо перед звонком телефона, затем непрерывное гудение во время разговора. Всё реже: сети 2G постепенно закрывают (лист 44)."
+],
+"20f34ff98bf8": [
+"D'origine, la puissance de la radio sur la bande CB ne dépasse pas 0,01 W. Sans modification physique, émettre sur cette bande est donc non seulement inutile, mais dangereux pour la radio.",
+"С завода мощность рации в диапазоне CB не превышает 0,01 Вт. Поэтому без физической модификации передача в этом диапазоне не только бесполезна, но и опасна для рации."
+],
+"20f47a20dbaf": [
+"<b><font name=\"DVM\">_</font></b> <font size=\"5.6\" color=\"#6B6B7B\">95</font>",
+"<b><font name=\"DVM\">_</font></b> <font size=\"5.6\" color=\"#6B6B7B\">95</font>"
+],
+"20f7c8a2fa9d": [
+"Écran de démarrage",
+"Стартовый экран"
+],
+"20f96dffab36": [
+"Mauvaise vitesse (60/90/120/240) ou horloge audio imprécise",
+"Неправильная скорость (60/90/120/240) или неточный аудиотактовый генератор"
+],
+"20fc519e9bf5": [
+"Et",
+"И"
+],
+"2109b6aa7f75": [
+"RF Log Lite est l'historique d'activité compact et économe en mémoire de GOGUFW. Il garde les 20 derniers événements analogiques RX / TX terminés et montre le nom du canal ou la fréquence du VFO, le sens, la durée MM:SS et l'âge. La liste est gardée seulement en mémoire vive et s'efface au redémarrage, ce qui évite d'écrire dans la mémoire flash externe.",
+"RF Log Lite — компактная и экономная по памяти история активности GOGUFW. Она хранит 20 последних завершённых аналоговых событий RX / TX и показывает название канала или частоту VFO, направление, длительность MM:SS и давность. Список хранится только в оперативной памяти и стирается при перезапуске, что позволяет не писать во внешнюю флеш-память."
+],
+"210b225f1aab": [
+"ATIS RX",
+"ATIS RX"
+],
+"210e844d5a56": [
+"<b>Combien de tons, et quel rythme ?</b> Un ton haché (CW), deux tons qui alternent (RTTY, NAVTEX, DSC), plusieurs tons à la suite (Selcall, FT8).",
+"<b>Сколько тонов и в каком ритме?</b> Один прерывистый тон (CW), два чередующихся тона (RTTY, NAVTEX, DSC), несколько тонов подряд (Selcall, FT8)."
+],
+"210f8292c056": [
+"PTT : porteuse",
+"PTT: несущая"
+],
+"2113f7bfab26": [
+"0x01",
+"0x01"
+],
+"211ff997b89b": [
+"Sommaire de l'annexe",
+"Содержание приложения"
+],
+"21304eff491b": [
+"court",
+"короткий"
+],
+"213320452b84": [
+"434 MHz (RTTY, LoRa) ; APRS 144,800 MHz ; WSPR 14,0956 MHz",
+"434 МГц (RTTY, LoRa); APRS 144,800 МГц; WSPR 14,0956 МГц"
+],
+"2135bdbff3ef": [
+"8 V",
+"8 V"
+],
+"2136c7683565": [
+"5-Documents",
+"5-Документы"
+],
+"213b115808ce": [
+"FullDuplex",
+"FullDuplex"
+],
+"21414f56ee80": [
+"ScList",
+"ScList"
+],
+"2144ac92ba21": [
+"fréquence par défaut",
+"стандартная частота"
+],
+"214a112b4836": [
+"Amplificateur à faible bruit, contrôle de gain et amplificateur programmable : adaptent le niveau du signal capté par l'antenne FM (entrées FMIN et FMIP).",
+"Малошумящий усилитель, регулировка усиления и программируемый усилитель: согласуют уровень сигнала, принятого FM-антенной (входы FMIN и FMIP)."
+],
+"214ed3205a16": [
+"240 à 265 MHz (réception) ; 290 à 315 MHz (émission, non utilisée ici)",
+"240 - 265 МГц (RX); 290 - 315 МГц (TX, здесь не используется)"
+],
+"215021963b2d": [
+"<b>Pour la radio FM de diffusion.</b> La radio FM de diffusion (88 à 108 MHz) du firmware est reçue par une <b>puce FM dédiée</b>, séparée de la BK4829. Le schéma ci-dessous la montre : récepteur FM de 65 à 108 MHz en stéréo, architecture Low-IF, commandé par bus série. L'UV-K5 d'origine utilise le BK1080 pour cette fonction ; vérifie la référence sur ton exemplaire d'UV-K1. Quand on installe le module Si4732 (fiche K05), c'est ce composant qu'on dessoude.",
+"<b>Для FM-вещания.</b> FM-радио вещания (88 - 108 МГц) в прошивке принимает <b>отдельная FM-микросхема</b>, отделённая от BK4829. Схема ниже показывает её: стереоприёмник FM от 65 до 108 МГц, архитектура Low-IF, управление по последовательной шине. Оригинальная UV-K5 использует для этого BK1080; проверь маркировку на своём экземпляре UV-K1. Когда устанавливают модуль Si4732 (лист K05), отпаивают именно этот компонент."
+],
+"21606782c65e": [
+"=",
+"="
+],
+"21621c697b8d": [
+"~435 MHz · moyenne",
+"~435 МГц · средняя"
+],
+"216ed703e022": [
+"coupe toutes les liaisons",
+"разрывает все соединения"
+],
+"217f6cc65b83": [
+"Signe sur le waterfall",
+"Признак в водопаде"
+],
+"218062165fa5": [
+"<b>Identifier d'abord</b> : si tu ne sais pas quel mode c'est, regarde le waterfall (fiche 6) et essaie SigID (fiche 43) avant d'installer dix logiciels.",
+"<b>Сначала определи</b>: если не знаешь, что это за режим, посмотри на водопад (лист 6) и попробуй SigID (лист 43), прежде чем устанавливать десять программ."
+],
+"21806c710893": [
+"<b>Sécurité</b> : pose-les loin de toute ligne électrique, par temps calme et à deux. Un mât ou un fil qui touche une ligne peut être mortel. Une antenne extérieure demande une mise à la terre et un parafoudre.",
+"<b>Безопасность</b>: ставь их подальше от любых линий электропередачи, в тихую погоду и вдвоём. Мачта или провод, коснувшиеся линии, могут убить. Наружная антенна требует заземления и грозоразрядника."
+],
+"2180e98a4f6d": [
+"USER, LOW 1 à 5, MID, HIGH",
+"USER, LOW 1 - 5, MID, HIGH"
+],
+"2182bf91e16d": [
+"« Dit-dit-didit-dit » bourdonnant, surtout quand un appel ou un SMS arrive",
+"Жужжание «дит-дит-дидит-дит», особенно когда приходит звонок или SMS"
+],
+"219d998b6731": [
+"<b>Parasites internes</b> : si un « tac-tac-tac » régulier apparaît sur les bandes ondes courtes, ce sont peut-être des parasites de la radio elle-même. Ils viennent en partie des communications internes, en partie de l'écran. Deux solutions pour l'instant :",
+"<b>Внутренние помехи</b>: если на коротковолновых диапазонах появляется равномерное «так-так-так», это, возможно, помехи самой рации. Они отчасти от внутренних соединений, отчасти от экрана. Пока есть два решения:"
+],
+"219f020a5d2b": [
+"10,53 m",
+"10,53 m"
+],
+"21a336eb3025": [
+"4-Téléphone",
+"4-Телефон"
 ]
 }
