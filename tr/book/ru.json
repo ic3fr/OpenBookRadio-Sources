@@ -18478,5 +18478,445 @@
 "66045523e62f": [
 "Bruit, stries",
 "Шум, полосы"
+],
+"6609ced65b9e": [
+"F1Shrt / F1Long",
+"F1Shrt / F1Long"
+],
+"6621592cdddc": [
+"FM",
+"FM"
+],
+"662a7ac57c1b": [
+"Ce qui passe par le Bluetooth",
+"Что передаётся через Bluetooth"
+],
+"662df0d8c08b": [
+"Change la modulation AM / FM / USB.",
+"Меняет модуляцию AM / FM / USB."
+],
+"6630f0faaf2d": [
+"Clavier numérique : les fonctions secondaires dépendent du firmware (fiche K08).",
+"Цифровая клавиатура: дополнительные функции зависят от прошивки (лист K08)."
+],
+"6631aaadfb71": [
+"Le vocodeur AMBE est breveté : certains décodeurs ne le livrent pas, ou demandent un module à part. Le M17 utilise Codec2, libre.",
+"Вокодер AMBE запатентован: некоторые декодеры его не поставляют или требуют отдельного модуля. M17 использует свободный Codec2."
+],
+"663280e934fc": [
+"Cesse l'émission, fin de trafic",
+"Прекращаю передачу, конец связи"
+],
+"66365f2cf66d": [
+"Sources : wsprnet.org et WSJT-X (mode WSPR, fréquences par défaut) ; ncdxf.org (« Beacon schedule », projet IBP NCDXF / IARU), consultés le 6 novembre 2026.",
+"Источники: wsprnet.org и WSJT-X (режим WSPR, стандартные частоты); ncdxf.org («Beacon schedule», проект IBP NCDXF / IARU), просмотрено 6 ноября 2026."
+],
+"663f8cd34676": [
+"<b>Le signal.</b> Les petits satellites envoient régulièrement leurs mesures (batterie, températures) en FSK ou GMSK à 1200 ou 9600 bauds, vers 435–438 MHz. <b>Waterfall.</b> Des salves régulières qui glissent vers le bas d'une fois sur l'autre, par effet Doppler, pendant le passage (fiche 42).",
+"<b>Сигнал.</b> Маленькие спутники регулярно отправляют свои измерения (батарея, температуры) в FSK или GMSK на 1200 или 9600 Бод, около 435–438 МГц. <b>Водопад.</b> Регулярные пакеты, которые от раза к разу сдвигаются вниз из-за эффекта Доплера во время пролёта (лист 42)."
+],
+"66476232ec1a": [
+"MFSK / FT8 : huit tonalités",
+"MFSK / FT8: восемь тонов"
+],
+"66486f45c690": [
+"Éditions (depuis la v7.0.0)",
+"Редакции (с v7.0.0)"
+],
+"66592195ed9f": [
+"Brass v2.0 (ex-NR7Y CW)",
+"Brass v2.0 (бывший NR7Y CW)"
+],
+"6671afe2c881": [
+"F + : copie de fréquence et CTCSS ; enregistrer avec M",
+"F + : копирование частоты и CTCSS; сохранить через M"
+],
+"66722ac2db6b": [
+"Long 5",
+"Long 5"
+],
+"66750333f130": [
+"4177,5 · 6268 · 8376,5 · 12520 · 16695 kHz",
+"4177,5 · 6268 · 8376,5 · 12520 · 16695 kHz"
+],
+"667d66988f56": [
+"16,4 cm",
+"16,4 cm"
+],
+"6683a4458cd3": [
+"fil multibrin souple isolé de 0,4 à 0,75 mm², 2 m (réflecteur) ;",
+"провод многожильный гибкий сечением 0,4 - 0,75 мм² в изоляции, 2 м (для рефлектора);"
+],
+"6687faa328a5": [
+"16,5 MHz",
+"16,5 MHz"
+],
+"6693d0743bd2": [
+"NBEMS (formulaires)",
+"NBEMS (формы)"
+],
+"6697a26748ed": [
+"10-36",
+"10-36"
+],
+"66996ba8ded9": [
+"Caractères incohérents",
+"Бессмысленные символы"
+],
+"669be55ea0e7": [
+"Signification",
+"Значение"
+],
+"669d32d053c4": [
+"Maroc",
+"Марокко"
+],
+"669ffb37d619": [
+"Émettre, licence, indicatif, examen radioamateur",
+"Передача, лицензия, позывной, любительский экзамен"
+],
+"66af557a9cde": [
+"1,53 µH",
+"1,53 µH"
+],
+"66afb888fb5b": [
+"<b>Karina</b> : trois fonctions sont à laisser éteintes. Le <b>brouilleur analogique</b> (menu Scrambl, symbole SCR) rend la parole incompréhensible : c'est un codage, interdit sur les bandes radioamateur. Les <b>balises automatiques</b> (F + 1, 2 ou 3 très long, symbole RXTX) émettent seules quand un appel arrive : une station qui émet sans opérateur demande une autorisation particulière. Le <b>randomiseur</b> (F + 8 très long, symbole r) émet sur des fréquences et à des puissances tirées au hasard, micro coupé : c'est du brouillage, interdit partout.",
+"<b>Karina</b>: три функции нужно оставлять выключенными. <b>Аналоговый скремблер</b> (меню Scrambl, символ SCR) делает речь неразборчивой: это кодирование, запрещённое в любительских диапазонах. <b>Автоматические маяки</b> (очень долгое F + 1, 2 или 3, символ RXTX) передают сами, когда приходит вызов: станция, передающая без оператора, требует отдельного разрешения. <b>Рандомизатор</b> (очень долгое F + 8, символ r) передаёт на случайно выбранных частотах и мощностях, с выключенным микрофоном: это глушение, запрещённое везде."
+],
+"66afd2c4b398": [
+"Sélectionne un message.",
+"Выбирает сообщение."
+],
+"66b123aaf48c": [
+"30 ms",
+"30 ms"
+],
+"66b860f448de": [
+"3600 (secours) · 3690 (voix numérique) · 3573 (FT8)",
+"3600 (аварийный) · 3690 (цифровой голос) · 3573 (FT8)"
+],
+"66c083086999": [
+"<b>Hauteur</b> : une antenne horizontale à plus de λ/2 du sol a un angle de départ bas (DX). Plus basse (λ/8 à λ/4), elle envoie l'énergie vers le haut : propagation NVIS régionale en 80 et 40 m (0 - 500 km).",
+"<b>Высота</b>: горизонтальная антенна на высоте больше λ/2 от земли имеет низкий угол излучения (DX). Ниже (λ/8 - λ/4) она направляет энергию вверх: региональное распространение NVIS на 80 и 40 м (0 - 500 км)."
+],
+"66cac6b39af2": [
+"144,300 (appel SSB) · 145,500 (appel FM) · 144,800 (APRS)",
+"144,300 (вызов SSB) · 145,500 (вызов FM) · 144,800 (APRS)"
+],
+"66d261a8529b": [
+"Mauvaise vitesse série, ou TNC pas en mode KISS (mode commande texte)",
+"Неправильная скорость последовательного порта или TNC не в режиме KISS (режим текстовых команд)"
+],
+"66d2eb121d06": [
+"072",
+"072"
+],
+"66d6c9918985": [
+"1 si toutes les entrées à 1",
+"1, если все входы 1"
+],
+"66da1581ed6c": [
+"Roulements",
+"Подшипники"
+],
+"66eaf26b2831": [
+"ChName",
+"ChName"
+],
+"66ee3d518193": [
+"Glide (GS)",
+"Глиссада (GS)"
+],
+"66f0a0149018": [
+"Sensibilité du silencieux de la voie B. Le réglage Sql (point 1) s'applique aux voies A et B ; Sql 2 règle la voie B à part (il est remis à zéro quand on change Sql au point 1).",
+"Чувствительность шумоподавителя канала B. Настройка Sql (пункт 1) действует на каналы A и B; Sql 2 задаёт канал B отдельно (она сбрасывается, когда меняют Sql в пункте 1)."
+],
+"66f1a98a952d": [
+"Martinique",
+"Martinique"
+],
+"66fae7c3186c": [
+"26,965 - 27,405 MHz (40 canaux)",
+"26,965 - 27,405 МГц (40 каналов)"
+],
+"670a7ad82f8f": [
+"Peut remplacer la masse",
+"Может заменить массу"
+],
+"670d82f2e2a0": [
+"Un ping fort, une traînée (réverbération), puis l'écho faible",
+"Сильный пинг, шлейф (реверберация), затем слабое эхо"
+],
+"671ab55bc6ed": [
+"Tab5",
+"Tab5"
+],
+"671c33335fd8": [
+"RTTY RX 0.1",
+"RTTY RX 0.1"
+],
+"671cc6a3dfa9": [
+"-101",
+"-101"
+],
+"672796568e31": [
+"74,4 cm",
+"74,4 cm"
+],
+"672a7216153b": [
+"5 à 20 kHz · 0,5 à 2 kHz",
+"5 - 20 кГц · 0,5 - 2 кГц"
+],
+"67331694376f": [
+"Messenger FSK entre radios, HEARD, Range Check",
+"Messenger FSK между рациями, HEARD, Range Check"
+],
+"6734d5b55344": [
+"Fork de F4HWN par N7SIX, édition ApeXLabs v7.6.13 (14 novembre 2026) = applications overlay de F4HWN (celles de la v6) + waterfall ApeX. UV-K1 et UV-K5 V3. Dépôt github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0, Apache 2.0 avec NOTICE.",
+"Форк F4HWN от N7SIX, редакция ApeXLabs v7.6.13 (14 ноября 2026) = приложения overlay F4HWN (с v6) + водопад ApeX. UV-K1 и UV-K5 V3. Репозиторий github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0, Apache 2.0 с NOTICE."
+],
+"6737c26297ba": [
+"Élément précédent ou suivant.",
+"Предыдущий или следующий элемент."
+],
+"6742efd072f1": [
+"alpha du 19 juillet 2026",
+"альфа от 19 июля 2026"
+],
+"6747c2aaef8e": [
+"Mode de manipulateur et entrée fonctionnent comme un menu : rien ne change avant l'appui sur <b>M</b> (le titre porte M et une coche à gauche, au-dessus de la touche M). EXIT, la manipulation, l'émission ou 20 secondes sans appui ferment la fenêtre sans rien changer.",
+"Режим манипулятора и вход работают как меню: ничего не меняется до нажатия <b>M</b> (заголовок имеет M и галочку слева, над клавишей M). EXIT, манипуляция, передача или 20 секунд без нажатий закрывают окно без изменений."
+],
+"674f4ec90618": [
+"Enregistrer / supprimer",
+"Сохранить / удалить"
+],
+"67511cf79c15": [
+"DMR, C4FM, NXDN, dPMR",
+"DMR, C4FM, NXDN, dPMR"
+],
+"6757efd76ce2": [
+"•——",
+"•——"
+],
+"675d894ed891": [
+"138 - 144 MHz",
+"138 - 144 MHz"
+],
+"67627fe1ac9a": [
+"Si 0, déduit du nom du canal principal. Tous les nœuds doivent avoir le même créneau",
+"Если 0, выводится из названия основного канала. Все узлы должны иметь один и тот же слот"
+],
+"6765e396178f": [
+"Radio AM (fiche DIY11) : 230 µH avec 30 à 395 pF couvre 528 à 1916 kHz",
+"AM-приёмник (лист DIY11): 230 мкГн с 30 - 395 пФ охватывает 528 - 1916 кГц"
+],
+"67748358ac86": [
+"Partage avec le Wi-Fi 2,4 GHz",
+"Общий с Wi-Fi 2,4 ГГц"
+],
+"67749b322ea9": [
+"•••——",
+"•••——"
+],
+"6779b86d66b4": [
+"12 cellules de même modèle, même capacité, même âge",
+"12 элементов одной модели, одной ёмкости, одного возраста"
+],
+"6781af501e1e": [
+"Face avant, côtés et dessus : le rôle de chaque repère",
+"Передняя панель, бока и верх: назначение каждой отметки"
+],
+"67832dd25f0b": [
+"Fréquences",
+"Частоты"
+],
+"67894f53140f": [
+"Tout flashage commence par vérifier la charge de la batterie : sous 50 % (~7,2 V), le flashage peut mal se passer ou rester incomplet. Achète ou fabrique un câble de flashage à prise Kenwood et installe son pilote sur l'ordinateur. Prépare le programme de flashage et le firmware. Branche la radio allumée à l'ordinateur avec le câble et, avec le programme, sauvegarde tes calibrations et ton fichier de configuration. Mets la radio en mode flashage et, avec le programme, lance le fichier du firmware.",
+"Любая прошивка начинается с проверки заряда батареи: ниже 50 % (~7,2 В) прошивка может пройти плохо или остаться незавершённой. Купи или сделай кабель для прошивки с разъёмом Kenwood и установи его драйвер на компьютер. Подготовь программу для прошивки и прошивку. Подключи включённую рацию к компьютеру кабелем и программой сохрани свои калибровки и файл конфигурации. Переведи рацию в режим прошивки и программой запусти файл прошивки."
+],
+"678d7637c2e9": [
+"10 ms",
+"10 ms"
+],
+"679675a2abc8": [
+"CTCSS émission",
+"CTCSS передачи"
+],
+"679bace80a1e": [
+"KA52M : les 12 applications OURO sont retirées du pack de Dim0s ; Temp 433 passe en 0.4 dans le pack",
+"KA52M: 12 приложений OURO убраны из пакета Dim0s; Temp 433 в пакете обновлён до 0.4"
+],
+"679d68ccb813": [
+"<font name=\"DVM\">B</font>",
+"<font name=\"DVM\">B</font>"
+],
+"67a4846cfa19": [
+"DIY11, DIY12, DIY13",
+"DIY11, DIY12, DIY13"
+],
+"67a784ce0543": [
+"FT140-43",
+"FT140-43"
+],
+"67a7fa05a556": [
+"Écoute avec l'UV-K1",
+"Прослушивание с UV-K1"
+],
+"67aa6eaeed6f": [
+"<b>Améliorer le son</b> : à l'endroit de la photo, soude en parallèle au-dessus de la résistance un condensateur de 1 nF (102, boîtier 0603) : le son s'améliore nettement.",
+"<b>Улучшить звук</b>: в месте на фото припаяй параллельно сверху резистора конденсатор 1 нФ (102, корпус 0603): звук заметно улучшается."
+],
+"67abf02d8641": [
+"802.11ax",
+"802.11ax"
+],
+"67adaa8fff13": [
+"Mémoires regroupées par liste, sans renuméroter la mémoire.",
+"Ячейки памяти, сгруппированные по спискам, без перенумерации памяти."
+],
+"67b04243a330": [
+"Listes et bandes",
+"Списки и диапазоны"
+],
+"67bac7a98fc6": [
+"7110 (secours) · 7171 (SSTV)",
+"7110 (аварийный) · 7171 (SSTV)"
+],
+"67bccd632d9d": [
+"Compnd",
+"Compnd"
+],
+"67be09cd8ec2": [
+"TINY / CLASSIC",
+"TINY / CLASSIC"
+],
+"67cf5180cb3e": [
+"<b>Modules</b> : de petits modules à puce u-blox (série NEO-6M à M10) ou équivalente donnent la position par une liaison série à 9600 bauds en phrases <b>NMEA</b>. Un module récent suit plusieurs constellations à la fois (GPS, GLONASS, Galileo, BeiDou), ce qui accélère la prise de position.",
+"<b>Модули</b>: небольшие модули на микросхеме u-blox (серии NEO-6M - M10) или аналогичной дают позицию через последовательную связь 9600 Бод предложениями <b>NMEA</b>. Современный модуль следит сразу за несколькими группировками (GPS, ГЛОНАСС, Galileo, BeiDou), что ускоряет определение позиции."
+],
+"67d47cc64016": [
+"circulaire droite, celle des satellites UHF militaires",
+"правая круговая, как у военных UHF-спутников"
+],
+"67dbead920fe": [
+"Ligne USB-C",
+"Линия USB-C"
+],
+"67e0dbf88410": [
+"PMR446",
+"PMR446"
+],
+"67e7cc36c8c1": [
+"Comprendre le Bluetooth et le Wi-Fi",
+"Понять Bluetooth и Wi-Fi"
+],
+"67f25966b587": [
+"Firmware Fusion (F4HWN)",
+"Firmware Fusion (F4HWN)"
+],
+"67fb106d2cd7": [
+"Firmware Brass (ex-NR7Y CW)",
+"Прошивка Brass (бывший NR7Y CW)"
+],
+"67fc009a93a6": [
+"A. Circuit imprimé",
+"A. Печатная плата"
+],
+"67fdeaba7210": [
+"Altitude : code de 12 bits ; si le bit Q vaut 1, altitude = N × 25 - 1000 ft. Vitesse (sous-type 1) : composantes Est-Ouest et Nord-Sud, d'où la vitesse sol et la route. Valeurs vérifiées par un décodage complet de ces trames.",
+"Высота: 12-битный код; если бит Q = 1, высота = N × 25 - 1000 ft. Скорость (подтип 1): составляющие восток-запад и север-юг, откуда путевая скорость и курс. Значения проверены полным декодированием этих кадров."
+],
+"6801b170c62b": [
+"24 915",
+"24 915"
+],
+"68074b808a6b": [
+"Messenger",
+"Messenger"
+],
+"680875560398": [
+"<b>Long</b> : liste des fréquences Loot. Dans le menu Loot : 4 ajoute ou retire la fréquence de la liste noire (Lock) jusqu'à l'arrêt ; 0 (long) efface la liste noire du Loot et la liste ATT ; M envoie la fréquence vers la voie VFO active (en MR, s'il existe un canal de cette fréquence, on passe sur ce canal) ; mise en mémoire depuis le VFO : point 13 Mem_ch. La liste Loot s'efface à l'arrêt de la radio. <b>F + long</b> : capture de fréquence, enregistrement par M. Par défaut, les filtres UHF/VHF sont coupés, comme dans les firmwares d'origine, et seuls les signaux locaux forts, ou les radios toutes proches, sont détectés. Pour augmenter la portée et la stabilité de la capture, choisis le filtre voulu avec 1 (VHF) ou 2 (UHF). En capture, la fréquence et le sous-ton « sautent » à l'écran (balayage) jusqu'à la capture ; une fois la fréquence trouvée, la valeur s'arrête. <b>F + très long</b> : mode PTT-Holder (garde l'émission jusqu'au prochain appui sur PTT) ; mise en émission directe par PTT + FN1 ensemble ; sortie du mode par un nouvel appui sur PTT.",
+"<b>Долго</b>: список частот Loot. В меню Loot: 4 добавляет или убирает частоту из чёрного списка (Lock) до выключения; 0 (долго) очищает чёрный список Loot и список ATT; M отправляет частоту в активный канал VFO (в MR, если есть канал на этой частоте, переходит на этот канал); запись в память из VFO: пункт 13 Mem_ch. Список Loot стирается при выключении рации. <b>F + долго</b>: захват частоты, сохранение через M. По умолчанию фильтры UHF/VHF выключены, как в оригинальных прошивках, и обнаруживаются только сильные местные сигналы или совсем близкие рации. Чтобы увеличить дальность и стабильность захвата, выбери нужный фильтр клавишей 1 (VHF) или 2 (UHF). Во время захвата частота и субтон «прыгают» на экране (сканирование) до захвата; когда частота найдена, значение останавливается. <b>F + очень долго</b>: режим PTT-Holder (удерживает передачу до следующего нажатия PTT); прямое включение передачи через PTT + FN1 вместе; выход из режима новым нажатием PTT."
+],
+"680d7a57c0b1": [
+"Décodeur ACARS par satellite (Inmarsat)",
+"Декодер спутникового ACARS (Inmarsat)"
+],
+"68135bb8f15e": [
+"Reste",
+"Остаток"
+],
+"6816aa80398b": [
+"PTT et Long 2 (en DUAL) seulement ; toutes les autres touches sont bloquées.",
+"Только PTT и долгое 2 (в DUAL); все остальные клавиши заблокированы."
+],
+"6816e99feb00": [
+"Deux boucles hélicoïdales croisées de tailles différentes, de l'ordre de 50 à 60 cm de haut en 137 MHz. Diagramme en dôme vers le haut",
+"Две скрещённые винтовые петли разных размеров, высотой около 50 - 60 см на 137 МГц. Диаграмма в форме купола вверх"
+],
+"681914789ef6": [
+"La plupart des modules l'ont déjà ; vérifie la présence des prises d'antenne FM et AM",
+"Большинство модулей это уже имеют; проверь наличие антенных гнёзд FM и AM"
+],
+"68192900a58f": [
+"Le courant ne vient qu'en roulant : charge une batterie externe (qui accepte de charger et de fournir en même temps), puis la radio sur la batterie.",
+"Ток есть только во время движения: заряжай внешнюю батарею (которая умеет заряжаться и отдавать одновременно), а от неё — рацию."
+],
+"6826f8d625b7": [
+"<b>Où l'entendre</b> : sur les fréquences voix HF aéronautiques en USB (par exemple Shanwick vers 2899, 5616 et 8864 kHz, à vérifier), souvent juste avant « Speedbird 123, Shanwick… ». Le SELCAL sert aussi en VHF AM.",
+"<b>Где услышать</b>: на авиационных голосовых частотах HF в USB (например, Shanwick около 2899, 5616 и 8864 кГц, проверь), часто прямо перед «Speedbird 123, Shanwick…». SELCAL используют и в VHF AM."
+],
+"682925f9dcaf": [
+"Identifiant de nœud tiré de la clé publique (plus de l'adresse MAC), signature des paquets, télémétrie et position désactivées par défaut, gestion du trafic (anti-doublons, limitation) et nouvelles régions radioamateur (70 cm, 1,25 m, 2 m).",
+"Идентификатор узла, полученный из открытого ключа (а не из MAC-адреса), подпись пакетов, телеметрия и позиция по умолчанию выключены, управление трафиком (защита от дубликатов, ограничение) и новые любительские регионы (70 см, 1,25 м, 2 м)."
+],
+"68302be52e67": [
+"APRS 9600 bauds",
+"APRS 9600 Бод"
+],
+"683b44f9b621": [
+"Beam",
+"Beam"
+],
+"683e725c03a8": [
+"116",
+"116"
+],
+"683efec546f3": [
+"Brochage différent selon le modèle (EBC ou CBE) : vérifie la fiche technique",
+"Цоколёвка зависит от модели (EBC или CBE): проверь техническое описание"
+],
+"683fc06d74d1": [
+"8D485020994409940838175B284F",
+"8D485020994409940838175B284F"
+],
+"68440da336f3": [
+"<b>RngRsp</b> commande les réponses PONG automatiques. Des délais d'ACK et de PONG aléatoires réduisent les collisions quand plusieurs radios répondent ensemble.",
+"<b>RngRsp</b> управляет автоматическими ответами PONG. Случайные задержки ACK и PONG уменьшают коллизии, когда несколько раций отвечают одновременно."
+],
+"6845f9b497b7": [
+"Se faire découvrir au loin, à utiliser avec parcimonie",
+"Чтобы тебя обнаружили издалека, использовать умеренно"
+],
+"6848f668b784": [
+"En parallèle sur le composant ou l'alimentation",
+"Параллельно компоненту или питанию"
+],
+"68551e923d6d": [
+"7 : port SIDE / USB",
+"7: порт SIDE / USB"
+],
+"685c58d5b763": [
+"Cette notice",
+"Эта инструкция"
+],
+"685f723af840": [
+"<b>Apps Falcon incluses</b> :",
+"<b>Встроенные приложения Falcon</b>:"
+],
+"686102db4387": [
+"<b>CW</b> :",
+"<b>CW</b> :"
 ]
 }
