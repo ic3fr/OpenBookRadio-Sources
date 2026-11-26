@@ -19358,5 +19358,445 @@
 "6ad00d5d6c8c": [
 "Petites ondes (PO / MW)",
 "Средние волны (СВ / MW)"
+],
+"6ad225b61bf0": [
+"Firmware F4HWN Si4732 (IOTCU)",
+"Firmware F4HWN Si4732 (IOTCU)"
+],
+"6ad30343a7ab": [
+"Fiche",
+"Лист"
+],
+"6ad521991e59": [
+"<font name=\"DVM\">S = A · B, A & B</font>",
+"<font name=\"DVM\">S = A · B, A & B</font>"
+],
+"6ad765f76fa0": [
+"237 mm",
+"237 mm"
+],
+"6adb1f47b58d": [
+"« MAYDAY, MAYDAY, MAYDAY. Ici… »",
+"«MAYDAY, MAYDAY, MAYDAY. ЗДЕСЬ…»"
+],
+"6adbeea19857": [
+"DME",
+"DME"
+],
+"6adca42eefc7": [
+"Ils demandent la radio allumée normalement, pas en DFU",
+"Они требуют обычно включённой рации, а не DFU"
+],
+"6adf134ed172": [
+"<b>Pas de contenu pour l'UV-K5 V1</b> : ses firmwares sont différents et peuvent bloquer les autres radios.",
+"<b>Никаких материалов для UV-K5 V1</b>: её прошивки другие и могут заблокировать другие рации."
+],
+"6ae1c2685db6": [
+"Notes personnelles (cellules testées, capacité mesurée, BMS utilisé, mesures de consommation)",
+"Личные заметки (проверенные элементы, измеренная ёмкость, использованный BMS, измерения потребления)"
+],
+"6aed90e61907": [
+"5. CJU (boucle + tige)",
+"5. CJU (петля + стержень)"
+],
+"6aef1dfd0d2f": [
+"GLONASS (Russie)",
+"ГЛОНАСС (Россия)"
+],
+"6af225ea10a0": [
+"OFF / ON (ON)",
+"OFF / ON (ON)"
+],
+"6af8a46cec3c": [
+"1 / SK2",
+"1 / SK2"
+],
+"6b002710558b": [
+"Historique : on l'entend aujourd'hui en enregistrement, ou par les répliques radioamateur lancées pour les anniversaires",
+"Исторический: сегодня его слышно в записи или через любительские копии, запускаемые к юбилеям"
+],
+"6b05f90eaeb0": [
+"Installer la v7",
+"Установить v7"
+],
+"6b11c777491f": [
+"Index par sujet",
+"Указатель по темам"
+],
+"6b284c663392": [
+"Où et comment",
+"Где и как"
+],
+"6b28e432a687": [
+"7. Libère l'écran de la carte en poussant le coin inférieur gauche du cadre de l'écran, près de la carte, avec les doigts ou un outil non métallique. Ce coin se soulève ; en remuant légèrement le cadre, le coin supérieur droit se libère aussi, et l'écran se rabat doucement vers le bord supérieur, où une nappe le relie à la carte.",
+"7. Освободи экран от платы, нажав пальцами или неметаллическим инструментом на нижний левый угол рамки экрана, рядом с платой. Этот угол поднимается; слегка пошевелив рамку, освобождаешь и верхний правый угол, а экран мягко откидывается к верхнему краю, где шлейф соединяет его с платой."
+],
+"6b29d2b71295": [
+"Bonne pratique à l'émission",
+"Хорошая практика передачи"
+],
+"6b33c5c135da": [
+"NON (NOT)",
+"НЕ (NOT)"
+],
+"6b38300a25ce": [
+"Catégorie",
+"Категория"
+],
+"6b3aaa87b678": [
+"Dans le spectre audio, deux raies à 90 Hz et 150 Hz. Leur rapport d'amplitude varie avec la position dans le faisceau",
+"В аудиоспектре две линии на 90 Гц и 150 Гц. Их соотношение амплитуд меняется с положением в луче"
+],
+"6b3b1868a0a2": [
+"Portée de plusieurs centaines de km. De nombreux émetteurs ont été arrêtés.",
+"Дальность несколько сотен км. Многие передатчики выключены."
+],
+"6b48b2851093": [
+"v2026-10-23 · 23 octobre 2026",
+"v2026-10-23 · 23 октября 2026"
+],
+"6b53f98b6f64": [
+"Valeurs (défaut)",
+"Значение (по умолчанию)"
+],
+"6b57d7d68223": [
+"<b><font name=\"DVM\">-</font></b> <font size=\"5.6\" color=\"#6B6B7B\">45</font>",
+"<b><font name=\"DVM\">-</font></b> <font size=\"5.6\" color=\"#6B6B7B\">45</font>"
+],
+"6b5992c4d32d": [
+"<b>4.</b> Informations utiles (météo, état, couleur ou signe pour te repérer), puis « À VOUS ».",
+"<b>4.</b> Полезная информация (погода, состояние, цвет или примета, чтобы тебя найти), затем «ПРИЁМ»."
+],
+"6b6ae0224c00": [
+"Mot",
+"Слово"
+],
+"6b717c6c0536": [
+"Plateforme d'applications de F4HWN, apparue en v6.0.0 dans l'édition expérimentale Labs et intégrée à <b>Fusion</b> depuis la v7.0.0 (18 novembre 2026) : les applications sont rangées en flash externe et chargées dans 4 Ko de RAM au lancement. L'édition Service n'a pas de lanceur.",
+"Платформа приложений F4HWN, появившаяся в v6.0.0 в экспериментальной редакции Labs и интегрированная в <b>Fusion</b> с v7.0.0 (18 ноября 2026): приложения хранятся во внешней флеш-памяти и при запуске загружаются в 4 КБ RAM. Редакция Service не имеет лаунчера."
+],
+"6b782d41b0c2": [
+"Sat",
+"Sat"
+],
+"6b979d97a529": [
+"-17",
+"-17"
+],
+"6b9dad27dc28": [
+"Wireless M-Bus, modes C et T, 100 kbit/s",
+"Wireless M-Bus, режимы C и T, 100 кбит/с"
+],
+"6b9fad04df70": [
+"Les radioamateurs signalent ces intrus au système de surveillance de l'IARU (<b>IARUMS</b>), qui publie un bulletin mensuel ; en France, la demande passe par le REF. Ne jamais tenter de « répondre » à un radar : il n'écoute pas.",
+"Радиолюбители сообщают об этих нарушителях в систему мониторинга IARU (<b>IARUMS</b>), которая публикует ежемесячный бюллетень; во Франции запрос идёт через REF. Никогда не пытайся «ответить» радару: он не слушает."
+],
+"6ba0c806f553": [
+"Ce livre (version normale et Lite), ses annexes UV-K1 / UV-K5 V3 et Manuels, les livrets UVK1-K5V3, les manuels des firmwares, tes listes de fréquences locales, les fiches techniques des composants",
+"Эта книга (обычная и Lite версии), её приложения UV-K1 / UV-K5 V3 и Руководства, брошюры UVK1-K5V3, руководства прошивок, твои списки местных частот, технические описания компонентов"
+],
+"6ba447a800f2": [
+"Applications des utilisateurs (dépôt fusion-community)",
+"Пользовательские приложения (репозиторий fusion-community)"
+],
+"6ba472bf7ff7": [
+"-79",
+"-79"
+],
+"6bb629d201d5": [
+"<font name=\"DVM\">8</font>",
+"<font name=\"DVM\">8</font>"
+],
+"6bbe78cb5729": [
+"CW 1810-1838 · numérique 1838-1843 · phonie 1843-2000",
+"CW 1810-1838 · цифровые 1838-1843 · телефония 1843-2000"
+],
+"6bbfb8a6f1f0": [
+"MONITOR SL",
+"MONITOR SL"
+],
+"6bc39d39dbd1": [
+"Menu de la radio : tous les réglages",
+"Меню рации: все настройки"
+],
+"6bce28b802d8": [
+"Fréquences repères",
+"Ориентировочные частоты"
+],
+"6bcfd8263cf9": [
+"-93",
+"-93"
+],
+"6bd2c657a9e4": [
+"Mesure à 10,7 cm de l'activité du Soleil, publiée chaque jour (NOAA SWPC)",
+"Измерение активности Солнца на 10,7 см, публикуется ежедневно (NOAA SWPC)"
+],
+"6bd388a3c18c": [
+"Cartes de vent, de vagues et de houle ; température de la mer ; glaces ; images satellite ; programme d'émission.",
+"Карты ветра, волн и зыби; температура моря; льды; спутниковые снимки; расписание передач."
+],
+"6bd55bfa7b14": [
+"Fréquences assignées (kHz)",
+"Назначенные частоты (кГц)"
+],
+"6bd7bac40ee3": [
+"Transpondeur géostationnaire (Europe, Afrique)",
+"Геостационарный транспондер (Европа, Африка)"
+],
+"6bde66e58db9": [
+"<b>Courbe.</b> Une AM dont la tonalité descend de 1600 à 300 Hz, deux à quatre fois par seconde. <b>Waterfall.</b> Une porteuse fixe et des bandes latérales qui glissent en éventail : le « wou-wou » des balises de détresse, aussi sur 121,375 MHz pour les exercices (fiches 28 et 29).",
+"<b>Кривая.</b> AM, тон которой спускается от 1600 до 300 Гц два-четыре раза в секунду. <b>Водопад.</b> Неподвижная несущая и боковые полосы, скользящие веером: «ву-ву» аварийных маяков, также на 121,375 МГц для учений (листы 28 и 29)."
+],
+"6bdfca35835a": [
+"Radiosondes, capteurs et objets connectés",
+"Радиозонды, датчики и подключённые устройства"
+],
+"6be1f8094335": [
+"Les bandes à connaître",
+"Диапазоны, которые нужно знать"
+],
+"6bef2011ccf6": [
+"identifiant d'un répéteur dans le chemin",
+"идентификатор ретранслятора в маршруте"
+],
+"6bf5da9c080b": [
+"Options",
+"Параметры"
+],
+"6bf9ef69816b": [
+"10 à 20 m de fil ; piquet de terre",
+"10 - 20 м провода; заземляющий кол"
+],
+"6bffee7a5c6b": [
+"<font name=\"DVM\">xC</font>",
+"<font name=\"DVM\">xC</font>"
+],
+"6c0ac76ca9fe": [
+"431",
+"431"
+],
+"6c0ae82c1d89": [
+"USB Port Iambic Reversed **",
+"USB Port Iambic Reversed **"
+],
+"6c0d18fa545a": [
+"Portable, 80/40/20/15/10 m",
+"Портативная, 80/40/20/15/10 м"
+],
+"6c10d73a9a0f": [
+"F1Shrt, F1Long, F2Shrt, F2Long programmables. F + SK1 / SK2 : change le pas. F + appui long : choisit l'action",
+"F1Shrt, F1Long, F2Shrt, F2Long программируемые. F + SK1 / SK2: меняет шаг. F + долгое нажатие: выбирает действие"
+],
+"6c1cc012dd61": [
+"Manuel",
+"Руководство"
+],
+"6c1e671f9af5": [
+"61",
+"61"
+],
+"6c1ed382a095": [
+"137,5",
+"137,5"
+],
+"6c207489abc0": [
+"Ce mode liste les signaux reçus avec un compteur de temps. Jusqu'à 200 entrées sont conservées.",
+"Этот режим показывает принятые сигналы со счётчиком времени. Хранится до 200 записей."
+],
+"6c208e949d20": [
+"EXP",
+"EXP"
+],
+"6c22b4322c6d": [
+"Environ 2 kHz, en USB",
+"Примерно 2 кГц, в USB"
+],
+"6c25a8623e5a": [
+"——••——",
+"——••——"
+],
+"6c427f63bafa": [
+"<b>En ligne de commande</b> : esptool (Python, libre), utile hors ligne : garde-le dans le kit (fiche 9) avec les fichiers .bin.",
+"<b>Из командной строки</b>: esptool (Python, свободный), полезен офлайн: храни его в наборе (лист 9) вместе с файлами .bin."
+],
+"6c447a8fe767": [
+"10001",
+"10001"
+],
+"6c57789ec211": [
+"pocketSI4735DualCoreDecoder",
+"pocketSI4735DualCoreDecoder"
+],
+"6c6b2df73a52": [
+"En Full Watch, les canaux prioritaires apparaissent en bulles numérotées au milieu de l'écran. ML WATCH n'affiche pas de bulles.",
+"В Full Watch приоритетные каналы показываются пронумерованными пузырями посередине экрана. ML WATCH пузырей не показывает."
+],
+"6c8d035fd7ae": [
+"PO : pas de 9 kHz (522 à 1620 kHz, Europe) ou 10 kHz (520 à 1710, Amériques)",
+"СВ: шаг 9 кГц (522 - 1620 кГц, Европа) или 10 кГц (520 - 1710, Америка)"
+],
+"6c976ee57b80": [
+"Calcule résistance, tolérance et coefficient de température d'après 3 à 6 bandes de couleur",
+"Вычисляет сопротивление, допуск и температурный коэффициент по 3 - 6 цветным полоскам"
+],
+"6c99b5f9a113": [
+"Fréquences audio",
+"Звуковые частоты"
+],
+"6c9bd93077bf": [
+"5. Balayer une plage précise (ScnRng)",
+"5. Сканировать точный диапазон (ScnRng)"
+],
+"6c9c808ae978": [
+"<b>Avant d'écrire dans la radio.</b> Commencez toujours par lire la radio et enregistrez l'image (.img) comme sauvegarde, puis modifiez-la et écrivez-la. N'écrivez qu'une image lue sur la même radio, avec la même édition et la même version de Falcon. CHIRP dialogue avec le firmware en cours : sur une radio multiboot, démarrez Falcon depuis le menu de démarrage avant de la brancher.",
+"<b>Перед записью в рацию.</b> Всегда сначала прочитайте рацию и сохраните образ (.img) как резервную копию, затем измените его и запишите. Записывайте только образ, прочитанный с той же рации, с той же редакцией и версией Falcon. CHIRP общается с текущей прошивкой: на рации с multiboot запустите Falcon из меню загрузки, прежде чем подключать её."
+],
+"6c9ea053d00c": [
+"162,16 m",
+"162,16 m"
+],
+"6cad03d2895c": [
+"En AM, écouter en BLU sur une seule bande latérale (ECSS) ou avec la détection synchrone ; le DRM et l'OFDM le corrigent tout seuls (fiche 30)",
+"В AM слушай в SSB на одной боковой полосе (ECSS) или с синхронным детектором; DRM и OFDM исправляют это сами (лист 30)"
+],
+"6cb289265934": [
+"65 536",
+"65 536"
+],
+"6cb9c16a1da5": [
+"1 Google",
+"1 Google"
+],
+"6cc8c22c4cbe": [
+"UVB-76, « The Buzzer » (4625 kHz)",
+"UVB-76, «The Buzzer» (4625 кГц)"
+],
+"6cc93dee76eb": [
+"-17,5 dB",
+"-17,5 dB"
+],
+"6ccf3c77e42a": [
+"Ampoule ou bandeau LED",
+"Лампочка или светодиодная лента"
+],
+"6ccf6241f5c9": [
+"Les portatifs Quansheng ont souvent le connecteur de la radio avec une broche centrale : l'antenne livrée est donc en femelle. Contrôle les deux côtés avant d'acheter un adaptateur",
+"Портативки Quansheng часто имеют разъём рации с центральным штырём: значит, антенна в комплекте — «мама». Проверь обе стороны, прежде чем покупать переходник"
+],
+"6cdbb7707de1": [
+"Même famille ; le motif change parfois",
+"То же семейство; узор иногда меняется"
+],
+"6cec0a0b8c40": [
+"8. L'écran écarté, retire les deux résistances et pose les deux fils comme indiqué.",
+"8. Отведя экран, сними оба резистора и установи оба провода, как показано."
+],
+"6cefa04f796c": [
+"Nombre de spires",
+"Количество витков"
+],
+"6cf2b4c5f45b": [
+"SQLSCN règle le seuil d'ouverture du scan ; SQLHYS ajoute une marge de maintien de 0 à 8 dBm (ouvre au seuil, ferme sous seuil − SQLHYS).",
+"SQLSCN задаёт порог открытия сканирования; SQLHYS добавляет запас удержания от 0 до 8 дБм (открывается на пороге, закрывается ниже порога − SQLHYS)."
+],
+"6d0b17d80444": [
+"FSK, BLU (J2B)",
+"FSK, BLU (J2B)"
+],
+"6d1073ec04d0": [
+"accord rapide (FAST)",
+"быстрая настройка (FAST)"
+],
+"6d14e3646647": [
+"Vue de côté.",
+"Вид сбоку."
+],
+"6d15653ef86c": [
+"1100 ou 1300 Hz, puis 1200 Hz",
+"1100 или 1300 Гц, затем 1200 Гц"
+],
+"6d15d64e1647": [
+"3. Ouvre <b>ESP Launchpad</b> (espressif.github.io/esp-launchpad) dans Chrome ou Edge, onglet <b>DIY</b>, puis <b>Connect</b> et choisis le port.",
+"3. Открой <b>ESP Launchpad</b> (espressif.github.io/esp-launchpad) в Chrome или Edge, вкладка <b>DIY</b>, затем <b>Connect</b> и выбери порт."
+],
+"6d1d6d417eff": [
+"À l'extinction, l'application ouverte est gardée et revient au prochain allumage (son état est noté en flash externe environ deux secondes après un changement). <b>EXIT maintenu à l'allumage</b> : démarrage sur l'écran principal.",
+"При выключении открытое приложение запоминается и возвращается при следующем включении (его состояние записывается во внешнюю флеш-память примерно через две секунды после изменения). <b>Удерживаемый EXIT при включении</b>: запуск на главном экране."
+],
+"6d1f7706ad53": [
+"<b>En bref.</b> Le résumé est dans la fiche 21. Ici : ce qu'on peut vraiment capter depuis la terre (les émetteurs VLF des marines, en continu, jour et nuit), les signaux acoustiques qu'un hydrophone entend dans un port ou au bord de mer, et comment les reconnaître sur le waterfall.",
+"<b>Кратко.</b> Итог — на листе 21. Здесь: что действительно можно принять с суши (VLF-передатчики военных флотов, непрерывно, днём и ночью), акустические сигналы, которые гидрофон слышит в порту или у моря, и как распознать их в водопаде."
+],
+"6d1fc1a2e844": [
+"ordres de grandeur, à mesurer",
+"порядок величин, измерь"
+],
+"6d2692f6d208": [
+"Lit les capteurs sans fil de température et d'humidité sur 433 MHz (Nexus, inFactory, Rubicson, Bresser, Auriol et autres) ; réception seule (fiche 23).",
+"Читает беспроводные датчики температуры и влажности на 433 МГц (Nexus, inFactory, Rubicson, Bresser, Auriol и другие); только приём (лист 23)."
+],
+"6d2830b1e76d": [
+"FR",
+"FR"
+],
+"6d2a96348449": [
+"Délai après le dernier élément avant le retour en réception : avec break-in, durée pendant laquelle l'émetteur reste en émission ; sans break-in, durée pendant laquelle la tonalité locale garde l'audio.",
+"Задержка после последнего элемента перед возвратом к приёму: с break-in — время, в течение которого передатчик остаётся в передаче; без break-in — время, в течение которого местный тон удерживает аудио."
+],
+"6d2ac5c26aa3": [
+"USB / LSB, bande passante 2,4 kHz",
+"USB / LSB, полоса 2,4 кГц"
+],
+"6d2cb0e6e5dc": [
+"Pour l'UV-K1, le brin seul se visse en SMA (le boîtier de la radio sert de plan de masse) ; avec les radiaux, place l'embase sur un mât ou un toit et relie-la à la radio par un coaxial court.",
+"Для UV-K1 только штырь вкручивается в SMA (корпус рации служит земляной плоскостью); с радиалами установи разъём на мачту или крышу и соедини его с рацией коротким коаксиалом."
+],
+"6d37d9687aa6": [
+"Mode d'arrêt et de reprise du scan (s'applique aussi à l'analyseur de spectre). CO : reprise après disparition de la porteuse (optimal). TO : reprise après une pause de 5 s (dans le spectre, un signal fort peut disparaître ou bloquer de temps en temps, « effet de gel »). SE : arrêt complet après détection d'un signal ; ▲/▼ reprennent le scan (avec SE, dans le spectre, les fréquences déjà « au butin » ne sont pas recherchées à nouveau).",
+"Режим остановки и возобновления сканирования (действует и на анализатор спектра). CO: возобновление после исчезновения несущей (оптимально). TO: возобновление после паузы 5 с (в спектре сильный сигнал может исчезать или время от времени блокироваться, «эффект замерзания»). SE: полная остановка после обнаружения сигнала; ▲/▼ возобновляют сканирование (с SE в спектре частоты, уже «в добыче», повторно не ищутся)."
+],
+"6d3a03d94697": [
+"Déjà citées plus haut dans la fiche 12. Heure UTC.",
+"Уже приведено выше на листе 12. Время UTC."
+],
+"6d3d9b4b76ba": [
+"La carte IOTCU pas à pas : dessouder le BK1080, souder la carte, tester, poser l'antenne ondes courtes",
+"Плата IOTCU шаг за шагом: выпаять BK1080, припаять плату, проверить, установить коротковолновую антенну"
+],
+"6d49911c2676": [
+"SAME : AFSK 520,83 bd",
+"SAME: AFSK 520,83 Бод"
+],
+"6d54d72cb8d4": [
+"Un contrepoids de 2 à 3 m part de l'unun ; sinon, le coaxial sert de contrepoids, avec quelques ferrites près de l'unun. Tends le fil à 5 m de haut ou plus, en pente vers un arbre ou un mât.",
+"Противовес 2 - 3 м идёт от унуна; иначе противовесом служит коаксиал, с несколькими ферритами у унуна. Натяни провод на высоте 5 м или выше, наклонно к дереву или мачте."
+],
+"6d5747946df2": [
+"L'épaisseur de peau δ est la profondeur où le signal ne garde plus qu'environ un tiers de sa force (δ = 503 √(ρ / f), ρ ≈ 0,25 Ω·m pour l'eau de mer). Avec un émetteur géant, on capte encore quelque chose à quelques δ. L'eau douce, cent fois moins conductrice, laisse passer bien plus loin.",
+"Толщина скин-слоя δ — глубина, на которой сигнал сохраняет лишь примерно треть своей силы (δ = 503 √(ρ / f), ρ ≈ 0,25 Ом·м для морской воды). С гигантским передатчиком что-то ещё можно принять на глубине нескольких δ. Пресная вода, в сто раз менее проводящая, пропускает гораздо дальше."
+],
+"6d59b49ab8db": [
+"SDR++, GQRX, SDRangel",
+"SDR++, GQRX, SDRangel"
+],
+"6d5b13b5d23d": [
+"Renommer un canal (* : caractère suivant). Un canal enregistré sans nom s'affiche « ,,,,,,,,, » pendant le scan ; pour donner un nom, fais défiler les caractères vides avec *.",
+"Переименовать канал (*: следующий символ). Канал, сохранённый без названия, при сканировании показывается как «,,,,,,,,,»; чтобы дать название, прокручивай пустые символы через *."
+],
+"6d65c7adb1f0": [
+"Les bandes d'ondes courtes de radiodiffusion sont les mêmes dans le monde entier (tableau de la fiche 12). Ce qui change : la gamme des ondes moyennes, le pas des canaux, la FM et la télévision.",
+"Коротковолновые диапазоны вещания одинаковы во всём мире (таблица на листе 12). Что меняется: диапазон средних волн, шаг каналов, FM и телевидение."
+],
+"6d68ba6441d6": [
+"DO7OO",
+"DO7OO"
+],
+"6d7120810da3": [
+"fixation et contact des brins sur le tube",
+"крепление и контакт штырей на трубе"
+],
+"6d7cde54fb15": [
+"Respecte la confidentialité des autres échanges : n'en divulgue pas le contenu.",
+"Уважай конфиденциальность других разговоров: не разглашай их содержимое."
 ]
 }
