@@ -18038,5 +18038,445 @@
 "63dac8541d94": [
 "Liste établie d'après le plan : vérifie les références et les quantités avant d'acheter.",
 "Список составлен по чертежу: проверь обозначения и количество перед покупкой."
+],
+"63dd4fec6930": [
+"Seize tonalités en même temps : un peigne de quatorze raies de 935 à 2365 Hz, plus deux raies à l'écart, à 605 et 2915 Hz ; un ronflement musical",
+"Шестнадцать тонов одновременно: гребёнка из четырнадцати линий от 935 до 2365 Гц плюс две отдельные линии на 605 и 2915 Гц; музыкальное гудение"
+],
+"63e1305c074c": [
+"1–9",
+"1–9"
+],
+"63e2464311d5": [
+"ILS : localizer",
+"ILS: курсовой маяк"
+],
+"63eb1f0abfdd": [
+"113 spires, fil 0,25 mm en une couche (115 au maximum)",
+"113 витков, провод 0,25 мм в один слой (максимум 115)"
+],
+"63f299f48e2a": [
+"15 m et 10 m selon la propagation",
+"15 м и 10 м в зависимости от распространения"
+],
+"63f5c347ef15": [
+"Falcon",
+"Falcon"
+],
+"63f9fab3428d": [
+"Documentation du guide (rédigée à l'aide d'une IA)",
+"Документация руководства (написана с помощью ИИ)"
+],
+"6402976cc305": [
+"1 A et 4700 µF : 1 / (100 × 0,0047) = 2,1 V",
+"1 А и 4700 мкФ: 1 / (100 × 0,0047) = 2,1 В"
+],
+"64031cfa7726": [
+"MOD / BANDW",
+"MOD / BANDW"
+],
+"64087ca85f50": [
+"ATIS RX (application Fusion, fiche K16) pour les voies navigables",
+"ATIS RX (приложение Fusion, лист K16) для внутренних водных путей"
+],
+"6408b4f9dc6b": [
+"Télégraphie",
+"Телеграфия"
+],
+"640a26c8b9bb": [
+"Suppression du bruit de fin d'émission des relais.",
+"Подавление шума в конце передачи ретрансляторов."
+],
+"64223d4232e8": [
+"6. Une fois le dos métallique et la carte libérés, pose-les à côté ou retourne-les doucement pour voir le connecteur de la nappe. À l'opposé de l'entrée de la nappe, une « porte » de verrouillage court sur toute la longueur du connecteur : soulève-la doucement par-dessous pour la faire pivoter. La nappe se libère et glisse hors du connecteur ; les deux moitiés sont alors séparées.",
+"6. Когда металлическая задняя стенка и плата освобождены, положи их рядом или осторожно переверни, чтобы увидеть разъём шлейфа. Напротив входа шлейфа вдоль всего разъёма идёт фиксирующая «крышка»: осторожно подними её снизу, чтобы она повернулась. Шлейф освобождается и выходит из разъёма; теперь две половины разъединены."
+],
+"64284760ff63": [
+"Oscillateur d'entraînement CW (VFO en CW ; sur K1 : F puis long 5)",
+"Тренировочный генератор CW (VFO в CW; на K1: F, затем долгое 5)"
+],
+"64331aaa634c": [
+"Choisir entre l'UV-K1 / UV-K5 V3 et la clé SDR, et répartition des rôles",
+"Выбор между UV-K1 / UV-K5 V3 и SDR-донглом, и распределение ролей"
+],
+"6434ec969360": [
+"CW 28,000-28,070 · CW/bande étroite 28,070-28,190 · balises 28,190-28,225 · tous modes 28,225-29,100 · large 29,100-29,300 · satellites 29,300-29,510 · relais FM 29,510-29,700",
+"CW 28,000-28,070 · CW/узкая полоса 28,070-28,190 · маяки 28,190-28,225 · все виды 28,225-29,100 · широкая 29,100-29,300 · спутники 29,300-29,510 · FM-ретрансляторы 29,510-29,700"
+],
+"643a153195dd": [
+"Régions IARU / UIT",
+"Регионы IARU / МСЭ"
+],
+"643dd0ed0ce7": [
+"La puissance dissipée",
+"Рассеиваемая мощность"
+],
+"644387b5df45": [
+"Bilan de liaison",
+"Энергетический расчёт линии"
+],
+"64463b867fda": [
+"<b>Méthode</b> : 1) prends les deux derniers chiffres du nom ; 2) retire le reste de la division par 25 pour retrouver le début du bloc (35 donne 25 + 10) ; 3) ajoute 0, 8,333 ou 16,667 kHz selon le reste (5, 10 ou 15) ; 4) arrondis au pas de ta radio.",
+"<b>Метод</b>: 1) возьми две последние цифры названия; 2) вычти остаток от деления на 25, чтобы найти начало блока (35 даёт 25 + 10); 3) прибавь 0, 8,333 или 16,667 кГц в зависимости от остатка (5, 10 или 15); 4) округли до шага своей рации."
+],
+"64490f4d974b": [
+"Les réglages varient d'un réseau à l'autre : un groupe tchèque publie 869,525 MHz, SF 7, CR 5. Demande ceux de ton réseau local",
+"Настройки отличаются от сети к сети: одна чешская группа публикует 869,525 МГц, SF 7, CR 5. Спроси настройки своей местной сети"
+],
+"644c98190b3b": [
+"Port+Btn Iambic Reversed *",
+"Port+Btn Iambic Reversed *"
+],
+"64542dbabb81": [
+"Alex",
+"Alex"
+],
+"6454542022d2": [
+"BPSK, phase ±1,1 rad, 400 bit/s ; Manchester ; pas de FM exploitable",
+"BPSK, фаза ±1,1 рад, 400 бит/с; Manchester; пригодной FM нет"
+],
+"645502924e6c": [
+"La radio doit être en mode DFU (écran noir), pas allumée normalement",
+"Рация должна быть в режиме DFU (чёрный экран), а не включена обычно"
+],
+"6461d26b4613": [
+"Modulation AM / FM / SSB (changement : 7 long).",
+"Модуляция AM / FM / SSB (смена: долгое 7)."
+],
+"646ad51a32cc": [
+"2,5 · 5 · 10 · 15 MHz (WWV aussi 20 MHz)",
+"2,5 · 5 · 10 · 15 МГц (WWV также 20 МГц)"
+],
+"646fac7e1a93": [
+"<b>N'émets jamais</b> sur les fréquences aéronautiques : cela met en danger les équipages. Pour préparer un vol, utilise les sources officielles (Météo-France Aéro, aviationweather.gov) : l'écoute radio n'est pas fiable pour la navigation.",
+"<b>Никогда не передавай</b> на авиационных частотах: это угрожает экипажам. Чтобы подготовить полёт, используй официальные источники (Météo-France Aéro, aviationweather.gov): радиопрослушивание не является надёжным для навигации."
+],
+"646ff09b5df4": [
+"Réception de la bande 350 MHz",
+"Приём диапазона 350 МГц"
+],
+"6470ff6ae5ed": [
+"Faire un message de détresse en phonie",
+"Составить голосовое сообщение о бедствии"
+],
+"64750342c0f8": [
+"Fréquences des passerelles : liste dans Winlink Express",
+"Частоты шлюзов: список в Winlink Express"
+],
+"647fc48664c2": [
+"<b>Canaux.</b> Les mémoires 1 à 4066 sont les canaux sur Falcon 4K, 1 à 994 sur Falcon 1K. Noms : 8 caractères. Modes FM, NFM, AM, NAM et USB ; tonalités Tone, TSQL, DTCS et Cross. Les propriétés Extra d'un canal contiennent BusyCL, FreqRev, Compander et Scanlists, la liste du canal : OFF, une liste de 1 à 30, ou Monitor.",
+"<b>Каналы.</b> Ячейки 1 - 4066 — это каналы в Falcon 4K, 1 - 994 в Falcon 1K. Названия: 8 символов. Режимы FM, NFM, AM, NAM и USB; тоны Tone, TSQL, DTCS и Cross. Свойства Extra канала содержат BusyCL, FreqRev, Compander и Scanlists — список канала: OFF, список от 1 до 30 или Monitor."
+],
+"648429e67b97": [
+"3. Le matériel qui va avec",
+"3. Сопутствующее оборудование"
+],
+"6491b16feaa0": [
+"Xastir, YAAC",
+"Xastir, YAAC"
+],
+"64931290a3e9": [
+"POCSAG RX",
+"POCSAG RX"
+],
+"64931a77f84c": [
+"3500 - 4000 kHz",
+"3500 - 4000 kHz"
+],
+"649d25f7cf28": [
+"Balaie les canaux d'une liste mémoire nommée POCSAG, 1200 et 512 bauds, messages jusqu'à 512 caractères, gardés dans la page POCSAG de l'historique (touche *) ; 5 : HOLD, 0 : canal suivant, 7 : haut-parleur (<a href=\"#k11\" color=\"#1A5FB4\"><u>fiches K11</u></a> et <a href=\"#m04\" color=\"#1A5FB4\"><u>M04</u></a>).",
+"Сканирует каналы списка памяти с названием POCSAG, 1200 и 512 Бод, сообщения до 512 символов, сохраняемые на странице POCSAG истории (клавиша *); 5: HOLD, 0: следующий канал, 7: громкоговоритель (<a href=\"#k11\" color=\"#1A5FB4\"><u>листы K11</u></a> и <a href=\"#m04\" color=\"#1A5FB4\"><u>M04</u></a>)."
+],
+"64a22cb8ef92": [
+"Schémas et sources d'origine du matériel libre",
+"Оригинальные схемы и источники свободного оборудования"
+],
+"64a79912a352": [
+"0,1 %",
+"0,1 %"
+],
+"64ad95a821f5": [
+"Écoute 868,3 MHz et affiche les messages décodés",
+"Слушает 868,3 МГц и показывает декодированные сообщения"
+],
+"64ba9b1e5a54": [
+"Téléphone sous-marin UQC (simulation, fiche 6) : une voix en bande latérale au-dessus de 8 kHz.",
+"Подводный телефон UQC (моделирование, лист 6): голос в боковой полосе выше 8 кГц."
+],
+"64be90cd533a": [
+"Pas de décodage numérique intégré (hors applications overlay de Fusion) ; sensible aux signaux forts",
+"Нет встроенного цифрового декодирования (кроме приложений overlay от Fusion); чувствительна к сильным сигналам"
+],
+"64c38cf29a15": [
+"HT",
+"HT"
+],
+"64c3f5e89864": [
+"BY",
+"BY"
+],
+"64c84e952453": [
+"1296",
+"1296"
+],
+"64d25610a597": [
+"C0 00 82 A0 A4 A6 40 40 60 8C 68 82 84 86 40 72 AE 92 88 8A 62 40 62",
+"C0 00 82 A0 A4 A6 40 40 60 8C 68 82 84 86 40 72 AE 92 88 8A 62 40 62"
+],
+"64d54cc247ab": [
+"Quitte l'application (clavier déverrouillé)",
+"Выходит из приложения (клавиатура разблокирована)"
+],
+"64dad767e938": [
+"Les parties de ce fichier",
+"Части этого файла"
+],
+"64eab3bab9bf": [
+"Pièces imprimées 3D",
+"Детали, напечатанные на 3D-принтере"
+],
+"64f2c0d3c55d": [
+"4x",
+"4x"
+],
+"64f72edf12b1": [
+"C'est la radio de la fiche DIY11, avec une bobine et un condensateur variable adaptés aux ondes moyennes. Elle sert de premier étage de contrôle : si l'AM marche, l'amplificateur audio est bon.",
+"Это приёмник с листа DIY11 с катушкой и переменным конденсатором для средних волн. Он служит первой ступенью проверки: если AM работает, аудиоусилитель исправен."
+],
+"64fe14634897": [
+"<b>AM</b> (touche 0) : touche avec la pince la broche centrale de la petite prise IPEX de la carte (antenne ondes courtes) : un grésillement doit apparaître.",
+"<b>AM</b> (клавиша 0): коснись пинцетом центрального вывода маленького разъёма IPEX на плате (коротковолновая антенна): должен появиться треск."
+],
+"6503b75b3904": [
+"Une radio <b>UV-K1 ou UV-K5 V3</b> (microcontrôleur PY32F071).",
+"Рация <b>UV-K1 или UV-K5 V3</b> (микроконтроллер PY32F071)."
+],
+"650ffacd89c4": [
+"Patch, SDR ; en partie chiffré",
+"Патч, SDR; частично зашифровано"
+],
+"651641d52390": [
+"5 GHz (5150 - 5350)",
+"5 GHz (5150 - 5350)"
+],
+"6522750bc117": [
+"Glisse le cœur dans le boom, coupe le tube à la bonne longueur pales <b>repliées</b> (c'est là que les sorties sont le plus tendues), soude les sorties aux lames et couvre de gaine thermo. Fixe l'embase de façon <b>démontable</b> (manchon fileté ou deux goupilles de 2,4 mm) : si l'accord est mauvais, il faudra tout ressortir.",
+"Вставь сердце в бум, отрежь трубу нужной длины при <b>сложенных</b> лопастях (именно тогда выводы находятся в самом вытянутом положении), припаяй выводы к ламелям и накрой термоусадкой. Закрепи разъём <b>съёмно</b> (резьбовая муфта или два штифта 2,4 мм): если настройка плохая, придётся всё вынимать."
+],
+"652a481fd7ba": [
+"Enregistre la fréquence dans la mémoire choisie.",
+"Записывает частоту в выбранную ячейку памяти."
+],
+"652bbfe37da5": [
+"3,5 mm",
+"3,5 mm"
+],
+"652bfeeb0978": [
+"fichier à part en anglais, EN-listofchange-OBRadio.pdf, la ligne la plus récente en haut",
+"отдельный файл на английском, EN-listofchange-OBRadio.pdf, самая новая строка вверху"
+],
+"652f126de9f2": [
+"AM, FM, BLU",
+"AM, FM, BLU"
+],
+"65316fdd0306": [
+"300 ms",
+"300 ms"
+],
+"65322761c0ff": [
+"Décodé jusqu'à environ -28 dB sous le bruit (dans 2500 Hz) : on entend des balises de quelques centaines de mW à l'autre bout du monde",
+"Декодируется примерно до -28 дБ ниже шума (в 2500 Гц): слышны маяки мощностью несколько сотен мВт с другого конца света"
+],
+"65336111e478": [
+"<b>De F4HWN v6.0 à v6.3</b> : multiboot (jusqu'à quatre images de firmware dans la radio, choix à l'allumage en tenant M ; chaque emplacement a sa banque de réglages, que SetCfg peut changer, la radio redémarrant pour changer de banque) ; applications overlay (F puis 7 ouvre le lanceur ; installation avec UV Studio) ; Live Viewer d'UV Studio, qui reproduit l'écran de la radio dans le navigateur. Les notes de version d'Armel décrivent le reste des nouveautés des v6.0.0, v6.1.0, v6.2.0 et v6.3.0.",
+"<b>От F4HWN v6.0 до v6.3</b>: multiboot (до четырёх образов прошивок в рации, выбор при включении с удержанным M; у каждого слота свой банк настроек, который может сменить SetCfg, при этом рация перезапускается); приложения overlay (F, затем 7 открывает лаунчер; установка через UV Studio); Live Viewer в UV Studio, который воспроизводит экран рации в браузере. Примечания к версиям от Armel описывают остальное новое в v6.0.0, v6.1.0, v6.2.0 и v6.3.0."
+],
+"6533de4734e4": [
+"MSF",
+"MSF"
+],
+"653cbe378982": [
+"M : envoie le logo",
+"M: отправляет логотип"
+],
+"653ceb0cbcd2": [
+"Firmware CW de NR7Y, nommé <b>Brass</b> depuis la v2.0 (« Apex » dans les éditions précédentes de ce guide), basé sur le code v6.x de F4HWN (jusqu'à F4HWN v6.3.0), pour UV-K5 V3 et UV-K1. Fiche du guide : K14.",
+"CW-прошивка от NR7Y, с v2.0 называется <b>Brass</b> («Apex» в предыдущих изданиях этого руководства), на основе кода v6.x от F4HWN (до F4HWN v6.3.0), для UV-K5 V3 и UV-K1. Лист руководства: K14."
+],
+"653db440acee": [
+"SCAN / SCAN ALL",
+"SCAN / SCAN ALL"
+],
+"6544c3ed9cea": [
+"<b>Polarité</b> : repère rouge et noir, soude ou serre solidement ; un fil inversé peut détruire la radio.",
+"<b>Полярность</b>: красная и чёрная отметки, паяй или зажимай надёжно; перепутанный провод может уничтожить рацию."
+],
+"65465cbbc97e": [
+"pour circuit imprimé",
+"для печатной платы"
+],
+"6553a2673cf4": [
+"Italie",
+"Италия"
+],
+"65564d61d0f9": [
+"C, condensateur",
+"C, конденсатор"
+],
+"655a5a212558": [
+"Son article ne décrit pas le câblage vers la prise : utilise le câblage commun de la section 1 (un bras à la pointe, l'autre à la bague, le commun au manchon).",
+"Его статья не описывает распайку к гнезду: используй общую распайку из раздела 1 (одно плечо на кончик, второе на кольцо, общий на гильзу)."
+],
+"655c4aeb53cd": [
+"Mêmes bandes",
+"Те же диапазоны"
+],
+"6561dfdb1b6e": [
+"Stations VLF des marines, téléphone sous-marin, sonars, sons des animaux, hydrophone",
+"VLF-станции военных флотов, подводный телефон, сонары, звуки животных, гидрофон"
+],
+"656ae010367c": [
+"Pendant le scan de l'Historique : l'arrête et reste sur la page. Sinon : retour au scanner, ou au VFO.",
+"Во время сканирования Истории: останавливает его и остаётся на странице. Иначе: возврат к сканеру или к VFO."
+],
+"656b161375bb": [
+"<b>Circuit LC, quartz</b> : le creux ou le pic de résonance donne la fréquence, sa largeur donne le facteur de qualité (fiche 53).",
+"<b>LC-контур, кварц</b>: провал или пик резонанса даёт частоту, его ширина — добротность (лист 53)."
+],
+"656f9b5b2ec7": [
+"gaine thermorétractable Ø 3, Ø 5-6, Ø 8, Ø 12-15 ;",
+"термоусадка Ø 3, Ø 5-6, Ø 8, Ø 12-15;"
+],
+"65712f74849e": [
+"Touche de fonction « F ».",
+"Функциональная клавиша «F»."
+],
+"6572a1bc5bb3": [
+"Sous-ton trouvé pour la fréquence actuelle (s'il y en a un).",
+"Субтон, найденный для текущей частоты (если он есть)."
+],
+"657b4c258d83": [
+"Radioamateur VHF/UHF ; Meshtastic / MeshCore",
+"Любительский VHF/UHF; Meshtastic / MeshCore"
+],
+"657e3a086e1f": [
+"<b>Sortir</b> : EXIT. Si la vitesse a changé dans le CPO, elle devient le réglage CWwpm ; les réglages d'espacement sont enregistrés de la même façon.",
+"<b>Выход</b>: EXIT. Если скорость изменилась в CPO, она становится настройкой CWwpm; настройки интервалов сохраняются так же."
+],
+"657eb013f07e": [
+"<b>Petit défi.</b> Décode ce message (lettres séparées par un espace, mots par /) : <b>.. -.-. ...-- .-. .. -.-. ....- / .. -.-. . .-. .. -.-. -.-</b>. Indice : la suite est sur GitHub, chez <b>ic3fr</b>.",
+"<b>Маленький вызов.</b> Расшифруй это сообщение (буквы разделены пробелом, слова — /): <b>.. -.-. ...-- .-. .. -.-. ....- / .. -.-. . .-. .. -.-. -.-</b>. Подсказка: продолжение на GitHub, у <b>ic3fr</b>."
+],
+"658c2c44a30d": [
+"433,775 MHz en Europe",
+"433,775 МГц в Европе"
+],
+"658dd4768b1a": [
+"12,5 W",
+"12,5 W"
+],
+"659499f38a56": [
+"Statut",
+"Статус"
+],
+"6594afc1038d": [
+"50 096",
+"50 096"
+],
+"6595b255b077": [
+"k1-fw de fagci",
+"k1-fw от fagci"
+],
+"6598e984fd5c": [
+"<b>Décimal → binaire</b> : divise par 2, note les restes, lis-les de bas en haut. 13 : 13/2 = 6 reste 1, 6/2 = 3 reste 0, 3/2 = 1 reste 1, 1/2 = 0 reste 1 → <font name=\"DVM\">1101</font>.",
+"<b>Десятичная → двоичная</b>: дели на 2, записывай остатки, читай их снизу вверх. 13: 13/2 = 6 остаток 1, 6/2 = 3 остаток 0, 3/2 = 1 остаток 1, 1/2 = 0 остаток 1 → <font name=\"DVM\">1101</font>."
+],
+"65a0aae7f3cb": [
+"On assemble ensuite la mécanique intérieure. On commence par les boutons de verrouillage : on y met les ressorts (Ø 6 mm × 25 mm, fil de 0,7 à 0,8 mm), et on les place dans leurs logements, nervure d'arrêt vers le bas. L'autre bout du ressort doit s'appuyer directement sur le tube, par un trou prévu dans le corps de la « base ». On vérifie qu'ils s'enfoncent : en position la plus enfoncée, le bouton doit rentrer assez profondément dans la « base » pour qu'un vibrateur tourné le long du boom reste parallèle à celui-ci.",
+"Теперь собираем внутреннюю механику. Начинаем с кнопок фиксации: вставляем в них пружины (Ø 6 мм × 25 мм, проволока 0,7 - 0,8 мм) и размещаем в пазах для них ограничительным выступом вниз. Другой торец пружины должен упереться прямо в трубу через специальное отверстие в корпусе «основы». Проверяем, как они вжимаются: в крайне вжатом положении кнопка должна уходить в «основу» достаточно глубоко, чтобы повёрнутый вдоль бума вибратор занимал параллельное ему положение."
+],
+"65a26ede84b7": [
+"<b><font name=\"DVM\">3</font></b> <font size=\"5.6\" color=\"#6B6B7B\">51</font>",
+"<b><font name=\"DVM\">3</font></b> <font size=\"5.6\" color=\"#6B6B7B\">51</font>"
+],
+"65a317c5560a": [
+"<font size=\"6\">RS</font> <font size=\"5.6\" color=\"#6B6B7B\">30</font>",
+"<font size=\"6\">RS</font> <font size=\"5.6\" color=\"#6B6B7B\">30</font>"
+],
+"65a417319b78": [
+"Versions du firmware et des apps, état et capacité de la batterie.",
+"Версии прошивки и приложений, состояние и ёмкость батареи."
+],
+"65a49008424a": [
+"21 285",
+"21 285"
+],
+"65abb6fdd06f": [
+"SCL",
+"SCL"
+],
+"65b2715c3b35": [
+"Détail.",
+"Деталь."
+],
+"65b30e336ed6": [
+"<b>M</b> passe d'une valeur à l'autre, <b>UP / DOWN</b> la modifie. Ce sont des valeurs de diagnostic en direct, pilotées par la commande automatique de gain : elles ne sont pas enregistrées.",
+"<b>M</b> переключает между значениями, <b>UP / DOWN</b> меняет их. Это диагностические значения в реальном времени, управляемые автоматической регулировкой усиления: они не сохраняются."
+],
+"65b32d094424": [
+"3 (F puis 3) ou NAV : atténuation",
+"3 (F, затем 3) или NAV: ослабление"
+],
+"65bb0793071a": [
+"FEND : début et fin de trame",
+"FEND: начало и конец кадра"
+],
+"65bb70f5457d": [
+"sortie vers la radio, vissée ou goupillée dans le boom",
+"выход на рацию, вкрученный или зафиксированный штифтом в буме"
+],
+"65bddb892a41": [
+"Décodeur avec interface web, pour RTL-SDR",
+"Декодер с веб-интерфейсом для RTL-SDR"
+],
+"65bf8a0612f1": [
+"supporte l'embase ; pour l'UV-K1 seul, le brin se visse en SMA",
+"держит разъём; только для UV-K1 штырь вкручивается в SMA"
+],
+"65cced0580e1": [
+"4,9",
+"4,9"
+],
+"65dc9f9acd61": [
+"<b>En bref.</b> <b>M5Stack</b> fabrique de petits appareils fermés autour des puces <b>ESP32</b> d'Espressif (la même famille que la fiche DIY13) : écran, boutons, batterie et prise USB-C sont déjà montés. On ajoute des modules (GPS, capteurs, écran, radio LoRa) par un câble <b>Grove</b> à 4 fils, sans soudure. C'est une bonne porte d'entrée vers l'électronique programmable : on flashe un programme tout fait, puis on apprend à écrire le sien. Avec une UV-K1 ou une UV-K5 V3, deux de ces appareils servent d'écran déporté : voir la fiche K17 de l'annexe UV-K1 / UV-K5 V3.",
+"<b>Кратко.</b> <b>M5Stack</b> выпускает небольшие закрытые устройства на микросхемах <b>ESP32</b> от Espressif (то же семейство, что и на листе DIY13): экран, кнопки, батарея и гнездо USB-C уже установлены. Модули (GPS, датчики, экран, радио LoRa) добавляют 4-проводным кабелем <b>Grove</b>, без пайки. Это хороший вход в программируемую электронику: прошиваешь готовую программу, затем учишься писать свою. С UV-K1 или UV-K5 V3 два из этих устройств служат вынесенным экраном: см. лист K17 приложения UV-K1 / UV-K5 V3."
+],
+"65e12139e2a4": [
+"Réglages en Europe",
+"Настройки в Европе"
+],
+"65e90e2cf03a": [
+"<b>Le vrai problème : le 50 Hz.</b> Le secteur et ses harmoniques couvrent tout près des maisons. Il faut aller à plus de 1 km des lignes électriques, en pleine nature, avec tout sur piles.",
+"<b>Настоящая проблема: 50 Гц.</b> Сеть и её гармоники заглушают всё рядом с домами. Нужно отойти больше чем на 1 км от линий электропередачи, в дикую природу, со всем на батарейках."
+],
+"65ef237d6a85": [
+"Applications des utilisateurs",
+"Пользовательские приложения"
+],
+"65f2eebb2c90": [
+"<b>Créditer</b> les auteurs des firmwares, des applications et des documents utilisés (page Crédits et pied de page des fiches).",
+"<b>Указывать авторов</b> использованных прошивок, приложений и документов (страница Благодарности и нижний колонтитул листов)."
+],
+"65f9309f4c68": [
+"Décalage d'accord",
+"Сдвиг настройки"
+],
+"6601550c196f": [
+"<b>CHIRP-next</b> : active Help > Developer Mode (une fois), puis File > Load Module avec le module de la même version que le firmware. Radio > Download from radio : fabricant Quansheng, modèle « UV-K1 & UV-K5 V3 (F4HWN Fusion) », variante <b>Brass</b>. Le module n'est chargé que pour la session : recharge-le à chaque ouverture. Les modèles Quansheng intégrés ne gèrent pas les réglages CW. Le module v2.0 refuse d'écrire sur un firmware v1.x : flashe d'abord.",
+"<b>CHIRP-next</b>: включи Help > Developer Mode (один раз), затем File > Load Module с модулем той же версии, что и прошивка. Radio > Download from radio: производитель Quansheng, модель «UV-K1 & UV-K5 V3 (F4HWN Fusion)», вариант <b>Brass</b>. Модуль загружается только на сеанс: загружай его снова после каждого открытия. Встроенные модели Quansheng не поддерживают настройки CW. Модуль v2.0 отказывается записывать на прошивку v1.x: сначала перепрошей."
+],
+"66045523e62f": [
+"Bruit, stries",
+"Шум, полосы"
 ]
 }
