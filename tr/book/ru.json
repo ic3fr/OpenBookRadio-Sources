@@ -4838,5 +4838,445 @@
 "1ad871d5fb0a": [
 "les 4 pales ; côté fixation, découpe en T (30 × 7 mm, trou taraudé M2,5)",
 "4 лопасти; со стороны крепления T-образный вырез (30 × 7 мм, отверстие с резьбой M2,5)"
+],
+"1adbeb836bbd": [
+"Relaie un paquet seulement si personne ne l'a fait",
+"Ретранслирует пакет, только если никто этого не сделал"
+],
+"1adc159554b5": [
+"Galileo (Europe)",
+"Galileo (Европа)"
+],
+"1ae23155a900": [
+"PTT · EXIT",
+"PTT · EXIT"
+],
+"1ae5514e7085": [
+"Porteuse 8,0875 kHz, voix de 8,3 à 11,1 kHz (BLU)",
+"Несущая 8,0875 кГц, голос от 8,3 до 11,1 кГц (SSB)"
+],
+"1ae7a1093f5a": [
+"VOLMET HF (kHz, USB)",
+"VOLMET HF (kHz, USB)"
+],
+"1af1d395966f": [
+"203,5",
+"203,5"
+],
+"1af451cc2d51": [
+"CFG M, 1 à 4",
+"CFG M, 1 - 4"
+],
+"1af47f730f0f": [
+"<font size=\"6\">espace</font> <font size=\"5.6\" color=\"#6B6B7B\">32</font>",
+"<font size=\"6\">пробел</font> <font size=\"5.6\" color=\"#6B6B7B\">32</font>"
+],
+"1af4b3293f3a": [
+"<b>Court</b> : mode fonction (F s'affiche). <b>Long</b> : verrouillage des touches avant en marche / arrêt (L s'affiche). Avec F allumé et le randomiseur en marche (section 3, point 8 R), PTT émet micro coupé.",
+"<b>Коротко</b>: режим функции (показывается F). <b>Долго</b>: блокировка передних клавиш вкл. / выкл. (показывается L). Когда горит F и включён рандомизатор (раздел 3, пункт 8 R), PTT передаёт с выключенным микрофоном."
+],
+"1afd5da29b97": [
+"CHIRP, avec le pilote du firmware installé",
+"CHIRP с драйвером установленной прошивки"
+],
+"1afd9cf815b0": [
+"bague (trait)",
+"кольцо (тире)"
+],
+"1afe69cce416": [
+"<b>Attention.</b> N'émets jamais de radioralliement d'essai sur 121,5, 243 ou 406 MHz : ce sont des fréquences de détresse surveillées. Sig Finder est un outil de réception.",
+"<b>Внимание.</b> Никогда не передавай тестовое радионаведение на 121,5, 243 или 406 МГц: это контролируемые частоты бедствия. Sig Finder — инструмент для приёма."
+],
+"1b1522fde8db": [
+"Vent",
+"Ветер"
+],
+"1b18fb68221e": [
+"Pièces du « réflecteur », pour l'impression 3D : Reflector part.rar",
+"Детали «рефлектора», под 3D-печать: Reflector part.rar"
+],
+"1b1bce92b664": [
+"5 kHz",
+"5 kHz"
+],
+"1b29f8552011": [
+"21 450 - 21 850",
+"21 450 - 21 850"
+],
+"1b2e16e34cd1": [
+"9 : battement nul auto",
+"9: авто нулевые биения"
+],
+"1b2e71b44928": [
+"Dates des versions publiées (tags GitHub) ; pour les fichiers qui n'existent que dans le pack de Dim0s, date de leur arrivée dans le pack. Les dépôts changent vite : relis la page du projet avant de flasher.",
+"Даты опубликованных версий (теги GitHub); для файлов, которые есть только в пакете Dim0s, — дата их появления в пакете. Репозитории меняются быстро: перечитай страницу проекта перед прошивкой."
+],
+"1b30b88a099f": [
+"<b>Courbe.</b> La fréquence change 1600 fois par seconde parmi 79 canaux (échelle réduite). <b>Waterfall.</b> De petits traits éparpillés partout sur 80 MHz de large, jamais au même endroit, vers 2,4 GHz (fiche 26).",
+"<b>Кривая.</b> Частота меняется 1600 раз в секунду среди 79 каналов (уменьшенный масштаб). <b>Водопад.</b> Мелкие штрихи, разбросанные по всей ширине 80 МГц, никогда в одном и том же месте, около 2,4 ГГц (лист 26)."
+],
+"1b336b7c980c": [
+"Pages de cette annexe. <b>Livre</b> : fiches 1 à 64, DIY01 à DIY21, R01 et R02, crédits (tome 1, FrOpenBookRadioLiteT1). <b>Liste des modifications</b> : EN-listofchange-OBRadio.pdf (en anglais).",
+"Страницы этого приложения. <b>Книга</b>: листы 1 - 64, DIY01 - DIY21, R01 и R02, благодарности (том 1, RuOpenBookRadioLiteT1). <b>Список изменений</b>: EN-listofchange-OBRadio.pdf (на английском)."
+],
+"1b33e2d7a681": [
+"Anthorn (Royaume-Uni)",
+"Энторн (Великобритания)"
+],
+"1b3713bc58b6": [
+"<b>Un seul ordinateur</b> suffit pour presque tout : un vieux portable sous Linux fait tourner fldigi, WSJT-X, Direwolf, rtl_433 et SatDump.",
+"<b>Одного компьютера</b> хватит почти для всего: старый ноутбук под Linux запускает fldigi, WSJT-X, Direwolf, rtl_433 и SatDump."
+],
+"1b3bd10e565d": [
+"Montage et schémas faits pour ce guide, à partir du principe classique des hydrophones d'amateur (disque piézo et préampli à entrée JFET). Valeurs à adapter ; non essayé.",
+"Схема и чертёж сделаны для этого руководства на основе классического принципа любительских гидрофонов (пьезодиск и предусилитель со входом на JFET). Номиналы нужно подобрать; не испытано."
+],
+"1b45481b0307": [
+"<b>3. Les mettre en série</b> : le − d'un groupe au + du suivant, avec une bande de nickel ou un fil de gros diamètre. Le pack donne alors 11,1 V.",
+"<b>3. Соединить их последовательно</b>: − одной группы к + следующей, никелевой полоской или толстым проводом. Тогда сборка даёт 11,1 В."
+],
+"1b4cf2a99e32": [
+"BK4829, BK1080, puces de l'UV-K1",
+"BK4829, BK1080, микросхемы UV-K1"
+],
+"1b51c92f562c": [
+"<b>Plan de masse</b> : un morceau de circuit imprimé cuivré sert de masse partout. Les composants s'y soudent directement (« montage en l'air ») ou sur de petites pastilles collées (« montage Manhattan ») : idéal pour les radios des fiches DIY11 et DIY12.",
+"<b>Земляная плоскость</b>: кусок фольгированной печатной платы служит массой везде. Компоненты паяют прямо на неё («навесной монтаж») или на маленькие наклеенные площадки («монтаж Manhattan»): идеально для приёмников с листов DIY11 и DIY12."
+],
+"1b534791e99b": [
+"Pièces de la « tête » : Head TarSat_STL.rar",
+"Детали «головы»: Head TarSat_STL.rar"
+],
+"1b56654b193c": [
+"anciennes versions : déconnecte, cherche et se connecte au premier appareil trouvé · V2.0B : 3 appuis pour déconnecter, puis 3 autres une seconde après pour chercher",
+"старые версии: отключается, ищет и подключается к первому найденному устройству · V2.0B: 3 нажатия, чтобы отключиться, затем ещё 3 через секунду, чтобы искать"
+],
+"1b58481ca0f8": [
+"7X",
+"7X"
+],
+"1b5e8576162e": [
+"AirCopy, Beam : copier une radio (édition Service)",
+"AirCopy, Beam: скопировать рацию (редакция Service)"
+],
+"1b5ee1d2a2b9": [
+"1275",
+"1275"
+],
+"1b63cf969adb": [
+"Le <b>préambule</b> dure 8 microsecondes : quatre impulsions de 0,5 microseconde, à 0, 1, 3,5 et 4,5 microsecondes. Il permet de détecter un message et de se synchroniser.",
+"<b>Преамбула</b> длится 8 микросекунд: четыре импульса по 0,5 микросекунды на 0, 1, 3,5 и 4,5 микросекунды. Она позволяет обнаружить сообщение и синхронизироваться."
+],
+"1b6453892473": [
+"4",
+"4"
+],
+"1b64651e31a5": [
+"Ne mets jamais une carte sous tension sans son antenne : l'étage d'émission peut être endommagé. Antenne quart d'onde vers 869 MHz : voir la fiche 1.",
+"Никогда не включай плату без антенны: передающий каскад может повредиться. Четвертьволновая антенна около 869 МГц: см. лист 1."
+],
+"1b6517e4f901": [
+"Connecteur « inversé » (Wi-Fi) : en apparence identique mais le centre est à l'envers",
+"«Реверсный» разъём (Wi-Fi): на вид такой же, но центр наоборот"
+],
+"1b6985456902": [
+"3. Power",
+"3. Power"
+],
+"1b6a2e32f2d4": [
+"Prise IPEX de la carte V1.2B.",
+"Разъём IPEX платы V1.2B."
+],
+"1b732f36eef0": [
+"UV-K1 (Si4732) : LSB sur 14,080 - 14,100 MHz, audio vers fldigi (PC), MMTTY ou 2Tone (Windows). Voir fiche K05.",
+"UV-K1 (Si4732): LSB на 14,080 - 14,100 МГц, аудио в fldigi (ПК), MMTTY или 2Tone (Windows). См. лист K05."
+],
+"1b743dbae0ef": [
+"127,44375",
+"127,44375"
+],
+"1b88923a6838": [
+"Bruit large et peigne, le jour seulement",
+"Широкий шум и гребёнка, только днём"
+],
+"1b93795b9768": [
+"—",
+"—"
+],
+"1b9a947a3f0c": [
+"Environ 3 à 6 W",
+"Примерно 3 - 6 Вт"
+],
+"1b9bbc5dbfcd": [
+"ESP32",
+"ESP32"
+],
+"1b9dd249f8c0": [
+"<b>Rien ne sort ?</b> Essaie l'autre polarité (option d'inversion du décodeur, « invert » dans PDW) et les trois débits.",
+"<b>Ничего не выходит?</b> Попробуй другую полярность (опция инверсии декодера, «invert» в PDW) и все три скорости."
+],
+"1b9ea8745921": [
+"<b>Sécurité</b> : pas d'antenne près de lignes électriques ; mise à la terre et parafoudre en extérieur.",
+"<b>Безопасность</b>: никаких антенн вблизи линий электропередачи; заземление и грозоразрядник снаружи."
+],
+"1ba1d3cba8db": [
+"très bon",
+"очень хорошо"
+],
+"1ba4e03823c6": [
+"Deux chiffres seuls : la valeur en pF",
+"Только две цифры: значение в пФ"
+],
+"1bb7d659c532": [
+"Formule",
+"Формула"
+],
+"1bb85661d74e": [
+"023",
+"023"
+],
+"1bba66b8a9f6": [
+"433,0 - 434,0 MHz",
+"433,0 - 434,0 MHz"
+],
+"1bbb61000ea4": [
+"Repères",
+"Ориентиры"
+],
+"1bc3b54f2cf7": [
+"Ordinateur monocarte (type Raspberry Pi)",
+"Одноплатный компьютер (типа Raspberry Pi)"
+],
+"1bc68d649b2f": [
+"Marqueurs",
+"Маркеры"
+],
+"1bd159ff10b9": [
+"Émettre sans antenne, ou avec une antenne accordée sur une autre bande, grille l'étage de sortie de la radio.",
+"Передача без антенны или с антенной, настроенной на другой диапазон, сжигает выходной каскад рации."
+],
+"1bd18ef81418": [
+"57,0 cm",
+"57,0 cm"
+],
+"1bd3569b5cb6": [
+"Deux entrées d'antenne : une pour la FM et les ondes courtes, une pour les ondes moyennes et longues.",
+"Два антенных входа: один для FM и коротких волн, второй для средних и длинных волн."
+],
+"1bd44c6b2638": [
+"31 m",
+"31 m"
+],
+"1bd6e58135c4": [
+"dépend de l'habileté du constructeur :) mais pas moins que celui d'une Yagi classique à 2 éléments",
+"зависит от пряморукости изготовления :) но не хуже классической 2-элементной яги"
+],
+"1bd8022506d6": [
+"Plage de l'accord automatique de fréquence (AFC).",
+"Диапазон автоматической подстройки частоты (АПЧ)."
+],
+"1bda72b9da9f": [
+"Les signaux larges : OFDM et étalement de spectre",
+"Широкие сигналы: OFDM и расширенный спектр"
+],
+"1be158036516": [
+"Région 2",
+"Регион 2"
+],
+"1be67a08c5f4": [
+"Antenne n° 6 : « IOio » (EA4CYQ)",
+"Антенна № 6: «IOio» (EA4CYQ)"
+],
+"1bea115c8a2e": [
+"<b><font name=\"DVM\">,</font></b> <font size=\"5.6\" color=\"#6B6B7B\">44</font>",
+"<b><font name=\"DVM\">,</font></b> <font size=\"5.6\" color=\"#6B6B7B\">44</font>"
+],
+"1bea368a5acf": [
+"2 : bande",
+"2: диапазон"
+],
+"1bf5b612bb18": [
+"<b>Courbe.</b> De longues salves pleines (OFDM ou PSK) et, entre deux, de courtes réponses de l'autre station. <b>Waterfall.</b> Un rectangle d'environ 2,4 kHz qui s'arrête et repart, avec un petit accusé de réception au milieu ; un chuintement haché (fiche 30).",
+"<b>Кривая.</b> Длинные сплошные пакеты (OFDM или PSK), а между ними — короткие ответы другой станции. <b>Водопад.</b> Прямоугольник шириной около 2,4 кГц, который останавливается и снова начинается, с небольшим подтверждением посередине; прерывистое шипение (лист 30)."
+],
+"1bfc33f7d095": [
+"une courte trame de réveil avant la première tentative d'envoi, pour mieux recevoir quand la radio de destination est au repos ;",
+"короткий кадр пробуждения перед первой попыткой отправки, чтобы лучше принимать, когда рация адресата находится в режиме покоя;"
+],
+"1c03afd4c549": [
+"Mélangeurs, multiplexeur, ADC",
+"Смесители, мультиплексор, АЦП"
+],
+"1c075e18c2b0": [
+"-60",
+"-60"
+],
+"1c0b4313ebfa": [
+"<b>Mise sous tension</b> : mets la batterie, rebranche la nappe du boîtier (sans remonter le boîtier) et allume.",
+"<b>Включение</b>: вставь батарею, снова подключи шлейф корпуса (не собирая корпус) и включи."
+],
+"1c0d68cf437a": [
+"calculs, montages à valider",
+"расчёты, схемы нужно проверить"
+],
+"1c1218fe9796": [
+"54,1 cm",
+"54,1 cm"
+],
+"1c126b671128": [
+"Si le bruit de fond est élevé ou instable (ville, antenne proche d'un ordinateur…) et que AUTO n'arrive pas à se caler, passe en <b>MANUEL</b> et règle le seuil toi-même : c'est fait pour ça.",
+"Если уровень фонового шума высокий или нестабильный (город, антенна возле компьютера…) и AUTO не может установиться, перейди в <b>MANUEL</b> и задай порог сам: для этого он и есть."
+],
+"1c13600039c2": [
+"2,4, 5 et 6 GHz, canaux jusqu'à 320 MHz",
+"2,4, 5 и 6 ГГц, каналы до 320 МГц"
+],
+"1c1703c6fbd0": [
+"L3 (VF 0,66)",
+"L3 (VF 0,66)"
+],
+"1c1a73412e61": [
+"Affichage de la batterie : %, V ou rien.",
+"Показ батареи: %, V или ничего."
+],
+"1c1dba2d2a17": [
+"Sur l'axe, les deux tons ont la même profondeur : la DDM est nulle. Sur le côté, l'un des tons prend le dessus.",
+"На оси оба тона имеют одинаковую глубину: DDM нулевая. Сбоку один из тонов преобладает."
+],
+"1c3ba5f91652": [
+"DVB-T / DVB-T2 selon les multiplex, MPEG-4 (H.264)",
+"DVB-T / DVB-T2 в зависимости от мультиплексов, MPEG-4 (H.264)"
+],
+"1c3e515ffa8d": [
+"Guide utilisateur Falcon 4K v4.0.0, version française d'origine : référence des touches et guide détaillé",
+"Руководство пользователя Falcon 4K v4.0.0, оригинальная французская версия: справочник клавиш и подробное руководство"
+],
+"1c4163b3caa1": [
+"Long MENU",
+"Long MENU"
+],
+"1c442f5e146b": [
+"<b>Attention à l'antenne.</b> Le Si4732 a <b>sa propre antenne</b> pour les ondes courtes, moyennes et longues ; la FM utilise l'antenne VHF/UHF de la radio. <b>Avant d'émettre</b>, retire ou replie l'antenne ondes courtes loin de l'antenne VHF/UHF : collée à elle, elle dérègle le ROS et la puissance réfléchie peut griller l'étage d'émission.",
+"<b>Осторожно с антенной.</b> Si4732 имеет <b>собственную антенну</b> для коротких, средних и длинных волн; FM использует VHF/UHF-антенну рации. <b>Перед передачей</b> сними или сложи коротковолновую антенну подальше от VHF/UHF-антенны: прислонённая к ней, она сбивает КСВ, а отражённая мощность может сжечь передающий каскад."
+],
+"1c4cb40c497e": [
+"AM, 90 Hz et 150 Hz, 20 % chacun sur l'axe",
+"AM, 90 Гц и 150 Гц, по 20 % каждый на оси"
+],
+"1c52cde7161d": [
+"<b>Créer ou modifier une liste.</b> En mode LIST du Spectre ou de la Sentinelle, MENU ouvre la sélection ; Long MENU propose EDIT LST, NEW LST et DEL LST. NEW demande un numéro libre de 1 à 30 et un nom de 6 caractères au plus. Changer le numéro d'une liste y déplace ses canaux sans changer leurs fréquences. DEL LST supprime la liste et ses canaux, après confirmation. Dans EDIT LST, Long 4 met un canal dans Monitor ou l'en retire, Long MENU l'ouvre pour le gérer.",
+"<b>Создание или изменение списка.</b> В режиме LIST Спектра или Часового MENU открывает выбор; долгое MENU предлагает EDIT LST, NEW LST и DEL LST. NEW запрашивает свободный номер от 1 до 30 и название не длиннее 6 символов. Смена номера списка переносит туда его каналы без изменения их частот. DEL LST удаляет список и его каналы после подтверждения. В EDIT LST долгое 4 добавляет канал в Monitor или убирает его оттуда, долгое MENU открывает его для управления."
+],
+"1c56574a35a8": [
+"~50 mots/min",
+"~50 слов/мин"
+],
+"1c5753417101": [
+"FLASHLIGHT",
+"FLASHLIGHT"
+],
+"1c62793c53ff": [
+"Meisei",
+"Meisei"
+],
+"1c64d58b5935": [
+"Radio FM (radiodiffusion)",
+"FM-радио (вещание)"
+],
+"1c654dd65622": [
+"Tu veux…",
+"Ты хочешь…"
+],
+"1c6651223439": [
+"selon la distance",
+"в зависимости от расстояния"
+],
+"1c72d1644021": [
+"* ou EXIT",
+"* или EXIT"
+],
+"1c77ccce1197": [
+"filière M4 avec son porte-filière ;",
+"плашка М4 с воротком;"
+],
+"1c7acab30085": [
+"Les données envoyées à SondeHub sont sous licence CC BY-SA 2.0. L'interface web locale affiche l'état de la station, les vols passés et des diagrammes Skew-T.",
+"Данные, отправленные на SondeHub, распространяются по лицензии CC BY-SA 2.0. Локальный веб-интерфейс показывает состояние станции, прошлые полёты и диаграммы Skew-T."
+],
+"1c7b37267e21": [
+"acarsdec : Thierry Leconte (F4ICR)",
+"acarsdec: Thierry Leconte (F4ICR)"
+],
+"1c7bc69a32a7": [
+"Pour écouter",
+"Чтобы слушать"
+],
+"1c83c36d3a88": [
+"Compléments des fiches 11 et 12 pour les Amériques (région 2) et l'Asie-Pacifique (région 3)",
+"Дополнение к листам 11 и 12 для Америки (регион 2) и Азиатско-Тихоокеанского региона (регион 3)"
+],
+"1c8442777a97": [
+"Boucle VHF + tige réflectrice",
+"VHF-петля + стержень-рефлектор"
+],
+"1c85e67222b1": [
+"127,4375",
+"127,4375"
+],
+"1c860adb7259": [
+"Seules les fréquences reconnues : centres d'activité du plan de bandes HF de l'IARU région 1 (2020) pour la CW QRP, la BLU QRP, la SSTV et l'urgence (14 300 et 21 360 kHz : centres mondiaux) ; fréquences par défaut de WSJT-X, les mêmes dans le monde entier, pour FT8, FT4 et WSPR ; balises du projet IBP (ncdxf.org). Fréquences du dial en USB : des centres d'activité, pas des canaux réservés (fiches 11, 30 et 31).",
+"Только признанные частоты: центры активности плана HF-диапазонов IARU региона 1 (2020) для CW QRP, SSB QRP, SSTV и аварийной связи (14 300 и 21 360 кГц: мировые центры); стандартные частоты WSJT-X, одинаковые во всём мире, для FT8, FT4 и WSPR; маяки проекта IBP (ncdxf.org). Частоты шкалы в USB: центры активности, а не зарезервированные каналы (листы 11, 30 и 31)."
+],
+"1c8eb5eed3b4": [
+"Pas de fréquence",
+"Шаг частоты"
+],
+"1c8ee52b8b24": [
+"BI / BIR",
+"BI / BIR"
+],
+"1c971b0f0bbb": [
+"Sources : notes de version MeshCore 1.16.0, wiki EastMesh (routage), guides communautaires, comparatifs publiés en 2026.",
+"Источники: примечания к версии MeshCore 1.16.0, вики EastMesh (маршрутизация), сообщественные руководства, сравнения, опубликованные в 2026."
+],
+"1c9954fcccf4": [
+"GPS, GLONASS, Galileo et BeiDou : principe, signaux et usages dans ce guide",
+"GPS, ГЛОНАСС, Galileo и BeiDou: принцип, сигналы и применение в этом руководстве"
+],
+"1c9fa67b26c2": [
+"Touches du mode radio",
+"Клавиши режима радио"
+],
+"1c9fdafe25af": [
+"PSE",
+"PSE"
+],
+"1ca086ed52c2": [
+"Avec UV Studio, la version de l'application correspondant au firmware (fiche K03)",
+"Через UV Studio, версия приложения, соответствующая прошивке (лист K03)"
+],
+"1ca2fca100ee": [
+"Antenne n° 5 : « CJU » (boucle et tige)",
+"Антенна № 5: «CJU» (петля и стержень)"
+],
+"1ca8851b3526": [
+"<b>Elle forme le tome 2</b> (FrOpenBookRadioLiteUvkT2), à part du livre (tome 1, FrOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page). Les applications overlay (fiche K16) sont dans le tome 3 (FrOpenBookRadioLiteOverlayT3).",
+"<b>Он образует том 2</b> (RuOpenBookRadioLiteUvkT2), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы). Приложения overlay (лист K16) находятся в томе 3 (RuOpenBookRadioLiteOverlayT3)."
+],
+"1cb51665edaf": [
+"Exemple de phrases NMEA : GGA donne la position, l'altitude et le nombre de satellites ; RMC la position, la vitesse et la date. Le préfixe GN signale plusieurs constellations ; GP, GL et GA désignent le GPS, le GLONASS et Galileo seuls.",
+"Пример предложений NMEA: GGA даёт позицию, высоту и число спутников; RMC — позицию, скорость и дату. Префикс GN означает несколько группировок; GP, GL и GA означают только GPS, ГЛОНАСС и Galileo."
+],
+"1cb84ad46665": [
+"Fax météo : 1500 Hz noir, 2300 Hz blanc",
+"Метеофакс: 1500 Гц чёрный, 2300 Гц белый"
+],
+"1cb8a21e6bf4": [
+"2 dipôles de 58,5 cm",
+"2 диполя по 58,5 см"
+],
+"1cb9df4b419c": [
+"C0 00",
+"C0 00"
 ]
 }
