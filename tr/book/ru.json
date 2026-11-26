@@ -42678,5 +42678,445 @@
 "ec5e101ff20b": [
 "7.0.0 · 18 novembre 2026 (Labs, FieldOps et Transfer arrêtées)",
 "7.0.0 · 18 ноября 2026 (Labs, FieldOps и Transfer прекращены)"
+],
+"ec5ed6f8dadd": [
+"Position au sol",
+"Позиция на земле"
+],
+"ec620b3b4721": [
+"<b>Choke de gaine</b> : branche le choke en série entre CH0 et CH1 (l'âme d'un côté, la tresse de l'autre, ou une seule spire de fil) et lis l'atténuation A en dB. Impédance du choke ≈ 100 × (10<super>A/20</super> − 1) Ω : 20 dB donnent environ 900 Ω. Vise au moins 1000 Ω sur toute la bande.",
+"<b>Дроссель оплётки</b>: подключи дроссель последовательно между CH0 и CH1 (жила с одной стороны, оплётка с другой, или один виток провода) и прочитай ослабление A в дБ. Импеданс дросселя ≈ 100 × (10<super>A/20</super> − 1) Ом: 20 дБ дают примерно 900 Ом. Целься не менее чем в 1000 Ом во всём диапазоне."
+],
+"ec6472de3478": [
+"10 %",
+"10 %"
+],
+"ec668e12ee15": [
+"Source continue",
+"Постоянный источник"
+],
+"ec685f34f0d6": [
+"ISS : UV-K1 sur 145,800 MHz, FM étroite, volume modéré ; corrige le Doppler par pas de 1 à 2 kHz pendant le passage.",
+"МКС: UV-K1 на 145,800 МГц, узкая FM, умеренная громкость; исправляй Доплер шагами 1 - 2 кГц во время пролёта."
+],
+"ec6894e69eb8": [
+"28 078",
+"28 078"
+],
+"ec7012b0c569": [
+"Durée minimale d'une ligne",
+"Минимальная длительность строки"
+],
+"ec723d257e87": [
+"——••",
+"——••"
+],
+"ec73c833f326": [
+"Moins de 15 m, ou aucune",
+"Меньше 15 м или ничего"
+],
+"ec7916e1d715": [
+"Fil isolé de 2 à 3 m ; cosse ; isolateur",
+"Изолированный провод 2 - 3 м; наконечник; изолятор"
+],
+"ec7a54045ec8": [
+"10-19",
+"10-19"
+],
+"ec7c553a7e4c": [
+"Voie CH0 (PORT 1)",
+"Канал CH0 (PORT 1)"
+],
+"ec8517cff42d": [
+"Cotes des pièces, d'après les dessins de la notice : <b>pale</b> (vibrateur) de 41,5 mm de large et de longueur DV/2 − 27 mm, patte de fixation en T de 30 mm de large (partie centrale 15 mm, épaisseurs 4,0 et 7,0 mm), trou taraudé M2,5 ; <b>rayon du réflecteur</b> de longueur DR − 40 mm, Ø 2 à 3 mm, filetage M2/M3 sur 20 mm à un bout, gorge à 1,5 mm de l'autre bout.",
+"Размеры деталей по чертежам инструкции: <b>лопасть</b> (вибратор) шириной 41,5 мм и длиной DV/2 − 27 мм, Т-образная лапка крепления шириной 30 мм (центральная часть 15 мм, толщины 4,0 и 7,0 мм), отверстие с резьбой M2,5; <b>спица рефлектора</b> длиной DR − 40 мм, Ø 2 - 3 мм, резьба M2/M3 на 20 мм с одного конца, бороздка в 1,5 мм от другого конца."
+],
+"ec8713657c0d": [
+"ouvert sur le dessin",
+"открытый на чертеже"
+],
+"ec8f9176b182": [
+"CB (canal 19)",
+"CB (канал 19)"
+],
+"ec9165edf7b0": [
+"spectre avec cascade simple et balayage de listes (lent), FM, AM, USB, CW, BYP, RAW, appel sélectif, calculatrice, jeux",
+"спектр с простым каскадом и сканированием списков (медленным), FM, AM, USB, CW, BYP, RAW, избирательный вызов, калькулятор, игры"
+],
+"ec9613e8cba9": [
+"Depuis l'écran normal, <b>0 long</b> ouvre le menu Bluetooth et allume le module.",
+"С обычного экрана <b>долгое 0</b> открывает меню Bluetooth и включает модуль."
+],
+"ec98682484a5": [
+"bobine et contact",
+"катушка и контакт"
+],
+"ecaa6d3d4c7a": [
+"14 285",
+"14 285"
+],
+"ecab518bb8ae": [
+"économie d'énergie",
+"энергосбережение"
+],
+"ecacb9550025": [
+"OFF / ON · OFF, 1 à 10 × 100 ms",
+"OFF / ON · OFF, 1 - 10 × 100 мс"
+],
+"ecb2ccf59b7f": [
+"Polarisation du JFET",
+"Смещение JFET"
+],
+"ecb7937db58e": [
+"114",
+"114"
+],
+"ecbb571a6921": [
+"au moins celui d'une Yagi deux éléments, selon le soin du montage",
+"не хуже классической антенны 2-элементной яги, зависит от пряморукости изготовления"
+],
+"ecc209a71c4b": [
+"Le coaxial arrive par le dessous. Fais 5 spires de Ø 15 cm à la sortie, pour couper les courants qui remontent sur le câble (choke).",
+"Коаксиал входит снизу. Сделай 5 витков Ø 15 см на выходе, чтобы перерезать токи, поднимающиеся по кабелю (дроссель)."
+],
+"eccb84ef8d31": [
+"<b>Vérifier</b> : le tracker SondeHub (plus bas dans cette fiche) affiche les sites actifs et la <b>trajectoire prévue</b> des sondes déjà lancées ; la liste des sites change d'une année à l'autre.",
+"<b>Проверить</b>: трекер SondeHub (ниже на этом листе) показывает активные площадки и <b>прогнозируемую траекторию</b> уже запущенных зондов; список площадок меняется из года в год."
+],
+"eccef1805984": [
+"OFF à toujours · 0 à 10",
+"От OFF до всегда · 0 - 10"
+],
+"ecd1c5a46eb8": [
+"<b>En bref.</b> Douze cellules 18650 montées en <b>3 groupes en série de 4 cellules en parallèle (3S4P)</b> donnent une batterie de <b>12 V</b> (11,1 V nominal, 12,6 V pleine) d'environ <b>130 Wh</b> avec des cellules de 3 Ah (12 Ah × 11,1 V). Un <b>BMS</b> la protège, des <b>bornes de moto</b> la rendent facile à brancher, un module convertit en <b>USB-A et USB-C</b>, un <b>régulateur de charge</b> la recharge depuis le secteur ou le soleil, et un <b>afficheur</b> montre la tension et la température. Ce montage met en jeu des cellules lithium : lis la partie « Sécurité » avant de commencer (principes : fiche DIY16).",
+"<b>Кратко.</b> Двенадцать элементов 18650, соединённых в <b>3 последовательные группы по 4 параллельных элемента (3S4P)</b>, дают батарею <b>12 В</b> (номинал 11,1 В, 12,6 В полная) примерно на <b>130 Вт·ч</b> с элементами по 3 А·ч (12 А·ч × 11,1 В). Её защищает <b>BMS</b>, <b>клеммы для мотоцикла</b> облегчают подключение, модуль преобразует в <b>USB-A и USB-C</b>, <b>контроллер заряда</b> заряжает её от сети или солнца, а <b>индикатор</b> показывает напряжение и температуру. Эта схема использует литиевые элементы: прочитай раздел «Безопасность», прежде чем начать (принципы: лист DIY16)."
+],
+"ecdb4e4d6d85": [
+"Brin rayonnant",
+"Излучающий элемент"
+],
+"ecdc0ff04712": [
+"Région 3 (Asie-Pacifique) : bandes radioamateur",
+"Регион 3 (Азия - Тихий океан): любительские диапазоны"
+],
+"ecdc436dd567": [
+"Voix 145,800 MHz FM (descente) ; APRS 145,825 MHz ; SSTV lors d'événements (fiche 38)",
+"Голос 145,800 МГц FM (вниз); APRS 145,825 МГц; SSTV во время событий (лист 38)"
+],
+"ecde0eb03f8e": [
+"Manuel d'origine du firmware CW Brass (ex-NR7Y), traduit : flasher, écran, menus CW, Code Practice, paddle, F4HWN",
+"Оригинальное руководство CW-прошивки Brass (бывшая NR7Y), переведённое: прошивка, экран, меню CW, Code Practice, paddle, F4HWN"
+],
+"ecdfeaafbba7": [
+"144 489",
+"144 489"
+],
+"ece03a996cb2": [
+"Distance = 1500 × temps aller-retour / 2 ; le décalage Doppler donne la vitesse",
+"Расстояние = 1500 × время туда и обратно / 2; доплеровский сдвиг даёт скорость"
+],
+"ece624c08ff8": [
+"<b>En bref.</b> Meshtastic est un firmware libre qui transforme une petite carte LoRa (Heltec, LilyGO T-Beam ou T-Deck, RAK, Seeed XIAO) en messagerie sans Internet ni antenne-relais, pilotée depuis un téléphone. Chaque carte est un nœud : il envoie ses messages, et relaie ceux des autres. Il ne parle pas à MeshCore (fiche 25), même si les deux utilisent la même modulation LoRa. En Europe, il vit dans la sous-bande SRD 869,4 - 869,65 MHz, à côté des capteurs 868 MHz de la fiche 23.",
+"<b>Кратко.</b> Meshtastic — свободная прошивка, превращающая маленькую плату LoRa (Heltec, LilyGO T-Beam или T-Deck, RAK, Seeed XIAO) в средство обмена сообщениями без Интернета и базовых станций, управляемое с телефона. Каждая плата — узел: он отправляет свои сообщения и ретранслирует чужие. Он не общается с MeshCore (лист 25), хотя оба используют одну и ту же модуляцию LoRa. В Европе он работает в поддиапазоне SRD 869,4 - 869,65 МГц, рядом с датчиками 868 МГц из листа 23."
+],
+"ece9f8900395": [
+"CW Keyer",
+"CW Keyer"
+],
+"eceb8ac3c32b": [
+"1 / F puis 1 : marge de seuil",
+"1 / F, затем 1: запас порога"
+],
+"ecede6fe6a1e": [
+"Bloc d'écartement",
+"Распорный блок"
+],
+"ecf2e3078bc6": [
+"Blocage de l'émission sur un canal occupé : tant que la radio reçoit un signal, l'appui sur PTT n'émet pas.",
+"Блокировка передачи на занятом канале: пока рация принимает сигнал, нажатие PTT не передаёт."
+],
+"ecf727ea048d": [
+"•",
+"•"
+],
+"ecf8fcbed6bd": [
+"Olivia 8/250 : huit tonalités",
+"Olivia 8/250: восемь тонов"
+],
+"ed054d0129c8": [
+"PGA",
+"PGA"
+],
+"ed0893ee4f37": [
+"Cycle du rétroéclairage forcé",
+"Цикл принудительной подсветки"
+],
+"ed10ff92ecbc": [
+"en partie (API 3 ou moins)",
+"частично (API 3 или ниже)"
+],
+"ed143de79f95": [
+"Préréglage de travail chargé par défaut (0, 1, 2). Chaque préréglage a ses propres calibrations et sa propre configuration ! Au premier chargement de chaque préréglage, fais un effacement complet (mise en marche en tenant PTT + EXIT), puis charge les calibrations et la configuration (si besoin) et règle tous les points nécessaires. Pour changer vite de préréglage : allume la radio en tenant la touche 0 / 1 / 2.",
+"Рабочий пресет, загружаемый по умолчанию (0, 1, 2). У каждого пресета собственные калибровки и собственная конфигурация! При первой загрузке каждого пресета сделай полное стирание (включение с удержанием PTT + EXIT), затем загрузи калибровки и конфигурацию (при необходимости) и настрой все нужные пункты. Чтобы быстро сменить пресет: включи рацию, удерживая клавишу 0 / 1 / 2."
+],
+"ed1892dd7e56": [
+"≈ 450 Ω, variable",
+"≈ 450 Ом, переменный"
+],
+"ed1ace3d2d79": [
+"Capture de fréquence",
+"Захват частоты"
+],
+"ed1ef9aa1a01": [
+"Aucun pour la voix ; APRS et SSTV comme sur Terre (fiches 36 et 38)",
+"Никакого для голоса; APRS и SSTV как на Земле (листы 36 и 38)"
+],
+"ed3276dbc9ab": [
+"Des claquements secs : chaque éclair, jusqu'à des milliers de kilomètres",
+"Сухой треск: каждая молния, вплоть до тысяч километров"
+],
+"ed343dc80fe3": [
+"<b>1. La source.</b> Il faut un signal HF de faible niveau sur la fréquence de l'antenne : un générateur, un module Si5351, ou un émetteur radioamateur réglé au minimum (1 W au plus, et seulement avec une licence). La source doit être constante pendant toute la mesure.",
+"<b>1. Источник.</b> Нужен HF-сигнал низкого уровня на частоте антенны: генератор, модуль Si5351 или любительский передатчик, настроенный на минимум (не более 1 Вт и только с лицензией). Источник должен быть неизменным в течение всего измерения."
+],
+"ed3bc5dacce9": [
+"Salve numérique + guidage",
+"Цифровой пакет + наведение"
+],
+"ed44ec399e61": [
+"<font name=\"DVM\">xA</font>",
+"<font name=\"DVM\">xA</font>"
+],
+"ed57492cd881": [
+"Grandes ondes",
+"Длинные волны"
+],
+"ed580eebeaf9": [
+"Parabole de 3 m ou plus, longue intégration ; un défi pour clubs",
+"Парабола 3 м или больше, долгое интегрирование; вызов для клубов"
+],
+"ed5952107fca": [
+"137 à 162 MHz · moyenne",
+"137 - 162 МГц · средняя"
+],
+"ed5d670c25b0": [
+"Les deux radios tournent sous <b>Service</b>, de la même version. Ce que la radio qui reçoit avait dans la partie choisie est remplacé : sauvegarde-la d'abord.",
+"Обе рации работают под <b>Service</b> одной версии. То, что рация-приёмник имела в выбранной части, заменяется: сначала сохрани это."
+],
+"ed6a035b9664": [
+"2,15 dBi, 50 à 73 Ω",
+"2,15 dBi, 50 - 73 Ом"
+],
+"ed6abe4df05d": [
+"161,975 et 162,025 MHz, FM",
+"161,975 и 162,025 МГц, FM"
+],
+"ed6b5b697cf4": [
+"9. Remets l'écran en commençant par l'ergot du coin supérieur droit, puis le coin inférieur gauche dans son trou. Une légère pression vers l'intérieur aide l'ergot à se mettre en place sans appuyer sur l'écran.",
+"9. Поставь экран на место, начав с выступа в верхнем правом углу, затем нижний левый угол в его отверстие. Лёгкое давление внутрь помогает выступу встать на место, не нажимая на экран."
+],
+"ed7a96a13414": [
+"Amplificateur faible bruit (LNA) : étages d'amplification avant le mélangeur.",
+"Малошумящий усилитель (LNA): каскады усиления перед смесителем."
+],
+"ed7c17aa4d0b": [
+"arrêt du module",
+"выключение модуля"
+],
+"ed826e366e39": [
+"Lire la météo solaire et la ligne grise",
+"Читать солнечную погоду и серую линию"
+],
+"ed83e04e43e9": [
+"Le premier appui montre le mode de manipulateur en cours ; chaque appui suivant (ou les flèches) passe par Iambic A, Iambic B, Ultimatic et Bug. Appuie sur M pour appliquer.",
+"Первое нажатие показывает текущий режим манипулятора; каждое следующее нажатие (или стрелки) перебирает Iambic A, Iambic B, Ultimatic и Bug. Нажми M, чтобы применить."
+],
+"ed8bce82c67a": [
+"026",
+"026"
+],
+"ed93e621e026": [
+"70 ms",
+"70 ms"
+],
+"eda58da4da1d": [
+"680 + 39 Ω",
+"680 + 39 Ω"
+],
+"edabf53eac8c": [
+"<b><font name=\"DVM\">=</font></b> <font size=\"5.6\" color=\"#6B6B7B\">61</font>",
+"<b><font name=\"DVM\">=</font></b> <font size=\"5.6\" color=\"#6B6B7B\">61</font>"
+],
+"edbb3a0838cd": [
+"F2Shrt / F2Long",
+"F2Shrt / F2Long"
+],
+"edc01c83695e": [
+"Une seule trame de position reçue : attendre la paire, ou fournir une position de référence",
+"Принят только один кадр позиции: ждать пары или предоставить опорную позицию"
+],
+"edc3c475bb30": [
+"<b>2. Écarter l'écran.</b> Déclipse-le par l'ergot en bas à gauche avec un tournevis plat, sans tirer sur sa nappe.",
+"<b>2. Отодвинуть экран.</b> Отщёлкни его за выступ внизу слева плоской отвёрткой, не тяня за шлейф."
+],
+"edc9c33d6d94": [
+"ADS-B : positions des avions, SDR requis (fiche 15)",
+"ADS-B: позиции самолётов, нужен SDR (лист 15)"
+],
+"edd5ecd37d82": [
+"Messagerie e-mail par radio, via des passerelles radioamateur (RMS) reliées à Internet ; modems Pactor, VARA, ARDOP ou paquet 1200 bd (VHF)",
+"Электронная почта по радио через любительские шлюзы (RMS), подключённые к Интернету; модемы Pactor, VARA, ARDOP или пакет 1200 Бод (VHF)"
+],
+"eddcae812248": [
+"Change la modulation.",
+"Меняет модуляцию."
+],
+"edf2545aea65": [
+"CWwpm",
+"CWwpm"
+],
+"edfa735e9aea": [
+"<b>Le signal.</b> Une autre balise militaire russe des ondes courtes : des bips brefs riches en harmoniques, environ 50 par minute, jour et nuit, parfois interrompus par des messages vocaux. Le signal a changé en février 2024 (son plus grave) et, depuis fin 2025, il est parfois remplacé par un signal du genre « Squeaky Wheel ». <b>Waterfall.</b> De petits points, avec leurs harmoniques empilées au-dessus, toutes les 1,2 s ; de temps en temps, il en manque un. À l'oreille, un « pip… pip… » régulier qui ne s'arrête jamais. 5448 kHz le jour, 3756 kHz la nuit (fiche 44).",
+"<b>Сигнал.</b> Ещё один российский военный коротковолновый маяк: короткие бипы, богатые гармониками, примерно 50 в минуту, днём и ночью, иногда прерываемые голосовыми сообщениями. Сигнал изменился в феврале 2024 (более низкий звук), а с конца 2025 его иногда заменяет сигнал вроде «Squeaky Wheel». <b>Водопад.</b> Маленькие точки с гармониками, сложенными над ними, каждые 1,2 с; время от времени одной не хватает. На слух — равномерное «пип… пип…», которое никогда не останавливается. 5448 кГц днём, 3756 кГц ночью (лист 44)."
+],
+"edfc6e6e45a6": [
+"<b>Sortie 5 V</b> : un convertisseur USB (module abaisseur ou chargeur voiture 12 V vers USB) alimente la radio, le smartphone ou la clé SDR.",
+"<b>Выход 5 В</b>: USB-преобразователь (понижающий модуль или автомобильное зарядное устройство 12 В - USB) питает рацию, смартфон или SDR-донгл."
+],
+"ee07527dd30e": [
+"<b>Émission vocale depuis une application</b> : elle passe par le même chemin que le PTT de la radio (filtrage audio, PTT-ID) ; la sortie de l'application rétablit le squelch et la puissance du VFO choisi.",
+"<b>Голосовая передача из приложения</b>: она идёт тем же путём, что и PTT рации (аудиофильтрация, PTT-ID); выход из приложения восстанавливает squelch и мощность выбранного VFO."
+],
+"ee0ad9d62931": [
+"ats-mini (fork communautaire)",
+"ats-mini (сообщественный форк)"
+],
+"ee156a6b6239": [
+"Diffusion internationale, selon la propagation.",
+"Международное вещание, в зависимости от распространения."
+],
+"ee180bb5142b": [
+"Suivre les avions",
+"Следить за самолётами"
+],
+"ee1c2a8c55a7": [
+"<b>Copier</b> : sur la radio qui reçoit, appuie d'abord sur EXIT ; puis sur celle qui envoie, appuie sur M. Attends AIR COPY OK sur les deux.",
+"<b>Копировать</b>: на рации-приёмнике сначала нажми EXIT; затем на той, что отправляет, нажми M. Жди AIR COPY OK на обеих."
+],
+"ee1ef8a5a1e5": [
+"-34",
+"-34"
+],
+"ee244252d5bb": [
+"Plusieurs centaines à milliers de km",
+"От нескольких сотен до тысяч км"
+],
+"ee28419fe6e5": [
+"La boucle du déphaseur doit être plaquée contre les autres morceaux (sinon elle n'entrera pas dans le tube-boom), ce qui se fait aussi à la gaine thermo, mais de plus grand diamètre.",
+"Петля фазовращателя должна быть прижата к остальным отрезкам (иначе в трубу-бум не влезет), что тоже выполнимо термоусадкой, но большего диаметра."
+],
+"ee334096dccd": [
+"27,5 cm",
+"27,5 cm"
+],
+"ee370e3ad15c": [
+"11,0 cm",
+"11,0 cm"
+],
+"ee3785e8d6b3": [
+"<b><font name=\"DVM\">l</font></b> <font size=\"5.6\" color=\"#6B6B7B\">108</font>",
+"<b><font name=\"DVM\">l</font></b> <font size=\"5.6\" color=\"#6B6B7B\">108</font>"
+],
+"ee38993b2163": [
+"081930Z",
+"081930Z"
+],
+"ee38fbe9ba7f": [
+"Vue directe ; Es, tropo",
+"Прямая видимость; Es, тропо"
+],
+"ee3f0408665a": [
+"EA7HVO",
+"EA7HVO"
+],
+"ee3f999623e5": [
+"CLIENT_MUTE",
+"CLIENT_MUTE"
+],
+"ee430972114c": [
+"<b>En bref.</b> Cette fiche décrit une radio à <b>composants discrets</b> (transistors, diodes, bobines) qui reçoit l'AM, les <b>ondes courtes</b> et la <b>BLU</b> (USB / LSB, SSB) ou le <b>CW</b>. La BLU et le CW se reçoivent par <b>conversion directe</b> : un oscillateur local (VFO) tombe presque sur la fréquence du signal, le mélange donne directement le son. La <b>FM</b> n'est pas traitée en discret (détection et filtres FI trop délicats pour un montage sans mesures) : utilise la radio de la fiche DIY13. Les valeurs sont des exemples à régler avec un récepteur de contrôle et, si possible, un NanoVNA (fiche 64) ou un fréquencemètre.",
+"<b>Кратко.</b> Этот лист описывает приёмник на <b>дискретных компонентах</b> (транзисторы, диоды, катушки), принимающий AM, <b>короткие волны</b> и <b>SSB</b> (USB / LSB) или <b>CW</b>. SSB и CW принимаются <b>прямым преобразованием</b>: гетеродин (VFO) попадает почти на частоту сигнала, смешение сразу даёт звук. <b>FM</b> в дискретном исполнении не рассматривается (детектирование и ПЧ-фильтры слишком деликатны для схемы без измерений): используй приёмник из листа DIY13. Значения — примеры, которые нужно настроить с контрольным приёмником и, по возможности, NanoVNA (лист 64) или частотомером."
+],
+"ee592d662668": [
+"Réglages d'usine de la partie radio, propres à chaque exemplaire",
+"Заводские настройки радиочасти, свои для каждого экземпляра"
+],
+"ee5bfeb6730c": [
+"Comprendre l'électronique d'un montage",
+"Понимать электронику схемы"
+],
+"ee62f12a8f24": [
+"touche latérale : FoxHunt",
+"боковая клавиша: FoxHunt"
+],
+"ee63c3d70894": [
+"852 Hz",
+"852 Hz"
+],
+"ee658a64caf8": [
+"Synthétiseur de fréquence : fabrique la fréquence de réception et d'émission que le firmware règle.",
+"Синтезатор частоты: создаёт частоту приёма и передачи, которую задаёт прошивка."
+],
+"ee66d362be97": [
+"Batterie 12 V, cellules 18650, BMS, bornes de moto, USB",
+"Батарея 12 В, элементы 18650, BMS, клеммы для мотоцикла, USB"
+],
+"ee670ec44199": [
+"Éditeurs sur la radio, Full Watch, ML Watch, mode Falcon, groupe Monitor, ListenBW AM, menus SetVol, AUROG, POWER, SetMet, LIGHT et Tone.",
+"Редакторы на рации, Full Watch, ML Watch, режим Falcon, группа Monitor, ListenBW AM, меню SetVol, AUROG, POWER, SetMet, LIGHT и Tone."
+],
+"ee6ac7b9edfb": [
+"20,27 kHz",
+"20,27 kHz"
+],
+"ee723a0ea3ae": [
+"-g 0",
+"-g 0"
+],
+"ee7b3e5b99a2": [
+"si besoin, choisis au point 24 du menu SList1, SList2 ou SList3 ;",
+"при необходимости выбери в пункте 24 меню SList1, SList2 или SList3;"
+],
+"ee809899597e": [
+"<b>Le signal.</b> Une étoile à neutrons qui tourne sur elle-même balaie la Terre d'un faisceau radio, ici toutes les 0,714 s. Le gaz interstellaire retarde les basses fréquences : chaque impulsion arrive d'abord en haut du spectre. <b>Waterfall.</b> Un « tic » régulier ; dans le waterfall, chaque impulsion est une courbe qui descend (la dispersion). Le vrai signal est sous le bruit : il faut une grande antenne et additionner les impulsions sur leur période (fiche 49).",
+"<b>Сигнал.</b> Нейтронная звезда, вращающаяся вокруг себя, пробегает по Земле радиолучом, здесь каждые 0,714 с. Межзвёздный газ задерживает низкие частоты: каждый импульс приходит сначала вверху спектра. <b>Водопад.</b> Равномерное «тик»; в водопаде каждый импульс — кривая, спускающаяся вниз (дисперсия). Настоящий сигнал ниже уровня шума: нужна большая антенна и сложение импульсов по их периоду (лист 49)."
+],
+"ee86e012a6ca": [
+"Le multiboot garde plusieurs images de firmware dans la mémoire flash externe de la radio, et te laisse choisir celle qui tourne à l'allumage. Tu peux garder ce firmware et Fusion de F4HWN côte à côte, et passer de l'un à l'autre sans ordinateur. Détail : « Multiboot and Multiconfig » sur le wiki d'Armel.",
+"Multiboot хранит несколько образов прошивок во внешней флеш-памяти рации и позволяет выбрать, какая будет работать после включения. Можно держать эту прошивку и Fusion от F4HWN рядом и переключаться между ними без компьютера. Подробности: «Multiboot and Multiconfig» в вики Armel."
+],
+"ee87f9071dc9": [
+"Plus le courant est fort, plus la section doit être grande",
+"Чем сильнее ток, тем больше должно быть сечение"
+],
+"ee988807ba0a": [
+"<b>En bref.</b> Une radio numérique transforme la voix en données (un <b>vocodeur</b>, souvent AMBE), puis les envoie en FSK. Les UV-K1 et UV-K5 V3 <b>ne décodent aucun de ces modes</b> : tu entends un bourdonnement ou un crépitement, ou rien si le squelch reste fermé. Pour les écouter, il faut une clé SDR et un logiciel décodeur, ou une radio du même mode. Chez les radioamateurs, ces modes sont faits pour être écoutés ; les réseaux professionnels sont souvent chiffrés et protégés par la loi.",
+"<b>Кратко.</b> Цифровая рация превращает голос в данные (<b>вокодер</b>, часто AMBE), затем отправляет их в FSK. UV-K1 и UV-K5 V3 <b>не декодируют ни один из этих режимов</b>: слышишь гудение или треск, или ничего, если squelch остаётся закрытым. Чтобы их слушать, нужны SDR-донгл и программа-декодер или рация того же режима. У радиолюбителей эти режимы предназначены для прослушивания; профессиональные сети часто зашифрованы и защищены законом."
+],
+"ee9bfc0de789": [
+"Salve brève, sans voix, une à deux fois par minute",
+"Короткий пакет без голоса, один - два раза в минуту"
+],
+"ee9ed56eacf0": [
+"U ≈ Ualternatif × 1,41 - 1,4 V (deux diodes)",
+"U ≈ Uперем × 1,41 - 1,4 В (два диода)"
+],
+"eea3217a4f5a": [
+"<b>Courbe.</b> Beaucoup de porteuses très serrées, chacune lente : la somme ressemble à du bruit. <b>Waterfall.</b> Un rectangle plat aux bords nets, toujours là : DRM en ondes courtes (10 kHz), DAB+ (1,5 MHz), TNT, Wi-Fi. Un souffle continu à l'oreille (fiches 12 et 26).",
+"<b>Кривая.</b> Много очень плотных несущих, каждая медленная: их сумма похожа на шум. <b>Водопад.</b> Плоский прямоугольник с чёткими краями, всегда присутствующий: DRM на коротких волнах (10 кГц), DAB+ (1,5 МГц), цифровое ТВ, Wi-Fi. На слух — непрерывный шум (листы 12 и 26)."
+],
+"eea7503e1a76": [
+"Tonalité 450 Hz ~5 s, puis ligne noire",
+"Тон 450 Гц ~5 с, затем чёрная линия"
 ]
 }
