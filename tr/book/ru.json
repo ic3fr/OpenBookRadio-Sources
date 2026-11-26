@@ -28158,5 +28158,445 @@
 "9c4ba7d047eb": [
 "Hotel",
 "Hotel"
+],
+"9c5975f33646": [
+"01010",
+"01010"
+],
+"9c5ac6367123": [
+"Une méthode en quatre questions",
+"Метод в четырёх вопросах"
+],
+"9c5c9209e0ef": [
+"Analogique (arrêtée en France en 2011)",
+"Аналоговое (прекращено во Франции в 2011)"
+],
+"9c69d1d51c76": [
+"Choisir son récepteur : UV-K1 ou UV-K5 V3, module Si4732, ATS Mini, clé SDR",
+"Выбрать приёмник: UV-K1 или UV-K5 V3, модуль Si4732, ATS Mini, SDR-донгл"
+],
+"9c6d34863989": [
+"Le mode Falcon est désactivé à l'entrée en ML Watch. Le scan tourne en continu en FastScan, sans le cycle d'économie d'énergie du Dual Watch.",
+"Режим Falcon выключается при входе в ML Watch. Сканирование работает непрерывно в FastScan, без цикла экономии энергии Dual Watch."
+],
+"9c712a9177b9": [
+"Même modulation que FT8 (8-GFSK), créneaux de 6, 10, 15 ou 30 s selon le sous-mode ; messages libres, relais d'un poste à l'autre",
+"Та же модуляция, что и у FT8 (8-GFSK), слоты по 6, 10, 15 или 30 с в зависимости от подрежима; свободные сообщения, ретрансляция от станции к станции"
+],
+"9c74ce4bbf17": [
+"10,7 - 12,75 GHz",
+"10,7 - 12,75 GHz"
+],
+"9c83b5d495ee": [
+"Comment un message trouve son chemin",
+"Как сообщение находит свой путь"
+],
+"9c906d28287b": [
+"11 600 - 12 100",
+"11 600 - 12 100"
+],
+"9c924ca0c5fe": [
+"2174,5 kHz",
+"2174,5 kHz"
+],
+"9c981b23528d": [
+"Sur quelles fréquences la Quansheng UV-K5 reçoit-elle et émet-elle ?",
+"На каких частотах Quansheng UV-K5 принимает и передаёт?"
+],
+"9c9ad4f70e6c": [
+"Couverture",
+"Покрытие"
+],
+"9c9bfa371b9c": [
+"Texte brouillé : essaie « Reverse », puis vérifie la vitesse (45,45 ou 50 bd) et le décalage (170 ou 450 Hz). CQ type : « CQ CQ DE F4ABC F4ABC K ».",
+"Искажённый текст: попробуй «Reverse», затем проверь скорость (45,45 или 50 Бод) и сдвиг (170 или 450 Гц). Типичный CQ: «CQ CQ DE F4ABC F4ABC K»."
+],
+"9cc2cce727d1": [
+"Portatif",
+"Портативный"
+],
+"9cc5f9daacfc": [
+"Fiches K01 à K18 · firmwares, multiboot, Fusion, applications overlay",
+"Листы K01 - K18 · прошивки, multiboot, Fusion, приложения overlay"
+],
+"9ccc73cc1d25": [
+"FM large (WFM), +/-75 kHz",
+"Широкая FM (WFM), +/-75 кГц"
+],
+"9ccf687a8a5c": [
+"QRU",
+"QRU"
+],
+"9ce3bd4224c8": [
+"OK",
+"OK"
+],
+"9cee82f80672": [
+"433,92 et 868 MHz, SDR",
+"433,92 и 868 МГц, SDR"
+],
+"9cf985435f79": [
+"DIY17",
+"DIY17"
+],
+"9d01e8e4b094": [
+"137,9 MHz surtout (137,1 possible)",
+"В основном 137,9 МГц (возможно 137,1)"
+],
+"9d159c245855": [
+"Adverts : se faire connaître",
+"Adverts: заявить о себе"
+],
+"9d18d1544ba8": [
+"TNX / TKS / TU",
+"TNX / TKS / TU"
+],
+"9d199c419055": [
+"Forme d'un signal audio",
+"Форма аудиосигнала"
+],
+"9d23ec2b3b16": [
+"lancement",
+"запуск"
+],
+"9d2c70630887": [
+"Identification",
+"Идентификация"
+],
+"9d31b4945a8d": [
+"3,4 cm",
+"3,4 cm"
+],
+"9d33a8a3ec4d": [
+"Tube PPR armé (eau chaude)",
+"Труба полипропиленовая армированная (горячая вода)"
+],
+"9d37d66a0688": [
+"REVERSE FQ",
+"REVERSE FQ"
+],
+"9d3f1dc87c29": [
+"Entretoise de contact",
+"Контактная распорка"
+],
+"9d41e59554bc": [
+"Vérifié",
+"Проверено"
+],
+"9d45384b283e": [
+"Dans le fichier, les nombres s'écrivent avec un <b>point décimal</b> (145.800000) : la virgule sépare les colonnes.",
+"В файле числа записываются с <b>десятичной точкой</b> (145.800000): запятая разделяет столбцы."
+],
+"9d50e9cd58cc": [
+"Travailler sur une plage choisie (ScnRng, section 4)",
+"Работа в выбранном диапазоне (ScnRng, раздел 4)"
+],
+"9d5d01d8d42c": [
+"566 mm",
+"566 mm"
+],
+"9d6c4886a96e": [
+"28 365",
+"28 365"
+],
+"9d6f2783bd3f": [
+"Liaison radio",
+"Радиосвязь"
+],
+"9d74539252a6": [
+"Saisie de la fréquence basse du balayage, en MHz (* = virgule)",
+"Ввод нижней частоты развёртки в МГц (* = запятая)"
+],
+"9d7f32ddc1be": [
+"<b>Lire les exemples.</b> À gauche, ce que fait le signal : la porteuse est ralentie pour qu'on voie ses oscillations, ou bien on trace sa <b>fréquence instantanée</b>. À droite, son waterfall. Signaux <b>simulés</b> pour ce guide, pas des captures : l'allure est juste, les échelles sont simplifiées ; quand l'échelle a dû être changée (ADS-B, AIS, POCSAG, Bluetooth), le texte le dit. Pour les signaux ajoutés depuis l'identificateur VSISA (fiche 9, kit), la partie gauche montre le <b>spectre moyen</b> : la répartition de la puissance sur les fréquences, sur toute la durée du signal.",
+"<b>Как читать примеры.</b> Слева — что делает сигнал: несущая замедлена, чтобы были видны её колебания, или же чертят её <b>мгновенную частоту</b>. Справа — её водопад. Сигналы <b>смоделированы</b> для этого руководства, это не записи: вид правильный, шкалы упрощены; когда шкалу пришлось изменить (ADS-B, AIS, POCSAG, Bluetooth), текст об этом говорит. Для сигналов, добавленных из идентификатора VSISA (лист 9, набор), левая часть показывает <b>усреднённый спектр</b>: распределение мощности по частотам за всю длительность сигнала."
+],
+"9d854cc7b6f0": [
+"Où l'écouter",
+"Где слушать"
+],
+"9d8974baddfc": [
+"155",
+"155"
+],
+"9d8f568bf927": [
+"Débits",
+"Скорости"
+],
+"9d97a5892b0b": [
+"00001",
+"00001"
+],
+"9d9affaedbf7": [
+"MIX",
+"MIX"
+],
+"9d9b980f26c1": [
+"00 + MID + 4 chiffres",
+"00 + MID + 4 цифры"
+],
+"9da04bf6b478": [
+"-27",
+"-27"
+],
+"9da0b3f9158b": [
+"Filtrage, démodulation (FM, AM, SSB avec le correctif), RDS, réglage de bande passante : tout se fait par calcul.",
+"Фильтрация, демодуляция (FM, AM, SSB с исправлением), RDS, настройка полосы: всё делается вычислением."
+],
+"9db49a59249e": [
+"contacts",
+"контакты"
+],
+"9dbc0b432824": [
+"50,150 (appel SSB) · 51,510 (appel FM)",
+"50,150 (вызов SSB) · 51,510 (вызов FM)"
+],
+"9dc1f0ee4a70": [
+"Piles AX.25 du noyau : paquet connecté, BBS, applications réseau",
+"Стеки AX.25 ядра: пакет с соединением, BBS, сетевые приложения"
+],
+"9dc526c52ab0": [
+"Pour <b>écouter</b> seulement, Direwolf affiche toutes les trames reçues, APRS ou non ; sans licence, on reste en réception.",
+"Чтобы только <b>слушать</b>, Direwolf показывает все принятые кадры, APRS или нет; без лицензии остаёшься на приёме."
+],
+"9dccfc761217": [
+"±8° jusqu'à 10 NM, de 0,45 à 1,75 fois l'angle de pente",
+"±8° до 10 NM, от 0,45 до 1,75 угла глиссады"
+],
+"9dcd0a39ce6a": [
+"HF avec le Si4732",
+"HF с Si4732"
+],
+"9dcde88a99e1": [
+"SondeHub Tracker",
+"SondeHub Tracker"
+],
+"9dce343fdb74": [
+"Mini-ordinateur de la taille d'une carte bancaire : écran couleur, petit clavier, batterie, ESP32-S3, lecteur de carte microSD",
+"Миникомпьютер размером с банковскую карту: цветной экран, маленькая клавиатура, батарея, ESP32-S3, кардридер microSD"
+],
+"9dd05046353f": [
+"L (m) = 306 / f (MHz)",
+"L (m) = 306 / f (MHz)"
+],
+"9dd69a25a1ba": [
+"<b><font name=\"DVM\">]</font></b> <font size=\"5.6\" color=\"#6B6B7B\">93</font>",
+"<b><font name=\"DVM\">]</font></b> <font size=\"5.6\" color=\"#6B6B7B\">93</font>"
+],
+"9dddd92f0963": [
+"10 489,5 - 10 490 MHz ; montée 2400 MHz",
+"10 489,5 - 10 490 МГц; подъём 2400 МГц"
+],
+"9de5192906aa": [
+"3 : détails ou statistiques",
+"3: подробности или статистика"
+],
+"9de554798908": [
+"40,1 m",
+"40,1 m"
+],
+"9de8ffa52635": [
+"11001",
+"11001"
+],
+"9deb867b96b0": [
+"732",
+"732"
+],
+"9debabbaa01a": [
+"ES",
+"ES"
+],
+"9df864eb243d": [
+"Destination générique (identifie le logiciel, ou encode la position en Mic-E)",
+"Общее назначение (идентифицирует программу или кодирует позицию в Mic-E)"
+],
+"9dfdd9df6e2e": [
+"Seuil supplémentaire pour l'enregistrement dans l'historique : plus il est haut, plus le signal enregistré doit être fort.",
+"Дополнительный порог для записи в историю: чем он выше, тем сильнее должен быть записанный сигнал."
+],
+"9e043e2ad86d": [
+"Amplificateur NS4160 ou AD4150B, haut-parleur et prise casque",
+"Усилитель NS4160 или AD4150B, громкоговоритель и гнездо наушников"
+],
+"9e05f39c7ee7": [
+"Multiplicateur",
+"Множитель"
+],
+"9e073d932081": [
+"Quatre lignes visibles ; UP / DOWN choisit ; MENU lit ; F supprime ; EXIT revient. Les lignes de la boîte de réception montrent l'état non lu, l'expéditeur, un aperçu et l'âge ; celles des envoyés montrent l'état de remise, un aperçu et l'âge.",
+"Видны четыре строки; UP / DOWN выбирает; MENU читает; F удаляет; EXIT возвращает. Строки входящих показывают состояние непрочитанного, отправителя, предпросмотр и возраст; строки отправленных — состояние доставки, предпросмотр и возраст."
+],
+"9e09b6bfebf0": [
+"<b>En bref.</b> <b>NBEMS</b> (Narrow Band Emergency Messaging System) est un ensemble de logiciels libres qui fait passer du texte et des <b>formulaires</b> par la radio, sans Internet ni réseau. Il sert aux radioamateurs qui appuient les secours : le texte arrive exact, vérifié, prêt à imprimer. Avec le mode <b>MT63</b>, ça marche même en tenant le micro d'un talkie contre le haut-parleur d'un ordinateur ou d'un téléphone.",
+"<b>Кратко.</b> <b>NBEMS</b> (Narrow Band Emergency Messaging System) — набор свободных программ, который передаёт текст и <b>формуляры</b> по радио, без Интернета и сети. Он служит радиолюбителям, помогающим спасателям: текст доходит точным, проверенным, готовым к печати. С режимом <b>MT63</b> это работает даже тогда, когда держишь микрофон рации рядом с громкоговорителем компьютера или телефона."
+],
+"9e1bfa996c96": [
+"UV-K10 Pro : première annexe, à compléter",
+"UV-K10 Pro: первое приложение, будет дополнено"
+],
+"9e2159e4bc46": [
+"valeurs exactes, ASCII ANSI X3.4",
+"точные значения, ASCII ANSI X3.4"
+],
+"9e25d52f6a16": [
+"7060 (secours) · 7240 et 7275 (secours)",
+"7060 (аварийная) · 7240 и 7275 (аварийные)"
+],
+"9e28d9361a04": [
+"Active ou coupe l'atténuation automatique",
+"Включает или выключает автоматическое ослабление"
+],
+"9e349594f118": [
+"reconnexion automatique au dernier appareil",
+"автоматическое повторное соединение с последним устройством"
+],
+"9e43d680127d": [
+"7 MHz avec 60 pF : L = 8,6 µH (proche du VFO de la fiche DIY12)",
+"7 МГц с 60 пФ: L = 8,6 мкГн (близко к VFO с листа DIY12)"
+],
+"9e445ef6e65f": [
+"Réception mauvaise",
+"Плохой приём"
+],
+"9e446846af16": [
+"<b>Le signal.</b> Quatre tonalités espacées de 20,8 Hz, 20,8 bauds : 105 symboles en 5 s, calés sur des tranches de 7,5 s. <b>Waterfall.</b> Des bandes d'environ 90 Hz, plus courtes et plus larges que le FT8, qui reviennent toutes les 7,5 s. 14 080, 7 047,5 kHz (fiche 30).",
+"<b>Сигнал.</b> Четыре тона с разносом 20,8 Гц, 20,8 Бод: 105 символов за 5 с, привязанных к слотам по 7,5 с. <b>Водопад.</b> Полосы около 90 Гц, короче и шире, чем у FT8, возвращающиеся каждые 7,5 с. 14 080, 7 047,5 кГц (лист 30)."
+],
+"9e56b6eac939": [
+"1,14 m",
+"1,14 m"
+],
+"9e5d68b83b36": [
+"La radio redémarre sur le VFO ; l'écran d'accueil affiche la batterie et la température du processeur.",
+"Рация перезапускается на VFO; экран приветствия показывает батарею и температуру процессора."
+],
+"9e5f9e390495": [
+"Duplexeur V/U",
+"Дуплексер V/U"
+],
+"9e6303dda69a": [
+"DFS obligatoire : la borne quitte un canal où elle détecte un radar",
+"DFS обязателен: точка доступа покидает канал, на котором обнаруживает радар"
+],
+"9e6656799e84": [
+"A (dB) = 32,44 + 20 log f (MHz) + 20 log d (km)",
+"A (dB) = 32,44 + 20 log f (MHz) + 20 log d (km)"
+],
+"9e696af69a48": [
+"souffle continu, proche du DMR sans le hachage",
+"непрерывный шум, близкий к DMR без рубки"
+],
+"9e6a55b6b456": [
+"18",
+"18"
+],
+"9e7394c30ca7": [
+"imprimante 3D, tournevis",
+"3D-принтер, отвёртка"
+],
+"9e766579e1be": [
+"Plan des bandes d'émission",
+"План диапазонов передачи"
+],
+"9e7806013b0b": [
+"Pour changer de firmware ou de version",
+"Чтобы сменить прошивку или версию"
+],
+"9e844b036aeb": [
+"<b>Les animaux aussi</b> communiquent par le son : chants de baleines, clics de cachalots, sifflements de dauphins. Ils remplissent les enregistrements des hydrophones (fiche 48).",
+"<b>Животные тоже</b> общаются звуком: песни китов, щелчки кашалотов, свист дельфинов. Они заполняют записи гидрофонов (лист 48)."
+],
+"9e862f21a847": [
+"Relais, ATV, satellites, EME",
+"Ретрансляторы, ATV, спутники, EME"
+],
+"9e895606fdeb": [
+"<b>Le signal.</b> L'électrificateur envoie dans le fil une impulsion de plusieurs milliers de volts, environ une fois par seconde. Si l'herbe touche le fil ou si un isolateur est abîmé, une étincelle saute et rayonne sur toutes les fréquences. <b>Waterfall.</b> Un trait horizontal très fin sur toute la largeur, à intervalle parfaitement régulier ; un « tac… tac… » des grandes ondes jusqu'en VHF. Son rythme régulier le distingue de l'orage (fiche 44).",
+"<b>Сигнал.</b> Электропастух посылает в провод импульс в несколько тысяч вольт примерно раз в секунду. Если трава касается провода или изолятор повреждён, проскакивает искра и излучает на всех частотах. <b>Водопад.</b> Очень тонкая горизонтальная чёрточка на всю ширину с идеально ровным интервалом; «так… так…» от длинных волн вплоть до VHF. Ровный ритм отличает его от грозы (лист 44)."
+],
+"9e99e92b40e0": [
+"reste détectable : le téléphone peut s'y connecter (nom « IOTCU »)",
+"остаётся видимым: телефон может к нему подключиться (название «IOTCU»)"
+],
+"9e9eed8ea7f5": [
+"NAVTEX",
+"NAVTEX"
+],
+"9eaffa723bcf": [
+"UP / DN : choisir un message",
+"UP / DN: выбрать сообщение"
+],
+"9ebe49eae81f": [
+"55021",
+"55021"
+],
+"9ec71b6c9d07": [
+"<b>Le signal.</b> Un éclair radio de quelques millisecondes venu d'une autre galaxie ; le premier a été découvert en 2007. Le gaz traversé retarde beaucoup les basses fréquences : le sursaut arrive étalé, les aigus d'abord. <b>Waterfall.</b> Une seule courbe qui tombe du haut vers le bas du spectre, puis plus rien. Certains se répètent ; la plupart ne sont vus qu'une fois (fiche 49).",
+"<b>Сигнал.</b> Радиовспышка длительностью несколько миллисекунд из другой галактики; первая открыта в 2007 году. Газ, сквозь который она проходит, сильно задерживает низкие частоты: всплеск приходит растянутым, сначала высокие. <b>Водопад.</b> Одна кривая, падающая сверху вниз по спектру, а затем ничего. Некоторые повторяются; большинство видели лишь раз (лист 49)."
+],
+"9ed15964d94b": [
+"à enrichissement",
+"с обогащением"
+],
+"9ed9cf883a7b": [
+"Réglages (mode, bande passante, squelch)",
+"Настройки (режим, полоса, squelch)"
+],
+"9edee36a2a45": [
+"Comment utiliser cette annexe",
+"Как пользоваться этим приложением"
+],
+"9ee3cd64109e": [
+"v6.3.0 · 22 octobre 2026",
+"v6.3.0 · 22 октября 2026"
+],
+"9ee9fb540917": [
+"1 : manipulateur (KEY)",
+"1: ключ (KEY)"
+],
+"9ef24913c3b2": [
+"ATS Mini (V4) : récepteur Si4732 et firmwares",
+"ATS Mini (V4): приёмник Si4732 и прошивки"
+],
+"9ef8a2fd52ee": [
+"<b>6. Raccorder le régulateur de charge</b> sur le bus (+ et −) ou sur un connecteur dédié : même fil que la sortie, la charge passe par le BMS.",
+"<b>6. Подключить контроллер заряда</b> к шине (+ и −) или к отдельному разъёму: тот же провод, что и выход, зарядка идёт через BMS."
+],
+"9ef8e2a4e773": [
+"Long 8",
+"Long 8"
+],
+"9efe8625c08a": [
+"Fusion (F4HWN) : applications overlay",
+"Fusion (F4HWN): приложения overlay"
+],
+"9eff9e8f635b": [
+"<b>Antenne</b> : dipôle horizontal d'environ 1,25 m pour 113 MHz (taille dans la fiche 1, ligne « ILS : localizer »).",
+"<b>Антенна</b>: горизонтальный диполь около 1,25 м для 113 МГц (размер на листе 1, строка «ILS: курсовой маяк»)."
+],
+"9effd28251fb": [
+"27 dBm",
+"27 dBm"
+],
+"9f0576c187b3": [
+"<font name=\"DVM\">xB</font>",
+"<font name=\"DVM\">xB</font>"
+],
+"9f0f0489807c": [
+"<b>Fiche USB-C</b> : une fiche mâle sur petite carte à plots, ou un connecteur USB-C « USB 2.0 » dont D+, D− et GND sont accessibles. Le montage fonctionne dans les deux sens de branchement.",
+"<b>Штекер USB-C</b>: штекер на маленькой плате с контактами или разъём USB-C «USB 2.0» с доступными D+, D− и GND. Схема работает при обоих направлениях подключения."
+],
+"9f1141549f7c": [
+"Docker",
+"Docker"
+],
+"9f1c9e2d8542": [
+"Exemple / remarque",
+"Пример / замечание"
+],
+"9f22d8eb6e47": [
+"Ouvre l'Historique directement sur la page MESSAGES.",
+"Открывает Историю сразу на странице MESSAGES."
 ]
 }
