@@ -6598,5 +6598,445 @@
 "2412e507f5a4": [
 "CW et USB ont de nouveau un filtre large et un filtre étroit. F puis appui long sur 4, l'action FILTER WIDTH et le menu Filter passent de l'un à l'autre, et la ligne d'état montre W ou N. Un canal passé en CW démarre en étroit ; l'USB et les autres modes démarrent en large.",
 "CW и USB снова имеют широкий и узкий фильтры. F, затем долгое нажатие 4, действие FILTER WIDTH и меню Filter переключают их, а строка состояния показывает W или N. Канал, переведённый в CW, стартует с узким; USB и другие режимы стартуют с широким."
+],
+"24194f422c9d": [
+"Flash Map (application) montre aussi les registres de sécurité de la flash.",
+"Flash Map (приложение) также показывает регистры защиты флеш-памяти."
+],
+"242805378404": [
+"Microphone",
+"Микрофон"
+],
+"24286e06c347": [
+"La vitesse change dès l'appui sur une flèche et reste acquise quelle que soit la fermeture, même en commençant à manipuler. La fenêtre se ferme seule après 2 secondes sans appui.",
+"Скорость меняется сразу после нажатия стрелки и сохраняется, как бы ни закрыть окно, даже если начать манипулировать. Окно закрывается само через 2 секунды без нажатий."
+],
+"24353bf479a5": [
+"Module à ajouter en modifiant la radio (monté d'origine sur le futur UV-K10 Pro). Récepteur FM, AM, ondes courtes et longues avec traitement numérique du signal intégré (DSP) et RDS. C'est lui qui donne la HF, avec le correctif SSB des firmwares compatibles.",
+"Модуль, который добавляют, модифицируя рацию (штатно установлен в будущей UV-K10 Pro). Приёмник FM, AM, коротких и длинных волн со встроенной цифровой обработкой сигнала (DSP) и RDS. Именно он даёт HF, с исправлением SSB в совместимых прошивках."
+],
+"24393a6a969d": [
+"Les autres outils ne répondent pas",
+"Другие инструменты не отвечают"
+],
+"2443bdacdc1e": [
+"SetScn",
+"SetScn"
+],
+"244b73223eff": [
+"SMOOTH ou RAW.",
+"SMOOTH или RAW."
+],
+"246576ae679a": [
+"Analyseur d'impulsions pour un signal inconnu",
+"Анализатор импульсов для неизвестного сигнала"
+],
+"246c130c64ac": [
+"<b>Changer de firmware.</b>",
+"<b>Смена прошивки.</b>"
+],
+"2473e96bc614": [
+"Introduction",
+"Введение"
+],
+"2475f978212b": [
+"Attends, je rappelle",
+"Подожди, я перезвоню"
+],
+"2480a599aef7": [
+"<b>Appels</b> : « CQ » appel général ; « QRZ ? » qui m'appelle ; réseaux de secours sur 3760 et 7110 kHz (région 1) et 14 300 kHz (monde).",
+"<b>Вызовы</b>: «CQ» общий вызов; «QRZ?» кто меня зовёт; аварийные сети на 3760 и 7110 кГц (регион 1) и 14 300 кГц (мир)."
+],
+"24850dc5a04f": [
+"SDA",
+"SDA"
+],
+"2485ca441726": [
+"Fréquences, noms, tons et réglages enregistrés",
+"Сохранённые частоты, названия, тоны и настройки"
+],
+"248b59c21f8b": [
+"POM (polyacétal) + 6 vis M3 × 6 mm + inserts M3",
+"POM (полиацеталь) + 6 винтов M3 × 6 мм + вставки M3"
+],
+"24937b7a7cbc": [
+"Diffusé spontanément par le transpondeur, 112 bits",
+"Транспондер передаёт спонтанно, 112 бит"
+],
+"2493eb3a0de3": [
+"<b>ROS</b> : moins de 1,5 est très bon, 2 est acceptable. En réception, un ROS élevé révèle surtout un défaut (contact, longueur, câble).",
+"<b>КСВ</b>: меньше 1,5 — очень хорошо, 2 — приемлемо. На приёме высокий КСВ прежде всего указывает на неисправность (контакт, длина, кабель)."
+],
+"24995b07e74f": [
+"GOGUFW : Gogu-Qs",
+"GOGUFW: Gogu-Qs"
+],
+"24ac4ea05ca6": [
+"ON sur les canaux d'écoute seule",
+"ON на каналах только для прослушивания"
+],
+"24af3f7419f2": [
+"Touche qui lance RescueOps à l'allumage (Fusion)",
+"Клавиша, запускающая RescueOps при включении (Fusion)"
+],
+"24b302f5a735": [
+"U1",
+"U1"
+],
+"24bad685e90e": [
+"WSJT-X, JTDX",
+"WSJT-X, JTDX"
+],
+"24be1071cb93": [
+"Thermistance (CTN)",
+"Термистор (NTC)"
+],
+"24c86c103132": [
+"<b>Cœur</b> : coupe L1, L2 et L3, soude-les comme sur le schéma, puis renforce chaque soudure à la gaine thermo (collante si possible) : c'est là que l'antenne souffre le plus. Plaque la boucle de L3 contre les autres câbles, sinon tout n'entre pas dans le boom. Laisse 2 à 4 cm de sortie vers les pales et marque d'une gaine rouge l'âme qui vient de L3 : une fois dans le tube, on ne les distingue plus.",
+"<b>Сердце</b>: отрежь L1, L2 и L3, спаяй их, как на схеме, затем укрепи каждую пайку термоусадкой (желательно с клеевым слоем внутри): именно здесь антенна страдает больше всего. Прижми петлю фазовращателя L3 к остальным отрезкам, иначе в трубу-бум не влезет. Оставь выводы под вибраторы по 2 - 4 см и отметь куском красной термоусадки центральную жилу, идущую от L3: в трубе их уже не различить."
+],
+"24c93d047525": [
+"Polarise la base de Q1",
+"Задаёт смещение базы Q1"
+],
+"24d52204c08b": [
+"cmake --preset Fusion --fresh",
+"cmake --preset Fusion --fresh"
+],
+"24d8a58199e3": [
+"Un renvoi <font color='#1A5FB4'><u>souligné en bleu</u></font> est un lien. Les fiches K01 à K18 et les manuels M01 à M07 sont dans les <b>annexes</b>, à la fin du fichier : le livre se lit sans elles. Les pages se comptent à part dans chaque partie : en bas de page, « Annexe UV-K1 / UV-K5 V3 · Page 12 » est la page 12 de cette annexe.",
+"Ссылка <font color='#1A5FB4'><u>подчёркнутая синим</u></font> — это линк. Листы K01 - K18 и руководства M01 - M07 находятся в <b>приложениях</b>, в конце файла: книгу можно читать без них. Страницы в каждой части нумеруются отдельно: внизу страницы «Приложение UV-K1 / UV-K5 V3 · Страница 12» — это страница 12 этого приложения."
+],
+"24db358e18c6": [
+"Radio FM (radiodiffusion).",
+"FM-радио (вещание)."
+],
+"24de15666bac": [
+"Logiciels",
+"Программы"
+],
+"24dec9dc90d2": [
+"UHF, 329,15 à 335,00 MHz. Antenne près du seuil, décalée de l'axe",
+"UHF, 329,15 - 335,00 МГц. Антенна вблизи порога, смещённая от оси"
+],
+"24e07722a011": [
+"Alimentation 3,3 V seulement (la puce accepte 2,7 à 3,6 V)",
+"Питание только 3,3 В (микросхема принимает 2,7 - 3,6 В)"
+],
+"24e6f03e3ec0": [
+"35,6 / 23 / 12,7",
+"35,6 / 23 / 12,7"
+],
+"24e7fa2780a1": [
+"Sur la HF et en USB",
+"На HF и в USB"
+],
+"24e91da815f3": [
+"<a href=\"#32\" color=\"#1A5FB4\"><u>32</u></a>",
+"<a href=\"#32\" color=\"#1A5FB4\"><u>32</u></a>"
+],
+"24f096b221f9": [
+"Return",
+"Return"
+],
+"24f23daf6e51": [
+"FAST pour balayer vite, NORMAL si des signaux sont manqués",
+"FAST, чтобы сканировать быстро, NORMAL, если сигналы пропускаются"
+],
+"24f578dac4d0": [
+"<b>Tores</b> : ceux des alimentations de PC sont souvent jaunes et blancs (poudre de fer de mélange 26) : bons pour filtrer le continu et le secteur, médiocres en HF. Les tores gris ou noirs sans couleur sont en ferrite. Mesure l'AL avec 10 spires (fiches 58 et 61).",
+"<b>Тороиды</b>: тороиды из блоков питания ПК часто жёлто-белые (железный порошок смеси 26): хороши для фильтрации постоянного тока и сети, посредственны на HF. Серые или чёрные тороиды без цвета — ферритовые. Измеряй AL с 10 витками (листы 58 и 61)."
+],
+"24febc87ba31": [
+"Utile quand parler est difficile (bruit, silence nécessaire) ou quand l'information doit rester écrite : un point de rendez-vous, une position, une fréquence. Les messages sont gardés dans l'historique MESSAGES.",
+"Полезно, когда говорить трудно (шум, нужна тишина) или когда информация должна остаться в письменном виде: место встречи, позиция, частота. Сообщения хранятся в истории MESSAGES."
+],
+"2501e72084b2": [
+"le point marque la soudure",
+"точка обозначает пайку"
+],
+"250af68709d1": [
+"<b>Recevoir du DTMF</b> : le menu <b>D Live</b> affiche en direct les chiffres DTMF reçus.",
+"<b>Принимать DTMF</b>: меню <b>D Live</b> показывает в реальном времени принятые цифры DTMF."
+],
+"250e1d5a28ac": [
+"Tropicale / nuit",
+"Тропический / ночь"
+],
+"25148eaf52de": [
+"Formulaires et modem sur un téléphone Android",
+"Формы и модем на телефоне Android"
+],
+"25250e46745c": [
+"265",
+"265"
+],
+"252c135ba934": [
+"Pour aller plus loin",
+"Чтобы пойти дальше"
+],
+"252e02169c4f": [
+"Câble USB-C vers USB-C (de données)",
+"Кабель USB-C – USB-C (для данных)"
+],
+"252e8a0ecfcc": [
+"Sorties audio analogiques vers l'amplificateur de la radio.",
+"Аналоговые аудиовыходы на усилитель рации."
+],
+"2530360db5cb": [
+"H.J. Berndt",
+"H.J. Berndt"
+],
+"25357bd91d8c": [
+"Multiboot (depuis la v6.0.0)",
+"Multiboot (с v6.0.0)"
+],
+"25405fb3aafd": [
+"13,8 V",
+"13,8 V"
+],
+"2541b75c064f": [
+"Sessions de réception et d'émission en direct (fréquence, durée, niveau, batterie) ; export des 512 dernières activités en CSV.",
+"Сеансы приёма и передачи в реальном времени (частота, длительность, уровень, батарея); экспорт 512 последних активностей в CSV."
+],
+"254995d5777c": [
+"<b>Ferrite (FT)</b> : forte perméabilité (800 pour le 43, 125 pour le 61) : transformateurs large bande et chokes, peu de spires. Le mélange 31 (pas dans la liste source) sert aux chokes du bas de la HF.",
+"<b>Феррит (FT)</b>: высокая проницаемость (800 для 43, 125 для 61): широкополосные трансформаторы и дроссели, мало витков. Смесь 31 (нет в исходном списке) используется для дросселей нижней части HF."
+],
+"2554acf4ee4c": [
+"Marine VHF",
+"Marine VHF"
+],
+"2554e1d9eb05": [
+"HF en USB (longue portée) ou VHF selon les pays",
+"HF в USB (дальняя связь) или VHF в зависимости от страны"
+],
+"255dbb243556": [
+"Depuis F4HWN v6 : emplacements, mémoire flash, changement de firmware",
+"С F4HWN v6: слоты, флеш-память, смена прошивки"
+],
+"25649bbd5db3": [
+"<a href=\"#1\" color=\"#1A5FB4\"><u>1</u></a>, <a href=\"#2\" color=\"#1A5FB4\"><u>2</u></a>, <a href=\"#3\" color=\"#1A5FB4\"><u>3</u></a>",
+"<a href=\"#1\" color=\"#1A5FB4\"><u>1</u></a>, <a href=\"#2\" color=\"#1A5FB4\"><u>2</u></a>, <a href=\"#3\" color=\"#1A5FB4\"><u>3</u></a>"
+],
+"2568757b959f": [
+"BPM",
+"BPM"
+],
+"256d2bef2580": [
+"<b>Attention.</b> Les adresses décodées disent qui appelle qui : comme pour tout trafic professionnel, garde-les pour toi (secret des correspondances). N'émets jamais en ALE sur les fréquences professionnelles ; chez les radioamateurs, l'ALE demande une licence.",
+"<b>Внимание.</b> Декодированные адреса говорят, кто кому звонит: как и любой профессиональный трафик, держи их при себе (тайна переписки). Никогда не передавай ALE на профессиональных частотах; у радиолюбителей ALE требует лицензии."
+],
+"25711e236efb": [
+"1 : enregistrer un canal · 7 : lampe",
+"1: сохранить канал · 7: фонарик"
+],
+"2577ce4e288e": [
+"Nom de la station",
+"Название станции"
+],
+"25929a665077": [
+"4 : conserve les pages à tonalité seule (FM large, 10 pages)",
+"4: сохраняет только тональные вызовы (широкая FM, 10 страниц)"
+],
+"259686ec9409": [
+"GMSK, BT = 0,4, écart de fréquence de ±2,4 kHz",
+"GMSK, BT = 0,4, девиация частоты ±2,4 кГц"
+],
+"259811d7713d": [
+"Historique (200 détections) · modulation de la session",
+"История (200 обнаружений) · модуляция сеанса"
+],
+"25a5e3012854": [
+"343",
+"343"
+],
+"25b18b19d533": [
+"Active / désactive le mode Falcon (SINGLE ou DUAL).",
+"Включает / выключает режим Falcon (SINGLE или DUAL)."
+],
+"25b7333b9662": [
+"Meshtastic (fiche 24)",
+"Meshtastic (лист 24)"
+],
+"25b775baa90e": [
+"* : ABC / abc / 123 (long : fréquence)",
+"*: ABC / abc / 123 (долго: частота)"
+],
+"25c244dc9e6d": [
+"OFF ou un code DCS normal / inversé, séparément en RX et en TX ; remplace une tonalité CTCSS dans le même sens.",
+"OFF или обычный / инвертированный код DCS, отдельно для RX и TX; заменяет тон CTCSS в том же направлении."
+],
+"25cc28454157": [
+"USB. La plus active en DX",
+"USB. Самый активный для DX"
+],
+"25dd310cfe27": [
+"Fils les plus courts possibles, masse commune",
+"Как можно более короткие провода, общая масса"
+],
+"25dffaf2b3f6": [
+"<b>Enregistre</b> : SAVE 0 à 4 (selon le firmware) ; note dans les notes personnelles quelle mémoire correspond à quelle bande.",
+"<b>Сохрани</b>: SAVE 0 - 4 (в зависимости от прошивки); запиши в личные заметки, какая ячейка памяти соответствует какому диапазону."
+],
+"25e62c7dbc39": [
+"<b>Émission</b> : ce montage fait émettre la radio dès que la clé est appuyée. Réserve-le à une charge fictive pour les essais, puis à une fréquence et une puissance permises par ton indicatif.",
+"<b>Передача</b>: эта схема включает передачу рации, как только нажат ключ. Используй её с эквивалентом нагрузки для испытаний, а затем на частоте и мощности, разрешённых твоим позывным."
+],
+"25e71289e6b5": [
+"Kit hors ligne, UV Studio sans Internet",
+"Офлайн-набор, UV Studio без Интернета"
+],
+"25eb5fa33eba": [
+"Couleurs décalées, image déchirée",
+"Сдвинутые цвета, разорванное изображение"
+],
+"25eda459c0e4": [
+"26. Modulat",
+"26. Modulat"
+],
+"25f1c6b0b1e7": [
+"Balise d'enregistreur de vol (« boîte noire »)",
+"Маяк бортового самописца («чёрного ящика»)"
+],
+"25fa0517cd5d": [
+"Décodeurs : quel logiciel pour quel mode",
+"Декодеры: какая программа для какого режима"
+],
+"261284f18706": [
+"IB = IC / β × 3 (marge)",
+"IB = IC / β × 3 (запас)"
+],
+"2613225de90b": [
+"550 m ou plus (ou visibilité de 800 m)",
+"550 м или больше (или видимость 800 м)"
+],
+"2621c6fd51a5": [
+"Archive",
+"Архив"
+],
+"2626047a5703": [
+"TL072 (double ampli op. à entrée JFET)",
+"TL072 (сдвоенный ОУ со входами на JFET)"
+],
+"263184e2a04b": [
+"<b>Répéteur</b> : à poser le plus haut possible, avec une bonne antenne. Un répéteur mal placé n'aide pas ; deux bien placés suffisent souvent.",
+"<b>Ретранслятор</b>: ставь как можно выше, с хорошей антенной. Плохо размещённый ретранслятор не помогает; двух хорошо размещённых часто хватает."
+],
+"2632d9652ab7": [
+"$GNRMC,092750.000,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6E",
+"$GNRMC,092750.000,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6E"
+],
+"264220c670d1": [
+"Juliett",
+"Juliett"
+],
+"264b9d07b42b": [
+"Comment un message voyage",
+"Как путешествует сообщение"
+],
+"265792b1a030": [
+"GFSK ou FSK",
+"GFSK или FSK"
+],
+"265972a08dca": [
+"Bande passante utilisée : 25 kHz Wide (large) ; 12,5 kHz Narrow (étroite).",
+"Используемая полоса: 25 кГц Wide (широкая); 12,5 кГц Narrow (узкая)."
+],
+"2662a1b8cd69": [
+"Chine",
+"Китай"
+],
+"26653cfe79c2": [
+"FMessOption règle aussi le son d'un message reçu.",
+"FMessOption также задаёт звук принятого сообщения."
+],
+"26677c51666c": [
+"<a href=\"#diy04\" color=\"#1A5FB4\"><u>DIY04</u></a>, <a href=\"#diy05\" color=\"#1A5FB4\"><u>DIY05</u></a>",
+"<a href=\"#diy04\" color=\"#1A5FB4\"><u>DIY04</u></a>, <a href=\"#diy05\" color=\"#1A5FB4\"><u>DIY05</u></a>"
+],
+"2668f34ad736": [
+"Choix conseillé",
+"Рекомендуемый выбор"
+],
+"266b55e88da4": [
+"≈ 133 Wh",
+"≈ 133 Wh"
+],
+"266e315d8914": [
+"MENU : modifier",
+"MENU: изменить"
+],
+"2673516ccae9": [
+"123,0 Hz (schéma 1) ; 88,5 Hz (schéma 2)",
+"123,0 Гц (схема 1); 88,5 Гц (схема 2)"
+],
+"267d0ba022fe": [
+"La fonction RESET n'est pas disponible dans UV Studio.",
+"Функция RESET недоступна в UV Studio."
+],
+"26814ec76ce8": [
+"<b><font name=\"DVM\">U</font></b> <font size=\"5.6\" color=\"#6B6B7B\">85</font>",
+"<b><font name=\"DVM\">U</font></b> <font size=\"5.6\" color=\"#6B6B7B\">85</font>"
+],
+"26820ea139af": [
+"à isoler",
+"изолировать"
+],
+"268f90e1e61b": [
+"Sous l'eau, le son va à environ <b>1500 m/s</b> (quatre fois plus vite que dans l'air) et s'atténue peu. Vers 600 à 1200 m de profondeur, un « chenal » (le chenal SOFAR) le guide sur des milliers de kilomètres : les réseaux d'écoute des marines et des scientifiques y placent leurs hydrophones.",
+"Под водой звук идёт со скоростью около <b>1500 м/с</b> (вчетверо быстрее, чем в воздухе) и мало затухает. На глубине около 600 - 1200 м «канал» (канал SOFAR) ведёт его на тысячи километров: там размещают свои гидрофоны сети прослушивания военных флотов и учёных."
+],
+"2690ab5c5110": [
+"Choisir un plan, longueurs à couper, matériel et sécurité",
+"Выбрать чертёж, длины для резки, материалы и безопасность"
+],
+"2690f5cc1704": [
+"RST : R = lisibilité (1 à 5), S = force (1 à 9), T = tonalité (1 à 9, CW seulement). 599 = parfait en CW ; 59 en phonie.",
+"RST: R = разборчивость (1 - 5), S = сила (1 - 9), T = тон (1 - 9, только CW). 599 = идеально в CW; 59 в телефонии."
+],
+"26941c715dd3": [
+"La radio ne décode pas l'image : audio vers Robot36 (Android), Black Cat SSTV (iOS), MMSSTV (Windows) ou QSSTV (Linux), dans une pièce calme.",
+"Рация не декодирует изображение: аудио в Robot36 (Android), Black Cat SSTV (iOS), MMSSTV (Windows) или QSSTV (Linux), в тихом помещении."
+],
+"269468f8e007": [
+"16,0 cm",
+"16,0 cm"
+],
+"26a171700de3": [
+"Le guide d'origine présente aussi le jeu FSnake : il n'est pas repris ici (le livre ne parle pas des jeux).",
+"Оригинальное руководство также описывает игру FSnake: здесь она не приводится (в книге нет игр)."
+],
+"26a8ddf89af5": [
+"C1 = C5",
+"C1 = C5"
+],
+"26ba4281a424": [
+"Variantes pour l'Amérique du Nord, sur 315 MHz (hors région 1) : Ford, Toyota, Schrader MRXGG4 (NA) ; Chevrolet et autres GM, Subaru, Nissan et Infiniti (NA2). Réception seule.",
+"Варианты для Северной Америки на 315 МГц (вне региона 1): Ford, Toyota, Schrader MRXGG4 (NA); Chevrolet и другие GM, Subaru, Nissan и Infiniti (NA2). Только приём."
+],
+"26c19af0b334": [
+"1 + 1",
+"1 + 1"
+],
+"26c2ad3d67ac": [
+"État du programme : écrit pour la bibliothèque PU2CLR SI4735 (version 2.1.8), pas encore essayé sur un montage réel ; si l'accord en BLU part à l'envers, change BFO_SIGNE en tête du programme. Pour aller plus loin, les exemples de la bibliothèque (dossier examples, ESP32 et OLED) et les firmwares de la fiche DIY15 font davantage.",
+"Состояние программы: написана для библиотеки PU2CLR SI4735 (версия 2.1.8), ещё не проверена на реальной схеме; если настройка в SSB идёт наоборот, измени BFO_SIGNE в начале программы. Чтобы пойти дальше, примеры библиотеки (папка examples, ESP32 и OLED) и прошивки с листа DIY15 умеют больше."
+],
+"26c2f95d1784": [
+"Dérive de fréquence ou horloge audio imprécise",
+"Дрейф частоты или неточный аудиотактовый генератор"
+],
+"26c57604d32b": [
+"Satcom",
+"Satcom"
+],
+"26ce30098e83": [
+"EA4CYQ (IOio) ; EA1HBX (SATCOM) ; I6IBE (turnstile) ; Robin Couton, dit Bolo (TarSat STE)",
+"EA4CYQ (IOio); EA1HBX (SATCOM); I6IBE (turnstile); Робин Кутон, по прозвищу Bolo (TarSat STE)"
+],
+"26d10ccc389f": [
+"RBDS (version américaine, codes différents)",
+"RBDS (американская версия, другие коды)"
 ]
 }
