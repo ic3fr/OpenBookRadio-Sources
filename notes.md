@@ -313,3 +313,10 @@
 - Couvertures : « K01–K24 » sur le tome 2 dans toutes les langues alors que l'annexe va jusqu'à K18 ; corrigé pour l'ukrainien seulement (à décider pour les autres).
 - Liens : AIO 1546 vérifiés, 0 faux, 0 cassé ; T1 978 ; T2 34 ; T4 14. UaOpenBookRadio-V7.0.zip : 165 Mo, Kit 28,4 Mo.
 - Russe commencé : lots tirés de uk.json (106 lots de 110, ordre des clés), validés et poussés un par un dans tr/book/ru.json.
+
+## 26/11/2026 — Version russe V7.0
+- Traduction russe (tutoiement « ты », « лист », titre « Руководство по прослушиванию радио », « рация », « брошюра », « том », « приложение », « водопад », « SDR-донгл », « Часовой », SSB, guillemets « », décimale à virgule) : 106 lots tirés de uk.json, fusionnés dans tr/book/ru.json (11 640 chaînes) ; variantes de préfixe reprises de l'ukrainien et variantes françaises au préfixe Ru (tomes 2 à 4). Le ZIP des sources reste « FrOpenBookRadio-V7.0-Sources.zip ». Manuel TarSat : texte russe d'origine de l'auteur (Bolo), coquilles corrigées.
+- Chaîne ouverte au russe : `--lg ru` (fichiers Ru…, « ТОМ · »), kit Frequencies/ (kit_freq_ru.json), README.txt et README-firmwares.txt russes, ui.json, subs_ru.json, epub_ov_ru.json, EssentialPrint, affiche, frises, 4e de couverture, README (RU_LANGS, T["Ru"] au tutoiement), tr/ru.py (BOOK_FIRST, « карточка » → « лист »), covers_i18n ru (« ТОМ {n} », K01 - K18).
+- Couvertures : `python3 tools/covers_all.py Ru V7.0 cov.pdf`, page 1 → cover_img_ru.png (124 dpi), page 5 → covers/cover_epub_overlay_ru.png (150 dpi), avant la génération ; images rangées hors du dépôt ensuite (non suivies, comme les autres langues).
+- Fiche R01 : titre raccourci (« Передача: лицензии, свободные диапазоны и процедуры »), l'ancien débordait sur le numéro de page du pied.
+- Liens : AIO 1517 vérifiés, 0 faux, 0 cassé ; T1 952 ; T2 34 ; T4 14. RuOpenBookRadio-V7.0.zip : 165 Mo, Kit 28,4 Mo. Généré tel quel (état du 20/11, choix de l'auteur).
