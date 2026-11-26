@@ -21998,5 +21998,445 @@
 "790c25f4af67": [
 "156,800 MHz (canal 16)",
 "156,800 МГц (канал 16)"
+],
+"7911392a7d03": [
+"FSK 100 bd, 170 Hz",
+"FSK 100 bd, 170 Hz"
+],
+"79157571132c": [
+"QPSK 72 ou 80 kbit/s",
+"QPSK 72 или 80 кбит/с"
+],
+"793cc4c1526d": [
+"-18",
+"-18"
+],
+"793f382fefbe": [
+"<b>4.</b> Place le tout dans un boîtier métallique relié à la masse et sépare bien les étages HF et audio.",
+"<b>4.</b> Размести всё в металлическом корпусе, соединённом с массой, и хорошо раздели HF- и аудиокаскады."
+],
+"79421dcee33a": [
+"Quelques lettres en Morse, ton fixe, en boucle",
+"Несколько букв морзянкой, неизменный тон, по кругу"
+],
+"794c9c62aec7": [
+"Les satellites passent vite et changent de direction : une antenne directive demande de la suivre à la main. Les antennes de ce chapitre sont donc <b>légères</b>, à tenir en main ou à poser sur un trépied, et plusieurs ont une <b>polarisation circulaire</b> (turnstile), qui évite les évanouissements dus à la rotation du satellite. Les cotes viennent de plans d'amateurs redessinés pour ce guide, non construits ni essayés. Pour les fréquences et le contenu des liaisons, voir la fiche 42. <b>L'écoute est libre ; n'émets jamais</b> sur les satellites militaires.",
+"Спутники пролетают быстро и меняют направление: за направленной антенной приходится следить вручную. Поэтому антенны этого раздела <b>лёгкие</b>, их держат в руке или ставят на штатив, а некоторые имеют <b>круговую поляризацию</b> (турникет), которая избегает замираний из-за вращения спутника. Размеры взяты из любительских чертежей, перерисованных для этого руководства, не изготовленных и не испытанных. О частотах и содержимом связи см. лист 42. <b>Слушать свободно; никогда не передавай</b> на военные спутники."
+],
+"7950da46febc": [
+"10 (100 ms)",
+"10 (100 ms)"
+],
+"79574e6b718c": [
+"18 à 30 MHz (et au-dessus), de jour, surtout près du maximum du cycle solaire",
+"18 - 30 МГц (и выше), днём, особенно вблизи максимума солнечного цикла"
+],
+"7958587c7437": [
+"<b>Adapter</b> : les broches, l'adresse de l'écran et le sens du BFO se changent dans les premières lignes. L'adresse I2C du Si4732 (0x11 ou 0x63 selon la broche SEN du module) est trouvée seule.",
+"<b>Подстроить</b>: выводы, адрес экрана и направление BFO меняют в первых строках. I2C-адрес Si4732 (0x11 или 0x63 в зависимости от вывода SEN модуля) находится сам."
+],
+"7965315059c0": [
+"MMSI et MID : lire un identifiant maritime",
+"MMSI и MID: читать морской идентификатор"
+],
+"796c8bfc02ee": [
+"ALS162",
+"ALS162"
+],
+"79722a7dde5d": [
+"Corriger l'accord à la main par pas de 5 kHz en UHF, ou avec un logiciel (Gpredict) ; l'application Doppler de l'UV-K1 le fait toute seule (fiche K16)",
+"Исправлять настройку вручную шагами по 5 кГц на UHF или программой (Gpredict); приложение Doppler в UV-K1 делает это само (лист K16)"
+],
+"7977e87a427c": [
+"Enregistre les réglages · spectre brut ou lissé et ULTRA WATCH · modulation",
+"Сохраняет настройки · сырой или сглаженный спектр и ULTRA WATCH · модуляция"
+],
+"797d2835fc3e": [
+"<a href=\"#42\" color=\"#1A5FB4\"><u>42</u></a>",
+"<a href=\"#42\" color=\"#1A5FB4\"><u>42</u></a>"
+],
+"79821e6213c0": [
+"UV-K18 : prise en place.",
+"UV-K18: установка на место."
+],
+"7984b0a0e139": [
+"-1",
+"-1"
+],
+"798607c1e9e4": [
+"24,0 kHz · 19,8 kHz",
+"24,0 kHz · 19,8 kHz"
+],
+"798a6ea46419": [
+"Une UV-K1 complète dessinée : écran, LED RX / TX, lampe, clavier tactile ; en paysage, grand écran avec ou sans clavier (rotation automatique)",
+"Нарисованная полная UV-K1: экран, светодиоды RX / TX, фонарик, сенсорная клавиатура; в альбомной ориентации — большой экран с клавиатурой или без (автоматический поворот)"
+],
+"79908a49e955": [
+"AFC DISABLE",
+"AFC DISABLE"
+],
+"7990d60105bc": [
+"Le <b>Live Viewer</b> d'UV Studio (aussi appelé K5Viewer) reproduit l'écran et les LED de la radio dans le navigateur quand la radio est branchée en USB. On peut se servir de la radio avec le clavier virtuel ou celui de l'ordinateur, et faire des captures d'écran. Le viewer ne peut pas lancer une émission. Détail : « Live Viewer » sur la page UV Studio du wiki d'Armel.",
+"<b>Live Viewer</b> в UV Studio (также K5Viewer) воспроизводит экран и светодиоды рации в браузере, когда рация подключена через USB. Рацией можно пользоваться через виртуальную клавиатуру или клавиатуру компьютера и делать снимки экрана. Viewer не может запустить передачу. Подробности: «Live Viewer» на странице UV Studio в вики Armel."
+],
+"7993d74230eb": [
+"CW 14 000-14 070 · CW/bande étroite 14 070-14 100 · balise IBP 14 100 · CW/phonie 14 112-14 350",
+"CW 14 000-14 070 · CW/узкая полоса 14 070-14 100 · маяк IBP 14 100 · CW/телефония 14 112-14 350"
+],
+"79a3e70bf7f7": [
+"<b>Le test</b> : branche la radio allumée normalement. Sous Windows, un nouveau port COM apparaît dans le Gestionnaire de périphériques ; sous Linux, un /dev/ttyACM0 (commande <i>ls /dev/ttyACM*</i>). UV Studio (fiche 8) propose alors le port. Rien ne s'affiche : change de câble.",
+"<b>Проверка</b>: подключи обычно включённую рацию. В Windows в Диспетчере устройств появляется новый COM-порт; в Linux — /dev/ttyACM0 (команда <i>ls /dev/ttyACM*</i>). Тогда UV Studio (лист 8) предлагает этот порт. Ничего не появляется: смени кабель."
+],
+"79a9eb6165cf": [
+"Un message peut contenir les prosignes SK, BK, KA, SN, UR et SOS : chacun compte pour un caractère et se relit d'un seul tenant. CHIRP les affiche entre chevrons (&lt;SK&gt;, &lt;BK&gt;…), et on peut les taper ainsi.",
+"Сообщение может содержать просигналы SK, BK, KA, SN, UR и SOS: каждый считается одним символом и воспроизводится слитно. CHIRP показывает их в угловых скобках (&lt;SK&gt;, &lt;BK&gt;…), и их можно так и вводить."
+],
+"79bada668235": [
+"EIA",
+"EIA"
+],
+"79bcadd9bfbf": [
+"couleur de l'écran · effet pixels · inversion · rémanence",
+"цвет экрана · эффект пикселей · инверсия · остаточное свечение"
+],
+"79c4ca239328": [
+"406 MHz ; 121,5 MHz",
+"406 МГц; 121,5 МГц"
+],
+"79cd7c1adb64": [
+"Clic court",
+"Короткий щелчок"
+],
+"79d3dcf06c01": [
+"ruban de cuivre adhésif, plié en L",
+"клейкая медная лента, согнутая в форме L"
+],
+"79d6a4cd97d0": [
+"Récepteur",
+"Приёмник"
+],
+"79ec0c7fe739": [
+"PCS",
+"PCS"
+],
+"79ec2b02e9a5": [
+"Le ROS directement",
+"КСВ напрямую"
+],
+"79ee2927db74": [
+"AFC SPEED",
+"AFC SPEED"
+],
+"79f225343322": [
+"<b>Le BMS ne remplace pas le régulateur</b> : il coupe en cas de surcharge, mais c'est le régulateur qui doit arrêter la charge au bon niveau.",
+"<b>BMS не заменяет контроллера заряда</b>: он отключает при перезаряде, но именно контроллер должен остановить зарядку на правильном уровне."
+],
+"79f360ce93a9": [
+"Numéro du canal dans la radio",
+"Номер канала в рации"
+],
+"79f4fa6f3e0f": [
+"Scanner UHF « large bande » avec AM.",
+"«Широкополосный» UHF-сканер с AM."
+],
+"79f5b225cffa": [
+"Modes",
+"Режимы"
+],
+"79fafc120bed": [
+"Essaie 000000, 111111 ou 123400, ou, radio éteinte, tiens MENU + EXIT et allume sans relâcher. De même, si l'on règle FN1 et / ou FN2 sur NONE dans CHIRP ou PSCPS, la radio peut se bloquer et demander un code à la mise en marche. Si rien n'y fait, efface la mémoire de la radio avec le firmware REBORN (section 6 du manuel).",
+"Попробуй 000000, 111111 или 123400, или, выключив рацию, удерживай MENU + EXIT и включи, не отпуская. Так же, если в CHIRP или PSCPS установить FN1 и / или FN2 на NONE, рация может заблокироваться и при включении просить код. Если ничего не помогает, сотри память рации прошивкой REBORN (раздел 6 руководства)."
+],
+"7a063419ee22": [
+"Plus large qu'en région 1",
+"Шире, чем в регионе 1"
+],
+"7a0672f47ba3": [
+"github.com/autumn1rain/karina-v3-k1 (manuel, guide d'installation, CHIRP)",
+"github.com/autumn1rain/karina-v3-k1 (руководство, инструкция по установке, CHIRP)"
+],
+"7a097b08c9ff": [
+"Long : en mémoire, cycle de liste de scan (OFF, 1 à 24, ALL) ; en fréquence, plage de scan. F + : analyseur de spectre",
+"Долго: в памяти — цикл списка сканирования (OFF, 1 - 24, ALL); в частоте — диапазон сканирования. F + : анализатор спектра"
+],
+"7a0fe7f12116": [
+"446,04375",
+"446,04375"
+],
+"7a131909999e": [
+"jusqu'à 4 A",
+"до 4 А"
+],
+"7a157b72429a": [
+"Sauvegarde la radio avec CHIRP avant la mise à jour et garde à portée de main une image de récupération DFU qui fonctionne. La liste complète des changements depuis la 2.3.1 est dans CHANGELOG.md.",
+"Сохрани рацию через CHIRP перед обновлением и держи под рукой рабочий образ восстановления DFU. Полный список изменений с 2.3.1 — в CHANGELOG.md."
+],
+"7a23bb7c04ca": [
+"Réseau plus grand et planifié, livraison confirmée, répéteurs en hauteur",
+"Более крупная и спланированная сеть, подтверждённая доставка, ретрансляторы на высоте"
+],
+"7a30c1acdbfc": [
+"10-13",
+"10-13"
+],
+"7a3aff47e5e7": [
+"Optimisations, travaux FM, interface, spectre et matériel intégrés par la base F4HWN.",
+"Оптимизации, работы с FM, интерфейсом, спектром и оборудованием, интегрированные базой F4HWN."
+],
+"7a46e1fc1c5f": [
+"!AIVDM,1,1,,B,177KQJ5000G?tO`K>RA1wUbN0TKH,0*5C",
+"!AIVDM,1,1,,B,177KQJ5000G?tO`K>RA1wUbN0TKH,0*5C"
+],
+"7a56a14f6038": [
+"<b>VHF-UHF amateur</b> : en région 2, les relais en 2 m ont un décalage de 600 kHz ; vérifie le décalage du relais, qui change selon le pays.",
+"<b>Любительские VHF-UHF</b>: в регионе 2 ретрансляторы на 2 м имеют сдвиг 600 кГц; проверь сдвиг ретранслятора, который зависит от страны."
+],
+"7a5afb9ee618": [
+"  \"freq\":403.5, \"lat\":48.1234, \"lon\":2.3456, \"alt\":15234, \"vel_v\":5.1, \"temp\":-55.2, \"humidity\":4.3 }",
+"\"freq\":403.5, \"lat\":48.1234, \"lon\":2.3456, \"alt\":15234, \"vel_v\":5.1, \"temp\":-55.2, \"humidity\":4.3 }"
+],
+"7a5c68e3f765": [
+"4800 bauds",
+"4800 Бод"
+],
+"7a5e90f9e9fe": [
+"NARROW_FAST / SLOW (62,5 kHz) pour EU_N_868 ; LITE_FAST / SLOW (125 kHz) pour EU_866 ; TINY (15,6 kHz) réservé aux régions radioamateur 2 m et aux cartes à TCXO",
+"NARROW_FAST / SLOW (62,5 кГц) для EU_N_868; LITE_FAST / SLOW (125 кГц) для EU_866; TINY (15,6 кГц) зарезервирован для любительских регионов 2 м и плат с TCXO"
+],
+"7a655f068db3": [
+"Manuel Falcon 4K",
+"Руководство Falcon 4K"
+],
+"7a6932abcb53": [
+"bague",
+"кольцо"
+],
+"7a6b27a930d0": [
+"github.com/goshante/ats20_ats_ex",
+"github.com/goshante/ats20_ats_ex"
+],
+"7a6d07b8afe7": [
+"AIS",
+"AIS"
+],
+"7a77fdddaab7": [
+"Identification : ICAO 4840D6, type code 4, indicatif KLM1023, CRC valide",
+"Идентификация: ICAO 4840D6, type code 4, позывной KLM1023, правильный CRC"
+],
+"7a7989f50713": [
+"22 ou 22p",
+"22 или 22p"
+],
+"7a7bd3bc16cc": [
+"Décoder du numérique ou des images",
+"Декодировать цифровые сигналы или изображения"
+],
+"7a7ca8916c5c": [
+"Base de la tête.",
+"Основа головы."
+],
+"7a7ea9905320": [
+"Balisage d'approche",
+"Огни приближения"
+],
+"7a8a496b5425": [
+"<font name=\"DVM\">S = A ⊕ B, A ^ B</font>",
+"<font name=\"DVM\">S = A ⊕ B, A ^ B</font>"
+],
+"7a8d7d8837b4": [
+"Souffle VLF (hiss)",
+"VLF-шум (hiss)"
+],
+"7a900e139d37": [
+"Pas de fréquence (PO = 5/10 ; Satcom, aviation = 5/25 ; le reste = 6,25/12,5).",
+"Шаг частоты (СВ = 5/10; Satcom, авиация = 5/25; остальное = 6,25/12,5)."
+],
+"7aab928b965b": [
+"720 Ω",
+"720 Ω"
+],
+"7ab070f63700": [
+"Aucun signal",
+"Нет сигнала"
+],
+"7ab53d945e46": [
+"Ununs, baluns, chokes",
+"Унуны, балуны, дроссели"
+],
+"7abcd534bcf5": [
+"Sonic",
+"Sonic"
+],
+"7abf11bfa3c9": [
+"GOGUFW 3.6.3, de Gogu-Qs, pour Quansheng UV-K1 / UV-K5 V3, basé sur F4HWN 6.3.0 avec une partie des services et corrections de F4HWN 7.0. Fiche du guide : K13.",
+"GOGUFW 3.6.3 от Gogu-Qs для Quansheng UV-K1 / UV-K5 V3, на основе F4HWN 6.3.0 с частью сервисов и исправлений F4HWN 7.0. Лист руководства: K13."
+],
+"7accd0bb5329": [
+"Falcon 4K v4.0.0 (19 novembre 2026, dérivé de Sonic, compatible F4HWN v7 et UV Studio). UV-K5 V3 et UV-K1. Dépôt github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, Apache 2.0.",
+"Falcon 4K v4.0.0 (19 ноября 2026, производный от Sonic, совместим с F4HWN v7 и UV Studio). UV-K5 V3 и UV-K1. Репозиторий github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, Apache 2.0."
+],
+"7ad3d1592174": [
+"Pause (=)",
+"Pause (=)"
+],
+"7ad3df136641": [
+"Exemples",
+"Примеры"
+],
+"7ad4b951ae47": [
+"Tonalités usuelles",
+"Обычные тоны"
+],
+"7ad6843c02fb": [
+"ta fréquence d'écoute favorite",
+"твоя любимая частота прослушивания"
+],
+"7add83d65d17": [
+"Déplace la fréquence du décalage et remet celui-ci à zéro (mode VFO, et seulement si la nouvelle fréquence est dans la bande).",
+"Переносит частоту сдвига и сбрасывает его в ноль (режим VFO, и только если новая частота в диапазоне)."
+],
+"7ae2a8c75cca": [
+"Opératrice / épouse",
+"Операторка / жена"
+],
+"7ae3f5f65364": [
+"Mais cette variante a aussi un défaut. Il arrive souvent que l'angle préréglé ne suffise pas (c'est le cas sur la vidéo), et ce trépied ne se règle correctement qu'en l'écartant « en grand écart », un des pieds restant alors replié : on porte donc un tube pour rien. De plus, les pieds sont en quelque sorte séparés de l'antenne, ce qui est un peu gênant au montage et au rangement, même si c'est moins pénible qu'un trépied photo séparé. En outre, la légèreté du trépied et de l'antenne laisse le vent la renverser, et pour l'éviter il a fallu ajouter une fixation pour un filet de lest.",
+"Однако у этого варианта тоже есть свой недостаток. Часто бывает, что предустановленного угла не хватает (в т. ч. как на видео), и этот штатив получается правильно настроить, только поставив его «в раскоряку», и при этом одна из ног остаётся сложенной полностью, стало быть, одну трубку носишь зря. И ещё получается, что ноги как бы отдельно от самой антенны, что несколько неудобно при сборке и укладке, но уже не так напрягает, как отдельный фотоштатив. Кроме этого, лёгкость конструкции штатива и антенны позволяет ветру опрокидывать её, и во избежание этого пришлось придумать дополнительное крепление сетки для балласта."
+],
+"7ae8da103c40": [
+"Voir la partie « Instructions courtes de flashage de la Quansheng UV-K5 et de ses variantes ».",
+"См. раздел «Краткие инструкции по прошивке Quansheng UV-K5 и её вариантов»."
+],
+"7aef27181573": [
+"<a href=\"#diy12\" color=\"#1A5FB4\"><u>DIY12</u></a>",
+"<a href=\"#diy12\" color=\"#1A5FB4\"><u>DIY12</u></a>"
+],
+"7af6856d3e8b": [
+"Antenne n° 1 : dipôle en V",
+"Антенна № 1: V-диполь"
+],
+"7afe0e59bab2": [
+"Passe le câble de l'embase par la grande ouverture carrée du haut du châssis, ressors-le sous la prise casque K (une pince aide), ramène-le devant la carte et clipse-le sur la prise IPEX. Fixe-le au ruban, à plat, sans gêner l'écran ni toucher les composants.",
+"Протяни кабель разъёма через большое квадратное отверстие вверху шасси, выведи его под гнездом наушников K (поможет пинцет), подведи к передней стороне платы и защёлкни на разъём IPEX. Закрепи его скотчем, плоско, чтобы не мешал экрану и не касался компонентов."
+],
+"7aff28ee889d": [
+"Sonic 1K utilise son emplacement, ou celui choisi avec l'option SetCfg, pour ses paramètres. Sonic 4K utilise une zone fixe pour ses canaux : plusieurs Sonic 4K installés partagent la même zone.",
+"Sonic 1K использует свой слот или выбранный опцией SetCfg для своих параметров. Sonic 4K использует фиксированную зону для своих каналов: несколько установленных Sonic 4K делят одну и ту же зону."
+],
+"7b054dc55cb7": [
+"rtl_433 -f 868.3M -T 300",
+"rtl_433 -f 868.3M -T 300"
+],
+"7b0e92daed3e": [
+"Mode développeur et chargement d'un pilote Python",
+"Режим разработчика и загрузка драйвера на Python"
+],
+"7b11e2bcd61d": [
+"<b><font name=\"DVM\">~</font></b> <font size=\"5.6\" color=\"#6B6B7B\">126</font>",
+"<b><font name=\"DVM\">~</font></b> <font size=\"5.6\" color=\"#6B6B7B\">126</font>"
+],
+"7b136d3cb6c2": [
+"<b><font name=\"DVM\">:</font></b> <font size=\"5.6\" color=\"#6B6B7B\">58</font>",
+"<b><font name=\"DVM\">:</font></b> <font size=\"5.6\" color=\"#6B6B7B\">58</font>"
+],
+"7b17b56e0ae5": [
+"Goertzel",
+"Goertzel"
+],
+"7b24e078df06": [
+"<b>2. Retour du chemin</b> : le destinataire renvoie ce chemin inversé à l'envoyeur, qui le garde pour ce contact.",
+"<b>2. Обратный маршрут</b>: адресат отправляет этот маршрут в обратном порядке отправителю, который сохраняет его для этого контакта."
+],
+"7b38ec2294b7": [
+"Informations système en pages : firmware, compilation, batterie, mémoire, QR codes",
+"Системная информация по страницам: прошивка, сборка, батарея, память, QR-коды"
+],
+"7b3ac0562a3b": [
+"VHF (30 - 300 MHz)",
+"VHF (30 - 300 MHz)"
+],
+"7b3b8980a560": [
+"Le codage NRZI fait qu'un bit 0 provoque un changement de fréquence, alors qu'un bit 1 n'en provoque pas.",
+"Кодирование NRZI устроено так, что бит 0 вызывает смену частоты, а бит 1 — нет."
+],
+"7b40ccbfcac4": [
+"TV par satellite (Ku)",
+"Спутниковое ТВ (Ku)"
+],
+"7b4172bd9d2d": [
+"Γ = (ZL - Z0) / (ZL + Z0)",
+"Γ = (ZL - Z0) / (ZL + Z0)"
+],
+"7b52009b64fd": [
+"12",
+"12"
+],
+"7b5513322dfa": [
+"1 : haut-parleur · 2 / F + 2 : +5 / -5 kHz · 3 / F + 3 : atténuation · 4 : décalage à zéro · 5 : bip · 7 : QR Map · MENU : GeoNav",
+"1: громкоговоритель · 2 / F + 2: +5 / -5 кГц · 3 / F + 3: ослабление · 4: сброс сдвига · 5: бип · 7: QR Map · MENU: GeoNav"
+],
+"7b593ca49150": [
+"APRS TX (émission)",
+"APRS TX (передача)"
+],
+"7b599c349de6": [
+"11010",
+"11010"
+],
+"7b5d6cf0b7e2": [
+"Ordres de grandeur arrondis, qui changent avec les lancements et les mises hors service : vérifie les chiffres du moment (états officiels de chaque système).",
+"Округлённые порядки величин, меняющиеся с запусками и выводами из эксплуатации: проверь актуальные цифры (официальные данные каждой системы)."
+],
+"7b5dd7425428": [
+"24 GHz et plus",
+"24 ГГц и выше"
+],
+"7b5e8ded2fc2": [
+"NORMAL, FREQ LOCK, MONITOR",
+"NORMAL, FREQ LOCK, MONITOR"
+],
+"7b6a449f6010": [
+"7 : QR Map",
+"7: QR Map"
+],
+"7b73430cf543": [
+"<b>Attention.</b> GOGUFW 3.3.1 a remplacé les anciens niveaux d'API expérimentaux 4 à 9 de GOGUFW par la disposition officielle ABI 1 / API 3 de F4HWN. <b>Les anciennes applications GOGUFW compilées pour ces API expérimentales 4 à 9 ne fonctionnent pas et sont volontairement refusées.</b> GOGUFW 3.6.0 ajoute maintenant les services de l'API 4 officielle de F4HWN ; les applications API 3 compilées pour GOGUFW 3.3.1 et suivantes restent compatibles. Les services propres à GOGU utilisent une extension de capacités versionnée à part.",
+"<b>Внимание.</b> GOGUFW 3.3.1 заменил старые экспериментальные уровни API 4 - 9 GOGUFW официальным расположением ABI 1 / API 3 от F4HWN. <b>Старые приложения GOGUFW, скомпилированные под эти экспериментальные API 4 - 9, не работают и намеренно отклоняются.</b> GOGUFW 3.6.0 теперь добавляет сервисы официального API 4 от F4HWN; приложения API 3, скомпилированные для GOGUFW 3.3.1 и новее, остаются совместимыми. Собственные сервисы GOGU используют отдельное версионированное расширение возможностей."
+],
+"7b80cc6da345": [
+"Code à 3 chiffres",
+"3-значный код"
+],
+"7b816b8c6e7c": [
+"Puce FM BK1080 (Beken)",
+"FM-микросхема BK1080 (Beken)"
+],
+"7b817701da3b": [
+"VK6RBP",
+"VK6RBP"
+],
+"7b85d841a203": [
+"Rafale de tons qui glissent ; très robuste (fading, QRM)",
+"Пакет скользящих тонов; очень устойчив (замирания, QRM)"
+],
+"7b8616f10444": [
+"Synchronisation de trame ; la voie DX et la voie RX portent le même message en diversité temporelle",
+"Кадровая синхронизация; каналы DX и RX несут одно и то же сообщение с временным разносом"
+],
+"7b89a1b2b966": [
+"Régions 2 et 3 : radio et télévision (broadcast)",
+"Регионы 2 и 3: радио и телевидение (вещание)"
+],
+"7b8a573f817c": [
+"Pilote CHIRP",
+"Драйвер CHIRP"
+],
+"7b9683286d11": [
+"Sunnygold (matériel) ; Max Arnold R9UCL (organisation)",
+"Sunnygold (оборудование); Max Arnold R9UCL (организация)"
+],
+"7b9b127f2fe8": [
+"Change l'affichage : spectre RAW ou Smooth, et ULTRA WATCH.",
+"Меняет отображение: спектр RAW или Smooth, и ULTRA WATCH."
 ]
 }
