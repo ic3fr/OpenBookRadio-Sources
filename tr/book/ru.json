@@ -15398,5 +15398,445 @@
 "554a4dc82f82": [
 "145,500 MHz (appel FM) ou 433,500 MHz ; canal Meshtastic convenu",
 "145,500 МГц (вызов FM) или 433,500 МГц; согласованный канал Meshtastic"
+],
+"554c03e8c67e": [
+"Résistances 100 kΩ (2), 4,7 kΩ (2), condensateurs 100 nF (2), 10 nF (2), interrupteur",
+"Резисторы 100 кОм (2), 4,7 кОм (2), конденсаторы 100 нФ (2), 10 нФ (2), выключатель"
+],
+"5553789402e2": [
+"127,440",
+"127,440"
+],
+"5557efd51dd7": [
+"Une FFT complète demande trop de mémoire pour 4 Ko. L'algorithme de Goertzel calcule l'énergie d'une seule fréquence avec deux variables d'état et une multiplication par échantillon ; on en lance quelques-uns en parallèle, un par ton surveillé.",
+"Полное FFT требует слишком много памяти для 4 КБ. Алгоритм Гёрцеля вычисляет энергию только одной частоты с двумя переменными состояния и одним умножением на отсчёт; запускают несколько параллельно, по одному на каждый отслеживаемый тон."
+],
+"555b9014b58f": [
+"446,00625",
+"446,00625"
+],
+"555f0867ab55": [
+"29,64 m",
+"29,64 m"
+],
+"5566ceacac84": [
+"Documentation : briand.github.io/cw-firmware-docs (dépôt github.com/briand/cw-firmware-docs). Firmware : github.com/briand/uv-k1-k5v3-firmware-custom",
+"Документация: briand.github.io/cw-firmware-docs (репозиторий github.com/briand/cw-firmware-docs). Прошивка: github.com/briand/uv-k1-k5v3-firmware-custom"
+],
+"55790b0df610": [
+"Une clé SDR calcule le spectre d'un bloc entier de fréquences à la fois (par transformée de Fourier, FFT) : elle ne rate pas les signaux brefs, mais demande un ordinateur ou un téléphone. Le spectre de la radio est autonome, dans la poche. Plus la fenêtre est large et le nombre de barres grand, plus un balayage est long, et plus un signal bref a de chances d'être manqué.",
+"SDR-донгл вычисляет спектр целого блока частот одновременно (преобразованием Фурье, FFT): он не пропускает коротких сигналов, но требует компьютера или телефона. Спектр рации автономен, в кармане. Чем шире окно и чем больше полос, тем длиннее проход и тем больше шанс пропустить короткий сигнал."
+],
+"557e27d3e7a7": [
+"<b>Auto-réparation</b> : si aucun accusé de réception n'arrive après plusieurs essais, le chemin est effacé et le message repart en inondation.",
+"<b>Самовосстановление</b>: если после нескольких попыток подтверждение не приходит, маршрут стирается, и сообщение снова идёт лавиной."
+],
+"558255a6b2d3": [
+"5 : persistance",
+"5: persistence"
+],
+"5586f4ccd8c0": [
+"SAR sur zone, avions et navires",
+"SAR в районе, самолёты и суда"
+],
+"5589e74bbd59": [
+"Exercices",
+"Упражнения"
+],
+"558a8fd07e3e": [
+"Automatic Packet Reporting System : fiche d'écoute et de décodage",
+"Automatic Packet Reporting System: лист прослушивания и декодирования"
+],
+"558e7ff86c9f": [
+"Étape 3 : réglage",
+"Этап 3. Настройка"
+],
+"5590b9bfdf0c": [
+"<a href=\"#46\" color=\"#1A5FB4\"><u>46</u></a>",
+"<a href=\"#46\" color=\"#1A5FB4\"><u>46</u></a>"
+],
+"55926764a744": [
+"Radio FM broadcast",
+"FM-радио вещания"
+],
+"55928a79d8cf": [
+"Sens",
+"Направление"
+],
+"5595a4f2522c": [
+"Deux balises WSPR sur le waterfall (simulation, fiche 6) : chacune est un trait d'environ 6 Hz qui dure presque deux minutes.",
+"Два маяка WSPR в водопаде (моделирование, лист 6): каждый — чёрточка шириной около 6 Гц, длящаяся почти две минуты."
+],
+"55967feb1f27": [
+"Accord, oscillateurs, filtres HF : très stable",
+"Настройка, генераторы, HF-фильтры: очень стабильный"
+],
+"5599e40fa46c": [
+"10,04 m",
+"10,04 m"
+],
+"559c92cb14d0": [
+"Enrobage",
+"Заливка"
+],
+"55ad3cb99655": [
+"Messenger en FSK, HEARD, Range Check",
+"Messenger в FSK, HEARD, Range Check"
+],
+"55b796863e9c": [
+"AM, code horaire",
+"AM, временной код"
+],
+"55ba1a8f2034": [
+"Le pas de 8,33 kHz : du nom du canal à la fréquence réglée",
+"Шаг 8,33 кГц: от названия канала к настроенной частоте"
+],
+"55ba7704e54e": [
+"Logo de démarrage",
+"Стартовый логотип"
+],
+"55c128c99630": [
+"2187,5 kHz",
+"2187,5 kHz"
+],
+"55c30731929d": [
+"Touches (VFO)",
+"Клавиши (VFO)"
+],
+"55c6ca448d5d": [
+"Entrée minimale",
+"Минимальный входной"
+],
+"55cc224d1ee9": [
+"Répond à un radar : 12 points alignés",
+"Отвечает на радар: 12 точек в ряд"
+],
+"55d1e78c0cc2": [
+"FT114-43 ou FT140-43",
+"FT114-43 или FT140-43"
+],
+"55d3e93e82db": [
+"Envoie du Morse à la main avec le PTT ou les touches latérales (fiches 51 et DIY18)",
+"Передаёт морзянку вручную через PTT или боковые клавиши (листы 51 и DIY18)"
+],
+"55d723819718": [
+"L1 ≈ 1598 à 1606 MHz ; L2 ≈ 1246 MHz",
+"L1 ≈ 1598 - 1606 МГц; L2 ≈ 1246 МГц"
+],
+"55da1cb95641": [
+"Sources, masses, interrupteurs, fils",
+"Источники, масса, выключатели, провода"
+],
+"55e21514664a": [
+"Si besoin, fais une remise à zéro complète : maintiens le PTT et la touche latérale 2 (Fn2) en allumant la radio. Un avertissement s'affiche : garde les touches 4 secondes avant la remise à zéro.",
+"При необходимости сделай полный сброс: удерживай PTT и боковую клавишу 2 (Fn2), включая рацию. Появляется предупреждение: держи клавиши 4 секунды до сброса."
+],
+"55e9592686fe": [
+"Images préconfigurées, listées dans le wiki du projet",
+"Преднастроенные образы, перечисленные в вики проекта"
+],
+"55f8ebc805e6": [
+"Description",
+"Описание"
+],
+"55fd80f0746d": [
+"Secondaire, puissance limitée",
+"Второстепенный, ограниченная мощность"
+],
+"560b19da8413": [
+"26 dB",
+"26 dB"
+],
+"56115e28b48d": [
+"<b>Le signal.</b> Chaque roue envoie de temps en temps une salve FSK de quelques millisecondes : pression, température, identifiant. <b>Waterfall.</b> Des petites salves isolées sur 433,92 MHz (ou 315 MHz), souvent par deux, au passage d'une voiture. Décodées par rtl_433 (fiche 23).",
+"<b>Сигнал.</b> Каждое колесо время от времени отправляет FSK-пакет в несколько миллисекунд: давление, температура, идентификатор. <b>Водопад.</b> Небольшие одиночные пакеты на 433,92 МГц (или 315 МГц), часто парами, когда проезжает машина. Декодируются rtl_433 (лист 23)."
+],
+"5615b2918316": [
+"CW 21 000-21 070 · numérique 21 070-21 149 · phonie 21 151-21 450",
+"CW 21 000-21 070 · цифровые 21 070-21 149 · телефония 21 151-21 450"
+],
+"5622b9da07dc": [
+"11. Entrées de menu propres à Falcon",
+"11. Пункты меню, присущие Falcon"
+],
+"5624c547fae6": [
+"Puce radio",
+"Радиомикросхема"
+],
+"562807e26341": [
+"Active / désactive la réception VFO en arrière-plan ; la radio FM continue de jouer.",
+"Включает / выключает фоновый приём VFO; FM-радио продолжает играть."
+],
+"5633feb8a401": [
+"Affiche / masque le nom de la station.",
+"Показывает / скрывает название станции."
+],
+"56390fe89375": [
+"<b>Courbe.</b> Un top de synchro à 1200 Hz, puis la fréquence suit la luminosité de la ligne, de 1500 (noir) à 2300 Hz (blanc). <b>Waterfall.</b> Des traits de synchro réguliers et un nuage qui varie avec l'image ; un son qui « gazouille » pendant une à deux minutes. 14,230 MHz, ISS sur 145,800 MHz (fiche 38).",
+"<b>Кривая.</b> Синхроимпульс на 1200 Гц, затем частота соответствует яркости строки, от 1500 (чёрный) до 2300 Гц (белый). <b>Водопад.</b> Равномерные синхрочёрточки и облако, меняющееся с изображением; звук, «щебечущий» одну-две минуты. 14,230 МГц, МКС на 145,800 МГц (лист 38)."
+],
+"56471c3475dd": [
+"APRSdroid",
+"APRSdroid"
+],
+"564899053434": [
+"La puce FM BK1080 : schéma fonctionnel",
+"FM-микросхема BK1080: функциональная схема"
+],
+"56497d4b3111": [
+"<b>Long</b> : capture de fréquence en arrière-plan (x s'affiche) ; DW s'active automatiquement. À la détection d'une activité, la fréquence capturée est copiée (temporairement) dans la mémoire vive du VFO2 ; toute manipulation du VFO2 la fait disparaître ; on la retrouve dans le menu Loot. Avec Roger = 3 (conseillé aussi : SQL = 3, SAVE = 1:3), la fonction marche en « capture lointaine », qui consomme plus de batterie et peut ralentir la radio. <b>F + court</b> : ajout ou retrait du canal actif dans les listes de scan (seulement 1 et 2) ; après F + 1, la radio passe d'elle-même au canal suivant vers le haut où la même opération est possible (au suivant à retirer si l'on retire, au suivant à ajouter si l'on ajoute) ; le symbole du repère 10 apparaît ou disparaît. Avec la liste 3 active, aucun ajout ni retrait ! <b>F + très long</b> : balise automatique FM (RXTX s'affiche ; la radio répond à un appel par un « bip ») ; pendant l'émission, n'importe quelle touche arrête la balise ; W/N = 12,5 conseillé. <b>F + très long une seconde fois</b> : balise avec écoute du fond. La durée dépend du point 19 TxTime : 1 min = 10 s de balise, 2 min = 20 s… 9 min = 90 s, 10 min = 100 s. Optimal : txfilt = 1, mic = 4, ste = on. Sortie de la balise par EXIT.",
+"<b>Долго</b>: захват частоты в фоне (показывается x); DW включается автоматически. Когда обнаружена активность, захваченная частота (временно) копируется в оперативную память VFO2; любое действие с VFO2 её стирает; её можно найти в меню Loot. С Roger = 3 (также рекомендуется: SQL = 3, SAVE = 1:3) функция работает в режиме «дальнего захвата», который потребляет больше батареи и может замедлять рацию. <b>F + коротко</b>: добавление или удаление активного канала из списков сканирования (только 1 и 2); после F + 1 рация сама переходит на следующий канал вверх, где возможна та же операция (на следующий для удаления, если удаляешь, на следующий для добавления, если добавляешь); символ отметки 10 появляется или исчезает. Когда активен список 3, никакого добавления или удаления! <b>F + очень долго</b>: автоматический FM-маяк (показывается RXTX; рация отвечает на вызов «бипом»); во время передачи любая клавиша останавливает маяк; рекомендуется W/N = 12,5. <b>F + очень долго второй раз</b>: маяк с прослушиванием фона. Длительность зависит от пункта 19 TxTime: 1 мин = 10 с маяка, 2 мин = 20 с… 9 мин = 90 с, 10 мин = 100 с. Оптимально: txfilt = 1, mic = 4, ste = on. Выход из маяка через EXIT."
+],
+"565a806c730b": [
+"Ensemble d'élévation de la 3e variante.",
+"Узел элевации 3-го варианта."
+],
+"565e8bd101bd": [
+"-7",
+"-7"
+],
+"565edbb64ec8": [
+"Tons 1200 / 2200 Hz sur FM, accès au canal",
+"Тоны 1200 / 2200 Гц в FM, доступ к каналу"
+],
+"5661add68f71": [
+"ferrite ou fer",
+"феррит или железо"
+],
+"5664bd7aba88": [
+"Avant des essais de multiboot ou d'applications",
+"Перед испытаниями multiboot или приложений"
+],
+"566ffefeae2d": [
+"Ou USB 5 V seulement, par la prise de l'ESP32 : le schéma d'alimentation n'est alors pas utile",
+"Или только USB 5 В через гнездо ESP32: тогда схема питания не нужна"
+],
+"5674f8cc8096": [
+"•—••",
+"•—••"
+],
+"567d23b54527": [
+"MOD et BAND",
+"MOD и BAND"
+],
+"567d4b5cc588": [
+"Oscillateurs, préamplis HF (fiche DIY12)",
+"Генераторы, HF-предусилители (лист DIY12)"
+],
+"567ef5befd3a": [
+"<b><font name=\"DVM\">4</font></b> <font size=\"5.6\" color=\"#6B6B7B\">52</font>",
+"<b><font name=\"DVM\">4</font></b> <font size=\"5.6\" color=\"#6B6B7B\">52</font>"
+],
+"56863dba9ec5": [
+"600 × 595 × 420 mm (sans le trépied)",
+"600 × 595 × 420 мм (без штатива)"
+],
+"5689afc92c72": [
+"BandScan 1.0",
+"BandScan 1.0"
+],
+"5689c5e337e3": [
+"Régler RxMode = FULL WATCH : la radio surveille A, B et jusqu'à quatre canaux prioritaires (PRICH1 à PRICH4), six canaux au plus. ML WATCH scanne en arrière-plan les listes mémoire de A et de B.",
+"Установи RxMode = FULL WATCH: рация следит за A, B и до четырёх приоритетных каналов (PRICH1 - PRICH4), вместе не более шести каналов. ML WATCH в фоне сканирует списки памяти A и B."
+],
+"568c9acbc25d": [
+"External Flash (UV Studio)",
+"External Flash (UV Studio)"
+],
+"5696e542d0b5": [
+"LONG_FAST par défaut (250 kHz, SF 11, CR 4/5). Échelle de SHORT_TURBO (rapide, courte portée) à LONG_MODERATE / LONG_SLOW (lent, longue portée). Les « TURBO » (500 kHz) sont limités selon la région",
+"По умолчанию LONG_FAST (250 кГц, SF 11, CR 4/5). Шкала от SHORT_TURBO (быстро, малая дальность) до LONG_MODERATE / LONG_SLOW (медленно, большая дальность). «TURBO» (500 кГц) ограничен в зависимости от региона"
+],
+"5697cb8637d7": [
+"Ununs et chokes de puissance",
+"Унуны и силовые дроссели"
+],
+"5699f0c57f8d": [
+"0 à 9",
+"0 - 9"
+],
+"56a0fd58b737": [
+"Baluns et ununs",
+"Балуны и унуны"
+],
+"56a3ed5fbf03": [
+"Chirp",
+"Chirp"
+],
+"56a6fb9fb080": [
+"435 (début des satellites)",
+"435 (начало спутникового сегмента)"
+],
+"56aae56fe35c": [
+"Antenne n° 4 : fil demi-onde (EFHW)",
+"Антенна № 4: полуволновый провод (EFHW)"
+],
+"56bcc4ebc74d": [
+"RVR (visibilité le long de la piste)",
+"RVR (видимость вдоль ВПП)"
+],
+"56c34b1ffc1c": [
+"-47",
+"-47"
+],
+"56cf04406297": [
+"Âme sur la céramique, blindage sur le laiton",
+"Центральная жила на керамику, экран на латунь"
+],
+"56d2f29978e0": [
+"3 : mode réception seule",
+"3: режим только приёма"
+],
+"56d8fdab239c": [
+"Le détail, les plans, les fichiers STL et les instructions de fabrication et d'assemblage de la « Iolka » font l'objet d'un document séparé.",
+"Деталировка, чертежи, STL-файлы и инструкция по изготовлению и сборке «Ёлки» создаются отдельным документом."
+],
+"56d9708a933b": [
+"Touches communes",
+"Общие клавиши"
+],
+"56e43ae4ca93": [
+"364",
+"364"
+],
+"56ea10374a96": [
+"Tunisie",
+"Тунис"
+],
+"56efcebd3f36": [
+"112 ou 144 bits, correction BCH : identifiant unique, pays (MID), type de balise, position si GPS",
+"112 или 144 бита, исправление BCH: уникальный идентификатор, страна (MID), тип маяка, позиция, если есть GPS"
+],
+"570200c1a312": [
+"<a href=\"#36\" color=\"#1A5FB4\"><u>36</u></a>, <a href=\"#37\" color=\"#1A5FB4\"><u>37</u></a>",
+"<a href=\"#36\" color=\"#1A5FB4\"><u>36</u></a>, <a href=\"#37\" color=\"#1A5FB4\"><u>37</u></a>"
+],
+"5705c582ff26": [
+"3 - 30 MHz",
+"3 - 30 MHz"
+],
+"570b0b5d39fe": [
+"V4 : alliage d'aluminium avec compartiments blindés (la V3 est aussi en aluminium)",
+"V4: алюминиевый сплав с экранированными отсеками (V3 тоже алюминиевая)"
+],
+"57146390ca77": [
+"10-20",
+"10-20"
+],
+"5715aa02de07": [
+"413",
+"413"
+],
+"571d1b647dec": [
+"<b>Courbe.</b> Cinq tonalités de 100 ms l'une après l'autre, une par chiffre. <b>Waterfall.</b> Un petit escalier de points, répété ; un « tululululu » rapide pour appeler une radio précise (fiche 34).",
+"<b>Кривая.</b> Пять тонов по 100 мс один за другим, по одному на цифру. <b>Водопад.</b> Небольшие ступеньки из точек, которые повторяются; быстрое «тулулулулу», чтобы вызвать конкретную рацию (лист 34)."
+],
+"5728e3578eea": [
+"Une seule pile de 1,5 V suffit parfois, avec moins de volume",
+"Иногда хватает одной батарейки 1,5 В, с меньшей громкостью"
+],
+"5731d91f70e3": [
+"À venir : elle rejoindra le fichier comme 4e partie si des firmwares open source sortent pour cette radio",
+"Позже: войдёт в файл как 4-я часть, если для этой рации появятся прошивки с открытым кодом"
+],
+"573b16d6491c": [
+"Change le mode de l'analyseur : listes de scan, bandes, plage. En mode plage, saisie des fréquences START et STOP.",
+"Меняет режим анализатора: списки сканирования, диапазоны, промежуток. В режиме промежутка — ввод частот START и STOP."
+],
+"5740cc5e838e": [
+"10,0 m",
+"10,0 m"
+],
+"57410fdf977a": [
+"16,4 kHz",
+"16,4 kHz"
+],
+"574678ed5f1b": [
+"-68",
+"-68"
+],
+"575055048674": [
+"Émission, et deux touches latérales programmables.",
+"Передача и две программируемые боковые клавиши."
+],
+"5759125f6db0": [
+"Les trois montages à connaître",
+"Три схемы, которые нужно знать"
+],
+"57594a376014": [
+"<b>Court et clair</b> : qui j'appelle, qui je suis, ce que je veux. Épelle avec l'alphabet phonétique (fiche 51) ce qui est important (noms, indicatifs, coordonnées).",
+"<b>Коротко и ясно</b>: кого я вызываю, кто я, чего я хочу. Важное (имена, позывные, координаты) передавай по фонетическому алфавиту (лист 51)."
+],
+"5759ad242370": [
+"1 : durée d'émission 5 à 60 s",
+"1: длительность передачи 5 - 60 с"
+],
+"576347ec826f": [
+"Europe",
+"Европа"
+],
+"57726a5183d4": [
+"~800 à 900",
+"~800 - 900"
+],
+"577c4037b37b": [
+"Commençons par la variante la plus simple : un simple collier, avec une inclinaison d'élévation préréglée de 20°, qui ne demande qu'une vis M5 et son écrou. Lien vers le fichier STL : yadi.sk/d/EfJ1TYJD7IIb6Q. Cette variante suppose une fixation sur un trépied photo, et rien d'autre. Son avantage est sa simplicité : à part y visser à la colle la bague d'adaptation, elle ne demande rien de plus pour être prête.",
+"Начнём с самого простого варианта: это простой хомут с предустановленным наклоном по элевации 20°, к которому нужен один винт М5 с гайкой. Ссылка на STL-файл: yadi.sk/d/EfJ1TYJD7IIb6Q. Данный вариант подразумевает крепление на фотоштатив, и только. Его плюс в его простоте, и, собственно, он, кроме как вкрутить на клею переходную муфту, ничего больше не просит до готового состояния."
+],
+"577d6f1168b7": [
+"Utilise ton entrée de manipulateur habituelle (CWkin). Pour changer de style ou d'entrée, quitte le CPO et passe par le menu depuis l'écran principal.",
+"Использует твой обычный вход манипулятора (CWkin). Чтобы сменить стиль или вход, выйди из CPO и зайди в меню с главного экрана."
+],
+"577ddbbe333d": [
+"Benjamin Larsson",
+"Benjamin Larsson"
+],
+"578e6dad8d99": [
+"RANGE",
+"RANGE"
+],
+"578ec1c18f4e": [
+"MPF102, J310, BF245 (JFET)",
+"MPF102, J310, BF245 (JFET)"
+],
+"579145ade3f3": [
+"Réglages (M, puis une touche)",
+"Настройки (M, затем клавиша)"
+],
+"579cb288d8b8": [
+"En DUAL, Long 2 : 1 éclair rouge = VFO A, 2 éclairs rouges plus lents = VFO B.",
+"В DUAL, долгое 2: 1 красная вспышка = VFO A, 2 более медленные красные вспышки = VFO B."
+],
+"57a349df7902": [
+"Ouverture par le bas.",
+"Открытие снизу."
+],
+"57a8ba275eb5": [
+"Diode Schottky",
+"Диод Шоттки"
+],
+"57a9fae8100a": [
+"L (m) = 142,5 / f (MHz)",
+"L (m) = 142,5 / f (MHz)"
+],
+"57ae65d16664": [
+"24 919",
+"24 919"
+],
+"57b5acb1c1dd": [
+"Données de bord renvoyées sur interrogation radar",
+"Бортовые данные, отправляемые по запросу радара"
+],
+"57bbe51c97d9": [
+"Il sert de moule",
+"Служит формой"
+],
+"57c74f698428": [
+"Avant chaque mise à jour ; ne remplace pas la calibration",
+"Перед каждым обновлением; не заменяет калибровку"
+],
+"57e6738ba2e2": [
+"231 mm",
+"231 mm"
 ]
 }
