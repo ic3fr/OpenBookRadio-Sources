@@ -25078,5 +25078,445 @@
 "8a798c7e374a": [
 "affecter RF LOG à une touche latérale",
 "назначить RF LOG боковой клавише"
+],
+"8a7b83bff95e": [
+"<b>L'antenne</b> capte toutes les stations à la fois : des signaux minuscules, de l'ordre du microvolt.",
+"<b>Антенна</b> ловит все станции одновременно: ничтожные сигналы, порядка микровольта."
+],
+"8a7cc2c13d11": [
+"Tx3k",
+"Tx3k"
+],
+"8a85911b1eb8": [
+"Liste alphabétique de toutes les applications et de leur fonction",
+"Алфавитный список всех приложений и их функций"
+],
+"8a8cb94898ae": [
+"rôles : companion, répéteur, salon",
+"роли: companion, ретранслятор, комната"
+],
+"8a8fcbcba7a9": [
+"Une diagonale qui traverse toute la bande, parfois doublée par ses échos",
+"Диагональ, пересекающая весь диапазон, иногда удвоенная своими эхо"
+],
+"8a96555fe32a": [
+"Peut-on appeler à l'aide avec la radio ?",
+"Можно ли позвать на помощь рацией?"
+],
+"8a966b3a20e9": [
+"Guyane",
+"Гвиана"
+],
+"8a96de8cfcf8": [
+"Tours de contrôle et approches",
+"Вышки управления и заходы на посадку"
+],
+"8a9822d8fcde": [
+"-114",
+"-114"
+],
+"8a994f258d70": [
+"<b>Chapitres 1 à 8</b> : l'écoute (bases, bandes, aviation, mer, sondes, urgences, modes DATA, langage radio). Ils valent pour toute l'Europe (région 1 de l'UIT) ; les pages « Régions 2 et 3 » de la fiche 12 donnent les bandes des autres régions.",
+"<b>Разделы 1 - 8</b>: прослушивание (основы, диапазоны, авиация, море, зонды, чрезвычайные ситуации, режимы DATA, язык радио). Они касаются всей Европы (регион 1 МСЭ); страницы «Регионы 2 и 3» листа 12 дают диапазоны других регионов."
+],
+"8a99ce42a530": [
+"Un disque au-dessus d'un cône. Pour une fréquence basse f en MHz : génératrice du cône ≈ 71 / f en mètres, diamètre du disque ≈ 0,7 fois cette longueur",
+"Диск над конусом. Для нижней частоты f в МГц: образующая конуса ≈ 71 / f в метрах, диаметр диска ≈ 0,7 этой длины"
+],
+"8a9a4129b455": [
+"<b>1.</b> Construis et teste l'amplificateur audio seul (un doigt sur l'entrée doit donner un ronflement).",
+"<b>1.</b> Собери и проверь отдельно аудиоусилитель (палец на входе должен дать гудение)."
+],
+"8a9daecd3fea": [
+"Ce livre est un cadeau : il se partage, il ne se vend pas.",
+"Эта книга — подарок: ею делятся, её не продают."
+],
+"8aa20a502f90": [
+"CBSkaner",
+"CBSkaner"
+],
+"8aa63c79a993": [
+"Lire une valeur, choisir la puissance, séries normalisées et composants montés en surface",
+"Прочитать номинал, выбрать мощность, нормализованные ряды и компоненты поверхностного монтажа"
+],
+"8aaa975c7b0c": [
+"Phase et retard de groupe",
+"Фаза и групповая задержка"
+],
+"8ab509f19a59": [
+"Lettre après la valeur",
+"Буква после номинала"
+],
+"8abebaf86627": [
+"Profilé alu de nez de marche (seuil)",
+"Алюминиевый строительный порожек (профиль для края ступени)"
+],
+"8ac0ae00e452": [
+"24 920,15",
+"24 920,15"
+],
+"8ac2f5af5418": [
+"Unun 9:1, chokes",
+"Унун 9:1, дроссели"
+],
+"8ac396e8f0ab": [
+"Ce que stocke une batterie (fiche DIY16)",
+"Что хранит батарея (лист DIY16)"
+],
+"8ac3ce025f43": [
+"Ballon / avion",
+"Аэростат / самолёт"
+],
+"8ac9977ab395": [
+"Enregistrement de la fréquence et des réglages dans une mémoire. Tout changement de réglage du canal actif (en mode canaux) n'est gardé que s'il est confirmé par ce point du menu ; sinon, après un changement de canal ou un arrêt / redémarrage de la radio, les réglages reviennent aux valeurs enregistrées.",
+"Запись частоты и настроек в ячейку памяти. Любое изменение настроек активного канала (в режиме каналов) сохраняется, только если его подтвердить этим пунктом меню; иначе после смены канала или выключения / включения рации настройки возвращаются к сохранённым."
+],
+"8acdd394bffc": [
+"Lire le code de DCF77",
+"Читать код DCF77"
+],
+"8ad1374eca60": [
+"Le principe : deux tons",
+"Принцип: два тона"
+],
+"8ad81219f5ba": [
+"B = 202, C = 303",
+"B = 202, C = 303"
+],
+"8aee30475c55": [
+"lance le scan par un appui long sur * Scan ;",
+"запускает сканирование долгим нажатием * Scan;"
+],
+"8aef13bb00bf": [
+"les archives <b>Source code (zip)</b> et <b>Source code (tar.gz)</b> que GitHub génère depuis l'étiquette exacte v3.6.3.",
+"архивы <b>Source code (zip)</b> и <b>Source code (tar.gz)</b>, которые GitHub генерирует из точной метки v3.6.3."
+],
+"8aff3b524f4a": [
+"Passage au guidage visuel",
+"Переход на визуальное наведение"
+],
+"8b0075e531d7": [
+"Radio DIY, antennes, alimentation (chapitre 10)",
+"Самодельное радио, антенны, питание (раздел 10)"
+],
+"8b0389930e1c": [
+"Portée courte",
+"Малая дальность"
+],
+"8b05fa18672d": [
+"Ce tableau donne des indices, pas des certitudes : plusieurs services utilisent des sons voisins, et les fréquences varient selon les pays.",
+"Эта таблица даёт подсказки, а не уверенность: несколько служб используют похожие звуки, а частоты отличаются в зависимости от страны."
+],
+"8b08e8044a99": [
+"Avec quel programme flasher ?",
+"Какой программой прошивать?"
+],
+"8b0a2d202192": [
+"<b>En bref.</b> <b>M5Stack</b> fabrique de petits appareils prêts à l'emploi autour des puces ESP32 (présentation générale, connecteur Grove et flashage : fiche DIY14 du livre). Avec le programme <b>K1Viewer</b> de F4HWN, deux d'entre eux deviennent l'écran et le clavier déportés d'une UV-K1 ou d'une UV-K5 V3, reliés par un simple câble USB. La radio doit tourner sur <b>Fusion v7</b> (publiée le 18 novembre 2026, avec K1Viewer dans le dossier tools/m5stack du dépôt).",
+"<b>Кратко.</b> <b>M5Stack</b> выпускает небольшие готовые устройства на микросхемах ESP32 (общее описание, разъём Grove и прошивка: лист DIY14 книги). С программой <b>K1Viewer</b> от F4HWN два из них становятся вынесенными экраном и клавиатурой UV-K1 или UV-K5 V3, соединёнными простым USB-кабелем. Рация должна работать на <b>Fusion v7</b> (опубликована 18 ноября 2026, с K1Viewer в папке tools/m5stack репозитория)."
+],
+"8b1b7fb566a2": [
+"Radiateur + réflecteur + directeurs, boom de 0,5 à 3 λ",
+"Вибратор + рефлектор + директоры, бум 0,5 - 3 λ"
+],
+"8b2102585546": [
+"Active ou coupe le break-in CW (CWbkin).",
+"Включает или выключает CW break-in (CWbkin)."
+],
+"8b258334cd96": [
+"Le signal en radio",
+"Сигнал в радио"
+],
+"8b2a690599e0": [
+"EXIT bref ou Long 7 : les commandes normales reviennent.",
+"Короткое EXIT или долгое 7: обычные органы управления возвращаются."
+],
+"8b34a90ab4b1": [
+"103 · 102 · 471",
+"103 · 102 · 471"
+],
+"8b37bbe9aeb0": [
+"pile 9 V, interrupteur, 100 µF",
+"батарея 9 В, выключатель, 100 мкФ"
+],
+"8b3bae463196": [
+"58,6 cm",
+"58,6 cm"
+],
+"8b40d07074d6": [
+"Récepteur AM / FM / BLU en C pour ESP32, RDS, bande aviation ; ATS Mini et GeekNest V5A",
+"Приёмник AM / FM / SSB на C для ESP32, RDS, авиационный диапазон; ATS Mini и GeekNest V5A"
+],
+"8b465fe6f861": [
+"10 140",
+"10 140"
+],
+"8b48f47fb234": [
+"2x",
+"2x"
+],
+"8b49cbfca3ea": [
+"103,5",
+"103,5"
+],
+"8b4d1190f65c": [
+"7000 - 7300 kHz",
+"7000 - 7300 kHz"
+],
+"8b52bae80fb9": [
+"Wireless M-Bus, mode S",
+"Wireless M-Bus, режим S"
+],
+"8b574737a968": [
+"<font name=\"DVM\">0011</font>",
+"<font name=\"DVM\">0011</font>"
+],
+"8b604ff6a345": [
+"Jaune, clignote chaque seconde",
+"Жёлтый, мигает каждую секунду"
+],
+"8b622137c70f": [
+"Si ça ne marche pas, vérifie la fréquence du ton",
+"Если не работает, проверь частоту тона"
+],
+"8b7a81559d65": [
+"Savoir si une antenne fait 50 Ω, sans analyseur : trois résistances, une diode et un multimètre",
+"Узнать, имеет ли антенна 50 Ом, без анализатора: три резистора, диод и мультиметр"
+],
+"8b8247902242": [
+"Rôle",
+"Роль"
+],
+"8b89c94e6b12": [
+"Touche de la radio",
+"Клавиша рации"
+],
+"8b91b8a7b553": [
+"<b>Ce qu'on entend</b> : moteurs et hélices des bateaux, crevettes et poissons, pluie, et parfois un sonar ou un échosondeur (fiche 48). La page VSISA du kit (fiche 9) permet de comparer.",
+"<b>Что слышно</b>: двигатели и винты лодок, креветок и рыб, дождь, а иногда сонар или эхолот (лист 48). Страница VSISA из набора (лист 9) позволяет сравнить."
+],
+"8b95470555b2": [
+"1200 bd",
+"1200 bd"
+],
+"8b9a858d10df": [
+"21 340 (SSTV)",
+"21 340 (SSTV)"
+],
+"8b9c10a25a7c": [
+"<b>Messages directs</b> : depuis la 2.6, le premier message à un contact est inondé pour apprendre la route ; les suivants suivent le voisin appris, ce qui réduit l'encombrement.",
+"<b>Прямые сообщения</b>: с 2.6 первое сообщение контакта распространяется лавиной, чтобы изучить маршрут; следующие идут через изученного соседа, что уменьшает загрузку."
+],
+"8b9df85adc6e": [
+"EXIT : restaure le VFO. M10 : trames standard 0x9F seulement ; RS41 : ni température, ni humidité, ni pression, et signal propre nécessaire (pas de correction d'erreurs)",
+"EXIT: восстанавливает VFO. M10: только стандартные кадры 0x9F; RS41: ни температуры, ни влажности, ни давления, и нужен чистый сигнал (без исправления ошибок)"
+],
+"8bae38fb056e": [
+"Tokyo JMH (Japon)",
+"Tokyo JMH (Япония)"
+],
+"8bb6835706fc": [
+"Carte",
+"Плата"
+],
+"8bbff0364611": [
+"<b>Attention.</b> Si l'écran indique un <b>échec de chargement du Si4732 ou du Bluetooth</b>, coupe l'alimentation, redémarre la radio et réessaie (le module Si4732 se charge à la mise sous tension, et ce chargement échoue parfois). Si la radio Si4732 <b>n'a pas de son</b> ou <b>marche mal</b>, vérifie d'abord le <b>modèle de radio</b> (allume en tenant <b>PTT</b> et la <b>touche latérale 1</b> pour entrer dans le menu caché, et choisis le bon <b>modèle</b>, K1 ou K6).",
+"<b>Внимание.</b> Если экран показывает <b>ошибку загрузки Si4732 или Bluetooth</b>, выключи питание, перезапусти рацию и попробуй снова (модуль Si4732 загружается при включении, и эта загрузка иногда не удаётся). Если радио Si4732 <b>не имеет звука</b> или <b>работает плохо</b>, сначала проверь <b>модель рации</b> (включи, удерживая <b>PTT</b> и <b>боковую клавишу 1</b>, чтобы войти в скрытое меню, и выбери правильную <b>модель</b>, K1 или K6)."
+],
+"8bd01bec1580": [
+"Cesse d'émettre",
+"Прекращает передачу"
+],
+"8bd59c1669e5": [
+"18 à 30 MHz, surtout vers 20,1 MHz, la nuit, quand Jupiter est haut et que la lune Io est bien placée",
+"18 - 30 МГц, в основном около 20,1 МГц, ночью, когда Юпитер высоко и спутник Ио хорошо расположен"
+],
+"8bdd8be6edff": [
+"Bandes de circuit imprimé simple face",
+"Полоски односторонней печатной платы"
+],
+"8bdefeeb32f6": [
+"Les images des emplacements sont entièrement vérifiées (CRC) avant l'effacement de la mémoire flash interne.",
+"Образы слотов полностью проверяются (CRC) перед стиранием внутренней флеш-памяти."
+],
+"8be66def98bb": [
+"<b>L'image de la balançoire.</b> Pousse une balançoire au hasard : elle bouge à peine. Pousse-la à son rythme naturel : elle monte de plus en plus haut. Une bobine (L) et un condensateur (C) ensemble ont aussi un rythme naturel, la <b>fréquence de résonance</b> : à cette fréquence le circuit réagit très fort, presque pas aux autres. La résistance (R) joue le rôle des frottements : plus il y en a, plus la réaction est faible et « molle ».",
+"<b>Образ качелей.</b> Толкай качели наугад — они едва двигаются. Толкай их в их естественном ритме — они взлетают всё выше. Катушка (L) и конденсатор (C) вместе тоже имеют естественный ритм, <b>резонансную частоту</b>: на этой частоте контур реагирует очень сильно, на других — почти нет. Сопротивление (R) играет роль трения: чем его больше, тем слабее и «вялее» реакция."
+],
+"8bea88bea12a": [
+"Pour approfondir : la résonance d'un circuit et d'une antenne (fiche 53), les décibels et la puissance (fiche 52).",
+"Чтобы углубиться: резонанс контура и антенны (лист 53), децибелы и мощность (лист 52)."
+],
+"8bf3a9f8bca7": [
+"<b>.img</b> (image de la radio) ou <b>.csv</b> (liste lisible)",
+"<b>.img</b> (образ рации) или <b>.csv</b> (читаемый список)"
+],
+"8bf40dbcfe70": [
+"plus soutenue que le CS",
+"интенсивнее, чем CS"
+],
+"8bfa67cb5618": [
+"Position, télémétrie et infos de nœud périodiques",
+"Периодические позиция, телеметрия и информация об узле"
+],
+"8bfe171e32b6": [
+"ajustable par réglage",
+"регулируется настройкой"
+],
+"8c06c964d128": [
+"ATS_MINI de G8PTN",
+"ATS_MINI от G8PTN"
+],
+"8c0c5542e6db": [
+"<b>PTT + FN1</b> : menu caché des réglages (section 2.4).",
+"<b>PTT + FN1</b>: скрытое меню настроек (раздел 2.4)."
+],
+"8c0df94332b8": [
+"F + 7 / 8 / 9",
+"F + 7 / 8 / 9"
+],
+"8c0fa1948096": [
+"Palettes",
+"Рычаги"
+],
+"8c171609dd41": [
+"TNC et radio",
+"TNC и рация"
+],
+"8c1af31bfad5": [
+"225,000 - 399,975 MHz",
+"225,000 - 399,975 MHz"
+],
+"8c2f0773875a": [
+"Nouveautés de la 3.6.2 et de la 3.6.3 (d'après le CHANGELOG)",
+"Новое в 3.6.2 и 3.6.3 (по CHANGELOG)"
+],
+"8c3ebec31fb7": [
+"Voyant",
+"Индикатор"
+],
+"8c45d53385ca": [
+"FY",
+"FY"
+],
+"8c48cb24d199": [
+"transformateur d'adaptation",
+"согласующий трансформатор"
+],
+"8c4a85ea6e03": [
+"Ce qu'on récupère",
+"Что удастся сохранить"
+],
+"8c4d00dbbd95": [
+"Verticale quart d'onde (taille : fiche 1, ligne ADS-B). La placer haut, dégagée, avec un câble court",
+"Четвертьволновая вертикальная (размер: лист 1, строка ADS-B). Разместить высоко, открыто, с коротким кабелем"
+],
+"8c54ddd557c0": [
+"Une cible typique de Sig Finder, la sirène ELT sur 121,5 MHz : porteuse et bandes latérales qui glissent (simulation, fiche 6).",
+"Типичная цель Sig Finder, сирена ELT на 121,5 МГц: несущая и скользящие боковые полосы (моделирование, лист 6)."
+],
+"8c60514e3ecb": [
+"$GNGGA,092750.000,4807.038,N,01131.000,E,1,10,0.9,545.4,M,46.9,M,,*4A<br/>$GNRMC,092750.000,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6E<br/>(hora&nbsp;UTC&nbsp;09:27:50;&nbsp;latitude&nbsp;48°07,038&nbsp;N;&nbsp;longitude&nbsp;11°31,000&nbsp;E;&nbsp;10&nbsp;satélites;&nbsp;altitude&nbsp;545,4&nbsp;m)",
+"$GNGGA,092750.000,4807.038,N,01131.000,E,1,10,0.9,545.4,M,46.9,M,,*4A<br/>$GNRMC,092750.000,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6E<br/>(время&nbsp;UTC&nbsp;09:27:50;&nbsp;широта&nbsp;48°07,038&nbsp;N;&nbsp;долгота&nbsp;11°31,000&nbsp;E;&nbsp;10&nbsp;спутников;&nbsp;высота&nbsp;545,4&nbsp;м)"
+],
+"8c6501a2e391": [
+"livret AltFw",
+"брошюра AltFw"
+],
+"8c650967b602": [
+"<b>La loi ne change pas hors ligne.</b> Un kit complet ne donne aucun droit nouveau : sans licence, on écoute ; on n'émet que sur les bandes libres avec une radio conforme, ou en cas de détresse (fiches R01 et 28).",
+"<b>Офлайн закон не меняется.</b> Полный набор не даёт никаких новых прав: без лицензии слушают; передают только в диапазонах свободного пользования с подходящей рацией или в случае бедствия (листы R01 и 28)."
+],
+"8c6c26340f83": [
+"FSTART / FSTOP",
+"FSTART / FSTOP"
+],
+"8c8461fb5ffb": [
+"Tavolara (Sardaigne, Italie)",
+"Таволара (Сардиния, Италия)"
+],
+"8c85f6aef0af": [
+"<b>Courbe.</b> Une AM qui transporte deux tonalités, 1200 et 2400 Hz, à 2400 bit/s. <b>Waterfall.</b> Des salves d'une demi-seconde avec porteuse et bandes latérales, sur 131,525, 131,725 ou 131,825 MHz en Europe : un « brrrt » à l'oreille (fiche 16).",
+"<b>Кривая.</b> AM, несущая два тона, 1200 и 2400 Гц, на 2400 бит/с. <b>Водопад.</b> Пакеты по полсекунды с несущей и боковыми полосами, на 131,525, 131,725 или 131,825 МГц в Европе: «бррт» на слух (лист 16)."
+],
+"8c8d7b6108da": [
+"Monter l'antenne, ajouter un filtre 1090 MHz et un amplificateur faible bruit près de l'antenne",
+"Поднять антенну выше, добавить фильтр 1090 МГц и малошумящий усилитель у антенны"
+],
+"8c933e833c54": [
+"MENU : enregistrer ou supprimer",
+"MENU: сохранить или удалить"
+],
+"8c9501f0d03e": [
+"Schéma fonctionnel du Si4732-A10 (Silicon Labs) : de l'antenne au signal audio numérique ou analogique.",
+"Функциональная схема Si4732-A10 (Silicon Labs): от антенны к цифровому или аналоговому аудиосигналу."
+],
+"8c9b6b93598a": [
+"P2000 (Pays-Bas)",
+"P2000 (Нидерланды)"
+],
+"8ca0d9099062": [
+"<b>2.1. Navigation dans le menu.</b> Elle se fait avec les flèches ▲ / ▼, ou en tapant directement le numéro du point au clavier (01, ou 22…). <b>Attention !!!</b> Les points 2, 3, 4, 5, 6, 7, 8, 9, 10, 26 et 39 se règlent séparément pour les voies A et B et pour chaque plage de fréquences (bande).",
+"<b>2.1. Навигация в меню.</b> Выполняется стрелками ▲ / ▼ или прямым вводом номера пункта с клавиатуры (01 или 22…). <b>Внимание!!!</b> Пункты 2, 3, 4, 5, 6, 7, 8, 9, 10, 26 и 39 настраиваются отдельно для каналов A и B и для каждого диапазона частот (полосы)."
+],
+"8ca33e9c351f": [
+"•—",
+"•—"
+],
+"8caab81303e9": [
+"FSK",
+"FSK"
+],
+"8cabb1fea4c8": [
+"PY",
+"PY"
+],
+"8cadd7826d1b": [
+"MR117ZZ (7 × 11 × 3 mm)",
+"MR117ZZ (7 × 11 × 3 mm)"
+],
+"8cb2237d0679": [
+"12345",
+"12345"
+],
+"8cbcd7ecb336": [
+"selon besoin",
+"при необходимости"
+],
+"8cca5617fd43": [
+"Une antenne directive de 3 éléments en 2 m et 7 en 70 cm sur un seul boom d'environ 1 m, tenue à la main (type « Arrow »). Gain d'environ 7 à 10 dBi",
+"Направленная антенна из 3 элементов на 2 м и 7 на 70 см на одном буме около 1 м, которую держат в руке (типа «Arrow»). Усиление примерно 7 - 10 dBi"
+],
+"8ccec04c579d": [
+"<b>Défaut ou longueur inconnue</b> : la fonction TDR (dans certains firmwares et dans NanoVNA-Saver) indique à quelle distance se trouve une coupure ou un court-circuit.",
+"<b>Неисправность или неизвестная длина</b>: функция TDR (в некоторых прошивках и в NanoVNA-Saver) показывает, на каком расстоянии обрыв или короткое замыкание."
+],
+"8ccf08ab3c2c": [
+"Fréquences assignées d'après le programme mondial de la NOAA (Worldwide Marine Radiofacsimile Broadcast Schedules, 7 mars 2025). En USB, règle la radio 1,9 kHz plus bas (fréquence de la porteuse). Horaires et fréquences changent : consulte les programmes officiels (DWD, NOAA, UK Met Office, JMA). Basses fréquences surtout la nuit, hautes le jour.",
+"Назначенные частоты по мировому расписанию NOAA (Worldwide Marine Radiofacsimile Broadcast Schedules, 7 марта 2025). В USB настрой рацию на 1,9 кГц ниже (частота несущей). Расписания и частоты меняются: смотри официальные расписания (DWD, NOAA, UK Met Office, JMA). Низкие частоты в основном ночью, высокие днём."
+],
+"8cd508329f71": [
+"* maintenu : fige",
+"* удерживаемая: замораживает"
+],
+"8cde369bd69c": [
+"Savoir si et comment je peux émettre",
+"Узнать, могу ли я передавать и как"
+],
+"8ce3e7801602": [
+"Quand l'engin est équipé d'une radio, sur la fréquence locale.",
+"Когда средство оборудовано рацией, на местной частоте."
+],
+"8cea0ebf57d4": [
+"2400 bit/s",
+"2400 bit/s"
+],
+"8cea2e550ac8": [
+"VHF / HF, canaux de réseau",
+"VHF / HF, сетевые каналы"
+],
+"8d04e91a4c1e": [
+"Sélectionne une entrée et l'écoute avec sa propre modulation et sa bande passante ; le scan se met en pause.",
+"Выбирает запись и слушает её с собственной модуляцией и полосой; сканирование ставится на паузу."
 ]
 }
