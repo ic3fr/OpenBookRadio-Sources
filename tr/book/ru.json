@@ -13198,5 +13198,445 @@
 "493585e9a219": [
 "<b>Pour aller plus loin.</b> Ajouter d'autres modes (SelCall fiche 34, DTMF, SSTV, AIS, ATIS), afficher le niveau, la durée et le débit mesuré, tester sur des références connues (NAVTEX 518 kHz, balises). Cette fiche donne le principe, pas le code : les valeurs de N, les seuils et les touches sont à adapter à ta version.",
 "<b>Чтобы пойти дальше.</b> Добавить другие режимы (SelCall лист 34, DTMF, SSTV, AIS, ATIS), показывать уровень, длительность и измеренную скорость, проверять на известных эталонах (NAVTEX 518 кГц, маяки). Этот лист даёт принцип, а не код: значения N, пороги и клавиши нужно подстроить под свою версию."
+],
+"493b7d7979fc": [
+"Ciel (ionosphère)",
+"Небо (ионосфера)"
+],
+"493e88ffd1ad": [
+"Traitement audio : désaccentuation, désembrouillage (inversion de spectre), expansion de dynamique, puis conversion en son analogique vers l'ampli.",
+"Обработка аудио: коррекция предыскажений, дескремблирование (инверсия спектра), расширение динамики, затем преобразование в аналоговый звук для усилителя."
+],
+"493f279ee2bb": [
+"OA4B",
+"OA4B"
+],
+"4940b615ee8d": [
+"Carte en direct de toutes les sondes reçues : tracker.sondehub.org",
+"Карта всех принятых зондов в реальном времени: tracker.sondehub.org"
+],
+"4955b1948678": [
+"<b>En bref.</b> L'<b>ALE</b> est un appel sélectif pour les ondes courtes, comme le Selcall (fiche 34) mais en plus malin : chaque radio <b>balaie</b> une liste de fréquences, et quand une autre l'appelle, elles essaient les fréquences jusqu'à trouver la meilleure, puis l'opérateur parle en BLU. Armées, ambassades, organisations humanitaires et radioamateurs l'utilisent. C'est un des sons les plus fréquents en HF.",
+"<b>Кратко.</b> <b>ALE</b> — избирательный вызов для коротких волн, как Selcall (лист 34), но хитрее: каждая рация <b>сканирует</b> список частот, и когда другая её вызывает, они перебирают частоты, пока не найдут лучшую, затем оператор говорит в SSB. Им пользуются армии, посольства, гуманитарные организации и радиолюбители. Это один из самых частых звуков на HF."
+],
+"49565080044b": [
+"<b>121,5 MHz</b> : mode AM (AIR) ; tonalité balayée descendante en continu.",
+"<b>121,5 МГц</b>: режим AM (AIR); непрерывный тон, спускающийся развёрткой."
+],
+"4956faddb70f": [
+"guide",
+"руководство"
+],
+"495e1272d77f": [
+"Rapides, avec correction d'erreurs",
+"Быстрые, с исправлением ошибок"
+],
+"495f723e9fa1": [
+"axes",
+"оси"
+],
+"4968df9c8dd5": [
+"Profils FM et AM Narrow de F4HWN pour l'UV-K1 ; filtre d'écoute AM propre au scanner.",
+"Профили FM и AM Narrow от F4HWN для UV-K1; собственный фильтр прослушивания AM для сканера."
+],
+"496b5360e8d1": [
+"<b>Tension</b> : un voltmètre LCD à deux fils (4 à 30 V) se branche directement sur les bornes ; il montre l'état de charge approximatif. Repères d'un pack 3S Li-ion : 12,6 V pleine, 11,1 V environ à mi-charge, 9,6 V à 10 V presque vide (le BMS coupe plus bas).",
+"<b>Напряжение</b>: двухпроводной ЖК-вольтметр (4 - 30 В) подключается прямо к клеммам; он показывает приблизительное состояние заряда. Ориентиры для сборки 3S Li-ion: 12,6 В полная, примерно 11,1 В на половине, 9,6 - 10 В почти пустая (BMS отключает ниже)."
+],
+"4970b3ea0e29": [
+"3. J-pole",
+"3. J-pole"
+],
+"4972bc8c885c": [
+"Meshtastic (Europe 868)",
+"Meshtastic (Европа 868)"
+],
+"4986fb041c52": [
+"<b>Commande à distance</b> : certains relais ou balises répondent à des codes DTMF (allumer une fonction, par exemple). Un code capté peut être rejoué par n'importe qui : ne l'utilise jamais pour une commande sensible.",
+"<b>Дистанционное управление</b>: некоторые ретрансляторы или маяки отвечают на коды DTMF (например, включают функцию). Перехваченный код кто угодно может воспроизвести: никогда не используй его для чувствительной команды."
+],
+"498748f74686": [
+"Sources : spécifications et fiches techniques Bluetooth LE, SigID Wiki, résumés de la réglementation européenne Wi-Fi (rfessentials, Qorvo) ; à confirmer avec le régulateur de ton pays.",
+"Источники: спецификации и технические описания Bluetooth LE, SigID Wiki, обзоры европейских правил по Wi-Fi (rfessentials, Qorvo); проверь у регулятора своей страны."
+],
+"4987520c33a1": [
+"11,9 · 12,65 · 14,88 kHz",
+"11,9 · 12,65 · 14,88 kHz"
+],
+"498e3b1f58e9": [
+"65 tons espacés de 2,69 Hz (un ton de synchro, 64 tons de données), 2,69 bd",
+"65 тонов с шагом 2,69 Гц (один тон синхронизации, 64 тона данных), 2,69 Бод"
+],
+"498ebded095e": [
+"Banque de configuration utilisée par le firmware (multiboot)",
+"Банк конфигурации, используемый прошивкой (multiboot)"
+],
+"4993a712ef6b": [
+"MAYDAY",
+"MAYDAY"
+],
+"499ad644ba00": [
+"4207,5 · 6312 · 8414,5 · 12577 · 16804,5 kHz",
+"4207,5 · 6312 · 8414,5 · 12577 · 16804,5 kHz"
+],
+"499bfa63ce84": [
+"WWV / WWVH",
+"WWV / WWVH"
+],
+"499ddccd7c8c": [
+"Émetteur : AGC, ADC, Compress, Emphasis, Scrambling",
+"Передатчик: AGC, ADC, Compress, Emphasis, Scrambling"
+],
+"499ebd03435c": [
+"329 - 335 MHz",
+"329 - 335 MHz"
+],
+"499f35c17239": [
+"<b>Le signal.</b> Les émetteurs VLF des marines (20,9 kHz en France, 23,4 kHz en Allemagne…) se propagent entre le sol et l'ionosphère. Quand une éruption solaire arrive, ses rayons X modifient le bas de l'ionosphère en quelques minutes et le niveau reçu change d'un coup. <b>Waterfall.</b> Une bande étroite et régulière (le signal MSK de l'émetteur) qui devient brusquement plus forte, puis revient lentement à la normale. Une boucle de fil et une carte son suffisent : c'est un montage classique des clubs d'astronomie (fiche 49).",
+"<b>Сигнал.</b> VLF-передатчики военных флотов (20,9 кГц во Франции, 23,4 кГц в Германии…) распространяются между землёй и ионосферой. Когда происходит солнечная вспышка, её рентгеновское излучение за несколько минут меняет нижнюю часть ионосферы, и уровень приёма резко меняется. <b>Водопад.</b> Узкая и ровная полоса (MSK-сигнал передатчика), которая вдруг становится сильнее, а затем медленно возвращается к норме. Хватит проволочной рамки и звуковой карты: это классическая схема астрономических клубов (лист 49)."
+],
+"49a2869b8d33": [
+"Plus lents mais passent dans le bruit et le fading",
+"Медленнее, но проходят сквозь шум и замирания"
+],
+"49b2e5865b5f": [
+"Capteurs embarqués",
+"Бортовые датчики"
+],
+"49b8045fc64f": [
+"Ce que ça permet",
+"Что это даёт"
+],
+"49bc98c4d32a": [
+"Télécharge et lis attentivement le « <b>Manuel d'utilisation F4HWN Si4732</b> » ; pour l'utilisation de la radio Si4732, suis la « <b>vidéo de démonstration F4HWN Si4732</b> ». Adresse : k1.iotcu.cn/#k1",
+"Скачай и внимательно прочитай «<b>Руководство пользователя F4HWN Si4732</b>»; об использовании радио Si4732 смотри «<b>демонстрационное видео F4HWN Si4732</b>». Адрес: k1.iotcu.cn/#k1"
+],
+"49c0debb29f1": [
+"45,4 / 90,8 / 136 cm",
+"45,4 / 90,8 / 136 cm"
+],
+"49cdacd56d9c": [
+"Polarisé : inversé ou en surtension, il peut gonfler ou éclater",
+"Полярный: перевёрнутый или под перенапряжением он может вздуться или лопнуть"
+],
+"49d726655fc8": [
+"Dans le spectre et Sentinel, 9 ouvre l'historique, SK1 verrouille ou ouvre l'audio, SK2 met la fréquence en liste noire. Touches relevées dans le guide utilisateur de Falcon 4K v4.0.0 (fiche M04).",
+"В спектре и Sentinel 9 открывает историю, SK1 блокирует или открывает аудио, SK2 вносит частоту в чёрный список. Клавиши взяты из руководства пользователя Falcon 4K v4.0.0 (лист M04)."
+],
+"49d9c30d5499": [
+"HF Receiver (application des utilisateurs)",
+"HF Receiver (пользовательское приложение)"
+],
+"49dd3dfd2610": [
+"Quand ça ne marche pas",
+"Когда не работает"
+],
+"49dd525dda4c": [
+"UV-K1 en écoute",
+"UV-K1 на приём"
+],
+"49f0e1a2f83b": [
+"Vérifie la réglementation nationale",
+"Проверь национальные правила"
+],
+"49f11dc92da6": [
+"Chiffres de 600 à 1869 Hz (États-Unis)",
+"Цифры от 600 до 1869 Гц (США)"
+],
+"49f36767f5a0": [
+"WWV (Colorado) et WWVH (Hawaï)",
+"WWV (Колорадо) и WWVH (Гавайи)"
+],
+"49fca4943b17": [
+"oui : une seule image, pour le flashage direct et pour un emplacement",
+"да: один образ, для прямой прошивки и для слота"
+],
+"4a022d00d0d8": [
+"Long 7 en SINGLE ou DUAL : 3 éclairs verts. Le rétroéclairage et la lampe s'éteignent.",
+"Долгое 7 в SINGLE или DUAL: 3 зелёные вспышки. Подсветка и фонарик выключаются."
+],
+"4a024e4600b6": [
+"Ce mod s'appuie sur les firmwares open source existants des radios. Ils sont excellents, mais ne permettent pas d'émettre en CW (onde entretenue, code Morse). Le mod CW permet une émission Morse précise et apporte un riche ensemble de fonctions pour l'opérateur CW :",
+"Этот мод опирается на существующие прошивки раций с открытым кодом. Они отличные, но не позволяют передавать CW (незатухающие колебания, азбука Морзе). Мод CW позволяет точно передавать морзянку и добавляет богатый набор функций для CW-оператора:"
+],
+"4a0979b082dd": [
+"Seuil du silencieux : * / F.",
+"Порог шумоподавителя: * / F."
+],
+"4a13518d8620": [
+"<font name=\"DVM\">0000</font>",
+"<font name=\"DVM\">0000</font>"
+],
+"4a13947c5374": [
+"5 : inverser les contacts (SWAP)",
+"5: поменять контакты местами (SWAP)"
+],
+"4a1b7e763133": [
+"100 ou 70 ms",
+"100 или 70 мс"
+],
+"4a1de27367c0": [
+"10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82, puis × 10, × 100... Une valeur calculée se remplace par la plus proche, ou par deux résistances en série ou en parallèle",
+"10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82, затем × 10, × 100... Рассчитанное значение заменяют ближайшим или двумя резисторами последовательно или параллельно"
+],
+"4a1e07ba758f": [
+"Satellites UHF militaires, polarisation circulaire ; TarSat pliable pour le sac",
+"Военные UHF-спутники, круговая поляризация; складная TarSat для рюкзака"
+],
+"4a21f8582915": [
+"NAVTEX et ASN en ondes moyennes et courtes : FSK 170 Hz",
+"NAVTEX и ЦИВ на средних и коротких волнах: FSK 170 Гц"
+],
+"4a2438abb551": [
+"Applications overlay",
+"Приложения overlay"
+],
+"4a2530d5aa29": [
+"Dual Tachyon",
+"Dual Tachyon"
+],
+"4a2ce277a3fb": [
+"2<super>7</super>",
+"2<super>7</super>"
+],
+"4a2fbb6617ec": [
+"Polynésie française",
+"Французская Полинезия"
+],
+"4a389f82f4f8": [
+"531 - 1602 kHz, pas de 9 kHz dans la plupart des pays (Australie : jusqu'à 1701 kHz)",
+"531 - 1602 кГц, шаг 9 кГц в большинстве стран (Австралия: до 1701 кГц)"
+],
+"4a3a981c0cb3": [
+"Les trames ADS-B sont longues : 112 bits, soit 120 microsecondes avec le préambule. Les réponses Mode S courtes font 56 bits.",
+"Кадры ADS-B длинные: 112 бит, то есть 120 микросекунд с преамбулой. Короткие ответы Mode S имеют 56 бит."
+],
+"4a3e6fc4cbe4": [
+"L'armement demande de tenir le contact D+ fermé 5 secondes puis de relâcher tous les contacts. Après l'armement, l'application émet dès qu'un contact se ferme.",
+"Для готовности нужно держать контакт D+ замкнутым 5 секунд, затем отпустить все контакты. После этого приложение передаёт, как только замыкается контакт."
+],
+"4a45e249f853": [
+"HWU",
+"HWU"
+],
+"4a47d7634bfd": [
+"Radioastronomie et radio naturelle VLF",
+"Радиоастрономия и природное VLF-радио"
+],
+"4a48b77c25df": [
+"Allumage",
+"Включение"
+],
+"4a4aa395e862": [
+"Coût",
+"Стоимость"
+],
+"4a4dd2d1dbde": [
+"Un pavé par application, par ordre alphabétique : ACARS RX, AF Scope, AF Spectro, AIS RX, APRS DIGI, APRS Edit, APRS RX, APRS TX, ATIS DSC RX, ATIS RX, Beacon, Beam, Broadcast FM, ChannelBook, CW Decode, CW Keyer, CW Mem, CW Mem Edit, CW QSO Auto, CW Trainer, CW USB, EPIRB 406, Flash Map, FoxHunt, GeoNav, KISS TNC, POCSAG RX, QR Map, Resistor, Scan 406, Sig Finder, Sonde M10, M20, RS41, Sonde MRZ, Spectrum3D, SSTV, SystemInfo, ToneCall",
+"Блок на каждое приложение, в алфавитном порядке: ACARS RX, AF Scope, AF Spectro, AIS RX, APRS DIGI, APRS Edit, APRS RX, APRS TX, ATIS DSC RX, ATIS RX, Beacon, Beam, Broadcast FM, ChannelBook, CW Decode, CW Keyer, CW Mem, CW Mem Edit, CW QSO Auto, CW Trainer, CW USB, EPIRB 406, Flash Map, FoxHunt, GeoNav, KISS TNC, POCSAG RX, QR Map, Resistor, Scan 406, Sig Finder, Sonde M10, M20, RS41, Sonde MRZ, Spectrum3D, SSTV, SystemInfo, ToneCall"
+],
+"4a53065f9cf9": [
+"2. Résistance de base",
+"2. Резистор базы"
+],
+"4a57dde0a3a0": [
+"1124 - 2110 - 1197 - 1275 - 1358",
+"1124 - 2110 - 1197 - 1275 - 1358"
+],
+"4a595cb140b0": [
+"<b>Préparer la carte</b> : sous la <b>zone de l'antenne Bluetooth</b>, <b>surélève d'au moins 1 mm environ</b> avec un isolant (mousse adhésive, ruban d'électricien). <b>But</b> : éviter que l'antenne soit trop proche du circuit du dessous, ce qui affaiblirait fortement le signal Bluetooth.",
+"<b>Подготовить плату</b>: под <b>зоной антенны Bluetooth</b> <b>подними примерно как минимум на 1 мм</b> изолятором (клейкий поролон, изолента). <b>Цель</b>: чтобы антенна не была слишком близко к схеме под ней, что сильно ослабило бы сигнал Bluetooth."
+],
+"4a5a95742cd2": [
+"Environ 1 km du seuil",
+"Примерно 1 км от порога"
+],
+"4a60bd67bce8": [
+"xtal",
+"xtal"
+],
+"4a6250f39ea5": [
+"Remets le cache de la prise casque, engage le haut du châssis, puis, boîtier entrouvert, <b>remets la nappe du clavier et referme son verrou</b> : c'est l'oubli le plus fréquent.",
+"Поставь на место заглушку гнезда наушников, заведи верх шасси, затем, держа корпус немного открытым, <b>подключи шлейф клавиатуры и закрой его фиксатор</b>: это чаще всего забывают."
+],
+"4a62d9534dce": [
+"<b>Le signal.</b> Le champ magnétique de Jupiter et sa lune Io produisent des émissions puissantes entre 15 et 40 MHz : des sursauts L lents et des sursauts S très courts qui glissent vite vers le bas. <b>Waterfall.</b> D'abord des vagues de souffle (L, comme le ressac), puis des salves de petits « pops » (S) en diagonales serrées. Vers 20,1 MHz la nuit, avec un simple dipôle, quand Io est bien placée (fiche 49).",
+"<b>Сигнал.</b> Магнитное поле Юпитера и его спутник Ио создают мощное излучение между 15 и 40 МГц: медленные всплески L и очень короткие всплески S, которые быстро скользят вниз. <b>Водопад.</b> Сначала волны шума (L, как прибой), затем пакеты мелких «попов» (S) плотными диагоналями. Около 20,1 МГц ночью, с простым диполем, когда Ио хорошо расположен (лист 49)."
+],
+"4a677a5d429c": [
+"Indicateur de charge de la batterie.",
+"Индикатор заряда батареи."
+],
+"4a67e7bb6c75": [
+"Liste, puis un pavé par application : BandScan, FLEX RX, Horus RX, CW Tx Rx (émission), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun",
+"Список, затем блок на каждое приложение: BandScan, FLEX RX, Horus RX, CW Tx Rx (передача), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2, SMS for fun"
+],
+"4a74f0e2cae3": [
+"Plus cher, plus gourmand en ordinateur",
+"Дороже, требовательнее к компьютеру"
+],
+"4a7e248e87f6": [
+"Mondial, navires de mer",
+"Весь мир, морские суда"
+],
+"4a83b0c9bfc3": [
+"56°, 3 plans",
+"56°, 3 плоскости"
+],
+"4a840fc1432b": [
+"Paires de fréquences : 108,10 MHz avec 334,70 MHz, 108,15 avec 334,55, 110,30 avec 335,00, 110,50 avec 329,60, 111,90 avec 331,10, 111,95 avec 330,95.",
+"Пары частот: 108,10 МГц с 334,70 МГц, 108,15 с 334,55, 110,30 с 335,00, 110,50 с 329,60, 111,90 с 331,10, 111,95 с 330,95."
+],
+"4a8f95cca6ac": [
+"Transformateurs du mélangeur",
+"Трансформаторы смесителя"
+],
+"4aa228ec2806": [
+"CW, RTTY, NAVTEX, FT8",
+"CW, RTTY, NAVTEX, FT8"
+],
+"4aa3d7877ac4": [
+"fldigi + flmsg",
+"fldigi + flmsg"
+],
+"4aaa2efc5ed4": [
+"FSK en FM étroite : 2FSK direct à 512 bauds, FFSK à 1200 et 2400 bauds ; excursion d'environ ±4,5 kHz",
+"FSK в узкой FM: прямая 2FSK на 512 Бод, FFSK на 1200 и 2400 Бод; девиация около ±4,5 кГц"
+],
+"4aaaf1666480": [
+"Fil quelconque (long fil, « random wire »)",
+"Произвольный провод (длинный провод, «random wire»)"
+],
+"4ab46754c631": [
+"Un tube de 3λ/4 plié en J : le petit côté (stub λ/4) adapte l'impédance, le grand côté (λ/2) rayonne. Aucun radial, aucun balun : l'antenne se fixe en haut d'un mât, loin des masses métalliques.",
+"Трубка 3λ/4, согнутая в форме J: короткая сторона (шлейф λ/4) согласует импеданс, длинная (λ/2) излучает. Никаких радиалов, никакого балуна: антенну крепят наверху мачты, подальше от металлических масс."
+],
+"4ab881572e54": [
+"CODAR : radars des courants marins",
+"CODAR: радары морских течений"
+],
+"4aba34fa6d15": [
+"P = (Uentrée - Usortie) × I",
+"P = (Uвх - Uвых) × I"
+],
+"4abb086dd8de": [
+"NARROW en PMR et radioamateur ; WIDE pour la FM large",
+"NARROW в PMR и у радиолюбителей; WIDE для широкой FM"
+],
+"4abebd86daa3": [
+"Lancées en France par certains sites",
+"Запускаются во Франции с некоторых станций"
+],
+"4abf3de06fd5": [
+"LPD433",
+"LPD433"
+],
+"4ac2e1ee237e": [
+"Tout satellite en orbite basse : la fréquence reçue baisse pendant le passage",
+"Любой низкоорбитальный спутник: принятая частота снижается во время пролёта"
+],
+"4ac5949161aa": [
+"Bluetooth Low Energy (BLE)",
+"Bluetooth Low Energy (BLE)"
+],
+"4acc4f2a0627": [
+"Décodeur NAVTEX FEC 100 bd, texte entre ZCZC et NNNN : fiche 20",
+"Декодер NAVTEX FEC 100 Бод, текст между ZCZC и NNNN: лист 20"
+],
+"4acd996630a1": [
+"Ce que tu vois",
+"Что ты видишь"
+],
+"4acf3af6a6f6": [
+"<b>Fusion</b> : l'édition de tous les jours, recommandée : fonctions radio, RescueOps et <b>applications overlay</b> lancées par F + 7 (fiche K10, liste en K16). Fox Hunt, Beacon, Broadcast FM et Beam y sont des applications à installer. <b>Service</b> : l'édition de maintenance et de copie : <b>AirCopy</b> (copie des canaux et des réglages d'une radio à l'autre, par radio ou par câble), <b>Beam</b> (envoi d'un canal ou d'un VFO), sauvegarde et restauration de la flash externe, retour au firmware d'usine avec UV Studio ; elle n'a pas de lanceur d'applications. Les éditions Labs, FieldOps et Transfer de la v6 n'existent plus : Labs est devenue Fusion, Transfer est devenue Service.",
+"<b>Fusion</b>: повседневная, рекомендуемая редакция: радиофункции, RescueOps и <b>приложения overlay</b>, запускаемые через F + 7 (лист K10, список в K16). Fox Hunt, Beacon, Broadcast FM и Beam в ней — приложения, которые нужно установить. <b>Service</b>: редакция для обслуживания и копирования: <b>AirCopy</b> (копирование каналов и настроек с одной рации на другую, по радио или кабелем), <b>Beam</b> (отправка канала или VFO), резервное копирование и восстановление внешней флеш-памяти, возврат к заводской прошивке через UV Studio; лаунчера приложений в ней нет. Редакций Labs, FieldOps и Transfer с v6 больше нет: Labs стала Fusion, Transfer стала Service."
+],
+"4adc5c66f2bd": [
+"1 si les entrées diffèrent",
+"1, если входы разные"
+],
+"4ae4d7252b7b": [
+"Les pertes : fil, contacts, charge (écouteur, antenne)",
+"Потери: провод, контакты, нагрузка (наушник, антенна)"
+],
+"4af1b3d048b2": [
+"Le signal (ALE 2G, MIL-STD-188-141A)",
+"Сигнал (ALE 2G, MIL-STD-188-141A)"
+],
+"4af5d00b942d": [
+"× 1",
+"× 1"
+],
+"4af71922a648": [
+"émission",
+"передача"
+],
+"4af7f9edc0f5": [
+"243",
+"243"
+],
+"4afe56b54c16": [
+"Symptôme",
+"Симптом"
+],
+"4b00c1bff3ef": [
+"Parfait",
+"Идеально"
+],
+"4b05eb540253": [
+"Numérique 1800-1810 · CW 1810-1840 · CW/phonie 1840-1850 · tous modes 1850-2000",
+"Цифровые 1800-1810 · CW 1810-1840 · CW/телефония 1840-1850 · все виды 1850-2000"
+],
+"4b0acc0cf94f": [
+"Ensuite on soude le tout avec un flux ordinaire, et en cas de problème, encore à l'acide.",
+"Потом всё это пропаивается с обычным флюсом, в случае проблем — тоже с кислотой."
+],
+"4b198104c401": [
+"La boucle de coaxial est la plus simple : 5 à 10 spires de Ø 15 cm à la sortie du point d'alimentation (comme sur le dipôle en V de la fiche DIY03). Elle convient surtout au haut de la HF et à la VHF ; en UHF, préfère des ferrites (mélange 61) ou un balun à manchon.",
+"Петля из коаксиала самая простая: 5 - 10 витков Ø 15 см на выходе из точки питания (как на V-диполе с листа DIY03). Она подходит в основном для верхней части HF и VHF; на UHF лучше ферриты (смесь 61) или рукавный балун."
+],
+"4b19a833fe70": [
+"GMSK 4800 bit/s, AMBE (Icom, JARL)",
+"GMSK 4800 bit/s, AMBE (Icom, JARL)"
+],
+"4b1c1305ee57": [
+"Principe de partage",
+"Принцип распределения"
+],
+"4b1d34657f2c": [
+"Firmware Morse : manipulateur iambic, Code Practice, RIT / XIT, multiboot",
+"Прошивка для морзянки: ямбический манипулятор, Code Practice, RIT / XIT, multiboot"
+],
+"4b1de2e57887": [
+"40 canaux. Le chiffre des 100 kHz est impair (108,10, 108,15, 108,30...)",
+"40 каналов. Цифра сотен кГц нечётная (108,10, 108,15, 108,30...)"
+],
+"4b1f3ea0726e": [
+"2. Où",
+"2. Где"
+],
+"4b2175c14488": [
+"430 - 440 MHz (plus large dans certains pays)",
+"430 - 440 МГц (шире в некоторых странах)"
+],
+"4b2332ddb98d": [
+"Trappes (Paris)",
+"Trappes (Париж)"
+],
+"4b248b235336": [
+"Satellites radioamateur FM (écoute et émission avec indicatif), chasse à l'émetteur",
+"Любительские FM-спутники (прослушивание и передача с позывным), охота на лис"
+],
+"4b26279268bc": [
+"Les moyens de communiquer",
+"Средства связи"
+],
+"4b2d1b1ab0bf": [
+"51,8 / 103,6 / 155 cm",
+"51,8 / 103,6 / 155 cm"
+],
+"4b378ebb64d0": [
+"-61",
+"-61"
 ]
 }
