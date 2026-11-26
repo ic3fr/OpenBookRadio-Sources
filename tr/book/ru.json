@@ -8358,5 +8358,445 @@
 "2dc2bc9d825e": [
 "Colle de l'<b>adhésif double face</b> sous la <b>puce Bluetooth</b> de la carte. <b>But</b> : garder la partie radio Bluetooth bien plaquée contre la carte mère, pour éviter les fuites de rayonnement Bluetooth qui créent des parasites.",
 "Наклей <b>двусторонний скотч</b> под <b>микросхему Bluetooth</b> на плате. <b>Цель</b>: держать радиочасть Bluetooth плотно прижатой к материнской плате, чтобы избежать утечек излучения Bluetooth, которые создают помехи."
+],
+"2dc2d504f890": [
+"SHF",
+"SHF"
+],
+"2dd21c334c98": [
+"Radio en usage libre en France : fréquences et écoute",
+"Радио свободного пользования во Франции: частоты и прослушивание"
+],
+"2dd43d67d980": [
+"Tous modes 1240-1260 · satellites (montée) 1260-1270 · tous modes 1270-1296 · signaux faibles 1296-1297 · tous modes 1297-1300",
+"Все виды 1240-1260 · спутники (восходящая линия) 1260-1270 · все виды 1270-1296 · слабые сигналы 1296-1297 · все виды 1297-1300"
+],
+"2dd72f044c37": [
+"Spectre LIST / BAND / RANGE",
+"Спектр LIST / BAND / RANGE"
+],
+"2dd823e105ba": [
+"Schéma et dimensions des éléments de l'antenne",
+"Схема и размеры элементов антенны"
+],
+"2de4ac4c7be6": [
+"Résine",
+"Смола"
+],
+"2de74c007073": [
+"Montre une position transmise par une autre application sous forme de QR code de carte à scanner au téléphone",
+"Показывает позицию, переданную другим приложением, в виде QR-кода карты, который сканируют телефоном"
+],
+"2ded13f14446": [
+"DM (USB D−)",
+"DM (USB D−)"
+],
+"2ded169375c4": [
+"49 m",
+"49 m"
+],
+"2df3dc78d4d8": [
+"CBSkaner 1.0",
+"CBSkaner 1.0"
+],
+"2df767ee89b4": [
+"Carte de la radio (marquage)",
+"Плата рации (маркировка)"
+],
+"2df8661dd539": [
+"Relais selon les plans nationaux (décalage souvent 5 MHz)",
+"Ретрансляторы по национальным планам (сдвиг часто 5 МГц)"
+],
+"2dfd8da08ba1": [
+"<b>3. Quels traits ?</b> Un seul trait fin (CW, porteuse), deux traits parallèles (FSK : RTTY, NAVTEX, POCSAG), plusieurs traits fixes (DTMF, Selcall, MFSK), un bloc plat aux bords nets (OFDM, 4FSK), une diagonale (LoRa, sondeur), des points éparpillés (Bluetooth, capteurs 433 MHz, ADS-B).",
+"<b>3. Какие линии?</b> Одна тонкая линия (CW, несущая), две параллельные линии (FSK: RTTY, NAVTEX, POCSAG), несколько неподвижных линий (DTMF, Selcall, MFSK), плоский блок с чёткими краями (OFDM, 4FSK), диагональ (LoRa, ионозонд), разбросанные точки (Bluetooth, датчики 433 МГц, ADS-B)."
+],
+"2dfe6ba3be93": [
+"Un fil de λ/2 × 0,95 relié à un transformateur d'impédance 49:1 (unun) : le bout d'un fil demi-onde présente environ 2500 Ω, que l'unun ramène vers 50 Ω. Coupée pour le 40 m, elle fonctionne aussi sur 20 m, 15 m et 10 m (harmoniques). Coupée pour le 80 m vers 3,65 MHz, ses harmoniques tombent au-dessus des bandes 20 et 15 m : coupe-la vers 3,55 MHz, ou accepte un compromis.",
+"Провод λ/2 × 0,95, соединённый с трансформатором импеданса 49:1 (унун): конец полуволнового провода имеет около 2500 Ом, которые унун сводит к 50 Ом. Обрезанная для 40 м, она работает также на 20 м, 15 м и 10 м (гармоники). Обрезанная для 80 м около 3,65 МГц, её гармоники попадают выше диапазонов 20 и 15 м: обрежь её около 3,55 МГц или согласись на компромисс."
+],
+"2e013c5d9678": [
+"AM pour 121,5 / 243 MHz, sinon la modulation adaptée",
+"AM для 121,5 / 243 МГц, иначе соответствующая модуляция"
+],
+"2e106c40ed2c": [
+"3900 - 4000",
+"3900 - 4000"
+],
+"2e1a4050550f": [
+"AX.25",
+"AX.25"
+],
+"2e21b2cebf33": [
+"2 à 3 m",
+"2 - 3 м"
+],
+"2e22d2b591c2": [
+"Brin vertical + 4 radiaux de λ/4 au minimum",
+"Вертикальный штырь + как минимум 4 радиала λ/4"
+],
+"2e231d324f05": [
+"Une longue antenne filaire (5 à 10 m) améliore beaucoup les ondes courtes ; une antenne FM télescopique suffit pour la bande FM.",
+"Длинная проволочная антенна (5 - 10 м) заметно улучшает короткие волны; для FM-диапазона хватит телескопической FM-антенны."
+],
+"2e289421a64f": [
+"5 symboles, en degrés et minutes (ex. 48°52' N, 002°20' E)",
+"5 символов, в градусах и минутах (напр. 48°52' N, 002°20' E)"
+],
+"2e2c7eabeae2": [
+"23cm",
+"23cm"
+],
+"2e2cc59c00af": [
+"88 - 108 MHz, pas de 200 kHz : fréquences impaires de 87,9 à 107,9 MHz (États-Unis, Canada, Mexique). Brésil : 76 - 108 MHz (bande étendue depuis 2021)",
+"88 - 108 МГц, шаг 200 кГц: нечётные частоты от 87,9 до 107,9 МГц (США, Канада, Мексика). Бразилия: 76 - 108 МГц (расширенный диапазон с 2021)"
+],
+"2e2f6c477902": [
+"<b>Attention.</b> Un module chargé ne dure que jusqu'à la fermeture de CHIRP. À chaque lancement, refais File → Load Module avant de lire ou d'écrire la radio : sinon la variante Brass n'apparaît pas. N'utilise pas à la place un modèle Quansheng intégré à CHIRP : il ne connaît pas les réglages CW. Si CHIRP n'arrive pas à dialoguer avec la radio, vérifie qu'elle n'est pas en mode CW avec une entrée paddle par le port.",
+"<b>Внимание.</b> Загруженный модуль действует только до закрытия CHIRP. При каждом запуске повторяй File → Load Module, прежде чем читать или записывать рацию: иначе вариант Brass не появляется. Не используй вместо него встроенную в CHIRP модель Quansheng: она не знает настроек CW. Если CHIRP не может связаться с рацией, проверь, не находится ли она в режиме CW со входом paddle через порт."
+],
+"2e3d4e2ed042": [
+"SO-239, BNC ou SMA ; brin sur l'âme, radiaux sur la masse",
+"SO-239, BNC или SMA; штырь на центральную жилу, радиалы на массу"
+],
+"2e3f60bc0d47": [
+"Schéma de principe : onde de sol, onde de ciel réfléchie par l'ionosphère, vue directe.",
+"Принципиальная схема: земная волна, пространственная волна, отражённая ионосферой, прямая видимость."
+],
+"2e435b6644f8": [
+"Liste non exhaustive : l'usage varie selon les compagnies.",
+"Список не исчерпывающий: использование зависит от авиакомпаний."
+],
+"2e5051815a2f": [
+"Reprise après un signal",
+"Возобновление после сигнала"
+],
+"2e64882521d5": [
+"Rien à l'arrêt ; une salve environ toutes les minutes quand la voiture roule, et tout de suite si la pression change vite",
+"Ничего, когда машина стоит; пакет примерно каждую минуту, когда она едет, и сразу, если давление быстро меняется"
+],
+"2e665e1ed0e4": [
+"Pause entre deux répétitions d'un message en mode Repeat.",
+"Пауза между двумя повторами сообщения в режиме Repeat."
+],
+"2e685fe83034": [
+"21. Name",
+"21. Name"
+],
+"2e6acf4edd97": [
+"Bande latérale",
+"Боковая полоса"
+],
+"2e73d5966b2a": [
+"<b>Cellules lithium</b> : tension au repos d'au moins 2,5 V, capacité mesurée au chargeur-testeur, aucune déformation (fiche DIY17).",
+"<b>Литиевые элементы</b>: напряжение в покое не менее 2,5 В, ёмкость измерена зарядным устройством-тестером, никакой деформации (лист DIY17)."
+],
+"2e741da7a10b": [
+"Changelog 4.0.0 (depuis la 3.2.0)",
+"Changelog 4.0.0 (с 3.2.0)"
+],
+"2e7441cce3db": [
+"Montgolfière (équipe au sol)",
+"Воздушный шар (наземная команда)"
+],
+"2e75824a94fe": [
+"Portée de quelques centaines de km.",
+"Дальность несколько сотен км."
+],
+"2e75f683cca8": [
+"AF Spectro",
+"AF Spectro"
+],
+"2e76e48d93e8": [
+"Notes de version",
+"Примечания к версии"
+],
+"2e7f8aa09358": [
+"ADS-B 1090 MHz (variante)",
+"ADS-B 1090 МГц (вариант)"
+],
+"2e8e75397410": [
+"Manuel GOGUFW (Gogu-Qs)",
+"Руководство GOGUFW (Gogu-Qs)"
+],
+"2e8fa2076f41": [
+"<b>3. Le contrôle.</b> Branche une résistance de 50 Ω (ou une charge fictive, fiche 61) à la place de l'antenne : la tension doit tomber presque à 0. Sinon, les trois résistances ne sont pas assez identiques.",
+"<b>3. Проверка.</b> Подключи резистор 50 Ом (или эквивалент нагрузки, лист 61) вместо антенны: напряжение должно упасть почти до 0. Если нет, три резистора недостаточно одинаковы."
+],
+"2ea2854f87d6": [
+"3,2 V par élément",
+"3,2 В на элемент"
+],
+"2ea3b3ea0108": [
+"BLTime",
+"BLTime"
+],
+"2ea63c00a612": [
+"Antenne",
+"Antenne"
+],
+"2eae5d8ca952": [
+"Bandes prévues",
+"Предусмотренные диапазоны"
+],
+"2eb18b6c522d": [
+"Hex",
+"Hex"
+],
+"2eb56be3c2d9": [
+"Sources",
+"Источники"
+],
+"2ebea1f44e5f": [
+"Jupiter (sursauts décamétriques)",
+"Юпитер (декаметровые всплески)"
+],
+"2ec98364ccb1": [
+"pack de Dim0s (Calypso) ; sur F4HWN 4.3.2",
+"пакет Dim0s (Calypso); на F4HWN 4.3.2"
+],
+"2ecc82f23f73": [
+"<b>CHIRP</b> : une colonne <b>Filter</b> montre le filtre large ou étroit de chaque canal, dans tous les modes ; en FM et AM, l'étroit s'affiche aussi NFM et NAM. Corrigé : un code DTMF vide ou trop court dans la radio empêchait CHIRP d'enregistrer ses réglages ; CHIRP lit maintenant un tel code comme sa valeur par défaut, comme le fait le firmware.",
+"<b>CHIRP</b>: столбец <b>Filter</b> показывает широкий или узкий фильтр каждого канала во всех режимах; в FM и AM узкий показывается также как NFM и NAM. Исправлено: пустой или слишком короткий код DTMF в рации не давал CHIRP сохранить свои настройки; теперь CHIRP читает такой код как значение по умолчанию, как это делает прошивка."
+],
+"2ecf5a9f2542": [
+"Efface les réglages enregistrés (enregistrement seul après 10 s sans geste)",
+"Стирает сохранённые настройки (только сохранение после 10 с бездействия)"
+],
+"2ecfa93210a6": [
+"Verte",
+"Зелёный"
+],
+"2ed2a256f686": [
+"LOGMAG sur S21",
+"LOGMAG на S21"
+],
+"2edcab0ef7ae": [
+"Cette annexe ne se lit pas seule : elle renvoie au livre pour les bases (ondes, antennes, réglages, loi, bandes, modes) sans les répéter.",
+"Это приложение не читается отдельно: оно отсылает к книге по основам (волны, антенны, настройки, закон, диапазоны, режимы), не повторяя их."
+],
+"2edef8d3f908": [
+"<b>FATDMA</b> : créneaux fixes réservés par les stations de base.",
+"<b>FATDMA</b>: фиксированные слоты, зарезервированные базовыми станциями."
+],
+"2eecaf6de651": [
+"Grésillements ou son haché avec un DCS",
+"Треск или прерывистый звук с DCS"
+],
+"2ef1228d9d64": [
+"Plan A : le bon câble USB-C",
+"План A: правильный кабель USB-C"
+],
+"2ef233785fe4": [
+"110 s / 71 s",
+"110 s / 71 s"
+],
+"2f016abd6010": [
+"<font name=\"DVM\">x0</font>",
+"<font name=\"DVM\">x0</font>"
+],
+"2f04e9605dc1": [
+"<font size=\"6\">STX</font> <font size=\"5.6\" color=\"#6B6B7B\">2</font>",
+"<font size=\"6\">STX</font> <font size=\"5.6\" color=\"#6B6B7B\">2</font>"
+],
+"2f077337175a": [
+"Pas d'applications ; logo et calibration à gérer avec F4HWN.",
+"Без приложений; логотип и калибровка — через F4HWN."
+],
+"2f0dd0426a89": [
+"Autres",
+"Другие"
+],
+"2f1299413e5b": [
+"<b><font name=\"DVM\">h</font></b> <font size=\"5.6\" color=\"#6B6B7B\">104</font>",
+"<b><font name=\"DVM\">h</font></b> <font size=\"5.6\" color=\"#6B6B7B\">104</font>"
+],
+"2f180168ac3d": [
+"<b>Lancer une application</b> : appuie sur <b>F</b>, puis <b>7</b> ; le lanceur liste les applications installées. Choisis-en une avec <b>Up</b> / <b>Down</b> et appuie sur <b>M</b>. <b>Exit</b>, dans l'application, la quitte ; la plupart reviennent au lanceur, et un nouvel <b>Exit</b> ramène à l'écran principal. Dans le lanceur, <b>*</b> fait alterner la colonne de droite entre la taille et la version de chaque application. Certaines s'ouvrent aussi directement par une touche latérale programmable (FM RADIO, FOX HUNT, BEACON, BEAM, TONE CALL) ; l'action ne marche que si l'application correspondante est installée, sinon la radio fait le bip d'erreur.",
+"<b>Запустить приложение</b>: нажми <b>F</b>, затем <b>7</b>; лаунчер показывает установленные приложения. Выбери одно через <b>Up</b> / <b>Down</b> и нажми <b>M</b>. <b>Exit</b> в приложении закрывает его; большинство возвращаются в лаунчер, а ещё один <b>Exit</b> возвращает на главный экран. В лаунчере <b>*</b> переключает правый столбец между размером и версией каждого приложения. Некоторые открываются также напрямую программируемой боковой клавишей (FM RADIO, FOX HUNT, BEACON, BEAM, TONE CALL); действие работает, только если установлено соответствующее приложение, иначе рация подаёт сигнал ошибки."
+],
+"2f2162414001": [
+"Il faut ouvrir le boîtier et souder",
+"Нужно открыть корпус и паять"
+],
+"2f27177ae01a": [
+"Fixation des directeurs.",
+"Крепление директоров."
+],
+"2f28d02f2af6": [
+"<b>Les secours français : d'ANTARES au RRF.</b> Les sapeurs-pompiers, le SAMU et les forces de l'ordre utilisent aujourd'hui des réseaux numériques chiffrés (ANTARES, INPT) : inaudibles avec une radio du commerce. Le <b>Réseau radio du futur (RRF)</b>, un réseau mobile 4G/5G réservé et prioritaire pour la sécurité et le secours, les remplace par étapes ; son calendrier varie selon les services. Il n'y a donc rien à écouter de ce côté : la radio civile reste la VHF marine, l'aviation et les balises.",
+"<b>Французские спасательные службы: от ANTARES до RRF.</b> Пожарные, SAMU и силовые структуры во Франции сегодня используют шифрованные цифровые сети (ANTARES, INPT): их не услышать обычной рацией. <b>Réseau radio du futur (RRF)</b>, зарезервированная приоритетная мобильная сеть 4G/5G для безопасности и спасения, поэтапно их заменяет; её график зависит от службы. Так что с этой стороны слушать нечего: гражданским радио остаются морской VHF, авиация и маяки."
+],
+"2f2adbc09008": [
+"Messenger, HEARD, Range Check (fiche K13)",
+"Messenger, HEARD, Range Check (лист K13)"
+],
+"2f2d1592b9ef": [
+"MENU : écrire / envoyer",
+"MENU: написать / отправить"
+],
+"2f3983216a02": [
+"Manuel Sonic : Robby69400 (Apache 2.0)",
+"Руководство Sonic: Robby69400 (Apache 2.0)"
+],
+"2f3c71f5e303": [
+"sauvegarde d'abord",
+"сначала резервная копия"
+],
+"2f4399f4078e": [
+"-42",
+"-42"
+],
+"2f47cbb060db": [
+"5760,200 MHz (appel SSB)",
+"5760,200 МГц (вызов SSB)"
+],
+"2f499780560d": [
+"Augmente / diminue le pas de fréquence entre les barres",
+"Увеличивает / уменьшает шаг частоты между полосами"
+],
+"2f4a2c31b6ce": [
+"Choix du paramètre supplémentaire à régler",
+"Выбор дополнительного параметра для настройки"
+],
+"2f538efcd5e0": [
+"Fusion v7 : applications overlay, lancées par F + 7 (fiches K10 et K16)",
+"Fusion v7: приложения overlay, запускаемые через F + 7 (листы K10 и K16)"
+],
+"2f5a95e7acf7": [
+"2 : efface. Détresse et urgence : écran inversé, LED verte, bip (canal 70, 156,525 MHz)",
+"2: стирает. Бедствие и срочность: инвертированный экран, зелёный светодиод, сигнал (канал 70, 156,525 МГц)"
+],
+"2f65d136f5fd": [
+"Les deux utilisent les mêmes cartes : passer de l'un à l'autre se fait en reflashant. Points faibles de MeshCore signalés par des utilisateurs : documentation courte, appairage Bluetooth parfois capricieux, partage de canaux peu clair, et un companion placé entre deux autres ne relaie rien, ce qui ressemble à une panne.",
+"Оба используют одни и те же платы: чтобы перейти с одного на другой, нужно перепрошить. Слабые места MeshCore, о которых сообщают пользователи: краткая документация, иногда капризное сопряжение Bluetooth, неясный обмен каналами, а companion, размещённый между двумя другими, ничего не ретранслирует, что похоже на поломку."
+],
+"2f6b3786b2cb": [
+"Fait tourner la modulation : FM → AM → USB → CW → FM.",
+"Переключает модуляцию по кругу: FM → AM → USB → CW → FM."
+],
+"2f708e0b74f8": [
+"<b>La loi.</b> Écouter les relais radioamateur est libre. Les communications professionnelles et de sécurité relèvent du secret des correspondances : ne cherche pas à les décoder, et ne note ni ne diffuse rien de ce que tu entendrais par hasard. Casser un chiffrement est interdit.",
+"<b>Закон.</b> Слушать любительские ретрансляторы свободно. Профессиональные и служебные переговоры охраняются тайной переписки: не пытайся их декодировать и не записывай и не распространяй ничего, что случайно услышишь. Взламывать шифрование запрещено."
+],
+"2f731c7120ed": [
+"Que faire à l'appui du PTT : LAST VFO, NINJA, LAST RECEIVED ou AUTO ROGER. NINJA choisit une fréquence au hasard dans la liste de scan en cours. AUTO ROGER : choisis ton Roger dans le menu VFO, choisis une fréquence ou un canal en VFO, puis dans le spectre choisis « ptt auto Roger » dans le menu : la radio envoie un bip Roger à l'intervalle choisi.",
+"Что делать при нажатии PTT: LAST VFO, NINJA, LAST RECEIVED или AUTO ROGER. NINJA выбирает случайную частоту из текущего списка сканирования. AUTO ROGER: выбери свой Roger в меню VFO, выбери частоту или канал в VFO, затем в спектре выбери в меню «ptt auto Roger»: рация отправляет сигнал Roger с выбранным интервалом."
+],
+"2f7dc9bd73c9": [
+"Détresse militaire",
+"Военное бедствие"
+],
+"2f80d7776209": [
+"87 fiches pour comprendre, écouter et identifier les signaux, avec un UV-K1 ou un UV-K5 V3, ses firmwares open source et une clé SDR.",
+"87 листов, чтобы понимать, слушать и распознавать сигналы, с UV-K1 или UV-K5 V3, их прошивками с открытым кодом и SDR-донглом."
+],
+"2f8523745924": [
+"Routiers et info trafic",
+"Дальнобойщики и информация о дорожном движении"
+],
+"2f8a6f26e185": [
+"Deux dipôles croisés de 58,5 cm (laiton Ø 2 mm sur un moyeu de circuit imprimé), avec deux réflecteurs de 62 cm en croix à 19,7 cm derrière, sur un boom en bois. Polarisation circulaire droite.",
+"Два скрещённых диполя по 58,5 см (латунь Ø 2 мм на ступице из печатной платы), с двумя рефлекторами по 62 см накрест на расстоянии 19,7 см позади, на деревянном буме. Правая круговая поляризация."
+],
+"2f96b85bd474": [
+"<b>Hauteur et dégagement</b> comptent plus que le gain : en VHF/UHF, chaque mètre de plus augmente l'horizon radio. Éloigne l'antenne des murs métalliques et des câbles.",
+"<b>Высота и открытость</b> важнее усиления: на VHF/UHF каждый дополнительный метр расширяет радиогоризонт. Держи антенну подальше от металлических стен и кабелей."
+],
+"2f979a5341bc": [
+"4. Une fois assez soulevée, la partie métallique se libère du châssis plastique et glisse vers le bas. Fais-la glisser juste assez pour que la tige du bouton de volume dégage le haut du châssis, sans encore trop l'éloigner.",
+"4. Когда её достаточно подняли, металлическая часть освобождается из пластикового шасси и скользит вниз. Сдвинь её лишь настолько, чтобы стержень ручки громкости вышел из верха шасси, но пока не отодвигай её далеко."
+],
+"2fa7f1dee90f": [
+"118,015",
+"118,015"
+],
+"2fab71430bf4": [
+"1,5",
+"1,5"
+],
+"2fada46fb6f0": [
+"DEV",
+"DEV"
+],
+"2fb741fce4ae": [
+"La saisie directe à six chiffres fonctionne dans les deux dispositions. 5, 50 et 500 sont validés comme 5, 50 et 500 MHz ; * insère la virgule décimale pour les fréquences à quatre chiffres en MHz (1000 * 0). En mode mémoire, les flèches parcourent les canaux regroupés par liste, sans renuméroter la mémoire, puis les mémoires sans liste et les copies Monitor ; NONE, MONI ou BAND remplace le numéro de liste à l'écran. En mode fréquence, le titre affiche le nom de la mémoire de cette fréquence (ou CH-0012) à la place de VFO A / B.",
+"Прямой ввод шести цифр работает в обеих раскладках. 5, 50 и 500 принимаются как 5, 50 и 500 МГц; * вставляет десятичную запятую для четырёхзначных частот в МГц (1000 * 0). В режиме памяти стрелки листают каналы, сгруппированные по спискам, не перенумеровывая память, затем ячейки без списка и копии Monitor; NONE, MONI или BAND заменяет номер списка на экране. В режиме частоты заголовок показывает название ячейки памяти этой частоты (или CH-0012) вместо VFO A / B."
+],
+"2fbcc8dfe609": [
+"588 mm",
+"588 mm"
+],
+"2fbd0c49deed": [
+"40 m, surtout Europe",
+"40 м, преимущественно Европа"
+],
+"2fc7eeac64ee": [
+"Une onde radio est une onde électromagnétique : un champ électrique et un champ magnétique qui se propagent ensemble, à la vitesse de la lumière, <b>c = 300 000 km/s</b> (299 792 km/s dans le vide).",
+"Радиоволна — это электромагнитная волна: электрическое и магнитное поля, распространяющиеся вместе со скоростью света, <b>c = 300 000 км/с</b> (299 792 км/с в вакууме)."
+],
+"2fcd85f23c56": [
+"À retenir",
+"Стоит запомнить"
+],
+"2fcfd91489cc": [
+"Un <b>navigateur d'ordinateur</b> qui gère Web Serial : Chrome, Edge, Brave, Opera, ou Firefox 151 et plus. Pas Safari, ni un téléphone.",
+"<b>Браузер на компьютере</b> с поддержкой Web Serial: Chrome, Edge, Brave, Opera или Firefox 151 и новее. Не Safari и не телефон."
+],
+"2fcfdf593cde": [
+"400 Hz, tirets",
+"400 Гц, тире"
+],
+"2fdba41f4955": [
+"Plan de communication de crise : la méthode PACE",
+"План кризисной связи: метод PACE"
+],
+"2fe0a6db3dc3": [
+"Préfixe",
+"Префикс"
+],
+"2fe6ef5f0ba0": [
+"Des bips d'environ 0,3 s, en alternance sur les deux fréquences",
+"Сигналы примерно по 0,3 с, поочерёдно на двух частотах"
+],
+"2fe712039b2f": [
+"15, 40, 65, 90",
+"15, 40, 65, 90"
+],
+"2fedcaf48b49": [
+"Introduction, chapitres 1 à 10, rubrique R, crédits, notes à la future IA",
+"Введение, разделы 1 - 10, рубрика R, благодарности, заметки для будущего ИИ"
+],
+"2fee0d789cea": [
+"0x05",
+"0x05"
+],
+"2ff3102539bb": [
+"GPS : latitude, longitude, altitude",
+"GPS: широта, долгота, высота"
+],
+"2fff04013561": [
+"Rayons M3 (vélo) et bague",
+"Спицы M3 (велосипедные) и кольцо"
+],
+"300075032d98": [
+"Pour approfondir : résonance et VFO (fiche 53), bobine de 8 µH sur tore (fiche 58), JFET et diodes du mélangeur (fiche 59), montage sur plan de masse (fiche 62).",
+"Чтобы углубиться: резонанс и VFO (лист 53), катушка 8 мкГн на тороиде (лист 58), JFET и диоды смесителя (лист 59), монтаж на земляной плоскости (лист 62)."
+],
+"3001ebb58a28": [
+"Relaie le message",
+"Ретранслирует сообщения"
+],
+"300ab88d14ff": [
+"BMS 3S Li-ion avec équilibrage, 20 à 30 A",
+"BMS 3S Li-ion с балансировкой, 20 - 30 А"
+],
+"30153102ebaf": [
+"Fonction",
+"Функция"
+],
+"301f36399138": [
+"50,280 MHz (6 m) ; 144,360 MHz (2 m, région 1), surtout pendant les essaims de météores",
+"50,280 МГц (6 м); 144,360 МГц (2 м, регион 1), особенно во время метеорных потоков"
 ]
 }
