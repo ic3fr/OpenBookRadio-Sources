@@ -29038,5 +29038,445 @@
 "a1a420309c53": [
 "Installation de radiosonde_auto_rx",
 "Установка radiosonde_auto_rx"
+],
+"a1a830541484": [
+"Les outils",
+"Инструменты"
+],
+"a1ab5931ae24": [
+"42,9 cm",
+"42,9 cm"
+],
+"a1ac4870b1ca": [
+"Durée de l'image",
+"Длительность изображения"
+],
+"a1b2088fb07d": [
+"Temps de charge : 63 % après τ, presque plein après 5 τ",
+"Время зарядки: 63 % после τ, почти полная после 5 τ"
+],
+"a1b2b74135eb": [
+"Fréquences du dial en USB : des centres d'activité, pas des canaux réservés ; écoute autour. QRP = faible puissance (environ 5 W). CW QRP : centres d'activité du plan de bandes IARU région 1 (QRP ARCI, surtout en Amérique du Nord : 1810, 10 106 et 18 096 kHz). Hors région 1 : BLU QRP 3985, 7285, 21 385 et 28 385 kHz (région 2), PSK31 vers 7080 kHz (région 2). WSPR : le signal est 1400 à 1600 Hz au-dessus du dial ; FT8 : la plupart des stations entre 200 et 3000 Hz au-dessus.",
+"Частоты шкалы (dial) в USB: центры активности, а не зарезервированные каналы; слушай вокруг. QRP = малая мощность (примерно 5 Вт). CW QRP: центры активности плана диапазонов IARU региона 1 (QRP ARCI, в основном в Северной Америке: 1810, 10 106 и 18 096 кГц). Вне региона 1: SSB QRP 3985, 7285, 21 385 и 28 385 кГц (регион 2), PSK31 около 7080 кГц (регион 2). WSPR: сигнал на 1400 - 1600 Гц выше шкалы; FT8: большинство станций между 200 и 3000 Гц выше."
+],
+"a1bd42cb8770": [
+"2026.11.02 · 1er novembre 2026",
+"2026.11.02 · 1 ноября 2026"
+],
+"a1bdeb027fb0": [
+"Vitesse / durée",
+"Скорость / длительность"
+],
+"a1be0101790f": [
+"156,7",
+"156,7"
+],
+"a1be4544af1b": [
+"Télécharge un fichier prêt à flasher sur la page Releases du dépôt : inutile de compiler quoi que ce soit (les sources permettent aussi de le faire). Pour UV-K5 V3 / UV-K1 : <b>brass.k1-k5v3.v2.0.bin</b> et le module CHIRP <b>brass.k1-k5v3.chirp.v2.0.py</b> (un fichier <b>.uf2</b> est aussi publié). Ce qui change à chaque version : voir les notes de version, plus bas.",
+"Скачай готовый к прошивке файл со страницы Releases репозитория: ничего компилировать не нужно (исходники тоже это позволяют). Для UV-K5 V3 / UV-K1: <b>brass.k1-k5v3.v2.0.bin</b> и модуль CHIRP <b>brass.k1-k5v3.chirp.v2.0.py</b> (опубликован также файл <b>.uf2</b>). Что меняется в каждой версии: см. примечания к версии ниже."
+],
+"a1d193c1b5b0": [
+"KeyLck",
+"KeyLck"
+],
+"a1d2d95002d9": [
+"SDR + turnstile à réflecteur (fiches DIY09, DIY10) ; écoute partielle",
+"SDR + турникет с рефлектором (листы DIY09, DIY10); частичное прослушивание"
+],
+"a1db8c7efecc": [
+"Les positions varient selon les pistes et sont publiées dans les cartes d'approche.",
+"Расположение зависит от ВПП и публикуется на картах захода на посадку."
+],
+"a1dcd3264e76": [
+"<a href=\"#k11\" color=\"#1A5FB4\"><u>K11</u></a>",
+"<a href=\"#k11\" color=\"#1A5FB4\"><u>K11</u></a>"
+],
+"a1dee6d7622c": [
+"Notes personnelles (tore utilisé, nombre de spires, mesures de ROS)",
+"Личные заметки (использованный тороид, количество витков, измерения КСВ)"
+],
+"a1e20717e56e": [
+"Émet (mode SetPTT : CLASSIC ou ONEPUSH). PTT + SK2 : tonalité 1750 Hz. PTT + touche : DTMF",
+"Передаёт (режим SetPTT: CLASSIC или ONEPUSH). PTT + SK2: тон 1750 Гц. PTT + клавиша: DTMF"
+],
+"a1e79b0064ca": [
+"Long 1",
+"Long 1"
+],
+"a1ea048875b1": [
+"2,5 · 5 · 10 · 15 MHz",
+"2,5 · 5 · 10 · 15 MHz"
+],
+"a1ee7959af7c": [
+"BPSK",
+"BPSK"
+],
+"a1fa0a08b1ab": [
+"Fréquence exacte",
+"Точная частота"
+],
+"a208aefd7e2a": [
+"UV-K1 + Yagi portative ; Doppler ±10 kHz",
+"UV-K1 + портативная Yagi; Доплер ±10 кГц"
+],
+"a2092f63a2f9": [
+"432",
+"432"
+],
+"a2159eec5729": [
+"Lithium-ion (18650, pack de la radio)",
+"Литий-ионная (18650, батарея рации)"
+],
+"a21e5088519f": [
+"PVC, bois traité ou boîtier plastique ; point d'alimentation au centre",
+"ПВХ, обработанное дерево или пластиковый корпус; точка питания в центре"
+],
+"a224b5219249": [
+"Reçoit et parcourt les messages POCSAG 512 et 1200 bauds, avec conservation des seules tonalités en option (fiche 46)",
+"Принимает и просматривает сообщения POCSAG 512 и 1200 Бод, с опцией сохранять только тональные (лист 46)"
+],
+"a2256075c57e": [
+"CWvol",
+"CWvol"
+],
+"a226128df2e1": [
+"<b>Heure</b> : le module sort aussi un top à la seconde (PPS), utilisé pour caler une horloge ou un ordinateur.",
+"<b>Время</b>: модуль выдаёт также секундную метку (PPS), которая служит для синхронизации часов или компьютера."
+],
+"a22697a81c1f": [
+"À la première installation de Sonic, il est conseillé de faire un RESET ALL avec PTT + SK2 à l'allumage.",
+"При первой установке Sonic советуют сделать RESET ALL через PTT + SK2 при включении."
+],
+"a239107ef28f": [
+"Versions",
+"Версии"
+],
+"a23a6cddcc09": [
+"4. Souder la carte de modification (selon la version A ou B)",
+"4. Припаять плату модификации (в зависимости от версии A или B)"
+],
+"a23bcc23a92f": [
+"Dans les paramètres du scanner : saute les fréquences en mémoire en BAND et RANGE (touche 7), tolérance de ±0 à 25 kHz.",
+"В параметрах сканера: пропускает частоты из памяти в BAND и RANGE (клавиша 7), допуск от ±0 до 25 кГц."
+],
+"a255608b4f64": [
+"CLIENT_BASE",
+"CLIENT_BASE"
+],
+"a275f3107a5e": [
+"Coupe la commande automatique de gain du micro.",
+"Отключает автоматическую регулировку усиления микрофона."
+],
+"a2833eee4dca": [
+"Jamais de chargeur pour batterie au plomb : 14,4 V font 4,8 V par cellule, surcharge et risque d'incendie",
+"Никогда не используй зарядное устройство для свинцовых батарей: 14,4 В дают 4,8 В на элемент, перезаряд и риск пожара"
+],
+"a28b24e9aa66": [
+"L'ATS Mini est un récepteur, pas un émetteur : il rejoint la fiche DIY13 comme montage DIY, sans soudure.",
+"ATS Mini — приёмник, а не передатчик: он дополняет лист DIY13 как самоделка без пайки."
+],
+"a29c3f65bea2": [
+"Bande magnétique adhésive dessous pour ne pas glisser",
+"Магнитная клейкая лента снизу, чтобы не скользил"
+],
+"a29e971b5176": [
+"606",
+"606"
+],
+"a2a65a05a4bb": [
+"Contacte le propriétaire pour écarter une fausse alerte, puis engage les secours",
+"Свяжись с владельцем, чтобы исключить ложную тревогу, затем привлекай спасателей"
+],
+"a2ab00c52a2b": [
+"Une voix lointaine qui ondule et résonne (échos sur la surface et le fond)",
+"Далёкий голос, колеблющийся и отражающийся эхом (эхо от поверхности и дна)"
+],
+"a2b2121a8d83": [
+"ILS : glide (UHF)",
+"ILS: глиссадный маяк (UHF)"
+],
+"a2c4db374d96": [
+"Vibrateurs repliés vers le bas, réflecteur fermé.",
+"Вибраторы сложены вниз, рефлектор закрыт."
+],
+"a2d8df64d687": [
+"Long : rétroéclairage. F + : spectre RANGE",
+"Долго: подсветка. F + : спектр RANGE"
+],
+"a2dea452573e": [
+"VOLMET",
+"VOLMET"
+],
+"a2e0c8716282": [
+"FT8CN",
+"FT8CN"
+],
+"a2e6b0951326": [
+"Mode auto : station suivante. Mode manuel : pas de 0,1 MHz, en boucle aux limites de la bande.",
+"Автоматический режим: следующая станция. Ручной режим: шаг 0,1 МГц, по кругу на границах диапазона."
+],
+"a2e908c53ce0": [
+"17. DW",
+"17. DW"
+],
+"a2e928283a6a": [
+"« Squeaky Wheel » : la roue qui grince",
+"«Squeaky Wheel»: скрипучее колесо"
+],
+"a2e9efe909d9": [
+"Fabrication en trois étapes",
+"Изготовление в три этапа"
+],
+"a2ea570cbd27": [
+"Taille du pas de scan : 1 / 7.",
+"Размер шага сканирования: 1 / 7."
+],
+"a2eb3e6e2c5a": [
+"à 19,7 cm derrière les dipôles",
+"на 19,7 см позади диполей"
+],
+"a2ece61fa9a3": [
+"GOGUFW Messenger, entre radios GOGUFW",
+"GOGUFW Messenger, между рациями GOGUFW"
+],
+"a2ef49412c2c": [
+"336.01250 – 336.81250",
+"336.01250 – 336.81250"
+],
+"a2f19fd5b27f": [
+"<b>En bref.</b> Le ciel et la Terre émettent eux-mêmes des ondes radio. Ce ne sont pas des messages : ce sont des <b>bruits naturels</b>, mais chacun a une forme reconnaissable sur le waterfall. Une partie s'entend avec un simple récepteur ondes courtes et un dipôle (le Soleil, Jupiter), une partie demande une parabole et un SDR (l'hydrogène, les pulsars), et la radio naturelle VLF se capte avec un fil, une carte son et beaucoup de calme électrique.",
+"<b>Кратко.</b> Небо и Земля сами излучают радиоволны. Это не сообщения: это <b>природные шумы</b>, но у каждого есть узнаваемая форма на водопаде. Часть слышна простым коротковолновым приёмником и диполем (Солнце, Юпитер), часть требует параболы и SDR (водород, пульсары), а природное радио VLF ловят проводом, звуковой картой и большой электрической тишиной."
+],
+"a307b3c74fb7": [
+"Ton allumé / éteint, vitesse variable",
+"Тон включён / выключен, переменная скорость"
+],
+"a30841bef244": [
+"Archive des fichiers STL pour l'impression 3D : Tripod V3 TarSat_STL.rar. Au bout des tubes-pieds, on met des bouchons en matière caoutchouteuse (il en existe pour les imprimantes 3D). À l'intérieur des pieds rabattables se monte le mécanisme de pression : un manchon fixé à l'extrémité supérieure du tube de 8 mm, une tige métallique de 4 mm filetée M4 aux deux bouts, qui passe à travers lui, le ressort entre le manchon et l'embout, à l'intérieur du tube, l'embout lui-même, et la rotule dans laquelle on insère un écrou M4, mais déjà dans le corps de l'ensemble de pliage du trépied.",
+"Архив с файлами STL для 3D-печати: Tripod V3 TarSat_STL.rar. На концах трубок-ног одеваются заглушки из резиноподобного материала (есть такой для 3D-принтеров). Внутри откидных ног монтируется механизм поджима: из муфты, которая фиксируется с верхнего конца 8-мм трубки, стержня металлического 4 мм с резьбой М4 с обеих сторон, пропущенного через неё, пружины между муфтой и оконечником внутри трубы, оконечника собственно и шарика-шарнира, в который вставляется гайка М4, но уже в корпусе узла складывания штатива."
+],
+"a30b0eebb308": [
+"<b>En bref.</b> <b>UV Studio</b> est l'application web de F4HWN pour l'UV-K1 et l'UV-K5 V3 : <b>armel.github.io/uvstudio</b>. Elle parle directement à la radio par le câble USB (fonction Web Serial du navigateur) : rien à installer, pas de compte, les données restent sur ton ordinateur. Elle complète CHIRP (<a href=\"#7\" color=\"#1A5FB4\"><u>fiche 7</u></a>) : CHIRP gère les canaux, UV Studio gère le programme de la radio, sa calibration et ses applications. Version décrite : <b>2.7.0</b>.",
+"<b>Кратко.</b> <b>UV Studio</b> — веб-приложение F4HWN для UV-K1 и UV-K5 V3: <b>armel.github.io/uvstudio</b>. Оно общается с рацией напрямую через USB-кабель (функция Web Serial браузера): ничего устанавливать, без учётной записи, данные остаются на твоём компьютере. Оно дополняет CHIRP (<a href=\"#7\" color=\"#1A5FB4\"><u>лист 7</u></a>): CHIRP управляет каналами, UV Studio — программой рации, её калибровкой и приложениями. Описанная версия: <b>2.7.0</b>."
+],
+"a30c756940d2": [
+"Beaucoup de câbles USB-C fournis avec des appareils ne font que <b>charger</b> : ils n'ont pas les fils de données. Avec eux, l'ordinateur ne voit rien.",
+"Многие кабели USB-C, поставляемые с устройствами, только <b>заряжают</b>: в них нет проводов данных. С ними компьютер ничего не видит."
+],
+"a30c9f6023db": [
+"Correction de dérive de la clé, en ppm (valeur d'exemple)",
+"Исправление дрейфа донгла в ppm (пример значения)"
+],
+"a31dc33249b7": [
+"<b>LC en parallèle (« circuit bouchon »)</b> : à la résonance, son impédance devient très grande. Placé entre l'antenne et la masse, il laisse partir toutes les fréquences à la masse sauf la bonne, qui reste disponible : c'est l'accord de la radio AM (fiche DIY11) et de l'oscillateur (fiche DIY12).",
+"<b>Параллельный LC («контур-пробка»)</b>: на резонансе его импеданс становится очень большим. Размещённый между антенной и массой, он отводит на массу все частоты, кроме нужной, которая остаётся доступной: это настройка AM-приёмника (лист DIY11) и генератора (лист DIY12)."
+],
+"a320c056cec7": [
+"Touches du choix des listes de scan",
+"Клавиши выбора списков сканирования"
+],
+"a3211d3cd883": [
+"Le saut de fréquence adaptatif évite les canaux occupés par le Wi-Fi. Un appareil BLE se signale sur les trois canaux de publicité ; un scanner de téléphone les écoute et affiche le nom, le type d'appareil et la force du signal (RSSI), ce qui donne une idée très approximative de la distance.",
+"Адаптивная скачкообразная перестройка частоты избегает каналов, занятых Wi-Fi. Устройство BLE объявляет себя на трёх рекламных каналах; сканер телефона слушает их и показывает название, тип устройства и силу сигнала (RSSI), что даёт очень приблизительное представление о расстоянии."
+],
+"a3238582f57c": [
+"<b>4.3.1. Travail en « saisie libre ».</b> La saisie libre n'est liée à aucune bande et ses réglages ne sont pas gardés. Pour régler la fréquence de début du scan, appuie sur 5 : la fenêtre de saisie de la fréquence de début s'ouvre (---------). Tape les MHz, le point avec *, les kHz et les Hz, puis M pour valider. En saisie libre, la fréquence de fin se règle d'elle-même par le pas (1 / 7) et le nombre de pas (2 / 8) ; si l'on essaie de changer la fin par f end, elle s'ajuste au nombre de pas, par multiples de 16/32/64/128. Quand on change la fréquence de début, toute la plage, avec ses réglages de nombre de pas, de pas, de modulation, etc., se déplace vers le nouveau début (par exemple : tu scannais 400 à 401,6 MHz, soit 1,6 MHz, en 128 × 1 pas de 12,5 kHz ; avec 5 → ------- → 510 → M, toute la plage passe de 400-401,6 à 510-511,6, avec tous les autres réglages gardés). Pour changer la modulation, le pas, la bande passante, etc., voir la section 4.1. Pour des bornes exactes, utilise le mode préréglages.",
+"<b>4.3.1. Работа в «свободном вводе».</b> Свободный ввод не привязан ни к какому диапазону, и его настройки не сохраняются. Чтобы задать начальную частоту сканирования, нажми 5: открывается окно ввода начальной частоты (---------). Введи МГц, точку через *, кГц и Гц, затем M, чтобы подтвердить. В свободном вводе конечная частота задаётся сама через шаг (1 / 7) и количество шагов (2 / 8); если попытаться изменить конец через f end, он подстраивается под количество шагов, кратно 16/32/64/128. Когда меняешь начальную частоту, весь промежуток вместе с настройками количества шагов, шага, модуляции и т. д. сдвигается к новому началу (например: ты сканировал 400 - 401,6 МГц, то есть 1,6 МГц, по 128 × 1 шагу 12,5 кГц; через 5 → ------- → 510 → M весь промежуток переходит с 400-401,6 на 510-511,6, со всеми остальными сохранёнными настройками). Чтобы изменить модуляцию, шаг, полосу и т. д., см. раздел 4.1. Для точных границ используй режим пресетов."
+],
+"a327d23d9cc8": [
+"Une application refuse de s'installer",
+"Приложение не устанавливается"
+],
+"a329741bdbbd": [
+"-119",
+"-119"
+],
+"a32d5bae4aee": [
+"<b>Long</b> : analyseur de spectre avec silencieux hybride. <b>F + court</b> : analyseur de spectre qui suit la fréquence du VFO / MR actif.",
+"<b>Долго</b>: анализатор спектра с гибридным squelch. <b>F + коротко</b>: анализатор спектра, следящий за частотой активного VFO / MR."
+],
+"a3372300ef0b": [
+"2. Active le mode développeur : <b>Help → Developer Mode</b>. CHIRP demande à redémarrer : accepte. Une seule fois suffit.",
+"2. Включи режим разработчика: <b>Help → Developer Mode</b>. CHIRP просит перезапуститься: согласись. Достаточно одного раза."
+],
+"a3395c008dc7": [
+"Fading sélectif",
+"Селективные замирания"
+],
+"a33d567ed1dc": [
+"Listes balayées en mode mémoire",
+"Списки, сканируемые в режиме памяти"
+],
+"a3418b68463b": [
+"Le connecteur Grove",
+"Разъём Grove"
+],
+"a343cdc915d8": [
+"Claquement régulier de « pic-vert », souffle haché",
+"Равномерное щёлканье «дятла», рубленый шум"
+],
+"a34702cba43f": [
+"Ce qu'il y a dans la radio : le microcontrôleur, la puce VHF/UHF BK4829 et la puce FM BK1080",
+"Что внутри рации: микроконтроллер, микросхема VHF/UHF BK4829 и FM-микросхема BK1080"
+],
+"a34783b37f2d": [
+"Montage 1 : alimentation 12 V réglable pour la station",
+"Схема 1: регулируемый блок питания 12 В для станции"
+],
+"a348e8f10b68": [
+"<b>Fréquences Monitor et canaux prioritaires.</b> Sur un canal mémoire, F + EXIT crée une copie Monitor dans un emplacement libre, en gardant la liste du canal d'origine ; un second F + EXIT la retire. Le groupe contient 50 fréquences au plus (« MONI FULL »), selon la place libre ; les emplacements de bande ne peuvent pas être ajoutés. Activer MONITOR CH dans les paramètres du scanner pour l'inclure dans les scans. F + 1 à F + 4 attribuent de la même façon le canal affiché à PRICH1 à PRICH4.",
+"<b>Частоты Monitor и приоритетные каналы.</b> На канале памяти F + EXIT создаёт копию Monitor в свободном слоте, сохраняя список исходного канала; второе F + EXIT её убирает. Группа содержит не более 50 частот («MONI FULL»), в зависимости от свободного места; слоты диапазонов добавить нельзя. Включи MONITOR CH в параметрах сканера, чтобы включить её в сканирование. F + 1 - F + 4 так же назначают показанный канал PRICH1 - PRICH4."
+],
+"a3520e92668e": [
+"25 kHz",
+"25 kHz"
+],
+"a35639ad5868": [
+"1836,6",
+"1836,6"
+],
+"a357cbfc09f5": [
+"Poignée",
+"Ручка"
+],
+"a36a6718f545": [
+"G",
+"G"
+],
+"a36bca59e92e": [
+"MIC AGC DISABLE",
+"MIC AGC DISABLE"
+],
+"a37654ed6ed3": [
+"9400 - 9900",
+"9400 - 9900"
+],
+"a376b1c22829": [
+"Liste établie d'après les montages classiques de radioamateurs : vérifie les références et les nombres de spires avant de souder, et contrôle le résultat à l'analyseur.",
+"Список составлен по классическим радиолюбительским конструкциям: проверь обозначения и количество витков перед пайкой и проконтролируй результат анализатором."
+],
+"a3838e795ae1": [
+"Bloc (anglais)",
+"Блок (на английском)"
+],
+"a389bb59eb2a": [
+"<b>2.</b> <b>Où</b> : position (coordonnées, ou repère connu : route, point kilométrique, lieu-dit) et, si possible, ta position GPS (fiche 27).",
+"<b>2.</b> <b>Где</b>: расположение (координаты или известный ориентир: дорога, километровый столб, урочище) и, если возможно, твоя позиция GPS (лист 27)."
+],
+"a38a155fdb81": [
+"NRZI, bit-stuffing, fanions 0x7E, CRC-16 (FCS)",
+"NRZI, bit-stuffing, флаги 0x7E, CRC-16 (FCS)"
+],
+"a38e4f507e89": [
+"A, nouvelle : K1-V9.0 et après",
+"A, новая: K1-V9.0 и более поздние"
+],
+"a39955a27173": [
+"Un modem plus rapide que le paquet pour envoyer des pièces jointes et des cartes",
+"Модем, быстрее пакета, чтобы отправлять вложения и карты"
+],
+"a39fd7e36956": [
+"Pas de phonie. Puissance réduite",
+"Без телефонии. Сниженная мощность"
+],
+"a3b208ef58d3": [
+"MSK144",
+"MSK144"
+],
+"a3b4a1f7affb": [
+"<b>En bref.</b> Le <b>firmware</b> est le programme qui fait fonctionner la radio : menus, écran, réception, émission. Le changer s'appelle <b>flasher</b>. L'UV-K1 et l'UV-K5 V3 acceptent des firmwares libres, écrits par des radioamateurs, qui ajoutent un analyseur de spectre, des modes d'écoute, la HF avec le module Si4732 et des applications. Cette fiche aide à choisir ; la procédure complète est dans la fiche K03 et chaque firmware a sa fiche (K08 à K14).",
+"<b>Кратко.</b> <b>Прошивка</b> — программа, которая заставляет рацию работать: меню, экран, приём, передача. Её замена называется <b>прошивкой</b> (процесс). UV-K1 и UV-K5 V3 принимают свободные прошивки, написанные радиолюбителями, которые добавляют анализатор спектра, режимы прослушивания, HF с модулем Si4732 и приложения. Этот лист помогает выбрать; полная процедура — на листе K03, а у каждой прошивки свой лист (K08 - K14)."
+],
+"a3b6b8ad14e4": [
+"<b>Ce qui marche sans réseau</b> : écran en direct, clavier virtuel, journal RF, flashage d'un fichier <b>.bin</b>, emplacements du multiboot (fichiers .bin), installation d'applications à partir d'un fichier <b>.app</b>, sauvegarde et restauration de la calibration (<b>.dat</b>), logo de démarrage.",
+"<b>Что работает без сети</b>: живой экран, виртуальная клавиатура, журнал RF, прошивка файла <b>.bin</b>, слоты multiboot (файлы .bin), установка приложений из файла <b>.app</b>, резервное копирование и восстановление калибровки (<b>.dat</b>), логотип запуска."
+],
+"a3bada54a3a9": [
+"BandScan",
+"BandScan"
+],
+"a3c3047db1e3": [
+"<font size=\"6\">SOH</font> <font size=\"5.6\" color=\"#6B6B7B\">1</font>",
+"<font size=\"6\">SOH</font> <font size=\"5.6\" color=\"#6B6B7B\">1</font>"
+],
+"a3c6d57b123a": [
+"Longue portée, peu de puissance, matériel à petit prix (ESP32 + SX126x). Indicatif obligatoire. Ni l'UV-K1 ni l'oreille ne comprennent le LoRa : il faut un module LoRa",
+"Большая дальность, малая мощность, недорогое оборудование (ESP32 + SX126x). Позывной обязателен. Ни UV-K1, ни ухо не понимают LoRa: нужен модуль LoRa"
+],
+"a3c8b9aa96ad": [
+"bipeurs des secours néerlandais, protocole FLEX : application communautaire FLEX RX (fiche K16)",
+"пейджеры нидерландских спасательных служб, протокол FLEX: приложение сообщества FLEX RX (лист K16)"
+],
+"a3c912b2539a": [
+"82 A0 A4 A6 40 40 60",
+"82 A0 A4 A6 40 40 60"
+],
+"a3c95e6413d7": [
+"032",
+"032"
+],
+"a3ca35eb2956": [
+"Appel sélectif numérique (UIT-R M.493) et avis aux navigateurs : signal, codes, réglages",
+"Цифровой избирательный вызов (МСЭ-R M.493) и сообщения мореплавателям: сигнал, коды, настройка"
+],
+"a3cc9e643516": [
+"Verrouille ou déverrouille le clavier de l'application",
+"Блокирует или разблокирует клавиатуру приложения"
+],
+"a3ce890f887f": [
+"Décodent la télémétrie des radiosondes Meteomodem M10 et M20 et Vaisala RS41 : position, mouvement, et selon le modèle température, humidité, pile (fiche 22)",
+"Декодируют телеметрию радиозондов Meteomodem M10 и M20 и Vaisala RS41: позиция, движение и, в зависимости от модели, температура, влажность, батарея (лист 22)"
+],
+"a3d3ae04c4a5": [
+"Condensateur d'antiparasitage, ferrite",
+"Помехоподавляющий конденсатор, феррит"
+],
+"a3df9cd2dd19": [
+"Dimensions indicatives : une Yagi ou une QFH se règle au millimètre. Fie-toi à un plan publié et vérifie le résultat à l'analyseur.",
+"Ориентировочные размеры: Yagi или QFH настраиваются с точностью до миллиметра. Опирайся на опубликованный чертёж и проверь результат анализатором."
+],
+"a3e169b86219": [
+"5 · 10 · 15 MHz",
+"5 · 10 · 15 MHz"
+],
+"a3e3f60f1edc": [
+"<b>3. Contrôle</b> au multimètre : aucun court-circuit entre les contacts d'une même fiche, ni entre les deux fiches (sauf par le module).",
+"<b>3. Проверка</b> мультиметром: никакого короткого замыкания между контактами одного штекера и между двумя штекерами (кроме как через модуль)."
+],
+"a3e4b641cff0": [
+"Module Si4732 (avec quartz de 32,768 kHz)",
+"Модуль Si4732 (с кварцем 32,768 кГц)"
+],
+"a3e5f3c62891": [
+"1860",
+"1860"
+],
+"a3e7469b1f87": [
+"Sources : manuel F4HWN en français, pages « Analyseur de spectre » et « Scan » (armel.github.io) ; README d'egzumer (spectre de fagci, F + 5) ; Wikipédia, « Spectrum analyzer » (analyseur à balayage et analyseur FFT). Voir aussi les fiches K08 (Fusion), 3 (clé SDR) et 19 (rtl_433).",
+"Источники: руководство F4HWN на французском, страницы «Analyseur de spectre» и «Scan» (armel.github.io); README egzumer (спектр fagci, F + 5); Википедия, «Spectrum analyzer» (анализатор с развёрткой и FFT-анализатор). См. также листы K08 (Fusion), 3 (SDR-донгл) и 19 (rtl_433)."
+],
+"a3ee5cd4876e": [
+"EXIT : enregistrer et quitter",
+"EXIT: сохранить и выйти"
+],
+"a3f4409d7548": [
+"Ce que c'est",
+"Что это"
+],
+"a3f493d5e5be": [
+"<a href=\"#5\" color=\"#1A5FB4\"><u>5</u></a>, <a href=\"#43\" color=\"#1A5FB4\"><u>43</u></a>",
+"<a href=\"#5\" color=\"#1A5FB4\"><u>5</u></a>, <a href=\"#43\" color=\"#1A5FB4\"><u>43</u></a>"
+],
+"a3f4bc5cfd6e": [
+"C4FM, IMBE ou AMBE+2",
+"C4FM, IMBE или AMBE+2"
+],
+"a3f6b6b52e39": [
+"1,91 m",
+"1,91 m"
+],
+"a3ff59f79326": [
+"Aucun port proposé",
+"Не предложено ни одного порта"
 ]
 }
