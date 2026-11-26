@@ -7918,5 +7918,445 @@
 "2b2716a4de5e": [
 "Menu SCAN, réglages des scans VFO, désormais indépendants du Spectre : NoiLvOf (niveau de bruit qui ferme la réception) ; MaxRX (durée maximale d'écoute d'une émission avant de reprendre le scan) ; RxHold (temps passé sur la fréquence après la fin du signal) ; ScanPS (sommeil du récepteur entre deux passages).",
 "Меню SCAN, настройки сканирований VFO, теперь независимые от Спектра: NoiLvOf (уровень шума, выключающий приём); MaxRX (максимальная длительность прослушивания передачи перед возвратом к сканированию); RxHold (время, проведённое на частоте после окончания сигнала); ScanPS (сон приёмника между двумя проходами)."
+],
+"2b2744e92742": [
+"2 + 2",
+"2 + 2"
+],
+"2b2d51812ca5": [
+"SSTV",
+"SSTV"
+],
+"2b2d83a99346": [
+"OFF, 1 min à 2 h",
+"OFF, 1 мин - 2 ч"
+],
+"2b353bdcda13": [
+"Entrée précédente ou suivante ; la fréquence de l'entrée choisie est verrouillée automatiquement.",
+"Предыдущая или следующая запись; частота выбранной записи автоматически блокируется."
+],
+"2b3b4a728fa2": [
+"Hong Kong (arrêtée)",
+"Гонконг (прекращено)"
+],
+"2b41a479ac2f": [
+"Pour approfondir : résonance (fiche 53), résistances (fiche 56), condensateurs (fiche 57), bobines (fiche 58).",
+"Чтобы углубиться: резонанс (лист 53), резисторы (лист 56), конденсаторы (лист 57), катушки (лист 58)."
+],
+"2b4b02900f7c": [
+"Porte ET (AND)",
+"Вентиль И (AND)"
+],
+"2b4e797c542e": [
+"« Описание прошивки KARINA (autumn rain) », version du 21.08.2026 (le numéro de version est le jour et le mois de sortie), 32 pages, en russe. Une version anglaise est aussi dans le dépôt.",
+"«Описание прошивки KARINA (autumn rain)», версия от 21.08.2026 (номер версии — день и месяц выхода), 32 страницы, на русском. В репозитории есть и английская версия."
+],
+"2b596546bb0f": [
+"145,825 MHz",
+"145,825 MHz"
+],
+"2b5d11d93810": [
+"7,1 MHz : 142,5 / 7,1 = 20,1 m (2 × 10,0 m)",
+"7,1 МГц: 142,5 / 7,1 = 20,1 м (2 × 10,0 м)"
+],
+"2b5d8b9a1f73": [
+"Application d'analyse Wi-Fi, ou analyseur sur ordinateur",
+"Приложение для анализа Wi-Fi или анализатор на компьютере"
+],
+"2b6600bdb13b": [
+"Avant tout flashage",
+"Перед любой прошивкой"
+],
+"2b6eb07584a7": [
+"SOS",
+"SOS"
+],
+"2b71154623bb": [
+"Des clics réguliers, un par seconde, qui s'accélèrent en grincement près d'une proie ; des « codas » rythmées entre individus",
+"Регулярные щелчки, один в секунду, ускоряющиеся до скрипа вблизи добычи; ритмичные «коды» между особями"
+],
+"2b731caa49a0": [
+"<b>POCSAG Scan</b> : messages de bipeurs (1200 / 512 bauds) sur la liste mémoire POCSAG, journal dans l'Historique (Falcon 4.0)",
+"<b>POCSAG Scan</b>: сообщения пейджеров (1200 / 512 Бод) из списка памяти POCSAG, журнал в Истории (Falcon 4.0)"
+],
+"2b81989d2f28": [
+"Risque",
+"Риск"
+],
+"2b866fc6579c": [
+"Tout déconnecter",
+"Отсоединить всё"
+],
+"2b90839d6bba": [
+"Taille",
+"Размер"
+],
+"2b942009bc46": [
+"YB",
+"YB"
+],
+"2b9665e667f6": [
+"Le VOR : le radiophare omnidirectionnel",
+"VOR: всенаправленный радиомаяк"
+],
+"2b97a12eaa5a": [
+"Radars et sondeurs en ondes courtes",
+"Радары и эхолоты на коротких волнах"
+],
+"2b9a845144fa": [
+"PMR446 ou CB",
+"PMR446 или CB"
+],
+"2ba89da805de": [
+"VHF à UHF",
+"От VHF до UHF"
+],
+"2bbcf5a1f32e": [
+"<font name=\"DVM\">x3</font>",
+"<font name=\"DVM\">x3</font>"
+],
+"2bc1b84ac146": [
+"Courte rafale numérique à la fin d'une phrase",
+"Короткий цифровой пакет в конце фразы"
+],
+"2bc5a5f0f49f": [
+"Symboles électroniques, lire un schéma, repères R C L D Q",
+"Электронные символы, чтение схемы, обозначения R C L D Q"
+],
+"2bca689fb02c": [
+"L'ensemble d'élévation, lui, s'assemble assez simplement : il faut 1 vis à tête hexagonale M6 × 45, un écrou M6 qui se place dans le collier qui entoure et tient le tube-boom de l'antenne, et 2 vis à tête Torx, qui serrent ce collier sur le tube-boom. Leurs écrous se placent dans des logements prévus dans le collier, comme pour les vis M4. Il faut aussi y insérer de l'intérieur le boulon M6. On le passe par la pièce verte (le corps), dans le trou central, et la molette papillon a un logement pour l'écrou M6. Comment tout s'assemble et fonctionne n'est pas difficile à deviner. Le corps (vert) a aussi une place pour visser la bague d'adaptation pour trépied photo.",
+"Узел же элевации собирается довольно просто: там нужен 1 винт с шестигранной головкой М6 × 45, гайка М6, которая вставляется в хомут, обхватывающий и держащий бум-трубу антенны, и 2 винта с головкой под ключ торкс, которые зажимают этот хомут на трубе-буме. Гайки для них вставляются в специальные углубления в хомуте, как и для винтов М4. Там же надо вставить изнутри болт М6. Его пропускаем через зелёную деталь (корпус) — центральное отверстие, а в ручке-барашке сделано углубление под гайку М6. Как всё это собирается и работает, догадаться несложно. Также в корпусе (зелёном) есть место для вкручивания переходной муфты под фотоштатив."
+],
+"2bceaf5335e3": [
+"Flasher un programme tout fait",
+"Прошить готовую программу"
+],
+"2bdf795d48aa": [
+"<b>La loi.</b> Comme pour l'ACARS, écouter est toléré, mais le contenu des messages relève du secret des correspondances : ne publie ni ne partage ce que tu décodes, à part les positions déjà publiques.",
+"<b>Закон.</b> Как и для ACARS, слушать допускается, но содержимое сообщений охраняется тайной переписки: не публикуй и не распространяй то, что декодируешь, кроме уже публичных позиций."
+],
+"2be04a3f7112": [
+"Bobine (self)",
+"Катушка (дроссель)"
+],
+"2bef877637dd": [
+"4 : décalage à zéro",
+"4: сброс сдвига"
+],
+"2bf1beb16990": [
+"Libres : celui d'origine et des variantes plus complètes (par exemple celui de DiSlord pour les modèles H et H4), mises à jour par USB",
+"Свободные: оригинальная и более полные варианты (например, от DiSlord для моделей H и H4), обновление через USB"
+],
+"2bf1e319e7ea": [
+"555 mm",
+"555 mm"
+],
+"2bfdd4094a17": [
+"Condensateur",
+"Конденсатор"
+],
+"2bff130798a6": [
+"F : réception",
+"F: приём"
+],
+"2c01d90304c6": [
+"Cas spéciaux : ATAK, retrouver un appareil, discrétion",
+"Особые случаи: ATAK, найти устройство, незаметность"
+],
+"2c0200cfd1b1": [
+"Sous-ton analogique en émission : s'il est activé, la radio émet ce ton (en FM seulement).",
+"Аналоговый субтон на передачу: если он включён, рация передаёт этот тон (только в FM)."
+],
+"2c0e9806eb54": [
+"<font name=\"DVM\">7</font>",
+"<font name=\"DVM\">7</font>"
+],
+"2c1837ba67ae": [
+"<b><font name=\"DVM\">j</font></b> <font size=\"5.6\" color=\"#6B6B7B\">106</font>",
+"<b><font name=\"DVM\">j</font></b> <font size=\"5.6\" color=\"#6B6B7B\">106</font>"
+],
+"2c1a1104f4eb": [
+"Tout savoir sur ma UV-K1 ou ma UV-K5 V3 (annexe)",
+"Всё о моей UV-K1 или UV-K5 V3 (приложение)"
+],
+"2c1f2ae9400b": [
+"6 novembre 2026",
+"6 ноября 2026"
+],
+"2c253e505cc2": [
+"18 100,15",
+"18 100,15"
+],
+"2c2bcfbcad94": [
+"Lampe (modes ON, SOS, BEACON réglés dans le menu LIGHT).",
+"Фонарик (режимы ON, SOS, BEACON задаются в меню LIGHT)."
+],
+"2c2cc3ca4ca1": [
+"<b>Déjà dans le ZIP du livre</b> : dossier <b>Kit/UVStudio</b>, UV Studio 2.7.0 de F4HWN, avec sa licence Apache 2.0 (fichiers LICENSE et NOTICE) : tu peux le copier et le donner. Seuls les firmwares et le logo d'usine de Quansheng (dossier assets/factory), qui ne sont pas libres, en sont retirés : la remise en état d'usine (Factory reset) demande la version en ligne. Pour une version plus récente : le dossier <b>uvstudio</b> du dépôt github.com/armel/armel.github.io (bouton Code, puis Download ZIP, et garder seulement ce dossier), ou la page armel.github.io/uvstudio.",
+"<b>Уже в ZIP книги</b>: папка <b>Kit/UVStudio</b>, UV Studio 2.7.0 от F4HWN, с лицензией Apache 2.0 (файлы LICENSE и NOTICE): его можно копировать и передавать. Удалены только заводские прошивки и логотип Quansheng (папка assets/factory), которые не являются свободными: восстановление заводского состояния (Factory reset) требует онлайн-версии. Чтобы получить более новую версию: папка <b>uvstudio</b> репозитория github.com/armel/armel.github.io (кнопка Code, затем Download ZIP, и оставь только эту папку) или страница armel.github.io/uvstudio."
+],
+"2c36f951a7a8": [
+"Mauvaise bande latérale (USB / LSB) ou réglage de fréquence décalé : accorder finement",
+"Неправильная боковая полоса (USB / LSB) или сдвинутая настройка частоты: точно подстрой"
+],
+"2c4d13a26f5c": [
+"Sauvegarde et restauration de la calibration. À n'utiliser qu'avec la même radio.",
+"Резервное копирование и восстановление калибровки. Использовать только с той же рацией."
+],
+"2c4d36e49f74": [
+"Verrouillage automatique du clavier après un délai.",
+"Автоматическая блокировка клавиатуры после задержки."
+],
+"2c5686c2c762": [
+"Schéma des pièces mécaniques de l'antenne",
+"Схема механических деталей антенны"
+],
+"2c5cde50d5fc": [
+"Cellules",
+"Элементы"
+],
+"2c5f94235af0": [
+"Ce qu'on peut écouter",
+"Что можно слушать"
+],
+"2c6803bcd760": [
+"Rétroéclairage en émission / réception : OFF, TX, RX, TX+RX.",
+"Подсветка при передаче / приёме: OFF, TX, RX, TX+RX."
+],
+"2c689f51f4bf": [
+"24,7 MHz",
+"24,7 MHz"
+],
+"2c7420d1e331": [
+"Horaire de veille",
+"Расписание дежурства"
+],
+"2c744fec60c2": [
+"Déplace la fenêtre en fréquence. Pendant une réception : arrête l'écoute et reprend le balayage dans ce sens. Sur l'UV-K1, ce sont LEFT / RIGHT selon SetNav",
+"Сдвигает окно по частоте. При приёме: останавливает прослушивание и возобновляет сканирование в этом направлении. На UV-K1 это LEFT / RIGHT в зависимости от SetNav"
+],
+"2c747915786a": [
+"121,5 / 243",
+"121,5 / 243"
+],
+"2c76cf360982": [
+"2300 - 2495",
+"2300 - 2495"
+],
+"2c797e0b6409": [
+"fusion-community : SMS for fun 2.3 (messages texte entre radios) et Sonde DFM17 0.1 (radiosondes Graw DFM17 et DFM09). Falcon 4.0.0 republié : dans le menu des applications, le numéro choisit directement l'application. Pack de Dim0s : Falcon 4.0.0, SMS for fun et Sonde DFM17 ; deltafw, selon le pack, n'évoluera plus : l'auteur prépare un nouveau firmware, écrit en Rust. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina",
+"fusion-community: SMS for fun 2.3 (текстовые сообщения между рациями) и Sonde DFM17 0.1 (радиозонды Graw DFM17 и DFM09). Falcon 4.0.0 переиздан: в меню приложений номер сразу выбирает приложение. Пакет Dim0s: Falcon 4.0.0, SMS for fun и Sonde DFM17; deltafw, по сведениям пакета, больше не будет развиваться: автор готовит новую прошивку, написанную на Rust. Ничего нового для UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina"
+],
+"2c820c69144c": [
+"Sursauts L : vagues de souffle de quelques secondes, comme le ressac ; sursauts S : crépitement de « pop-corn », des millisecondes",
+"Всплески L: волны шума по несколько секунд, как прибой; всплески S: треск «попкорна», миллисекунды"
+],
+"2c90036941b7": [
+"Modifie l'indicatif et les messages utilisés par CW Mem",
+"Меняет позывной и сообщения, которые использует CW Mem"
+],
+"2c9983253aa3": [
+"Fournitures",
+"Расходные материалы"
+],
+"2c9ea74a7bcb": [
+"2,4 kΩ",
+"2,4 kΩ"
+],
+"2ca229c17391": [
+"BPSK, environ 927 kbit/s (le GRB sur 1686,6 MHz est en DVB-S2)",
+"BPSK, около 927 кбит/с (GRB на 1686,6 МГц в DVB-S2)"
+],
+"2ca57bd6d4db": [
+"sans lui : écoute d'une balise ou d'un signal connu",
+"без него: прослушивание маяка или известного сигнала"
+],
+"2ca7120f8aaf": [
+"HL",
+"HL"
+],
+"2cb296372b12": [
+"FSK 100 baud, décalage 170 Hz, en LSB ou USB selon le décodeur (SITOR-B, mode FEC)",
+"FSK 100 Бод, разнос 170 Гц, в LSB или USB в зависимости от декодера (SITOR-B, режим FEC)"
+],
+"2cb71132c6cd": [
+"Bascule mode fréquence ↔ mode mémoire.",
+"Переключает режим частоты ↔ режим памяти."
+],
+"2cbc91431bdc": [
+"Sauvegarde faite avec UV Studio",
+"Резервная копия, сделанная через UV Studio"
+],
+"2cc734142bb4": [
+"Un signal étroit et fort, reçu pendant 72 s par le radiotélescope Big Ear (Ohio) et jamais revu",
+"Узкий и сильный сигнал, принятый в течение 72 с радиотелескопом Big Ear (Огайо), который больше никогда не повторился"
+],
+"2ccfba8cf28c": [
+"canaux Wi-Fi 2,4 GHz en Europe",
+"каналы Wi-Fi 2,4 ГГц в Европе"
+],
+"2cd6a7ba9587": [
+"Manuel Sonic (Robby69400)",
+"Руководство Sonic (Robby69400)"
+],
+"2cd845399ebc": [
+"SI",
+"SI"
+],
+"2cd9a57ca1bb": [
+"Boîtier plastique ou bois, avec papier isolant entre les cellules",
+"Пластиковый или деревянный корпус, с изоляционной бумагой между элементами"
+],
+"2cdc789bc9ef": [
+"Perte de retour en dB : plus le creux est profond, mieux c'est",
+"Обратные потери в дБ: чем глубже провал, тем лучше"
+],
+"2cf7e502de67": [
+"Remet le décalage à zéro.",
+"Сбрасывает сдвиг в ноль."
+],
+"2cf8a9671fb9": [
+"Fréquences de travail",
+"Рабочие частоты"
+],
+"2cf95b5c10a0": [
+"<b>Ordinateur</b> : SDR++ ou SDRangel pour écouter et voir le spectre, SatDump pour les satellites météo, plus les décodeurs des fiches 15 (ADS-B), 14 (ACARS), 16 (AIS), 18 (radiosondes), 19 (rtl_433).",
+"<b>Компьютер</b>: SDR++ или SDRangel, чтобы слушать и видеть спектр, SatDump для метеоспутников, а также декодеры с листов 15 (ADS-B), 14 (ACARS), 16 (AIS), 18 (радиозонды), 19 (rtl_433)."
+],
+"2cff149a3d70": [
+"USB. Secondaire",
+"USB. Второстепенный"
+],
+"2d04135858e3": [
+"F6 · F7 · F8",
+"F6 · F7 · F8"
+],
+"2d09bb5b8008": [
+"le nom lui-même",
+"само название"
+],
+"2d0b9c15c79b": [
+"Durée maximale d'écoute d'un signal (en secondes) ; ensuite le balayage continue.",
+"Максимальная длительность прослушивания сигнала (в секундах); затем сканирование продолжается."
+],
+"2d0da2ee20e7": [
+"WIDE NARROW",
+"WIDE NARROW"
+],
+"2d0e99f3b76c": [
+"Toute radio aux caractéristiques équivalentes peut aussi servir pour l'écoute de base. Deux annexes, à la fin de ce fichier, le complètent : UV-K1 / UV-K5 V3 et Manuels (firmwares et tutoriels).",
+"Для базового прослушивания подойдёт и любая рация с равноценными характеристиками. Её дополняют два приложения в конце этого файла: UV-K1 / UV-K5 V3 и Руководства (прошивки и туториалы)."
+],
+"2d14ab97cc3d": [
+";",
+";"
+],
+"2d174e42ed19": [
+"Bandes broadcast",
+"Диапазоны вещания"
+],
+"2d1e0818561a": [
+"Référence des touches",
+"Справочник клавиш"
+],
+"2d2c775dbcc0": [
+"NOSIG",
+"NOSIG"
+],
+"2d2e25a78fd0": [
+"051",
+"051"
+],
+"2d32be6947f6": [
+"Applications overlay de Fusion (lanceur F + 7, liste, pavés)",
+"Приложения overlay от Fusion (лаунчер F + 7, список, блоки)"
+],
+"2d3fbcffe8a4": [
+"510",
+"510"
+],
+"2d47ce47de04": [
+"Sifflements qui montent et descendent (chaque dauphin a le sien) ; cris pulsés de l'orque, avec un saut de hauteur",
+"Свисты, поднимающиеся и опускающиеся (у каждого дельфина свой); пульсовые крики косатки, со скачком высоты тона"
+],
+"2d4967cedf59": [
+"Sous-ton CTCSS émis : la radio émet ce sous-ton. FM seulement.",
+"Субтон CTCSS на передачу: рация передаёт этот субтон. Только FM."
+],
+"2d4fb742c422": [
+"Radio multibande : AM, ondes courtes, BLU et CW",
+"Многодиапазонное радио: AM, короткие волны, SSB и CW"
+],
+"2d50c30a6994": [
+"POCSAG : les messageurs",
+"POCSAG: пейджеры"
+],
+"2d58a5484a7d": [
+"Régulateur",
+"Стабилизатор"
+],
+"2d5e22973c65": [
+"jusqu'à 12 A",
+"до 12 А"
+],
+"2d5e24dd9a71": [
+"AM, code horaire BCD",
+"AM, временной код BCD"
+],
+"2d5fd1584fbf": [
+"<a href=\"#23\" color=\"#1A5FB4\"><u>23</u></a>",
+"<a href=\"#23\" color=\"#1A5FB4\"><u>23</u></a>"
+],
+"2d613a05485b": [
+"HD Radio (États-Unis, Mexique), DRM",
+"HD Radio (США, Мексика), DRM"
+],
+"2d675a0aec19": [
+"Convient pour",
+"Подходит для"
+],
+"2d6c3c2733bb": [
+"<b>Les versions avancent vite</b> : ce guide décrit la dernière version publiée au moment de son édition (Fusion 7.0.0 du 18 novembre 2026). UV Studio propose toujours les versions à jour.",
+"<b>Версии быстро меняются</b>: это руководство описывает последнюю версию, опубликованную на момент его издания (Fusion 7.0.0 от 18 ноября 2026). UV Studio всегда предлагает актуальные версии."
+],
+"2d80b8c692d9": [
+"Envoie le code DTMF de début ou de fin d'émission",
+"Отправляет код DTMF в начале или в конце передачи"
+],
+"2d80b955cc04": [
+"× 0,1",
+"× 0,1"
+],
+"2d811598c0b0": [
+"AM : modulation d'amplitude",
+"AM: амплитудная модуляция"
+],
+"2d8264efedd0": [
+"vérifié en ligne (README 3.6.3)",
+"проверено онлайн (README 3.6.3)"
+],
+"2d97ab6861f9": [
+"<b>Mélangeur</b> : un anneau de quatre diodes (1N5711 ou BAT43) sur deux transformateurs à tore de ferrite, ou un transistor / JFET en mélangeur. Le VFO entre sur un accès, l'antenne sur un autre, le son sort du troisième. À contrôler d'après un schéma de référence.",
+"<b>Смеситель</b>: кольцо из четырёх диодов (1N5711 или BAT43) на двух трансформаторах на ферритовых тороидах или транзистор / JFET как смеситель. VFO подаётся на один вход, антенна на другой, звук выходит из третьего. Проверь по эталонной схеме."
+],
+"2d9dceb94637": [
+"Debian, Ubuntu",
+"Debian, Ubuntu"
+],
+"2da600bf9404": [
+"Version",
+"Version"
+],
+"2da644eebe4e": [
+"Un système SBAS ajoute aux satellites de navigation quelques satellites <b>géostationnaires</b> qui diffusent des corrections et un indice de confiance sur la fréquence du GPS L1 (1575,42 MHz). En Europe, c'est <b>EGNOS</b> : la précision passe à environ 1 à 2 m, et l'intégrité du signal est contrôlée, ce qui permet aux avions les approches LPV (fiche 18). Le même principe existe ailleurs : WAAS (États-Unis), MSAS (Japon), GAGAN (Inde). Un récepteur grand public actuel les utilise tout seul, sans réglage.",
+"Система SBAS добавляет к навигационным спутникам несколько <b>геостационарных</b> спутников, которые транслируют поправки и индекс достоверности на частоте GPS L1 (1575,42 МГц). В Европе это <b>EGNOS</b>: точность растёт примерно до 1 - 2 м, а целостность сигнала контролируется, что позволяет самолётам выполнять заходы LPV (лист 18). Тот же принцип существует и в других местах: WAAS (США), MSAS (Япония), GAGAN (Индия). Современный бытовой приёмник использует их сам, без настройки."
+],
+"2db007bafc46": [
+"Un canal surveillé qui reçoit passe sur le VFO actif ; celui qu'il remplace reste dans le cycle de surveillance.",
+"Контролируемый канал, на котором есть приём, переходит на активный VFO; канал, который он заменяет, остаётся в цикле наблюдения."
+],
+"2dc2bc9d825e": [
+"Colle de l'<b>adhésif double face</b> sous la <b>puce Bluetooth</b> de la carte. <b>But</b> : garder la partie radio Bluetooth bien plaquée contre la carte mère, pour éviter les fuites de rayonnement Bluetooth qui créent des parasites.",
+"Наклей <b>двусторонний скотч</b> под <b>микросхему Bluetooth</b> на плате. <b>Цель</b>: держать радиочасть Bluetooth плотно прижатой к материнской плате, чтобы избежать утечек излучения Bluetooth, которые создают помехи."
 ]
 }
