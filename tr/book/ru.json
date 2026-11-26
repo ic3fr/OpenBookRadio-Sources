@@ -10998,5 +10998,445 @@
 "3d2fd67d6a89": [
 "AIS-SART / MOB AIS / EPIRB-AIS",
 "AIS-SART / MOB AIS / EPIRB-AIS"
+],
+"3d31f3684c4a": [
+"FT",
+"FT"
+],
+"3d360a087c2d": [
+"Étalonnage de la tension · type de batterie (calcul du %)",
+"Калибровка напряжения · тип батареи (расчёт %)"
+],
+"3d397f3e071d": [
+"100 mW",
+"100 mW"
+],
+"3d3eec12c9d3": [
+"Pacifique Sud",
+"Южная часть Тихого океана"
+],
+"3d4b2642f681": [
+"Moteur",
+"Двигатель"
+],
+"3d5273f0d2cb": [
+"<b>Spectre</b> très rapide sur une plage, des canaux ou plusieurs bandes, avec une « vue détaillée » qui se cale sur la fréquence active et une liste <b>Loot</b> des fréquences trouvées (4 long), avec liste noire jusqu'à l'arrêt.",
+"Очень быстрый <b>спектр</b> на диапазоне, каналах или нескольких полосах, с «подробным видом», настраивающимся на активную частоту, и списком <b>Loot</b> найденных частот (долгое 4), с чёрным списком до выключения."
+],
+"3d5b56439b3e": [
+"Un seul côté, sans porteuse",
+"Только одна сторона, без несущей"
+],
+"3d613cf2bc3f": [
+"un chiffre hexadécimal (4 bits, un quartet)",
+"шестнадцатеричная цифра (4 бита, тетрада)"
+],
+"3d627d8780a5": [
+"<b>Appel sélectif complet</b> (identifiant ANI, réponse automatique, liste de contacts, comme dans le schéma 2) : <b>il est désactivé dans Fusion et ses éditions</b> (option DTMF calling non compilée). Il existe dans le firmware d'origine de la radio et dans les firmwares compilés avec cette option.",
+"<b>Полный избирательный вызов</b> (идентификатор ANI, автоответ, список контактов, как на схеме 2): <b>в Fusion и его редакциях отключён</b> (опция DTMF calling не скомпилирована). Он есть в оригинальной прошивке рации и в прошивках, скомпилированных с этой опцией."
+],
+"3d665359839b": [
+"Régions 2 et 3 : bandes radioamateur et broadcast (suite)",
+"Регионы 2 и 3: любительские диапазоны и диапазоны вещания (продолжение)"
+],
+"3d679493dd2e": [
+"Une boucle rectangulaire de 232 × 107 mm et une tige de 336 mm, 50 mm en dessous, sur deux supports parallèles : très compacte, elle tient dans un sac.",
+"Прямоугольная петля 232 × 107 мм и стержень 336 мм, на 50 мм ниже, на двух параллельных опорах: очень компактная, помещается в сумку."
+],
+"3d67efe7cd8c": [
+"<b>L'audio</b> : un câble du casque du récepteur vers l'entrée micro (ou une petite carte son USB), ou à défaut le micro de l'ordinateur près du haut-parleur.",
+"<b>Аудио</b>: кабель от выхода наушников приёмника на микрофонный вход (или небольшую USB-звуковую карту), или, за неимением, микрофон компьютера рядом с громкоговорителем."
+],
+"3d6c754ef1ed": [
+"F + : radio FM broadcast",
+"F + : FM-радио вещания"
+],
+"3d70cb34ba44": [
+"Avec deux listes différentes : liste A → Monitor → PRICH1 → … → PRICH4 → liste B → Monitor → PRICH1 → … → PRICH4, puis on recommence. Chaque liste garde sa position.",
+"С двумя разными списками: список A → Monitor → PRICH1 → … → PRICH4 → список B → Monitor → PRICH1 → … → PRICH4, затем снова. Каждый список помнит свою позицию."
+],
+"3d70ec3d1af8": [
+"github.com/spm81 (outil de l'auteur : spm81.github.io/Multi-UVTools) ; pack de Dim0s (Matoz)",
+"github.com/spm81 (инструмент автора: spm81.github.io/Multi-UVTools); пакет Dim0s (Matoz)"
+],
+"3d7c6a9b66d6": [
+"Donne ton identification",
+"Назови свой позывной"
+],
+"3d88a9e88b7b": [
+"SetCfg",
+"SetCfg"
+],
+"3d8a531eeacb": [
+"CJU (boucle et tige)",
+"CJU (петля и стержень)"
+],
+"3d8a816679cb": [
+"Canal d'urgence par convention (fiche 28). Veille non garantie.",
+"Аварийный канал по договорённости (лист 28). Дежурство не гарантировано."
+],
+"3d9fba43ab61": [
+"F puis 0 / FM long",
+"F, затем 0 / долгое FM"
+],
+"3db2f69ba6b5": [
+"Radio dessinée et tactile (fiche K17) ; tableau de bord",
+"Нарисованная сенсорная рация (лист K17); приборная панель"
+],
+"3db529cd41a3": [
+"enregistrement de messages au manipulateur et relecture ;",
+"запись сообщений манипулятором и воспроизведение;"
+],
+"3dbad9342300": [
+"Ces valeurs sont des ordres de grandeur : un wattmètre USB peu cher donne la consommation réelle de chaque appareil.",
+"Эти значения — порядок величин: недорогой USB-ваттметр покажет реальное потребление каждого устройства."
+],
+"3dbd80046d87": [
+"Un jack mâle 3,5 mm et un jack mâle 2,5 mm, stéréo (3 contacts), à souder",
+"Штекер jack 3,5 мм и штекер jack 2,5 мм, стерео (3 контакта), под пайку"
+],
+"3dbe4c62f074": [
+"Modulation FM → AM → USB.",
+"Modulation FM → AM → USB."
+],
+"3dc2f08320f1": [
+"Après une moyenne de quelques minutes, une petite bosse au-dessus du bruit, décalée par le Doppler : on mesure la rotation de la Voie lactée",
+"После усреднения за несколько минут — небольшой горб над шумом, сдвинутый Доплером: так измеряют вращение Млечного Пути"
+],
+"3dc41f7675a1": [
+"Contrepartie",
+"Компромисс"
+],
+"3dc6055aaed5": [
+"MT63-2000 (long)",
+"MT63-2000 (длинный)"
+],
+"3dcc0b434deb": [
+"Radars militaires qui voient au-delà de l'horizon par l'ionosphère, surtout en Russie et en Chine ; ils débordent souvent sur le 40 m et les bandes voisines",
+"Военные радары, видящие за горизонт через ионосферу, в основном в России и Китае; они часто залезают на 40 м и соседние диапазоны"
+],
+"3dd034bb87b9": [
+"Fréquence : environ 470 à 1400 Hz, 700 Hz au milieu",
+"Частота: примерно 470 - 1400 Гц, 700 Гц посередине"
+],
+"3dd2dd69c5ff": [
+"2320,200 MHz (appel SSB)",
+"2320,200 МГц (вызов SSB)"
+],
+"3dddc73aa384": [
+"Clé RTL-SDR (fiche 3). Un filtre 1090 MHz et un amplificateur faible bruit près de l'antenne améliorent la portée (optionnels)",
+"Донгл RTL-SDR (лист 3). Фильтр 1090 МГц и малошумящий усилитель возле антенны увеличивают дальность (необязательно)"
+],
+"3de621c50d4f": [
+"Objet",
+"Объект"
+],
+"3de76750d645": [
+"Bresser 5-en-1, 6-en-1, 7-en-1 (119, 172, 173) ; Fine Offset WS80 et WS90 (213, 244) ; Ecowitt, LaCrosse, TFA",
+"Bresser 5-в-1, 6-в-1, 7-в-1 (119, 172, 173); Fine Offset WS80 и WS90 (213, 244); Ecowitt, LaCrosse, TFA"
+],
+"3deb74565196": [
+"Type",
+"Type"
+],
+"3decbc2a563a": [
+"Afficheur tension + température",
+"Индикатор напряжения + температуры"
+],
+"3dee1a70128f": [
+"Niveau du squelch",
+"Уровень squelch"
+],
+"3def71615d72": [
+"Classe 1 : 100 mW ; classe 2 : 2,5 mW ; classe 3 : 1 mW",
+"Класс 1: 100 мВт; класс 2: 2,5 мВт; класс 3: 1 мВт"
+],
+"3df3ac15f654": [
+"<b>En 2 m</b> (à l'écoute avec l'UV-K en USB) : CW QRP 144,060 · BLU QRP 144,285 · FT4 144,170 · FT8 144,174 · JS8 144,178 · WSPR 144,489 MHz. Sources : qrpedia.com, « QRP Frequencies » (2026), plan de bandes IARU région 1 (CW QRP de 160 à 10 m), QRP ARCI et le Flying Pigs QRP Club (6 m, 2 m, BLU), les listes par défaut de WSJT-X (FT8, FT4, WSPR) et de JS8Call (JS8), et la liste IARU publiée par l'ARAC (PSK31).",
+"<b>На 2 м</b> (на приём с UV-K в USB): CW QRP 144,060 · SSB QRP 144,285 · FT4 144,170 · FT8 144,174 · JS8 144,178 · WSPR 144,489 МГц. Источники: qrpedia.com, «QRP Frequencies» (2026), план диапазонов IARU региона 1 (CW QRP от 160 до 10 м), QRP ARCI и Flying Pigs QRP Club (6 м, 2 м, SSB), стандартные списки WSJT-X (FT8, FT4, WSPR) и JS8Call (JS8), а также список IARU, опубликованный ARAC (PSK31)."
+],
+"3df605049637": [
+"RDS",
+"RDS"
+],
+"3e0a05706472": [
+"Texte dans le waterfall",
+"Текст в водопаде"
+],
+"3e112ab0cc8f": [
+"Crépitement",
+"Треск"
+],
+"3e149c16b06b": [
+"Récepteur FI (Low-IF), PLL / DPLL",
+"Приёмник ПЧ (Low-IF), PLL / DPLL"
+],
+"3e1a64392aad": [
+"<b><font name=\"DVM\">g</font></b> <font size=\"5.6\" color=\"#6B6B7B\">103</font>",
+"<b><font name=\"DVM\">g</font></b> <font size=\"5.6\" color=\"#6B6B7B\">103</font>"
+],
+"3e30d43e35e3": [
+"4. CROSS en mer, ARCC à terre et en vol (en France)",
+"4. CROSS на море, ARCC на суше и в воздухе (во Франции)"
+],
+"3e31eceb8445": [
+"Mode ULTRA WATCH",
+"Режим ULTRA WATCH"
+],
+"3e34ba044e9c": [
+"-58",
+"-58"
+],
+"3e34f370c142": [
+"BatCal · BatTyp",
+"BatCal · BatTyp"
+],
+"3e36d853e1ce": [
+"LOW 1–5, MID ou HIGH (la puissance réelle dépend de la calibration et de la fréquence).",
+"LOW 1–5, MID или HIGH (реальная мощность зависит от калибровки и частоты)."
+],
+"3e3cb7f03584": [
+"114,8",
+"114,8"
+],
+"3e442a98f17e": [
+"Le trépied de la 2e variante.",
+"Штатив 2-го варианта."
+],
+"3e4ba7e7d476": [
+"La phase reste continue aux changements de bit : c'est ce qui définit la MSK et limite l'étalement spectral.",
+"Фаза остаётся непрерывной при смене битов: именно это определяет MSK и ограничивает расширение спектра."
+],
+"3e4dcce7d8b6": [
+"Le récepteur sépare les deux tons par filtrage, mesure leurs amplitudes et en déduit la déviation.",
+"Приёмник разделяет два тона фильтрацией, измеряет их амплитуды и из этого выводит отклонение."
+],
+"3e54fa1f22ca": [
+"La méthode PACE : on ne dépend jamais d'un seul moyen. Les portées sont des ordres de grandeur.",
+"Метод PACE: никогда не зависеть от одного средства. Дальности — порядок величин."
+],
+"3e5cf07eed49": [
+"14 080 (20 m)",
+"14 080 (20 m)"
+],
+"3e6325dd4369": [
+"NORMAL → FREQ LOCK (reste sur la dernière fréquence reçue) → MONITOR (squelch ouvert).",
+"NORMAL → FREQ LOCK (остаётся на последней принятой частоте) → MONITOR (squelch открыт)."
+],
+"3e65b26f94f7": [
+"Mettre à jour le firmware",
+"Обновить прошивку"
+],
+"3e65e0d00335": [
+"P : Principal",
+"P: Основной (Primary)"
+],
+"3e66b44491e2": [
+"Fil demi-onde alimenté par le bout (EFHW)",
+"Полуволновый провод с питанием с конца (EFHW)"
+],
+"3e77151436a2": [
+"À la première utilisation, GOGUFW crée une sauvegarde unique du firmware principal dans l'emplacement 0. N'interromps pas Init Main.",
+"При первом использовании GOGUFW создаёт единственную резервную копию основной прошивки в слоте 0. Не прерывай Init Main."
+],
+"3e78e031f48b": [
+"<b>La loi d'abord.</b> Rappeler ce qui est permis : émettre seulement avec une licence ou sur les bandes libres, pas de chiffrement sur les bandes radioamateur, secret des correspondances pour ce qu'on entend.",
+"<b>Сначала закон.</b> Напомнить, что разрешено: передавать только с лицензией или в диапазонах свободного пользования, никакого шифрования в любительских диапазонах, тайна переписки в отношении услышанного."
+],
+"3e7beae54ff3": [
+"<b>Distance</b> : le signal voyage à la vitesse de la lumière ; en multipliant son retard Δt par c, le récepteur obtient la distance à chaque satellite (environ 70 à 90 ms de trajet).",
+"<b>Расстояние</b>: сигнал идёт со скоростью света; умножив его задержку Δt на c, приёмник получает расстояние до каждого спутника (примерно 70 - 90 мс пути)."
+],
+"3e83e2a88175": [
+"<a href=\"#3\" color=\"#1A5FB4\"><u>3</u></a>",
+"<a href=\"#3\" color=\"#1A5FB4\"><u>3</u></a>"
+],
+"3e84270c02c8": [
+"1N5819, BAT43, 1N5711",
+"1N5819, BAT43, 1N5711"
+],
+"3e87d7ca3543": [
+"UV Studio, en mode DFU",
+"UV Studio, в режиме DFU"
+],
+"3e8a7abc07ef": [
+"D−",
+"D−"
+],
+"3e8a878efdf2": [
+"Courte salve de « bzzz » toutes les quelques minutes",
+"Короткий пакет «бзззз» раз в несколько минут"
+],
+"3e91350eb734": [
+"Le flash ne démarre pas",
+"Прошивка не начинается"
+],
+"3e97c269b87b": [
+"Sifflements (whistlers) (simulation, fiche 6) : des notes qui descendent, une à deux secondes chacune.",
+"Свисты (whistlers) (моделирование, лист 6): спускающиеся ноты, по одной-две секунды каждая."
+],
+"3e9e7819f30a": [
+"Monte d'abord la partie à cristal : antenne, prise de terre, L1, C1, D1, C2 et écouteur directement au bout de D1. Tu dois entendre une station forte, faiblement.",
+"Сначала собери детекторную часть: антенна, заземление, L1, C1, D1, C2 и наушник прямо на конце D1. Ты должен услышать сильную станцию, тихо."
+],
+"3ea1f1c985e5": [
+"manche tenu à la main",
+"ручка, которую держат рукой"
+],
+"3ea2b5145c1b": [
+"————•",
+"————•"
+],
+"3eae84c238e3": [
+"DCS RX / TX",
+"DCS RX / TX"
+],
+"3ebabd327ae5": [
+"Alpha (RSDN-20)",
+"Alpha (РСДН-20)"
+],
+"3ebd26f396e2": [
+"R et X séparés",
+"R и X по отдельности"
+],
+"3ebff613a1d1": [
+"Tous modes 220-222 · signaux faibles 222,000-222,150 · relais FM 222,250-223,380 (entrée) et 223,850-225,000 (sortie)",
+"Все виды 220-222 · слабые сигналы 222,000-222,150 · FM-ретрансляторы 222,250-223,380 (вход) и 223,850-225,000 (выход)"
+],
+"3ec6545d2179": [
+"Selon SetNav : UP / DOWN sur UV-K5 V3, LEFT / RIGHT sur UV-K1 (UP/LEFT et DOWN/RIGHT désignent les touches équivalentes)",
+"В зависимости от SetNav: UP / DOWN на UV-K5 V3, LEFT / RIGHT на UV-K1 (UP/LEFT и DOWN/RIGHT означают равноценные клавиши)"
+],
+"3ec856b9f452": [
+"2 : effacer un canal",
+"2: стереть канал"
+],
+"3ec916c081c5": [
+"silencieux doux AM",
+"мягкий шумоподавитель AM"
+],
+"3ecaef58789a": [
+"<b>Les 16 tons</b> (lettres A à S, sans I, N, O) vont de 312,6 Hz (A) à 1479,1 Hz (S), en progression régulière (environ +11 % par lettre). Sur le waterfall : deux paires de traits courts, l'une sous l'autre.",
+"<b>16 тонов</b> (буквы A - S, без I, N, O) идут от 312,6 Гц (A) до 1479,1 Гц (S) равномерной прогрессией (примерно +11 % на букву). В водопаде: две пары коротких чёрточек, одна под другой."
+],
+"3eccd52c9625": [
+"<b>Balun 1:1 (choke, ou balun de courant)</b> : ne change pas l'impédance, il bloque seulement le courant parasite sur la tresse. C'est le plus utile pour un dipôle.",
+"<b>Балун 1:1 (дроссель, или токовый балун)</b>: не меняет импеданса, только блокирует паразитный ток на оплётке. Самый полезный для диполя."
+],
+"3edba354f078": [
+"<b>Écarter les faux signaux</b> : une fréquence qui « sonne » toujours (bruit d'un ordinateur, harmonique de la radio) s'exclut avec la touche latérale 1.",
+"<b>Отбросить ложные сигналы</b>: частоту, которая всегда «звенит» (шум компьютера, гармоника рации), исключают боковой клавишей 1."
+],
+"3ee1d3e02efe": [
+"Hongrie",
+"Венгрия"
+],
+"3ee1ee08f3b2": [
+"<b>En bref.</b> Le Bluetooth et le Wi-Fi sont les deux liaisons sans licence les plus répandues : ils vivent dans les bandes ISM <b>2,4 GHz</b> (partagées avec le Zigbee, les fours à micro-ondes, les drones...), puis <b>5 GHz</b> et <b>6 GHz</b> pour le Wi-Fi récent. Ni l'UV-K1 ni une clé RTL-SDR classique (limitée vers 1,7 GHz) n'arrivent à ces fréquences : pour les observer, on utilise un téléphone, une carte ESP32, un adaptateur Wi-Fi ou un SDR large bande.",
+"<b>Кратко.</b> Bluetooth и Wi-Fi — две самые распространённые безлицензионные связи: они живут в диапазонах ISM <b>2,4 ГГц</b> (общих с Zigbee, микроволновыми печами, дронами...), а также <b>5 ГГц</b> и <b>6 ГГц</b> для более нового Wi-Fi. Ни UV-K1, ни классический донгл RTL-SDR (ограниченный примерно 1,7 ГГц) не достают до этих частот: чтобы их наблюдать, используют телефон, плату ESP32, Wi-Fi-адаптер или широкополосный SDR."
+],
+"3ee724a0192f": [
+"7090",
+"7090"
+],
+"3ee793da5c7a": [
+"BPSK 1200 symboles/s (600 bit/s)",
+"BPSK 1200 символов/с (600 бит/с)"
+],
+"3ef5802b882d": [
+"AIS 1 : 161,975 MHz (canal 87B) / AIS 2 : 162,025 MHz (canal 88B), l'émetteur alterne entre les deux",
+"AIS 1: 161,975 МГц (канал 87B) / AIS 2: 162,025 МГц (канал 88B), передатчик чередует их"
+],
+"3ef5d9e3ebcc": [
+"Tons",
+"Tons"
+],
+"3ef82938fbb9": [
+"La longueur du tube-boom se décide en introduisant le connecteur avec le « cœur » dans le boom, et en regardant de combien il faut raccourcir le tube pour pouvoir souder les sorties aux lamelles, mais en position « pliée ». On fait ainsi parce que, dans cette position, les sorties sont le plus tendues. Il faut choisir pour obtenir au final ceci :",
+"Длина бума-трубы решается путём вставки разъёма с «сердцем» в бум: смотрим, сколько надо подрезать трубы, чтобы можно было припаять к ламелям выводы, но в положении «сложено». Это делается так потому, что в этом положении выводы находятся в самом вытянутом положении. Выбрать надо так, чтобы в итоге получилось вот так:"
+],
+"3efa98c47177": [
+"LPD433 et bande ISM 433 MHz",
+"LPD433 и диапазон ISM 433 МГц"
+],
+"3eff88ff6ea0": [
+"<b>Dans quel sens lire ?</b> L'anneau de tolérance (or, argent ou marron) est un peu à l'écart des autres. En cas de doute, mesure au multimètre (fiche 61).",
+"<b>В каком направлении читать?</b> Полоска допуска (золотая, серебряная или коричневая) немного отодвинута от других. В случае сомнения измерь мультиметром (лист 61)."
+],
+"3f0503e5ee12": [
+"<b>Les fréquences repères et les fréquences d'urgence</b> sont regroupées une seule fois : détresse et urgences dans la fiche 28, bandes radioamateur dans la fiche 11. Pour classer automatiquement un signal à tons, l'application SigID (fiche 43) ; pour relever la direction d'un émetteur, Sig Finder (fiche 45). Pour un signal inconnu, enregistre quelques secondes d'audio et regarde-les dans un spectrogramme : la forme dessinée aide à trancher (fiche 6).",
+"<b>Ориентировочные и аварийные частоты</b> собраны только один раз: бедствие и чрезвычайные ситуации на листе 28, любительские диапазоны на листе 11. Чтобы автоматически классифицировать тональный сигнал — приложение SigID (лист 43); чтобы определить направление на передатчик — Sig Finder (лист 45). Для неизвестного сигнала запиши несколько секунд аудио и посмотри на них в спектрограмме: нарисованная форма помогает решить (лист 6)."
+],
+"3f0b748b19e3": [
+"OU exclusif (XOR)",
+"Исключающее ИЛИ (XOR)"
+],
+"3f0e043665aa": [
+"5. R_CTCS",
+"5. R_CTCS"
+],
+"3f0f6735b404": [
+"M Long",
+"M Long"
+],
+"3f124f49b911": [
+"433,175 / 433,375 / 433,575 MHz",
+"433,175 / 433,375 / 433,575 MHz"
+],
+"3f171a3711d4": [
+"2400",
+"2400"
+],
+"3f17507e6032": [
+"Bras",
+"Плечо"
+],
+"3f20520681a2": [
+"Réel : un mauvais fichier peut rendre la radio inutilisable",
+"Реальный: неправильный файл может сделать рацию непригодной"
+],
+"3f20ab81566d": [
+"Recevoir et observer l'ILS",
+"Принимать и наблюдать ILS"
+],
+"3f240268fbc7": [
+"Voir le point 22 du manuel de Karina.",
+"См. пункт 22 руководства Karina."
+],
+"3f25e1ec5454": [
+"<b>Ouvrir la radio</b>",
+"<b>Открыть рацию</b>"
+],
+"3f289e8f44ce": [
+"DDM 0,155 (secteur de cap d'environ 5°, réglable de 3° à 6°)",
+"DDM 0,155 (курсовой сектор около 5°, регулируется от 3° до 6°)"
+],
+"3f33810bc855": [
+"Large bande, surtout sous 3 kHz",
+"Широкая полоса, в основном ниже 3 кГц"
+],
+"3f346208c959": [
+"Atlantique Nord",
+"Северная Атлантика"
+],
+"3f397b955864": [
+"446,14375",
+"446,14375"
+],
+"3f3d8367d8fd": [
+"Tester avant de refermer",
+"Проверить перед закрытием"
+],
+"3f460116f45b": [
+"111 + MID + 3 chiffres",
+"111 + MID + 3 цифры"
+],
+"3f5047ab062c": [
+"0 : APRS Edit",
+"0: APRS Edit"
+],
+"3f598a3a49af": [
+"À l'oreille : un « tic-tic » grave et régulier, 2 lignes par seconde, avec des variations de ton selon les zones claires et sombres.",
+"На слух: низкое и равномерное «тик-тик», 2 строки в секунду, с изменением тона в зависимости от светлых и тёмных участков."
 ]
 }
