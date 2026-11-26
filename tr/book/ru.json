@@ -32998,5 +32998,445 @@
 "b66b3a270fb7": [
 "470 - 694 MHz (France)",
 "470 - 694 МГц (Франция)"
+],
+"b66d286de829": [
+"schéma de ce guide",
+"схема этого руководства"
+],
+"b66ddc83d764": [
+"10010",
+"10010"
+],
+"b66f954afd0c": [
+"GOGUFW-v3.6.3.bin (une seule image pour le flashage direct et le multiboot), module CHIRP Gogufw_3.6.3_chirp_module.py (1024 mémoires), Apps.zip (FMVFO.app et FMMemory.app pour la radio FM, à installer toutes les deux, et Search.app pour la recherche de fréquence et de ton, F + 4 / F + *), ACARS-APRS-Apps.zip (ACARS RX GOGU 0.2, APRS Edit 1.2, APRS RX 1.0, APRS TX 1.7, APRS Digi 0.2).",
+"GOGUFW-v3.6.3.bin (один образ для прямой прошивки и multiboot), модуль CHIRP Gogufw_3.6.3_chirp_module.py (1024 ячейки памяти), Apps.zip (FMVFO.app и FMMemory.app для FM-радио, устанавливать оба, и Search.app для поиска частоты и тона, F + 4 / F + *), ACARS-APRS-Apps.zip (ACARS RX GOGU 0.2, APRS Edit 1.2, APRS RX 1.0, APRS TX 1.7, APRS Digi 0.2)."
+],
+"b67898e5d4fa": [
+"Position et données statiques de classe B",
+"Позиция и статические данные класса B"
+],
+"b6797b161bf8": [
+"Région 3 (Asie-Pacifique)",
+"Регион 3 (Азия-Тихий океан)"
+],
+"b67a965fb686": [
+"Commandent la remontée d'un instrument scientifique posé au fond",
+"Управляют подъёмом научного прибора, установленного на дне"
+],
+"b67e6bdeee02": [
+"Format (DISPLAY, FORMAT)",
+"Format (DISPLAY, FORMAT)"
+],
+"b6877f3bc660": [
+"Victor",
+"Victor"
+],
+"b68f6d26de85": [
+"SDR++ ou SDR# en NFM, sortie audio vers PDW (Windows) ou multimon-ng ; gain audio modéré, pas de filtre",
+"SDR++ или SDR# в NFM, аудиовыход в PDW (Windows) или multimon-ng; умеренное аудиоусиление, без фильтра"
+],
+"b692e383ef2e": [
+"Militaire dans plusieurs pays (selon les États)",
+"Военные в нескольких странах (в зависимости от государства)"
+],
+"b69a4bec598d": [
+"Échos de météores",
+"Эхо метеоров"
+],
+"b69ab3c5d6a0": [
+"15 100 - 15 800",
+"15 100 - 15 800"
+],
+"b69dcd12539d": [
+"Distance à la piste",
+"Расстояние до ВПП"
+],
+"b6a2d483ec8c": [
+"M rssi/seuil",
+"M rssi/порог"
+],
+"b6a2ecfb35ac": [
+"Autour de 70 : bandes hautes fermées. De 100 à 150 : 15 m et 12 m ouvrent. Au-dessus de 150 : 10 m souvent ouverte. Ordre de grandeur de mémoire",
+"Около 70: высокие диапазоны закрыты. От 100 до 150: открываются 15 м и 12 м. Больше 150: 10 м часто открыт. Порядок величин по памяти"
+],
+"b6b9e5c3c6fc": [
+"Radio non détectée",
+"Рация не обнаружена"
+],
+"b6bceb369e0c": [
+"ECC",
+"ECC"
+],
+"b6c0b559ad57": [
+"Choix",
+"Выбор"
+],
+"b6c361a41630": [
+"Notes personnelles (répéteurs du coin, canaux, réglages locaux)",
+"Личные заметки (местные ретрансляторы, каналы, местные настройки)"
+],
+"b6c4cfb47a61": [
+"-77",
+"-77"
+],
+"b6cf1453de57": [
+"Carte en place.",
+"Плата на месте."
+],
+"b6d29e072f70": [
+"Mise en émission « TX »",
+"Переход на передачу «TX»"
+],
+"b6d5ea983f15": [
+"caractères de l'ASCII",
+"символы ASCII"
+],
+"b6d832a29d68": [
+"Diode",
+"Diode"
+],
+"b6e2992afdb5": [
+"Liste en direct les capteurs de pression des pneus (Ford, Toyota, Schrader MRXGG4) sur 433,92 MHz (ou 315 MHz) : modèle, identifiant, pression, température, signal. Réception seule. Source : github.com/swooningfish/uv-k1-k5v3_tpmsrx.",
+"В реальном времени показывает датчики давления шин (Ford, Toyota, Schrader MRXGG4) на 433,92 МГц (или 315 МГц): модель, идентификатор, давление, температура, сигнал. Только приём. Источник: github.com/swooningfish/uv-k1-k5v3_tpmsrx."
+],
+"b6e2b16904cc": [
+"<b>HF</b> : la clé ne descend pas naturellement sous 24 MHz ; il faut le mode « direct sampling » (selon le modèle) ou un convertisseur, sensibilité réduite.",
+"<b>HF</b>: донгл естественно не опускается ниже 24 МГц; нужен режим «direct sampling» (в зависимости от модели) или конвертер, чувствительность снижена."
+],
+"b6f19b039bcd": [
+"RP STE",
+"RP STE"
+],
+"b6f8b11bafdd": [
+"Code ou sous-ton envoyé en émission",
+"Код или субтон, отправляемый на передачу"
+],
+"b6fa7372b2ff": [
+"Décoder",
+"Декодировать"
+],
+"b704c3bc0675": [
+"oui depuis v2.0 ; changer de banque (SetCfg) redémarre la radio",
+"да, с v2.0; смена банка (SetCfg) перезапускает рацию"
+],
+"b704d2edf5f0": [
+"Station de nombres",
+"Номерная станция"
+],
+"b709c02da34e": [
+"Nom affiché (longueur limitée)",
+"Показываемое название (ограниченная длина)"
+],
+"b70cd0d810bd": [
+"Ajoute / retire l'entrée de la liste noire.",
+"Добавляет / убирает запись из чёрного списка."
+],
+"b71f9b5f727e": [
+"NXDN · dPMR",
+"NXDN · dPMR"
+],
+"b72936d298da": [
+"fixé sur le support",
+"закреплено на опоре"
+],
+"b72c5c318f09": [
+"Paramètres courants",
+"Текущие параметры"
+],
+"b74026fa892a": [
+"UW en bandes",
+"UW в диапазонах"
+],
+"b740db2d7789": [
+"<b>En bref.</b> Des stations officielles diffusent l'heure en continu, réglée sur des horloges atomiques. Elles servent à régler une montre, à dater un journal d'écoute, et surtout à caler l'ordinateur à la seconde pour le FT8 et le WSPR (fiches 30 et 31) quand il n'y a plus d'Internet. Les horloges « radio-pilotées » de la maison les reçoivent déjà.",
+"<b>Кратко.</b> Официальные станции непрерывно передают время, настроенное по атомным часам. Они служат, чтобы поставить часы, датировать журнал прослушивания и прежде всего синхронизировать компьютер до секунды для FT8 и WSPR (листы 30 и 31), когда Интернета больше нет. Домашние часы с «радиоуправлением» уже их принимают."
+],
+"b747358a6d08": [
+"Où trouver quoi",
+"Где что искать"
+],
+"b74ee7a6ccef": [
+"Une Arduino Uno peut servir de pont USB-série : relie sa broche RESET à GND (le microcontrôleur s'arrête, seule la puce USB travaille). Les noms des broches sont alors <b>inversés</b> : la broche 0 (RX) envoie vers la radio, la broche 1 (TX) reçoit de la radio. La Uno travaille en <b>5 V</b> : mets un pont diviseur sur la broche 0 (1 kΩ en série vers la radio, 2,2 kΩ vers la masse) pour descendre à 3,3 V environ. Adaptation proposée, non essayée.",
+"Arduino Uno может служить мостом USB-последовательный порт: соедини её вывод RESET с GND (микроконтроллер останавливается, работает только USB-микросхема). Названия выводов тогда <b>наоборот</b>: вывод 0 (RX) отправляет к рации, вывод 1 (TX) принимает от рации. Uno работает на <b>5 В</b>: поставь делитель на вывод 0 (1 кОм последовательно к рации, 2,2 кОм на массу), чтобы снизить примерно до 3,3 В. Предложенная адаптация, не проверена."
+],
+"b75410d7b288": [
+"version compatible multiboot F4HWN (MENU maintenu à l'allumage, fiche K02)",
+"версия, совместимая с multiboot F4HWN (MENU удерживать при включении, лист K02)"
+],
+"b75688b39d56": [
+"Niveau du signal au S-mètre.",
+"Уровень сигнала на S-метре."
+],
+"b7654690cf6e": [
+"Alertes maritimes par satellite",
+"Морские тревоги через спутник"
+],
+"b76eb5b44e37": [
+"NAV : accord 100 Hz",
+"NAV: настройка 100 Гц"
+],
+"b778e87098bb": [
+"Analyseur de spectre en mode listes de scan (scanlist).",
+"Анализатор спектра в режиме списков сканирования (scanlist)."
+],
+"b77da9422330": [
+"CE",
+"CE"
+],
+"b788829303f2": [
+"<b>Spectre</b> : 16 à 2048 échantillons en VFO, calcul de la fenêtre centrée et des bords de bande corrigé, hauteur du graphe inchangée, valeur « M--- » qui restait affichée corrigée, icône de batterie identique à celle de la radio.",
+"<b>Спектр</b>: от 16 до 2048 отсчётов в VFO, исправлен расчёт центрированного окна и краёв диапазона, высота графика не изменилась, исправлено значение «M---», остававшееся на экране, значок батареи такой же, как на рации."
+],
+"b790946849b3": [
+"Mât en PVC et colliers",
+"Мачта из ПВХ и хомуты"
+],
+"b79619de012c": [
+"SSTV sur le waterfall : tops de synchro à 1200 Hz et image entre 1500 et 2300 Hz (simulation, fiche 6).",
+"SSTV в водопаде: синхроимпульсы на 1200 Гц и изображение между 1500 и 2300 Гц (моделирование, лист 6)."
+],
+"b79893091d93": [
+"Annonce la présence de l'avion aux radars et à l'anticollision",
+"Объявляет присутствие самолёта радарам и системе предотвращения столкновений"
+],
+"b7994bb57382": [
+"Toute autre touche ferme la fenêtre puis fait son travail normal : on peut taper une fréquence tout de suite. Un mode ou une entrée non appliqués sont abandonnés.",
+"Любая другая клавиша закрывает окно, а затем выполняет свою обычную работу: можно сразу ввести частоту. Неприменённые режим или ввод отменяются."
+],
+"b79f20453d6f": [
+"ampoule, voyant",
+"лампочка, индикатор"
+],
+"b7b79d48a3f5": [
+"WIDE / NARROW · NARROW / NARROWER",
+"WIDE / NARROW · NARROW / NARROWER"
+],
+"b7c26cb063ae": [
+"<b>Encombrement</b> : 1090 MHz est partagée avec les radars secondaires et l'anticollision ; en zone dense, des messages se chevauchent et se perdent.",
+"<b>Загруженность</b>: 1090 МГц общая со вторичными радарами и системой предотвращения столкновений; в плотной зоне сообщения накладываются и теряются."
+],
+"b7c2f6362c61": [
+"github.com/esp32-si4732/ats-mini",
+"github.com/esp32-si4732/ats-mini"
+],
+"b7ceea661950": [
+"Le programme écrit pour ce guide (environ 380 lignes, trop long pour être imprimé ici) est dans le kit : dossier <b>Kit/DIY13Pgm</b> du ZIP du livre, fichier DIY13Pgm.ino, sous la même licence que le livre. Il fait FM avec RDS, GO, PO, ondes courtes (bandes de radiodiffusion, bandes radioamateur et CB) en AM, LSB et USB, avec recherche automatique, filtres, pas, volume, niveau reçu et tension de la batterie ; il garde les réglages en mémoire.",
+"Программа, написанная для этого руководства (около 380 строк, слишком длинная, чтобы её здесь печатать), есть в наборе: папка <b>Kit/DIY13Pgm</b> в ZIP книги, файл DIY13Pgm.ino, под той же лицензией, что и книга. Она делает FM с RDS, ДВ, СВ, короткие волны (диапазоны вещания, любительские диапазоны и CB) в AM, LSB и USB, с автоматическим поиском, фильтрами, шагом, громкостью, уровнем приёма и напряжением батареи; она сохраняет настройки в памяти."
+],
+"b7d088012e0a": [
+"Message AIS (MMSI 972 / 974xxxxxx)",
+"Сообщения AIS (MMSI 972 / 974xxxxxx)"
+],
+"b7d1c14e5c56": [
+"Un petit triangle de lecture apparaît à gauche de la ligne pendant la relecture d'un message enregistré.",
+"Во время воспроизведения сохранённого сообщения слева от строки появляется маленький треугольник воспроизведения."
+],
+"b7d2492c9ed7": [
+"Jour 08, 19h30 UTC (Z = heure UTC)",
+"День 08, 19:30 UTC (Z = время UTC)"
+],
+"b7d819e29aa4": [
+"Atténuateur.",
+"Аттенюатор."
+],
+"b7db8fd2e6de": [
+"Le <b>DME</b> mesure la distance à la balise (UHF, 962 à 1213 MHz) : sa fréquence est appariée à celle du VOR",
+"<b>DME</b> измеряет расстояние до маяка (UHF, 962 - 1213 МГц): его частота спарена с частотой VOR"
+],
+"b7e0a8f41e14": [
+"masse typique",
+"типичная масса"
+],
+"b7e17b1c69c4": [
+"Feld Hell",
+"Feld Hell"
+],
+"b7e28cc7227e": [
+"Insertion de la nappe du clavier, boîtier à moitié fermé.",
+"Вставка шлейфа клавиатуры, корпус наполовину закрыт."
+],
+"b7e8d8eaaffa": [
+"Romeo",
+"Romeo"
+],
+"b7f30c9a9458": [
+"19 novembre 2026",
+"19 ноября 2026"
+],
+"b810e1fd0707": [
+"GOGUFW 3.2.0 garde résidents le pilote BK1080 et le lien avec la mémoire, mais fait tourner l'interface à partir de deux applications overlay obligatoires. Installe <b>FMVFO.app</b> et <b>FMMemory.app</b> depuis la page <b>Apps</b> d'UV Studio. Ce découpage ne se voit pas à l'usage, libère de la place dans le firmware et ne change pas les données FM enregistrées.",
+"GOGUFW 3.2.0 держит резидентными драйвер BK1080 и связь с памятью, но запускает интерфейс из двух обязательных приложений overlay. Установи <b>FMVFO.app</b> и <b>FMMemory.app</b> со страницы <b>Apps</b> UV Studio. Это разделение не заметно в использовании, освобождает место в прошивке и не меняет сохранённых данных FM."
+],
+"b810eef7030b": [
+"F : répertoire suivant (listes, ALPHANUM, numéros)",
+"F: следующий каталог (списки, ALPHANUM, номера)"
+],
+"b816a0539a39": [
+"Usage courant, non officiel : écoute de l'équipe de récupération (fiche 13).",
+"Обычное неофициальное использование: прослушивание группы поиска (лист 13)."
+],
+"b823f32f569f": [
+"Interférences fréquentes à 2,4 GHz",
+"Частые помехи на 2,4 ГГц"
+],
+"b8265115db41": [
+"430 - 440 MHz",
+"430 - 440 MHz"
+],
+"b8393419dd25": [
+"QRN : parasites d'orage",
+"QRN: грозовые помехи"
+],
+"b83be689ddc1": [
+"Dipôle demi-onde, verticale quart d'onde, Yagi.",
+"Полуволновый диполь, четвертьволновая вертикальная, Yagi."
+],
+"b83d6ad2f00e": [
+"<b>Essai en AM (vidéo de référence)</b> : appui court sur <b>0</b> pour passer en <b>mode AM</b>. Touche avec la pince <b>l'âme de la prise IPEX (prise d'antenne ondes courtes)</b> de la carte. <b>✓ Normal</b> : on entend un grésillement : la voie AM et ondes courtes marche.",
+"<b>Проверка в AM (эталонное видео)</b>: коротко нажми <b>0</b>, чтобы перейти в <b>режим AM</b>. Коснись пинцетом <b>центральной жилы гнезда IPEX (гнездо коротковолновой антенны)</b> платы. <b>✓ Нормально</b>: слышен треск: тракт AM и коротких волн работает."
+],
+"b844a1c29122": [
+"L'octet de commande porte le numéro de port (4 bits forts, pour un TNC à plusieurs radios) et la commande (4 bits faibles).",
+"Байт команды содержит номер порта (4 старших бита, для TNC с несколькими рациями) и команду (4 младших бита)."
+],
+"b845d855a43d": [
+"UVB-76, balises à une lettre, CODAR, STANAG, Link-11",
+"UVB-76, однобуквенные маяки, CODAR, STANAG, Link-11"
+],
+"b845fdaff1bf": [
+"FreeBSD",
+"FreeBSD"
+],
+"b849fc64ecab": [
+"rien sous la surface : il faut une antenne hors de l'eau",
+"ничего под поверхностью: нужна антенна над водой"
+],
+"b858c6a81a00": [
+"ESP32 DevKit (ou Arduino Nano / Uno)",
+"ESP32 DevKit (или Arduino Nano / Uno)"
+],
+"b85bd7846088": [
+"OOK, tonalité ~980 Hz",
+"OOK, тон ~980 Гц"
+],
+"b85d05a93993": [
+"<b>Fichiers</b> : soit quatre fichiers (bootloader à 0x0, partitions à 0x8000, boot_app0 à 0xe000, firmware à 0x10000), soit le fichier fusionné à 0x0, qui réinitialise toujours les réglages. N'oublie pas boot_app0.bin si tu flashes les fichiers séparément.",
+"<b>Файлы</b>: либо четыре файла (bootloader на 0x0, partitions на 0x8000, boot_app0 на 0xe000, firmware на 0x10000), либо объединённый файл на 0x0, который всегда сбрасывает настройки. Не забудь boot_app0.bin, если прошиваешь файлы отдельно."
+],
+"b86001431646": [
+"M dans une application de sonde (M10, M20 ou RS41) ouvre GeoNav ; EXIT revient à la sonde. Position « maison » prise dans APRS Edit. La réception est en pause pendant GeoNav",
+"M в приложении зонда (M10, M20 или RS41) открывает GeoNav; EXIT возвращает к зонду. «Домашняя» позиция берётся из APRS Edit. Приём на паузе во время GeoNav"
+],
+"b867d453eab2": [
+"<b>En bref.</b> KISS (Keep It Simple, Stupid) est un protocole très simple entre un TNC (Terminal Node Controller, le modem de paquets) et un ordinateur ou un téléphone. Le TNC s'occupe de la radio : modulation AFSK 1200 bauds, détection, trames AX.25. KISS ne fait que transporter les trames entières, octet par octet, sur une liaison série, USB, Bluetooth ou TCP. Toute l'intelligence (APRS, paquet connecté, BBS) reste dans le logiciel. Créé par Mike Chepponis et Phil Karn en 1987, c'est l'interface la plus répandue entre un TNC et un logiciel APRS (fiche 36).",
+"<b>Кратко.</b> KISS (Keep It Simple, Stupid) — очень простой протокол между TNC (Terminal Node Controller, пакетным модемом) и компьютером или телефоном. TNC занимается радио: модуляция AFSK 1200 Бод, обнаружение, кадры AX.25. KISS лишь переносит целые кадры, байт за байтом, по последовательному каналу, USB, Bluetooth или TCP. Весь «ум» (APRS, пакет с соединением, BBS) остаётся в программе. Созданный Mike Chepponis и Phil Karn в 1987 году, это самый распространённый интерфейс между TNC и программой APRS (лист 36)."
+],
+"b868f3297969": [
+"Idée pour SigID (fiche 43) : reconnaître 4 à 6 tons de 100 ms parmi ces 15 fréquences et afficher « Selcall CCIR ».",
+"Идея для SigID (лист 43): распознавать 4 - 6 тонов по 100 мс среди этих 15 частот и показывать «Selcall CCIR»."
+],
+"b86a801afb9e": [
+"3 (F puis 3) : atténuation suivante / précédente",
+"3 (F, затем 3): следующее / предыдущее ослабление"
+],
+"b86b84e7e009": [
+"DRM (radio numérique OC)",
+"DRM (цифровое радио КВ)"
+],
+"b86e1637de7d": [
+"REPEATER",
+"REPEATER"
+],
+"b8795fa56a43": [
+"TPMS : capteurs des pneus",
+"TPMS: датчики шин"
+],
+"b87a5f491230": [
+"<b>Mode A</b> : iambique de type Curtis mode A, mémoire point / trait déclenchée sur front.",
+"<b>Режим A</b>: ямбический типа Curtis mode A, память точки / тире срабатывает по фронту."
+],
+"b87f6f179af8": [
+"Fréquence d'un oscillateur",
+"Частота генератора"
+],
+"b8837b19c0f4": [
+"Jusqu'à environ 19 caractères à la fois ; quand la ligne est pleine, l'ancien texte défile vers la gauche.",
+"До примерно 19 символов одновременно; когда строка заполнена, старый текст прокручивается влево."
+],
+"b8852e05a4fd": [
+"rien : ne les relie à aucun fil",
+"ничего: не соединяй их ни с каким проводом"
+],
+"b889f0596ce8": [
+"un mot de 16 bits (0 à FFFF)",
+"16-битное слово (0 - FFFF)"
+],
+"b88a6db8ba9b": [
+"Sauts",
+"Скачки"
+],
+"b892805dd0ab": [
+"8D40621D58C382D690C8AC2863A7",
+"8D40621D58C382D690C8AC2863A7"
+],
+"b89576755ed4": [
+"Lois de De Morgan : /(A · B) = /A + /B et /(A + B) = /A · /B. Sur un octet, les opérations se font bit à bit : <b>ET</b> avec un masque garde des bits (<font name=\"DVM\">1011 0110 ET 0000 1111 = 0000 0110</font>), <b>OU</b> en force à 1, <b>XOR</b> les inverse.",
+"Законы де Моргана: /(A · B) = /A + /B и /(A + B) = /A · /B. Над байтом операции выполняются побитово: <b>И</b> с маской сохраняет биты (<font name=\"DVM\">1011 0110 И 0000 1111 = 0000 0110</font>), <b>ИЛИ</b> устанавливает их в 1, <b>XOR</b> инвертирует."
+],
+"b89864ee2025": [
+"28,680 (SSTV) · 29,600 (appel FM)",
+"28,680 (SSTV) · 29,600 (вызов FM)"
+],
+"b89ce208904e": [
+"CW/numérique 5351,5-5354 · tous modes 5354-5366 · signaux faibles 5366-5366,5",
+"CW/цифровые 5351,5-5354 · все виды 5354-5366 · слабые сигналы 5366-5366,5"
+],
+"b8b2ae553c7b": [
+"<b>Le préampli</b> : le piézo veut une entrée à très haute impédance (1 à 10 MΩ) : un transistor à effet de champ (2N3819, J201) ou un amplificateur opérationnel monté en suiveur (fiche 59), sur pile 9 V.",
+"<b>Предусилитель</b>: пьезо требует входа с очень высоким импедансом (1 - 10 МОм): полевой транзистор (2N3819, J201) или операционный усилитель в включении повторителя (лист 59), от батареи 9 В."
+],
+"b8b3a775cf94": [
+"<font name=\"DVM\">0100</font>",
+"<font name=\"DVM\">0100</font>"
+],
+"b8bf206be045": [
+"<b>En bref.</b> L'eau de mer conduit l'électricité : elle avale les ondes radio en quelques centimètres. Sous l'eau, il ne reste que deux chemins : les <b>ondes radio très basses</b> (VLF et ELF), qui descendent de quelques mètres à une centaine de mètres, et le <b>son</b>, qui porte à des kilomètres, parfois à des milliers de kilomètres. Le détail, les fréquences et la façon d'écouter sont dans la fiche 48.",
+"<b>Кратко.</b> Морская вода проводит электричество: она поглощает радиоволны за несколько сантиметров. Под водой остаются только два пути: <b>очень низкочастотные радиоволны</b> (VLF и ELF), проникающие от нескольких метров до сотни метров, и <b>звук</b>, распространяющийся на километры, иногда на тысячи километров. Подробности, частоты и способ прослушивания — на листе 48."
+],
+"b8bf7471e411": [
+"Un écrou M3 de blocage du côté extérieur",
+"Контргайка M3 с наружной стороны"
+],
+"b8c047b4d851": [
+"Architecture générale",
+"Общая архитектура"
+],
+"b8c36238023f": [
+"Oui : un fil long et une carte son, ou une clé SDR (fiche 48)",
+"Да: длинный провод и звуковая карта или SDR-донгл (лист 48)"
+],
+"b8c751453878": [
+"Ce guide a été préparé avec soin, mais il peut contenir des <b>erreurs, des imprécisions et des oublis</b>. Les valeurs, les fréquences, les touches et les versions de firmware évoluent vite : certaines informations sont indiquées « de mémoire » ou « à vérifier », et les plans d'antennes sont théoriques. Vérifie toujours auprès des sources officielles avant de t'y fier, en particulier avant de flasher une radio ou d'émettre. Il est fourni tel quel, sans garantie, et son utilisation reste sous ta responsabilité.",
+"Это руководство подготовлено тщательно, но оно может содержать <b>ошибки, неточности и пропуски</b>. Значения, частоты, клавиши и версии прошивок быстро меняются: некоторая информация дана «по памяти» или «проверить», а чертежи антенн теоретические. Всегда проверяй по официальным источникам, прежде чем на них полагаться, особенно перед прошивкой рации или передачей. Руководство предоставляется как есть, без гарантии, и его использование остаётся на твою ответственность."
+],
+"b8c941724b4b": [
+"24 924,6",
+"24 924,6"
+],
+"b8d03d9f9e81": [
+"Réglage de la modulation en émission (par défaut = 65531) (gardé en mémoire jusqu'à l'emploi du point de menu tx_filt). Valeurs vérifiées : 62731 origine ; 44831 optimale ; 37431 saturée (pour le Satcom et le PMR).",
+"Настройка модуляции на передачу (по умолчанию = 65531) (хранится в памяти до использования пункта меню tx_filt). Проверенные значения: 62731 оригинал; 44831 оптимальное; 37431 насыщенное (для Satcom и PMR)."
+],
+"b8d51a0dfd22": [
+"<b>Remettre l'écran</b> : clipse l'écran, en vérifiant que les clips tiennent tout autour. Refais l'<b>« essai en AM »</b>, cette fois en touchant avec la pince <b>l'âme de la prise SMA</b> : tu dois entendre le grésillement, ce qui confirme le bon branchement du câble.",
+"<b>Поставить экран на место</b>: защёлкни экран, проверив, что защёлки держат по всему периметру. Повтори <b>«проверку в AM»</b>, на этот раз коснувшись пинцетом <b>центральной жилы гнезда SMA</b>: должен быть слышен треск, подтверждающий правильное подключение кабеля."
+],
+"b8e122b0ce4e": [
+"L'avion alterne trames paires et impaires, qui utilisent 60 et 59 zones de latitude. En combinant une trame de chaque, le récepteur retrouve la zone.",
+"Самолёт чередует чётные и нечётные кадры, использующие 60 и 59 зон широты. Совместив по одному кадру каждого типа, приёмник находит зону."
+],
+"b8e98b9a501d": [
+"SetNav",
+"SetNav"
 ]
 }
