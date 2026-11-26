@@ -5677,7 +5677,7 @@
 ],
 "1e882800181f": [
 "5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (PtOpenBookRadio).",
-"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "1e945ece31fb": [
 "Les radios UV-K n'ont pas été conçues pour recevoir directement un paddle dans la prise 3,5 mm, mais avec une petite modification et le firmware, elles peuvent lire directement les contacts du paddle. Il faut ouvrir la radio (très facile sur ces modèles) et souder un peu. La modification est réversible en théorie, mais elle demande de retirer deux toutes petites résistances CMS, qui disparaîtront dès qu'elles seront dessoudées. On retire deux résistances et on ajoute deux fils ; leur position diffère un peu selon le modèle.",
@@ -8521,7 +8521,7 @@
 ],
 "2e434e4f556b": [
 "18 fiches pour compléter le <b>Guide d'écoute radio</b> (DeOpenBookRadio).",
-"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"18 листов в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "2e435b6644f8": [
 "Liste non exhaustive : l'usage varie selon les compagnies.",
@@ -10357,7 +10357,7 @@
 ],
 "391aced8d371": [
 "18 fiches pour compléter le <b>Guide d'écoute radio</b> (NlOpenBookRadio).",
-"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"18 листов в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "391b6a446bab": [
 "1090 MHz",
@@ -13121,7 +13121,7 @@
 ],
 "482517f85893": [
 "GUIDE D'ÉCOUTE RADIO · PARTIE 2",
-"РУКОВОДСТВО ПО РАДИОПРИЁМУ · ТОМ 2"
+"РУКОВОДСТВО ПО ПРОСЛУШИВАНИЮ РАДИО · ТОМ 2"
 ],
 "48329a582778": [
 "USB ; FM au-dessus de 29,1 MHz",
@@ -13237,7 +13237,7 @@
 ],
 "48eb61de11bb": [
 "5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (FrOpenBookRadio).",
-"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "48f2679180bc": [
 "CW QSO Auto",
@@ -14893,7 +14893,7 @@
 ],
 "51a0e289b02f": [
 "18 fiches pour compléter le <b>Guide d'écoute radio</b> (UaOpenBookRadio).",
-"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"18 листов в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "51a4e3be0185": [
 "Du papier d'aluminium convient aussi",
@@ -16601,7 +16601,7 @@
 ],
 "5ae0b08b655e": [
 "5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (EnOpenBookRadio).",
-"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "5ae988c89409": [
 "Listes ou bandes scannées · menu d'options (valeurs avec 1 et 3) · change de mode listes / bandes / plage",
@@ -18093,7 +18093,7 @@
 ],
 "639fdff19797": [
 "18 fiches pour compléter le <b>Guide d'écoute radio</b> (CzOpenBookRadio).",
-"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"18 листов в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "63a2c498c862": [
 "<b>5. Fusible puis interrupteur</b> sur le fil positif, puis les <b>bornes de moto</b>.",
@@ -18665,7 +18665,7 @@
 ],
 "66852aa2fbfa": [
 "18 fiches pour compléter le <b>Guide d'écoute radio</b> (EsOpenBookRadio).",
-"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"18 листов в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "6687faa328a5": [
 "16,5 MHz",
@@ -20093,7 +20093,7 @@
 ],
 "6e3dc64a6ac7": [
 "5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (UaOpenBookRadio).",
-"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "6e3f8e3cacac": [
 "Clé SDR + multimon-ng",
@@ -26801,7 +26801,7 @@
 ],
 "92dce7690be9": [
 "5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (DeOpenBookRadio).",
-"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "92e652f3dd21": [
 "n'utilise que la puissance nécessaire : Medium pose beaucoup moins de problèmes que High ;",
@@ -27629,7 +27629,7 @@
 ],
 "97c53e82e2c6": [
 "5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (CzOpenBookRadio).",
-"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "97c660575b0b": [
 "~2,4 kHz",
@@ -28385,7 +28385,7 @@
 ],
 "9c74964bbb97": [
 "5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (EsOpenBookRadio).",
-"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "9c74ce4bbf17": [
 "10,7 - 12,75 GHz",
@@ -32989,7 +32989,7 @@
 ],
 "b50185a827b7": [
 "5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (NlOpenBookRadio).",
-"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "b50649a3efb4": [
 "Le livre ne garde que la version en cours de chaque firmware. Le <b>livret AltFw</b> est le suivi de tous les firmwares existants : ce qu'ils font, leur historique et leurs anciennes versions. Chercher sur le web à chaque version pour l'enrichir (nouveaux firmwares, nouvelles versions, dépôts, compatibilités).",
@@ -33121,7 +33121,7 @@
 ],
 "b5e18f5026de": [
 "18 fiches pour compléter le <b>Guide d'écoute radio</b> (FrOpenBookRadio).",
-"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"18 листов в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "b5e6aacab301": [
 "<b>ATTENTION</b> En éditant les préréglages, il est important de garder leur ordre d'origine (évite de transformer la plage 144-148 MHz en 27-50 MHz) et d'éviter que les plages se chevauchent (avec des préréglages 144-149 / 146-200 / 188-205, il y aura conflit).",
@@ -35981,7 +35981,7 @@
 ],
 "c5d1658c24bc": [
 "18 fiches pour compléter le <b>Guide d'écoute radio</b> (EnOpenBookRadio).",
-"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"18 листов в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "c5e427112714": [
 "GOGUFW 3.6.3",
@@ -36701,7 +36701,7 @@
 ],
 "ca3612c0a461": [
 "Guide d'écoute radio · Gratuit, non commercial, ne pas vendre · Licence CC BY-NC-SA 4.0",
-"Руководство по радиоприёму · Бесплатно, некоммерчески, не продавать · Лицензия CC BY-NC-SA 4.0"
+"Руководство по прослушиванию радио · Бесплатно, некоммерчески, не продавать · Лицензия CC BY-NC-SA 4.0"
 ],
 "ca36bd09085e": [
 "Mode d'emploi",
@@ -37961,7 +37961,7 @@
 ],
 "d0dbeb39f37e": [
 "18 fiches pour compléter le <b>Guide d'écoute radio</b> (PtOpenBookRadio).",
-"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"18 листов в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "d0dc25f484c7": [
 "Ce que l'on y trouve",
@@ -45141,7 +45141,7 @@
 ],
 "f834cd8911d0": [
 "18 fiches pour compléter le <b>Guide d'écoute radio</b> (RuOpenBookRadio).",
-"18 листов в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"18 листов в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "f8356046fc05": [
 "Couverture mondiale ; messagerie courte intégrée, propre au BeiDou",
@@ -45309,7 +45309,7 @@
 ],
 "f9216e034d38": [
 "5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (RuOpenBookRadio).",
-"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по прослушиванию радио</b> (RuOpenBookRadio)."
 ],
 "f92bcb6a06d2": [
 "Madagascar",
