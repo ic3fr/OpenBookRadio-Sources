@@ -14518,5 +14518,445 @@
 "50336bc687eb": [
 "145",
 "145"
+],
+"503533f9fd06": [
+"Cavius (détecteur porte et fenêtre)",
+"Cavius (датчик дверей и окон)"
+],
+"503777bf4eaa": [
+"Étapes de mise au point",
+"Этапы наладки"
+],
+"5039134fb183": [
+"<a href=\"https://github.com/esp32-si4732/ats-mini\" color=\"#1A5FB4\"><u>github.com/esp32-si4732/ats-mini</u></a>",
+"<a href=\"https://github.com/esp32-si4732/ats-mini\" color=\"#1A5FB4\"><u>github.com/esp32-si4732/ats-mini</u></a>"
+],
+"503b889d18bd": [
+"FT8",
+"FT8"
+],
+"503cc883d90b": [
+"Reçoit seulement : mesure la transmission S21 de CH0 vers CH1 (filtre, atténuateur, câble, choke)",
+"Только принимает: измеряет передачу S21 от CH0 к CH1 (фильтр, аттенюатор, кабель, дроссель)"
+],
+"5044bb67d6f1": [
+"<b>Sites de lancement de Météo-France</b> : Trappes (Yvelines), Brest-Guipavas, Bordeaux-Mérignac, Nîmes-Courbessac et Ajaccio (carte de la fiche 1). D'autres sites (Nancy, Lyon, Nice) apparaissent sur certaines listes : vérifie sur SondeHub s'ils lancent encore. Les observations sont faites à 00 et 12 UTC : les ballons partent environ une heure avant.",
+"<b>Места запуска Météo-France</b>: Трапп (Ивелин), Брест-Гипавас, Бордо-Мериньяк, Ним-Курбессак и Аяччо (карта на листе 1). Другие места (Нанси, Лион, Ницца) появляются в некоторых списках: проверь на SondeHub, запускают ли они ещё. Наблюдения делают в 00 и 12 UTC: зонды стартуют примерно за час до этого."
+],
+"504a34710535": [
+"6 : effacer",
+"6: стереть"
+],
+"504dcabe0f67": [
+"<b>4. Dehors</b> : marche avec la radio portative, le bruit monte en approchant. Une antenne directive (boucle, Yagi) ou Sig Finder (fiche 45) donne la direction.",
+"<b>4. Снаружи</b>: ходи с портативной рацией, шум растёт при приближении. Направленная антенна (рамка, Yagi) или Sig Finder (лист 45) даёт направление."
+],
+"505305ac02e4": [
+"scie à métaux, perceuse, fer à souder",
+"ножовка по металлу, дрель, паяльник"
+],
+"50567d63d8de": [
+"Parasites d'une alimentation à découpage",
+"Помехи импульсного блока питания"
+],
+"5056f9ad5271": [
+"Ouvre <b>Search Frequency</b> avec <b>F + 4</b>, ou <b>Search Tone</b> avec <b>F + *</b>. Les deux écrans ont le même en-tête, le même état, les mêmes lignes de fréquence et de ton et les mêmes commandes en bas que les autres outils GOGUFW. Installe la Search.app de la version pour utiliser ces raccourcis. Search v1.5 utilise l'API overlay corrigée, suit le canal Full Watch A / B / C / D affiché après les rotations de veille, et centre les lignes d'état, de fréquence et de ton entre les séparateurs pointillés.",
+"Открой <b>Search Frequency</b> через <b>F + 4</b> или <b>Search Tone</b> через <b>F + *</b>. Оба экрана имеют тот же заголовок, то же состояние, те же строки частоты и тона и те же команды внизу, что и другие инструменты GOGUFW. Установи Search.app этой версии, чтобы пользоваться этими сокращениями. Search v1.5 использует исправленный API overlay, следит за каналом Full Watch A / B / C / D, показанным после ротаций дежурства, и центрирует строки состояния, частоты и тона между пунктирными разделителями."
+],
+"5058d3f120b2": [
+"Fréquence de réception actuelle (déplacement : ▲/▼).",
+"Текущая частота приёма (сдвиг: ▲/▼)."
+],
+"5065f3689a7d": [
+"CN",
+"CN"
+],
+"50698620a26d": [
+"UV-K18 : rondelle crantée.",
+"UV-K18: шайба с насечкой."
+],
+"506b6ddc5647": [
+"Signal faible",
+"Слабый сигнал"
+],
+"506e1bf2b939": [
+"<a href=\"#1\" color=\"#1A5FB4\"><u>1</u></a>, <a href=\"#11\" color=\"#1A5FB4\"><u>11</u></a>, <a href=\"#28\" color=\"#1A5FB4\"><u>28</u></a>, <a href=\"#29\" color=\"#1A5FB4\"><u>29</u></a>",
+"<a href=\"#1\" color=\"#1A5FB4\"><u>1</u></a>, <a href=\"#11\" color=\"#1A5FB4\"><u>11</u></a>, <a href=\"#28\" color=\"#1A5FB4\"><u>28</u></a>, <a href=\"#29\" color=\"#1A5FB4\"><u>29</u></a>"
+],
+"506ec1e7dd57": [
+"<b>MENU</b> ouvre le menu FM de GOGUFW. <b>*</b> lance le balayage manuel et <b>F + *</b> le balayage automatique avec confirmation. Pendant le balayage manuel, UP / DOWN continue dans un sens ou dans l'autre et EXIT revient au VFO normal.",
+"<b>MENU</b> открывает FM-меню GOGUFW. <b>*</b> запускает ручное сканирование, а <b>F + *</b> — автоматическое с подтверждением. Во время ручного сканирования UP / DOWN продолжает в ту или иную сторону, а EXIT возвращает к обычному VFO."
+],
+"5072d7bd62dc": [
+"Algérie",
+"Алжир"
+],
+"5073129fadb8": [
+"Heure",
+"Время"
+],
+"5076721c4060": [
+"Luxembourg",
+"Люксембург"
+],
+"5080a907a2f2": [
+"24 890 - 24 990 kHz",
+"24 890 - 24 990 kHz"
+],
+"508156a39b09": [
+"SAVE",
+"SAVE"
+],
+"5084cd439392": [
+"Le pic est conservé ; M le remet à zéro pour un nouveau relèvement",
+"Пик сохраняется; M сбрасывает его для нового пеленга"
+],
+"5089c0da4110": [
+"Orbite basse (Doppler), géostationnaire (alerte immédiate), orbite moyenne (position précise)",
+"Низкая орбита (Доплер), геостационарная (мгновенная тревога), средняя орбита (точная позиция)"
+],
+"508b0415279e": [
+"2. Step",
+"2. Step"
+],
+"508d15c0e26c": [
+"8-FSK : huit tonalités de 750 à 2500 Hz, espacées de 250 Hz ; 3 bits par tonalité",
+"8-FSK: восемь тонов от 750 до 2500 Гц с шагом 250 Гц; 3 бита на тон"
+],
+"50929fffe00d": [
+"50 - 52 MHz (France : 50,2 - 51,2 MHz, à vérifier)",
+"50 - 52 МГц (Франция: 50,2 - 51,2 МГц, проверь)"
+],
+"50a95da5b955": [
+"L'UV-K5 V3 et l'UV-K1 ont un port USB-C relié au microcontrôleur. Le firmware CW peut lire un paddle directement sur les lignes de données DP / DM de ce port, comme de simples entrées logiques : il ne parle pas le protocole USB, il lit seulement l'état des lignes. Un câble qui relie une fiche de paddle TRS standard directement aux broches de données du connecteur USB-C permet d'utiliser n'importe quel paddle iambique du commerce sans ouvrir la radio. Le câblage est direct, sans résistance ni calibration.",
+"UV-K5 V3 и UV-K1 имеют порт USB-C, соединённый с микроконтроллером. Прошивка CW может читать paddle напрямую на линиях данных DP / DM этого порта, как простые логические входы: она не разговаривает протоколом USB, а только читает состояние линий. Кабель, соединяющий стандартный штекер paddle TRS прямо с выводами данных разъёма USB-C, позволяет использовать любой ямбический paddle из магазина, не открывая рацию. Распайка прямая, без резисторов и калибровки."
+],
+"50b0f9afae74": [
+"fagci",
+"fagci"
+],
+"50b107687252": [
+"Pour entendre quelqu'un, il faut d'abord choisir où scanner : scanner « tout à la fois » ne mène à rien. Par exemple, pour scanner 100 à 200 MHz au pas de 25 kHz (environ 15 fréquences par seconde en mode fréquence) : 100 / (0,025 × 15) = 266 secondes, près de 5 minutes, pour un tour. Il est bien plus efficace de « resserrer » la recherche, ou de scanner avec l'analyseur de spectre et ses préréglages.",
+"Чтобы кого-то услышать, сначала нужно выбрать, где сканировать: сканировать «всё сразу» бесполезно. Например, чтобы просканировать 100 - 200 МГц с шагом 25 кГц (примерно 15 частот в секунду в режиме частоты): 100 / (0,025 × 15) = 266 секунд, почти 5 минут, на один круг. Гораздо эффективнее «сузить» поиск или сканировать анализатором спектра с его пресетами."
+],
+"50be6a336cd4": [
+"SFI (flux solaire)",
+"SFI (солнечный поток)"
+],
+"50c9e8d5fc98": [
+"D",
+"D"
+],
+"50cc24057560": [
+"Balises 406 MHz : fiche 29. Les anciennes images APT des NOAA étaient proches du fax météo (fiche 39) par la sous-porteuse de 2400 Hz ; aujourd’hui, on reçoit à 137 MHz les images LRPT des Meteor.",
+"Маяки 406 МГц: лист 29. Старые изображения APT от NOAA были близки к метеофаксу (лист 39) благодаря поднесущей 2400 Гц; сегодня на 137 МГц принимают изображения LRPT от Meteor."
+],
+"50cefea61838": [
+"12,5 kHz",
+"12,5 kHz"
+],
+"50d02f071d8b": [
+"4-FSK : quatre tonalités espacées de 1,46 Hz, 1,46 baud",
+"4-FSK: четыре тона с шагом 1,46 Гц, 1,46 Бод"
+],
+"50d183614335": [
+"Quatre plaques de cuivre ou d'aluminium de 25,4 × 3,81 cm forment deux dipôles croisés. Ils sont alimentés par deux tronçons de RG59 (75 Ω, vf 0,66) de 34,3 et 8,89 cm, dont les âmes et les tresses sont réunies sur le connecteur N.",
+"Четыре медные или алюминиевые пластины 25,4 × 3,81 см образуют два скрещённых диполя. Их питают два отрезка RG59 (75 Ом, vf 0,66) длиной 34,3 и 8,89 см, центральные жилы и оплётки которых соединены на разъёме N."
+],
+"50db3e07e3e2": [
+"RESET DEFAULT",
+"RESET DEFAULT"
+],
+"50e29a8dd137": [
+"Allume ou éteint le rétroéclairage pendant le CPO.",
+"Включает или выключает подсветку во время CPO."
+],
+"50e4f17d1c4b": [
+"Code Q (les plus utiles)",
+"Q-код (самые полезные)"
+],
+"50f4187578c9": [
+"L (nH) = AL × N² (AL en nH par spire²)",
+"L (нГн) = AL × N² (AL в нГн на виток²)"
+],
+"50f881b59802": [
+"22. STE",
+"22. STE"
+],
+"50fea164b9e9": [
+"Touches de l'historique",
+"Клавиши истории"
+],
+"5101506a3dc9": [
+"Comme CW KEYER MODE, pour l'entrée du manipulateur. Si la nouvelle entrée semble bloquée, la radio revient à PTT HandKey et affiche KEY STUCK.",
+"Как CW KEYER MODE, для входа манипулятора. Если новый вход кажется заблокированным, рация возвращается к PTT HandKey и показывает KEY STUCK."
+],
+"5101b2c00576": [
+"Relevé du 19 novembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.",
+"Состояние на 19 ноября 2026. Эти проекты быстро меняются: прошивка может сменить название, автора или совместимость. Лицензии указаны не все: проверь перед распространением."
+],
+"5101e392b297": [
+"<b>Conseils</b> : préférer le 5 GHz pour les appareils fixes proches de la borne ; sur 2,4 GHz, rester sur les canaux 1, 6 ou 11 ; éloigner la borne du four et des câbles USB 3.0 mal blindés.",
+"<b>Советы</b>: для стационарных устройств рядом с точкой доступа лучше 5 ГГц; на 2,4 ГГц держись каналов 1, 6 или 11; отодвинь точку доступа от микроволновки и плохо экранированных кабелей USB 3.0."
+],
+"510761de9e31": [
+"SetInv",
+"SetInv"
+],
+"510ca9b7eebd": [
+"Long : mode Falcon discret. F + : spectre LIST",
+"Долго: незаметный режим Falcon. F + : спектр LIST"
+],
+"510e22d0186b": [
+"-116",
+"-116"
+],
+"51189a020b76": [
+"Ce qu'on trouve",
+"Что находим"
+],
+"511993d3c997": [
+"P",
+"P"
+],
+"511b02d808db": [
+"Ami (vieux copain)",
+"Друг (старый приятель)"
+],
+"511d4c654a4e": [
+"Modifie indicatif, position, chemin, symbole et commentaire utilisés par APRS TX (fiche 36)",
+"Меняет позывной, позицию, маршрут, символ и комментарий, которые использует APRS TX (лист 36)"
+],
+"5126d6810154": [
+"2 m",
+"2 m"
+],
+"5132e116cfa1": [
+"Résumé des points clés et des précautions",
+"Итог ключевых моментов и предостережений"
+],
+"51350f091660": [
+"Quitte le mode KISS (selon le TNC)",
+"Выход из режима KISS (в зависимости от TNC)"
+],
+"513b535f924e": [
+"Messages CW (CWmsg1 à CWmsg4)",
+"Сообщения CW (CWmsg1 - CWmsg4)"
+],
+"51485480cb1d": [
+"RG58 ; 5 spires de Ø 15 cm à la sortie (choke)",
+"RG58; 5 витков Ø 15 см на выходе (дроссель)"
+],
+"514aae489254": [
+"Fusion (F4HWN) : appui long, puis F +",
+"Fusion (F4HWN): долгое нажатие, затем F +"
+],
+"514f78261d11": [
+"SSTV (émission)",
+"SSTV (передача)"
+],
+"5156794c3077": [
+"162,2",
+"162,2"
+],
+"51603eda8781": [
+"Quebec",
+"Quebec"
+],
+"516389b5cfb4": [
+"1. Sql",
+"1. Sql"
+],
+"5170ac45a4dd": [
+"Wireless M-Bus, mode T",
+"Wireless M-Bus, режим T"
+],
+"5178b2e14f43": [
+"<b>Câble et port</b> : l'UV-K1 et l'UV-K5 V3 se branchent en USB-C avec un câble de données (pas un câble de charge seule), ou avec un câble de programmation double jack (type Kenwood) sur la prise micro / haut-parleur. Sous Windows, vérifie le port COM ; sous Linux, ton utilisateur doit appartenir au groupe « dialout » (selon la distribution).",
+"<b>Кабель и порт</b>: UV-K1 и UV-K5 V3 подключаются через USB-C кабелем для данных (не только для зарядки) или кабелем программирования с двумя джеками (типа Kenwood) к гнезду микрофона / громкоговорителя. В Windows проверь COM-порт; в Linux твой пользователь должен входить в группу «dialout» (в зависимости от дистрибутива)."
+],
+"5188d942cf40": [
+"<a href=\"#45\" color=\"#1A5FB4\"><u>45</u></a>",
+"<a href=\"#45\" color=\"#1A5FB4\"><u>45</u></a>"
+],
+"518aee841c4c": [
+"LoRa : rampes de fréquence (chirps)",
+"LoRa: частотные развёртки (chirps)"
+],
+"51901918f547": [
+"Fabrication. Étape 1 : « Préparation »",
+"Изготовление. Этап 1 «Подготовка»"
+],
+"519d39c0d170": [
+"<b>4.4. Mode capture de la fréquence active, « vue détaillée ».</b> VFO-PRO (entrée depuis le mode principal du spectre par PTT). En mode capture, un appui sur PTT pour émettre applique l'écart et le sous-ton si cette fréquence a été enregistrée en mémoire avec ces réglages.",
+"<b>4.4. Режим захвата активной частоты, «подробный вид».</b> VFO-PRO (вход из основного режима спектра через PTT). В режиме захвата нажатие PTT для передачи применяет сдвиг и субтон, если эта частота записана в память с этими настройками."
+],
+"519f7d9a538b": [
+"Signal horaire BPM (Chine)",
+"Сигнал точного времени BPM (Китай)"
+],
+"51a4e3be0185": [
+"Du papier d'aluminium convient aussi",
+"Подойдёт и алюминиевая фольга"
+],
+"51aa41105443": [
+"Verticale quart d'onde (taille : fiche 1, ligne AIS)",
+"Четвертьволновая вертикальная (размер: лист 1, строка AIS)"
+],
+"51ae1695d559": [
+"Sans réception GPS, les deux applications reprennent la position enregistrée dans <b>APRS Edit</b>, qui n'est jamais écrasée.",
+"Без приёма GPS оба приложения берут позицию, сохранённую в <b>APRS Edit</b>, которая никогда не перезаписывается."
+],
+"51b89cbf3736": [
+"2 : trame d'essai vers l'hôte, sans radio",
+"2: тестовый кадр к хосту, без радио"
+],
+"51c08f9f9971": [
+"Un seul 1 suffit. Deux interrupteurs en parallèle",
+"Хватит одной 1. Два выключателя параллельно"
+],
+"51c15d25d6fa": [
+"FM ANT, AM ANT",
+"FM ANT, AM ANT"
+],
+"51c17f9dcb39": [
+"Montage et mise au point",
+"Сборка и наладка"
+],
+"51c552681704": [
+"ScPri · PriCh1 / PriCh2",
+"ScPri · PriCh1 / PriCh2"
+],
+"51cc9d8a61eb": [
+"OU (OR)",
+"ИЛИ (OR)"
+],
+"51d8e5ed17a6": [
+"pratique",
+"практично"
+],
+"51dacf695fa6": [
+"Satellites météo (Meteor LRPT), CubeSat",
+"Метеоспутники (Meteor LRPT), CubeSat"
+],
+"51e1492e4c5a": [
+"<b>Le signal.</b> En AM, deux tonalités de 90 et 150 Hz ; leur rapport dit à l'avion s'il est à gauche ou à droite de l'axe. L'indicatif Morse commence par I. <b>Waterfall.</b> Dans le son démodulé : deux traits très bas, à 90 et 150 Hz, et l'indicatif sur 1020 Hz. Entre 108,1 et 112 MHz ; le glide est vers 330 MHz (fiche 18).",
+"<b>Сигнал.</b> В AM два тона 90 и 150 Гц; их соотношение говорит самолёту, слева он или справа от оси. Позывной морзянкой начинается с I. <b>Водопад.</b> В демодулированном звуке: две очень низкие линии на 90 и 150 Гц и позывной на 1020 Гц. Между 108,1 и 112 МГц; глиссадный маяк около 330 МГц (лист 18)."
+],
+"51e242b24164": [
+"professionnels ; dPMR en PMR446 numérique (446,1 à 446,2 MHz)",
+"профессиональные; dPMR в цифровом PMR446 (446,1 - 446,2 МГц)"
+],
+"51e2b3cb8eae": [
+"Le programme du microcontrôleur",
+"Программа микроконтроллера"
+],
+"51e715914e79": [
+"T68-15 (rouge et blanc) ; ou bobine à air du plan",
+"T68-15 (красный и белый); или воздушная катушка с чертежа"
+],
+"51e9ac0eb3cf": [
+"Wi-Fi, Bluetooth",
+"Wi-Fi, Bluetooth"
+],
+"51ecc399bdfe": [
+"UV-K1 (firmware)",
+"UV-K1 (прошивка)"
+],
+"51eedf9ec210": [
+"Dauphin · orque",
+"Дельфин · косатка"
+],
+"51f7e422bd7f": [
+"Retour en arrière",
+"Возврат назад"
+],
+"51ffd00304c8": [
+"se connecte au premier casque ou à la première enceinte trouvés",
+"подключается к первым найденным наушникам или колонке"
+],
+"520b42a63cbf": [
+"version 1.6.0 (19 février 2026), GPLv3, github.com/qshosfw/deltafw-k1-k5v3, de l'organisation OpenTaiko (« firmwares libres pour radios Quansheng » ; groupe Telegram des développeurs, en anglais : t.me/quansheng_uvk5_en_dev) : correctif AM, spectre (F + 5), interface modernisée, touches configurables, AirCopy (copie des réglages par radio), application Mémoires avec saisie T9 ; selon l'édition compilée : mot de passe à l'allumage, mémoires chiffrées, décodage Morse. Éditions Fusion (radios à mémoire étendue) et Custom ; flashage avec UVTools2. Les sources prévoient aussi des éditions toutes prêtes : Default ; Pro (sans jeux ni bips, communications discrètes) ; Ham (spectre, manipulateur CW, DTMF, 1750 Hz, météo NOAA) ; Survive (urgence et survie : lampe, alarme, fonctions de secours, sans spectre ni radio FM) ; Explorer (spectre avec cascade, balayage rapide, réception large) ; Barebones (le minimum, pour la stabilité). En préparation dans le dépôt, pas encore publiée : version 1.8.7, avec la messagerie maillée Hermes (paquets AFSK 1200) dans les éditions Ham et Dev",
+"версия 1.6.0 (19 февраля 2026), GPLv3, github.com/qshosfw/deltafw-k1-k5v3, от организации OpenTaiko («свободные прошивки для раций Quansheng»; Telegram-группа разработчиков, на английском: t.me/quansheng_uvk5_en_dev): исправления AM, спектр (F + 5), осовремененный интерфейс, настраиваемые клавиши, AirCopy (копирование настроек по радио), приложение Память с вводом T9; в зависимости от скомпилированной редакции: пароль при включении, зашифрованная память, декодирование морзянки. Редакции Fusion (рации с расширенной памятью) и Custom; прошивка через UVTools2. Исходники предусматривают также готовые редакции: Default; Pro (без игр и сигналов, незаметная связь); Ham (спектр, CW-манипулятор, DTMF, 1750 Гц, погода NOAA); Survive (чрезвычайные ситуации и выживание: фонарик, сигнализация, спасательные функции, без спектра и FM-радио); Explorer (спектр с водопадом, быстрое сканирование, широкий приём); Barebones (минимум, для стабильности). Готовится в репозитории, ещё не опубликовано: версия 1.8.7, с mesh-обменом сообщениями Hermes (пакеты AFSK 1200) в редакциях Ham и Dev"
+],
+"521867242206": [
+"<b>Faux glides</b> : le glide rayonne aussi des lobes parasites au-dessus de la vraie pente (vers 6° et 9°). On intercepte donc le glide par en dessous.",
+"<b>Ложные глиссады</b>: глиссадный маяк излучает и паразитные лепестки над настоящей глиссадой (около 6° и 9°). Поэтому глиссаду перехватывают снизу."
+],
+"521be3eb8ffe": [
+"4. À chaque nouvelle version",
+"4. С каждой новой версией"
+],
+"522098204cba": [
+"FT114-43",
+"FT114-43"
+],
+"5225ae2fa7da": [
+"<a href=\"#24\" color=\"#1A5FB4\"><u>24</u></a>, <a href=\"#25\" color=\"#1A5FB4\"><u>25</u></a>",
+"<a href=\"#24\" color=\"#1A5FB4\"><u>24</u></a>, <a href=\"#25\" color=\"#1A5FB4\"><u>25</u></a>"
+],
+"5226535f7aee": [
+"2 : silence 5 à 240 s",
+"2: тишина 5 - 240 с"
+],
+"522acfe1bb5e": [
+"<b>À lire avant d'installer.</b> Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 19 novembre 2026) ; la plupart ont été publiées pour la v6.3.0 : vérifie dans UV Studio qu'elles sont proposées pour ta version ; leurs pavés sont à la fin de cette fiche.",
+"<b>Прочитай перед установкой.</b> Эти приложения взяты из репозитория «fusion-community» (вкладка Community в UV Studio). Их предлагают авторы, и они <b>не проверены F4HWN</b>: приложение overlay выполняет нативный код с полным доступом к рации, включая передатчик. Устанавливай только приложения авторов, которым доверяешь, и передавай только там, где позволяет твоя лицензия. Список быстро меняется (состояние на 19 ноября 2026); большинство опубликовано для v6.3.0: проверь в UV Studio, предлагают ли их для твоей версии; их блоки — в конце этого листа."
+],
+"522e14667960": [
+"Adresse",
+"Adresse"
+],
+"523beaf5c3fc": [
+"CW QSO Trainer (application des utilisateurs)",
+"CW QSO Trainer (пользовательское приложение)"
+],
+"524fd9094bfa": [
+"WK8G/2",
+"WK8G/2"
+],
+"5256fffffb86": [
+"Notice",
+"Инструкция"
+],
+"525e8024a9e4": [
+"10-24",
+"10-24"
+],
+"52624f70cbc0": [
+"Liste, puis un pavé par application : BandScan, FLEX RX, Horus RX, CW Tx Rx (émission), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2",
+"Список, затем блок на каждое приложение: BandScan, FLEX RX, Horus RX, CW Tx Rx (передача), CBSkaner, InvAudio, MESSENGER, NOISE FIND, RTTY RX, Temp 433, WRCX212 CB-40, CW PRACTICE, Doppler, SelCall, TPMS EU, HF Receiver, Marine VHF, SubGHz Read, CW QSO Trainer, TPMS EU2, TPMS NA, TPMS NA2"
+],
+"5264a8350ecf": [
+"136,000 kHz (WSPR)",
+"136,000 kHz (WSPR)"
+],
+"526f1d38dd9a": [
+"4852.00N / 00220.00E",
+"4852.00N / 00220.00E"
+],
+"5274718b86a9": [
+"Aymeric (ic3ric4)",
+"Aymeric (ic3ric4)"
+],
+"5275ecf61696": [
+"Nœud bien placé (toit, grenier) pour tes autres nœuds",
+"Хорошо размещённый узел (крыша, чердак) для других твоих узлов"
+],
+"527e7a4e9804": [
+"Le Live Viewer d'UV Studio reflète l'écran de la radio sur l'ordinateur : pratique pour capturer un relevé de Sig Finder.",
+"Live Viewer в UV Studio отображает экран рации на компьютере: удобно, чтобы сохранить показания Sig Finder."
+],
+"52801bd9d4fe": [
+"<b>En bref.</b> L'AIS est un système d'identification et de localisation des navires par radio VHF. Chaque émetteur diffuse automatiquement, en clair, son identité, sa position, sa route et sa vitesse. Le but : éviter les collisions, aider les autorités à suivre le trafic et faciliter le sauvetage en mer. L'emport est rendu obligatoire par la convention SOLAS (OMI) pour les navires de commerce concernés depuis 2002, avec une mise en place progressive jusqu'en 2004.",
+"<b>Кратко.</b> AIS — система идентификации и определения местоположения судов через VHF-радио. Каждый передатчик автоматически и открыто транслирует свою идентификацию, позицию, курс и скорость. Цель: избегать столкновений, помогать властям следить за трафиком и облегчать спасение на море. Конвенция SOLAS (ИМО) сделала его обязательным для соответствующих торговых судов с 2002 года, с постепенным введением до 2004."
+],
+"52829301ac98": [
+"à partir de 20 s",
+"от 20 с"
+],
+"5290e4a9a70d": [
+"radiosonde_auto_rx",
+"radiosonde_auto_rx"
 ]
 }
