@@ -22878,5 +22878,445 @@
 "7df213bc1596": [
 "SK1 · SK2",
 "SK1 · SK2"
+],
+"7df2234ef9c1": [
+"BernieMad",
+"BernieMad"
+],
+"7dfca0bfbfa9": [
+"<b>Récepteur</b> en USB : UV-K1 avec le Si4732 (fiche K05), récepteur HF ou SDR. L'audio va vers un décodeur.",
+"<b>Приёмник</b> в USB: UV-K1 с Si4732 (лист K05), HF-приёмник или SDR. Аудио идёт в декодер."
+],
+"7dffb65d1e44": [
+"Pilotes : pourquoi un firmware a le sien",
+"Драйверы: почему у прошивок свой"
+],
+"7e246ae21a23": [
+"<b><font name=\"DVM\">v</font></b> <font size=\"5.6\" color=\"#6B6B7B\">118</font>",
+"<b><font name=\"DVM\">v</font></b> <font size=\"5.6\" color=\"#6B6B7B\">118</font>"
+],
+"7e2ca9ecc3c0": [
+"Ce qu'on trouve dans les appareils jetés, comment le tester, et ce qu'il ne faut jamais ouvrir",
+"Что есть в выброшенных приборах, как это проверить и что никогда нельзя открывать"
+],
+"7e2e25ff53ef": [
+"Analyseur de spectre en mode plage (scanrange).",
+"Анализатор спектра в режиме промежутка (scanrange)."
+],
+"7e305686c882": [
+"Noms des stations FM : saisis les fréquences des canaux dans la première section, puis les fréquences et les noms dans la seconde.",
+"Названия FM-станций: введи частоты каналов в первом разделе, затем частоты и названия во втором."
+],
+"7e33d5779c5f": [
+"Messenger : messages texte en FSK entre radios GOGUFW. Aussi HEARD, Range Check, CALLTX et spectre jusqu'à 1024 échantillons, ACARS RX et APRS en applications. 48 emplacements d'applications, API 4. Module CHIRP dédié, image « multiboot ».",
+"Messenger: текстовые сообщения в FSK между рациями GOGUFW. Также HEARD, Range Check, CALLTX и спектр до 1024 отсчётов, ACARS RX и APRS как приложения. 48 слотов приложений, API 4. Отдельный модуль CHIRP, образ «multiboot»."
+],
+"7e35f508ff2b": [
+"M : 3, 4, 5, 6 bandes",
+"M: 3, 4, 5, 6 диапазонов"
+],
+"7e366650c362": [
+"1840",
+"1840"
+],
+"7e3ad6bfe0d6": [
+"Écouter le radar français <b>GRAVES</b> sur 143,050 MHz, en USB sur 143,049 MHz : chaque météore donne un bip vers 1 kHz ; ou les liaisons MSK144 des radioamateurs (fiche 30)",
+"Слушать французский радар <b>GRAVES</b> на 143,050 МГц, в USB на 143,049 МГц: каждый метеор даёт сигнал около 1 кГц; или любительские связи MSK144 (лист 30)"
+],
+"7e41d6ae04b3": [
+"R2 normalisée",
+"Нормализованный R2"
+],
+"7e4455ee8301": [
+"édition ApeXLabs décrite en K03 et fournie dans le Kit (Firmwares et CHIRP) ; version 7.6.13 (14 novembre 2026) : spectre avec waterfall, décodage Morse sur la radio, encodage d'un texte tapé en Morse ; l'édition ApeXLabs lance des applications installées avec UV Studio (F + 7) ; Roger MDC-1200 (trois vrais paquets FFSK) ; indicateur de batterie corrigé",
+"редакция ApeXLabs, описанная в K03 и добавленная в набор (Firmwares и CHIRP); версия 7.6.13 (14 ноября 2026): спектр с водопадом, декодирование морзянки на рации, кодирование набранного текста морзянкой; редакция ApeXLabs запускает приложения, установленные через UV Studio (F + 7); Roger MDC-1200 (три настоящих пакета FFSK); исправлен индикатор батареи"
+],
+"7e5588623c9c": [
+"Longueur un peu supérieure à 3 cm. L'auteur ne donne pas le schéma de câblage : une lame à la pointe, l'autre au manchon.",
+"Длина чуть больше 3 см. Автор не приводит схемы распайки: одна пластина на кончик, другая на гильзу."
+],
+"7e5a0f7a0f72": [
+"Les entrées Port s'appellent maintenant TRS (TRS HandKey, TRS Iambic…), pour ne pas les confondre avec les entrées USB Port.",
+"Входы Port теперь называются TRS (TRS HandKey, TRS Iambic…), чтобы не путать их со входами USB Port."
+],
+"7e6242d60947": [
+"ATS Mini V4 en bref",
+"ATS Mini V4 вкратце"
+],
+"7e65166636f8": [
+"<a href=\"#14\" color=\"#1A5FB4\"><u>14</u></a> à <a href=\"#18\" color=\"#1A5FB4\"><u>18</u></a>",
+"<a href=\"#14\" color=\"#1A5FB4\"><u>14</u></a> - <a href=\"#18\" color=\"#1A5FB4\"><u>18</u></a>"
+],
+"7e6557826d20": [
+"Long : comme F +. F + : change de bande 1 à 7 ; en mémoire, copie le canal vers le VFO",
+"Долго: как F +. F + : меняет диапазон 1 - 7; в памяти копирует канал в VFO"
+],
+"7e6890e171f3": [
+"Comment sauvegarder le firmware d'usine ?",
+"Как сохранить заводскую прошивку?"
+],
+"7e73edb99a3d": [
+"Le préambule sert à la synchronisation du récepteur. L'immatriculation identifie l'avion, le label (2 caractères) indique le type de message, et le CRC-16 permet de détecter les erreurs de transmission.",
+"Преамбула служит для синхронизации приёмника. Регистрационный номер идентифицирует самолёт, метка (2 символа) указывает тип сообщения, а CRC-16 позволяет обнаруживать ошибки передачи."
+],
+"7e792fb776f7": [
+"—•——",
+"—•——"
+],
+"7e83ca2a65d6": [
+"b1",
+"b1"
+],
+"7e97bb58042a": [
+"ATIS aéronautique",
+"Авиационный ATIS"
+],
+"7e9c39406c5d": [
+"ECO",
+"ECO"
+],
+"7e9d06f68274": [
+"Schottky",
+"Schottky"
+],
+"7eaeff5a70c9": [
+"<b>FN1</b> : ajoute la fréquence actuelle à la liste noire du scan (128 fréquences ; au-delà, les premières sont effacées), en tenant jusqu'au premier clignotement de la diode rouge (au second clignotement, la liste noire est effacée). La liste noire est remise à zéro à l'arrêt / redémarrage. Pour garder des fréquences de parasites permanents, mets-les dans la liste noire enregistrée : entre dans le menu des préréglages (par M, puis fais défiler avec M jusqu'à SAVE et ▲) ; les 16 dernières fréquences de la liste noire sont enregistrées. Pour effacer la liste noire enregistrée : FN1 long jusqu'au second clignotement de la diode rouge (dans le spectre), puis enregistre dans le menu des préréglages. <b>!!!</b> Pour que la liste noire enregistrée marche bien, au premier lancement du scanner après l'installation du firmware, il est conseillé de l'effacer par FN1 long, avec enregistrement.",
+"<b>FN1</b>: добавляет текущую частоту в чёрный список сканирования (128 частот; сверх этого первые стираются), удерживая до первого мигания красного диода (на втором мигании чёрный список стирается). Чёрный список сбрасывается при выключении / перезапуске. Чтобы сохранить частоты постоянных помех, внеси их в сохранённый чёрный список: зайди в меню пресетов (через M, затем прокрути M до SAVE и ▲); сохраняются 16 последних частот чёрного списка. Чтобы стереть сохранённый чёрный список: долгое FN1 до второго мигания красного диода (в спектре), затем сохрани в меню пресетов. <b>!!!</b> Чтобы сохранённый чёрный список работал хорошо, при первом запуске сканера после установки прошивки рекомендуется стереть его долгим FN1 с сохранением."
+],
+"7eb2aeca4de3": [
+"Un disque piézo de buzzer, un tube, de la résine et un petit préampli : écouter sous l'eau pour quelques euros",
+"Пьезодиск от зуммера, трубка, смола и небольшой предусилитель: слушать под водой за несколько евро"
+],
+"7eb3c809565e": [
+"Abr.",
+"Abr."
+],
+"7ec5c61b50f1": [
+"Rien pour toi, retourne à la base",
+"Для тебя ничего, возвращайся на базу"
+],
+"7ec9aa986eda": [
+"Pour une autre fréquence, prends la longueur des brins dans le tableau plus bas.",
+"Для другой частоты возьми длину штырей из таблицы ниже."
+],
+"7ecb9ed41f31": [
+"Après la fabrication, il faudra évidemment un ajustage à la lime aiguille pour que les supports de rayons bougent librement. Puis on y visse les rayons par leur filetage, et on les coupe à la bonne longueur (on ne jette pas les chutes). On obtient au final cette pièce, ou une semblable :",
+"После изготовления, понятно, потребуется подгонка-напиливание надфилями, чтобы держатели спиц ходили свободно. Потом вкручиваем в них по резьбе спицы и обрезаем под нужный размер (обрезки не выкидываем). В итоге мы получаем вот такое изделие или подобное:"
+],
+"7ecc123f0dfe": [
+"8828 (à vérifier)",
+"8828 (проверь)"
+],
+"7ece2a64e3a5": [
+"Menu.",
+"Menu."
+],
+"7ecf4b578750": [
+"<b>Avec la v7</b> (depuis le 18 novembre 2026) : UV Studio gère <b>64 emplacements d'applications</b> (48 avant), installe les ressources du firmware (polices, textes des menus) après l'image, et contrôle le <b>niveau d'API</b> de chaque application (niveau 4 pour la V7 : fiche K10). Une application trop récente pour le firmware est refusée avec un message.",
+"<b>С v7</b> (с 18 ноября 2026): UV Studio управляет <b>64 слотами приложений</b> (раньше 48), после образа устанавливает ресурсы прошивки (шрифты, тексты меню) и проверяет <b>уровень API</b> каждого приложения (уровень 4 для V7: лист K10). Приложение, слишком новое для прошивки, отклоняется с сообщением."
+],
+"7ededb007ace": [
+"Fusion (F4HWN v7) propose l'application <b>Sonde M10, M20, RS41</b> et <b>Sonde MRZ</b> (fiche K16), et l'application communautaire <b>Horus RX</b> pour les ballons amateurs Horus Binary (fiche K16) : elles décodent la trame directement dans la radio (identifiant, position, altitude, température).",
+"Fusion (F4HWN v7) предлагает приложение <b>Sonde M10, M20, RS41</b> и <b>Sonde MRZ</b> (лист K16), а также приложение сообщества <b>Horus RX</b> для любительских аэростатов Horus Binary (лист K16): они декодируют кадр прямо в рации (идентификатор, позиция, высота, температура)."
+],
+"7edfa2297d52": [
+"1. En mode fréquence, règle le VFO du haut et celui du bas sur les deux limites de la plage.",
+"1. В режиме частоты установи верхний и нижний VFO на две границы диапазона."
+],
+"7ee8890072d9": [
+"Dans Karina, la bande 27 MHz est ouverte en réception et en émission par défaut. Pour recevoir, il faut une antenne accordée sur cette bande. Mais émettre sur cette bande avec une radio sans modification ne donne pas de liaison correcte (puissance trop faible) ; de plus, à cause des caractéristiques physiques de la radio, l'émission y crée des parasites sur la bande aviation et grille l'étage de sortie.",
+"В Karina диапазон 27 МГц по умолчанию открыт на приём и передачу. Для приёма нужна антенна, настроенная на этот диапазон. Но передача в этом диапазоне с немодифицированной рацией не даёт нормальной связи (слишком малая мощность); к тому же из-за физических характеристик рации передача там создаёт помехи в авиационном диапазоне и сжигает выходной каскад."
+],
+"7ee9a5bbc612": [
+"<b>En tête du manuel.</b> « Alors, tu l'as cassée ? C'est le moment d'ouvrir le manuel. » Les ajouts, précisions et nouveautés sont surlignés en couleur dans l'original. <b>!!! SAUVEGARDE LES CALIBRATIONS D'USINE !!!</b> Après le flashage, il faut recharger les calibrations, puis faire une remise à zéro : menu → reset → vfo.",
+"<b>В начале руководства.</b> «Что, сломал? Самое время открыть руководство.» Дополнения, уточнения и новинки в оригинале выделены цветом. <b>!!! СОХРАНИ ЗАВОДСКИЕ КАЛИБРОВКИ !!!</b> После прошивки нужно снова загрузить калибровки, затем сделать сброс: меню → reset → vfo."
+],
+"7eedb9a03a37": [
+"La BLU (USB/LSB) se pratique sur certains canaux hauts de la bande, avec de la longue distance quand la propagation s'ouvre (été, jour).",
+"SSB (USB/LSB) используют на некоторых верхних каналах диапазона, с дальними связями, когда открывается прохождение (лето, день)."
+],
+"7eeec20a046a": [
+"« Menu butin » : collecte automatiquement les fréquences où il y a eu réception, pendant le scan du spectre et du VFO (128 fréquences ; au-delà, les premières sont effacées ; tri du dernier trouvé, filtre des doublons, affichage des sous-tons détectés). Si la fréquence est en mémoire, le nom du canal s'affiche (si elle y est deux fois, le nom du premier canal de la liste). Le temps écoulé depuis la dernière réception s'affiche aussi. M envoie la fréquence choisie vers la voie VFO active ; pour la mettre en mémoire depuis le VFO : point 13 Mem_ch. Le menu butin s'efface au redémarrage de la radio.",
+"«Меню добычи»: автоматически собирает частоты, на которых был приём, во время сканирования спектра и VFO (128 частот; сверх этого первые стираются; сортировка по последнему найденному, фильтр дубликатов, показ обнаруженных субтонов). Если частота есть в памяти, показывается название канала (если дважды — название первого канала в списке). Показывается также время, прошедшее с последнего приёма. M отправляет выбранную частоту в активный канал VFO; чтобы записать её в память из VFO: пункт 13 Mem_ch. Меню добычи стирается при перезапуске рации."
+],
+"7ef0b31acc6c": [
+"114 s / 58 s",
+"114 s / 58 s"
+],
+"7ef9d03282f0": [
+"2,4 et 5 GHz",
+"2,4 и 5 ГГц"
+],
+"7f0131695671": [
+"DTMF : deux tonalités par touche",
+"DTMF: два тона на клавишу"
+],
+"7f02dd3826fa": [
+"Le modem : transforme le texte en son et le son en texte (MT63, PSK, Olivia, RTTY, CW…)",
+"Модем: превращает текст в звук и звук в текст (MT63, PSK, Olivia, RTTY, CW…)"
+],
+"7f07bdbd4ab9": [
+"Taraudés 4-40 (≈ M3), collés à l'époxy",
+"С резьбой 4-40 (≈ M3), вклеенные эпоксидкой"
+],
+"7f20982f33d0": [
+"Où l'entendre",
+"Где услышать"
+],
+"7f26406a3eed": [
+"Correction",
+"Коррекция"
+],
+"7f27e37a39b4": [
+"<b>Panneau</b> : un panneau de 5 à 20 W suffit pour une station d'écoute. Place-le face au sud, incliné, sans ombre, même partielle (une ombre sur une cellule fait chuter la production).",
+"<b>Панель</b>: для станции прослушивания хватит панели 5 - 20 Вт. Размести её на юг, наклонно, без тени, даже частичной (тень на одном элементе резко снижает выработку)."
+],
+"7f32636fa8a9": [
+"Les priorités valides qui ne sont pas dans les listes scannées sont vérifiées entre les listes ; un doublon n'est vérifié qu'une fois.",
+"Действующие приоритеты, которых нет в сканируемых списках, проверяются между списками; дубликат проверяется только раз."
+],
+"7f32f3c34f60": [
+"Fils, soudures, contacts du paddle (fiche DIY18)",
+"Провода, пайки, контакты paddle (лист DIY18)"
+],
+"7f34b950d302": [
+"17,7 cm",
+"17,7 cm"
+],
+"7f4518e3732a": [
+"Les touches",
+"Клавиши"
+],
+"7f4d9a10825d": [
+"2 tronçons : 19,3 cm et 38,9 cm",
+"2 отрезка: 19,3 см и 38,9 см"
+],
+"7f5329f7f9bc": [
+"Écoute si un CROSS ou un navire accuse réception.",
+"Слушай, подтверждает ли приём CROSS или судно."
+],
+"7f5365a23062": [
+"<b>La diode D1</b> ne laisse passer que les alternances positives (courbe 2), <b>C2</b> lisse la porteuse : il reste l'enveloppe, donc le son (courbe 3).",
+"<b>Диод D1</b> пропускает только положительные полуволны (кривая 2), <b>C2</b> сглаживает несущую: остаётся огибающая, то есть звук (кривая 3)."
+],
+"7f5896cbf46e": [
+"I = P / U",
+"I = P / U"
+],
+"7f6296bdc47b": [
+"<b>C'est quoi ?</b> Réseau radioamateur de positions, messages, météo et télémétrie, créé par Bob Bruninga (WB4APR). Les stations émettent de courts paquets, relayés par des digipeaters et des iGates vers Internet (APRS-IS, visible sur aprs.fi). Les paquets sont des trames AX.25 UI en AFSK 1200 bauds (Bell 202) sur porteuse FM VHF. Émettre exige un indicatif radioamateur.",
+"<b>Что это?</b> Любительская сеть позиций, сообщений, погоды и телеметрии, созданная Бобом Брунингой (WB4APR). Станции передают короткие пакеты, которые ретранслируют digipeater'ы и iGate'ы в Интернет (APRS-IS, видно на aprs.fi). Пакеты — это кадры AX.25 UI в AFSK 1200 Бод (Bell 202) на FM-несущей VHF. Передача требует любительского позывного."
+],
+"7f673bd750a5": [
+"≈ 23 222 km",
+"≈ 23 222 km"
+],
+"7f6e5a6efab1": [
+"Verdict",
+"Вывод"
+],
+"7f72ccbee676": [
+"5 : inverse points et traits",
+"5: меняет местами точки и тире"
+],
+"7f7419d67ee8": [
+"Les nouveaux messages utilisent une alerte monophonique de téléphone classique, mesurée sur la référence Nokia demandée : quatre notes égales de 932 Hz et 200 ms en deux paires rapprochées, avec une pause plus longue entre les paires. L'accusé de réception (ACK) utilise le même court bip de confirmation qu'un PONG manuel. Les deux suivent le réglage MsgBeep de Messenger.",
+"Новые сообщения используют монофонический сигнал классического телефона, измеренный по запрошенному эталону Nokia: четыре одинаковые ноты 932 Гц по 200 мс в двух тесных парах, с более длинной паузой между парами. Подтверждение (ACK) использует тот же короткий сигнал подтверждения, что и ручной PONG. Оба зависят от настройки MsgBeep в Messenger."
+],
+"7f766543fbbe": [
+"<b>Lire les tableaux.</b> <b>Long</b> = appui long ; <b>F +</b> = touche F (ou F #) puis la touche. SK1 / SK2 = touches latérales. UP / DOWN s'appelle LEFT / RIGHT sur UV-K1 selon le réglage SetNav (menu caché 76 / 77).",
+"<b>Как читать таблицы.</b> <b>Долго</b> = долгое нажатие; <b>F +</b> = клавиша F (или F #), затем клавиша. SK1 / SK2 = боковые клавиши. UP / DOWN на UV-K1 называется LEFT / RIGHT в зависимости от настройки SetNav (скрытое меню 76 / 77)."
+],
+"7f7790bd50d5": [
+"FGuide, FirstAid, FSurvival : mise en page.",
+"FGuide, FirstAid, FSurvival: вёрстка."
+],
+"7f79c3a3334d": [
+"UP / DOWN change de message ; MENU répond ou renvoie ; F supprime ; EXIT revient.",
+"UP / DOWN меняет сообщение; MENU отвечает или пересылает; F удаляет; EXIT возвращает."
+],
+"7f7b95dd267c": [
+"Comment l'utiliser",
+"Как пользоваться"
+],
+"7f8f6b856eb7": [
+"20 dB",
+"20 dB"
+],
+"7fa1de909e02": [
+"CWfreq",
+"CWfreq"
+],
+"7fa5eddfec57": [
+"P25",
+"P25"
+],
+"7fab59ad9913": [
+"Passer à un emplacement copie son image dans la flash interne, et la radio redémarre dessus. Les emplacements eux-mêmes ne changent pas : tu peux revenir plus tard. Après un flashage avec un outil habituel, le premier démarrage affiche <b>Init Main</b> et <b>DO NOT POWER OFF</b> avec une barre de progression, pendant que la radio copie le nouveau firmware dans l'emplacement M. Cela n'arrive qu'une fois, et remplace ce que M contenait. Pour garder ce firmware-là, copie-le dans l'un des emplacements 1 à 4 avec UV Studio <b>avant</b> de flasher autre chose.",
+"Переход на слот копирует его образ во внутреннюю флеш-память, и рация перезапускается в нём. Сами слоты не меняются: потом можно вернуться. После прошивки обычным инструментом первый запуск показывает <b>Init Main</b> и <b>DO NOT POWER OFF</b> с полосой прогресса, пока рация копирует новую прошивку в слот M. Это происходит только раз и заменяет то, что было в M. Чтобы сохранить ту прошивку, скопируй её в один из слотов 1 - 4 через UV Studio <b>прежде чем</b> прошивать что-то другое."
+],
+"7fb6882a85db": [
+"année de la spécification",
+"год спецификации"
+],
+"7fb961082f6e": [
+"145 MHz, VF 0,66 : 150 × 0,66 / 145 = 68 cm",
+"145 МГц, VF 0,66: 150 × 0,66 / 145 = 68 см"
+],
+"7fb9f70c5a18": [
+"24012KT",
+"24012KT"
+],
+"7fbca4d982cd": [
+"<b>Danger : chaque emplacement demande un firmware multiboot.</b> Ne mets dans un emplacement qu'un firmware qui contient le multiboot : ce firmware depuis la v2.0, ou Fusion de F4HWN v6.x et ses éditions. Ni UV Studio ni la radio ne le vérifient. Si tu passes à un firmware sans multiboot, tenir <b>M</b> à l'allumage ne fait plus rien et UV Studio ne voit plus les emplacements. Ils sont toujours là : pour les retrouver, flashe un firmware multiboot avec un outil habituel. Il se copie dans l'emplacement M au premier démarrage, et les emplacements 1 à 4 restent comme ils étaient.",
+"<b>Опасность: каждый слот требует прошивки с multiboot.</b> Записывай в слот только прошивку, содержащую multiboot: эту прошивку с v2.0 или Fusion от F4HWN v6.x и его редакции. Ни UV Studio, ни рация этого не проверяют. Если перейти на прошивку без multiboot, удержание <b>M</b> при включении больше ничего не даёт, а UV Studio больше не видит слотов. Они никуда не деваются: чтобы их вернуть, прошей прошивку с multiboot обычным инструментом. При первом запуске она копируется в слот M, а слоты 1 - 4 остаются как были."
+],
+"7fbd17013d8a": [
+"<b>3</b>",
+"<b>3</b>"
+],
+"7fc92c31e8ad": [
+"Gain de 2 à 3 dBi, polarisation verticale : adaptée à la marine, à l'AIS et aux relais.",
+"Усиление 2 - 3 dBi, вертикальная поляризация: подходит для морской связи, AIS и ретрансляторов."
+],
+"7fd1880116b2": [
+"Germanium",
+"Germanium"
+],
+"7fdcafe6ceb7": [
+"Batterie : avec le rétroéclairage éteint en permanence, la radio tient plus longtemps lors d'un long événement, d'une randonnée de plusieurs jours ou dans un kit de secours.",
+"Батарея: с постоянно выключенной подсветкой рация работает дольше во время длительного события, многодневного похода или в аварийном наборе."
+],
+"7fe46738a2fc": [
+"Idem, version plus performante",
+"То же, более эффективная версия"
+],
+"7fe5475b7ea0": [
+"À vérifier : souvent coupée",
+"Проверь: часто выключен"
+],
+"7fe59d9fb62d": [
+"Scanne une ou plusieurs bandes enregistrées : limites, modulation et pas.",
+"Сканирует один или несколько сохранённых диапазонов: границы, модуляцию и шаг."
+],
+"7fe95193cb3f": [
+"300 m ou plus",
+"300 м или больше"
+],
+"7fea2223e172": [
+"messages de 36 caractères, saisie de type T9 ;",
+"сообщения на 36 символов, ввод типа T9;"
+],
+"7feaa18bee80": [
+"Une flèche suit l'indicateur AUTO : <b>&gt;</b> balayage de gauche à droite, <b>&lt;</b> de droite à gauche (exemple : A:NORM&gt;).",
+"Стрелка следует за индикатором AUTO: <b>&gt;</b> сканирование слева направо, <b>&lt;</b> справа налево (пример: A:NORM&gt;)."
+],
+"7fee7fbb8228": [
+"1 à 4",
+"1 - 4"
+],
+"7ff20370c8e0": [
+"Nom",
+"Название"
+],
+"7ffac91eb0e1": [
+"2N3904 ou BC547 ; 4,7 kΩ",
+"2N3904 или BC547; 4,7 кОм"
+],
+"7ffcd066a69f": [
+"≈ 50 à 75 Ω (symétrique)",
+"≈ 50 - 75 Ом (симметрично)"
+],
+"7ffe691256b5": [
+"Équipements qui ne répondent pas aux interrogations",
+"Оборудование, не отвечающее на запросы"
+],
+"8008c92e5712": [
+"Remède",
+"Что сделать"
+],
+"8009e6c74887": [
+"La nuit : le guide d'ondes entre le sol et l'ionosphère trie les fréquences",
+"Ночью: волновод между землёй и ионосферой сортирует частоты"
+],
+"80140dac33bc": [
+"Signal horaire français (ex-France Inter grandes ondes), utilisé par des horloges et des automates.",
+"Французский сигнал точного времени (бывшие длинные волны France Inter), используется часами и автоматами."
+],
+"8015632c413f": [
+"Usage typique",
+"Типичное использование"
+],
+"801eaaf60a06": [
+"NiMH (piles AA rechargeables)",
+"NiMH (аккумуляторы AA)"
+],
+"801ee1f3600b": [
+"<b>6. Ça ne répond pas ?</b> Échange les fils TXD et RXD : beaucoup de modules ont ces deux noms inversés. Vérifie ensuite que les fiches sont bien enfoncées, puis le cavalier 3,3 V.",
+"<b>6. Не отвечает?</b> Поменяй местами провода TXD и RXD: во многих модулях эти названия перепутаны. Затем проверь, вставлены ли штекеры до конца, и перемычку 3,3 В."
+],
+"8020ca32b80a": [
+"Fréquences VOLMET de mémoire, à vérifier. Les basses passent surtout la nuit, les hautes le jour. Pour les ATIS et le VOLMET VHF en France, voir l'AIP (SIA).",
+"Частоты VOLMET по памяти, проверь. Низкие проходят в основном ночью, высокие днём. Об ATIS и VHF VOLMET во Франции см. AIP (SIA)."
+],
+"8021abd3fbff": [
+"<b><font name=\"DVM\">M</font></b> <font size=\"5.6\" color=\"#6B6B7B\">77</font>",
+"<b><font name=\"DVM\">M</font></b> <font size=\"5.6\" color=\"#6B6B7B\">77</font>"
+],
+"803e3c0952c9": [
+"Exemple : 104K = 100 nF à 10 %",
+"Пример: 104K = 100 нФ с 10 %"
+],
+"8041b7e59f7f": [
+"Gaine thermorétractable, colle chaude, entretoise",
+"Термоусадка, термоклей, дистанционная втулка"
+],
+"804c871f56d1": [
+"4. Analyseur de spectre",
+"4. Анализатор спектра"
+],
+"804d1760ce66": [
+"MT63 : messages d'urgence (NBEMS)",
+"MT63: аварийные сообщения (NBEMS)"
+],
+"804d3c758a92": [
+"Position (ta position ?)",
+"Позиция (твоя позиция?)"
+],
+"80565bd51963": [
+"Asie à l'est de la ligne A (Iran compris) et Océanie",
+"Азия к востоку от линии A (включая Иран) и Океания"
+],
+"8056efdda5f6": [
+"Rapide, très répandu en VHF",
+"Быстрый, очень распространён на VHF"
+],
+"805d5eac65c3": [
+"Des erreurs sont possibles",
+"Возможные ошибки"
+],
+"805fbc4e576c": [
+"TRS+Btn Iambic / Reversed",
+"TRS+Btn Iambic / Reversed"
+],
+"80610989f924": [
+"Le schéma de l'antenne est celui d'une Yagi croisée classique, avec déphasage à droite et des vibrateurs larges bande. Le schéma électrique et les valeurs des éléments d'adaptation sont bien connus des amateurs de communication par relais de constellations de satellites géostationnaires.",
+"Схема антенны — это классическая кросс-яги с правым фазовым сдвигом и широкополосным исполнением вибраторов. Электрическая схема и параметры согласующих элементов широко известны в кругах любителей связи на основе спутниковой ретрансляции геостационарных спутниковых группировок."
+],
+"80658c64f144": [
+"1197",
+"1197"
+],
+"8065c9467260": [
+"excellent",
+"отлично"
+],
+"8067c7208e8d": [
+"caoutchouc liquide (outils) ou vernis épais",
+"жидкая резина (для инструментов) или густой лак"
+],
+"806a8bccdb91": [
+"Affichage monochrome ou couleur selon la version ; le firmware y dessine spectre, waterfall et applications.",
+"Монохромный или цветной экран в зависимости от версии; прошивка рисует на нём спектр, водопад и приложения."
 ]
 }
