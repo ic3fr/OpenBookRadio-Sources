@@ -46198,5 +46198,45 @@
 "ffc6d9653d6e": [
 "131,725",
 "131,725"
+],
+"ffd4cbce074f": [
+"3 VFO/MR",
+"3 VFO/MR"
+],
+"ffd76d15f1e4": [
+"Filtres et bobines 2 à 30 MHz",
+"Фильтры и катушки 2 - 30 МГц"
+],
+"ffdacf92d84d": [
+"<b>1. Préparer</b> : panne propre et étamée, pièces propres, composant tenu (troisième main, ruban).",
+"<b>1. Подготовить</b>: чистое лужёное жало, чистые детали, закреплённый компонент («третья рука», лента)."
+],
+"ffe3836062f4": [
+"<b>Attention.</b> Avant de flasher, regarde la <b>révision</b> de ton appareil : un programme fait pour une révision peut ne pas marcher sur une autre (c'est le cas de la Tab5 pour K1Viewer, fiche K17). Garde une copie du programme d'origine si le fabricant la fournit.",
+"<b>Внимание.</b> Прежде чем прошивать, посмотри <b>ревизию</b> своего устройства: программа для одной ревизии может не работать на другой (так бывает с Tab5 для K1Viewer, лист K17). Сохрани копию оригинальной программы, если производитель её предоставляет."
+],
+"ffe54265ead1": [
+"Également WWVB (États-Unis) sur 60 kHz.",
+"Также WWVB (США) на 60 кГц."
+],
+"ffea37863346": [
+"BLMin bas pour la nuit et la batterie",
+"Низкий BLMin для ночи и батареи"
+],
+"fff0e53e06c4": [
+"rtl_433 -f 868.3M : laisser tourner quelques minutes, les capteurs n'émettent pas en continu",
+"rtl_433 -f 868.3M: дать поработать несколько минут, датчики не передают непрерывно"
+],
+"fff222a011dc": [
+"Liseré <font color='#1B9E3E'><b>vert</b></font> : l'application ne fait que recevoir. Liseré <font color='#D32F2F'><b>rouge</b></font> : elle peut émettre (indicatif radioamateur ou usage autorisé requis). NAV = UP / DOWN (UV-K5 V3) ou LEFT / RIGHT (UV-K1) ; F puis X = F puis la touche ; EXIT quitte l'application.",
+"Полоска <font color='#1B9E3E'><b>зелёная</b></font>: приложение только принимает. Полоска <font color='#D32F2F'><b>красная</b></font>: оно может передавать (нужен любительский позывной или разрешённое использование). NAV = UP / DOWN (UV-K5 V3) или LEFT / RIGHT (UV-K1); F, затем X = F, затем клавиша; EXIT выходит из приложения."
+],
+"fff6a786a694": [
+"Courbes illustratives d'un balayage : le programme cherche les pics qui dépassent un seuil de niveau reçu.",
+"Иллюстративные кривые развёртки: программа ищет пики, превышающие порог уровня приёма."
+],
+"fffffe5ada3a": [
+"Couche",
+"Слой"
 ]
 }
