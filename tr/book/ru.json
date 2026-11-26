@@ -11878,5 +11878,445 @@
 "41e80bdc79b5": [
 "ondes courtes",
 "короткие волны"
+],
+"41f448afc826": [
+"346",
+"346"
+],
+"41fce9361553": [
+"Fiche rouge dans la borne « A » ; jamais en parallèle sur une batterie, c'est un court-circuit",
+"Красный штекер в гнездо «A»; никогда параллельно батарее, это короткое замыкание"
+],
+"42099b4af021": [
+"/",
+"/"
+],
+"420cbc528f75": [
+"OFF pour une écoute discrète",
+"OFF для незаметного прослушивания"
+],
+"421038b93d81": [
+"70°, en pratique 30°",
+"70°, эффективно — 30°"
+],
+"421251ee4947": [
+"Chaque satellite envoie l'heure de son horloge atomique et sa position. Le retard du signal donne la distance, et trois distances donnent un point.",
+"Каждый спутник отправляет время своих атомных часов и свою позицию. Задержка сигнала даёт расстояние, а три расстояния дают точку."
+],
+"4219335bac85": [
+"Bobine 100 tours (≈ 230 µH), prise à 10 tours",
+"Катушка на 100 витков (≈ 230 мкГн), отвод на 10-м витке"
+],
+"4226fc225cda": [
+"Aucune poursuite nécessaire : on la fixe verticalement, dégagée. Plus sensible que le dipôle en V vers le zénith. Plan à suivre à la lettre (tube PVC et fil de cuivre)",
+"Слежение не нужно: её крепят вертикально, на открытом месте. Чувствительнее V-диполя в направлении зенита. Чертёж нужно выполнить точно (труба ПВХ и медный провод)"
+],
+"42297529690a": [
+"3500 - 3800 kHz",
+"3500 - 3800 kHz"
+],
+"4231be174728": [
+"Liste",
+"Liste"
+],
+"4233b2672fac": [
+"50 293 (R2, R3)",
+"50 293 (R2, R3)"
+],
+"4237b05b0d59": [
+"6 symboles DX (125) et 8 symboles RX (111 à 104)",
+"6 символов DX (125) и 8 символов RX (111 - 104)"
+],
+"423954bfe8ba": [
+"01011",
+"01011"
+],
+"4240f76271e8": [
+"Radiotélétype : fiche d'écoute et de décodage",
+"Радиотелетайп: лист прослушивания и декодирования"
+],
+"4249ca087dd3": [
+"<b>Ondes longues</b> : le Si4732 descend jusqu'à environ 150 kHz, il reçoit donc ALS162 mais pas DCF77 ni MSF. Pour 60 et 77,5 kHz : une clé SDR en échantillonnage direct (fiche 3), une boucle ou un fil long, ou le module DCF77.",
+"<b>Длинные волны</b>: Si4732 опускается примерно до 150 кГц, поэтому он принимает ALS162, но не DCF77 и не MSF. Для 60 и 77,5 кГц: SDR-донгл с прямой дискретизацией (лист 3), рамка или длинный провод, или модуль DCF77."
+],
+"424a167331e2": [
+"<b>Le signal.</b> La station de Pucheng (Shaanxi) émet en AM sur 2,5, 5, 10 et 15 MHz : un top de 10 ms à 1000 Hz chaque seconde (300 ms à la minute) et, à certaines minutes, des tops de 100 ms pour le temps UT1. L'indicatif BPM est donné en Morse, puis par une voix. <b>Waterfall.</b> Dans le son démodulé : l'indicatif, puis de très courts traits à 1000 Hz, un par seconde, avec un plus long à la minute. Souvent mêlé à WWV, sur les mêmes fréquences (fiche 40).",
+"<b>Сигнал.</b> Станция в Пучэне (Шэньси) передаёт в AM на 2,5, 5, 10 и 15 МГц: импульс 10 мс на 1000 Гц каждую секунду (300 мс на минуте) и в определённые минуты импульсы 100 мс для времени UT1. Позывной BPM передаётся морзянкой, затем голосом. <b>Водопад.</b> В демодулированном звуке: позывной, затем очень короткие чёрточки на 1000 Гц, одна в секунду, и более длинная на минуте. Часто смешивается с WWV на тех же частотах (лист 40)."
+],
+"424cfe72e54e": [
+"<b>Les nappes sont vitales</b> : pour les nappes de l'écran et du clavier, la règle d'or est <b>douceur, délicatesse, précision</b>.",
+"<b>Шлейфы — это жизненно важно</b>: для шлейфов экрана и клавиатуры золотое правило — <b>мягкость, деликатность, точность</b>."
+],
+"4250367b1a72": [
+"<a href=\"#29\" color=\"#1A5FB4\"><u>29</u></a>",
+"<a href=\"#29\" color=\"#1A5FB4\"><u>29</u></a>"
+],
+"4251065f15a4": [
+"Fin",
+"Конец"
+],
+"42543a49c4e4": [
+"FB",
+"FB"
+],
+"425d21a39beb": [
+"Effacement d'une mémoire.",
+"Стирание ячейки памяти."
+],
+"426095a2d020": [
+"Plus avec l'écran allumé et le haut-parleur fort ; à mesurer sur ta radio",
+"Больше с включённым экраном и громким громкоговорителем; измерь на своей рации"
+],
+"4270e88b12af": [
+"<b>À savoir.</b> Recevoir est libre, mais sur le terrain n'entre pas dans une propriété privée et évite lignes électriques, grands arbres, plans d'eau et routes. Les sondes appartiennent aux services météo et portent souvent une étiquette indiquant que faire en cas de découverte. N'émets jamais sur ces fréquences.",
+"<b>Полезно знать.</b> Принимать свободно, но на местности не заходи на частную собственность и избегай линий электропередачи, высоких деревьев, водоёмов и дорог. Зонды принадлежат метеослужбам и часто имеют этикетку с инструкцией, что делать, если найдёшь. Никогда не передавай на этих частотах."
+],
+"4277b86f6ec4": [
+"× 10 en puissance : +10 dB",
+"× 10 по мощности: +10 дБ"
+],
+"42808e429b2e": [
+"44,0 cm",
+"44,0 cm"
+],
+"428725925451": [
+"AFSK 1200 bd, GMSK 9600 bd, parfois LoRa ou CW : gr-satellites, SatDump ; le réseau <b>SatNOGS</b> (network.satnogs.org : plus de 4000 stations bénévoles inscrites, près de 500 actives) publie les passages et, pour chaque observation, l'audio, le waterfall et les trames décodées : on y retrouve un passage manqué, et on peut y inscrire sa propre station de réception",
+"AFSK 1200 Бод, GMSK 9600 Бод, иногда LoRa или CW: gr-satellites, SatDump; сеть <b>SatNOGS</b> (network.satnogs.org: более 4000 зарегистрированных волонтёрских станций, около 500 активных) публикует пролёты и для каждого наблюдения аудио, водопад и декодированные кадры: там можно найти пропущенный пролёт и зарегистрировать собственную приёмную станцию"
+],
+"42946dba5824": [
+"NONE, VOLTAGE, PERCENT",
+"NONE, VOLTAGE, PERCENT"
+],
+"429c757b03ef": [
+"Bobines d'accord, VFO, filtres, tores (fiche 58)",
+"Катушки настройки, VFO, фильтры, тороиды (лист 58)"
+],
+"429cc2d5732e": [
+"lignée Robzyl (Robby69400 et Zylka, d'après ses remerciements), avec du code de F4HWN",
+"линия Robzyl (Robby69400 и Zylka, по его благодарностям), с кодом F4HWN"
+],
+"429e7730e7cf": [
+"Un courant alternatif dans un conducteur rayonne une onde. L'antenne est efficace quand elle est <b>résonante</b> : sa longueur électrique vaut un multiple impair de λ/4 (vu du point d'alimentation), le courant est alors maximal au point d'alimentation et l'impédance est purement résistive, donc peu d'énergie est renvoyée vers l'émetteur.",
+"Переменный ток в проводнике излучает волну. Антенна эффективна, когда она <b>резонансная</b>: её электрическая длина равна нечётному кратному λ/4 (от точки питания), тогда ток в точке питания максимален, а импеданс чисто активный, так что мало энергии возвращается к передатчику."
+],
+"42a041c10388": [
+"<b>Bug</b> : manipulateur semi-automatique. La palette des traits agit comme un manipulateur droit (trait continu de la longueur voulue). La palette des points répète des points à la vitesse CWwpm tant qu'elle est tenue, sans élément ni blanc ajouté au relâchement. La radio laisse un espace d'élément après un trait ; un point donné pendant cet espace, ou pendant que le trait est encore appuyé, est mémorisé et envoyé dès la fin de l'espace : un point rapide juste après un trait n'est jamais perdu.",
+"<b>Bug</b>: полуавтоматический манипулятор. Рычаг тире действует как прямой ключ (непрерывное тире нужной длины). Рычаг точек повторяет точки со скоростью CWwpm, пока его держат, без добавленного элемента или паузы при отпускании. После тире рация оставляет промежуток в один элемент; точка, поданная в этот промежуток или пока тире ещё нажато, запоминается и отправляется сразу после промежутка: быстрая точка сразу после тире никогда не теряется."
+],
+"42a0f1a5c96b": [
+"6,72 m",
+"6,72 m"
+],
+"42a41c60615a": [
+"Lecteur, en réception seule, des télécommandes de portail, sonnettes et capteurs, à la manière d'un Flipper : plus de 35 protocoles reconnus par leur nom, les signaux inconnus affichés en hexadécimal (PWM, PPM, Manchester) (fiche 23). Écrite pour Fusion v7.0.0.",
+"Устройство, которое только на приём читает пульты ворот, дверные звонки и датчики, вроде Flipper: более 35 протоколов распознаются по названию, неизвестные сигналы показываются в шестнадцатеричном виде (PWM, PPM, Manchester) (лист 23). Написано для Fusion v7.0.0."
+],
+"42a7f9947eeb": [
+"<b><font name=\"DVM\">X</font></b> <font size=\"5.6\" color=\"#6B6B7B\">88</font>",
+"<b><font name=\"DVM\">X</font></b> <font size=\"5.6\" color=\"#6B6B7B\">88</font>"
+],
+"42aa76d6b1b4": [
+"Accord du VFO (la stabilité dépend de lui)",
+"Настройка VFO (от неё зависит стабильность)"
+],
+"42ae841b632d": [
+"-66",
+"-66"
+],
+"42aeec4461c2": [
+"Civil ; service de recherche et sauvetage lié aux balises 406 MHz (fiche 29)",
+"Гражданский; поисково-спасательная служба, связанная с маяками 406 МГц (лист 29)"
+],
+"42b01ec6d2f6": [
+"Long : action « M Long » (par défaut : lampe). F + MENU : crée un canal en mode fréquence ; sur un canal : EDIT / NEW / DEL CH ; sur 4067 à 4096 : actions de bande",
+"Долго: действие «M Long» (по умолчанию: фонарик). F + MENU: создаёт канал в режиме частоты; на канале: EDIT / NEW / DEL CH; на 4067 - 4096: действия с диапазонами"
+],
+"42b207e875fb": [
+"Valeurs par défaut de la spécification ; Direwolf règle ces paramètres dans son fichier de configuration.",
+"Стандартные значения спецификации; Direwolf задаёт эти параметры в своём файле конфигурации."
+],
+"42b3868378ec": [
+"CHIRP, fichier .img et .csv, pilote Python, mode développeur",
+"CHIRP, файлы .img и .csv, драйвер на Python, режим разработчика"
+],
+"42b39cd3e529": [
+"1 pF à 10 nF",
+"1 пФ - 10 нФ"
+],
+"42b6d26dfe54": [
+"M : fige la liste",
+"M: замораживает список"
+],
+"42ce423f0357": [
+"Écran 1,44 pouce",
+"Экран 1,44 дюйма"
+],
+"42d2f34c5230": [
+"HF, bandes amateurs et utilitaires",
+"HF, любительские и служебные диапазоны"
+],
+"42d327966e07": [
+"Sauvegarde complète de la mémoire flash externe (2 Mio) et restauration ; la calibration de la radio est toujours préservée.",
+"Полная резервная копия внешней флеш-памяти (2 МиБ) и восстановление; калибровка рации всегда сохраняется."
+],
+"42d3c6b2b9eb": [
+"Pas de phonie",
+"Без телефонии"
+],
+"42d50d246965": [
+"Quand la Lune est levée, surtout en 144, 432 et 1296 MHz",
+"Когда Луна над горизонтом, в основном на 144, 432 и 1296 МГц"
+],
+"42d6e604fe07": [
+"Inverseur (NOT)",
+"Инвертор (NOT)"
+],
+"42d8335d30ba": [
+"15 novembre 2026",
+"15 ноября 2026"
+],
+"42d874e5ddae": [
+"<b>KiwiSDR</b> : de 0 à 30 MHz, environ 845 récepteurs publics dont 413 en Europe (relevé de juillet 2026). Carte de tous les récepteurs : <b>rx.linkfanel.net</b> (liste officielle : kiwisdr.com/public). Chaque récepteur n'a que quelques places : la carte montre s'il est libre, occupé ou plein, et la séance peut être limitée dans le temps.",
+"<b>KiwiSDR</b>: от 0 до 30 МГц, около 845 публичных приёмников, из них 413 в Европе (данные за июль 2026). Карта всех приёмников: <b>rx.linkfanel.net</b> (официальный список: kiwisdr.com/public). У каждого приёмника лишь несколько мест: карта показывает, свободен ли он, занят или полон, а сеанс может быть ограничен по времени."
+],
+"42daa7d4aa51": [
+"<b>Une diode Schottky en série</b> : perd seulement 0,3 à 0,4 V ; si les fils sont inversés, rien ne passe et rien ne casse.",
+"<b>Диод Шоттки последовательно</b>: теряет только 0,3 - 0,4 В; если провода перепутаны, ничего не проходит и ничего не ломается."
+],
+"42ea7d4d3350": [
+"Secondaire. Phonie permise dans certains pays",
+"Второстепенный. Телефония разрешена в некоторых странах"
+],
+"42f589eb707a": [
+"Appel d'un groupe",
+"Вызов группы"
+],
+"4300b0d3118b": [
+"<b>Tresse à dessouder</b> posée sur la soudure, fer par-dessus : l'étain monte dans la tresse. <b>Pompe à dessouder</b> pour les trous traversants.",
+"<b>Оплётка для выпайки</b>, положенная на пайку, сверху паяльник: припой втягивается в оплётку. <b>Отсос</b> для сквозных отверстий."
+],
+"43034a4d45ea": [
+"Tango",
+"Tango"
+],
+"4304a09e9d1f": [
+"Tablette tactile de 5 pouces (ESP32-P4), port USB-A pour brancher un appareil, ports Grove",
+"5-дюймовый сенсорный планшет (ESP32-P4), порт USB-A для подключения устройства, порты Grove"
+],
+"430b07d9c626": [
+"~300 km de jour, très loin la nuit",
+"~300 км днём, очень далеко ночью"
+],
+"430b2ee8a211": [
+"<b>Reconnaître un radioralliement : ELT.</b> Sig Finder détecte la tonalité qui descend en balayage et affiche ELT. Les modes audio coupé et écoute le détectent ; le mode bips de proximité non, car il coupe le son entre les bips.",
+"<b>Распознать радионаведение: ELT.</b> Sig Finder обнаруживает тон, спускающийся развёрткой, и показывает ELT. Режимы с выключенным аудио и прослушивания его обнаруживают; режим сигналов приближения — нет, потому что он выключает звук между сигналами."
+],
+"4311574fd10e": [
+"Durée d'un créneau d'attente, en unités de 10 ms",
+"Длительность слота ожидания, в единицах по 10 мс"
+],
+"4314b11f29fb": [
+"CTCSS",
+"CTCSS"
+],
+"431bf3b995a9": [
+"274",
+"274"
+],
+"4320dbd83328": [
+"Fréquence d'une colonne",
+"Частота столбца"
+],
+"432598eb0cbd": [
+"selon le duplexeur et le câble (N, BNC ou SMA)",
+"в зависимости от дуплексера и кабеля (N, BNC или SMA)"
+],
+"4332351515c0": [
+"MANUEL : échelle verticale (dbMax). AUTO : profil WEAK, NORM, STRG",
+"MANUEL: вертикальная шкала (dbMax). AUTO: профиль WEAK, NORM, STRG"
+],
+"43350047703f": [
+"Insère la virgule décimale. Saisir les 5 décimales évite l'arrondi au pas.",
+"Вставляет десятичную запятую. Если ввести 5 знаков после запятой, округления до шага не будет."
+],
+"433c7db96f75": [
+"Les fréquences de radio peuvent recevoir un nom avec CHIRP (voir plus bas).",
+"Радиочастотам можно дать название через CHIRP (см. ниже)."
+],
+"4341ddc6d86d": [
+"AM : 1 W de porteuse (4 W crête) ; FM : 4 W ; BLU : 12 W crête",
+"AM: 1 Вт несущей (4 Вт пиковой); FM: 4 Вт; SSB: 12 Вт пиковой"
+],
+"4342f9f15fca": [
+"Test du DARC (OV 38) : environ 4,0 à 4,8 W en puissance haute sur 145 et 435 MHz, sensibilité annoncée d'environ 0,07 µV pour 12 dB SINAD (valeur inhabituelle pour un portatif, souvent 0,15 à 0,2 µV : à vérifier), bande étroite 12,5 kHz.",
+"Тест DARC (OV 38): примерно 4,0 - 4,8 Вт на высокой мощности на 145 и 435 МГц, заявленная чувствительность около 0,07 мкВ для 12 дБ SINAD (необычное значение для портативки, обычно 0,15 - 0,2 мкВ: проверь), узкая полоса 12,5 кГц."
+],
+"4346c3b255f9": [
+"Saisie d'une fréquence (mode fréquence) ou d'un numéro de canal (mode mémoire). Six chiffres = XXX.xxx MHz, validés automatiquement ; MENU valide plus tôt.",
+"Ввод частоты (режим частоты) или номера канала (режим памяти). Шесть цифр = XXX.xxx МГц, подтверждаются автоматически; MENU подтверждает раньше."
+],
+"434c7bb6f53f": [
+"Turquie",
+"Турция"
+],
+"435001d33074": [
+"Les trois doivent être <b>identiques</b> : mesure-les et appaire-les (51 Ω convient aussi). R3 est la référence",
+"Все три должны быть <b>одинаковыми</b>: измерь и подбери их (51 Ом тоже подходит). R3 — эталон"
+],
+"43526bf0edf7": [
+"179,9",
+"179,9"
+],
+"4352884782f3": [
+"Scanner rapide",
+"Быстрый сканер"
+],
+"43530476c25a": [
+"Identité à dix chiffres ; indicatif et pays reconstitués quand c'est possible. L'identité décodée fait foi, la reconstitution est un confort",
+"Десятизначный идентификатор; позывной и страна восстанавливаются, когда это возможно. Решающим является декодированный идентификатор, восстановление — для удобства"
+],
+"43562e7e5e84": [
+"4. Lis la radio : <b>Radio → Download from radio</b>. Choisis le fabricant <b>Quansheng</b>, le modèle <b>UV-K1 & UV-K5 V3 (F4HWN Fusion)</b> avec la variante <b>Brass</b>, puis ton port série. Chaque version du firmware publie un module CHIRP du même numéro, à côté du fichier du firmware : prends celui de la version qui tourne dans ta radio.",
+"4. Прочитай рацию: <b>Radio → Download from radio</b>. Выбери производителя <b>Quansheng</b>, модель <b>UV-K1 & UV-K5 V3 (F4HWN Fusion)</b> с вариантом <b>Brass</b>, затем свой последовательный порт. Каждая версия прошивки публикует модуль CHIRP с тем же номером рядом с файлом прошивки: возьми модуль той версии, которая работает в твоей рации."
+],
+"435b9c3e6f9e": [
+"902 - 928 MHz",
+"902 - 928 MHz"
+],
+"4362c772a22a": [
+"Séparer des stations AM à 9 kHz vers 600 kHz : Q d'environ 67",
+"Разделить AM-станции с шагом 9 кГц около 600 кГц: Q примерно 67"
+],
+"43665bb74b36": [
+"Contacts enregistrés",
+"Сохранённые контакты"
+],
+"4369c33c1e89": [
+"Vide la liste de blocage temporaire.",
+"Очищает временный список блокировки."
+],
+"437a34b0dbee": [
+"terre → sous-marin",
+"земля → подводная лодка"
+],
+"438834e7c36b": [
+"b0",
+"b0"
+],
+"438e406b52fb": [
+"Le port externe sert de manipulateur droit. Pas de manipulateur iambique.",
+"Внешний порт служит прямым ключом. Без ямбического манипулятора."
+],
+"438fe922eb38": [
+"<b>Courbe.</b> Chaque touche du clavier envoie une tonalité grave (697 à 941 Hz) et une aiguë (1209 à 1633 Hz) en même temps. <b>Waterfall.</b> Des paires de points alignés sur huit colonnes fixes ; le « bip-bip » des numéros de téléphone et des commandes de relais (fiche 10).",
+"<b>Кривая.</b> Каждая клавиша клавиатуры отправляет одновременно низкий тон (697 - 941 Гц) и высокий (1209 - 1633 Гц). <b>Водопад.</b> Пары точек, выровненных по восьми неподвижным столбцам; «бип-бип» телефонных номеров и команд ретрансляторов (лист 10)."
+],
+"43968fc6180e": [
+"Lisibles sans réseau téléphonique : les gestes principaux et ce qu'il faut dire en appelant les secours.",
+"Читаются без телефонной сети: основные действия и что говорить, вызывая спасателей."
+],
+"43970500d4ce": [
+"<b>Filtre passe-bas</b> vers 3 kHz après le mélangeur : il coupe la somme des fréquences et tout ce qui n'est pas du son.",
+"<b>Фильтр нижних частот</b> около 3 кГц после смесителя: он срезает сумму частот и всё, что не является звуком."
+],
+"439ff0a7672f": [
+"Aviation (centre de bande)",
+"Авиация (центр диапазона)"
+],
+"43a21f77ec43": [
+"PTT",
+"PTT"
+],
+"43a239d396bc": [
+"APRS, positions radioamateur",
+"APRS, позиции радиолюбителей"
+],
+"43a7ce0a2f1d": [
+"Largeur",
+"Ширина"
+],
+"43aa6dd66b91": [
+"readsb, dump1090",
+"readsb, dump1090"
+],
+"43ac1a3e9f79": [
+"<b>Par Wi-Fi</b> : règle la date et l'heure, puis Settings → Update FW, ou la page Update de l'interface web. Un fichier -ota.bin peut aussi être envoyé à la main, sans Internet.",
+"<b>Через Wi-Fi</b>: установи дату и время, затем Settings → Update FW или страница Update веб-интерфейса. Файл -ota.bin можно также отправить вручную, без Интернета."
+],
+"43b0bfc5ce28": [
+"Un motif de deux tonalités qui « grince », répété en boucle",
+"Узор из двух тонов, который «скрипит», повторяется по кругу"
+],
+"43c4ef55a130": [
+"Voisins directs seulement ; les répéteurs ne la retransmettent pas",
+"Только непосредственные соседи; ретрансляторы его не передают дальше"
+],
+"43d363eac050": [
+"<b>Réception seule (selon l'auteur)</b>",
+"<b>Только приём (по словам автора)</b>"
+],
+"43da4aa3117e": [
+"<b>UP / DOWN</b> reprend le balayage, <b>EXIT</b> revient et <b>SIDE1</b> exclut temporairement le pic en cours.",
+"<b>UP / DOWN</b> возобновляет сканирование, <b>EXIT</b> возвращает, а <b>SIDE1</b> временно исключает текущий пик."
+],
+"43e8d19780a4": [
+"<b>Courbe.</b> Huit tonalités de 750 à 2500 Hz, 125 bauds, en rafales. <b>Waterfall.</b> Un bloc d'environ 2 kHz fait de petits points, une à deux secondes, parfois sur plusieurs fréquences voisines ; un gazouillis aigu (fiche 35).",
+"<b>Кривая.</b> Восемь тонов от 750 до 2500 Гц, 125 Бод, пакетами. <b>Водопад.</b> Блок около 2 кГц из мелких точек, одна-две секунды, иногда на нескольких соседних частотах; высокое щебетание (лист 35)."
+],
+"43f09a376dd7": [
+"1. Touches principales du VFO",
+"1. Основные клавиши VFO"
+],
+"43f150f6d841": [
+"<b>EXIT</b> revient au spectre ; un second EXIT enregistre et quitte.",
+"<b>EXIT</b> возвращает к спектру; второй EXIT сохраняет и выходит."
+],
+"43f781803f16": [
+"Quand une autre entrée que PTT ou Side Btn est choisie, le firmware teste les entrées iambiques. S'il détecte un court-circuit, l'écran affiche key err et refuse le changement. Le test a aussi lieu au démarrage : si un manipulateur bloqué est détecté, l'écran affiche CW KEY STUCK et revient temporairement à PTT HandKey. Pour corriger : éteins la radio, relâche les touches et rallume-la.",
+"Когда выбран другой вход, чем PTT или Side Btn, прошивка проверяет ямбические входы. Если она обнаруживает короткое замыкание, экран показывает key err и отказывает в изменении. Проверка происходит и при запуске: если обнаружен заблокированный манипулятор, экран показывает CW KEY STUCK и временно возвращается к PTT HandKey. Чтобы исправить: выключи рацию, отпусти клавиши и включи снова."
+],
+"43f7c663167d": [
+"L* et L#",
+"L* и L#"
+],
+"44003b33902d": [
+"Pas de déplacement du spectre : 4 (pour décaler toute la plage scannée avec ▲/▼ de ce pas).",
+"Шаг сдвига спектра: 4 (чтобы сдвигать весь диапазон сканирования ▲/▼ на этот шаг)."
+],
+"4402e0afac00": [
+"Voix numérique : DMR, D-STAR, Fusion, M17…",
+"Цифровой голос: DMR, D-STAR, Fusion, M17…"
+],
+"440b29649a89": [
+"<b>ÉMISSION POSSIBLE : non vérifié</b>",
+"<b>ВОЗМОЖНА ПЕРЕДАЧА: не проверено</b>"
+],
+"440d137c5cd6": [
+"Le détail des trames",
+"Кадры подробно"
+],
+"440df7f8d78b": [
+"10 nF",
+"10 nF"
+],
+"440efafc1bc6": [
+"ats20_ats_ex",
+"ats20_ats_ex"
+],
+"4419de8ce85d": [
+"Facile",
+"Легко"
+],
+"441e54d32b0c": [
+"LOUT, ROUT",
+"LOUT, ROUT"
+],
+"4429134d17fe": [
+"Le germanium détecte mieux les petits signaux",
+"Германий лучше детектирует слабые сигналы"
+],
+"442b8d4bab6f": [
+"Pourquoi j'entends un correspondant et pas l'autre ?",
+"Почему я слышу одного корреспондента, а другого нет?"
 ]
 }
