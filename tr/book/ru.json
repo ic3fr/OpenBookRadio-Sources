@@ -2198,5 +2198,445 @@
 "0c54e3141d04": [
 "Coupe la désaccentuation à la réception.",
 "Отключает коррекцию предыскажений на приёме."
+],
+"0c56f8e1410e": [
+"Bobine du VFO, 8 µH (5,4 à 7,3 MHz)",
+"Катушка VFO, 8 мкГн (5,4 - 7,3 МГц)"
+],
+"0c5bdaa2c3e4": [
+"<b>Différences avec F4HWN.</b> Le firmware d'Armel change de banque avec SetCfg sans redémarrer, et affiche la banque active dans la barre d'état. Ce firmware redémarre à la place, et n'a pas ce badge, pour garder de la place en flash pour les fonctions CW.",
+"<b>Отличия от F4HWN.</b> Прошивка Armel меняет банк через SetCfg без перезагрузки и показывает активный банк в строке состояния. Эта прошивка, напротив, перезагружается и не имеет этого значка, чтобы сохранить место во флеш-памяти для функций CW."
+],
+"0c5cc90e4b6c": [
+"Logiciel (APRSdroid, Xastir, YAAC)",
+"Программы (APRSdroid, Xastir, YAAC)"
+],
+"0c6a57b4f911": [
+"<b>Retirer le bouton</b> : tire le <b>bouton de volume</b> du dessus (tu peux faire levier avec un tournevis plat).",
+"<b>Снять ручку</b>: стяни <b>ручку громкости</b> сверху (можно поддеть плоской отвёрткой)."
+],
+"0c70a76f0eff": [
+"Exemple décodé",
+"Декодированный пример"
+],
+"0c73dabc072d": [
+"<b>5. Essaie</b> avec CHIRP (fiche 7) : Radio → Télécharger depuis la radio, en choisissant le port du module et le pilote qui va avec le firmware de ta radio. Radio allumée, volume bas, fiches enfoncées à fond.",
+"<b>5. Проверь</b> с помощью CHIRP (лист 7): Radio → Download from radio, выбрав порт модуля и драйвер, соответствующий прошивке твоей рации. Рация включена, громкость низкая, штекеры вставлены до конца."
+],
+"0c790143367d": [
+"vérifié en partie",
+"проверено частично"
+],
+"0c79beda9a40": [
+"mrkusypl et Tunas1337",
+"mrkusypl и Tunas1337"
+],
+"0c7b7b1b37db": [
+"Relais",
+"Реле"
+],
+"0c7d922ea1c0": [
+"Notes personnelles (canaux utilisés, appareils, mesures)",
+"Личные заметки (используемые каналы, устройства, измерения)"
+],
+"0c7fa9633c55": [
+"8001",
+"8001"
+],
+"0c830404410d": [
+"Notice complète de construction de l'antenne satcom pliable TarSat STE 260/300, traduite du russe",
+"Полная инструкция по сборке складной спутниковой антенны TarSat STE 260/300, оригинал на русском"
+],
+"0c8693f33ef5": [
+"3,36 m",
+"3,36 m"
+],
+"0c9b85f56357": [
+"STEP",
+"STEP"
+],
+"0ca820607f48": [
+"<b>Ce que ça fait</b> : ça trie, ça ne protège pas. Une radio sans CTCSS (ou avec un autre ton) qui est réglée sur la fréquence entend tout, sauf si son propre squelch est réglé sur un ton.",
+"<b>Что это делает</b>: сортирует, а не защищает. Рация без CTCSS (или с другим тоном), настроенная на эту частоту, слышит всё, если её собственный squelch не настроен на тон."
+],
+"0ca9277f91e4": [
+"125",
+"125"
+],
+"0cbe2ce8c8c9": [
+"SCT",
+"SCT"
+],
+"0cc44f0e04f6": [
+"Le pilote Chirp_Sonic.py se trouve dans DOWNLOAD_HERE (une version pour 1024 canaux et une pour 4096). Il permet aussi de personnaliser les 50 bandes : fréquence de départ, décalage comme fréquence de fin, pas et modulation. Les listes de scan peuvent recevoir un nom dans la configuration CHIRP.",
+"Драйвер Chirp_Sonic.py лежит в DOWNLOAD_HERE (одна версия на 1024 канала и одна на 4096). Он также позволяет настроить 50 диапазонов: начальную частоту, сдвиг как конечную частоту, шаг и модуляцию. Списки сканирования можно назвать в конфигурации CHIRP."
+],
+"0cd3204c32ff": [
+"LoRa APRS",
+"LoRa APRS"
+],
+"0cd79396b35a": [
+"073",
+"073"
+],
+"0cd834950193": [
+"Structure d'un appel de détresse (dans l'ordre)",
+"Структура вызова бедствия (по порядку)"
+],
+"0cdcc4cec318": [
+"4 / 6",
+"4 / 6"
+],
+"0ce45cb052af": [
+"<b>Facteur de vélocité</b> : laisse le bout du câble ouvert et cherche la plus basse fréquence où l'impédance tombe au minimum (point à gauche de l'abaque) : le câble fait alors λ/4. Facteur = 4 × longueur (m) × fréquence (MHz) / 300. Exemple : 2,00 m de RG58 donnent un minimum vers 24,7 MHz, soit 4 × 2 × 24,7 / 300 = 0,66.",
+"<b>Коэффициент укорочения</b>: оставь конец кабеля открытым и найди самую низкую частоту, где импеданс падает до минимума (точка слева на диаграмме): тогда кабель имеет длину λ/4. Коэффициент = 4 × длина (м) × частота (МГц) / 300. Пример: 2,00 м RG58 дают минимум около 24,7 МГц, то есть 4 × 2 × 24,7 / 300 = 0,66."
+],
+"0cf1a32a098b": [
+"Un petit module récepteur DCF77 (quelques euros) branché sur un Arduino ou un ESP32 donne l'heure sans aucun réseau (chapitre 10).",
+"Небольшой модуль приёмника DCF77 (несколько евро), подключённый к Arduino или ESP32, показывает время без всякой сети (раздел 10)."
+],
+"0cf4a8fcc20a": [
+"NAV : accorder",
+"NAV: настроить"
+],
+"0cf6af73250a": [
+"Une bobine s'oppose d'autant plus que la fréquence monte",
+"Катушка сопротивляется тем сильнее, чем выше частота"
+],
+"0cfd4f399475": [
+"4-FSK, 1,46 bd, créneaux de 2 min, environ 6 Hz de large ; balise seule (indicatif, carré locator, puissance)",
+"4-FSK, 1,46 Бод, слоты по 2 мин, ширина около 6 Гц; только маяк (позывной, квадрат локатора, мощность)"
+],
+"0cfd636a5a28": [
+"10 cm - 1 cm",
+"10 cm - 1 cm"
+],
+"0d0e59b3bf3b": [
+"45,4 cm ; 45 cm",
+"45,4 cm ; 45 cm"
+],
+"0d1220c3858c": [
+"rtl_433 -f 868.3M -F json -M level -M protocol",
+"rtl_433 -f 868.3M -F json -M level -M protocol"
+],
+"0d151bcf8b23": [
+"CWmsg1 à CWmsg4",
+"CWmsg1 - CWmsg4"
+],
+"0d15fb645698": [
+"<b>Nombres négatifs</b> (complément à deux) : sur 8 bits, de -128 à +127 ; <font name=\"DVM\">FF</font> = -1, <font name=\"DVM\">80</font> = -128. Pour changer le signe : inverse tous les bits et ajoute 1.",
+"<b>Отрицательные числа</b> (дополнительный код): в 8 битах от -128 до +127; <font name=\"DVM\">FF</font> = -1, <font name=\"DVM\">80</font> = -128. Чтобы сменить знак: инвертируй все биты и прибавь 1."
+],
+"0d1c522b67e6": [
+"8 à 16 kHz en général",
+"8 - 16 кГц обычно"
+],
+"0d2b2a7f93c2": [
+"Ouvrir le lanceur d'applications, ou une application par une touche latérale, arrête un message en cours et termine une émission CW ; le paddle et les entrées du manipulateur ne font pas émettre tant qu'une application est ouverte.",
+"Открытие лаунчера приложений или приложения боковой клавишей останавливает текущее сообщение и завершает передачу CW; paddle и входы манипулятора не включают передачу, пока открыто приложение."
+],
+"0d30a087f938": [
+"Les éléments supplémentaires",
+"Дополнительные элементы"
+],
+"0d327b2ae76b": [
+"4,6 MHz",
+"4,6 MHz"
+],
+"0d38d2db7c15": [
+"K de 0 à 2 : calme, HF stable. K de 3 à 4 : agité. K de 5 ou plus : orage géomagnétique, HF dégradée, coupures aux hautes latitudes, aurores",
+"K от 0 до 2: спокойно, HF стабилен. K от 3 до 4: возмущённо. K от 5 и выше: геомагнитная буря, HF ухудшен, обрывы в высоких широтах, полярные сияния"
+],
+"0d3d7f7048c8": [
+"Potentiomètre",
+"Потенциометр"
+],
+"0d3e92a483c3": [
+"Échantillonnage (défaut 250 kHz) ; 1000k ou 1200k pour le wM-Bus",
+"Частота дискретизации (по умолчанию 250 кГц); 1000k или 1200k для wM-Bus"
+],
+"0d47f84afd31": [
+"Dans le spectre et Sentinel",
+"В Спектре и Sentinel"
+],
+"0d4d69d6cfa1": [
+"UP / DOWN : vitesse (WPM)",
+"UP / DOWN: скорость (WPM)"
+],
+"0d4e00f237ea": [
+"Écoute",
+"Прослушивание"
+],
+"0d5527d38b9c": [
+"NOAA Weather Radio, alertes (États-Unis, pas en France)",
+"NOAA Weather Radio, предупреждения (США, не во Франции)"
+],
+"0d585bbfa43b": [
+"L8",
+"L8"
+],
+"0d599275cba2": [
+"4n7 · n47 · 1µ0",
+"4n7 · n47 · 1µ0"
+],
+"0d5d24d6d99a": [
+"UV-K5 V3 ou ancienne version ?",
+"UV-K5 V3 или старая версия?"
+],
+"0d61f2421385": [
+"NDB (radiophare non directionnel)",
+"NDB (ненаправленный радиомаяк)"
+],
+"0d6f09cb26bc": [
+"Gauche / droite",
+"Влево / вправо"
+],
+"0d70167c0a90": [
+"Oui, non",
+"Да, нет"
+],
+"0d7196e9e7f7": [
+"Manuel Karina (autumn rain)",
+"Руководство Karina (autumn rain)"
+],
+"0d72bf7284cb": [
+"FN2",
+"FN2"
+],
+"0d775819a391": [
+"<b>En bref.</b> Quelques formules suffisent pour comprendre et dépanner presque tous les montages du guide. Unités : volt (V), ampère (A), ohm (Ω), watt (W), farad (F), henry (H), hertz (Hz). Préfixes : m = millième, µ = millionième, n = milliardième, p = millième de milliardième ; k = mille, M = million.",
+"<b>Кратко.</b> Нескольких формул достаточно, чтобы понять и починить почти все схемы руководства. Единицы: вольт (В), ампер (А), ом (Ом), ватт (Вт), фарад (Ф), генри (Гн), герц (Гц). Приставки: м = тысячная, мк = миллионная, н = миллиардная, п = тысячная миллиардной; к = тысяча, М = миллион."
+],
+"0d77f93cb016": [
+"BZX55 5V1, 12 V...",
+"BZX55 5V1, 12 V..."
+],
+"0d810d1c8055": [
+"J-pole",
+"J-pole"
+],
+"0d8116de42f0": [
+"L'icône de note de musique indique que le choix global Roger / MDC est actif et permis sur ce canal mémoire.",
+"Значок музыкальной ноты показывает, что общий выбор Roger / MDC активен и разрешён на этом канале памяти."
+],
+"0d8336857af4": [
+"* : mode de texte, hémisphère",
+"*: текстовый режим, полушарие"
+],
+"0d83ef198ecf": [
+"Programmer la radio avec CHIRP",
+"Программирование рации через CHIRP"
+],
+"0d8fdc7788df": [
+"Liste des composants",
+"Перечень компонентов"
+],
+"0d95b7245809": [
+"<b>Courbe.</b> La fréquence balaie toute la largeur, puis repart du bas : la position du saut porte les données. <b>Waterfall.</b> Des diagonales parallèles, faciles à reconnaître : Meshtastic et MeshCore sur 869,525 MHz ou 433 MHz, capteurs LoRaWAN (fiches 13, 24 et 25).",
+"<b>Кривая.</b> Частота пробегает всю ширину, затем снова начинает снизу: положение скачка несёт данные. <b>Водопад.</b> Параллельные диагонали, которые легко узнать: Meshtastic и MeshCore на 869,525 МГц или 433 МГц, датчики LoRaWAN (листы 13, 24 и 25)."
+],
+"0d986b019ec0": [
+"Manipulateur iambic automatique (modes A, B, Ultimatic, Bug), paddle sur PTT / Side1 ou externe, macros enregistrées, mode Code Practice, RIT / XIT, décodage CW affiché. Long 0 : FM, AM, USB, CW ; long 5 : oscillateur d'entraînement ; long 7 : break-in.",
+"Автоматический ямбический манипулятор (режимы A, B, Ultimatic, Bug), paddle на PTT / Side1 или внешний, сохранённые макросы, режим Code Practice, RIT / XIT, отображение декодированного CW. Долгое 0: FM, AM, USB, CW; долгое 5: тренировочный генератор; долгое 7: break-in."
+],
+"0d9c6af8985c": [
+"802.11n",
+"802.11n"
+],
+"0d9c96ff6d62": [
+"Aiguille de pente en haut",
+"Стрелка глиссады вверху"
+],
+"0d9cb8819789": [
+"Dipôle horizontal (polarisation horizontale) : tailles dans la fiche 1, lignes ILS (deux brins égaux à la moitié de la longueur donnée)",
+"Горизонтальный диполь (горизонтальная поляризация): размеры на листе 1, строки ILS (два одинаковых плеча, каждое на половину указанной длины)"
+],
+"0d9d5f98b53f": [
+"Continuité (bip)",
+"Прозвонка (сигнал)"
+],
+"0da5f2a932c9": [
+"Feld Hell : écrire avec une porteuse",
+"Feld Hell: писать несущей"
+],
+"0da90e78eb49": [
+"Gain d'une parabole",
+"Усиление параболы"
+],
+"0da92d897f46": [
+"Teste chaque cellule avec un chargeur-testeur ; écarte les gonflées, bosselées ou de capacité trop faible (moins de 60 % de la valeur annoncée)",
+"Проверь каждый элемент зарядным устройством-тестером; отбрось вздутые, вмятые или со слишком малой ёмкостью (менее 60 % заявленной)"
+],
+"0dc52d36cbf9": [
+"Sous-ton numérique codé en réception (Digital-Coded Squelch) : s'il est activé, le silencieux ne s'ouvre qu'à la réception de ce sous-ton (en FM seulement).",
+"Цифровой кодированный субтон на приём (Digital-Coded Squelch): если он включён, шумоподавитель открывается только при приёме этого субтона (только в FM)."
+],
+"0dc5f6c7b538": [
+"Firmware",
+"Firmware"
+],
+"0dc74efeb4df": [
+"Le mode Falcon rend l'écran et les touches silencieux. Le rétroéclairage reste éteint, les touches ne font rien sauf PTT, et les LED indiquent la réception et l'émission. La radio continue de recevoir et d'émettre normalement (touches : référence des touches, section 8).",
+"Режим Falcon делает экран и клавиши бесшумными. Подсветка остаётся выключенной, клавиши ничего не делают, кроме PTT, а светодиоды показывают приём и передачу. Рация продолжает нормально принимать и передавать (клавиши: справочник клавиш, раздел 8)."
+],
+"0dcf3c5bbdeb": [
+"Ce guide s'adresse à tous les curieux de radio : l'essentiel vaut pour n'importe quel récepteur, et une simple clé SDR suffit pour explorer une bonne partie des fiches. Il a pourtant été écrit pour les <b>UV-K de Quansheng</b> (UV-K1 et UV-K5 V3). Bon marché et solides, ces radios deviennent, avec leurs firmwares libres, de vrais outils d'écoute : l'idéal pour débuter.",
+"Это руководство для всех, кому интересно радио: основное касается любого приёмника, а простого SDR-донгла достаточно, чтобы исследовать добрую часть листов. Тем не менее оно написано для <b>UV-K от Quansheng</b> (UV-K1 и UV-K5 V3). Дешёвые и прочные, со свободными прошивками эти рации становятся настоящими инструментами прослушивания: идеально для начала."
+],
+"0dd2ab06159f": [
+"Notes personnelles (matériel utilisé, réglages, mesures de ROS)",
+"Личные заметки (используемое оборудование, настройки, измерения КСВ)"
+],
+"0ddced95bf73": [
+"Sources : ARRL, « Advanced NBEMS » (W3YJ) ; présentations NBEMS de clubs ARES (qsl.net). Consultés le 7 novembre 2026. Lien avec le plan de communication de crise : fiche R02.",
+"Источники: ARRL, «Advanced NBEMS» (W3YJ); презентации NBEMS клубов ARES (qsl.net). Просмотрено 7 ноября 2026. Связь с планом кризисной связи: лист R02."
+],
+"0de25c8de413": [
+"—•—",
+"—•—"
+],
+"0de5a03c976e": [
+"Fais glisser la butée du réflecteur sur le boom jusqu'au ROS le plus bas : en général <b>18 à 20 cm</b> des pales. Colle alors la butée, en alignant ses encoches sur celles de la tête pour que les rayons s'y rangent une fois pliés.",
+"Передвигай упор рефлектора по буму до наименьшего КСВ: обычно <b>18 - 20 см</b> от лопастей. Затем приклей упор, выровняв его вырезы с вырезами головы, чтобы спицы туда укладывались после складывания."
+],
+"0de7f57bd4db": [
+"1540",
+"1540"
+],
+"0decddd92392": [
+"7. MESSAGES et POCSAG",
+"7. MESSAGES и POCSAG"
+],
+"0ded07a1c421": [
+"Infrastructure : relaie les paquets",
+"Инфраструктура: ретранслирует пакеты"
+],
+"0df294cfe183": [
+"Le laiton (grand disque) et la céramique (petit disque blanc). Pas un buzzer « actif » avec électronique",
+"Латунь (большой диск) и керамика (малый белый диск). Не «активный» зуммер с электроникой"
+],
+"0dfffe57458d": [
+"338, 366 à 369",
+"338, 366 - 369"
+],
+"0e072dea327d": [
+"Vue d'ensemble du « cœur de l'antenne » terminé.",
+"Общий вид готового «сердца антенны»."
+],
+"0e0bc9410d13": [
+"Avant de flasher",
+"Перед прошивкой"
+],
+"0e0ebd1b6eaa": [
+"Un message de position tient dans un seul créneau (168 bits de données). Les messages plus longs, comme les données statiques du type 5 (424 bits), occupent plusieurs créneaux.",
+"Сообщение о местоположении умещается в один слот (168 бит данных). Более длинные сообщения, например статические данные типа 5 (424 бита), занимают несколько слотов."
+],
+"0e0f61c21d02": [
+"Segment satellite radioamateur 435 - 438 MHz (parfois 145,8 - 146 MHz), au passage du satellite (5 à 12 min)",
+"Любительский спутниковый сегмент 435 - 438 МГц (иногда 145,8 - 146 МГц), во время пролёта спутника (5 - 12 мин)"
+],
+"0e12c2ef7102": [
+"Réglage manuel du seuil de FERMETURE du silencieux par les « glitchs ».",
+"Ручная настройка порога ЗАКРЫТИЯ шумоподавителя по «глитчам»."
+],
+"0e1483d8de42": [
+"Ces signaux s'écoutent librement, mais on ne les décode pas (ou leur contenu est chiffré). Les listes à jour (fréquences, horaires) sont tenues par des sites d'amateurs comme Priyom et le Signal Identification Wiki. Tous sont simulés en fiche 6.",
+"Эти сигналы можно свободно слушать, но их не декодируют (или их содержимое зашифровано). Актуальные списки (частоты, расписания) ведут любительские сайты, например Priyom и Signal Identification Wiki. Все они смоделированы на листе 6."
+],
+"0e1853d30e38": [
+"Mauvaise bande latérale (LSB au lieu d'USB) ou option « inverser »",
+"Неправильная боковая полоса (LSB вместо USB) или опция «инвертировать»"
+],
+"0e1b41d05278": [
+"Radars, sondeurs et parasites",
+"Радары, эхолоты и помехи"
+],
+"0e233ce44c0d": [
+"177KQJ5000G?...",
+"177KQJ5000G?..."
+],
+"0e2989e45baf": [
+"Remise à zéro. VFO : réglages de la radio et des plages VFO. ALL : tous les réglages, y compris l'effacement des canaux (les calibrations ne sont pas touchées).",
+"Сброс. VFO: настройки рации и диапазонов VFO. ALL: все настройки, включая стирание каналов (калибровки не затрагиваются)."
+],
+"0e3b4d0841bb": [
+"Qu'est-ce que CHIRP et que sait-il faire ?",
+"Что такое CHIRP и что он умеет?"
+],
+"0e467cbe4304": [
+"–",
+"–"
+],
+"0e4c315d3c2a": [
+"Traduction française intégrale réalisée pour ce guide, fidèle au texte russe d'origine. Les noms de touches, de menus et les messages de l'écran restent en anglais, comme sur la radio. En cas de doute, le texte d'origine fait foi.",
+"Оригинальный русский текст инструкции, адаптированный для этого руководства. Названия клавиш, меню и сообщения на экране остаются на английском, как на рации. В случае сомнений приоритет имеет оригинальный текст."
+],
+"0e54c12f40de": [
+"—••••",
+"—••••"
+],
+"0e5cc6cacccb": [
+"ZCZC B1 B2 B3 B4 (texte) NNNN : B1 = lettre de la station ; B2 = type (A avis nautiques, B météo - avis de coup de vent, C glaces, D SAR et piraterie, E prévisions météo, F pilotage, L avis supplémentaires, Z rien à diffuser) ; B3B4 = numéro de série 00 à 99 (00 = urgent)",
+"ZCZC B1 B2 B3 B4 (текст) NNNN: B1 = буква станции; B2 = тип (A навигационные предупреждения, B метео - штормовые предупреждения, C лёд, D SAR и пиратство, E метеопрогнозы, F лоцманская служба, L дополнительные предупреждения, Z нечего передавать); B3B4 = порядковый номер 00 - 99 (00 = срочно)"
+],
+"0e613d2fb626": [
+"3. Lire le résultat",
+"3. Прочитать результат"
+],
+"0e70a53c5097": [
+"4 · 5 · 6",
+"4 · 5 · 6"
+],
+"0e770c8300dd": [
+"00 et 12 UTC",
+"00 и 12 UTC"
+],
+"0e7f02debdf0": [
+"869,618 MHz, 62,5 kHz, SF 8, CR 8",
+"869,618 MHz, 62,5 kHz, SF 8, CR 8"
+],
+"0e7f15ecfb51": [
+"Radioastronomie : Soleil, Jupiter, hydrogène, pulsars",
+"Радиоастрономия: Солнце, Юпитер, водород, пульсары"
+],
+"0e8279e9b29b": [
+"Autres mesures utiles",
+"Другие полезные измерения"
+],
+"0e872a29e279": [
+"ex. à 145 MHz : stub 49,1 cm + radiateur 98,2 cm (total 147 cm)",
+"напр. на 145 МГц: шлейф 49,1 см + излучатель 98,2 см (вместе 147 см)"
+],
+"0e900dfdfd26": [
+"Délai entre la montée de l'émetteur et le premier bit, en unités de 10 ms",
+"Задержка между включением передатчика и первым битом, в единицах по 10 мс"
+],
+"0e91138c29a3": [
+"2 : bande 315 / 433,92 MHz",
+"2: диапазон 315 / 433,92 МГц"
+],
+"0e9239c69dbe": [
+"DSC, MMSI et NAVTEX",
+"DSC, MMSI и NAVTEX"
+],
+"0e98b27e3d02": [
+"GFSK, puis PSK pour les débits plus rapides",
+"GFSK, затем PSK для более высоких скоростей"
+],
+"0ea1c9afdfa7": [
+"7 puis M : QR Map",
+"7, затем M: QR Map"
+],
+"0ea2f41f9a44": [
+"une version par partie, en bas de page : le Livre et l'annexe UV-K1 / UV-K5 V3 suivent le firmware Fusion de F4HWN (V7.0 pour Fusion 7.0), l'annexe UV-K10 Pro a sa propre série (V1.0…) ; les livrets suivent le livre",
+"отдельная версия для каждой части, внизу страницы: Книга и приложение UV-K1 / UV-K5 V3 следуют за прошивкой Fusion от F4HWN (V7.0 для Fusion 7.0), приложение UV-K10 Pro имеет собственную серию (V1.0…); брошюры следуют за книгой"
+],
+"0eaafee6e856": [
+"Trouver une fréquence inconnue, puis l'écouter (PTT)",
+"Найти неизвестную частоту, затем прослушать её (PTT)"
+],
+"0eadf10e5b23": [
+"<b>Fusible et BMS</b> : toujours, au plus près du pack. Ne contourne jamais le BMS.",
+"<b>Предохранитель и BMS</b>: всегда, как можно ближе к сборке. Никогда не обходи BMS."
 ]
 }
