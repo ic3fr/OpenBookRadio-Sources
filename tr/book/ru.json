@@ -31678,5 +31678,445 @@
 "af89709dbd85": [
 "Position des boutons et des paliers lisses des vibrateurs. Ressorts et vibrateurs non représentés.",
 "Расположение кнопок и подшипников скольжения вибраторов. Пружины и вибраторы не показаны."
+],
+"af904d75123a": [
+"Pavé numérique et commandes",
+"Цифровая клавиатура и управление"
+],
+"af97dd914b1e": [
+"156,525 MHz",
+"156,525 MHz"
+],
+"af9cb8254dcf": [
+"Fusible temporisé de 250 mA côté 230 V",
+"Инерционный предохранитель 250 мА со стороны 230 В"
+],
+"afa3454b71e8": [
+"protège les soudures",
+"защищает пайки"
+],
+"afa8b0e6aa71": [
+"module visible",
+"модуль виден"
+],
+"afaafe1db6a0": [
+"Dossier <b>archive</b> du dépôt github.com/armel/uv-k1-k5v3-firmware-custom : tous les firmwares .bin et, dans archive/apps, les applications .app de chaque version (environ 6 Mo) ; dossier apps de github.com/armel/fusion-community ; pages des autres auteurs",
+"Папка <b>archive</b> репозитория github.com/armel/uv-k1-k5v3-firmware-custom: все прошивки .bin и, в archive/apps, приложения .app каждой версии (примерно 6 МБ); папка apps репозитория github.com/armel/fusion-community; страницы других авторов"
+],
+"afad8db4b415": [
+"Choix du filtrage AM ou FM.",
+"Выбор фильтрации AM или FM."
+],
+"afaf6ad35361": [
+"État de la station, vols passés, Skew-T",
+"Состояние станции, прошлые полёты, Skew-T"
+],
+"afb26980f68a": [
+"Madère",
+"Мадейра"
+],
+"afb58e20d1a9": [
+"<b>UV-K5 V3</b> : le boîtier ressemble aux anciens modèles, noir avec un tour d'écran gris. On ne le reconnaît que si l'annonce indique « V3 », ou en regardant l'étiquette derrière la batterie : elle porte « V3 ». À l'intérieur, la carte est marquée V2.x (2.0 et 2.1 vus jusqu'ici).",
+"<b>UV-K5 V3</b>: корпус похож на старые модели, чёрный с серой рамкой экрана. Узнать его можно, только если в объявлении указано «V3» или посмотрев на этикетку под батареей: на ней написано «V3». Внутри плата имеет обозначение V2.x (пока встречались 2.0 и 2.1)."
+],
+"afbbf7e064c9": [
+"2 · 3",
+"2 · 3"
+],
+"afbd1038fe46": [
+"Pilote qui ne correspond pas au firmware",
+"Драйвер, не соответствующий прошивке"
+],
+"afbfbb5b2a28": [
+"appui long sur F",
+"долгое нажатие F"
+],
+"afccd2a6961e": [
+"0x06",
+"0x06"
+],
+"afcf8c743cb2": [
+"3,730 MHz",
+"3,730 MHz"
+],
+"afd15e4f19a5": [
+"10-33",
+"10-33"
+],
+"afda1d039626": [
+"BPSK ±1,1 rad, 400 bit/s",
+"BPSK ±1,1 rad, 400 bit/s"
+],
+"afdc06e5abf3": [
+"RxCTCS",
+"RxCTCS"
+],
+"afdf228c2b82": [
+"Signaux horaires (régions 2 et 3)",
+"Сигналы времени (регионы 2 и 3)"
+],
+"afdfd0d1a2f3": [
+"-36",
+"-36"
+],
+"afe34fb5973a": [
+"<b>Pertes</b> : avec un calibrage THRU, branche le câble entre CH0 et CH1 et lis S21 en dB. Sans CH1 : bout ouvert, la perte du câble vaut la moitié de la perte de retour lue.",
+"<b>Потери</b>: с калибровкой THRU подключи кабель между CH0 и CH1 и читай S21 в дБ. Без CH1: открытый конец, потери кабеля равны половине прочитанных обратных потерь."
+],
+"afe61a0dbdc0": [
+"Écran de détail de la fréquence en cours ou de la dernière reçue.",
+"Экран подробностей текущей или последней принятой частоты."
+],
+"afeff4e7822a": [
+"Dipôle droit ou en V",
+"Прямой или V-образный диполь"
+],
+"aff167158ff1": [
+"Petits signaux, interrupteurs, amplis audio",
+"Малые сигналы, переключатели, аудиоусилители"
+],
+"b00168585f7b": [
+"366",
+"366"
+],
+"b0041e596f40": [
+"Voir les avions et leurs messages",
+"Видеть самолёты и их сообщения"
+],
+"b004519ba38a": [
+"souples, avec contacts presque neufs",
+"мягкие, с почти новыми контактами"
+],
+"b01aaac9bfb5": [
+"Lecture dans le cockpit",
+"Чтение в кабине"
+],
+"b01c33e4ebe1": [
+"1. Vérifie que le pas du point 2 Step convient à la fréquence voulue. 2. L'effacement après l'installation du firmware s'est sans doute mal passé (le câble de service n'était pas débranché pendant l'effacement) : refais l'effacement, recharge les calibrations, refais les réglages.",
+"1. Проверь, подходит ли шаг пункта 2 Step для нужной частоты. 2. Стирание после установки прошивки, вероятно, прошло плохо (сервисный кабель не был отсоединён во время стирания): повтори стирание, загрузи калибровки снова, повтори настройку."
+],
+"b01eb5dd6fb5": [
+"<b>Meilleur son</b> : le tutoriel conseille de souder un condensateur de 1 nF (boîtier 0603, marquage 102) en parallèle sur la résistance qu'il indique.",
+"<b>Лучший звук</b>: руководство советует припаять конденсатор 1 нФ (корпус 0603, маркировка 102) параллельно резистору, который оно указывает."
+],
+"b026d06097fe": [
+"github.com/autumn1rain/karina-v3-k1 (site autumn1rain.github.io/karina-v3-k1 ; la version pour UV-K5 V1 est un autre dépôt, karina-v1 : à ne pas flasher sur une V3)",
+"github.com/autumn1rain/karina-v3-k1 (сайт autumn1rain.github.io/karina-v3-k1; версия для UV-K5 V1 — другой репозиторий, karina-v1: не прошивать на V3)"
+],
+"b028c9dc4984": [
+"Compatibilité",
+"Совместимость"
+],
+"b02b70815b85": [
+"455",
+"455"
+],
+"b02e890183ec": [
+"Toutes les cotes en mm. L1, L2, L3 : transformateur (L1 : deux câbles de 75 Ω, « transformateur de déphasage et d'adaptation » ; L2 et L3 : câbles de 50 Ω, L3 enroulé en boucle ; la flèche du schéma d'origine indique le sens de rotation de la phase). DV : longueur totale d'un dipôle ; DR : longueur totale du réflecteur ; H : distance du réflecteur aux dipôles ; d : cote des directeurs de l'option « Iolka » (directeurs de 385 mm environ, espacés de 116, 120, 117, 130 et 117 mm, sur 600 mm de boom). <b>* Ces dimensions doivent être multipliées par Ky (coefficient de raccourcissement), propre à chaque type de câble : en moyenne de 0,8 à 0,6.</b>",
+"Все размеры в мм. L1, L2, L3: трансформатор (L1: два кабеля 75 Ом, «фазовращающий и согласующий трансформатор»; L2 и L3: кабели 50 Ом, L3 свёрнут петлёй; стрелка оригинальной схемы указывает направление вращения фазы). DV: полная длина диполя; DR: полная длина рефлектора; H: расстояние от рефлектора до диполей; d: размер директоров опции «Ёлка» (директоры около 385 мм, с промежутками 116, 120, 117, 130 и 117 мм, на буме 600 мм). <b>* Эти размеры нужно умножить на Ky (коэффициент укорочения), свой для каждого типа кабеля: в среднем от 0,8 до 0,6.</b>"
+],
+"b02f25aafe8b": [
+"Hauteur GNSS, latitude et longitude en CPR",
+"Высота GNSS, широта и долгота в CPR"
+],
+"b035009e87b6": [
+"5Z4B",
+"5Z4B"
+],
+"b03cec0f65a0": [
+"<font name=\"DVM\">1010</font>",
+"<font name=\"DVM\">1010</font>"
+],
+"b04ef5d57880": [
+"USB. Pas autorisée partout",
+"USB. Разрешено не везде"
+],
+"b0503ec98430": [
+"LiFePO4",
+"LiFePO4"
+],
+"b05a63ea2580": [
+"8-GFSK, 8 tons espacés de 6,25 Hz",
+"8-GFSK, 8 тонов с разносом 6,25 Гц"
+],
+"b06058c20df8": [
+"F + : bascule le VFO principal (haut / bas)",
+"F + : переключает главный VFO (верхний / нижний)"
+],
+"b060fcb41aad": [
+"ROS = (1 + Γ) / (1 - Γ) ; pertes de retour = -20 × log(Γ). La diode est peu précise sous 0,2 V environ : en dessous, prends le résultat comme « très bon », sans chiffre exact.",
+"КСВ = (1 + Γ) / (1 - Γ); обратные потери = -20 × log(Γ). Диод неточен ниже примерно 0,2 В: ниже этого считай результат «очень хорошим», без точной цифры."
+],
+"b061caaffe0a": [
+"Orage / averse",
+"Гроза / ливень"
+],
+"b06b7e2e9742": [
+"300 MHz - 3 GHz",
+"300 MHz - 3 GHz"
+],
+"b07196d2cc16": [
+"Lisibilité des signaux",
+"Разборчивость сигналов"
+],
+"b073fecd9d60": [
+"3 : haut-parleur",
+"3: громкоговоритель"
+],
+"b078b8645222": [
+"39,04 m",
+"39,04 m"
+],
+"b078fabb7e30": [
+"Argentine",
+"Аргентина"
+],
+"b07dcc2fc52d": [
+"Série E12 (5 à 10 %)",
+"Ряд E12 (5 - 10 %)"
+],
+"b08654773810": [
+"Si la manipulation dure 7 secondes sans un blanc d'au moins deux points, la radio arrête de manipuler et repasse en réception, avec TX TIMEOUT / RELEASE KEY à l'écran. Un envoi normal fait toujours une pause entre les caractères : cela détecte un manipulateur bloqué ou un paddle en court-circuit, même s'il envoie une suite infinie de points. Une longue porteuse de réglage déclenche aussi la sécurité. La manipulation reste bloquée jusqu'à ce que le manipulateur soit relâché 1 seconde ; un message en cours de lecture s'arrête aussi.",
+"Если манипуляция длится 7 секунд без паузы хотя бы в две точки, рация прекращает манипулировать и возвращается на приём, с TX TIMEOUT / RELEASE KEY на экране. Обычная отправка всегда делает паузу между символами: это обнаруживает заблокированный ключ или paddle с коротким замыканием, даже если он отправляет бесконечную последовательность точек. Длинная несущая для настройки также срабатывает предохранитель. Манипуляция остаётся заблокированной, пока ключ не отпущен на 1 секунду; воспроизводимое сообщение также останавливается."
+],
+"b08ce71e3440": [
+"Goertzel : mesurer un ton à peu de frais",
+"Гёрцель: измерить тон с малыми затратами"
+],
+"b0934625a23c": [
+"Bobines de puissance HF",
+"Силовые HF-катушки"
+],
+"b09a59271338": [
+"2,4 GHz",
+"2,4 GHz"
+],
+"b0ac4c0bd0c9": [
+"LoRa APRS, APRS 9600 bauds",
+"LoRa APRS, APRS 9600 Бод"
+],
+"b0b0dc967d9a": [
+"Une bonne soudure en quatre gestes",
+"Хорошая пайка в четыре движения"
+],
+"b0b59ed7a2ad": [
+"Les canaux sont vérifiés l'un après l'autre, pas en même temps : il n'y a qu'un récepteur.",
+"Каналы проверяются один за другим, не одновременно: приёмник только один."
+],
+"b0c56ff10c19": [
+"Déconseillé pour de nouvelles installations",
+"Не рекомендуется для новых установок"
+],
+"b0c62d681dcc": [
+"Antenne n° 8 : turnstiles I6IBE et TarSat",
+"Антенна № 8: турникеты I6IBE и TarSat"
+],
+"b0d420484a36": [
+"Récupère le fichier de la dernière version sur la page des versions (Releases) du projet choisi, en vérifiant qu'il correspond à ta carte (V3 ou V4).",
+"Возьми файл последней версии на странице версий (Releases) выбранного проекта, проверив, что он соответствует твоей плате (V3 или V4)."
+],
+"b0e039d36bfd": [
+"<b>En bref.</b> L'ACARS est une messagerie texte numérique entre les avions et le sol, créée en 1978 par ARINC. Elle sert surtout aux compagnies aériennes (opérations, maintenance, météo) et, via des applications dédiées, aux services de contrôle. Ce n'est pas la voix pilote/ATC : ce sont de courts messages automatiques ou saisis par l'équipage, transportés par plusieurs types de liaisons radio.",
+"<b>Кратко.</b> ACARS — цифровой обмен текстовыми сообщениями между самолётами и землёй, созданный в 1978 году компанией ARINC. Он служит в основном авиакомпаниям (операции, техобслуживание, погода) и, через специальные приложения, службам управления. Это не голос пилот/УВД: это короткие автоматические или введённые экипажем сообщения, передаваемые несколькими типами радиосвязи."
+],
+"b0e045475c0d": [
+"Nom de la mémoire, ou fréquence.",
+"Название ячейки памяти или частота."
+],
+"b0e35532d808": [
+"Maciekbac",
+"Maciekbac"
+],
+"b0e69f1b2b6e": [
+"1800 - 2000 kHz",
+"1800 - 2000 kHz"
+],
+"b0e7dd8ed7db": [
+"jusqu'à 8 A",
+"до 8 А"
+],
+"b0e81c61b139": [
+"Radio FM stéréo et RDS",
+"Стерео FM-радио и RDS"
+],
+"b0e89c614c73": [
+"TV par satellite (C)",
+"Спутниковое ТВ (C)"
+],
+"b0f12842c25e": [
+"flamp",
+"flamp"
+],
+"b0f9e342e5fc": [
+"Un trait qui balaie très vite (quelques secondes) des hautes vers les basses fréquences ; un « chhhh » qui monte puis s'éteint",
+"Чёрточка, очень быстро (за несколько секунд) проходящая от высоких частот к низким; нарастающее и затихающее «шшшш»"
+],
+"b0fe8408b33b": [
+"* (pendant la saisie)",
+"* (во время ввода)"
+],
+"b0ff8315c220": [
+"<font size=\"6\">US</font> <font size=\"5.6\" color=\"#6B6B7B\">31</font>",
+"<font size=\"6\">US</font> <font size=\"5.6\" color=\"#6B6B7B\">31</font>"
+],
+"b1057084d492": [
+"ELF ; l'équivalent américain (76 Hz) a fermé en 2004",
+"ELF; американский аналог (76 Гц) закрыт в 2004"
+],
+"b10599fdab00": [
+"4. Ajouter le fil entre la pointe de la prise TRS et l'entrée du PTT : il crée l'entrée de lecture du point.",
+"4. Добавить провод между кончиком гнезда TRS и входом PTT: он создаёт вход чтения точки."
+],
+"b10909709dfd": [
+"<a href=\"https://github.com/13HN2709/ats-mini\" color=\"#1A5FB4\"><u>github.com/13HN2709/ats-mini</u></a>",
+"<a href=\"https://github.com/13HN2709/ats-mini\" color=\"#1A5FB4\"><u>github.com/13HN2709/ats-mini</u></a>"
+],
+"b10c7828a791": [
+"390 Ω",
+"390 Ω"
+],
+"b11100fb42b8": [
+"Lire le manuel complet d'un firmware (Sonic, GOGUFW, Brass, Falcon, Karina)",
+"Прочитать полное руководство прошивки (Sonic, GOGUFW, Brass, Falcon, Karina)"
+],
+"b112518cbd3f": [
+"Court : saisie DTMF. Long : scanner de canaux ou de fréquences. F + : scanner DCS / CTCSS",
+"Коротко: ввод DTMF. Долго: сканер каналов или частот. F + : сканер DCS / CTCSS"
+],
+"b116a83f3c6e": [
+"Si4732 : modification, carte IOTCU, firmware",
+"Si4732: модификация, плата IOTCU, прошивка"
+],
+"b11a95eb4a5f": [
+"Plus de modèle de ton firmware",
+"Нет модели твоей прошивки"
+],
+"b11bf19e3f65": [
+"Radio",
+"Радио"
+],
+"b11e699ffa15": [
+"26,965 à 27,405 MHz, 40 canaux",
+"26,965 - 27,405 МГц, 40 каналов"
+],
+"b12b02b6c686": [
+"Observer sans rien casser",
+"Наблюдать, ничего не ломая"
+],
+"b136805d3e7f": [
+"Résistance pour une LED rouge sur 12 V : (12 - 2) / 0,020 = 500 Ω, prends 560 Ω",
+"Резистор для красного светодиода на 12 В: (12 - 2) / 0,020 = 500 Ом, бери 560 Ом"
+],
+"b13883e4602c": [
+"USB, volume modéré sans saturation, filtre de 2,4 à 3 kHz. Pour FT8 et FT4, l'heure du PC ou du téléphone doit être synchronisée (NTP ou GPS).",
+"USB, умеренная громкость без перегрузки, фильтр 2,4 - 3 кГц. Для FT8 и FT4 время ПК или телефона должно быть синхронизировано (NTP или GPS)."
+],
+"b1401ea3d276": [
+"118,8",
+"118,8"
+],
+"b142e6247cd5": [
+"Bruit plat de 2 à 30 MHz, parfois avec des trous sur les bandes radioamateur",
+"Плоский шум от 2 до 30 МГц, иногда с провалами на любительских диапазонах"
+],
+"b1434ad49c88": [
+"Surveillance détaillée (après PTT)",
+"Подробное наблюдение (после PTT)"
+],
+"b151175318ca": [
+"TM / TO",
+"TM / TO"
+],
+"b15501517140": [
+"Style du S-mètre · de l'interface",
+"Стиль S-метра · интерфейса"
+],
+"b156e2bb2443": [
+"COMPRESS AF TX RATIO",
+"COMPRESS AF TX RATIO"
+],
+"b15e331b24d9": [
+"Le ciel en UHF et en micro-ondes : il faut une parabole",
+"Небо в UHF и микроволнах: нужна парабола"
+],
+"b161cf7ac050": [
+"7,04 m",
+"7,04 m"
+],
+"b1637a53eb02": [
+"91,5",
+"91,5"
+],
+"b167e007ac7d": [
+"SDPSK 4800 bit/s",
+"SDPSK 4800 bit/s"
+],
+"b16cda6ace0b": [
+"47 - 68 · 174 - 230 MHz",
+"47 - 68 · 174 - 230 MHz"
+],
+"b170e26ab8ac": [
+"secours et réseaux publics (en France : 380 à 400 MHz, fiche 28)",
+"спасательные и публичные сети (во Франции: 380 - 400 МГц, лист 28)"
+],
+"b1770022d597": [
+"HF (30 m)",
+"HF (30 m)"
+],
+"b18415515756": [
+"4 : atténuation auto",
+"4: автоослабление"
+],
+"b184c68fba93": [
+"Long : change de VFO A/B (DUAL, FULL WATCH, ML WATCH). F + : canal prioritaire PRICH2",
+"Долго: меняет VFO A/B (DUAL, FULL WATCH, ML WATCH). F + : приоритетный канал PRICH2"
+],
+"b19116ccd2e6": [
+"Soleil : sursauts radio de type II",
+"Солнце: радиовсплески типа II"
+],
+"b19a0a4e2eac": [
+"10-27",
+"10-27"
+],
+"b19c54f2ba43": [
+"ISS (digipeater)",
+"МКС (digipeater)"
+],
+"b19e7e9e994c": [
+"<b>Écouter seulement.</b> N'utilise pas ce montage à l'envers pour émettre du son sous l'eau : un haut-parleur immergé dérange les animaux marins, protégés par la loi.",
+"<b>Только слушать.</b> Не используй эту схему наоборот, чтобы излучать звук под водой: погружённый громкоговоритель беспокоит морских животных, охраняемых законом."
+],
+"b1a8b37d7e9b": [
+"31. tx_filt",
+"31. tx_filt"
+],
+"b1ab003eb4b5": [
+"Support central isolant",
+"Изолированная центральная опора"
+],
+"b1afe8263916": [
+"Commandes d'imprimantes et de terminaux",
+"Команды принтеров и терминалов"
+],
+"b1b184864b10": [
+"584 mm",
+"584 mm"
+],
+"b1b97399a0ba": [
+"AM ; porteuse + 30 Hz variable + sous-porteuse 9960 Hz (FM, ±480 Hz) + identification Morse",
+"AM; несущая + переменный 30 Гц + поднесущая 9960 Гц (FM, ±480 Гц) + идентификация морзянкой"
+],
+"b1c79fc8e96f": [
+"Touche du Cardputer",
+"Клавиша Cardputer"
+],
+"b1ca5372cc7d": [
+"fil de cuivre ou tige, inclinés à 45° vers le bas",
+"медный провод или стержень, наклонённые на 45° вниз"
+],
+"b1ce41664417": [
+"<b><font name=\"DVM\">1</font></b> <font size=\"5.6\" color=\"#6B6B7B\">49</font>",
+"<b><font name=\"DVM\">1</font></b> <font size=\"5.6\" color=\"#6B6B7B\">49</font>"
 ]
 }
