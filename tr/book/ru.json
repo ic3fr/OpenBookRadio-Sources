@@ -35638,5 +35638,445 @@
 "c55bea64b9f3": [
 "Le signal du premier suffit pour que tu l'entendes, celui du second est trop faible : ton antenne n'est peut-être pas très efficace, l'un des deux est plus près de toi, ou le signal du second est trop faible. L'inverse est possible aussi : le signal d'un correspondant est si fort qu'il sature ton récepteur, qui « s'étouffe » et se tait.",
 "Сигнала первого достаточно, чтобы ты его слышал, сигнал второго слишком слабый: возможно, твоя антенна не очень эффективна, один из двух ближе к тебе или сигнал второго слишком слаб. Возможно и обратное: сигнал корреспондента настолько сильный, что перегружает твой приёмник, который «захлёбывается» и замолкает."
+],
+"c5638e23c883": [
+"Jaune",
+"Жёлтый"
+],
+"c56435084197": [
+"Pas de changement significatif attendu dans les 2 h",
+"Существенных изменений в течение 2 ч не ожидается"
+],
+"c5682a6781ff": [
+"Plus rapide que FT8, conçu pour les concours",
+"Быстрее FT8, создан для соревнований"
+],
+"c56d8342013f": [
+"Scanner, écoute aviation, marine, PMR",
+"Сканер, прослушивание авиации, моря, PMR"
+],
+"c57408189643": [
+"Schéma simplifié, d'après le modèle « Twin paddle CW key » de EA7HVO. Les fichiers à imprimer sont sur la page Printables citée en sources ; la licence n'y est pas précisée : vérifie-la avant de les diffuser.",
+"Упрощённая схема по модели «Twin paddle CW key» от EA7HVO. Файлы для печати — на странице Printables, приведённой в источниках; лицензия там не указана: проверь её, прежде чем распространять."
+],
+"c575b93174e9": [
+"Côté logiciel : Direwolf joue le TNC (KISS sur le réseau ou le port série), LinBPQ fait BBS et nœud, Winlink Express ou Pat envoient le courrier.",
+"Со стороны программ: Direwolf играет роль TNC (KISS по сети или последовательному порту), LinBPQ делает BBS и узел, Winlink Express или Pat отправляют почту."
+],
+"c577c916d032": [
+"71,9",
+"71,9"
+],
+"c580221b2f80": [
+"Wi-Fi 6E et 7 ; pas de DFS ; il faut du matériel récent",
+"Wi-Fi 6E и 7; без DFS; нужно новое оборудование"
+],
+"c5844b080511": [
+"Placées sur le dessus du boîtier, avec capuchons",
+"Размещены на верху корпуса, с колпачками"
+],
+"c5847570217a": [
+"1N4007 (1 A, 1000 V), 1N5408 (3 A)",
+"1N4007 (1 A, 1000 V), 1N5408 (3 A)"
+],
+"c58c698153e5": [
+"Gain ou perte en dB entre CH0 et CH1",
+"Усиление или потери в дБ между CH0 и CH1"
+],
+"c59527761a5d": [
+"En cas de problème d'installation, installe d'abord le firmware N7SIX pour remettre la mémoire à zéro.",
+"В случае проблем с установкой сначала установи прошивку N7SIX, чтобы сбросить память."
+],
+"c599b8c0c069": [
+"Détresse aviation",
+"Авиационное бедствие"
+],
+"c59f4696a889": [
+"Longue distance",
+"Большое расстояние"
+],
+"c5b0d14bb249": [
+"Une courbe en « S » sur le waterfall : haute à l'approche, juste au point le plus proche, basse en s'éloignant",
+"Кривая в форме «S» в водопаде: высокая при приближении, точная в ближайшей точке, низкая при удалении"
+],
+"c5b23522324c": [
+"Antenne n° 7 : SATCOM d'EA1HBX",
+"Антенна № 7: SATCOM от EA1HBX"
+],
+"c5b979acda1a": [
+"Meshtastic, MeshCore",
+"Meshtastic, MeshCore"
+],
+"c5bb7446cd11": [
+"Le paddle ne marche qu'avec ce câble, à fabriquer ou à se procurer",
+"Paddle работает только с этим кабелем, который нужно изготовить или купить"
+],
+"c5beeaf39fa5": [
+"Écran",
+"Экран"
+],
+"c5c0ddf84182": [
+"85,4",
+"85,4"
+],
+"c5c49e969f74": [
+"Rejoins-moi sur place",
+"Встретимся на месте"
+],
+"c5c618964eb6": [
+"27,8 m",
+"27,8 m"
+],
+"c5d0f018d6d4": [
+"Principales stations qu'on peut écouter, avec leurs fréquences : signaux horaires (cercle : portée d'environ 1500 km pour les stations en ondes longues), VOLMET, radiofax, satellites météo géostationnaires, sites de lancement de radiosondes et les 18 balises du projet IBP, l'International Beacon Project de la NCDXF et de l'IARU (fiche 31 ; positions approximatives). Positions et fréquences de mémoire : à vérifier avant usage (CHU, BPC, RWM, VOLMET et radiofax non confirmés en ligne). Les stations de radiodiffusion ne sont pas représentées : leurs fréquences changent selon la saison.",
+"Главные станции, которые можно слушать, с их частотами: сигналы времени (круг: дальность около 1500 км для длинноволновых станций), VOLMET, радиофакс, геостационарные метеоспутники, места запуска радиозондов и 18 маяков проекта IBP, International Beacon Project от NCDXF и IARU (лист 31; позиции приблизительные). Позиции и частоты по памяти: проверь перед использованием (CHU, BPC, RWM, VOLMET и радиофакс не подтверждены онлайн). Вещательные станции не показаны: их частоты меняются по сезонам."
+],
+"c5e427112714": [
+"GOGUFW 3.6.3",
+"GOGUFW 3.6.3"
+],
+"c5f17a2b7f75": [
+"Préréglage (modem preset)",
+"Пресет (modem preset)"
+],
+"c5f2486dc8a9": [
+"885",
+"885"
+],
+"c5fb346e10e3": [
+"OFF puis 1 à 15 (7)",
+"OFF, затем 1 - 15 (7)"
+],
+"c5fe6a82e59a": [
+"<b>La « tête ».</b> On prend le tube polypropylène de 25 mm et on y emmanche la pièce imprimée de la tête (la pièce « base »). Il faudra peut-être ajuster l'un à l'autre, mais au final elle doit entrer en force. Le trou où entre le tube-boom a en haut un petit rebord d'arrêt : il faut enfoncer le tube jusqu'à lui. Si c'est réussi, on peut la retirer, l'enduire de colle pour plastique et la remettre, cette fois pour de bon.",
+"<b>«Голова».</b> Берём трубу 25 мм полипропиленовую и насаживаем распечатанную деталь головы (деталь «основа») на неё. Возможно, придётся подгонять одно к другому, но в итоге она должна сесть с натягом. Отверстие, в которое вставляется бум-труба, вверху имеет небольшой ограничительный бортик, так вот трубу надо вставить в упор до него. Если получилось, можно вынуть и, обмазав клеем для пластика, вставить снова — в этот раз насовсем."
+],
+"c602b5ff2d0c": [
+"<a href=\"https://github.com/sirruf/ats-mini-pro\" color=\"#1A5FB4\"><u>github.com/sirruf/ats-mini-pro</u></a>",
+"<a href=\"https://github.com/sirruf/ats-mini-pro\" color=\"#1A5FB4\"><u>github.com/sirruf/ats-mini-pro</u></a>"
+],
+"c603ff2557b0": [
+"Puissance d'ordre de grandeur",
+"Порядок мощности"
+],
+"c6093a09fcc4": [
+"Un message contient jusqu'à 512 caractères. Le journal POCSAG garde environ 49 messages de 512 caractères, 250 de 80 ou 340 de 50 ; quand il est plein, les plus anciens sont effacés en premier.",
+"Сообщение содержит до 512 символов. Журнал POCSAG хранит примерно 49 сообщений по 512 символов, 250 по 80 или 340 по 50; когда он полон, самые старые стираются первыми."
+],
+"c6119f5e07d8": [
+"<b>Puissance</b> : selon la classe de licence et la bande, avec des limites plus basses en secondaire (2200 m, 630 m, 60 m). À vérifier dans la décision ARCEP.",
+"<b>Мощность</b>: в зависимости от класса лицензии и диапазона, с более низкими пределами для второстепенных (2200 м, 630 м, 60 м). Проверь в решении ARCEP."
+],
+"c6156b6052d9": [
+"30 à 40 dBi",
+"30 - 40 dBi"
+],
+"c61979241190": [
+"<b>Filtre</b> : F puis 4 long passe le filtre de large à étroit en FM et en AM ; la ligne d'information du VFO affiche la largeur. La CW et l'USB n'ont qu'un filtre de 6,25 kHz : rien à changer, l'appui donne une erreur (un court point à 500 Hz en CW), la ligne n'affiche pas de largeur et le menu Filter ne propose que 6.25k. La puce BK4829 a des réglages plus étroits sur le papier, mais en CW ils mesurent comme 6,25 kHz : environ 6,5 à 7 kHz autour de la fréquence reçue, un signal à 3 kHz s'entend donc encore. L'action de touche latérale FILTER WIDTH fait la même chose.",
+"<b>Фильтр</b>: F, затем долгое 4 переключает фильтр с широкого на узкий в FM и AM; информационная строка VFO показывает ширину. CW и USB имеют только фильтр 6,25 кГц: менять нечего, нажатие даёт ошибку (короткую точку на 500 Гц в CW), строка не показывает ширины, а меню Filter предлагает только 6.25k. Микросхема BK4829 на бумаге имеет более узкие настройки, но в CW они измеряются как 6,25 кГц: примерно 6,5 - 7 кГц вокруг принятой частоты, так что сигнал на 3 кГц ещё слышен. Действие боковой клавиши FILTER WIDTH делает то же самое."
+],
+"c61cd7499585": [
+"433,075 à 434,775 MHz, 69 canaux",
+"433,075 - 434,775 МГц, 69 каналов"
+],
+"c61ffb65b4bb": [
+"K/W/N",
+"K/W/N"
+],
+"c62357b7379f": [
+"Étain et flux à souder ;",
+"припой и флюс для пайки;"
+],
+"c6236b58922d": [
+"500 kHz",
+"500 kHz"
+],
+"c626069fb913": [
+"Microcontrôleur",
+"Микроконтроллер"
+],
+"c63ae6dd4fc9": [
+"M",
+"M"
+],
+"c6406ccac9d0": [
+"Europe, Afrique, Moyen-Orient à l'ouest du golfe Persique (Irak compris), Russie et ex-URSS, Turquie, Mongolie",
+"Европа, Африка, Ближний Восток к западу от Персидского залива (включая Ирак), Россия и бывший СССР, Турция, Монголия"
+],
+"c656b02a836c": [
+"<b>En bref.</b> Une bonne partie de ce qu'on voit sur le waterfall n'est pas un message : radars militaires, sondeurs de l'ionosphère, et surtout <b>parasites de la maison</b>. Les reconnaître évite de chercher un décodeur qui n'existe pas, et permet souvent de retrouver puis de supprimer la source du bruit.",
+"<b>Кратко.</b> Значительная часть того, что видно в водопаде, — не сообщения: военные радары, ионозонды и прежде всего <b>бытовые помехи</b>. Умение их распознать избавляет от поиска несуществующего декодера и часто позволяет найти, а затем убрать источник шума."
+],
+"c65b2005b992": [
+"EDIT / NEW / DEL pour la liste ou la bande.",
+"EDIT / NEW / DEL для списка или диапазона."
+],
+"c65e8a41b90c": [
+"Modèle E : schéma original pour ce guide ; paddle automatique : TinyKeyer de PP5VX (github.com/pp5vx/TinyKeyer).",
+"Модель E: оригинальная схема для этого руководства; автоматический paddle: TinyKeyer от PP5VX (github.com/pp5vx/TinyKeyer)."
+],
+"c661f26d6762": [
+"<font size=\"6\">CAN</font> <font size=\"5.6\" color=\"#6B6B7B\">24</font>",
+"<font size=\"6\">CAN</font> <font size=\"5.6\" color=\"#6B6B7B\">24</font>"
+],
+"c6634c6ba41f": [
+"Tops et annonces, réception lointaine depuis l'Europe",
+"Метки и объявления, дальний приём из Европы"
+],
+"c66c65175fec": [
+"64",
+"64"
+],
+"c6772fea07c2": [
+"Un condensateur laisse d'autant mieux passer que la fréquence monte",
+"Конденсатор пропускает тем лучше, чем выше частота"
+],
+"c69f2c8286e9": [
+"Pilotes CHIRP 4.0.0 (Falcon 4K et Falcon 1K).",
+"Драйверы CHIRP 4.0.0 (Falcon 4K и Falcon 1K)."
+],
+"c6a0ddab4fc9": [
+"Verrouillage de fréquence (FL), puis écoute (Monitor), puis retour au mode normal. FL verrouille la fréquence et ouvre l'écoute à la réception ; Monitor garde la fréquence verrouillée et l'écoute ouverte.",
+"Блокировка частоты (FL), затем прослушивание (Monitor), затем возврат к обычному режиму. FL блокирует частоту и открывает прослушивание во время приёма; Monitor держит частоту заблокированной и прослушивание открытым."
+],
+"c6af949f628b": [
+"Câblage : palette de gauche à la pointe, palette de droite à la bague ; entretoise au manchon. Un gaucher inverse les deux bandes de cuivre.",
+"Соединение: левый рычаг к кончику, правый рычаг к кольцу; распорка к гильзе. Левша меняет местами две медные полоски."
+],
+"c6b331f410ec": [
+"Ces actions s'affectent aux touches latérales et à l'appui long sur M, dans les menus F1Shrt, F1Long, F2Shrt, F2Long et M Long, ou depuis CHIRP. Les actions de lecture et de répétition des messages CW sont dans la même liste.",
+"Эти действия назначают боковым клавишам и долгому нажатию M в меню F1Shrt, F1Long, F2Shrt, F2Long и M Long или из CHIRP. Действия воспроизведения и повтора CW-сообщений есть в том же списке."
+],
+"c6b51ca9fd60": [
+"10 dBm",
+"10 dBm"
+],
+"c6c9f479db30": [
+"Autriche",
+"Австрия"
+],
+"c6cacbbe61fd": [
+"L3",
+"L3"
+],
+"c6da79e1047f": [
+"6. Historique et listes noires",
+"6. История и чёрные списки"
+],
+"c6e062dd2640": [
+"7.6.13 · 14 novembre 2026",
+"7.6.13 · 14 ноября 2026"
+],
+"c6e2c1bb1afa": [
+"Direwolf, UZ7HO SoundModem",
+"Direwolf, UZ7HO SoundModem"
+],
+"c6e69dac72a3": [
+"SelCall 1.0",
+"SelCall 1.0"
+],
+"c6e876a5a4ca": [
+"<b>Antenne</b> : une clé livrée avec une petite antenne télescopique reçoit mal ; une antenne adaptée à la bande (fiches 1 et DIY01) change beaucoup plus le résultat que la clé.",
+"<b>Антенна</b>: донгл, поставляемый с маленькой телескопической антенной, принимает плохо; антенна, подходящая к диапазону (листы 1 и DIY01), меняет результат гораздо сильнее, чем донгл."
+],
+"c6e92500aac1": [
+"Comparatif",
+"Сравнение"
+],
+"c6f0af0397a0": [
+"<b>Bluetooth</b> : éteins-le quand tu ne t'en sers pas, il ajoute un sifflement et des parasites sur le Si4732 (fiche K18).",
+"<b>Bluetooth</b>: выключай его, когда не пользуешься: он добавляет свист и помехи на Si4732 (лист K18)."
+],
+"c6f6bbd9dd2d": [
+"REVERSE",
+"REVERSE"
+],
+"c6f741f9cb2c": [
+"108,00 à 117,95 MHz, canaux de 50 kHz. De 108 à 111,95 MHz, les dixièmes pairs (108,00, 108,20...) sont des VOR et les dixièmes impairs (108,10, 108,15...) des localizers ILS",
+"108,00 - 117,95 МГц, каналы по 50 кГц. От 108 до 111,95 МГц чётные десятые (108,00, 108,20...) — это VOR, а нечётные десятые (108,10, 108,15...) — курсовые маяки ILS"
+],
+"c6f941d9e8ec": [
+"Turbo",
+"Turbo"
+],
+"c6ff4196ba96": [
+"Composants montés en surface",
+"Компоненты поверхностного монтажа"
+],
+"c703d2e3b04f": [
+"<b>Préampli à JFET en grille commune</b> (J310) : le signal entre par la source, la grille est à la masse. Son entrée est proche de 50 Ω sans réglage, il est très stable et ne s'emballe pas. Il apporte environ 10 dB : utile avec une petite antenne, inutile (et même gênant) avec un long fil.",
+"<b>Предусилитель на JFET с общим затвором</b> (J310): сигнал входит через исток, затвор на массе. Его вход близок к 50 Ом без настройки, он очень стабилен и не самовозбуждается. Он даёт примерно 10 дБ: полезно с маленькой антенной, не нужно (и даже мешает) с длинным проводом."
+],
+"c7058ad59ec5": [
+"230 V vers 15 V alternatif, 30 VA",
+"230 В на 15 В переменного, 30 ВА"
+],
+"c706be2ad1ee": [
+"Moins de 30 m, ou aucune",
+"Меньше 30 м или ничего"
+],
+"c70978055ad5": [
+"Long : canal d'appel. F + : fin du rétroéclairage manuel",
+"Долго: канал вызова. F + : конец ручной подсветки"
+],
+"c70a13afdfd7": [
+"V1.2B",
+"V1.2B"
+],
+"c71072bf03d8": [
+"Voix numérique en 4FSK (DMR, C4FM, NXDN) : un bloc plein, souvent en salves (simulation, fiche 6).",
+"Цифровой голос в 4FSK (DMR, C4FM, NXDN): сплошной блок, часто пакетами (моделирование, лист 6)."
+],
+"c71fa9784276": [
+"<b><font name=\"DVM\">z</font></b> <font size=\"5.6\" color=\"#6B6B7B\">122</font>",
+"<b><font name=\"DVM\">z</font></b> <font size=\"5.6\" color=\"#6B6B7B\">122</font>"
+],
+"c721f5f84fd3": [
+"Rosace serrée par les raccords.",
+"Накладная чашка, зажатая штуцерами."
+],
+"c7220641c392": [
+"ILS et VOR",
+"ILS и VOR"
+],
+"c731201881e0": [
+"Pour le DMR, choisis la bonne <b>voie (slot)</b> 1 ou 2 et le <b>code couleur</b> du relais : un relais transporte deux conversations à la fois.",
+"Для DMR выбери правильный <b>слот</b> 1 или 2 и <b>цветовой код</b> ретранслятора: ретранслятор переносит два разговора одновременно."
+],
+"c7327d4d3e4b": [
+"Où sont lancées les sondes en France",
+"Где запускают зонды во Франции"
+],
+"c738b544bcb0": [
+"par spire ≈ (Ø ext. - Ø int.) + 2 × hauteur ; ajoute 5 cm de sorties",
+"на виток ≈ (Ø наруж. - Ø внутр.) + 2 × высота; добавь 5 см на выводы"
+],
+"c7446298f1db": [
+"2. Au bord inférieur arrière, glisse un tournevis plat fin ou un outil de levier entre le châssis métallique et le boîtier plastique, et soulève. Fais-le face avant vers le bas, pour que le clavier en caoutchouc reste dans le boîtier sans accrocher l'écran. Le châssis pivote vers le haut jusqu'à pouvoir le tirer « vers le bas » et sortir entièrement la partie haute (volume et antenne) du boîtier.",
+"2. На заднем нижнем краю просунь тонкую плоскую отвёртку или инструмент-рычаг между металлическим шасси и пластиковым корпусом и подцепи. Делай это передней стороной вниз, чтобы резиновая клавиатура оставалась в корпусе, не задевая экран. Шасси поворачивается вверх, пока его не удастся потянуть «вниз» и полностью вынуть верхнюю часть (громкость и антенна) из корпуса."
+],
+"c7447bb629fe": [
+"GOGUFW est un firmware personnalisé pour les Quansheng UV-K1 / UV-K5 V3, basé sur <b>F4HWN 6.3.0</b>, avec une partie des services et corrections de F4HWN 7.0. Il garde les fonctions radio de F4HWN et ajoute une messagerie intégrée de radio à radio (Messenger), une liste HEARD, un contrôle de portée entre plusieurs radios (Range Check), des mélodies CALLTX, RF Log Lite, des mémoires FM nommées et un environnement multiboot.",
+"GOGUFW — пользовательская прошивка для Quansheng UV-K1 / UV-K5 V3 на основе <b>F4HWN 6.3.0</b>, с частью служб и исправлений F4HWN 7.0. Она сохраняет радиофункции F4HWN и добавляет встроенный обмен сообщениями между рациями (Messenger), список HEARD, проверку дальности между несколькими рациями (Range Check), мелодии CALLTX, RF Log Lite, именованные FM-ячейки и среду multiboot."
+],
+"c74677d131cb": [
+"127,3",
+"127,3"
+],
+"c75c301d2176": [
+"External Flash",
+"External Flash"
+],
+"c75ee0479f28": [
+"AM, 90 Hz et 150 Hz, 40 % chacun sur l'axe",
+"AM, 90 Гц и 150 Гц, по 40 % каждый на оси"
+],
+"c768abf469d5": [
+"Réaccord des filtres de réception de la plage Satcom. OFF : si les bobines ont été modifiées pour le Satcom ; ON : sans modification.",
+"Перестройка фильтров приёма диапазона Satcom. OFF: если катушки изменены для Satcom; ON: без модификации."
+],
+"c769c013b707": [
+"100 bd, écart 170 Hz, CCIR 476 (SITOR-B)",
+"100 Бод, разнос 170 Гц, CCIR 476 (SITOR-B)"
+],
+"c76b4e36ad0a": [
+"<b>64 emplacements d'applications</b> (48 en 6.x) et choix d'une application par son numéro ; police Block et menu <b>SetFnt</b> (12 combinaisons de polices) ; menu <b>SetRxG</b> (porte de bruit en réception, badge COMPND quand le compandeur la force) ; correction du compandeur de la BK4829 ; reprise de l'application ouverte après une extinction ; neuf nouvelles applications (fiche K16) ; écran déporté K1Viewer sur M5Stack (fiche K17). Tous les réglages du menu : fiche K09.",
+"<b>64 слота приложений</b> (48 в 6.x) и выбор приложения по номеру; шрифт Block и меню <b>SetFnt</b> (12 комбинаций шрифтов); меню <b>SetRxG</b> (шумовые ворота на приёме, значок COMPND, когда компандер их принуждает); исправления компандера BK4829; восстановление открытого приложения после выключения; девять новых приложений (лист K16); вынесенный экран K1Viewer на M5Stack (лист K17). Все настройки меню: лист K09."
+],
+"c76ee6afb226": [
+"VK",
+"VK"
+],
+"c771836da4ca": [
+"Logique et numération : binaire, hexadécimal, ASCII",
+"Логика и системы счисления: двоичная, шестнадцатеричная, ASCII"
+],
+"c77be4d776f1": [
+"1843",
+"1843"
+],
+"c7813512ba98": [
+"Le même paquet APRS (texte de la trame) envoyé en modulation LoRa (étalement de spectre) plutôt qu'en AFSK. Réglage usuel : facteur d'étalement SF12, bande 125 kHz, codage 4/5",
+"Тот же пакет APRS (текст кадра), отправленный модуляцией LoRa (расширение спектра) вместо AFSK. Обычная настройка: коэффициент расширения SF12, полоса 125 кГц, кодирование 4/5"
+],
+"c7853263e4ed": [
+"Sensibilité du silencieux, à la fois pour la voie du haut (A) et du bas (B) (voir aussi le point 35).",
+"Чувствительность squelch одновременно для верхнего (A) и нижнего (B) канала (см. также пункт 35)."
+],
+"c7861f7eca43": [
+"Un « ping » par seconde, pendant 30 à 90 jours",
+"Один «пинг» в секунду в течение 30 - 90 дней"
+],
+"c787aa787ff3": [
+"Rafale de 4 à 6 petites notes en une demi-seconde",
+"Пакет из 4 - 6 коротких нот за полсекунды"
+],
+"c79ac4088800": [
+"Positions consultables sur radiosondy.info et wettersonde.net",
+"Позиции можно посмотреть на radiosondy.info и wettersonde.net"
+],
+"c7a1e8c8968d": [
+"<b>En bref.</b> Écouter est libre ; <b>émettre ne l'est pas</b>. Selon le service, il faut un indicatif radioamateur (examen), un appareil agréé ou un certificat. Dans ce guide, l'émission sert à <b>se faire entendre au bon moment avec les bons moyens</b> : une bande libre à courte portée, ou la HF avec un indicatif. Les valeurs de cette fiche sont des ordres de grandeur pour la France : vérifie les textes en vigueur (ANFR, ARCEP) avant d'émettre.",
+"<b>Кратко.</b> Слушать свободно; <b>передавать — нет</b>. В зависимости от службы нужны любительский позывной (экзамен), сертифицированное устройство или свидетельство. В этом руководстве передача служит, чтобы <b>тебя услышали в нужный момент нужными средствами</b>: свободный диапазон малой дальности или HF с позывным. Значения этого листа — порядки величин для Франции: проверь действующие тексты (ANFR, ARCEP), прежде чем передавать."
+],
+"c7a7f049d086": [
+"On peut tout de suite fermer la « tête » avec son couvercle, vissé par 4 vis M4 × 35. Des logements pour les écrous M4 sont prévus dans la base : il faut les y placer avant. Une fois assemblée, on vérifie comment les vibrateurs se replient, en enfonçant d'abord les boutons. Si quelque chose ne va pas, si quelque part ça coince ou « ça ne passe pas », on démonte et on ajuste. Parfois les ressorts empêchent le bouton de s'enfoncer normalement : on peut alors retirer un peu de « matière » au tube, dans le trou du ressort. On ajuste aussi les surépaisseurs laissées par les nervures des vibrateurs-profilés, pour que, dépliés, les vibrateurs soient perpendiculaires au boom, sans jeu inutile.",
+"Сразу можно закрыть крышкой «головы», закрутив её 4-мя винтами М4 × 35. Специальные выемки для гаек М4 в основе сделаны, их туда надо будет предварительно вставить. Собрав так, проверить, как вибраторы складываются, предварительно вжимая кнопки. Если что-то не так, где-то начинается излом или «не лезет», значит, разбираем и подгоняем. Иногда пружины не дают кнопке нормально вжаться, тогда можно несколько убрать «мясо» трубы в отверстии под пружину. Так же подгоняем оставленные припуски от профильных выступов на вибраторах-порожках так, чтобы в разложенном состоянии они (вибраторы) стояли перпендикулярно буму без лишних допусков."
+],
+"c7aa70701d5d": [
+"Relais VHF/UHF, ADS-B, stations de base",
+"Ретрансляторы VHF/UHF, ADS-B, базовые станции"
+],
+"c7ab252dfee8": [
+"Unun 49:1 (ou 64:1)",
+"Унун 49:1 (или 64:1)"
+],
+"c7b2c7654f72": [
+"258 pF",
+"258 pF"
+],
+"c7e057ae35c9": [
+"<b>Écouter seulement.</b> Ce montage ne fait que recevoir. Les échanges privés que tu entends ne se divulguent pas.",
+"<b>Только слушать.</b> Эта схема только принимает. Частные разговоры, которые ты слышишь, не разглашают."
+],
+"c7f035b1675d": [
+"2 : efface",
+"2: стирает"
+],
+"c7f06673a57d": [
+"Courts messages texte entre radios Falcon, par les ondes, sans téléphone ni réseau.",
+"Короткие текстовые сообщения между рациями Falcon, через эфир, без телефона и сети."
+],
+"c7f251b3286b": [
+"869,4 - 869,65 MHz (canal étroit)",
+"869,4 - 869,65 МГц (узкий канал)"
+],
+"c7fe954324d8": [
+"2. Mets l'appareil en mode de téléchargement. <b>Cardputer</b> : interrupteur sur OFF, maintiens <b>G0</b>, branche le câble USB-C à l'ordinateur, relâche G0. <b>Tab5</b> : branche le câble, maintiens <b>Reset</b> environ 2 secondes, relâche quand la LED verte interne clignote vite.",
+"2. Переведи устройство в режим загрузки. <b>Cardputer</b>: выключатель на OFF, удерживай <b>G0</b>, подключи USB-C кабель к компьютеру, отпусти G0. <b>Tab5</b>: подключи кабель, удерживай <b>Reset</b> примерно 2 секунды, отпусти, когда внутренний зелёный светодиод быстро мигает."
+],
+"c8004fee85bb": [
+"<b>5. Où, et qu'est-ce qu'on entend ?</b> La bande donne déjà le service (fiches 11 et 12), le son confirme (fiche 5). Pour trancher : SigID (fiche 43) ou le décodeur du mode, et compare avec les exemples ci-dessous.",
+"<b>5. Где, и что слышно?</b> Диапазон уже указывает службу (листы 11 и 12), звук подтверждает (лист 5). Чтобы решить: SigID (лист 43) или декодер режима, и сравни с примерами ниже."
+],
+"c806b644652b": [
+"<b>LF, MF et HF</b>",
+"<b>LF, MF и HF</b>"
+],
+"c810c4dbf1c2": [
+"fixe une tension",
+"фиксирует напряжение"
+],
+"c8112cf840b5": [
+"Autres antennes utiles : Yagi portative, QFH, discône",
+"Другие полезные антенны: портативная Yagi, QFH, дискоконусная"
+],
+"c81576441129": [
+"Liste de scan du canal mémoire",
+"Список сканирования канала памяти"
+],
+"c81b79df3c64": [
+"Installation",
+"Installation"
 ]
 }
