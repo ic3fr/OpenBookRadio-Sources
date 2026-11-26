@@ -5278,5 +5278,445 @@
 "1cb9df4b419c": [
 "C0 00",
 "C0 00"
+],
+"1cc562fbf5e6": [
+"Fork de F4HWN 6.3.0 (avec une partie de F4HWN 7.0), version stable 3.6.3. UV-K1 et UV-K5 V3 seulement.",
+"Форк F4HWN 6.3.0 (с частью F4HWN 7.0), стабильная версия 3.6.3. Только UV-K1 и UV-K5 V3."
+],
+"1cceeccefce6": [
+"<b>Relais</b> : beaucoup de relais exigent un ton à l'émission pour s'ouvrir (par exemple 71,9, 88,5 ou 123,0 Hz selon le relais). Sans le bon ton, ils ne répondent pas.",
+"<b>Ретрансляторы</b>: многие ретрансляторы, чтобы открыться, требуют тона при передаче (например, 71,9, 88,5 или 123,0 Гц в зависимости от ретранслятора). Без правильного тона они не отвечают."
+],
+"1cd28b1b9554": [
+"Voix numérique (DMR, D-STAR, Fusion, dPMR, TETRA, M17)",
+"Цифровой голос (DMR, D-STAR, Fusion, dPMR, TETRA, M17)"
+],
+"1cd3172aa2d8": [
+"Le mode Falcon n'est disponible qu'en SINGLE et DUAL.",
+"Режим Falcon доступен только в SINGLE и DUAL."
+],
+"1cd32faf851c": [
+"8/250, 16/500, 32/1000 (tons/Hz)",
+"8/250, 16/500, 32/1000 (тоны/Гц)"
+],
+"1cd76dada020": [
+"Préréglages étroits",
+"Узкие пресеты"
+],
+"1ce320501ae8": [
+"Spires à contrôler selon un schéma de fabricant",
+"Число витков проверь по схеме производителя"
+],
+"1cf9686c5334": [
+"Signal horaire MSF (Anthorn, 60 kHz)",
+"Сигнал точного времени MSF (Энторн, 60 кГц)"
+],
+"1d0577432ac0": [
+"••———",
+"••———"
+],
+"1d08fcabd6a9": [
+"Une tonalité de 2525 Hz (250 ms) au début de chaque phrase du contrôle au sol, 2475 Hz à la fin",
+"Тон 2525 Гц (250 мс) в начале каждой фразы наземного диспетчера, 2475 Гц в конце"
+],
+"1d0a27ccf779": [
+"Avec un Arduino 5 V, passe par un adaptateur de niveau pour l'I2C",
+"С 5-вольтовым Arduino используй преобразователь уровней для I2C"
+],
+"1d1162316fd6": [
+"7038,6",
+"7038,6"
+],
+"1d130fc8a8f3": [
+"3622,5 · 7795 · 13 988,5",
+"3622,5 · 7795 · 13 988,5"
+],
+"1d1a98a692b4": [
+"1. Régler la plage, puis calibrer",
+"1. Задать диапазон, затем откалибровать"
+],
+"1d29a7a18a30": [
+"UV-K5 V3 : résistances à retirer (à gauche) et fils à ajouter (à droite). Photos du manuel d'origine.",
+"UV-K5 V3: резисторы, которые нужно снять (слева), и провода, которые нужно добавить (справа). Фото из оригинального руководства."
+],
+"1d34c55576ea": [
+"Un code à 3 chiffres plus N ou I, par exemple 023N",
+"3-значный код плюс N или I, например 023N"
+],
+"1d3bee219850": [
+"Position pour l'APRS (fiches 27 et 36)",
+"Позиция для APRS (листы 27 и 36)"
+],
+"1d4296a8d245": [
+"Ouvert depuis le Spectre ou la Sentinelle, l'Historique s'affiche par-dessus le scanner, qui continue de tourner : de nouvelles entrées arrivent tant qu'aucune n'est sélectionnée. Ouvert depuis le VFO (action HISTORY), il n'écoute rien : ni en arrière-plan, ni sur l'entrée sélectionnée, et la LED reste éteinte ; seul le scan de l'Historique (Long *) écoute. SAVE HISTORY garde l'Historique pour les sessions suivantes ; SAVE HIST TO CH copie chaque entrée dans des canaux libres.",
+"Открытая из Спектра или Часового, История показывается поверх сканера, который продолжает работать: новые записи поступают, пока ни одна не выбрана. Открытая из VFO (действие HISTORY), она ничего не слушает: ни в фоне, ни на выбранной записи, и светодиод остаётся выключенным; слушает только сканирование Истории (долгое *). SAVE HISTORY сохраняет Историю для следующих сеансов; SAVE HIST TO CH копирует каждую запись в свободные каналы."
+],
+"1d4735345420": [
+"Atténuateur",
+"Аттенюатор"
+],
+"1d4ab3cd2dcd": [
+"Phoque barbu",
+"Морской заяц (тюлень)"
+],
+"1d5327755bd4": [
+"Une friture continue : des milliers de claquements de bulles ; elle gêne les sonars près des récifs",
+"Непрерывное потрескивание: тысячи щелчков пузырьков; оно мешает сонарам вблизи рифов"
+],
+"1d590e79fa21": [
+"Longueur d'onde",
+"Длина волны"
+],
+"1d5a853fcbc3": [
+"Ce guide est libre et gratuit, sans but commercial, sous licence Creative Commons BY-NC-SA 4.0. Il peut contenir des erreurs : les corrections et les ajouts sont les bienvenus. Les marques et les noms de projets appartiennent à leurs propriétaires et leurs auteurs gardent les droits sur leur travail.",
+"Это руководство свободное и бесплатное, без коммерческой цели, по лицензии Creative Commons BY-NC-SA 4.0. Оно может содержать ошибки: исправления и дополнения приветствуются. Товарные знаки и названия проектов принадлежат их владельцам, а авторы сохраняют права на свою работу."
+],
+"1d5be1c33fba": [
+"en série",
+"последовательно"
+],
+"1d636e4cac8d": [
+"ChDele",
+"ChDele"
+],
+"1d6632e83c5b": [
+"50 313",
+"50 313"
+],
+"1d6a068b1b19": [
+"Raspberry Pi OS (Bullseye) ou plus récent, Python 3.6 ou plus",
+"Raspberry Pi OS (Bullseye) или новее, Python 3.6 или новее"
+],
+"1d6e585373dc": [
+"<b>CSTDMA</b> (classe B CS) : la station écoute avant d'émettre et n'utilise un créneau que s'il est libre.",
+"<b>CSTDMA</b> (класс B CS): станция слушает перед передачей и использует слот, только если он свободен."
+],
+"1d720cfb6479": [
+"τ = R × C",
+"τ = R × C"
+],
+"1d76c1b309ad": [
+"Ton fixe haché en points et traits",
+"Постоянный тон, порезанный на точки и тире"
+],
+"1d76d601fe65": [
+"TXtail",
+"TXtail"
+],
+"1d78601e8695": [
+"Supprime l'entrée (un canal déjà enregistré n'est pas touché).",
+"Удаляет запись (уже сохранённый канал не затрагивается)."
+],
+"1d79fd601ba3": [
+"<b>Au bout du câble</b> : visse les étalons à l'endroit où se branchera l'antenne, pas sur l'appareil. Le câble fait alors partie du calibrage et disparaît de la mesure.",
+"<b>На конце кабеля</b>: накрути эталоны там, где будет подключаться антенна, а не на прибор. Тогда кабель становится частью калибровки и исчезает из измерения."
+],
+"1d7f4a0ea978": [
+"Modes, bande passante, squelch, gain et branchement audio",
+"Режимы, полоса пропускания, squelch, усиление и аудиоподключение"
+],
+"1d828519a4d0": [
+"VDL Mode 2",
+"VDL Mode 2"
+],
+"1d8608a1b688": [
+"Dispositif",
+"Устройство"
+],
+"1d91bc0b06af": [
+"941 Hz",
+"941 Hz"
+],
+"1d9557cc37b7": [
+"à monter si le haut-parleur est faible",
+"установи, если громкоговоритель слабый"
+],
+"1d969cbe2b5d": [
+"<b>Le signal.</b> Seize tonalités espacées de 15,625 Hz, une seule à la fois, 15,625 fois par seconde ; chaque tonalité porte quatre bits, protégés par un code correcteur. <b>Waterfall.</b> Une bande de 316 Hz faite de petits paliers qui sautent sans arrêt, après un ton fixe au début. À l'oreille, une petite musique rapide, comme une flûte. Sert aussi à envoyer de petites images (fiche 30).",
+"<b>Сигнал.</b> Шестнадцать тонов с шагом 15,625 Гц, только один за раз, 15,625 раза в секунду; каждый тон несёт четыре бита, защищённые кодом исправления ошибок. <b>Водопад.</b> Полоса 316 Гц из маленьких ступенек, которые непрерывно прыгают, после неподвижного тона в начале. На слух — быстрая мелодия, как флейта. Используется также для отправки небольших изображений (лист 30)."
+],
+"1d979b4b430a": [
+"Canaux mémoire ordinaires (pas des bandes) ou NONE. Réglés dans le menu ou avec F + 1 à F + 4 depuis le VFO.",
+"Обычные каналы памяти (не диапазоны) или NONE. Задаются в меню или через F + 1 - F + 4 из VFO."
+],
+"1d9843b0d164": [
+"À gauche : un circuit pointu (Q élevé) sépare deux stations voisines, un circuit mou les laisse passer toutes les deux. À droite : lire la fréquence pour une bobine et un condensateur donnés.",
+"Слева: острый контур (высокая Q) разделяет две соседние станции, пологий пропускает обе. Справа: прочитать частоту для заданных катушки и конденсатора."
+],
+"1da40113f609": [
+"<b>Sens</b> : la bague marque la cathode. Au multimètre en mode diode : 0,2 à 0,7 V dans un sens, rien dans l'autre (fiche 61).",
+"<b>Полярность</b>: полоска обозначает катод. Мультиметром в режиме диода: 0,2 - 0,7 В в одну сторону, ничего в другую (лист 61)."
+],
+"1da55b214697": [
+"-p 20",
+"-p 20"
+],
+"1da702c3c662": [
+"Télémétrie de CubeSat",
+"Телеметрия CubeSat"
+],
+"1dad6b2930c3": [
+"Mesure",
+"Измерение"
+],
+"1dafc2671efa": [
+"W/N · SetNFM",
+"W/N · SetNFM"
+],
+"1db10ef83710": [
+"Fréquences de toutes les bandes radioamateur, et repères FT8, FT4, JS8, PSK31, WSPR et QRP de 160 m à 2 m : fiche 11 (d'après qrpedia.com, WSJT-X et JS8Call). En 2 m, le FT8 est sur 144,174 MHz. Émettre en radioamateur exige un indicatif.",
+"Частоты всех любительских диапазонов и ориентиры FT8, FT4, JS8, PSK31, WSPR и QRP от 160 м до 2 м: лист 11 (по qrpedia.com, WSJT-X и JS8Call). На 2 м FT8 работает на 144,174 МГц. Любительская передача требует позывного."
+],
+"1db3998a3ccd": [
+"VHF AM, local",
+"VHF AM, местный"
+],
+"1dbeb4fe4f4a": [
+"Les signaux qui ne portent pas de message : les reconnaître, et trouver d'où vient le bruit",
+"Сигналы, не несущие сообщения: распознать их и найти, откуда берётся шум"
+],
+"1dbf9350a034": [
+"3e variante repliée pour le transport.",
+"3-й вариант в сложенном положении для транспортировки."
+],
+"1dc29329f324": [
+"Long 4",
+"Long 4"
+],
+"1dc3b879f730": [
+"Mode S, 112 bits, CRC-24",
+"Mode S, 112 бит, CRC-24"
+],
+"1dc5632acd67": [
+"<font name=\"DVM\">1011</font>",
+"<font name=\"DVM\">1011</font>"
+],
+"1dc59ddf511e": [
+"Envoie et reçoit de courts messages par modem FSK. Annoncée pour un firmware « ReFleX v6.3.0 » (non identifié).",
+"Отправляет и принимает короткие сообщения через FSK-модем. Заявлено для прошивки «ReFleX v6.3.0» (не идентифицированной)."
+],
+"1dcd8aff6182": [
+"Les fichiers de configuration de firmwares différents peuvent faire mal marcher la radio : il est donc déconseillé de les charger, comme ceux des autres. Pour reprendre les fréquences d'un autre fichier (ou du tien, d'un autre firmware), utilise CHIRP : ouvre l'autre fichier, lis ta radio (un second onglet apparaît), copie les fréquences voulues depuis l'onglet de l'autre fichier et colle-les dans l'onglet de ta radio. Avant de lire les fichiers, n'oublie pas de charger le module qui convient.",
+"Файлы конфигурации разных прошивок могут нарушить работу рации: поэтому их, как и чужие файлы, не рекомендуется загружать. Чтобы перенести частоты из другого файла (или из твоего, от другой прошивки), используй CHIRP: открой другой файл, прочитай свою рацию (появится вторая вкладка), скопируй нужные частоты из вкладки другого файла и вставь их во вкладку своей рации. Перед чтением файлов не забудь загрузить соответствующий модуль."
+],
+"1dd7fb2edb5c": [
+"100 = téléphonie FM (F3E/G3E, VHF 156,800 MHz) ; 109 = téléphonie BLU (J3E, 2182 kHz en MF) ; 126 = non précisé",
+"100 = FM-телефония (F3E/G3E, VHF 156,800 МГц); 109 = SSB-телефония (J3E, 2182 кГц в MF); 126 = не уточнено"
+],
+"1dda5c5cbd21": [
+"AFC RANGE SELECT",
+"AFC RANGE SELECT"
+],
+"1ddb403d291b": [
+"Sur le waterfall",
+"В водопаде"
+],
+"1de2c2962a0a": [
+"F maintenu : verrouille",
+"Удерживаемая F: блокирует"
+],
+"1de69e77e2d9": [
+"Communiquer sous l'eau",
+"Связь под водой"
+],
+"1de6ce3455e2": [
+"Polarité inversée",
+"Обратная полярность"
+],
+"1de71ba0b6d4": [
+"Lire un marquage",
+"Прочитать маркировку"
+],
+"1dec86cd859d": [
+"Vue directe : jusqu'à 200 NM environ (370 km) à haute altitude, beaucoup moins à basse altitude ou au sol",
+"Прямая видимость: до примерно 200 NM (370 км) на большой высоте, гораздо меньше на малой высоте или на земле"
+],
+"1deda9b2655c": [
+"Glide",
+"Глиссада"
+],
+"1df282b72550": [
+"<a href=\"#diy03\" color=\"#1A5FB4\"><u>DIY03</u></a>",
+"<a href=\"#diy03\" color=\"#1A5FB4\"><u>DIY03</u></a>"
+],
+"1e00b316c8e5": [
+"-84",
+"-84"
+],
+"1e019425f966": [
+"Pince coupante, pince à dénuder, pince plate, tournevis de précision, cutter",
+"Кусачки, стриппер, плоскогубцы, прецизионные отвёртки, нож"
+],
+"1e0730df1883": [
+"Militaire",
+"Военные"
+],
+"1e0be799213a": [
+"Film (polyester, polypropylène)",
+"Плёночные (полиэстер, полипропилен)"
+],
+"1e12e642cfcc": [
+"<b>Le signal.</b> Le centre de la galaxie émet un souffle radio que Karl Jansky a découvert en 1932 vers 20 MHz. Il monte et baisse au rythme de la rotation de la Terre. <b>Waterfall.</b> Un bruit de fond qui augmente lentement puis redescend, chaque jour environ 4 minutes plus tôt. Visible avec un simple dipôle entre 20 et 40 MHz (fiche 49).",
+"<b>Сигнал.</b> Центр Галактики излучает радиошум, который Карл Янский открыл в 1932 году около 20 МГц. Он растёт и спадает в ритме вращения Земли. <b>Водопад.</b> Фоновый шум, который медленно растёт, а затем снова спадает, каждый день примерно на 4 минуты раньше. Виден с простым диполем между 20 и 40 МГц (лист 49)."
+],
+"1e1509e51958": [
+"Décodeur Morse à partir du son",
+"Декодер морзянки по звуку"
+],
+"1e1847cf8ce3": [
+"Module Bluetooth de la carte Si4732",
+"Модуль Bluetooth платы Si4732"
+],
+"1e19bb1c30c7": [
+"Canaux mémoire seulement : ajoute / retire sa fréquence du groupe Monitor (« MONI ADD » / « MONI DEL », 50 au plus). Sans effet sur une fréquence VFO non enregistrée.",
+"Только каналы памяти: добавляет / убирает их частоту из группы Monitor («MONI ADD» / «MONI DEL», не более 50). Не действует на несохранённую частоту VFO."
+],
+"1e2c1b7ba229": [
+"Satellites UHF, à la main",
+"UHF-спутники, вручную"
+],
+"1e3b333ded26": [
+"Monte le seuil de squelch (ignore les signaux plus faibles).",
+"Повышает порог squelch (игнорирует более слабые сигналы)."
+],
+"1e3eccd626a1": [
+"Antenne n° 2 : verticale quart d'onde",
+"Антенна № 2: четвертьволновая вертикальная"
+],
+"1e427364fcd0": [
+"Ping de sonar actif (simulation, fiche 6) : l'impulsion, sa réverbération, l'écho, puis un ping en balayage de fréquence.",
+"Пинг активного сонара (моделирование, лист 6): импульс, его реверберация, эхо, затем пинг с разверткой частоты."
+],
+"1e44e02c81c6": [
+"Craint les courts-circuits, la surcharge et le froid ; exige une protection",
+"Боится короткого замыкания, перезаряда и холода; требует защиты"
+],
+"1e4d177a8eff": [
+"Mode de sous-ton et fréquence CTCSS ou code DCS",
+"Режим субтона и частота CTCSS или код DCS"
+],
+"1e57435033fb": [
+"21 094,6",
+"21 094,6"
+],
+"1e5a5c04a464": [
+"<b>GO, PO, OC</b> : le Si4732 couvre 0,15 - 30 MHz en AM (bande passante 2 à 6 kHz) et en BLU avec correctif. La BLU sert aux utilitaires et radioamateurs, l'AM à la radiodiffusion.",
+"<b>ДВ, СВ, КВ</b>: Si4732 охватывает 0,15 - 30 МГц в AM (полоса 2 - 6 кГц) и в SSB с исправлением. SSB используют служебные станции и радиолюбители, AM — вещание."
+],
+"1e67c6d6e165": [
+"F + EXIT",
+"F + EXIT"
+],
+"1e67cd193c98": [
+"Inbox / Sent",
+"Inbox / Sent"
+],
+"1e6da97a6fa9": [
+"Tons CCIR en Hz. E marque un chiffre répété ; A, B, C, D sont des tons de service ou de groupe selon le réseau. Ton à ton, l'écart est de 70 à 120 Hz : il faut un bon rapport signal/bruit.",
+"Тоны CCIR в Гц. E обозначает повторённую цифру; A, B, C, D — служебные или групповые тоны в зависимости от сети. Между соседними тонами 70 - 120 Гц: нужно хорошее отношение сигнал/шум."
+],
+"1e7415104965": [
+"<b>En bref.</b> Un <b>hydrophone</b> est un micro pour l'eau. Le disque piézo d'un buzzer fait très bien l'affaire : il transforme la pression du son en tension. On le rend étanche dans de la résine, on ajoute un préampli à entrée très haute impédance, et on enregistre. Ce qu'on entend, et comment le reconnaître : fiches 21 et 48.",
+"<b>Кратко.</b> <b>Гидрофон</b> — это микрофон для воды. Пьезодиск от зуммера отлично подходит: он преобразует звуковое давление в напряжение. Его герметизируют в смоле, добавляют предусилитель с очень высоким входным сопротивлением и записывают. Что слышно и как это распознать: листы 21 и 48."
+],
+"1e78d432cd64": [
+"Gère les emplacements multiboot 1 à 4 : écrire un firmware, le nommer (15 caractères), effacer le firmware ou sa configuration (fiche K02).",
+"Управляет слотами multiboot 1 - 4: записать прошивку, назвать её (15 символов), стереть прошивку или её конфигурацию (лист K02)."
+],
+"1e7947751800": [
+"Linux / Mac",
+"Linux / Mac"
+],
+"1e79f14a05e7": [
+"MENU · long MENU",
+"MENU · долгое MENU"
+],
+"1e7b95c56146": [
+"202",
+"202"
+],
+"1e83183f11c3": [
+"Colliers, gaine thermo, silicone",
+"Хомуты, термоусадка, силикон"
+],
+"1e86cf1a2062": [
+"9. Éditeurs de canaux, de listes et de bandes",
+"9. Редакторы каналов, списков и диапазонов"
+],
+"1e945ece31fb": [
+"Les radios UV-K n'ont pas été conçues pour recevoir directement un paddle dans la prise 3,5 mm, mais avec une petite modification et le firmware, elles peuvent lire directement les contacts du paddle. Il faut ouvrir la radio (très facile sur ces modèles) et souder un peu. La modification est réversible en théorie, mais elle demande de retirer deux toutes petites résistances CMS, qui disparaîtront dès qu'elles seront dessoudées. On retire deux résistances et on ajoute deux fils ; leur position diffère un peu selon le modèle.",
+"Рации UV-K не были рассчитаны на прямой приём paddle в гнездо 3,5 мм, но с небольшой модификацией и прошивкой они могут читать контакты paddle напрямую. Нужно открыть рацию (на этих моделях очень легко) и немного попаять. Теоретически модификация обратима, но требует снять два крошечных SMD-резистора, которые исчезнут, как только их отпаять. Снимают два резистора и добавляют два провода; их расположение немного отличается в зависимости от модели."
+],
+"1e9f53972397": [
+"C'est la plus rapide à poser en HF : un fil, deux cordes. L'enroulement de l'unun est de 3 spires et 21 spires sur un tore FT240-43 pour descendre au 80 m (2 et 14 spires ne suffisent qu'à partir du 40 m) : calcul dans la fiche 58.",
+"Её быстрее всего развернуть на HF: провод и две верёвки. Обмотка унуна — 3 витка и 21 виток на тороиде FT240-43, чтобы опуститься до 80 м (2 и 14 витков хватит только от 40 м): расчёт на листе 58."
+],
+"1ea51bf32497": [
+"08",
+"08"
+],
+"1ea916f4e335": [
+"<b>Écouter seulement</b> : le spectre n'émet jamais. PTT ouvre la surveillance détaillée, sans émission.",
+"<b>Только слушать</b>: спектр никогда не передаёт. PTT открывает подробное наблюдение, без передачи."
+],
+"1eaa1899b0cb": [
+"Radio AM (HF et en dessous)",
+"AM-радио (HF и ниже)"
+],
+"1eb29355df53": [
+"Annexe : différences avec Sonic",
+"Приложение: отличия от Sonic"
+],
+"1ebca841afd8": [
+"Winlink",
+"Winlink"
+],
+"1ebcbf1246ef": [
+"Pont de mesure du ROS",
+"Мост для измерения КСВ"
+],
+"1ec847c00c22": [
+"Choisir le canal le moins chargé",
+"Выбрать наименее загруженный канал"
+],
+"1eca8b851468": [
+"Signaux horaires : l'heure exacte par radio",
+"Сигналы точного времени: точное время по радио"
+],
+"1ed420cc20df": [
+"BPM (Chine)",
+"BPM (Китай)"
+],
+"1ed7c6e72e67": [
+"Lire, convertir et écrire l'image affichée à l'allumage.",
+"Прочитать, преобразовать и записать изображение, показываемое при включении."
+],
+"1edb84d54848": [
+"3. Déclipser l'écran et retirer la puce radio",
+"3. Отстегнуть экран и снять радиомикросхему"
+],
+"1ee30a15afa3": [
+"Canal de travail marine, FM",
+"Морской рабочий канал, FM"
+],
+"1eeb64e95252": [
+"186 pF",
+"186 pF"
+],
+"1efd28cd7691": [
+"2 + 1 + 1",
+"2 + 1 + 1"
+],
+"1f010745d72e": [
+"<a href=\"#diy11\" color=\"#1A5FB4\"><u>DIY11</u></a>",
+"<a href=\"#diy11\" color=\"#1A5FB4\"><u>DIY11</u></a>"
+],
+"1f093184a79f": [
+"Le résultat va dans une mémoire ou dans le VFO. Un historique garde les captures précédentes, et une source peut être bloquée.",
+"Результат идёт в ячейку памяти или в VFO. История хранит предыдущие захваты, а источник можно заблокировать."
+],
+"1f094b9af504": [
+"Régulateur fixe 5 V, 12 V",
+"Фиксированный стабилизатор 5 В, 12 В"
 ]
 }
