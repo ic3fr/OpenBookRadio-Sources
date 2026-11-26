@@ -36958,5 +36958,445 @@
 "ccda155f3b7a": [
 "Environ 250 à 300 Hz pour 170 Hz / 45,45 bd",
 "Примерно 250 - 300 Гц для 170 Гц / 45,45 Бод"
+],
+"ccdb9117e0f2": [
+"28.00000 – 29.20000",
+"28.00000 – 29.20000"
+],
+"cce0166ff215": [
+"Radio dans une poche ou sur un harnais : les touches appuyées par erreur ne changent rien ; seul PTT fonctionne.",
+"Рация в кармане или на разгрузке: случайно нажатые клавиши ничего не меняют; работает только PTT."
+],
+"cce1b07ccaca": [
+"122,5 bd, ~2,5 car./s",
+"122,5 bd, ~2,5 сим./с"
+],
+"cce3c113602b": [
+"CW 18 068-18 095 · CW/numérique 18 095-18 109 · IBP 18 109-18 111 · tous modes 18 111-18 168",
+"CW 18 068-18 095 · CW/цифровые 18 095-18 109 · IBP 18 109-18 111 · все виды 18 111-18 168"
+],
+"cce7ff86eff0": [
+"VHF, 108,10 à 111,95 MHz. Antenne au bout de la piste",
+"VHF, 108,10 - 111,95 МГц. Антенна в конце ВПП"
+],
+"cce848bcd13a": [
+"Bandes radioamateur HF : les fréquences reconnues",
+"Любительские диапазоны HF: признанные частоты"
+],
+"ccedc168940f": [
+"Radiogoniométrie",
+"Радиопеленгация"
+],
+"ccf354743b05": [
+"État de la route ou de la météo",
+"Состояние дороги или погоды"
+],
+"ccf427cf5998": [
+"Deux TarSat en service sur le terrain.",
+"Две TarSat в работе на местности."
+],
+"ccf96db0b8bd": [
+"Région 3",
+"Регион 3"
+],
+"ccfa576db216": [
+"récepteur Si4732 de la carte IOTCU (fiche K15)",
+"приёмник Si4732 платы IOTCU (лист K15)"
+],
+"ccfb40beb35f": [
+"TRACKER / SENSOR",
+"TRACKER / SENSOR"
+],
+"cd05c6443202": [
+"Points faibles",
+"Слабые места"
+],
+"cd0e3ac8bfdd": [
+"<b>Mode de flashage</b> : allume la radio en maintenant le PTT. La lampe LED s'allume, l'écran reste noir et éteint. Quand l'outil lance la mise à jour, la LED clignote.",
+"<b>Режим прошивки</b>: включи рацию, удерживая PTT. Светодиодный фонарик загорается, экран остаётся чёрным и выключенным. Когда инструмент запускает обновление, светодиод мигает."
+],
+"cd0e81e500fa": [
+"La GMSK est une modulation de fréquence à phase continue : l'écart de fréquence passe de +2,4 à -2,4 kHz selon le bit.",
+"GMSK — частотная модуляция с непрерывной фазой: девиация частоты меняется от +2,4 до -2,4 кГц в зависимости от бита."
+],
+"cd103aeb5236": [
+"Pour la randonnée, le bivouac et les kits de secours.",
+"Для походов, бивака и аварийных наборов."
+],
+"cd25f1dbebf7": [
+"<b><font name=\"DVM\">O</font></b> <font size=\"5.6\" color=\"#6B6B7B\">79</font>",
+"<b><font name=\"DVM\">O</font></b> <font size=\"5.6\" color=\"#6B6B7B\">79</font>"
+],
+"cd26e971fb47": [
+"Résolution",
+"Разрешение"
+],
+"cd34d0eced3b": [
+"<a href=\"https://github.com/lsongdev/tinyradio\" color=\"#1A5FB4\"><u>github.com/lsongdev/tinyradio</u></a>",
+"<a href=\"https://github.com/lsongdev/tinyradio\" color=\"#1A5FB4\"><u>github.com/lsongdev/tinyradio</u></a>"
+],
+"cd39bb990998": [
+"<b>En bref.</b> Presque tous les modes du chapitre se décodent avec des <b>logiciels libres et gratuits</b> qui marchent <b>sans Internet</b>. Télécharge-les avant d'en avoir besoin et range les installateurs sur la clé du kit hors ligne (fiche 9). Seules les cartes (avions, bateaux, APRS) demandent des fonds de carte enregistrés à l'avance.",
+"<b>Кратко.</b> Почти все режимы раздела декодируются <b>свободными и бесплатными программами</b>, работающими <b>без Интернета</b>. Скачай их, прежде чем они понадобятся, и положи установщики на флешку офлайн-набора (лист 9). Только карты (самолёты, суда, APRS) требуют заранее сохранённых подложек."
+],
+"cd474883b55f": [
+"Si A et B sont dans la même liste, elle n'est scannée qu'une fois (par A).",
+"Если A и B в одном списке, он сканируется только раз (через A)."
+],
+"cd4add10fdc5": [
+"Environ 6 Hz : des dizaines de balises tiennent dans 200 Hz",
+"Примерно 6 Гц: десятки маяков умещаются в 200 Гц"
+],
+"cd4c7e0e4f55": [
+"<b>Touche latérale 1</b> : mode moniteur, le squelch reste ouvert pour entendre la fréquence en continu.",
+"<b>Боковая клавиша 1</b>: режим монитора, squelch остаётся открытым, чтобы непрерывно слышать частоту."
+],
+"cd4dd385b132": [
+"supporte les soudures des quatre âmes",
+"держит пайку четырёх центральных жил"
+],
+"cd51d8c7df10": [
+"deux enroulements, noyau",
+"две обмотки, сердечник"
+],
+"cd54aadfbfb4": [
+"Inde",
+"Индия"
+],
+"cd558c15716c": [
+"Où : sur 30 m, la fenêtre QRSS est juste sous les balises WSPR, vers 10,140 000 - 10,140 100 MHz ; d'autres fenêtres existent sur 40 et 20 m.",
+"Где: на 30 м окно QRSS лежит сразу под маяками WSPR, около 10,140 000 - 10,140 100 МГц; другие окна есть на 40 и 20 м."
+],
+"cd58c5604898": [
+"Vitesse de décroissance du pic en FOLLOW (0,5 ; 1 ; 2 ; 4 dB/s)",
+"Скорость спада пика в FOLLOW (0,5; 1; 2; 4 дБ/с)"
+],
+"cd5af1f08eae": [
+"Écouteur",
+"Наушник"
+],
+"cd5f3642153c": [
+"Heure exacte",
+"Точное время"
+],
+"cd5ffffe59c7": [
+"<b>Le signal.</b> En AM : un « tic » de 5 ms à 1000 Hz chaque seconde, une tonalité de 500 ou 600 Hz, un code horaire sur 100 Hz et une voix qui annonce l'heure UTC. <b>Waterfall.</b> Dans le son démodulé : un trait à 500 Hz coupé à chaque seconde, le tic à 1000 Hz, et le code tout en bas à 100 Hz (fiche 40).",
+"<b>Сигнал.</b> В AM: «тик» 5 мс на 1000 Гц каждую секунду, тон 500 или 600 Гц, код времени на 100 Гц и голос, объявляющий время UTC. <b>Водопад.</b> В демодулированном звуке: черта на 500 Гц, прерывающаяся каждую секунду, тик на 1000 Гц и код в самом низу на 100 Гц (лист 40)."
+],
+"cd630a830b55": [
+"Appui long sur <b>3</b> : passe de FM VFO à FM Memory et inversement.",
+"Долгое нажатие <b>3</b>: переключает с FM VFO на FM Memory и обратно."
+],
+"cd6859289354": [
+"9. Offs",
+"9. Offs"
+],
+"cd689560079c": [
+"Attendez",
+"Ждите"
+],
+"cd68af4af89b": [
+"BatCal",
+"BatCal"
+],
+"cd6a7b876852": [
+"Canada",
+"Канада"
+],
+"cd6ab9dfcd8a": [
+"Guide écrit pour Falcon 4K v4.0.0 à partir du Falcon USER GUIDE et du code du firmware. À utiliser comme aide-mémoire : vérifiez toujours le comportement sur votre radio.",
+"Руководство, написанное для Falcon 4K v4.0.0 на основе Falcon USER GUIDE и кода прошивки. Используй как памятку: всегда проверяй поведение на своей рации."
+],
+"cd6d91089c7e": [
+"311",
+"311"
+],
+"cd6dcb7590c1": [
+"Vitesse Normal ↔ FastScan.",
+"Скорость Normal ↔ FastScan."
+],
+"cd6fdcbf5a86": [
+"macOS",
+"macOS"
+],
+"cd70e1f5df61": [
+"SDR avec le décodeur correspondant",
+"SDR с подходящим декодером"
+],
+"cd72e8871096": [
+"La touche pause du casque coupe et rétablit l'envoi du son ; le volume du casque reste indépendant.",
+"Клавиша паузы наушников выключает и возобновляет отправку звука; громкость наушников остаётся независимой."
+],
+"cd7e286d7292": [
+"Remarques",
+"Замечание"
+],
+"cd7e8c3a202d": [
+"Satellites (NOAA, Meteor, Iridium, Inmarsat)",
+"Спутники (NOAA, Meteor, Iridium, Inmarsat)"
+],
+"cd8244eb3073": [
+"La sonde se repère par GPS et envoie sa position : c'est ce qui permet de la suivre et de la retrouver.",
+"Зонд определяет своё место по GPS и отправляет свою позицию: именно это позволяет следить за ним и найти его."
+],
+"cd8f04652a21": [
+"Baleine à bosse",
+"Горбатый кит"
+],
+"cd9cbd8f8112": [
+"Exemple : une batterie de 20 Wh alimente 1 W pendant 20 heures, et 5 W pendant 4 heures.",
+"Пример: батарея на 20 Вт·ч питает 1 Вт в течение 20 часов и 5 Вт в течение 4 часов."
+],
+"cd9dd79d69ca": [
+"affichage d'un seul VFO possible, spectre simple et lent, icônes de mode, FM, AM, USB ; VOX, brouilleur (voir L02) et correctif AM remis, jeu retiré ; puissance Low1 à Low5, MID, HIGH ou OFF par canal",
+"возможен показ только одного VFO, простой и медленный спектр, значки режимов, FM, AM, USB; VOX, скремблер (см. L02) и исправление AM возвращены, игра убрана; мощность Low1 - Low5, MID, HIGH или OFF для каждого канала"
+],
+"cd9e8a5cd2ef": [
+"Niveau d'API",
+"Уровень API"
+],
+"cd9eef42e725": [
+"DCS : le sous-ton numérique",
+"DCS: цифровой субтон"
+],
+"cda11fc0e8a6": [
+"Câble USB-C vers TRS (sans modification)",
+"Кабель USB-C - TRS (без модификации)"
+],
+"cdaaf91a7473": [
+"-21 dB (bande 2500 Hz)",
+"-21 дБ (полоса 2500 Гц)"
+],
+"cdae76668829": [
+"Décodage de la trame 406 MHz avec dec406",
+"Декодирование кадра 406 МГц через dec406"
+],
+"cdb9cdd19849": [
+"Polarisation",
+"Поляризация"
+],
+"cdbfcb609e0a": [
+"FGuide (touches de Falcon), FSystemInfos (informations système), FCatch 1.7 (capture des émetteurs proches, historique sauvegardé), <b>POCSAG Scan 2.1F</b> (messages de bipeurs à 1200 et 512 bauds sur une liste mémoire nommée POCSAG, journal dans l'historique, <a href=\"#46\" color=\"#1A5FB4\"><u>fiche 46</u></a>), <b>FKeys</b> (réattribue les appuis longs et les touches F + du VFO), FMessage et FMessageOption (messagerie entre radios, à installer ensemble), FMorse (Morse à la lampe ou par radio), FirstAid (premiers secours ERC 2025, métronome de RCP), FSurvival (survie, balise SOS à la lampe). Elles se lancent par F + 5 dans Falcon.",
+"FGuide (клавиши Falcon), FSystemInfos (системная информация), FCatch 1.7 (захват близких передатчиков, история сохраняется), <b>POCSAG Scan 2.1F</b> (сообщения пейджеров на 1200 и 512 Бод по списку памяти с названием POCSAG, журнал в истории, <a href=\"#46\" color=\"#1A5FB4\"><u>лист 46</u></a>), <b>FKeys</b> (переназначает долгие нажатия и клавиши F + VFO), FMessage и FMessageOption (обмен сообщениями между рациями, устанавливать вместе), FMorse (морзянка фонарём или по радио), FirstAid (первая помощь ERC 2025, метроном СЛР), FSurvival (выживание, маяк SOS фонарём). Они запускаются через F + 5 в Falcon."
+],
+"cdc94ad5db16": [
+"Un adaptateur <b>USB OTG</b> pour brancher une clé SDR ou la radio sur un téléphone Android.",
+"Переходник <b>USB OTG</b>, чтобы подключить SDR-донгл или рацию к Android-телефону."
+],
+"cdce71b02a55": [
+"151.75000 – 154.95000",
+"151.75000 – 154.95000"
+],
+"cdd51601867e": [
+"0 à 127 s (4 s)",
+"0 - 127 с (4 с)"
+],
+"cdd8a8e265c0": [
+"Économie d'énergie par ralentissement du scan.",
+"Экономия энергии за счёт замедления сканирования."
+],
+"cddb44c190c8": [
+"ressort d'un stylo à bille",
+"пружина шариковой ручки"
+],
+"cddf1ee98c21": [
+"Emplacement principal : flashe le fichier avec UV Studio en mode DFU, puis attends la fin de l'installation automatique après le redémarrage. Emplacement multiboot : démarre sur F4HWN, supprime l'ancien emplacement Falcon s'il existe, installe Falcon sur un emplacement libre, éteins, démarre sur Falcon et attends la fin de l'installation. Testé avec l'organisation mémoire de F4HWN 7.0.0 : une future mise à jour qui la change pourrait gêner le multiboot ou les applications en ligne d'UV Studio.",
+"Главный слот: прошей файл через UV Studio в режиме DFU, затем дождись конца автоматической установки после перезапуска. Слот multiboot: запусти F4HWN, удали старый слот Falcon, если он есть, установи Falcon в свободный слот, выключи, запусти Falcon и дождись конца установки. Проверено с организацией памяти F4HWN 7.0.0: будущее обновление, которое её изменит, может помешать multiboot или онлайн-приложениям UV Studio."
+],
+"cde120ef37f4": [
+"V2.0B : la puce Bluetooth plaquée par un ruban adhésif noir.",
+"V2.0B: Bluetooth-микросхема, прижатая чёрной клейкой лентой."
+],
+"cde307e1187a": [
+"Si4732 ondes courtes, menus en chinois · en anglais",
+"Si4732 короткие волны, меню на китайском · английском"
+],
+"cde981984313": [
+"12,5 (PMR, marine) · 25 ou 8,33 (aviation) · 9 ou 10 (PO)",
+"12,5 (PMR, море) · 25 или 8,33 (авиация) · 9 или 10 (СВ)"
+],
+"cdf2e5fcd33e": [
+"Fusion",
+"Fusion"
+],
+"cdf8b7eb891c": [
+"Resistor",
+"Resistor"
+],
+"cdff1da130d4": [
+"Son",
+"Звук"
+],
+"ce01eb30bb43": [
+"Accessoires livrés",
+"Комплектные аксессуары"
+],
+"ce09862ef3e2": [
+"Les firmwares du guide",
+"Прошивки руководства"
+],
+"ce136a73c628": [
+"2 m et 70 cm radioamateur",
+"2 м и 70 см любительские"
+],
+"ce197966e3c7": [
+"En VFO, la fréquence ne se règle pas quand j'essaie de la changer.",
+"В VFO частота не настраивается, когда я пытаюсь её изменить."
+],
+"ce1d9cf4f187": [
+"Vis de contact",
+"Контактный винт"
+],
+"ce35a2096bb2": [
+"Sur un canal mémoire : scan rapide (FastScan) de tous les canaux éligibles, hors groupe Monitor et bandes. En mode fréquence : scan rapide depuis la fréquence du VFO, avec sa modulation, sa bande passante et son pas.",
+"На канале памяти: быстрое сканирование (FastScan) всех подходящих каналов, кроме группы Monitor и диапазонов. В режиме частоты: быстрое сканирование от частоты VFO, с её модуляцией, полосой и шагом."
+],
+"ce35ed6b4755": [
+"2. Démonter la radio",
+"2. Разобрать рацию"
+],
+"ce3957e5b96e": [
+"OFF / ON (forcé ON si le compandeur RX est actif : badge COMPND)",
+"OFF / ON (принудительно ON, если компандер RX активен: значок COMPND)"
+],
+"ce3e4bed2954": [
+"DE",
+"DE"
+],
+"ce456033f0c4": [
+"Flasher et sauvegarder",
+"Прошить и сохранить"
+],
+"ce48651483ad": [
+"sudo apt install rtl-433",
+"sudo apt install rtl-433"
+],
+"ce49cfa09baf": [
+"coupe-aigus FM actif",
+"фильтр верхних частот FM активен"
+],
+"ce4e02209c8f": [
+"Chaque dB de pertes coûte 1 dB de signal",
+"Каждый дБ потерь стоит 1 дБ сигнала"
+],
+"ce590478542d": [
+"••••••••",
+"••••••••"
+],
+"ce5a0441e92f": [
+"Alerte numérique maritime (fiche 20)",
+"Морская цифровая тревога (лист 20)"
+],
+"ce6409927e15": [
+"Améliorer la précision : EGNOS et les systèmes SBAS",
+"Повысить точность: EGNOS и системы SBAS"
+],
+"ce65228e0f14": [
+"50 µs",
+"50 µs"
+],
+"ce66697ae436": [
+"21 074 (FT8) · 21 360 (secours)",
+"21 074 (FT8) · 21 360 (аварийная)"
+],
+"ce6f00afaebd": [
+"Bande 700 MHz libérée en 2019 pour la téléphonie mobile.",
+"Диапазон 700 МГц освобождён в 2019 для мобильной связи."
+],
+"ce76620564fb": [
+"Chaque message est aussi enregistré dans le journal POCSAG, lu dans l'historique et gardé après extinction.",
+"Каждое сообщение также записывается в журнал POCSAG, читается в истории и сохраняется после выключения."
+],
+"ce7bc5c1704e": [
+"Délai limite d'émission",
+"Предельное время передачи"
+],
+"ce8a13fe8c1b": [
+"Vers 400 MHz et 1420 MHz",
+"Около 400 МГц и 1420 МГц"
+],
+"ce8b634f9d0a": [
+"Les composants",
+"Компоненты"
+],
+"ce8e84850fb0": [
+"<i>Petite astuce. On peut se passer de l'impression 3D de « l'écrou » et de « la butée ». On les remplace par des raccords de tubes polypropylène de 25 mm, l'écrou et sa contre-pièce, mais il faudra aléser leurs trous intérieurs : pour la « butée », jusqu'à ce qu'elle entre en force sur le tube, et pour « l'écrou », pour qu'il coulisse librement. Au final, ils serreront par exemple l'ensemble fait d'une rosace de serrure sans autre amélioration, mais la construction sera plus lourde.</i>",
+"<i>Небольшой лайф-хак. Можно обойтись и без 3D-печати «гайки» и «упора». Они заменяются фитингами для 25-мм полипропиленовых труб — гайкой и ответной деталью, хотя придётся расточить их внутренние отверстия: на «упоре» до того, чтобы он туго насаживался на трубу, а на «гайке» — чтобы она свободно ходила. В итоге они зажмут, например, узел из замочной чашки без дополнительных ухищрений, но вес конструкции будет больше.</i>"
+],
+"ce8fb8ae16f8": [
+"Remise à zéro en gardant les canaux (NOCH) ou remise à zéro complète, canaux compris (ALL).",
+"Сброс с сохранением каналов (NOCH) или полный сброс, включая каналы (ALL)."
+],
+"ce9c08972c71": [
+"3573",
+"3573"
+],
+"ce9d48ca76d6": [
+"Balises 406 MHz (EPIRB, PLB, ELT)",
+"Маяки 406 МГц (EPIRB, PLB, ELT)"
+],
+"ce9f5a012810": [
+"radioamateurs : projet ouvert et sans brevet",
+"радиолюбители: открытый проект без патентов"
+],
+"cea351d3f612": [
+"1,85",
+"1,85"
+],
+"cea59129f99b": [
+"Live Viewer",
+"Live Viewer"
+],
+"cebe1cf63a86": [
+"Notes personnelles",
+"Личные заметки"
+],
+"cec170addbbb": [
+"RF Log Lite, choix de la mélodie CALLTX et station FM enregistrée avec son nom.",
+"RF Log Lite, выбор мелодии CALLTX и сохранённая FM-станция с названием."
+],
+"cec60d4af716": [
+"Des tonalités codées brèves",
+"Короткие кодированные тоны"
+],
+"cec6d3a028d8": [
+"Longue distance, lent",
+"Большое расстояние, медленно"
+],
+"ced5cecb1c28": [
+"selon modèle",
+"в зависимости от модели"
+],
+"ced827702057": [
+"numériques (chiffres en BCD, 4 bits) ou alphanumériques (ASCII 7 bits, souvent jusqu'à 80 caractères) ; tonalité seule possible",
+"цифровые (цифры в BCD, 4 бита) или буквенно-цифровые (ASCII 7 бит, часто до 80 символов); возможен только тон"
+],
+"ced961bca87e": [
+"Détresse, urgence, sécurité, appels individuels ou de groupe. Pas de phonie sur ce canal.",
+"Бедствие, срочность, безопасность, индивидуальные или групповые вызовы. На этом канале нет телефонии."
+],
+"ced9d9d2aea1": [
+"Place le châssis de côté contre le boîtier, monte l'embase SMA avec sa rondelle, sa lamelle et son écrou.",
+"Поставь шасси боком к корпусу, установи гнездо SMA с его шайбой, пластинкой и гайкой."
+],
+"cedc9ce69ed5": [
+"2410 Ω",
+"2410 Ω"
+],
+"ceff39157475": [
+"3,7 V × 3 Ah = 11 Wh : environ 11 h à 1 W",
+"3,7 В × 3 А·ч = 11 Вт·ч: примерно 11 ч на 1 Вт"
+],
+"cf029d2001d8": [
+"4 × λ/4",
+"4 × λ/4"
+],
+"cf03cf2e9cdf": [
+"Navigation",
+"Navigation"
+],
+"cf07e78b0035": [
+"-111",
+"-111"
 ]
 }
