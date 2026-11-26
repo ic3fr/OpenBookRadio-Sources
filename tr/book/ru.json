@@ -438,5 +438,445 @@
 "026fadfabedc": [
 "01001",
 "01001"
+],
+"027cd1516776": [
+"Économiseur d'écran",
+"Заставка экрана"
+],
+"027d3df537cf": [
+"Fais passer le câble sur le devant de la carte mère et clipse-le sur la <b>prise IPEX</b> de la carte de modification.",
+"Проведи кабель по передней стороне материнской платы и защёлкни его на <b>разъёме IPEX</b> платы модификации."
+],
+"0286dd552c9b": [
+"43",
+"43"
+],
+"028ed0efedd6": [
+"coupe ou rétablit le son",
+"выключает или включает звук"
+],
+"028eebdec903": [
+"Conserve l'historique et le remet à ceux qui étaient hors ligne",
+"Хранит историю и передаёт её тем, кто был офлайн"
+],
+"0290172e0955": [
+"Aide à la navigation (AtoN)",
+"Средство навигационного оборудования (AtoN)"
+],
+"029427916563": [
+"Liaisons point à point, satellites",
+"Связь точка-точка, спутники"
+],
+"029d721dd17e": [
+"Câble ou port incorrect, radio éteinte",
+"Неправильный кабель или порт, рация выключена"
+],
+"02aa629c8b16": [
+"S",
+"S"
+],
+"02b238ca68dc": [
+"Soude l'âme du câble au centre (céramique) et le blindage au bord (laiton), vite et pas trop chaud : la céramique craint la chaleur (fiche 62). Vérifie au multimètre qu'il n'y a pas de court-circuit (fiche 61).",
+"Припаяй центральную жилу кабеля к центру (керамика), а экран к краю (латунь), быстро и не слишком горячо: керамика боится тепла (лист 62). Проверь мультиметром, что нет короткого замыкания (лист 61)."
+],
+"02b5db55df7d": [
+"<b>406 MHz</b> : détection seule. En FM sur 406,025 - 406,076 MHz, tu entends au mieux un bref crachement et le S-mètre saute. Le BPSK ne se décode qu'avec un SDR et un décodeur type dec406. Un détecteur de salve (squelch + chrono de 50 s) tient dans une petite application (fiche 43).",
+"<b>406 МГц</b>: только обнаружение. В FM на 406,025 - 406,076 МГц ты в лучшем случае услышишь короткое шипение, и S-метр подпрыгнет. BPSK декодируется только с помощью SDR и декодера типа dec406. Детектор пакетов (squelch + таймер на 50 с) помещается в небольшое приложение (лист 43)."
+],
+"02c2bc8d3d76": [
+"Réponses à une interrogation radar, 56 bits",
+"Ответы на запрос радара, 56 бит"
+],
+"02d20424a046": [
+"Indicatifs spéciaux français",
+"Французские специальные позывные"
+],
+"02d8a331caff": [
+"Schéma simplifié, d'après le mini manipulateur de PY2OHH. Il n'a qu'un contact : il sert en mode STRAIGHT.",
+"Упрощённая схема по миниманипулятору PY2OHH. У него только один контакт: служит в режиме STRAIGHT."
+],
+"02e01af1861e": [
+"Schéma d'implantation des ensembles et des pièces de l'antenne satellite TarSat STE (textes traduits).",
+"Схема расположения узлов и деталей спутниковой антенны TarSat STE (тексты переведены)."
+],
+"02e6a0a71251": [
+"1,2 cm",
+"1,2 cm"
+],
+"02e7d36c6683": [
+"AM AUDIO retiré des paramètres du Spectre et de la Sentinelle : c'est un réglage général, valable partout.",
+"AM AUDIO удалено из параметров Спектра и Часового: это общая настройка, действующая везде."
+],
+"02ed60613bbe": [
+"518 kHz, 490 kHz, 4209,5 kHz (fiche 20)",
+"518 кГц, 490 кГц, 4209,5 кГц (лист 20)"
+],
+"02f51ed93183": [
+"Ce qui change le plus d'une région à l'autre",
+"Что сильнее всего меняется от региона к региону"
+],
+"02f5b65f3c05": [
+"<b><font name=\"DVM\">?</font></b> <font size=\"5.6\" color=\"#6B6B7B\">63</font>",
+"<b><font name=\"DVM\">?</font></b> <font size=\"5.6\" color=\"#6B6B7B\">63</font>"
+],
+"02f646ad4565": [
+"4FSK, AMBE+2 (Yaesu)",
+"4FSK, AMBE+2 (Yaesu)"
+],
+"02f6d2d97e99": [
+"<b><font name=\"DVM\">\"</font></b> <font size=\"5.6\" color=\"#6B6B7B\">34</font>",
+"<b><font name=\"DVM\">\"</font></b> <font size=\"5.6\" color=\"#6B6B7B\">34</font>"
+],
+"02fb67392753": [
+"15 m",
+"15 m"
+],
+"02fe218ba539": [
+"AE 92 88 8A 64 40 63 03 F0 21 34 38 35 32 2E 30 30 4E 2F 30 30 32 32",
+"AE 92 88 8A 64 40 63 03 F0 21 34 38 35 32 2E 30 30 4E 2F 30 30 32 32"
+],
+"030147a88935": [
+"MF",
+"MF"
+],
+"03015e08d586": [
+"rtl_433 -f 868.3M -F mqtt://localhost:1883",
+"rtl_433 -f 868.3M -F mqtt://localhost:1883"
+],
+"030247d1745c": [
+"Sentinel, Full Watch, cascade et zoom du spectre (fiche K11)",
+"Sentinel, Full Watch, водопад и масштабирование спектра (лист K11)"
+],
+"0307c69bb217": [
+"Niveau de bruit qui coupe la réception (au-dessus, le signal est compté).",
+"Уровень шума, отключающий приём (выше него сигнал учитывается)."
+],
+"0313e644f8fd": [
+"532",
+"532"
+],
+"0317845dbca9": [
+"10 à 45 (18) ; notes de la v2.0 : jusqu'à 60",
+"10 - 45 (18); примечания к v2.0: до 60"
+],
+"0317ecf25b66": [
+"v2.0 · 7 novembre 2026",
+"v2.0 · 7 ноября 2026"
+],
+"0317f763c2f3": [
+"<b>Ce que CHIRP ne touche pas.</b> CHIRP ne lit ni n'écrit les slots de firmware, les apps (installées avec UV Studio ou les outils Falcon) ni leurs réglages, la page MESSAGES ni l'historique. Une image CHIRP n'est pas une sauvegarde complète de la radio.",
+"<b>Чего CHIRP не касается.</b> CHIRP не читает и не записывает слоты прошивки, приложения (установленные через UV Studio или инструменты Falcon) и их настройки, страницу MESSAGES и историю. Образ CHIRP не является полной резервной копией рации."
+],
+"031cfc093973": [
+"Une radio à fabriquer avec quelques composants récupérables, une pile et un écouteur",
+"Радиоприёмник, который можно собрать из нескольких бывших в употреблении деталей, батарейки и наушника"
+],
+"0321fd4f2058": [
+"Jupiter : sursauts décamétriques (L et S)",
+"Юпитер: декаметровые всплески (L и S)"
+],
+"032be92b8247": [
+"Kilo",
+"Kilo"
+],
+"032d5970d06e": [
+"Ce manuel",
+"Это руководство"
+],
+"032df2959504": [
+"Conseils d'écoute",
+"Советы по прослушиванию"
+],
+"03325174f511": [
+"Tout garder sur une clé USB pour flasher, programmer et décoder quand Internet ne marche plus",
+"Хранить всё на USB-флешке, чтобы прошивать, программировать и декодировать, когда Интернет не работает"
+],
+"0340343fe1d4": [
+"Batterie 12 V avec des cellules 18650",
+"Батарея 12 В из элементов 18650"
+],
+"03432145889f": [
+"Projet / contributeur",
+"Проект / участник"
+],
+"034dcb56b27e": [
+"Diode varicap",
+"Варикап"
+],
+"034e88c05937": [
+"6 H/M/L",
+"6 H/M/L"
+],
+"034ef86fcda0": [
+"Tout ce qui sort du haut-parleur, squelch ouvert ; squelch fermé, le Bluetooth se tait aussi.",
+"Всё, что выходит из динамика при открытом squelch; при закрытом squelch Bluetooth тоже молчит."
+],
+"0354d5050c05": [
+"QRSS : Morse très lent",
+"QRSS: очень медленная морзянка"
+],
+"0357cc44b0b5": [
+"HA",
+"HA"
+],
+"035a75c4ef88": [
+"Limite de durée d'émission continue et de fonctionnement de la balise.",
+"Ограничение длительности непрерывной передачи и работы маяка."
+],
+"036bc45caec4": [
+"DEFAULT+, FCC HAM, CA HAM, CE HAM, GB HAM, PMR 446, GMRS FRS MURS, DISABLE ALL, UNLOCK ALL…",
+"DEFAULT+, FCC HAM, CA HAM, CE HAM, GB HAM, PMR 446, GMRS FRS MURS, DISABLE ALL, UNLOCK ALL…"
+],
+"036dfe9eaef2": [
+"Sauvegarder le firmware d'usine n'a pas de sens : on le trouve librement sur Internet et sur le site du fabricant. Il est bien plus important de sauvegarder les calibrations d'origine (qui peuvent être propres à chaque radio) et le fichier de configuration. Cela se fait avec le programme k5prog.",
+"Сохранять заводскую прошивку нет смысла: её свободно можно найти в Интернете и на сайте производителя. Гораздо важнее сохранить оригинальные калибровки (которые могут быть уникальными для каждой рации) и файл конфигурации. Это делается программой k5prog."
+],
+"0371438f82b0": [
+"C3",
+"C3"
+],
+"0378118cb406": [
+"<b>Câble</b> : pertes en hausse avec la fréquence et la longueur (ordre de grandeur : RG58 ~15 dB / 100 m à 145 MHz, ~30 dB / 100 m à 435 MHz ; RG213 environ 2 fois moins). Garde le câble court en UHF.",
+"<b>Кабель</b>: потери растут с частотой и длиной (порядок величины: RG58 ~15 дБ / 100 м на 145 МГц, ~30 дБ / 100 м на 435 МГц; RG213 примерно вдвое меньше). На UHF кабель должен быть коротким."
+],
+"037c70e8b052": [
+"Canal 12",
+"Канал 12"
+],
+"03806db5012a": [
+"<font name=\"DVM\">A</font>",
+"<font name=\"DVM\">A</font>"
+],
+"038250ea9be4": [
+"Lecture : chiffre hexadécimal du haut en colonne, du bas en ligne, et code décimal en petit. « A » est en colonne 4x, ligne x1 : 0x41 = 65. Les minuscules valent les majuscules + 32 (0x20) : « a » = 0x61 = 97. Les chiffres 0 à 9 valent 0x30 à 0x39 (48 à 57). Au-delà de 127, les codes dépendent de la page de caractères ; aujourd'hui, l'UTF-8 garde les 128 codes ASCII et code les accents sur 2 octets (é = C3 A9).",
+"Чтение: шестнадцатеричная цифра сверху — столбец, слева — строка, а мелко — десятичный код. «A» стоит в столбце 4x, строке x1: 0x41 = 65. Строчные буквы равны прописным + 32 (0x20): «a» = 0x61 = 97. Цифры 0 - 9 имеют коды 0x30 - 0x39 (48 - 57). Выше 127 коды зависят от кодовой страницы; сегодня UTF-8 сохраняет 128 кодов ASCII и кодирует буквы с диакритикой в 2 байта (é = C3 A9)."
+],
+"03904cca7f03": [
+"23 cm",
+"23 cm"
+],
+"039316d7496f": [
+"Plus N est grand, plus c'est précis mais lent. NAVTEX (bit de 10 ms) impose un N court, FT8 (tons de 6,25 Hz) un N long",
+"Чем больше N, тем точнее, но медленнее. NAVTEX (бит 10 мс) требует короткого N, FT8 (тоны 6,25 Гц) — длинного N"
+],
+"03a11167ed51": [
+"noyau réglable",
+"регулируемый сердечник"
+],
+"03af28b66cc4": [
+"5. Envoie à la radio.",
+"5. Отправь в рацию."
+],
+"03b06e15fe83": [
+"Autres fonctions",
+"Другие функции"
+],
+"03b673a6e97c": [
+"3855 · 7880 · 13 882,5",
+"3855 · 7880 · 13 882,5"
+],
+"03bf5f35b414": [
+"Décharge le condensateur avant",
+"Перед этим разряди конденсатор"
+],
+"03c1d671dc87": [
+"<b>Lancer une action une fois</b> : F puis appui long sur une touche latérale ouvre la liste de toutes les actions ; les flèches la parcourent, M lance celle affichée, EXIT ou F ferme. La liste se ferme aussi après 5 secondes sans appui, au PTT ou à l'arrivée d'un signal. Chaque touche latérale garde son dernier choix jusqu'à l'extinction, sans changer son affectation.",
+"<b>Запустить действие один раз</b>: F, затем долгое нажатие боковой клавиши открывает список всех действий; стрелки листают его, M запускает показанное действие, EXIT или F закрывает. Список закрывается также через 5 секунд без нажатий, при PTT или когда появляется сигнал. Каждая боковая клавиша помнит свой последний выбор до выключения, не меняя своего назначения."
+],
+"03c1df81519c": [
+"Canal 8",
+"Канал 8"
+],
+"03c23dee5cdc": [
+"ex. J310 (fiche DIY12)",
+"напр. J310 (лист DIY12)"
+],
+"03c7e125a13d": [
+"432,200 (appel SSB) · 433,500 (appel FM) · 433,775 (LoRa APRS)",
+"432,200 (вызов SSB) · 433,500 (вызов FM) · 433,775 (LoRa APRS)"
+],
+"03d1bfa270c4": [
+"<b>Annexe UV-K10 Pro</b>",
+"<b>Приложение UV-K10 Pro</b>"
+],
+"03d2221b149d": [
+"Radio naturelle VLF : sifflements, tweeks, chœur de l'aube, SID",
+"Естественное радио VLF: свисты, твики, утренний хор, SID"
+],
+"03daa28f7408": [
+"UV-K1 : prise en place.",
+"UV-K1: установка на место."
+],
+"03e0a33e61f3": [
+"380 - 400 MHz",
+"380 - 400 MHz"
+],
+"03ed9dd144da": [
+"Modem de l'OTAN (8-PSK à 2400 bauds) ; le contenu est chiffré",
+"Модем НАТО (8-PSK, 2400 Бод); содержимое зашифровано"
+],
+"03efccb49f3f": [
+"Zone",
+"Zone"
+],
+"03f357b3f976": [
+"Transpose le signal vers une fréquence intermédiaire basse ; la PLL numérique fabrique la fréquence d'accord à partir d'un quartz de 32,768 kHz.",
+"Переносит сигнал на низкую промежуточную частоту; цифровая PLL создаёт частоту настройки из кварца 32,768 кГц."
+],
+"03f725a012a3": [
+"Image décalée",
+"Сдвинутое изображение"
+],
+"03f7c687e942": [
+"Résistance",
+"Резистор"
+],
+"03f7d5a32f20": [
+"FK",
+"FK"
+],
+"03fed58bcbdc": [
+"1 nF à 10 µF",
+"1 нФ - 10 мкФ"
+],
+"03ff2c850131": [
+"<b>Ce que ça change.</b> Le Si4732-A10 (Silicon Labs) <b>n'est pas dans l'UV-K1 d'origine</b>. Une carte de modification, comme celle d'IOTCU (site K1WEB), le pose <b>à la place de la puce FM BK1080</b> (fiche K04) : la radio reçoit alors les ondes longues, moyennes et courtes de 0,15 à 30 MHz en AM et en BLU, et la FM de 65 à 108 MHz, avec une <b>antenne séparée</b> pour les ondes courtes. La carte ajoute un préamplificateur (sensibilité annoncée meilleure que 0,16 µV, soit −123 dBm), un amplificateur audio, trois filtres, un quartz compensé en température, des protections et, selon la version, un module Bluetooth (fiche K18). Il faut le firmware F4HWN Si4732 d'IOTCU (fiche K15), ou Fusion avec l'application des utilisateurs HF Receiver (fiches K15 et K16). Le futur <b>UV-K10 Pro</b> doit avoir un Si4732 sans modification.",
+"<b>Что это меняет.</b> Si4732-A10 (Silicon Labs) <b>нет в оригинальной UV-K1</b>. Плата модификации, например от IOTCU (сайт K1WEB), устанавливает его <b>вместо FM-микросхемы BK1080</b> (лист K04): тогда рация принимает длинные, средние и короткие волны от 0,15 до 30 МГц в AM и SSB, а также FM от 65 до 108 МГц, с <b>отдельной антенной</b> для коротких волн. Плата добавляет предусилитель (заявленная чувствительность лучше 0,16 мкВ, то есть −123 дБм), аудиоусилитель, три фильтра, термокомпенсированный кварц, защиты и, в зависимости от версии, модуль Bluetooth (лист K18). Нужна прошивка F4HWN Si4732 от IOTCU (лист K15) или Fusion с пользовательским приложением HF Receiver (листы K15 и K16). Будущая <b>UV-K10 Pro</b> должна получить Si4732 без модификации."
+],
+"040437bfc636": [
+"limes aiguilles de profil triangulaire et rectangulaire ;",
+"надфили треугольного и прямоугольного профиля;"
+],
+"040d73eaab93": [
+"SSB",
+"SSB"
+],
+"040e927003ba": [
+"3. Ajouter le fil entre la bague (ring) de la prise TRS et l'entrée <b>PB11</b> : il crée l'entrée de lecture du trait.",
+"3. Добавить провод между кольцом (ring) разъёма TRS и входом <b>PB11</b>: он создаёт вход для чтения тире."
+],
+"041a5dec481d": [
+"Format",
+"Format"
+],
+"042675d8c192": [
+"<b>Examen</b> : questions de réglementation et de technique passées auprès de l'ANFR ; une fois le certificat obtenu, un <b>indicatif</b> personnel est attribué et donne le droit d'émettre sur les bandes radioamateur (fiche 11).",
+"<b>Экзамен</b>: вопросы по регламенту и технике, сдаваемые в ANFR (во Франции); после получения сертификата присваивается личный <b>позывной</b>, который даёт право передавать в любительских диапазонах (лист 11)."
+],
+"042b890a506c": [
+"ESC",
+"ESC"
+],
+"043727a2b243": [
+"Verrouillage automatique · ce qui est verrouillé",
+"Автоблокировка · что блокируется"
+],
+"043dd2dcb1d3": [
+"Face avant, côtés et dessus de l'UV-K1 (schéma du fabricant, légendes en anglais).",
+"Передняя панель, бока и верх UV-K1 (схема производителя, подписи на английском)."
+],
+"0441671b0115": [
+"Si la tension s'affiche à peu près juste, avec 0,2 à 0,5 V d'écart avec un multimètre, c'est normal avec les calibrations d'usine. On peut la régler avec un éditeur HEX en changeant la valeur de la cellule 140/6 du fichier de calibration (chez l'auteur, B0, mais elle peut être différente chez toi). Plage de tension de la batterie : ~6,0 à 8,4 V ; ~8,4 V = 100 % ; ~7,2 V = 50 % ; ~6,0 V = 0 %. Décharger la batterie sous 4 V l'abîme.",
+"Если напряжение показывается примерно правильно, с разницей 0,2 - 0,5 В по сравнению с мультиметром, это нормально для заводских калибровок. Его можно настроить HEX-редактором, изменив значение ячейки 140/6 в файле калибровки (у автора B0, но у тебя оно может быть другим). Диапазон напряжения батареи: ~6,0 - 8,4 В; ~8,4 В = 100 %; ~7,2 В = 50 %; ~6,0 В = 0 %. Разряд батареи ниже 4 В её портит."
+],
+"04417cdf4a48": [
+"2. Raccourcis F + touche",
+"2. Сочетания F + клавиша"
+],
+"0441d564beca": [
+"tension fixe",
+"фиксированное напряжение"
+],
+"0449fedd5524": [
+"Pas et fréquence de réception. Une saisie incomplète peut être arrondie au pas ; 5 décimales gardent la valeur exacte.",
+"Шаг и частота приёма. Неполный ввод может быть округлён до шага; 5 знаков после запятой сохраняют точное значение."
+],
+"0456c2b5fefa": [
+"Bouée, balise (fiche 19)",
+"Буй, маяк (лист 19)"
+],
+"045ba8caf2b9": [
+"En pratique",
+"На практике"
+],
+"0464d95064b1": [
+"-103",
+"-103"
+],
+"046628727b7c": [
+"Messages chiffrés à des agents, connus depuis la guerre froide ; on peut les écouter, mais pas les déchiffrer. Le site Priyom en tient la liste",
+"Шифрованные сообщения агентам, известные со времён холодной войны; их можно слушать, но не расшифровать. Сайт Priyom ведёт их перечень"
+],
+"0467535d5588": [
+"ses applications Falcon (F + 5)",
+"его приложения Falcon (F + 5)"
+],
+"046f920ac9b5": [
+"Coupe le bruit quand il n'y a pas de signal. Ouvert pour écouter un signal faible ou une salve numérique ; fermé pour une veille. Si un sous-ton CTCSS / DCS est programmé en réception, la radio reste muette pour les autres stations : désactive-le pour tout entendre (fiche 10).",
+"Приглушает шум, когда сигнала нет. Открытый — чтобы слушать слабый сигнал или цифровой пакет; закрытый — для дежурного приёма. Если на приём запрограммирован субтон CTCSS / DCS, рация молчит для других станций: выключи его, чтобы слышать всё (лист 10)."
+],
+"0476eeeeafdb": [
+"MR : supprime le canal ; VFO : conserve la fréquence",
+"MR: удаляет канал; VFO: сохраняет частоту"
+],
+"047aa40b7a74": [
+"Composants courants",
+"Распространённые компоненты"
+],
+"04806fbdde2a": [
+"38. F Lock",
+"38. F Lock"
+],
+"04833f743a4f": [
+"Brésil",
+"Бразилия"
+],
+"0490d8c65150": [
+"Scottie DX",
+"Scottie DX"
+],
+"0495fa76c86d": [
+"Voyants ; toujours avec une résistance",
+"Индикаторы; всегда с резистором"
+],
+"04999eb814c0": [
+"Moniteurs",
+"Мониторы"
+],
+"049ca0840970": [
+"github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger (release v3.6.3) ; manuel traduit : fiche M02",
+"github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger (релиз v3.6.3); переведённое руководство: лист M02"
+],
+"04b59e554f0a": [
+"<b>Principe.</b> On construit un son dont le spectrogramme dessine une image. Chaque ligne de l'image est un morceau de son de durée T ; chaque colonne est une fréquence audio ; la luminosité du pixel devient l'amplitude de la sinusoïde correspondante. Dans un waterfall (SDR, WSJT-X, fldigi), l'image apparaît. Il n'y a pas de décodage : ni codage, ni correction d'erreurs, ni fréquence fixe ; l'image se lit à l'œil, dans la bande audio de la BLU (300 à 2700 Hz environ). Le Feld Hell (fiche 30) fait déjà cela pour du texte.",
+"<b>Принцип.</b> Создают звук, спектрограмма которого рисует изображение. Каждая строка изображения — это кусок звука длительностью T; каждый столбец — звуковая частота; яркость пикселя становится амплитудой соответствующей синусоиды. В водопаде (SDR, WSJT-X, fldigi) появляется изображение. Декодирования нет: ни кодирования, ни исправления ошибок, ни фиксированной частоты; изображение читается глазом, в звуковой полосе SSB (примерно 300 - 2700 Гц). Feld Hell (лист 30) уже делает это для текста."
+],
+"04bb932a36f2": [
+"15. VOX",
+"15. VOX"
+],
+"04c094232fee": [
+"montage proposé, non essayé",
+"предложенная схема, не испытанная"
+],
+"04c0ab53f36c": [
+"Préchargement avant le DTMF",
+"Предварительная нагрузка перед DTMF"
+],
+"04cac14f3726": [
+"Ce que la propagation fait entendre",
+"Что даёт услышать распространение"
+],
+"04d27eeebaee": [
+"7x",
+"7x"
+],
+"04d7724fdaf7": [
+"MUX, PLL Modulator, ampli",
+"MUX, PLL Modulator, усилитель"
+],
+"04dadf6922d1": [
+"10-42",
+"10-42"
 ]
 }
