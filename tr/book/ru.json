@@ -14958,5 +14958,445 @@
 "5290e4a9a70d": [
 "radiosonde_auto_rx",
 "radiosonde_auto_rx"
+],
+"5293101502f4": [
+"Fixation : simple collier incliné de 20° sur un pied photo (avec une bague 3/8\"-1/4\"), ou trépied intégré en tubes alu de 6 et 8 mm, plus léger mais moins stable au vent : leste ses pieds avec une pierre.",
+"Крепление: простой хомут с наклоном 20° на фотоштативе (с кольцом 3/8\"-1/4\") или встроенный штатив из алюминиевых трубок 6 и 8 мм, легче, но менее устойчив на ветру: утяжели его ноги камнем."
+],
+"52990156e1b2": [
+"De la « neige » à l'écran à la mise en marche.",
+"«Снег» на экране при включении."
+],
+"5299417c00cb": [
+"Variantes : LoRa APRS et APRS à 9600 bauds",
+"Варианты: LoRa APRS и APRS на 9600 Бод"
+],
+"529eba4797c6": [
+"<b>Stockage</b> : autour de 3,7 V par cellule (50 % de charge) au frais, et contrôle la tension de temps en temps.",
+"<b>Хранение</b>: около 3,7 В на элемент (50 % заряда) в прохладе, и время от времени проверяй напряжение."
+],
+"52a373771a8b": [
+"« Ici Alpha Un pour Base »",
+"«Здесь Альфа Один для Базы»"
+],
+"52af59de2dac": [
+"Série ou parallèle ?",
+"Последовательно или параллельно?"
+],
+"52b1773e986d": [
+"L1",
+"L1"
+],
+"52b73701803e": [
+"MFSK16 : seize tonalités",
+"MFSK16: шестнадцать тонов"
+],
+"52c3093a6cb8": [
+"CAT I",
+"CAT I"
+],
+"52c830313f22": [
+"——•••",
+"——•••"
+],
+"52d9699d6132": [
+"<b>ADS-B et ACARS</b> : non décodables dans la radio, voir les fiches 15 et 16 (SDR).",
+"<b>ADS-B и ACARS</b>: не декодируются в рации, см. листы 15 и 16 (SDR)."
+],
+"52d999d157f9": [
+"Grands radiotélescopes (CHIME, Parkes) : hors de portée de l'amateur, simulé en fiche 6 pour la forme",
+"Большие радиотелескопы (CHIME, Parkes): вне досягаемости любителя, смоделированы на листе 6 для наглядности"
+],
+"52d9e393df1f": [
+"10,12",
+"10,12"
+],
+"52dcd986e69b": [
+"<b>UV-K1</b> : c'est une K1. Les deux boîtiers, avec ou sans « menton », ont la même électronique.",
+"<b>UV-K1</b>: это K1. Оба корпуса, с «подбородком» или без, имеют одинаковую электронику."
+],
+"52dd85ce6c99": [
+"30 - 300 MHz",
+"30 - 300 MHz"
+],
+"530055bd8e66": [
+"Un petit condensateur (100 à 200 pF) en parallèle sur l'entrée (les 2 spires, côté coaxial) est souvent ajouté pour améliorer le ROS ; sa valeur se règle à l'analyseur. Protège le montage dans un boîtier étanche.",
+"Небольшой конденсатор (100 - 200 пФ) параллельно входу (2 витка, со стороны коаксиала) часто добавляют, чтобы улучшить КСВ; его ёмкость подбирают анализатором. Защити схему в герметичном корпусе."
+],
+"5301fc62e0dc": [
+"Notes personnelles (bruits repérés, sources trouvées)",
+"Личные заметки (обнаруженные шумы, найденные источники)"
+],
+"5303f4a5d42c": [
+"HF, stations météo",
+"HF, метеостанции"
+],
+"5324bcf3e9b7": [
+"Régions 2 et 3 : radioamateur et broadcast",
+"Регионы 2 и 3: радиолюбители и вещание"
+],
+"532c7edbf466": [
+"Le signal",
+"Сигнал"
+],
+"5335357cdd94": [
+"79 canaux de 1 MHz, saut de fréquence (1600 par seconde)",
+"79 каналов по 1 МГц, скачки частоты (1600 в секунду)"
+],
+"53566f3574e6": [
+"SOTDMA",
+"SOTDMA"
+],
+"535af8a9e327": [
+"Prise IPEX de la carte V2.0B.",
+"Разъём IPEX платы V2.0B."
+],
+"535cf3f94557": [
+"FM, numérique, TV amateur",
+"FM, цифровые, любительское ТВ"
+],
+"536a7d6e0943": [
+"Autres : 116 tous navires, 120 appel individuel, 123 individuel semi-automatique, 102 zone géographique, 114 groupe",
+"Другие: 116 всем судам, 120 индивидуальный вызов, 123 индивидуальный полуавтоматический, 102 географическая зона, 114 группа"
+],
+"53700dca0b85": [
+"Préampli HF à JFET (J310), filtre de bande",
+"HF-предусилитель на JFET (J310), полосовой фильтр"
+],
+"5376b0538abd": [
+"Somfy io-homecontrol (189)",
+"Somfy io-homecontrol (189)"
+],
+"5378cf4fc378": [
+"<b>Courbe.</b> La porteuse s'allume et s'éteint en impulsions courtes ou longues (tout ou rien) ; le message est répété trois fois. <b>Waterfall.</b> Des rafales de petits points, souvent en triple, sur 433,92 MHz : stations météo, sondes de température, télécommandes (fiche 23).",
+"<b>Кривая.</b> Несущая включается и выключается короткими или длинными импульсами (всё или ничего); сообщение повторяется трижды. <b>Водопад.</b> Пакеты мелких точек, часто тройные, на 433,92 МГц: метеостанции, термодатчики, пульты (лист 23)."
+],
+"537ac259de3c": [
+"facile avec imprimante",
+"легко с принтером"
+],
+"538109cbe84b": [
+"Firmware CW (Morse) de NR7Y, nommé <b>Brass</b> depuis la v2.0 (appelé « Apex » dans les éditions précédentes de ce guide). Basé sur le code v6.x de F4HWN, jusqu'à F4HWN v6.3.0. UV-K1 et UV-K5 V3.",
+"CW-прошивка (морзянка) от NR7Y, с v2.0 называется <b>Brass</b> (в предыдущих изданиях этого руководства — «Apex»). На основе кода v6.x от F4HWN, вплоть до F4HWN v6.3.0. UV-K1 и UV-K5 V3."
+],
+"5394c5f18160": [
+"100 nF ; 10 nF (broche 5)",
+"100 нФ; 10 нФ (вывод 5)"
+],
+"5396dc641300": [
+"NON-OU (NOR)",
+"ИЛИ-НЕ (NOR)"
+],
+"53a0acfad593": [
+"_",
+"_"
+],
+"53a546998782": [
+"3750 et 3985 (secours)",
+"3750 и 3985 (аварийные)"
+],
+"53a81edefe35": [
+"DL",
+"DL"
+],
+"53ae8239be1d": [
+"470 Ω",
+"470 Ω"
+],
+"53afb6e5854c": [
+"Couper / remettre le silencieux",
+"Выключить / снова включить шумоподавитель"
+],
+"53b0ddf0bd78": [
+"Zener",
+"Zener"
+],
+"53ba694ddd10": [
+"Transistor NPN",
+"Транзистор NPN"
+],
+"53be910991d8": [
+"3 : échantillonnage 9,6 / 19,2 / 38,4 kHz",
+"3: дискретизация 9,6 / 19,2 / 38,4 кГц"
+],
+"53bf4111339c": [
+"Bascule recherche auto ↔ réglage manuel.",
+"Переключает автопоиск ↔ ручная настройка."
+],
+"53c341c771ad": [
+"<b>8. Sonde de température</b> : la coller au centre du pack, au contact des cellules, avec un ruban adhésif résistant à la chaleur.",
+"<b>8. Датчик температуры</b>: приклей его в центре сборки, в контакте с элементами, термостойким скотчем."
+],
+"53c3e8010e0d": [
+"Radionavigation, pas de la radio publique : VOR (radiophare omnidirectionnel) et ILS (fiche 18).",
+"Радионавигация, а не публичное радио: VOR (всенаправленный радиомаяк) и ILS (лист 18)."
+],
+"53d122fa13d4": [
+"25 kHz · 12,5 kHz",
+"25 kHz · 12,5 kHz"
+],
+"53d6bdf0f07d": [
+"Binaire",
+"Двоичный"
+],
+"53d9072a587e": [
+"11110",
+"11110"
+],
+"53dd1160fbe0": [
+"Ferme l'écran.",
+"Закрывает экран."
+],
+"53df46a7941a": [
+"L'autre façon : sur le fil soudé à l'un des rayons, mesurer en tendant d'un bout de rayon à l'autre les endroits de soudure, où l'on dénude l'isolant, puis enrouler la partie nue sur le bout du rayon déjà étamé, et ainsi jusqu'au rayon de départ. Il faut s'arranger pour que tous les segments soient égaux et, déplié, un peu tendus. Cela donne au réflecteur une solidité suffisante.",
+"Другой способ — это на напаянном на одну из спиц проводе, вымеряя внатяг по концам спиц места пайки, где зачищается изоляция, наматывать оголённую часть на конец спицы, где уже облужено, и так до начальной спицы. Подобрать надо так, чтобы все отрезки были равны и в разложенном состоянии они были немного внатяг. Это придаст рефлектору достаточную прочность."
+],
+"53e164d0ef51": [
+"GPIO 25",
+"GPIO 25"
+],
+"53ee8647f014": [
+"AndFlmsg (MT63, Olivia…)",
+"AndFlmsg (MT63, Olivia…)"
+],
+"53eef2503fff": [
+"<b>Courant</b> : ne tire pas plus que le courant conseillé du pack. Une radio ou une clé SDR consomme très peu ; un chauffage ou un convertisseur 230 V non.",
+"<b>Ток</b>: не бери от сборки больше рекомендуемого тока. Рация или SDR-донгл потребляют очень мало; обогреватель или инвертор 230 В — нет."
+],
+"53f1ba933d80": [
+"Comment fixer le connecteur dans le tube : solidement ! Il y a une difficulté : si quelque chose ne va pas avec la soudure des câbles du « cœur », ou si l'on n'a pas visé juste dans les dimensions et que l'antenne ne s'accorde pas comme il faut sur la bande, il faudra tout dessouder et démonter pour la reprendre. Il faut donc, tout en fixant solidement le connecteur, prévoir la possibilité de le démonter. La meilleure solution est de le visser dans un manchon-insert dans le tube, qu'on peut faire soit avec l'écrou du connecteur lui-même, soit avec le corps de la partie complémentaire (mâle), en le noyant dans le tube. Avec l'écrou, il faudra un renfort supplémentaire à la résine époxy. On peut aussi obtenir une bonne fixation démontable en perçant 2 trous perpendiculaires à l'axe du tube, de façon à « accrocher » le connecteur sans l'abîmer, de Ø 2,2 à 2,4 mm, dans lesquels on enfonce ensuite et on lime à ras des chutes de rayons du réflecteur. Pour démonter, il faudra les chasser et tirer le connecteur avec le « cœur ».",
+"Как закрепить в трубе разъём — надёжно! Тут есть трудность: если что-то не так с пайкой кабелей «сердца» или не угадали с размерами и антенна не строится как следует на диапазон, придётся всё отпаивать и разбирать для переделки. Так что при этом надёжном закреплении разъёма надо всё-таки предусмотреть возможность разборки. Самый толковый вариант — это вкрутить его в муфту-вставку в трубе, которую можно сделать или из гайки от самого разъёма, или из корпуса ответной части («папа»), вплавив её в трубу. В случае с гайкой потребуется дополнительное укрепление эпоксидной смолой. Также можно обеспечить хорошую съёмную фиксацию, просверлив 2 отверстия перпендикулярно оси трубы так, чтобы «задеть», но не разрушить разъём, диаметром 2,2 - 2,4 мм, в которые потом забить и обточить заподлицо оставшиеся обрезки от лучей рефлектора. Тогда для разбора их надо будет выбить и вытягивать разъём с «сердцем»."
+],
+"53fb5766725e": [
+"Code Morse de 2 ou 3 lettres, tonalité de 1020 Hz, répété toutes les 30 s environ ; sur certaines balises, une voix en plus",
+"Код Морзе из 2 или 3 букв, тон 1020 Гц, повторяется примерно каждые 30 с; на некоторых маяках ещё и голос"
+],
+"53fbd0ec9613": [
+"1,3 cm",
+"1,3 cm"
+],
+"5401bf3b2cbb": [
+"5. Entre la carte (fixée au dos métallique) et l'avant du châssis plastique passe une fine nappe souple : ne la plie pas et ne la tords pas trop, elle peut se déchirer ou abîmer son connecteur sur la carte.",
+"5. Между платой (закреплённой на металлической задней стенке) и передом пластикового шасси проходит тонкий гибкий шлейф: не сгибай и не перекручивай его слишком сильно, он может порваться или повредить свой разъём на плате."
+],
+"5408044b9dd5": [
+"68,5 kHz",
+"68,5 kHz"
+],
+"540cc546ff13": [
+"Double écoute des voies A et B. Chan_A / Chan_B : DW en marche. SCAN : la voie active A / B reste en service, l'autre scanne les canaux de la liste de scan active. OFF : arrêt. <b>Attention</b> : la capture en arrière-plan (touche 1 longue) active automatiquement DW = ON (la fréquence capturée s'affiche dans VFO-B).",
+"Двойное прослушивание каналов A и B. Chan_A / Chan_B: DW включено. SCAN: активный канал A / B остаётся в работе, другой сканирует каналы активного списка сканирования. OFF: выключено. <b>Внимание</b>: захват в фоне (долгая клавиша 1) автоматически включает DW = ON (захваченная частота показывается в VFO-B)."
+],
+"541a9072db59": [
+"Ouvrir le squelch sur un ton, appeler une radio précise avec des chiffres",
+"Открывать squelch тоном, вызывать конкретную рацию цифрами"
+],
+"541c5046ff7e": [
+"<b>En bref.</b> rtl_433 est un décodeur libre des capteurs sans fil des bandes ISM : surtout 433,92 MHz, mais aussi 868 MHz (SRD en Europe), 315, 345 et 915 MHz. Il fonctionne avec une clé RTL-SDR (ou tout SDR pris en charge par SoapySDR). Stations météo, thermostats, détecteurs et compteurs émettent en clair, sans appairage, de courts messages à intervalles réguliers ; rtl_433 les identifie parmi ses décodeurs (numérotés jusqu'à 386).",
+"<b>Кратко.</b> rtl_433 — свободный декодер беспроводных датчиков диапазонов ISM: в основном 433,92 МГц, а также 868 МГц (SRD в Европе), 315, 345 и 915 МГц. Он работает с донглом RTL-SDR (или любым SDR, поддерживающим SoapySDR). Метеостанции, термостаты, датчики и счётчики передают открыто, без сопряжения, короткие сообщения с регулярными интервалами; rtl_433 распознаёт их среди своих декодеров (пронумерованных до 386)."
+],
+"542283c1a038": [
+"Au lever du jour, pendant un orage magnétique (indice K de 5 ou plus)",
+"На рассвете, во время магнитной бури (индекс K 5 и выше)"
+],
+"5422f56dff30": [
+"Insère la virgule décimale (ex. 1000 * 0 = 1000,0 MHz).",
+"Вставляет десятичную запятую (напр. 1000 * 0 = 1000,0 МГц)."
+],
+"542f709f4fd7": [
+"Flasher en sécurité",
+"Безопасная прошивка"
+],
+"542f71e6ad21": [
+"Linux ax25",
+"Linux ax25"
+],
+"542fa66a6306": [
+"Keys Infos.",
+"Keys Infos."
+],
+"54313eed5a81": [
+"<b>Avant de choisir.</b> Vérifie sur chaque page la mention de la révision V4 de la carte, la date de la dernière publication et la licence : ces projets évoluent vite et la prise en charge de la V4 n'est pas confirmée pour tous. Le firmware principal publie les fichiers à flasher dans l'onglet « Releases » de son dépôt.",
+"<b>Перед выбором.</b> Проверь на каждой странице упоминание ревизии платы V4, дату последней публикации и лицензию: эти проекты быстро меняются, и поддержка V4 подтверждена не для всех. Основная прошивка публикует файлы для прошивки на вкладке «Releases» своего репозитория."
+],
+"543c38321906": [
+"NE555 / TLC555",
+"NE555 / TLC555"
+],
+"544bbcea3327": [
+"<b>Courbe.</b> Une PSK à 1800 bauds sur une sous-porteuse de 1440 Hz. <b>Waterfall.</b> Des salves d'environ 2,4 kHz entre 2,9 et 22 MHz ; un chuintement de modem qui part et revient (fiche 17).",
+"<b>Кривая.</b> PSK на 1800 Бод на поднесущей 1440 Гц. <b>Водопад.</b> Пакеты около 2,4 кГц между 2,9 и 22 МГц; шипение модема, которое исчезает и возвращается (лист 17)."
+],
+"544cdf230b32": [
+"Répartition des rôles",
+"Распределение ролей"
+],
+"54535ae662d5": [
+"Nouveaux nœuds aux États-Unis : préréglage par défaut LONG_TURBO au lieu de LONG_FAST. Les deux ne se reçoivent pas : pour rejoindre un réseau LONG_FAST, rechoisis ce préréglage.",
+"Новые узлы в США: пресет по умолчанию LONG_TURBO вместо LONG_FAST. Они не принимают друг друга: чтобы присоединиться к сети LONG_FAST, снова выбери этот пресет."
+],
+"545d19e4d15b": [
+"Fichier de canaux, firmware, flashage : ne pas les confondre ; mode développeur et pilotes Python",
+"Файл каналов, прошивка, прошивание: не путать их; режим разработчика и драйверы на Python"
+],
+"54606cf84cdc": [
+"R1 = 240 Ω, R2 = 2 kΩ : 11,7 V (fiche 60)",
+"R1 = 240 Ом, R2 = 2 кОм: 11,7 В (лист 60)"
+],
+"54699605b260": [
+"Je veux...",
+"Я хочу..."
+],
+"547ee4810a9c": [
+"Réseau maillé LoRa à répéteurs : rôles, routage par chemin, réglages, mise en route",
+"Mesh-сеть LoRa с ретрансляторами: роли, маршрутизация путём, настройки, запуск"
+],
+"5480f3f6a5ba": [
+"Pile 9 V ou 6 × AA, interrupteur",
+"Батарея 9 В или 6 × AA, выключатель"
+],
+"5481ff7549c3": [
+"range chaque thème dans une liste",
+"разложи каждую тему в отдельный список"
+],
+"5484926371d0": [
+"TRS Iambic / Reversed",
+"TRS Iambic / Reversed"
+],
+"54860b473fec": [
+"<b>Règle de base.</b> En détresse réelle (danger grave et immédiat), tout moyen est admis pour appeler du secours : c'est un principe du règlement des radiocommunications. Hors détresse, ne transmets <b>jamais</b> sur les fréquences de détresse (121,5 ; 156,8 ; 243 ; 406 MHz ; 2182 kHz), et ne simule jamais une alerte (fiches 28 et 29).",
+"<b>Основное правило.</b> В случае настоящего бедствия (серьёзная и непосредственная опасность) для вызова помощи допустимо любое средство: это принцип Регламента радиосвязи. Вне бедствия <b>никогда</b> не передавай на частотах бедствия (121,5; 156,8; 243; 406 МГц; 2182 кГц) и никогда не имитируй тревогу (листы 28 и 29)."
+],
+"548ed6559e8b": [
+"Blocage de l'émission. DEFAULT : émission dans les plages choisies au point précédent ; DISABLE : émission interdite partout ; ENABLE : émission permise partout.",
+"Блокировка передачи. DEFAULT: передача в диапазонах, выбранных в предыдущем пункте; DISABLE: передача запрещена везде; ENABLE: передача разрешена везде."
+],
+"549368d07edb": [
+"HC",
+"HC"
+],
+"5493f7b1c526": [
+"10-16",
+"10-16"
+],
+"549ec9d8ad95": [
+"QTR",
+"QTR"
+],
+"54abf79ee5fe": [
+"données envoyées à la radio",
+"данные, отправленные в рацию"
+],
+"54ac7db2b961": [
+"10 à 365 pF, variable",
+"10 - 365 пФ, переменный"
+],
+"54ad9f6c0851": [
+"Bluetooth, OOK, ADS-B",
+"Bluetooth, OOK, ADS-B"
+],
+"54b2840d31ba": [
+"Ouvre le spectre avec <b>F + 5</b>.",
+"Открой спектр через <b>F + 5</b>."
+],
+"54b3a01c9336": [
+"<b>Le signal.</b> Des électrons lancés par une éruption traversent la couronne du Soleil et la font émettre de plus en plus bas en fréquence à mesure qu'ils s'éloignent. <b>Waterfall.</b> Des traits qui tombent en diagonale du haut vers le bas du spectre en moins d'une seconde, sur un fond de bruit solaire ; un « chhhh » qui enfle. De 10 à 400 MHz environ, aussi en ondes courtes vers 20 MHz (fiche 49).",
+"<b>Сигнал.</b> Электроны, выброшенные вспышкой, проходят сквозь корону Солнца и заставляют её излучать на всё более низких частотах по мере удаления. <b>Водопад.</b> Чёрточки, падающие по диагонали сверху вниз по спектру менее чем за секунду, на фоне солнечного шума; нарастающее «шшшш». Примерно от 10 до 400 МГц, также на коротких волнах около 20 МГц (лист 49)."
+],
+"54b3cdb0ffae": [
+"110,9",
+"110,9"
+],
+"54c5f346d601": [
+"LOCK KEYPAD",
+"LOCK KEYPAD"
+],
+"54c7537e5770": [
+"France métropolitaine, Allemagne, Royaume-Uni, Maroc, Arabie saoudite, Russie",
+"Континентальная Франция, Германия, Великобритания, Марокко, Саудовская Аравия, Россия"
+],
+"54c9be223abc": [
+"Interrupteur",
+"Выключатель"
+],
+"54cce231c18a": [
+"Sélectionne seulement cette entrée et lance le scan.",
+"Выбирает только эту запись и запускает сканирование."
+],
+"54cee39a2f76": [
+"Identifier un signal à tons",
+"Распознать тональный сигнал"
+],
+"54d2a428f12b": [
+"échantillonnage audio",
+"дискретизация аудио"
+],
+"54d2c61ce96b": [
+"Fusion, Service, GOGUFW, Brass, Sonic, Falcon, N7SIX ApeXLabs, et comment les installer",
+"Fusion, Service, GOGUFW, Brass, Sonic, Falcon, N7SIX ApeXLabs, и как их установить"
+],
+"54d33477258f": [
+"<b>Parasites du Bluetooth</b> : le Bluetooth allumé peut perturber le <b>Si4732</b> ou les <b>appareils audio</b> : 1. un <b>léger bourdonnement</b> continu dans l'audio ; 2. des parasites <b>continus</b> ou en <b>impulsions</b> sur le Si4732. Garde le <b>Bluetooth éteint</b> quand tu ne t'en sers pas, pour réduire les <b>parasites</b> et la <b>consommation</b>.",
+"<b>Помехи от Bluetooth</b>: включённый Bluetooth может мешать <b>Si4732</b> или <b>аудиоустройствам</b>: 1. <b>лёгкое гудение</b> в аудио; 2. <b>постоянные</b> или <b>импульсные</b> помехи на Si4732. Держи <b>Bluetooth выключенным</b>, когда им не пользуешься, чтобы уменьшить <b>помехи</b> и <b>потребление</b>."
+],
+"54d86337d319": [
+"Multiboot et banques de réglages (SetCfg, la radio redémarre), applications overlay (F puis 7), Live Viewer d'UV Studio ; CWwpm jusqu'à 60 mots par minute, CWfreq 400 à 900 Hz ; nouveaux menus CWdisp (durée du texte décodé) et CWrtyp (Normal, Stutter, Skipping) ; PTT manipulateur droit dans les entrées USB Port ; indicateur d'entrée dans la barre d'état ; entrées Port renommées TRS ; filtres large et étroit en CW et USB (F puis long 4, menu Filter). La radio FM et l'analyseur de spectre deviennent des applications ; DTMF et plages de scan retirés ; AM en réception seulement.",
+"Multiboot и банки настроек (SetCfg, рация перезапускается), приложения overlay (F, затем 7), Live Viewer в UV Studio; CWwpm до 60 слов в минуту, CWfreq 400 - 900 Гц; новые меню CWdisp (длительность декодированного текста) и CWrtyp (Normal, Stutter, Skipping); PTT как прямой ключ на входах USB Port; индикатор входа в строке состояния; входы Port переименованы в TRS; широкий и узкий фильтры в CW и USB (F, затем долгое 4, меню Filter). FM-радио и анализатор спектра становятся приложениями; DTMF и диапазоны сканирования удалены; AM только на приём."
+],
+"54f8c0982c62": [
+"MultiPSK, YAND (Windows), fldigi (mode NAVTEX / SITOR-B dans les versions récentes, à vérifier) ; ou un décodeur FSK 100 baud maison avec détection de phase puis voting DX / RX",
+"MultiPSK, YAND (Windows), fldigi (режим NAVTEX / SITOR-B в новых версиях, проверь); или самодельный FSK-декодер на 100 Бод с обнаружением фазы и голосованием DX / RX"
+],
+"54f8c12d34c1": [
+"118,010 → 118,0083 ; 124,835 → 124,8333",
+"118,010 → 118,0083 ; 124,835 → 124,8333"
+],
+"55015a630362": [
+"Courbes illustratives (porteuse dessinée à très basse fréquence pour être lisible). À droite, tourner C1 déplace le sommet de la courbe d'accord, donc la station reçue.",
+"Иллюстративные кривые (несущая нарисована на очень низкой частоте для наглядности). Справа вращение C1 сдвигает вершину кривой настройки, то есть принимаемую станцию."
+],
+"55115811a397": [
+"4 : recalibre",
+"4: повторная калибровка"
+],
+"551619ea10da": [
+"<b>FM (87,5 - 108 MHz)</b> : reçue par le Si4732 comme par la partie VHF, en FM large. Le RDS (nom de la station, titre) n'est lisible que si le firmware le décode.",
+"<b>FM (87,5 - 108 МГц)</b>: Si4732 принимает её так же, как и VHF-часть, в широкой FM. RDS (название станции, заголовок) читается, только если прошивка его декодирует."
+],
+"5518104a4484": [
+"Gain trop fort ou trop faible : -g 0 puis valeurs fixes",
+"Слишком сильное или слишком слабое усиление: -g 0, затем фиксированные значения"
+],
+"5519d946dda7": [
+"Touches latérales",
+"Боковые клавиши"
+],
+"551f8b213180": [
+"Longueur choisie en comparant à un paddle du commerce",
+"Длина выбрана сравнением с заводским paddle"
+],
+"552318786d32": [
+"ListenBW FM / AM",
+"ListenBW FM / AM"
+],
+"552e3f20cec6": [
+"Application FT8 avec horloge bien synchronisée : fiche 30",
+"Приложение FT8 с хорошо синхронизированными часами: лист 30"
+],
+"553401449d59": [
+"DHO38",
+"DHO38"
+],
+"5541dc5be42a": [
+"Salve",
+"Salve"
+],
+"5542be1ca196": [
+"Boîtier",
+"Корпус"
+],
+"554a4dc82f82": [
+"145,500 MHz (appel FM) ou 433,500 MHz ; canal Meshtastic convenu",
+"145,500 МГц (вызов FM) или 433,500 МГц; согласованный канал Meshtastic"
 ]
 }
