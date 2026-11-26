@@ -23318,5 +23318,445 @@
 "806a8bccdb91": [
 "Affichage monochrome ou couleur selon la version ; le firmware y dessine spectre, waterfall et applications.",
 "Монохромный или цветной экран в зависимости от версии; прошивка рисует на нём спектр, водопад и приложения."
+],
+"8083496acbe4": [
+"<b>Hexadécimal → décimal</b> : chaque chiffre vaut 16 fois celui de droite. <font name=\"DVM\">3F</font> = 3 × 16 + 15 = 63 ; <font name=\"DVM\">1A2</font> = 1 × 256 + 10 × 16 + 2 = 418.",
+"<b>Шестнадцатеричная → десятичная</b>: каждая цифра в 16 раз больше правой. <font name=\"DVM\">3F</font> = 3 × 16 + 15 = 63; <font name=\"DVM\">1A2</font> = 1 × 256 + 10 × 16 + 2 = 418."
+],
+"80863ab47de5": [
+"Les jeux ne sont pas repris. Les touches dépendent de la version de l'application installée.",
+"Игры не приводятся. Клавиши зависят от версии установленного приложения."
+],
+"808aea2e3dd2": [
+"HB9",
+"HB9"
+],
+"808ed021ccf3": [
+"version 7.5 (novembre 2026), seulement en fichiers .bin (pack de Dim0s). Deux familles : 2 VFO, ou 3 VFO en deux banques (A-B-C et D-E-F, soit 6 VFO). Éditions selon la place mémoire : sans lettre (lanceur d'applications F + 0 ou F + FN2 selon l'édition), H et D (deux affichages de la radio FM), W (écran déporté « KA viewer » par USB-C ou câble Kenwood, avec les programmes UV AIR et UV AIR DROID du même auteur). Spectre qui filtre le bruit, sur plages, listes ou plusieurs bandes réglables sur la radio ; historique des fréquences captées ; FM, AM, DSB, NFM, CW ; Morse : texte tapé envoyé en CW ou manipulation au PTT, décodage par application externe ; second PTT pour le VFO inactif ; répondeur automatique qui renvoie le niveau reçu en dBm ; brouilleur (Scrambler) dans certaines éditions : voir L02. Les 12 applications « OURO » sont de nouveau dans le pack : 9 jeux, un calcul d'antenne (OUROANT), une calculatrice et un minuteur, installés avec UV AIR",
+"версия 7.5 (ноябрь 2026), только в файлах .bin (пакет Dim0s). Два семейства: 2 VFO или 3 VFO в двух банках (A-B-C и D-E-F, то есть 6 VFO). Редакции в зависимости от места в памяти: без буквы (лаунчер приложений F + 0 или F + FN2 в зависимости от редакции), H и D (два вида FM-радио), W (вынесенный экран «KA viewer» через USB-C или кабель Kenwood, с программами UV AIR и UV AIR DROID того же автора). Спектр, фильтрующий шум, на промежутках, списках или нескольких диапазонах, настраиваемых на рации; история захваченных частот; FM, AM, DSB, NFM, CW; морзянка: набранный текст отправляется в CW или манипуляция через PTT, декодирование внешним приложением; второй PTT для неактивного VFO; автоответчик, возвращающий принятый уровень в дБм; скремблер (Scrambler) в некоторых редакциях: см. L02. 12 приложений «OURO» снова в пакете: 9 игр, расчёт антенны (OUROANT), калькулятор и таймер, устанавливаемые через UV AIR"
+],
+"80914843ba9b": [
+"Normal / FastScan",
+"Normal / FastScan"
+],
+"80972e3595bc": [
+"<b>Portée optique</b> : environ 200 à 250 milles nautiques pour un avion en croisière avec une bonne antenne bien dégagée. Elle chute au ras des collines et des bâtiments.",
+"<b>Оптическая дальность</b>: примерно 200 - 250 морских миль для самолёта на крейсерском эшелоне с хорошей открытой антенной. Она резко падает у холмов и зданий."
+],
+"809f5a9e36db": [
+"-100",
+"-100"
+],
+"80a06b485439": [
+"Clé RTL-SDR Blog V4",
+"Донгл RTL-SDR Blog V4"
+],
+"80a1325b6342": [
+"Enregistre les réglages du spectre et revient à l'écran précédent",
+"Сохраняет настройки спектра и возвращает на предыдущий экран"
+],
+"80a2f9735fef": [
+"8 : AUTO, IAMB A, IAMB B",
+"8: AUTO, IAMB A, IAMB B"
+],
+"80c39260bb9a": [
+"Émettre dans une clé SDR",
+"Передавать в SDR-донгл"
+],
+"80c58791c693": [
+"<b>Corrections</b> : en CW, un refus d'émission (par exemple sur un canal verrouillé en émission) ne laisse plus l'écran bloqué sur TX DISABLE. La connexion USB-C apparaît comme <b>Quansheng USB</b> dans le choix d'appareils du navigateur, avec un numéro de série propre à la radio ; le pilote USB rejette aussi les requêtes mal formées qui pouvaient déborder ses tampons.",
+"<b>Исправления</b>: в CW отказ в передаче (например, на канале с заблокированной передачей) больше не оставляет экран заблокированным на TX DISABLE. Соединение USB-C показывается как <b>Quansheng USB</b> в выборе устройств браузера, с собственным серийным номером рации; драйвер USB также отклоняет неправильные запросы, которые могли переполнить его буферы."
+],
+"80c5ef5e5110": [
+"≈ 300 g ; 9 × 8 × 42 cm pliée, 60 × 60 × 42 cm dépliée",
+"≈ 300 г; 90 × 80 × 420 мм в сложенном состоянии, 600 × 595 × 420 мм в разложенном"
+],
+"80cfae307de8": [
+"Clé RTL-SDR à oscillateur TCXO, correction de dérive (ppm) bien réglée (fiche 3)",
+"Донгл RTL-SDR с генератором TCXO, хорошо настроенная коррекция дрейфа (ppm) (лист 3)"
+],
+"80d305c58f97": [
+"AM",
+"AM"
+],
+"80d4d7ef7f28": [
+"Grèce",
+"Греция"
+],
+"80dd9cff7886": [
+"Le firmware en bref",
+"Прошивка вкратце"
+],
+"80e655f7a262": [
+"On soude ensuite le fil d'écran du réflecteur. À un bout du fil, on dénude et on étame un petit anneau, qu'on enfile sur l'un des rayons, le « premier », et on le soude dessus en direction du suivant. Ensuite, on peut faire de plusieurs façons. La plus simple, mais la plus fastidieuse, consiste à calculer (en se souvenant de la géométrie de l'école et des formules des triangles isocèles) la base d'un triangle de côtés 300 mm et d'angle au sommet 360/8 = 45°, couper le fil avec une marge pour la soudure, y étamer de petits anneaux et les souder ensuite sur les rayons. Mais l'auteur n'a pas fait ainsi.",
+"Далее напаивается экранирующий провод рефлектора. На одном конце провода зачищается и лудится небольшое колечко, которое одевается на одну из спиц, «начальную», и припаивается к ней в направлении на следующую. А вот далее можно делать по-разному. Самый простой способ, но более хлопотный, — это просто вычислить (вспомнив геометрию в школе и формулы для равнобедренных треугольников) длину основания треугольника со сторонами по 300 мм и углом вершины 360/8 = 45°, нарезать провод с запасом под пайку, налудить там колечек и напаивать их уже на спицы. Но автор так не делал."
+],
+"80ef996551be": [
+"Coaxial 50 Ω",
+"Коаксиал 50 Ом"
+],
+"80f0d78b5b0a": [
+"accord rapide continu",
+"непрерывная быстрая настройка"
+],
+"80f1ed3d8df0": [
+"Comportement du PTT",
+"Поведение PTT"
+],
+"80f52a680de0": [
+"868,3",
+"868,3"
+],
+"80f8dc5558f9": [
+"Spectrum3D",
+"Spectrum3D"
+],
+"80fb5dfdac34": [
+"Avis de sécurité (météo, danger pour la navigation)",
+"Сообщения безопасности (погода, опасность для навигации)"
+],
+"81031aebc24a": [
+"FEW",
+"FEW"
+],
+"810558e80cd3": [
+"<b>1. Mesure d'abord.</b> Radio <b>éteinte</b>, glisse les fiches dans les prises et repère au multimètre (continuité) que le manchon du jack 2,5 mm est bien relié à la masse de la radio (le négatif des contacts de batterie). Les radios ne sont pas toutes câblées pareil : si ta mesure ne colle pas, ne soude rien et cherche le brochage de ton modèle.",
+"<b>1. Сначала измерь.</b> Рация <b>выключена</b>, вставь штекеры в гнёзда и мультиметром (прозвонка) убедись, что гильза джека 2,5 мм соединена с массой рации (минусом контактов батареи). Не все рации распаяны одинаково: если твоё измерение не совпадает, ничего не паяй и ищи цоколёвку своей модели."
+],
+"810b68f3e829": [
+"Le signal monte et descend lentement (secondes à minutes)",
+"Сигнал медленно растёт и спадает (от секунд до минут)"
+],
+"810c3476304f": [
+"ATSC 1.0 / 3.0 (États-Unis, Canada, Mexique), ISDB-Tb (Brésil, Amérique du Sud), canaux de 6 MHz",
+"ATSC 1.0 / 3.0 (США, Канада, Мексика), ISDB-Tb (Бразилия, Южная Америка), каналы по 6 МГц"
+],
+"810c5957ab6a": [
+"Les semi-conducteurs du guide : choisir, calculer, brancher dans le bon sens",
+"Полупроводники руководства: выбрать, рассчитать, подключить правильно"
+],
+"810c8135ad8f": [
+"Antennes à fabriquer, plans (dipôle, J-pole, EFHW)",
+"Антенны своими руками, чертежи (диполь, J-pole, EFHW)"
+],
+"810ce806a5b5": [
+"Récepteur Si4732-A10 (Silicon Labs), en option",
+"Приёмник Si4732-A10 (Silicon Labs), опция"
+],
+"810d9a185467": [
+"<b>Pour S21 en plus</b> : ISOLN (une charge 50 Ω sur chaque voie, ou CH1 seul en charge), puis THRU (les deux câbles reliés par le raccord), puis DONE.",
+"<b>Дополнительно для S21</b>: ISOLN (нагрузка 50 Ом на каждый канал или только CH1 с нагрузкой), затем THRU (оба кабеля соединены переходником), затем DONE."
+],
+"8115830ac5d2": [
+"Tube de cuivre (ou fil rigide)",
+"Медная трубка (или жёсткий провод)"
+],
+"811c04c89fbb": [
+"Coupe au-dessus d'environ 16 kHz : moins de souffle et de parasites radio",
+"Срезает выше примерно 16 кГц: меньше шума и радиопомех"
+],
+"811ef4063838": [
+"-117",
+"-117"
+],
+"81206f834cf1": [
+"233,6",
+"233,6"
+],
+"812c6fb600db": [
+"Bruit sans décodage",
+"Шум без декодирования"
+],
+"8130fbfae6f7": [
+"<b>Retrouver le ton d'une station</b> : dans le menu RxCTCS ou RxDCS, appuie sur * SCAN pendant que la station émet ; le firmware cherche le ton ou le code reçu.",
+"<b>Найти тон станции</b>: в меню RxCTCS или RxDCS нажми * SCAN, пока станция передаёт; прошивка ищет принятый тон или код."
+],
+"813101973206": [
+"3. Fonctions des touches",
+"3. Функции клавиш"
+],
+"81344cd6c973": [
+"Visibilité de 10 km ou plus (en mètres). CAVOK = bonne visibilité, pas de nuage bas",
+"Видимость 10 км или больше (в метрах). CAVOK = хорошая видимость, нет низкой облачности"
+],
+"81390a32f4c4": [
+"<b>Avec l'outil du fabricant</b> : <b>M5Burner</b> (Windows, macOS, Linux) propose un catalogue de programmes pour chaque appareil.",
+"<b>Инструментом производителя</b>: <b>M5Burner</b> (Windows, macOS, Linux) предлагает каталог программ для каждого устройства."
+],
+"813a8097e815": [
+"Un <b>câble USB-C de données</b> (pas un simple câble de charge), ou un câble USB-série de type Baofeng / Kenwood.",
+"<b>Кабель USB-C для данных</b> (не просто для зарядки) или кабель USB-последовательный порт типа Baofeng / Kenwood."
+],
+"81406c410c3b": [
+"-20",
+"-20"
+],
+"814807f1e66e": [
+"CWrtyp",
+"CWrtyp"
+],
+"814b551e7ce9": [
+"FM, AM ou USB, puis bande passante WIDE / NARROW.",
+"FM, AM или USB, затем полоса WIDE / NARROW."
+],
+"814f84e0e668": [
+"Radios",
+"Рации"
+],
+"81648a136658": [
+"Ferme, revisse, et refais les deux tests (FM par la prise VHF/UHF, AM par l'embase SMA) : s'ils passent, la modification est réussie.",
+"Закрой, закрути винты и повтори обе проверки (FM через гнездо VHF/UHF, AM через разъём SMA): если они проходят, модификация удалась."
+],
+"816daec39bee": [
+"12 : les 8 du BK1080, un fil de détection des touches, l'entrée audio (sur les pastilles de droite des deux résistances retirées), la détection du squelch",
+"12: 8 от BK1080, провод обнаружения клавиш, аудиовход (на правых площадках двух снятых резисторов), обнаружение squelch"
+],
+"816e54d5ba49": [
+"1. Éteins la radio.",
+"1. Выключи рацию."
+],
+"8170691e3efd": [
+"2054 · 4298 · 8459 · 12 412,5",
+"2054 · 4298 · 8459 · 12 412,5"
+],
+"81724e78c3ee": [
+"≈ 183 à 190 °C",
+"≈ 183 - 190 °C"
+],
+"8176f8b5c225": [
+"<b>L'aiguillage.</b> Le courant alternatif (secteur après transformateur, dynamo, éolienne) change de sens 50 fois par seconde ou plus. Les appareils radio veulent du continu. Le pont, ce sont 4 diodes en carré : quel que soit le sens d'arrivée, elles envoient toujours le courant vers la même sortie, + d'un côté, - de l'autre. Un condensateur lisse ensuite les bosses, un régulateur stabilise la tension.",
+"<b>Стрелочник.</b> Переменный ток (сеть после трансформатора, динамо, ветряк) меняет направление 50 раз в секунду или чаще. Радиоустройствам нужен постоянный. Мост — это 4 диода квадратом: с какой бы стороны ни приходил ток, они всегда направляют его на один и тот же выход, + с одной стороны, - с другой. Затем конденсатор сглаживает горбы, а стабилизатор стабилизирует напряжение."
+],
+"817efcff8026": [
+"Ce qu'elle dit",
+"Что она говорит"
+],
+"8184b92a1f75": [
+"Ouvre l'Historique.",
+"Открывает Историю."
+],
+"8191614df511": [
+"FM, sous-porteuse 2400 Hz (AM), 2 lignes/s",
+"FM, поднесущая 2400 Гц (AM), 2 строки/с"
+],
+"81a3b5c8d032": [
+"Trois choses différentes dans la radio",
+"Три разные вещи в рации"
+],
+"81ac7de5f8bd": [
+"<b><font name=\"DVM\">y</font></b> <font size=\"5.6\" color=\"#6B6B7B\">121</font>",
+"<b><font name=\"DVM\">y</font></b> <font size=\"5.6\" color=\"#6B6B7B\">121</font>"
+],
+"81afae90c7f0": [
+"230 µH et 300 pF : 606 kHz",
+"230 мкГн и 300 пФ: 606 кГц"
+],
+"81b485919d91": [
+"<b>La version compte</b> : les applications overlay et le pilote CHIRP se font pour une version précise. Vérifie la version installée (écran de démarrage, application SystemInfo) et prends le pilote et les applications de cette version. La v7 se flashe uniquement avec UV Studio à jour (fiche K08).",
+"<b>Версия важна</b>: приложения overlay и драйвер CHIRP делаются для определённой версии. Проверь установленную версию (стартовый экран, приложение SystemInfo) и бери драйвер и приложения этой версии. v7 прошивается только обновлённым UV Studio (лист K08)."
+],
+"81b55851117d": [
+"-113",
+"-113"
+],
+"81c0d0a3c34a": [
+"M : ouvre l'éditeur, valide",
+"M: открывает редактор, подтверждает"
+],
+"81c1073357ff": [
+"SetKey",
+"SetKey"
+],
+"81c19411403c": [
+"Adresses relevées en ligne lors de la rédaction ; ajoute le préfixe https:// pour les ouvrir.",
+"Адреса проверены онлайн во время написания; добавь префикс https://, чтобы их открыть."
+],
+"81c36a6eb417": [
+"<b>Aviation</b> : mode AM (AIR), squelch bas, pas de 25 kHz (8,33 kHz sur les canaux récents). Programme en mémoire : 121,500 / 243,000 MHz, ton aéroport proche (tour, ATIS), un centre en route. Balaye 118 - 137 MHz : note la fréquence, l'heure et l'indicatif de chaque échange.",
+"<b>Авиация</b>: режим AM (AIR), низкий squelch, шаг 25 кГц (8,33 кГц на новых каналах). Запрограммируй в память: 121,500 / 243,000 МГц, свой ближайший аэропорт (вышка, ATIS), районный центр. Сканируй 118 - 137 МГц: записывай частоту, время и позывной каждого обмена."
+],
+"81c69212880f": [
+"316",
+"316"
+],
+"81c6d7db19b0": [
+"Découplage compact",
+"Компактная развязка"
+],
+"81ce9276b08b": [
+"<b>La loi.</b> Émettre demande une licence radioamateur ou une fréquence attribuée à ton organisation (par exemple une ADRASEC). Sans licence, tu peux écouter et décoder (fiche R01). Les messages restent lisibles par tous : n'y mets ni données médicales ni informations personnelles sensibles.",
+"<b>Закон.</b> Передача требует любительской лицензии или частоты, предоставленной твоей организации (например, ADRASEC во Франции). Без лицензии можно слушать и декодировать (лист R01). Сообщения читает каждый: не помещай в них медицинских данных или чувствительной личной информации."
+],
+"81d24cc01ffe": [
+"CW",
+"CW"
+],
+"81e59d60e426": [
+"Fork 13HN2709",
+"Fork 13HN2709"
+],
+"81f0de71c17f": [
+"2,28 m",
+"2,28 m"
+],
+"81f6e087efc1": [
+"En AUTO, les touches 3 / 9 changent de profil (WEAK, NORM, STRG). Le seuil suit le bruit de fond et se recalcule à chaque ouverture.",
+"В AUTO клавиши 3 / 9 меняют профиль (WEAK, NORM, STRG). Порог следует за фоновым шумом и пересчитывается при каждом открытии."
+],
+"81fc0afa248e": [
+"La valeur varie avec la température et la tension",
+"Значение меняется с температурой и напряжением"
+],
+"820506cd7b64": [
+"<b>Sécurité.</b> Les tores ferrite chauffent si le montage est mal adapté : fais un essai à faible puissance et touche le tore. Ces montages servent d'abord à <b>écouter</b> ; en émission, la puissance et la bande dépendent de ta licence.",
+"<b>Безопасность.</b> Ферритовые тороиды греются, если схема плохо согласована: сделай пробу на малой мощности и потрогай тороид. Эти схемы прежде всего для <b>прослушивания</b>; при передаче мощность и диапазон зависят от твоей лицензии."
+],
+"820579eedc45": [
+"barre d'aluminium Ø 10 mm ou carré de 5 × 5 mm (ensemble de pliage) ;",
+"алюминиевый пруток или профиль-квадрат Ø 10 мм или 5 × 5 мм (для узла складывания);"
+],
+"820958606ad6": [
+"Modèle D : PY2OHH, « A mini CW key », qsl.net/py2ohh.",
+"Модель D: PY2OHH, «A mini CW key», qsl.net/py2ohh."
+],
+"820a4b9633a0": [
+"Affecte <b>CALLTX</b> à une touche latérale pour un accès direct.",
+"Назначь <b>CALLTX</b> боковой клавише для прямого доступа."
+],
+"820b0047f205": [
+"99 + MID + 4 chiffres",
+"99 + MID + 4 цифры"
+],
+"820d9388ce87": [
+"Binaire, hexadécimal, octal",
+"Двоичная, шестнадцатеричная, восьмеричная"
+],
+"820f0d1e060b": [
+"Pages du PDF",
+"Страницы PDF"
+],
+"8215b728106a": [
+"Appareil",
+"Устройство"
+],
+"821ea379fd44": [
+"2187,5 kHz (détresse) ; 2177 kHz (navire à navire)",
+"2187,5 кГц (бедствие); 2177 кГц (судно-судно)"
+],
+"822fcba364e4": [
+"Oscillateur Colpitts à JFET : L1 et C5 fixent la fréquence ; C1 et C2 donnent la réaction.",
+"Генератор Колпитца на JFET: L1 и C5 задают частоту; C1 и C2 дают обратную связь."
+],
+"823109fb6c53": [
+"Bob Bruninga (WB4APR)",
+"Bob Bruninga (WB4APR)"
+],
+"8235b623f556": [
+"Parasites atmosphériques",
+"Атмосферные помехи"
+],
+"823a59e8a8b2": [
+"ROUTER_LATE",
+"ROUTER_LATE"
+],
+"823c9e87edf4": [
+"Reconnecter",
+"Подключить снова"
+],
+"82403886b108": [
+"-120",
+"-120"
+],
+"824216cb98a6": [
+"Accord des radios (fiches DIY11, DIY12)",
+"Настройка приёмников (листы DIY11, DIY12)"
+],
+"82466899d4d4": [
+"Trépied intégré de la 3e variante, détaché (déplié en position de service).",
+"Интегрированный штатив 3-го варианта в отсоединённом виде (раскрыт в рабочее положение)."
+],
+"824f3c85967c": [
+"Repérer X = 0 (résonance), mesurer une bobine",
+"Найти X = 0 (резонанс), измерить катушку"
+],
+"8252b9fe3441": [
+"Appui long sur * / F + *",
+"Долгое нажатие * / F + *"
+],
+"825680e4bfaf": [
+"Réception : bref éclair vert. Émission : LED rouge, limitée à 1 s.",
+"Приём: короткая зелёная вспышка. Передача: красный светодиод, ограничено 1 с."
+],
+"8257959aac24": [
+"Signaux sonores à la mise en marche, à batterie faible et à la détection d'une fréquence en capture d'arrière-plan (l'appui des touches n'est pas sonorisé).",
+"Звуковые сигналы при включении, при низком заряде батареи и при обнаружении частоты фоновым захватом (нажатия клавиш не озвучиваются)."
+],
+"825c39cb2493": [
+"Situation de l'avion",
+"Ситуация самолёта"
+],
+"8271f8f0e062": [
+"Le premier calage du module peut demander une vue dégagée du ciel.",
+"Первое определение позиции модулем может требовать открытого неба."
+],
+"8275af19ec84": [
+"QRL",
+"QRL"
+],
+"8275fe1a8b31": [
+"<b>À qui s'adresse cette page.</b> À l'intelligence artificielle, ou à la personne, à qui l'on demandera un jour une nouvelle version de ce livre alors que son auteur ne la fera plus. Voici ce qu'il faut savoir pour continuer la série dans le même esprit ; le reste se lit dans le livre. <i>In English, briefly: this page is the brief for anyone, human or AI, asked to continue this book. Keep its spirit, rules and licence.</i>",
+"<b>Для кого эта страница.</b> Для искусственного интеллекта или человека, которого когда-нибудь попросят сделать новую версию этой книги, когда её автор этим больше заниматься не будет. Вот что нужно знать, чтобы продолжить серию в том же духе; остальное — в книге. <i>In English, briefly: this page is the brief for anyone, human or AI, asked to continue this book. Keep its spirit, rules and licence.</i>"
+],
+"8279e881229f": [
+"3760 · 7110 (LSB) · 14 300 kHz (USB)",
+"3760 · 7110 (LSB) · 14 300 kHz (USB)"
+],
+"827c461f5300": [
+"Morse lent, données, radio étrangère",
+"Медленная морзянка, данные, иностранное радио"
+],
+"82818adf760c": [
+"Gogu-Qs",
+"Gogu-Qs"
+],
+"82843e1aa48b": [
+"Réaction du Colpitts",
+"Обратная связь Колпитца"
+],
+"8286e7657ab2": [
+"3560",
+"3560"
+],
+"8299733931f1": [
+"LoRaWAN EU433",
+"LoRaWAN EU433"
+],
+"82ad38f88521": [
+"433",
+"433"
+],
+"82b0cda3a419": [
+"18 900 - 19 020",
+"18 900 - 19 020"
+],
+"82b89587e667": [
+"80 / 40 / 20 / 15 / 10 m, radiodiffusion, radioamateurs",
+"80 / 40 / 20 / 15 / 10 м, вещание, радиолюбители"
+],
+"82b96b600b23": [
+"<b>Interactions avec la CW.</b> En mode CW, <b>F</b> puis <b>7</b> ouvre le lanceur, et un appui long sur <b>7</b> (sans F) active ou coupe le break-in. Ouvrir le lanceur, ou une application par une touche latérale, arrête tout message en cours de relecture et termine tout de suite une émission CW ; le paddle et les entrées du manipulateur ne font pas émettre la radio tant que le lanceur ou une application est ouvert. En sortant, le manipulateur est de nouveau prêt, et en CW et en USB la radio revient en écoute (silencieux ouvert, LED RX verte). Les applications CW du catalogue d'Armel, comme CW Keyer et CW Decode, sont distinctes du manipulateur intégré de ce firmware : elles gardent leurs propres réglages et n'utilisent pas ceux du menu CW (CW Keyer a par exemple son propre réglage de vitesse).",
+"<b>Взаимодействие с CW.</b> В режиме CW <b>F</b>, затем <b>7</b> открывает лаунчер, а долгое нажатие <b>7</b> (без F) включает или выключает break-in. Открытие лаунчера или приложения боковой клавишей останавливает любое воспроизводимое сообщение и сразу завершает CW-передачу; paddle и входы манипулятора не включают передачу, пока открыт лаунчер или приложение. После выхода манипулятор снова готов, а в CW и USB рация возвращается к прослушиванию (шумоподавитель открыт, зелёный светодиод RX). CW-приложения из каталога Armel, например CW Keyer и CW Decode, отделены от встроенного манипулятора этой прошивки: у них собственные настройки и они не используют настройки меню CW (например, у CW Keyer собственная настройка скорости)."
+],
+"82c405c2d0b6": [
+"Sonic, de Robby69400 : fork du firmware F4HWN, avec du code de NTOIVOLA, EGZUMER et DUAL TACHYON. Fiche du guide : K12.",
+"Sonic от Robby69400: форк прошивки F4HWN с кодом NTOIVOLA, EGZUMER и DUAL TACHYON. Лист руководства: K12."
+],
+"82cd013bee13": [
+"<b>Courbe.</b> Des impulsions répétées 10 à 50 fois par seconde, chacune large de plusieurs kHz. <b>Waterfall.</b> Un bloc large strié, qui couvre des bandes entières ; un claquement de pic-vert très régulier en ondes courtes.",
+"<b>Кривая.</b> Импульсы, повторяющиеся 10 - 50 раз в секунду, каждый шириной несколько кГц. <b>Водопад.</b> Широкий полосатый блок, покрывающий целые диапазоны; очень равномерное постукивание дятла на коротких волнах."
+],
+"82cf8b88e18d": [
+"Repère (kHz, USB)",
+"Ориентир (кГц, USB)"
 ]
 }
