@@ -17158,5 +17158,445 @@
 "5e7acdb3d210": [
 "Menu des apps.",
 "Меню приложений."
+],
+"5e8922482537": [
+"fiches 1 à 64 (numérotées à la suite, sans bis ni ter depuis la V7) ; R01… réglementation ; DIY01… ; K01… annexe UV-K ; P01… future annexe UV-K10 Pro ; M01… manuels. Une nouvelle fiche prend sa place dans son chapitre ; si on renumérote, tous les renvois « fiche X » suivent",
+"листы 1 - 64 (нумерация подряд, без «бис» и «тер» с V7); R01… регламент; DIY01…; K01… приложение UV-K; P01… будущее приложение UV-K10 Pro; M01… руководства. Новый лист занимает своё место в разделе; если перенумеровать, все ссылки «лист X» обновляются"
+],
+"5e961d80767b": [
+"ON pour noter la durée d'un message",
+"ON, чтобы записывать длительность сообщения"
+],
+"5e9b18dfdd28": [
+"Démodulation",
+"Демодуляция"
+],
+"5e9dc2e8e214": [
+"DIY02, DIY10",
+"DIY02, DIY10"
+],
+"5ea70fd4dc2c": [
+"OFDM : des dizaines de sous-porteuses",
+"OFDM: десятки поднесущих"
+],
+"5ea8fe19597d": [
+"Position plus précise et détection plus rapide (satellites en orbite moyenne) ; retour d'information possible (Galileo)",
+"Более точная позиция и более быстрое обнаружение (спутники на средней орбите); возможна обратная связь (Galileo)"
+],
+"5eba1aca8c92": [
+"Apport utilisé par GOGUFW",
+"Вклад, используемый GOGUFW"
+],
+"5ebb5ab857ea": [
+"Le préampli",
+"Предусилитель"
+],
+"5eca7b4b23e8": [
+"Fréquence de la tonalité locale et de la tonalité CW émise.",
+"Частота местного тона и передаваемого CW-тона."
+],
+"5ed67f82a4f8": [
+"<a href=\"#k08\" color=\"#1A5FB4\"><u>K08</u></a>",
+"<a href=\"#k08\" color=\"#1A5FB4\"><u>K08</u></a>"
+],
+"5ed7b3f83871": [
+"420 - 450 MHz",
+"420 - 450 MHz"
+],
+"5edd6797d013": [
+"1300 Hz / 2100 Hz",
+"1300 Hz / 2100 Hz"
+],
+"5edda3b426fd": [
+"Ondes moyennes (0,1 à 2 MHz)",
+"Средние волны (0,1 - 2 МГц)"
+],
+"5edee910d712": [
+"GOES HRIT / EMWIN",
+"GOES HRIT / EMWIN"
+],
+"5ee1a78c4acc": [
+"Les stations au sol",
+"Наземные станции"
+],
+"5ef0a62c8723": [
+"Les utilisateurs ajoutent des codes CTCSS ou DCS (sous-tons) : le squelch les masque, donc désactive-les pour tout entendre (fiches 2 et 10).",
+"Пользователи добавляют коды CTCSS или DCS (субтоны): squelch их маскирует, поэтому выключи их, чтобы слышать всё (листы 2 и 10)."
+],
+"5efad818d000": [
+"2,50 m",
+"2,50 m"
+],
+"5efb957660f3": [
+"paddle avec les touches PTT et Side1 ;",
+"paddle с клавишами PTT и Side1;"
+],
+"5f02383a9b77": [
+"Ligne",
+"Строка"
+],
+"5f085f0cac62": [
+"Corrections LTO.",
+"Исправление LTO."
+],
+"5f0998b45f0d": [
+"<b>En BLU</b>, on règle le VFO à côté de la station (USB : VFO un peu en dessous, LSB : un peu au-dessus) jusqu'à ce que la voix soit naturelle ; <b>en CW</b>, l'écart donne la hauteur de la tonalité.",
+"<b>В SSB</b> VFO ставят рядом со станцией (USB: VFO чуть ниже, LSB: чуть выше), пока голос не станет естественным; <b>в CW</b> отклонение задаёт высоту тона."
+],
+"5f13a6f09c9e": [
+"Adresses, relais, type de trame, CRC",
+"Адреса, ретрансляторы, тип кадра, CRC"
+],
+"5f1cd7c3fb68": [
+"205",
+"205"
+],
+"5f214e720fcd": [
+"Canal d'appel rappelé par 9 Call",
+"Канал вызова, вызываемый через 9 Call"
+],
+"5f21e9194c1d": [
+"Émet selon l'option PTT (CHANNEL ou LAST RX) · retour au VFO",
+"Передаёт в зависимости от опции PTT (CHANNEL или LAST RX) · возврат к VFO"
+],
+"5f2272ebba98": [
+"Ce qui n'est pas une communication humaine",
+"То, что не является человеческой связью"
+],
+"5f31a5d39865": [
+"Surtout l'été, le soir et la nuit, sur les basses fréquences (PO, 160 à 40 m) ; un orage s'entend à plus de 1000 km",
+"В основном летом, вечером и ночью, на низких частотах (СВ, 160 - 40 м); грозу слышно за более чем 1000 км"
+],
+"5f31f55ac9b5": [
+"Bleu",
+"Синий"
+],
+"5f357a95aecf": [
+"Deux tons qui alternent sans pause, gazouillis régulier",
+"Два тона, чередующиеся без пауз, равномерное щебетание"
+],
+"5f4b7d1d6be2": [
+"Chaque VFO fonctionne en mode fréquence (fréquence libre) ou en mode mémoire. Long 3 bascule entre les deux en gardant l'état mémorisé ; Long 1 copie exactement le canal affiché en mode fréquence, avec ses réglages. En DUAL, FULL WATCH et ML WATCH, Long 2 change le VFO actif (A ou B).",
+"Каждый VFO работает в режиме частоты (свободная частота) или в режиме памяти. Долгое 3 переключает между ними, сохраняя запомненное состояние; долгое 1 точно копирует показанный канал в режим частоты с его настройками. В DUAL, FULL WATCH и ML WATCH долгое 2 меняет активный VFO (A или B)."
+],
+"5f4cacd882ee": [
+"Manuel d'origine du firmware GOGUFW, traduit : Messenger, HEARD, Range Check, RF Log Lite, CALLTX, FM, multiboot",
+"Оригинальное руководство прошивки GOGUFW, переведённое: Messenger, HEARD, Range Check, RF Log Lite, CALLTX, FM, multiboot"
+],
+"5f4ea1b7c6c0": [
+"plans calculés, à régler",
+"рассчитанные чертежи, нужно настроить"
+],
+"5f50f2e776a0": [
+"Fusion (F + 7) et applications des utilisateurs : la liste, puis un pavé par application (écran, touches, rôle)",
+"Fusion (F + 7) и пользовательские приложения: список, затем блок на каждое приложение (экран, клавиши, роль)"
+],
+"5f538c4b59dd": [
+"Le PTT sert de manipulateur droit. Pas de manipulateur iambique.",
+"PTT служит прямым ключом. Без ямбического манипулятора."
+],
+"5f5a487463a3": [
+"<b>Le signal.</b> Un bruit large émis par les électrons de la plasmasphère, qui monte et descend avec l'activité magnétique. <b>Waterfall.</b> Une bande de souffle de quelques centaines de Hz à quelques kHz, sans motif, qui enfle et retombe lentement (fiche 49).",
+"<b>Сигнал.</b> Широкий шум, излучаемый электронами плазмосферы, который растёт и спадает с магнитной активностью. <b>Водопад.</b> Полоса шума от нескольких сотен Гц до нескольких кГц, без узора, медленно нарастающая и спадающая (лист 49)."
+],
+"5f5bde954554": [
+"<b>Courbe.</b> Les données sont mélangées à un code très rapide : l'énergie s'étale sur une grande largeur. <b>Waterfall.</b> Une bosse large, à peine au-dessus du bruit ; le GPS est même sous le bruit et ne se voit pas sans traitement (fiches 26 et 27).",
+"<b>Кривая.</b> Данные смешиваются с очень быстрым кодом: энергия распределяется по большой ширине. <b>Водопад.</b> Широкий горб, едва над шумом; GPS даже ниже шума и без обработки не виден (листы 26 и 27)."
+],
+"5f61e8b9cb96": [
+"Encore, répète",
+"Ещё раз, повтори"
+],
+"5f70bc469c6a": [
+"Les renvois (« fiche 20 ») évitent de répéter une information : les tailles d'antenne sont dans la fiche 1, les outils dans la fiche 3, les urgences et le DSC dans les fiches 20, 28 et 29.",
+"Ссылки («лист 20») позволяют не повторять информацию: размеры антенн на листе 1, инструменты на листе 3, чрезвычайные ситуации и DSC на листах 20, 28 и 29."
+],
+"5f74d9932422": [
+"Satellites en service",
+"Действующие спутники"
+],
+"5f7c387f0565": [
+"Consignes importantes de sécurité et d'utilisation",
+"Важные указания по безопасности и использованию"
+],
+"5f990d3cb18c": [
+"AX.25 (APRS)",
+"AX.25 (APRS)"
+],
+"5f9a4125cace": [
+"10101",
+"10101"
+],
+"5f9a98bc58d6": [
+"EPIRB 406",
+"EPIRB 406"
+],
+"5f9e38c0248c": [
+"1 : STD / RAW",
+"1: STD / RAW"
+],
+"5fa0f42e24a2": [
+"dumpvdl2",
+"dumpvdl2"
+],
+"5fa67bf0aca9": [
+"acarshub",
+"acarshub"
+],
+"5fb35a4fb163": [
+"<b>Pour aller plus loin.</b> La version 300 MHz accepte une rallonge de 5 directeurs repliables (« Iolka ») qui resserre le lobe : plus de gain, mais il faut viser plus précisément. Pour l'écoute, la version de base suffit.",
+"<b>Чтобы пойти дальше.</b> Версия на 300 МГц принимает удлинитель из 5 складных директоров («Ёлка»), который сужает лепесток: больше усиление, но наводить нужно точнее. Для прослушивания хватит базовой версии."
+],
+"5fb3dd295ac4": [
+"Le badge en haut à droite indique la fiabilité ou la source : « vérifié en ligne », « vérifié en partie », « de mémoire, à vérifier » ou « valeurs de mémoire », ou encore la source utilisée (guide, manuel, notice).",
+"Значок вверху справа указывает надёжность или источник: «проверено онлайн», «проверено частично», «по памяти, проверь» или «значение по памяти», либо использованный источник (руководство, инструкция, описание)."
+],
+"5fc00aa04176": [
+"Quelque chose pour nous ?",
+"Есть что-нибудь для нас?"
+],
+"5fc578630d92": [
+"F : message décodé ou brut",
+"F: декодированное или сырое сообщение"
+],
+"5fd436f39ae1": [
+"8364 kHz",
+"8364 kHz"
+],
+"5fd8957981a9": [
+"Flasher, sauvegarder, installer des applications",
+"Прошивать, делать резервные копии, устанавливать приложения"
+],
+"5fe019f6ded1": [
+"ACARS RX",
+"ACARS RX"
+],
+"5fe0c81ef095": [
+"-81",
+"-81"
+],
+"5fe3423c6fd9": [
+"Données moteurs et maintenance, rapports d'anomalies",
+"Данные двигателей и обслуживания, отчёты о неисправностях"
+],
+"5fe4d02fc7b1": [
+"1 : FOLLOW / SWEEP",
+"1: FOLLOW / SWEEP"
+],
+"5fe83805d1bc": [
+"Autorise ou bloque l'émission sur ce canal (hors plan F Lock)",
+"Разрешает или блокирует передачу на этом канале (вне плана F Lock)"
+],
+"5ff1c341f5f2": [
+"bande précédente / suivante (bandes de radiodiffusion en AM, bandes radioamateur en BLU)",
+"предыдущий / следующий диапазон (диапазоны вещания в AM, любительские диапазоны в SSB)"
+],
+"5ff7e61eb58d": [
+"FM, AFSK 1200 bd",
+"FM, AFSK 1200 bd"
+],
+"5ffa600127bf": [
+"SetSav",
+"SetSav"
+],
+"60025fc5f3f6": [
+"3. Diode de roue libre",
+"3. Обратный диод"
+],
+"60076e560e39": [
+"Classe B (SO)",
+"Класс B (SO)"
+],
+"6014fe6a7fcb": [
+"Fil demi-onde (EFHW)",
+"Полуволновый провод (EFHW)"
+],
+"601b0ba36663": [
+"barre de laiton carrée 3/16\" (≈ 4,8 mm), environ 50 mm",
+"квадратный латунный пруток 3/16\" (≈ 4,8 мм), примерно 50 мм"
+],
+"601da0cd4dd0": [
+"Thermostats",
+"Термостаты"
+],
+"60200f41b02b": [
+"Inverseur",
+"Инвертор"
+],
+"603564d46177": [
+"Chaîne d'alimentation solaire : le fusible protège la batterie et les fils d'un court-circuit.",
+"Цепь солнечного питания: предохранитель защищает батарею и провода от короткого замыкания."
+],
+"603edf691c19": [
+"Absentes d'une alerte de détresse",
+"Отсутствуют в сигнале бедствия"
+],
+"6042d3184302": [
+"Normal, Stutter, Skipping (Normal)",
+"Normal, Stutter, Skipping (Normal)"
+],
+"6048fdc60ef3": [
+"Je veux écouter...",
+"Я хочу слушать..."
+],
+"6049475ee1e6": [
+"<font name=\"DVM\">1000</font>",
+"<font name=\"DVM\">1000</font>"
+],
+"604d2241e59a": [
+"2 Apple",
+"2 Apple"
+],
+"6052521b7625": [
+"156",
+"156"
+],
+"6056b7375914": [
+"Notes personnelles (mémoires de calibrage, plages par bande, mesures de tes antennes)",
+"Личные заметки (ячейки калибровки, диапазоны по полосам, измерения твоих антенн)"
+],
+"605cdc03cf0f": [
+"Non gardé",
+"Не сохраняется"
+],
+"605ebf41b1eb": [
+"20,1 m",
+"20,1 m"
+],
+"606869540a0d": [
+"1537 - 1545 MHz",
+"1537 - 1545 MHz"
+],
+"6086609ef168": [
+"CW KEYER MODE",
+"CW KEYER MODE"
+],
+"609bcb2c5b89": [
+"La position GPS vers la radio",
+"GPS-позиция в рацию"
+],
+"60a10f4dfb75": [
+"VHF et haut de la HF",
+"VHF и верхняя часть HF"
+],
+"60a13276a0b4": [
+"Le canal de travail utilisé pour la voix",
+"Рабочий канал для голоса"
+],
+"60a47694be92": [
+"Réduction du bruit dans les passages calmes.",
+"Уменьшение шума в тихих местах."
+],
+"60a549bc21ee": [
+"10 µF + 100 nF, bornes rouge et noire",
+"10 мкФ + 100 нФ, красная и чёрная клеммы"
+],
+"60a5c32712a1": [
+"Embase ou câble coaxial",
+"Разъём на корпусе или коаксиальный кабель"
+],
+"60a6abf033e4": [
+"<b>En bref.</b> Le <b>GNSS</b> (système mondial de navigation par satellite) donne la position et l'heure exacte partout sur Terre. Ce guide en présente quatre : le <b>GPS</b> américain, le <b>GLONASS</b> russe, le <b>Galileo</b> européen et le <b>BeiDou</b> chinois. Un récepteur ne fait que <b>recevoir</b> : il n'émet rien. L'UV-K1 n'a pas de GPS ; la position se rentre à la main (fiche 36 pour l'APRS) ou vient d'un module externe, d'un smartphone ou d'une balise.",
+"<b>Кратко.</b> <b>GNSS</b> (глобальная навигационная спутниковая система) даёт позицию и точное время в любом месте Земли. Это руководство описывает четыре: американскую <b>GPS</b>, российскую <b>ГЛОНАСС</b>, европейскую <b>Galileo</b> и китайскую <b>BeiDou</b>. Приёмник только <b>принимает</b>: он ничего не передаёт. У UV-K1 нет GPS; позицию вводят вручную (лист 36 для APRS) или она приходит от внешнего модуля, смартфона или маяка."
+],
+"60a7f5b95af7": [
+"Texte en continu, environ 42 mots/min",
+"Непрерывный текст, примерно 42 слова/мин"
+],
+"60b628a46687": [
+"c0db",
+"c0db"
+],
+"60b79549b4d8": [
+"869,495 MHz depuis la 1.16.0",
+"869,495 МГц с 1.16.0"
+],
+"60bc576f8707": [
+"869,4 - 869,65 MHz",
+"869,4 - 869,65 MHz"
+],
+"60c15d2052f0": [
+"Tores",
+"Тороиды"
+],
+"60d109d9e7e9": [
+"Domotique",
+"Умный дом"
+],
+"60d4fb4ca32e": [
+"Il faut protéger et renforcer soigneusement la soudure du transformateur d'adaptation sur le connecteur. C'est très important, car à l'assemblage final il y aura là des efforts mécaniques capables d'arracher la soudure et de rendre l'appareil inutilisable. Le renfort se fait non seulement par une bonne soudure, mais aussi en protégeant les soudures et tout ce « nœud » avec de la gaine thermo. Comme pour la soudure du réflecteur, il faut rincer les restes de flux.",
+"Необходимо качественно защитить и укрепить место припайки трансформатора согласования к разъёму подключения. Это очень важно, поскольку при окончательной сборке там будут механические нагрузки, способные привести к отрыву пайки и неработоспособности изделия в результате. Укрепление делается не только хорошим пропаем, но и защитой мест пайки и всего этого «узла» термоусадкой. Так же как и в случае с пайкой рефлектора, нужно промывать от остатков флюса."
+],
+"60e936bb81ca": [
+"Changer de VFO n'interrompt pas la réception sur l'autre ; agir sur le VFO qui reçoit, ou EXIT, peut l'interrompre.",
+"Смена VFO не прерывает приёма на другом; действия с принимающим VFO или EXIT могут его прервать."
+],
+"60ea174036dc": [
+"Comment ça circule",
+"Как это передаётся"
+],
+"60eaacd19e3d": [
+"<b>Garder des preuves pour le dépannage</b> : en cas de problème, des photos nettes et des vidéos sont le seul moyen d'un diagnostic à distance.",
+"<b>Сохранять доказательства для ремонта</b>: в случае проблемы чёткие фото и видео — единственный способ дистанционной диагностики."
+],
+"60ebfc6bb6d2": [
+"Affiche et change les raccourcis des touches (appuis longs et touches F+), pour avoir les fonctions les plus utilisées à portée d'un appui.",
+"Показывает и меняет сокращения клавиш (долгие нажатия и клавиши F+), чтобы самые используемые функции были на расстоянии одного нажатия."
+],
+"60ef7467e0cd": [
+"Essaie N à la place de I, ou l'inverse",
+"Попробуй N вместо I или наоборот"
+],
+"60f209f5f700": [
+"Appuie sur <b>F</b> puis <b>5 NOAA</b>. La fréquence du VFO ou de la mémoire en cours devient la <b>fréquence centrale</b> du balayage.",
+"Нажми <b>F</b>, затем <b>5 NOAA</b>. Частота текущего VFO или ячейки памяти становится <b>центральной частотой</b> сканирования."
+],
+"60fdac80e51d": [
+"MENU : mode",
+"MENU: режим"
+],
+"610bf66d09d0": [
+"Gère les réglages ; commandée par I²C ou par liaison à 3 fils (SCLK, SDIO, SEN) ; trois broches GPIO. Alimentation de 1,8 à 3,6 V.",
+"Управляет настройками; управляется через I²C или 3-проводную связь (SCLK, SDIO, SEN); три вывода GPIO. Питание от 1,8 до 3,6 В."
+],
+"611189193915": [
+"(sans nom)",
+"(без названия)"
+],
+"61137294faf7": [
+"La modification matérielle",
+"Аппаратная модификация"
+],
+"6113b17a4391": [
+"38,51 m",
+"38,51 m"
+],
+"611dee0e5d65": [
+"5 %",
+"5 %"
+],
+"612559f443ab": [
+"<b>Note du guide.</b> Le Scrambler (inversion de voix) est un brouillage : ne l'utilise pas sur les bandes amateurs (fiche L02 du livret des firmwares, point 4).",
+"<b>Примечание руководства.</b> Scrambler (инверсия голоса) — это скремблирование: не используй его в любительских диапазонах (лист L02 брошюры прошивок, пункт 4)."
+],
+"612cfdbad517": [
+"Rouge",
+"Красный"
+],
+"612dcd5611b5": [
+"Plus l'antenne est longue et dégagée, plus la réception est forte",
+"Чем длиннее и открытее антенна, тем сильнее приём"
+],
+"6130d9aff48d": [
+"STE",
+"STE"
+],
+"613101103b80": [
+"Oscillateur VFO",
+"Генератор VFO"
+],
+"61314ca48361": [
+"à corriger : la radio peut réduire sa puissance ou chauffer",
+"нужно исправить: рация может снизить мощность или перегреваться"
 ]
 }
