@@ -40478,5 +40478,445 @@
 "dfcdcf9f0a57": [
 "Composant",
 "Компонент"
+],
+"dfd39fe7b3cf": [
+"Bande « - » du côté négatif ; la patte la plus longue est le +",
+"Полоска «-» со стороны минуса; более длинный вывод — это +"
+],
+"dfd3f5df84b6": [
+"Ce qu'il écoute",
+"Что он слушает"
+],
+"dfd5e23c9790": [
+"guide utilisateur 4.0.0",
+"руководство пользователя 4.0.0"
+],
+"dfdf508c27aa": [
+"Les décoder",
+"Декодировать их"
+],
+"dff0428ae9d6": [
+"HBG (75 kHz, Suisse) s'est arrêté fin 2011. Les stations japonaises JJY (40 et 60 kHz) et américaine WWVB (60 kHz) ne s'entendent pas depuis la France. Portée des ondes longues : environ 1500 km (carte de la fiche 1).",
+"HBG (75 кГц, Швейцария) прекратила работу в конце 2011. Японских станций JJY (40 и 60 кГц) и американской WWVB (60 кГц) из Франции не слышно. Дальность длинных волн: примерно 1500 км (карта листа 1)."
+],
+"dff827986e9c": [
+"≈ π × (Ø int. - d) / d, d = diamètre du fil",
+"≈ π × (Ø внутр. - d) / d, d = диаметр провода"
+],
+"e01044ba29b7": [
+"4317,9 · 8503,9 · 12 789,9 · 17 146,4",
+"4317,9 · 8503,9 · 12 789,9 · 17 146,4"
+],
+"e0184adedf91": [
+"E",
+"E"
+],
+"e01c2a26f676": [
+"AM pour l'aviation, USB pour la BLU",
+"AM для авиации, USB для SSB"
+],
+"e02a7327b096": [
+"Rapport de position longue portée (détection par satellite)",
+"Дальний отчёт о позиции (обнаружение через спутник)"
+],
+"e02ed06cb719": [
+"Manuel Brass : NR7Y et contributeurs (CC BY-NC-SA 4.0)",
+"Руководство Brass: NR7Y и участники (CC BY-NC-SA 4.0)"
+],
+"e030ca99dec1": [
+"Un brin de λ/4 × 0,95 relié à l'âme d'une embase, quatre radiaux de même longueur que le brin (≈ λ/4) reliés à sa masse, inclinés à 45° vers le bas. L'antenne est <b>omnidirectionnelle</b>, de polarisation verticale, comme les fouets des radios portatives et des relais.",
+"Штырь λ/4 × 0,95, соединённый с центральной жилой гнезда, четыре радиала той же длины, что и штырь (≈ λ/4), соединённые с его массой и наклонённые на 45° вниз. Антенна <b>всенаправленная</b>, с вертикальной поляризацией, как штыри портативных раций и ретрансляторов."
+],
+"e0322ff725cd": [
+"Γ = 1/3 : ROS = 2,0",
+"Γ = 1/3: КСВ = 2,0"
+],
+"e0353efffd8d": [
+"Notes personnelles (stock de pièces récupérées, provenance, tests)",
+"Личные заметки (запас восстановленных деталей, происхождение, проверки)"
+],
+"e03f1d0bac5d": [
+"Sous ce badge, les pastilles donnent le <b>niveau</b> de la fiche, repris dans le sommaire : <font color='#2E9E4F'>●</font>○○ <b>débutant</b> (aucune connaissance nécessaire), <font color='#F29D12'>●●</font>○ <b>intermédiaire</b> (lire d'abord les fiches de base), <font color='#D63B2F'>●●●</font> <b>avancé</b> (soudure, électronique ou programmation). Pour débuter, suis les fiches vertes.",
+"Под этим значком отметки указывают <b>уровень</b> листа, приведённый в содержании: <font color='#2E9E4F'>●</font>○○ <b>начальный</b> (никаких знаний не нужно), <font color='#F29D12'>●●</font>○ <b>средний</b> (сначала прочитать базовые листы), <font color='#D63B2F'>●●●</font> <b>продвинутый</b> (пайка, электроника или программирование). Чтобы начать, следуй зелёным листам."
+],
+"e044e8195057": [
+"Radiosondes M10 et M20 (Meteomodem)",
+"Радиозонды M10 и M20 (Meteomodem)"
+],
+"e04c5025f6fd": [
+"QTH",
+"QTH"
+],
+"e05142d9ca8c": [
+"Puissance en dBm (0 dBm = 1 mW)",
+"Мощность в дБм (0 дБм = 1 мВт)"
+],
+"e056f789a12d": [
+"13 m",
+"13 m"
+],
+"e05b75c27eac": [
+"relevé le 20 novembre 2026",
+"записано 20 ноября 2026"
+],
+"e061414cd0d7": [
+"Quitte l'application",
+"Выходит из приложения"
+],
+"e0616dc6031f": [
+"Les stations",
+"Станции"
+],
+"e06b9cb44131": [
+"25. Roger",
+"25. Roger"
+],
+"e086f76859b1": [
+"Page des paramètres du scanner (F (#) pour l'aide), avec SKIP MEM et SKIPMEM TOL (±0 à 25 kHz).",
+"Страница параметров сканера (F (#) для справки), с SKIP MEM и SKIPMEM TOL (±0 - 25 кГц)."
+],
+"e08c266e5070": [
+"2125 Hz (mark) / 2295 Hz (space) pour 170 Hz de décalage",
+"2125 Гц (mark) / 2295 Гц (space) для сдвига 170 Гц"
+],
+"e098f38a2149": [
+"Tonalité d'appel (leader)",
+"Тон вызова (leader)"
+],
+"e09f52cd813c": [
+"400 - 406 MHz",
+"400 - 406 MHz"
+],
+"e09f69f9cf61": [
+"Identité seule (indicatif ou MMSI codé)",
+"Только идентификатор (позывной или закодированный MMSI)"
+],
+"e0a22c7a2acc": [
+"Dans le firmware Karina, la réception et l'émission sont ouvertes sur toutes les bandes (point 2.2). Sur une radio sans modification matérielle, on ne peut émettre sans risque de la griller que dans les plages annoncées par le fabricant : 136-174 MHz / 400-470 MHz.",
+"В прошивке Karina приём и передача открыты на всех диапазонах (пункт 2.2). На рации без аппаратной модификации передавать без риска её сжечь можно только в диапазонах, заявленных производителем: 136-174 МГц / 400-470 МГц."
+],
+"e0a35ec4d2a0": [
+"Espacement",
+"Промежуток"
+],
+"e0b504ffb38c": [
+"404 mm",
+"404 mm"
+],
+"e0bea693407c": [
+"125 à 2000 Hz",
+"125 - 2000 Гц"
+],
+"e0c1ba56ab02": [
+"<a href=\"#35\" color=\"#1A5FB4\"><u>35</u></a>",
+"<a href=\"#35\" color=\"#1A5FB4\"><u>35</u></a>"
+],
+"e0c3735c4764": [
+"63 (25 %)",
+"63 (25 %)"
+],
+"e0c3b728b033": [
+"Flashe la 3.6.3 ; les applications FM et Search de la 3.6.0 restent valables. Les très anciennes applications GOGUFW (API expérimentales 4 à 9, avant la 3.3.1) sont refusées. Image de 120 604 / 120 832 octets. Sauvegarde avec CHIRP avant la mise à jour.",
+"Прошей 3.6.3; FM-приложения и Search из 3.6.0 остаются действительными. Очень старые приложения GOGUFW (экспериментальные API 4 - 9, до 3.3.1) отклоняются. Образ 120 604 / 120 832 байта. Сохрани копию через CHIRP перед обновлением."
+],
+"e0d2af9209ed": [
+"3V3",
+"3V3"
+],
+"e0d3a19c9324": [
+"Le Cardputer n'a qu'un port USB-C : il ne peut pas rester branché à l'ordinateur pendant qu'il pilote la radio.",
+"У Cardputer только один порт USB-C: он не может оставаться подключённым к компьютеру, пока управляет рацией."
+],
+"e0e24a10a43c": [
+"Largeur du canal d'émission (origine = 1280) (conseillé entre 1200 et 1450, par défaut = 1400).",
+"Ширина канала передачи (оригинал = 1280) (рекомендуется между 1200 и 1450, по умолчанию = 1400)."
+],
+"e0f9b8e38119": [
+"50 kHz",
+"50 kHz"
+],
+"e0fbac7b3270": [
+"Les modules « allume-cigare » prêts à l'emploi sont les plus sûrs ; vérifie la plage d'entrée (9 à 30 V)",
+"Готовые модули для «прикуривателя» самые безопасные; проверь диапазон входа (9 - 30 В)"
+],
+"e0fec4350b69": [
+"3. Station sol et centre de contrôle",
+"3. Наземная станция и центр управления"
+],
+"e10e9572d188": [
+"Avec GPS : quelques dizaines de mètres. Sans GPS : effet Doppler, quelques km",
+"С GPS: несколько десятков метров. Без GPS: эффект Доплера, несколько км"
+],
+"e1128b0ac0c0": [
+"À peine : une grande boucle, loin du secteur",
+"Едва: большая рамка, вдали от сети"
+],
+"e1137d3ca6ca": [
+"BusyCL",
+"BusyCL"
+],
+"e114c448f4ab": [
+"105",
+"105"
+],
+"e1172c563070": [
+"Manuel GOGUFW : Gogu-Qs (Apache 2.0)",
+"Руководство GOGUFW: Gogu-Qs (Apache 2.0)"
+],
+"e11a9447a682": [
+"PD120",
+"PD120"
+],
+"e124e033181e": [
+"Pourquoi flasher la radio ?",
+"Зачем прошивать рацию?"
+],
+"e131cfef25ab": [
+"±10° jusqu'à 25 NM, ±35° jusqu'à 17 NM",
+"±10° до 25 NM, ±35° до 17 NM"
+],
+"e1472010c659": [
+"Champ",
+"Поле"
+],
+"e14c0ecf3d6e": [
+"<b>Vérifie</b> : rebranche LOAD, l'abaque doit montrer un point au centre et le ROS 1,0 ; avec SHORT, un point à gauche ; avec OPEN, un point à droite.",
+"<b>Проверь</b>: снова подключи LOAD, диаграмма должна показать точку в центре и КСВ 1,0; с SHORT — точку слева; с OPEN — точку справа."
+],
+"e154a928b45d": [
+"Beacon (émission)",
+"Beacon (передача)"
+],
+"e155b84fc292": [
+"<b>5. Choisir la radio</b> : dans la liste des modèles, un nouveau modèle correspondant au pilote apparaît ; sélectionne-le, puis télécharge la radio. Le chargement est à refaire à chaque démarrage (à vérifier selon la version).",
+"<b>5. Выбрать рацию</b>: в списке моделей появляется новая модель, соответствующая драйверу; выбери её, затем загрузи данные с рации. Загрузку драйвера нужно повторять при каждом запуске (проверь в зависимости от версии)."
+],
+"e158b0e64f1b": [
+"Le signal « Wow! » (15 août 1977)",
+"Сигнал «Wow!» (15 августа 1977)"
+],
+"e1641cd0910b": [
+"Radio qui ne démarre plus après un flashage",
+"Рация больше не запускается после прошивки"
+],
+"e16b61ecf22b": [
+"<b><font name=\"DVM\">t</font></b> <font size=\"5.6\" color=\"#6B6B7B\">116</font>",
+"<b><font name=\"DVM\">t</font></b> <font size=\"5.6\" color=\"#6B6B7B\">116</font>"
+],
+"e16df27d6125": [
+"Tonalité du signal reçu (1 : renforce les graves ; 2 et 3 : réduisent les graves et renforcent les aigus ; 3 optimal).",
+"Тембр принятого сигнала (1: усиливает низкие; 2 и 3: уменьшают низкие и усиливают высокие; 3 оптимальное)."
+],
+"e17508fd08b9": [
+"LoRa, Meshtastic, MeshCore",
+"LoRa, Meshtastic, MeshCore"
+],
+"e1766b362d09": [
+"Entrées du manipulateur (CWkin)",
+"Входы манипулятора (CWkin)"
+],
+"e17b196ddcde": [
+"Modèle et capacité de la batterie (UV-K1 / UV-K5).",
+"Модель и ёмкость батареи (UV-K1 / UV-K5)."
+],
+"e17ba0d5ca88": [
+"<b>Fonctions personnalisées de [FN1] et [FN2].</b> Elles ne se changent que par logiciel (par exemple CHIRP), pas depuis le menu de la radio. Au choix : NONE non défini ; POWER puissance ; SCAN scan ; FM RADIO radio FM ; FLASH LIGHT lampe ; MONITOR silencieux coupé ; VOX émission par la voix ; 1750 Hz émission du ton 1750 Hz.",
+"<b>Пользовательские функции [FN1] и [FN2].</b> Их меняют только программно (например, CHIRP), а не из меню рации. На выбор: NONE не задано; POWER мощность; SCAN сканирование; FM RADIO FM-радио; FLASH LIGHT фонарик; MONITOR squelch выключен; VOX передача голосом; 1750 Hz передача тона 1750 Гц."
+],
+"e17f5b7c3a30": [
+"Tores et bobines : lequel pour quel besoin",
+"Тороиды и катушки: какой для чего"
+],
+"e17fb1799613": [
+"<b>Fonctions à ne pas utiliser</b> : brouilleur analogique, balises automatiques et « randomiseur » de fréquence : voir L02, point 4.",
+"<b>Функции, которыми не нужно пользоваться</b>: аналоговый скремблер, автоматические маяки и «рандомизатор» частоты: см. L02, пункт 4."
+],
+"e1829fa1778d": [
+"Indicatif",
+"Позывной"
+],
+"e188c0b8807d": [
+"Série ou USB",
+"Последовательный или USB"
+],
+"e18c18c0e748": [
+"Le pont (à gauche) et les tensions (à droite) : 12 V alternatifs, puis le pont (crête moins 1,4 V), puis le lissage par 4700 µF avec 1 A tiré : il reste environ 2 V d'ondulation.",
+"Мост (слева) и напряжения (справа): 12 В переменного, затем мост (пик минус 1,4 В), затем сглаживание 4700 мкФ при потреблении 1 А: остаётся примерно 2 В пульсаций."
+],
+"e1974a68e2f0": [
+"Décapeur thermique, perceuse et forets de 1 mm, NanoVNA (fiche 64)",
+"Термовоздушный фен, дрель и свёрла 1 мм, NanoVNA (лист 64)"
+],
+"e199a58f5fa8": [
+"518 kHz (anglais, international) ; 490 kHz (langue nationale) ; 4209,5 kHz (HF, transmissions complémentaires)",
+"518 кГц (на английском, международный); 490 кГц (на национальном языке); 4209,5 кГц (HF, дополнительные передачи)"
+],
+"e19f8bc5a255": [
+"TV amateur 420-432 · signaux faibles 432,000-432,400 · balises 432,300-432,420 · satellites 435-438 · le reste en option locale",
+"Любительское ТВ 420-432 · слабые сигналы 432,000-432,400 · маяки 432,300-432,420 · спутники 435-438 · остальное — местная опция"
+],
+"e19fda4270b3": [
+"<b>V76</b> (15 novembre 2026), manuel V72. Variante <b>V77 SPOC</b> (18 novembre 2026, fichier f4hwn.spoc1k.v77.bin) : le spectre est remplacé par un <b>balayage POCSAG</b>. Crée une liste de balayage nommée POCSAG avec jusqu'à 20 canaux : la radio les balaie et décode le POCSAG dès qu'une porteuse apparaît (fiche 46). Décodeur FLEX en préparation. Multiboot compatible Fusion : 5 emplacements, chacun avec son profil de réglages.",
+"<b>V76</b> (15 ноября 2026), руководство V72. Вариант <b>V77 SPOC</b> (18 ноября 2026, файл f4hwn.spoc1k.v77.bin): спектр заменён на <b>сканирование POCSAG</b>. Создай список сканирования с названием POCSAG до 20 каналов: рация сканирует их и декодирует POCSAG, как только появляется несущая (лист 46). Декодер FLEX готовится. Multiboot, совместимый с Fusion: 5 слотов, каждый со своим профилем настроек."
+],
+"e1a0e85d5163": [
+"Petit écran OLED transparent en Grove",
+"Маленький прозрачный OLED-экран на Grove"
+],
+"e1ad68f62cd5": [
+"<font name=\"DVM\">xD</font>",
+"<font name=\"DVM\">xD</font>"
+],
+"e1aec6d4d458": [
+"Brochage des câbles de programmation type Baofeng / Kenwood : guides de câbles de miklor.com (Technical Section, Programming Cable) et de CHIRP (CableGuide) ; les câbles vendus pour l'UV-K5 utilisent la même prise. Texte et schéma faits pour ce guide.",
+"Распиновка кабелей программирования типа Baofeng / Kenwood: руководства по кабелям miklor.com (Technical Section, Programming Cable) и CHIRP (CableGuide); кабели, продаваемые для UV-K5, используют то же гнездо. Текст и схема сделаны для этого руководства."
+],
+"e1b33f092aed": [
+"La Quansheng UV-K5 et ses variantes ne sont pas des appareils de mesure de laboratoire. Le niveau du signal vient de l'échelle du S-mètre et peut différer des valeurs mesurées par d'autres appareils !!! Une partie de l'échelle est une zone instable (action de la CAG). Pour un essai stable, il est conseillé de régler une faible puissance et de garder de la distance entre les radios.",
+"Quansheng UV-K5 и её варианты не являются лабораторными измерительными приборами. Уровень сигнала берётся со шкалы S-метра и может отличаться от значений, измеренных другими приборами!!! Часть шкалы — нестабильная зона (действие АРУ). Для стабильной проверки советуют задать малую мощность и держать расстояние между рациями."
+],
+"e1b82d3219d6": [
+"Reçoit la télémétrie Horus Binary (4FSK) des ballons stratosphériques amateurs : position, altitude, synchro et CRC (fiche 22).",
+"Принимает телеметрию Horus Binary (4FSK) любительских стратосферных шаров: позиция, высота, синхронизация и CRC (лист 22)."
+],
+"e1bbd4603820": [
+"Port Iambic *",
+"Port Iambic *"
+],
+"e1be4403cef5": [
+"Chargeur-testeur, wattmètre USB",
+"Зарядное устройство-тестер, USB-ваттметр"
+],
+"e1d67a28c662": [
+"Câble",
+"Кабель"
+],
+"e1dd4b3c273a": [
+"Savoir ce que j'entends",
+"Знать, что я слышу"
+],
+"e1ddd68760a0": [
+"Selcall CCIR",
+"Selcall CCIR"
+],
+"e1e0e3698f4f": [
+"VOR : radiophare omnidirectionnel",
+"VOR: всенаправленный радиомаяк"
+],
+"e1f5a75c6656": [
+"Propagation aurorale (Au)",
+"Авроральное распространение (Au)"
+],
+"e1f67560a9a4": [
+"Valeur du décalage de la fréquence d'émission.",
+"Значение сдвига частоты передачи."
+],
+"e1fe47dbacbc": [
+"Outils",
+"Инструменты"
+],
+"e1ffb0e1372d": [
+"valeurs usuelles",
+"обычные значения"
+],
+"e214b8a29923": [
+"Document",
+"Документ"
+],
+"e2154fea5da2": [
+"212",
+"212"
+],
+"e2192b531d66": [
+"Répétition",
+"Повтор"
+],
+"e21fb114c841": [
+"Automatic Link Establishment : des stations qui se cherchent sur plusieurs fréquences et gazouillent pour se trouver",
+"Automatic Link Establishment: станции, которые ищут друг друга на нескольких частотах и щебечут, чтобы найтись"
+],
+"e222dd5ab4c9": [
+"DTMF, appel sélectif à touches",
+"DTMF, избирательный вызов клавишами"
+],
+"e22750c4114e": [
+"−10 Hz / +10 Hz",
+"−10 Hz / +10 Hz"
+],
+"e227dd1f82b8": [
+"Le DTMF n'est jamais reconnu",
+"DTMF никогда не распознаётся"
+],
+"e234e57ca27c": [
+"TNT (UHF)",
+"Цифровое ТВ (UHF)"
+],
+"e23572fd1ed7": [
+"-63",
+"-63"
+],
+"e238b210546c": [
+"Le deuxième « 1 » devient E",
+"Вторая «1» становится E"
+],
+"e23ade2a0a66": [
+"Rédaction / brouillon",
+"Написание / черновик"
+],
+"e2415cb7f63d": [
+"W",
+"W"
+],
+"e2443f11f9bf": [
+"Notes personnelles (sursauts, sifflements, observations)",
+"Личные заметки (всплески, свисты, наблюдения)"
+],
+"e247716d37a4": [
+"1900 Hz",
+"1900 Hz"
+],
+"e253575edeb1": [
+"les deux tons de modulation",
+"два тона модуляции"
+],
+"e263b90fdf4b": [
+"Lima",
+"Lima"
+],
+"e26df757fa6d": [
+"RDS, mais pas au Japon",
+"RDS, но не в Японии"
+],
+"e27747390406": [
+"Mike Chepponis (K3MC) et Phil Karn (KA9Q)",
+"Mike Chepponis (K3MC) и Phil Karn (KA9Q)"
+],
+"e2792460ecba": [
+"Un bloc plein d'environ 3 kHz, centré sur 1800 Hz ; un « brrr » continu",
+"Сплошной блок около 3 кГц с центром на 1800 Гц; непрерывное «бррр»"
+],
+"e27b73f244e6": [
+"Raccourci",
+"Сокращение"
+],
+"e27d4fa793bb": [
+"Morse, alphabet, codes Q et CB, préfixes",
+"Морзянка, алфавит, Q-коды и коды CB, префиксы"
+],
+"e286b2b399f5": [
+"396 mm",
+"396 mm"
+],
+"e28b313ef3a5": [
+"<b>6. Souder la carte.</b> Aligne-la sur les pastilles du BK1080 et soude tous les points du tableau ; fils les plus courts possible (les parasites HF y entrent). Sur la carte B, vérifie que la pastille la plus à droite du bouton de volume ne touche pas la masse au-dessus : sinon plus de son, ni au haut-parleur ni en Bluetooth.",
+"<b>6. Припаять плату.</b> Выровняй её по площадкам BK1080 и припаяй все точки таблицы; провода как можно короче (через них заходят HF-помехи). На плате B проверь, что самая правая площадка у регулятора громкости не касается массы над ней: иначе звука нет ни в громкоговорителе, ни в Bluetooth."
+],
+"e29142e1a868": [
+"Messages texte avions-sol en VHF : liaisons, modulation, trame, réception",
+"Текстовые сообщения самолёт-земля в VHF: каналы связи, модуляция, кадр, приём"
+],
+"e2986c0bb81f": [
+"radioamateurs",
+"радиолюбители"
 ]
 }
