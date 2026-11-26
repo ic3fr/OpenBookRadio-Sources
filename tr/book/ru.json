@@ -1318,5 +1318,445 @@
 "07afe2d0c280": [
 "<b>Décodeurs</b> : YADD (Yet Another DSC Decoder) et MultiPSK sous Windows ; pour un décodeur maison, même approche que pour NAVTEX : détection FSK, synchro sur le dot pattern, vote DX / RX, vérification des 3 bits de contrôle. À vérifier : disponibilité de ces logiciels.",
 "<b>Декодеры</b>: YADD (Yet Another DSC Decoder) и MultiPSK под Windows; для самодельного декодера тот же подход, что и для NAVTEX: обнаружение FSK, синхронизация по dot pattern, голосование DX / RX, проверка 3 контрольных битов. Проверить: доступность этих программ."
+],
+"07b5cf8fc728": [
+"OFDM ou 4FSK",
+"OFDM или 4FSK"
+],
+"07b85076f0ca": [
+"Pression",
+"Давление"
+],
+"07b8c259e9a8": [
+"SITOR-B, 7 éléments",
+"SITOR-B, 7 элементов"
+],
+"07bbc0e52948": [
+"IOio (EA4CYQ)",
+"IOio (EA4CYQ)"
+],
+"07bbdf8dfcc1": [
+"AIS et ATIS",
+"AIS и ATIS"
+],
+"07be53f7654d": [
+"<b>1.</b> MAYDAY trois fois, puis « ICI » et ton nom ou indicatif trois fois, puis MAYDAY et ton nom une fois.",
+"<b>1.</b> MAYDAY трижды, затем «ЗДЕСЬ» и твоё имя или позывной трижды, затем MAYDAY и твоё имя один раз."
+],
+"07c3692283a8": [
+"VOR",
+"VOR"
+],
+"07c66ddb4f8d": [
+"Version 868 MHz souvent vendue en Europe : vérifier le modèle",
+"В Европе часто продают версию на 868 МГц: проверь модель"
+],
+"07cdb4720792": [
+"EA",
+"EA"
+],
+"07d1db387955": [
+"14 300 (secours mondial)",
+"14 300 (мировая аварийная связь)"
+],
+"07d2dbf864f2": [
+"Comment l'écouter",
+"Как это слушать"
+],
+"07daa8275aa2": [
+"-83",
+"-83"
+],
+"07e149bdf8ae": [
+"SubGHz Read (application des utilisateurs)",
+"SubGHz Read (пользовательское приложение)"
+],
+"07ed4a294031": [
+"QSSTV",
+"QSSTV"
+],
+"07f24c146c9c": [
+"Oscar",
+"Oscar"
+],
+"07f428dfe4fc": [
+"Cette modification demande de la soudure de précision et le démontage de la radio. Il faut des outils professionnels (perceuse à main, station à air chaud, fer à souder, tournevis…) et une certaine habileté. Une expérience de base de la soudure de circuits et du démontage est conseillée : une mauvaise manipulation peut endommager l'appareil pour toujours.",
+"Эта модификация требует точной пайки и разборки рации. Нужны профессиональные инструменты (ручная дрель, термовоздушная станция, паяльник, отвёртки…) и определённая сноровка. Желателен базовый опыт пайки плат и разборки: неправильные действия могут навсегда повредить устройство."
+],
+"07f546df9546": [
+"À grande vitesse et à vide, la dynamo peut dépasser 20 V : ajoute une diode de protection TVS de 24 V en parallèle sur le condensateur.",
+"На большой скорости и без нагрузки динамо может превысить 20 В: добавь защитный TVS-диод на 24 В параллельно конденсатору."
+],
+"07fb25b80f61": [
+"Canaux 36 à 64, 20 à 160 MHz de large",
+"Каналы 36 - 64, ширина 20 - 160 МГц"
+],
+"08010b080e7f": [
+"~100 à 150 g",
+"~100 - 150 г"
+],
+"0804434df3ee": [
+"L'analyse du rythme (DEMON) compte les pales et les tours : elle reconnaît le navire",
+"Анализ ритма (DEMON) считает лопасти и обороты: он распознаёт судно"
+],
+"080c8f27e227": [
+"Filtres, câbles, chokes, atténuateurs",
+"Фильтры, кабели, дроссели, аттенюаторы"
+],
+"080d4cb3041b": [
+"Mode / remarque",
+"Режим / примечание"
+],
+"08165d3391d2": [
+"WWVB (États-Unis)",
+"WWVB (США)"
+],
+"08210e648d21": [
+"En bref",
+"Кратко"
+],
+"08219569b52c": [
+"<b>Amplificateur audio</b> : deux étages à transistors (2N3904 puis 2N2222) ; un LM386 simplifie le montage si tu acceptes un circuit intégré.",
+"<b>Аудиоусилитель</b>: два каскада на транзисторах (2N3904, затем 2N2222); LM386 упрощает схему, если ты согласен на микросхему."
+],
+"0824c50172ee": [
+"Si4732 en USB, audio vers PC ou smartphone",
+"Si4732 в USB, аудио на ПК или смартфон"
+],
+"0824f455c0a0": [
+"niveaux · OFF / ON",
+"уровни · OFF / ON"
+],
+"082789ac50ce": [
+"Écoute avec l'UV-K1 / UV-K5 V3 en région 2 ou 3",
+"Прослушивание с UV-K1 / UV-K5 V3 в регионе 2 или 3"
+],
+"082881e2a87f": [
+"Marron",
+"Коричневый"
+],
+"082b8d3a9e64": [
+"LCD couleur piloté par un ST7789 ou un GC9307 selon les lots",
+"Цветной LCD под управлением ST7789 или GC9307 в зависимости от партии"
+],
+"0831da7e75d5": [
+"<b>La courbe bouge quand tu touches le câble</b> : du courant circule sur la gaine. Ajoute un choke au point d'alimentation (fiche DIY02).",
+"<b>Кривая меняется, когда трогаешь кабель</b>: ток течёт по оплётке. Добавь дроссель в точке питания (лист DIY02)."
+],
+"083270ee41b6": [
+"Non écoutable",
+"Не прослушивается"
+],
+"0835610eae56": [
+"VFO (canaux seulement) ou ALL (tout)",
+"VFO (только каналы) или ALL (всё)"
+],
+"083b256e2e4f": [
+"5. Fais tes changements, puis <b>Radio → Upload to radio</b>.",
+"5. Внеси изменения, затем <b>Radio → Upload to radio</b>."
+],
+"0856463879ab": [
+"Carte 868 MHz (Europe) ; 433 MHz possible",
+"Плата 868 МГц (Европа); возможна 433 МГц"
+],
+"085708580d36": [
+"VLF (stations des marines)",
+"VLF (станции военно-морских сил)"
+],
+"0859d6a08180": [
+"texte max. par bloc",
+"макс. текст на блок"
+],
+"085d6a517de2": [
+"Bandes utilisables",
+"Пригодные диапазоны"
+],
+"085d9fdd1f82": [
+"fusion-community : SMS for fun 2.3 (messages texte entre radios). Falcon 4.0.0 republié : dans le menu des applications, le numéro choisit directement l'application. Pack de Dim0s : Falcon 4.0.0 et SMS for fun. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw",
+"fusion-community: SMS for fun 2.3 (текстовые сообщения между рациями). Falcon 4.0.0 переиздан: в меню приложений номер сразу выбирает приложение. Пакет Dim0s: Falcon 4.0.0 и SMS for fun. Ничего нового для UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina, deltafw"
+],
+"086e894abe76": [
+"2110",
+"2110"
+],
+"08730a44a219": [
+"<b>Éruption solaire vue en VLF (SID)</b> : une éruption ionise d'un coup la couche D, de jour. Le signal d'un émetteur VLF lointain (par exemple DHO38 sur 23,4 kHz en Allemagne, ou GQD sur 19,6 kHz au Royaume-Uni) monte ou baisse brusquement pendant quelques dizaines de minutes. Un enregistrement de sa force sur la journée suffit à repérer les éruptions (moniteurs SID de l'université Stanford et de l'AAVSO).",
+"<b>Солнечная вспышка в VLF (SID)</b>: вспышка внезапно ионизирует слой D днём. Сигнал далёкого VLF-передатчика (например, DHO38 на 23,4 кГц в Германии или GQD на 19,6 кГц в Великобритании) резко растёт или падает на несколько десятков минут. Записи его силы в течение дня достаточно, чтобы заметить вспышки (SID-мониторы Стэнфордского университета и AAVSO)."
+],
+"087c9832d661": [
+"Whiskey",
+"Whiskey"
+],
+"088390018c7a": [
+"Un filtre gaussien (BT = 0,4) arrondit les transitions : le spectre reste assez étroit pour tenir dans un canal de 25 kHz, au prix d'un léger chevauchement entre bits consécutifs.",
+"Гауссов фильтр (BT = 0,4) сглаживает переходы: спектр остаётся достаточно узким, чтобы уместиться в канал 25 кГц, ценой лёгкого перекрытия соседних битов."
+],
+"0884e4822df9": [
+"Ouvre Messenger avec <b>F + MENU</b>, ou affecte <b>MESSENGER</b> à une touche latérale. Cette action est une bascule : utilise-la de nouveau sur l'écran d'accueil de Messenger pour revenir à la radio.",
+"Открой Messenger через <b>F + MENU</b> или назначь <b>MESSENGER</b> боковой клавише. Это действие — переключатель: примени его снова на главном экране Messenger, чтобы вернуться к радио."
+],
+"08897b8c98bf": [
+"Dipôle demi-onde",
+"Полуволновый диполь"
+],
+"08936d1bd0fe": [
+"Échelle verticale dbMax, position de la fenêtre, pas de déplacement UP / DOWN, modulation, rétroéclairage, liste des fréquences exclues, valeurs LNAs / LNA / PGA",
+"Вертикальная шкала dbMax, положение окна, шаг сдвига UP / DOWN, модуляция, подсветка, список исключённых частот, значения LNAs / LNA / PGA"
+],
+"0895770ae347": [
+"Tu fixes le seuil toi-même avec * / F (pas de 1 dB) et l'échelle verticale (dbMax) avec 3 / 9",
+"Порог задаёшь сам через * / F (шаг 1 дБ), а вертикальную шкалу (dbMax) через 3 / 9"
+],
+"089b1b20ebe1": [
+"<font size=\"6\">LF</font> <font size=\"5.6\" color=\"#6B6B7B\">10</font>",
+"<font size=\"6\">LF</font> <font size=\"5.6\" color=\"#6B6B7B\">10</font>"
+],
+"089e94bf8ffe": [
+"10110",
+"10110"
+],
+"08a662bdad92": [
+"GOGUFW 3.6.0 expose le contrat officiel de F4HWN ABI 1 / API 4, qui ne fait qu'ajouter des services à la suite : accès aux canaux mémoire et sélection d'une mémoire, puissance d'émission par application, emplacement du service de position GPS. Les services propres à GOGUFW utilisent APP_CAP_GOGU_EXT et une table d'extension versionnée à part. GOGUFW 3.6.3 fait passer cette extension au niveau 5, avec une cible de réception AM privée et non enregistrée, utilisée par ACARS RX 0.2. Cela remplace la disposition expérimentale API 4 à 9 : les anciennes applications GOGUFW compilées pour elle ne sont pas compatibles. Les applications compilées pour le préfixe officiel API 3 de GOGUFW 3.3.1 à 3.3.5 restent compatibles avec la 3.6.3 et n'ont pas besoin d'être réinstallées pour une mise à jour du firmware seul. Les applications officielles API 3 fonctionnent quand les capacités résidentes qu'elles déclarent sont disponibles ; Beam n'est toujours pas pris en charge.",
+"GOGUFW 3.6.0 открывает официальный контракт F4HWN ABI 1 / API 4, который только добавляет сервисы в конец: доступ к каналам памяти и выбор ячейки, мощность передачи для каждого приложения, место сервиса GPS-позиции. Собственные сервисы GOGUFW используют APP_CAP_GOGU_EXT и отдельную версионированную таблицу расширений. GOGUFW 3.6.3 переводит это расширение на уровень 5, с частной и не сохраняемой целью приёма AM, которую использует ACARS RX 0.2. Это заменяет экспериментальное расположение API 4 - 9: старые приложения GOGUFW, скомпилированные под него, несовместимы. Приложения, скомпилированные под официальный префикс API 3 в GOGUFW 3.3.1 - 3.3.5, остаются совместимыми с 3.6.3, и их не нужно переустанавливать при обновлении только прошивки. Официальные приложения API 3 работают, когда доступны резидентные возможности, которые они заявляют; Beam по-прежнему не поддерживается."
+],
+"08a6790631d6": [
+"868,3 MHz",
+"868,3 MHz"
+],
+"08a914cde050": [
+"O",
+"O"
+],
+"08aa964a0f69": [
+"Les ondes radio en bref",
+"Радиоволны кратко"
+],
+"08ad4a1f1326": [
+"Température, humidité relative",
+"Температура, относительная влажность"
+],
+"08ade9e0049a": [
+"L4",
+"L4"
+],
+"08b1bd4d8823": [
+"Délai avant le verrouillage du clavier.",
+"Задержка перед блокировкой клавиатуры."
+],
+"08b96a0056b2": [
+"<b>Émission</b> : elle exige un indicatif (examen ANFR). Pour écouter, l'UV-K1 couvre le VHF/UHF en FM et la HF avec son Si4732 (fiche K05).",
+"<b>Передача</b>: нужен позывной (экзамен ANFR, во Франции). Для прослушивания UV-K1 охватывает VHF/UHF в FM и HF со своим Si4732 (лист K05)."
+],
+"08baf5f1dd63": [
+"<b>Fonction CANAL = PRÉRÉGLAGE</b> : mets la fréquence de fin dans offset, règle shift sur scn (sens du scan) et ajoute le canal à la liste de scan voulue. Pendant le scan en mode canaux, en arrivant sur ce canal, la radio fait un scan supplémentaire dans les limites de ce réglage.",
+"<b>Функция КАНАЛ = ПРЕСЕТ</b>: впиши конечную частоту в offset, установи shift на scn (направление сканирования) и добавь канал в нужный список сканирования. При сканировании в режиме каналов, дойдя до этого канала, рация выполняет дополнительное сканирование в пределах этой настройки."
+],
+"08be2039f42b": [
+"SetRxA",
+"SetRxA"
+],
+"08bf332c8d41": [
+"MENU : saisir F0 et la vitesse",
+"MENU: ввести F0 и скорость"
+],
+"08d12f222fda": [
+"Bien reçu",
+"Хорошо принято"
+],
+"08dee42476b8": [
+"F1Long",
+"F1Long"
+],
+"08e2080b9e99": [
+"Firmware Falcon",
+"Прошивка Falcon"
+],
+"08e8899dbdaa": [
+"Relais WIDE2-1 : le bit de poids faible à 1 marque la fin des adresses",
+"Ретранслятор WIDE2-1: младший бит, равный 1, обозначает конец адресов"
+],
+"08edc3f3eca3": [
+"CHIRP : Dan Smith (KK7DS)",
+"CHIRP: Dan Smith (KK7DS)"
+],
+"090635adf4f5": [
+"TNC logiciel : carte son vers KISS (TCP, pseudo-terminal, série), iGate et digipeater APRS",
+"Программный TNC: звуковая карта в KISS (TCP, псевдотерминал, последовательный порт), iGate и digipeater APRS"
+],
+"0912f2082186": [
+"<b>Précision</b> : de quelques mètres avec un récepteur simple, mieux avec plusieurs constellations et deux fréquences. L'heure est précise à quelques dizaines de nanosecondes : c'est elle qui synchronise les réseaux, les radiosondes et les horloges.",
+"<b>Точность</b>: несколько метров с простым приёмником, лучше с несколькими группировками и двумя частотами. Время точное до нескольких десятков наносекунд: именно оно синхронизирует сети, радиозонды и часы."
+],
+"091385be99b4": [
+">",
+">"
+],
+"091d039b02dd": [
+"662",
+"662"
+],
+"091e8dc6ec50": [
+"VHF marine, AIS, 2 m",
+"Морской VHF, AIS, 2 м"
+],
+"091ebf82ab69": [
+"Les ressources n'ont pas été écrites : radio allumée normalement, même .bin, Install firmware assets",
+"Ресурсы не записались: рация включена обычным образом, тот же .bin, Install firmware assets"
+],
+"0925dae4728f": [
+"00011",
+"00011"
+],
+"093aef439151": [
+"notice traduite",
+"переведённая инструкция"
+],
+"09402a45785b": [
+"V1.35.1D · dans le pack depuis le 31 octobre 2026",
+"V1.35.1D · в пакете с 31 октября 2026"
+],
+"0940929ab01e": [
+"AE 92 88 8A 64 40 63",
+"AE 92 88 8A 64 40 63"
+],
+"094d171e199f": [
+"<b>Retirer les résistances audio</b> : au fer à souder, retire les <b>deux résistances audio</b> de la photo de la V1.2B (<b>⚡</b> attention au condensateur vertical juste en dessous : s'il est abîmé, il n'y a plus de son).",
+"<b>Снять аудиорезисторы</b>: паяльником сними <b>два аудиорезистора</b> с фото V1.2B (<b>⚡</b> осторожно с вертикальным конденсатором сразу под ними: если его повредить, звука больше не будет)."
+],
+"095cc4533b55": [
+"ATS Mini, firmwares ATS Mini",
+"ATS Mini, прошивки ATS Mini"
+],
+"095f2280bef2": [
+"8 huitièmes (couvert)",
+"8 октантов (сплошная облачность)"
+],
+"095f836fd836": [
+"<b>Le signal.</b> L'onde de choc d'une éjection de masse coronale fait émettre le plasma de plus en plus bas, lentement, souvent en deux bandes (la fondamentale et son double). <b>Waterfall.</b> Deux bandes de bruit parallèles qui descendent doucement pendant plusieurs minutes. À comparer avec les sursauts de type III, beaucoup plus rapides (fiche 49).",
+"<b>Сигнал.</b> Ударная волна коронального выброса массы заставляет плазму излучать всё ниже, медленно, часто в двух полосах (основная и удвоенная). <b>Водопад.</b> Две параллельные полосы шума, медленно спускающиеся в течение нескольких минут. Сравни со всплесками III типа, гораздо более быстрыми (лист 49)."
+],
+"096fe607a219": [
+"Ton ou code différent de celui de l'émetteur",
+"Тон или код отличается от передатчика"
+],
+"09716c44992b": [
+"USB",
+"USB"
+],
+"0978ca4dbea6": [
+"Dan Smith (KK7DS)",
+"Dan Smith (KK7DS)"
+],
+"09796c51d8c0": [
+"60 lignes x 80 ms = 4,8 s",
+"60 строк x 80 мс = 4,8 с"
+],
+"09809317c6a7": [
+"Raccords",
+"Соединители"
+],
+"0980deb2f6b7": [
+"Saisit la fréquence ou le décalage, jusqu'à 5 décimales.",
+"Вводит частоту или сдвиг, до 5 знаков после запятой."
+],
+"0981287356c8": [
+"Heure UTC et heure de Chine.",
+"Время UTC и китайское время."
+],
+"09857de05f52": [
+"Économie de batterie : OFF, 1:1, 1:2, 1:4, 1:8.",
+"Экономия батареи: OFF, 1:1, 1:2, 1:4, 1:8."
+],
+"09920c9bdec2": [
+"Liste de surveillance (Scanlist Monitor) : choisis jusqu'à 20 canaux à surveiller, n'importe où dans les canaux.",
+"Список наблюдения (Scanlist Monitor): выбери до 20 каналов для наблюдения, где угодно среди каналов."
+],
+"09949a5e34c5": [
+"Unun 49:1 pour fil demi-onde (EFHW)",
+"Унун 49:1 для полуволнового провода (EFHW)"
+],
+"0996ff08c75f": [
+"576 (standard, ~1810 points par ligne) ou 288",
+"576 (стандарт, ~1810 точек на строку) или 288"
+],
+"09a38fda7876": [
+"Quantité",
+"Количество"
+],
+"09a6bef228e6": [
+"SelCall",
+"SelCall"
+],
+"09a850c739a2": [
+"Retour au SCAN ou au SPECTRE.",
+"Возврат к SCAN или SPECTRE."
+],
+"09aa5e25fd78": [
+"51,8 cm",
+"51,8 cm"
+],
+"09ac0850fea4": [
+"<b>Décoder</b> : à l'oreille, un double « bip-bip » grave puis aigu ; logiciels de décodage des tonalités (MultiPSK, ou un simple affichage de spectre). Ne pas confondre avec le <b>Selcall</b> CCIR des radios professionnelles (fiche 34), qui envoie ses tonalités une à une.",
+"<b>Декодировать</b>: на слух двойное «бип-бип», сначала низкое, затем высокое; программы декодирования тонов (MultiPSK или простое отображение спектра). Не путать с CCIR <b>Selcall</b> профессиональных раций (лист 34), который отправляет тоны по одному."
+],
+"09acd3bc92d3": [
+"Radionavigation en VHF : atterrissage ILS (localizer, glide, DDM, marqueurs) et radiophare VOR",
+"Радионавигация в VHF: посадка ILS (localizer, glide, DDM, маркеры) и радиомаяк VOR"
+],
+"09acfe5c8cab": [
+"<font name=\"DVM\">x6</font>",
+"<font name=\"DVM\">x6</font>"
+],
+"09afe1fad2c3": [
+"QFH (hélice quadrifilaire)",
+"QFH (квадрифилярная спираль)"
+],
+"09b1428b52a7": [
+"HF : USB au-dessus de 10 MHz, LSB en dessous ; une dérive de fréquence penche l'image, accorde finement.",
+"HF: USB выше 10 МГц, LSB ниже; дрейф частоты наклоняет изображение, точно подстрой."
+],
+"09c1263580c3": [
+"Annexe UV-K1 / UV-K5 V3 : fiches K01 à K15, K17 et K18",
+"Приложение UV-K1 / UV-K5 V3: листы K01 - K15, K17 и K18"
+],
+"09c6a765d951": [
+"Il faut ensuite y faire les découpes pour la fixation dans la « tête », pour obtenir la forme en T du dessin :",
+"Затем в нём нужно сделать вырезы для крепления в «голове», чтобы получить T-образную форму с чертежа:"
+],
+"09c93150f316": [
+"Tabulation",
+"Табуляция"
+],
+"09c933350fbe": [
+"2 ou F puis 2",
+"2 или F, затем 2"
+],
+"09cb859191c2": [
+"Duplex, Offset",
+"Duplex, Offset"
+],
+"09ceac04314f": [
+"Aiguille de cap à gauche",
+"Стрелка курса слева"
+],
+"09d35b106e21": [
+"Claudiu Panga",
+"Claudiu Panga"
+],
+"09d66f6e5482": [
+"260",
+"260"
+],
+"09d98c306c46": [
+"Balises à une lettre",
+"Однобуквенные маяки"
+],
+"09db3f707239": [
+"YV5B",
+"YV5B"
+],
+"09dc433aee00": [
+"433,775 MHz",
+"433,775 MHz"
 ]
 }
