@@ -3518,5 +3518,445 @@
 "142037a42fa2": [
 "01100",
 "01100"
+],
+"142310dd5a04": [
+"3 cm",
+"3 cm"
+],
+"142c1a8c13e3": [
+"Guidage vertical, pente",
+"Вертикальное наведение, глиссада"
+],
+"1431ed588d94": [
+"<b>Émettre exige une licence.</b> S'exercer à émettre suppose trois radios autorisées sur la même fréquence. Sans licence, tu peux écouter et programmer les tons ; pour émettre, voir la fiche R01.",
+"<b>Передача требует лицензии.</b> Чтобы тренироваться передавать, нужны три разрешённые рации на одной частоте. Без лицензии ты можешь слушать и программировать тоны; о передаче см. лист R01."
+],
+"143bc9992423": [
+"Le pic décroît à une vitesse réglable : 0,5 ; 1 ; 2 ou 4 dB/s",
+"Пик спадает с регулируемой скоростью: 0,5; 1; 2 или 4 дБ/с"
+],
+"1442e83e7277": [
+"Balises de deuxième génération (SGB)",
+"Маяки второго поколения (SGB)"
+],
+"145c4326e92b": [
+"Couleur",
+"Цвет"
+],
+"145f5a4ecd00": [
+"4. Spectre et Sentinelle",
+"4. Спектр и Часовой"
+],
+"146c0eaab3ce": [
+"<b>Fils</b> : deux fils d'environ 50 mm et 80 mm, de petite section (environ 22 AWG ou moins). Les fils internes du câble USB fourni avec la radio conviennent. Monobrin ou multibrin ; avec du multibrin, attention aux brins qui dépassent et peuvent créer un court-circuit.",
+"<b>Провода</b>: два провода примерно 50 мм и 80 мм, малого сечения (примерно 22 AWG или меньше). Подойдут внутренние провода USB-кабеля из комплекта рации. Одножильный или многожильный; с многожильным следи за торчащими жилками, которые могут вызвать короткое замыкание."
+],
+"14774b7324dd": [
+"acarsdec, dumpvdl2, dumphfdl",
+"acarsdec, dumpvdl2, dumphfdl"
+],
+"147b4f848033": [
+"<b>Appli mobile</b> : MeshCore sur Android et iOS (l'appli Meshtastic ne marche pas). Appairage Bluetooth avec le code affiché sur l'écran. Il existe aussi des clients web communautaires ; la carte des nœuds actifs est sur map.meshcore.io.",
+"<b>Мобильное приложение</b>: MeshCore для Android и iOS (приложение Meshtastic не работает). Сопряжение по Bluetooth с кодом, показанным на экране. Есть также сообщественные веб-клиенты; карта активных узлов — на map.meshcore.io."
+],
+"147bb0c5abbb": [
+"Pulsar (PSR B0329+54)",
+"Pulsar (PSR B0329+54)"
+],
+"148058c493e0": [
+"224, 225",
+"224, 225"
+],
+"148a92272ca9": [
+"Elles existent dans les autres appels : MMSI du destinataire (9 chiffres) et catégorie (112 dans un relais ou un accusé de détresse ; 100 routine, 108 sécurité, 110 urgence)",
+"Они есть в других вызовах: MMSI адресата (9 цифр) и категория (112 при ретрансляции или подтверждении бедствия; 100 обычный, 108 безопасность, 110 срочность)"
+],
+"148d73d338dd": [
+"Enregistre la fréquence dans un canal libre (le premier vide trouvé).",
+"Записывает частоту в свободный канал (первый найденный пустой)."
+],
+"149127429c58": [
+"8,0 cm",
+"8,0 cm"
+],
+"149615604216": [
+"M : aide",
+"M: справка"
+],
+"149aab538c22": [
+"Puissance et temps d'émission limités",
+"Ограниченные мощность и время передачи"
+],
+"14a8515bec80": [
+"S-mètre",
+"S-метр"
+],
+"14b4ebddbdeb": [
+"SÉCURITÉ",
+"SÉCURITÉ"
+],
+"14bc2bfae3c5": [
+"Navires, bateaux",
+"Корабли, суда"
+],
+"14c352d93fe9": [
+"CB 27 MHz : canaux repères",
+"CB 27 МГц: опорные каналы"
+],
+"14c47d975495": [
+"Photodiode",
+"Фотодиод"
+],
+"14c94bce07f3": [
+"F + ◄/►",
+"F + ◄/►"
+],
+"14d14b7cf61a": [
+"<font name=\"DVM\">x9</font>",
+"<font name=\"DVM\">x9</font>"
+],
+"14dfd5d338d2": [
+"entrées − et +",
+"входы − и +"
+],
+"14e274db2c35": [
+"Sous la pente",
+"Ниже глиссады"
+],
+"14e461a379c0": [
+"Fréquence appariée à celle du LOC, remplace souvent les marqueurs",
+"Частота, спаренная с частотой LOC, часто заменяет маркеры"
+],
+"14e89f591743": [
+"Étalement de spectre (chirp)",
+"Расширенный спектр (chirp)"
+],
+"14eae4f13c13": [
+"Envoie le logo de démarrage et reçoit des images SSTV monochromes dans 14 modes (fiche 38)",
+"Отправляет стартовый логотип и принимает монохромные изображения SSTV в 14 режимах (лист 38)"
+],
+"14ee086e240f": [
+"043",
+"043"
+],
+"14f431f170ed": [
+"D. Lames de relais",
+"D. Пластины реле"
+],
+"14f70be14d25": [
+"MONITOR sur une touche : ouvrir le squelch",
+"MONITOR на клавише: открыть squelch"
+],
+"14ff03980480": [
+"Contraste de l'écran (10 par défaut) ; volume de réception ; style du S-mètre.",
+"Контраст экрана (по умолчанию 10); громкость приёма; стиль S-метра."
+],
+"150035b5bc0a": [
+"Les balises 406 MHz modernes joignent leur position GNSS au message ; Galileo en renvoie l'accusé.",
+"Современные маяки 406 МГц добавляют к сообщению свою позицию GNSS; Galileo отправляет обратно подтверждение."
+],
+"1501adc74331": [
+"-28",
+"-28"
+],
+"15048bd63a3f": [
+"C ≈ I / (100 × ΔU)",
+"C ≈ I / (100 × ΔU)"
+],
+"1507d4a47f70": [
+"créneaux par minute et par canal",
+"слотов в минуту на канал"
+],
+"150a273d7a49": [
+"Sous l'océan",
+"Под океаном"
+],
+"150bde3d97f6": [
+"FlightAware, FlightRadar24, ADS-B Exchange, OpenSky ou airplanes.live acceptent les flux de récepteurs personnels",
+"FlightAware, FlightRadar24, ADS-B Exchange, OpenSky или airplanes.live принимают потоки от личных приёмников"
+],
+"150cab4cf410": [
+"Silence, mais le S-mètre bouge",
+"Тишина, но S-метр движется"
+],
+"1517bba7aa5f": [
+"Pendant la liaison, la Tab5 baisse son rétroéclairage à 10 % quand la radio se met en veille profonde, et le remonte à son réveil.",
+"Во время соединения Tab5 снижает подсветку до 10 %, когда рация переходит в глубокий сон, и повышает её, когда она просыпается."
+],
+"151dd14fbd2b": [
+"Dépannage",
+"Устранение неисправностей"
+],
+"152a5035bf6b": [
+"Pack",
+"Pack"
+],
+"152f71c40a0d": [
+"Déplacement de la fréquence du spectre",
+"Сдвиг частоты спектра"
+],
+"15373376b159": [
+"Enchaîne SINGLE → DUAL → FULL WATCH → ML WATCH (les modes indisponibles sont sautés).",
+"Переключает SINGLE → DUAL → FULL WATCH → ML WATCH (недоступные режимы пропускаются)."
+],
+"153d7a58b3a3": [
+"Comment",
+"Как"
+],
+"154697544eee": [
+"Répète les paquets WIDE1-1 ou WIDE2-1 admissibles, comme digipeater de remplissage (fiche 36)",
+"Повторяет допустимые пакеты WIDE1-1 или WIDE2-1 как вспомогательный digipeater (лист 36)"
+],
+"1548245de24a": [
+"Touches de l'UV-K1 et de l'UV-K5 V3 par firmware",
+"Клавиши UV-K1 и UV-K5 V3 по прошивкам"
+],
+"154bebb45417": [
+"<b>Antenne</b> : la plus grande amélioration vient presque toujours de l'antenne, dehors et dégagée (fiche 1).",
+"<b>Антенна</b>: наибольшее улучшение почти всегда даёт антенна, снаружи и на открытом месте (лист 1)."
+],
+"155380bdedef": [
+"Meilleure période",
+"Лучший период"
+],
+"1555ade4e64c": [
+"Schéma simplifié, d'après le paddle de Jim Nestor, WK8G/2 (NJQRP). L'auteur précise que ses dimensions sont approximatives et que son article n'est pas un guide complet.",
+"Упрощённая схема по paddle Джима Нестора, WK8G/2 (NJQRP). Автор уточняет, что его размеры приблизительны, а статья не является полным руководством."
+],
+"155ead98a3a4": [
+"<b>⚠ Deux versions de la carte.</b> Pour la version A, la carte de modification existe en <b>V1.2B</b> et en <b>V2.0B</b> : regarde le numéro imprimé sur la petite carte pour suivre les bonnes étapes.",
+"<b>⚠ Две версии платы.</b> Для версии A плата модификации существует в версиях <b>V1.2B</b> и <b>V2.0B</b>: посмотри номер, напечатанный на маленькой плате, чтобы выполнять правильные шаги."
+],
+"1562dc88258c": [
+"Décode 1200 et 512 bauds.",
+"Декодирует 1200 и 512 Бод."
+],
+"156a214506d7": [
+"SDRangel, SDR++",
+"SDRangel, SDR++"
+],
+"156ab1dcd507": [
+"T37-6 : 11 spires",
+"T37-6: 11 витков"
+],
+"15739820f6e0": [
+"Canal 5",
+"Канал 5"
+],
+"1574bddb75c7": [
+"16",
+"16"
+],
+"1575a65fab95": [
+"-22",
+"-22"
+],
+"1575e3474341": [
+"Balun 4:1",
+"Balun 4:1"
+],
+"1584950d6a3a": [
+"Le mode est conservé après extinction.",
+"Режим сохраняется после выключения."
+],
+"1595222c78d5": [
+"QSA",
+"QSA"
+],
+"1596f2959cf9": [
+"Graphique d'activité pleine largeur, avec un bandeau en bas (listes ou bandes sélectionnées, ou limites de la plage).",
+"График активности на всю ширину, с полосой внизу (выбранные списки или диапазоны, или границы диапазона)."
+],
+"1596f2d13a6c": [
+"Son distordu ou saturé",
+"Звук искажён или перегружен"
+],
+"15a3f72143af": [
+"Liaison entre le potentiomètre et la base",
+"Соединение между потенциометром и основанием"
+],
+"15a5383801d9": [
+"Flasher la carte avec l'outil web de meshtastic.org, définir la <b>région</b> (tant qu'elle n'est pas fixée, le nœud n'émet pas), puis appairer l'application Android ou iOS par Bluetooth.",
+"Прошей плату веб-инструментом с meshtastic.org, задай <b>регион</b> (пока он не установлен, узел не передаёт), затем сопряги приложение Android или iOS по Bluetooth."
+],
+"15a8c1f29ed2": [
+"Fréquence réelle (porteuse)",
+"Реальная частота (несущая)"
+],
+"15b4914ccaf4": [
+"oui : tous les Falcon d'une même radio passent en V4 ensemble ; à mettre dans un emplacement libre avec UV Studio, puis l'installation se termine seule au démarrage",
+"да: все Falcon на одной рации переходят на V4 вместе; установи в свободный слот через UV Studio, дальше установка завершится сама при запуске"
+],
+"15b6425d00ae": [
+"Direwolf",
+"Direwolf"
+],
+"15b6650488dd": [
+"-48",
+"-48"
+],
+"15ba9e0419e7": [
+"Ajustement de la largeur du filtre audio (300 Hz), pour l'émission (par défaut = 36873 ; optimal = 36600).",
+"Настройка ширины аудиофильтра (300 Гц) для передачи (по умолчанию = 36873; оптимально = 36600)."
+],
+"15bade79fd5e": [
+"F, - ou Fn seule",
+"F, - или только Fn"
+],
+"15bbe8912955": [
+"RV1",
+"RV1"
+],
+"15bf4d4dd2bf": [
+"<font name=\"DVM\">1100</font>",
+"<font name=\"DVM\">1100</font>"
+],
+"15bf8a434321": [
+"module allumé",
+"модуль включён"
+],
+"15c4005afd10": [
+"Ce qu'on voit et entend",
+"Что видишь и слышишь"
+],
+"15c7d2b96e8a": [
+"NON-ET, NON-OU",
+"И-НЕ, ИЛИ-НЕ"
+],
+"15ca2010b89a": [
+"Noms et systèmes d'après les sites des projets, de mémoire pour une partie : vérifie la version et le système avant de remplir la clé. Tous ces logiciels sont gratuits ; la plupart sont libres.",
+"Названия и системы по сайтам проектов, частично по памяти: проверь версию и систему, прежде чем наполнять флешку. Все эти программы бесплатные; большинство — свободные."
+],
+"15cecfe593af": [
+"F + *",
+"F + *"
+],
+"15d5c7d8ce1f": [
+"55°, 6 plans",
+"55°, 6 плоскостей"
+],
+"15dc1613a2b8": [
+"50,110 (appel SSB) · 50,305 (activité)",
+"50,110 (вызов SSB) · 50,305 (активность)"
+],
+"15de2f0b05cb": [
+"Addition sans retenue ; sert aux contrôles de parité et aux codes correcteurs",
+"Сложение без переноса; используется для проверки чётности и в кодах исправления ошибок"
+],
+"15e20396af4d": [
+"L7",
+"L7"
+],
+"15e24290ef2c": [
+"Supprime le message : fenêtre DELETE?, MENU confirme, EXIT annule. Fonctionne aussi sur un message ouvert.",
+"Удаляет сообщение: окно DELETE?, MENU подтверждает, EXIT отменяет. Работает также для открытого сообщения."
+],
+"15e73db01ac5": [
+"Numéro",
+"Номер"
+],
+"15eaaeb58830": [
+"Décodeurs : logiciels par mode",
+"Декодеры: программы по режимам"
+],
+"15eaf1250290": [
+"Homme à la mer, balise de bateau",
+"Человек за бортом, маяк лодки"
+],
+"15eb1a366bea": [
+"Voir toute une bande en même temps : un seul récepteur, donc une fréquence à la fois",
+"Видеть весь диапазон одновременно: приёмник только один, поэтому одна частота за раз"
+],
+"15eef5b32f74": [
+"<b>Gain</b> : une antenne n'ajoute pas de puissance, elle concentre le rayonnement. On l'exprime en dBi (par rapport à une source isotrope) ou en dBd (par rapport à un dipôle). +3 dB = puissance × 2 ; +6 dB = portée × 2 en espace libre.",
+"<b>Усиление</b>: антенна не добавляет мощности, она концентрирует излучение. Его выражают в dBi (относительно изотропного источника) или в dBd (относительно диполя). +3 дБ = мощность × 2; +6 дБ = дальность × 2 в свободном пространстве."
+],
+"15fa729541e5": [
+"Relever les nouveautés de <b>UV Studio</b>, des firmwares (Fusion, Service, multiboot, et ceux de la communauté : Sonic, GOGUFW, Brass, Falcon…) et des <b>applications overlay</b>, officielles et communautaires.",
+"Отслеживать новинки <b>UV Studio</b>, прошивок (Fusion, Service, multiboot и сообщественных: Sonic, GOGUFW, Brass, Falcon…) и <b>приложений overlay</b>, официальных и сообщественных."
+],
+"160433945381": [
+"un octet (0 à 255, 00 à FF)",
+"байт (0 - 255, 00 - FF)"
+],
+"16097b9f4d50": [
+"Fonctionnement des modes spectre",
+"Как работают режимы спектра"
+],
+"160f912f76c1": [
+"140, 170",
+"140, 170"
+],
+"16118aa577a7": [
+"<b>C'est quoi ?</b> Images fixes envoyées sous forme de sons, ligne par ligne, en quelques dizaines de secondes à quelques minutes. La luminosité d'un pixel est une fréquence audio : 1500 Hz = noir, 2300 Hz = blanc ; synchros de ligne à 1200 Hz (même principe que le fax, fiche 39). Le signal tient dans 3 kHz : BLU en HF, FM en VHF. Émettre exige un indicatif radioamateur.",
+"<b>Что это?</b> Неподвижные изображения, переданные в виде звуков, строка за строкой, за несколько десятков секунд или несколько минут. Яркость пикселя — это звуковая частота: 1500 Гц = чёрный, 2300 Гц = белый; синхроимпульсы строк на 1200 Гц (тот же принцип, что и у факса, лист 39). Сигнал умещается в 3 кГц: SSB на HF, FM на VHF. Передача требует любительского позывного."
+],
+"163023722580": [
+"Contrôle de flux d'une liaison série (TNC, modem)",
+"Управление потоком последовательного соединения (TNC, модем)"
+],
+"1630a6fd1f71": [
+"Iacopo Giangrandi ; Jim Nestor (WK8G/2) ; EA7HVO ; PY2OHH ; PP5VX",
+"Iacopo Giangrandi; Jim Nestor (WK8G/2); EA7HVO; PY2OHH; PP5VX"
+],
+"1635c104ba1b": [
+"071",
+"071"
+],
+"16374ac2b9a2": [
+"BS",
+"BS"
+],
+"1639526a78e5": [
+"FEND, commande 0 : trame de données sur le port 0",
+"FEND, команда 0: кадр данных на порт 0"
+],
+"16402b732609": [
+"Menu de la radio, réglages",
+"Меню рации, настройки"
+],
+"164ca25b6673": [
+"<a href=\"#51\" color=\"#1A5FB4\"><u>51</u></a>",
+"<a href=\"#51\" color=\"#1A5FB4\"><u>51</u></a>"
+],
+"164ec7d46e8c": [
+"Référence de tension, petite régulation",
+"Источник опорного напряжения, небольшая стабилизация"
+],
+"164f12a73f44": [
+"446,1",
+"446,1"
+],
+"16505f4032f3": [
+"Choix de la liste de scan 1 / 2 / 3 (3 : scan de tous les canaux en mémoire). L'ajout ou le retrait du canal actif dans une liste (seulement les listes 1 et 2) se fait par F + 1 depuis l'écran principal (le symbole du repère 10 apparaît ou disparaît). Avec SList 3 actif, aucun ajout ni retrait. De plus, F + 9 permet de choisir 2 canaux prioritaires de scan (voir « Fonctions des touches », 9 CALL).",
+"Выбор списка сканирования 1 / 2 / 3 (3: сканирование всех каналов в памяти). Добавление или удаление активного канала из списка (только списки 1 и 2) делается через F + 1 с главного экрана (символ отметки 10 появляется или исчезает). Когда активен SList 3, ни добавления, ни удаления. Кроме того, F + 9 позволяет выбрать 2 приоритетных канала сканирования (см. «Функции клавиш», 9 CALL)."
+],
+"165c2dbb0bc1": [
+"Position d'un aéronef de recherche et sauvetage",
+"Позиция поисково-спасательного воздушного судна"
+],
+"165cd8de24c6": [
+"Ouvre l'app FMessage (double bip si elle n'est pas installée).",
+"Открывает приложение FMessage (двойной сигнал, если оно не установлено)."
+],
+"166620488597": [
+"Schéma de l'ensemble",
+"Общая схема"
+],
+"166cb69430c7": [
+"Anticollision (ACAS)",
+"Система предупреждения столкновений (ACAS)"
+],
+"166ee6184ec0": [
+"<b>Gratuit et non commercial</b>, sous licence <b>Creative Commons BY-NC-SA 4.0</b> : la notice et la licence restent sur chaque édition et chaque livret.",
+"<b>Бесплатно и некоммерчески</b>, по лицензии <b>Creative Commons BY-NC-SA 4.0</b>: примечание и лицензия остаются в каждом издании и каждой брошюре."
+],
+"16718f73855c": [
+"Charger le pilote livré avec la version flashée",
+"Загрузить драйвер, поставляемый с прошитой версией"
+],
+"167670bad97d": [
+"LNA, AGC, PGA",
+"LNA, AGC, PGA"
 ]
 }
