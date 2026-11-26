@@ -39158,5 +39158,445 @@
 "d9098aba3d29": [
 "Fin de ligne CR LF sous Windows, commandes AT et TNC",
 "Конец строки CR LF в Windows, команды AT и TNC"
+],
+"d90a547db46f": [
+"ATIS des voies navigables",
+"ATIS внутренних водных путей"
+],
+"d90eedbff99f": [
+"Spectre F + 5 (fiche K07), APRS, applications overlay (F + 7, fiche K10), menu caché 76 / 77 (SetNav). C'est la base de GOGUFW, Brass et Falcon.",
+"Спектр F + 5 (лист K07), APRS, приложения overlay (F + 7, лист K10), скрытое меню 76 / 77 (SetNav). Это основа GOGUFW, Brass и Falcon."
+],
+"d917683ad937": [
+"appui simple",
+"простое нажатие"
+],
+"d91e27dc592a": [
+"Bande la plus utilisée",
+"Самый используемый диапазон"
+],
+"d93cf6fec701": [
+"<font size=\"6\">DLE</font> <font size=\"5.6\" color=\"#6B6B7B\">16</font>",
+"<font size=\"6\">DLE</font> <font size=\"5.6\" color=\"#6B6B7B\">16</font>"
+],
+"d941ac97acec": [
+"32,0 cm",
+"32,0 cm"
+],
+"d943a285b3b5": [
+"4 FC",
+"4 FC"
+],
+"d95162aa18a0": [
+"TU",
+"TU"
+],
+"d958de402a08": [
+"<b>UV Studio</b> (armel.github.io/uvstudio, version 2.7.0, à jour pour la v7, fiche 8), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
+"<b>UV Studio</b> (armel.github.io/uvstudio, версия 2.7.0, обновлённая для v7, лист 8) в Chrome, Edge, Brave, Opera или Firefox 151 и новее, на компьютере: прошивка в режиме DFU, резервная копия калибровки, Live Viewer (экран рации на компьютере), страница Apps для приложений."
+],
+"d9596f3c9c0a": [
+"<b>Attention.</b> Ni UV Studio ni la radio ne vérifient qu'un firmware mis dans un emplacement sait gérer le multiboot. Si tu bascules sur un firmware sans multiboot, MENU à l'allumage ne fait plus rien : reflashe un firmware à multiboot (Fusion, par exemple) avec un outil de flashage ; il se recopie dans Main et les emplacements 1 à 4 réapparaissent, intacts.",
+"<b>Внимание.</b> Ни UV Studio, ни рация не проверяют, умеет ли прошивка, положенная в слот, работать с multiboot. Если ты переключишься на прошивку без multiboot, MENU при включении больше ничего не делает: перепрошей прошивку с multiboot (например, Fusion) инструментом прошивки; она копируется в Main, и слоты 1 - 4 появляются снова, нетронутые."
+],
+"d95d1d51d6f3": [
+"Se décharge toute seule : choisir « basse autodécharge »",
+"Разряжается сама: выбирать «с низким саморазрядом»"
+],
+"d9605d320ead": [
+"Condensateur polarisé",
+"Полярный конденсатор"
+],
+"d96adb142a1f": [
+"450",
+"450"
+],
+"d971614b1339": [
+"Écoute de l'air : bandes, trafic, ATIS, VOLMET, METAR, militaire, ballons et sondes",
+"Прослушивание эфира: диапазоны, трафик, ATIS, VOLMET, METAR, военные, шары и зонды"
+],
+"d971c879e716": [
+"Région 2 (Amériques) : bandes radioamateur",
+"Регион 2 (Америка): любительские диапазоны"
+],
+"d97823be337a": [
+"E. Tonalité par la prise micro",
+"E. Тон через гнездо микрофона"
+],
+"d97c291e3b8d": [
+"Appuie sur <b>PTT</b> sur un pic pour arrêter et écouter. <b>MENU</b> pendant l'écoute permet de voir ou de régler les commandes LNA / PGA.",
+"Нажми <b>PTT</b> на пике, чтобы остановиться и слушать. <b>MENU</b> во время прослушивания позволяет увидеть или настроить управление LNA / PGA."
+],
+"d97e4919fbeb": [
+"Historique : on l'étudie dans les archives",
+"Исторически: изучают в архивах"
+],
+"d980b0ab080c": [
+"Autre jeu",
+"Другой набор"
+],
+"d98a62f54f27": [
+"Appui court",
+"Короткое нажатие"
+],
+"d98f37b97d87": [
+"UV-K1 / UV-K5 V3 : application <b>POCSAG RX</b>",
+"UV-K1 / UV-K5 V3: приложение <b>POCSAG RX</b>"
+],
+"d9903c9a0acb": [
+"FM et AM sur la plage permise par le firmware : aviation, marine, radioamateur, PMR, balises",
+"FM и AM в диапазоне, который разрешает прошивка: авиация, море, радиолюбители, PMR, маяки"
+],
+"d9905d37dcee": [
+"CW Mem Edit",
+"CW Mem Edit"
+],
+"d99155cd06e0": [
+"<font size=\"6\">BS</font> <font size=\"5.6\" color=\"#6B6B7B\">8</font>",
+"<font size=\"6\">BS</font> <font size=\"5.6\" color=\"#6B6B7B\">8</font>"
+],
+"d99757355f03": [
+"Longueur électrique d'un câble, filtres",
+"Электрическая длина кабеля, фильтры"
+],
+"d998f0883ddb": [
+"Ce qu'on entend",
+"Что слышно"
+],
+"d99903fbebd4": [
+"Récepteur FM de diffusion (65 à 108 MHz, stéréo) commandé par le microcontrôleur : la radio FM du firmware. Remplacée par le Si4732 si on installe le module (fiche K05).",
+"Приёмник вещательного FM (65 - 108 МГц, стерео), управляемый микроконтроллером: FM-радио прошивки. Заменяется на Si4732, если установить модуль (лист K05)."
+],
+"d99dfa58f89e": [
+"Broadcast (AM, FM, ondes courtes)",
+"Вещание (AM, FM, короткие волны)"
+],
+"d99f21395b5b": [
+"MOSFET canal N",
+"MOSFET с каналом N"
+],
+"d9a36850b7f3": [
+"Apps",
+"Apps"
+],
+"d9aa23bb83f8": [
+"174 - 240 MHz (blocs 5A à 13F)",
+"174 - 240 МГц (блоки 5A - 13F)"
+],
+"d9ac21cebd5a": [
+"Numéro de canal 5 GHz : fréquence centrale = 5000 + 5 × numéro (le canal 36 est à 5180 MHz). Les valeurs viennent de la réglementation européenne résumée par des guides techniques : confirme celles de ton pays auprès de ton régulateur.",
+"Номер канала 5 ГГц: центральная частота = 5000 + 5 × номер (канал 36 — на 5180 МГц). Значения взяты из европейских правил в изложении технических руководств: подтверди значения своей страны у регулятора."
+],
+"d9be1807a5bb": [
+"F + 9",
+"F + 9"
+],
+"d9beec00517b": [
+"Particularité",
+"Особенность"
+],
+"d9c3a59516c9": [
+"Antennes à fabriquer : vue d'ensemble",
+"Антенны, которые нужно изготовить: обзор"
+],
+"d9c6380941cd": [
+"L'action HEARD affectée à une touche se comporte aussi comme une bascule.",
+"Действие HEARD, назначенное клавише, также работает как переключатель."
+],
+"d9ca631de86d": [
+"74,4",
+"74,4"
+],
+"d9d52b17cb27": [
+"valeurs usuelles, brochages à vérifier",
+"обычные значения, распиновку проверить"
+],
+"d9d86dccedc2": [
+"Un vieux câble USB fait l'affaire",
+"Подойдёт старый USB-кабель"
+],
+"d9e1175e5804": [
+"<b>Depuis la version 6 de F4HWN.</b> La mémoire flash externe garde une sauvegarde « Main » (le premier firmware installé) et <b>quatre emplacements</b> pour d'autres firmwares ou éditions, chacun avec sa banque de configuration. Chaque image est vérifiée avant d'être restaurée. On change de firmware sans ordinateur : radio éteinte, <b>MENU</b> maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît, <b>UP / DOWN</b> pour choisir, <b>MENU</b> pour restaurer, <b>EXIT</b> pour sortir sans rien changer. <b>Ne coupe jamais l'alimentation pendant une restauration</b> : la flash interne resterait à moitié écrite. Répartition courante : Main = une Fusion sûre, un emplacement Fusion pour tous les jours, un emplacement Service pour copier des radios et sauvegarder la flash (fiche K08), les autres pour essayer un firmware de la communauté (Sonic, Falcon…). <b>Depuis la v7</b>, chaque emplacement a aussi sa zone de ressources de 16 Ko (polices, textes des menus, QR codes), écrite par UV Studio avec le firmware ; un firmware v7 ne s'installe dans un emplacement que si le firmware principal est déjà en v7 (fiche 8).",
+"<b>С версии 6 F4HWN.</b> Внешняя флеш-память хранит резервную копию «Main» (первую установленную прошивку) и <b>четыре слота</b> для других прошивок или редакций, каждый со своим банком конфигурации. Каждый образ проверяется перед восстановлением. Прошивку меняют без компьютера: рация выключена, <b>MENU</b> удерживать при включении, отпусти, когда появится экран multiboot, <b>UP / DOWN</b> — чтобы выбрать, <b>MENU</b> — чтобы восстановить, <b>EXIT</b> — чтобы выйти, ничего не меняя. <b>Никогда не отключай питание во время восстановления</b>: внутренняя флеш-память осталась бы наполовину записанной. Обычное распределение: Main = надёжная Fusion, слот Fusion на каждый день, слот Service, чтобы копировать рации и сохранять флеш-память (лист K08), остальные — чтобы пробовать сообщественные прошивки (Sonic, Falcon…). <b>С v7</b> у каждого слота есть также собственная зона ресурсов 16 КБ (шрифты, тексты меню, QR-коды), которую записывает UV Studio вместе с прошивкой; прошивка v7 устанавливается в слот, только если главная прошивка уже v7 (лист 8)."
+],
+"d9e788435a2e": [
+"non conseillé",
+"не рекомендуется"
+],
+"d9ff9483db7f": [
+"ChannelBook",
+"ChannelBook"
+],
+"da0b203ecd14": [
+"202 mm",
+"202 mm"
+],
+"da11059cebed": [
+"La compilation produit le gogufw.bin normal et le fichier multiboot au nom standard f4hwn.gogufw.v3.6.3.bin. Les applications FM associées se compilent avec build.sh dans App/apps/fm et App/apps/fmmemory : elles donnent FMVFO.app et FMMemory.app. Pour préparer l'environnement, voir BUILD_VSCODE_MAC.md ou BUILD_WITH_VSCODE.md.",
+"Компиляция создаёт обычный gogufw.bin и файл multiboot со стандартным названием f4hwn.gogufw.v3.6.3.bin. Связанные FM-приложения компилируются через build.sh в App/apps/fm и App/apps/fmmemory: они дают FMVFO.app и FMMemory.app. Чтобы подготовить среду, см. BUILD_VSCODE_MAC.md или BUILD_WITH_VSCODE.md."
+],
+"da1448becee5": [
+"8 kHz",
+"8 kHz"
+],
+"da14c0c77194": [
+"3 par défaut, 7 maximum",
+"3 по умолчанию, 7 максимум"
+],
+"da14e8a52723": [
+"183 mm",
+"183 mm"
+],
+"da191e7714c7": [
+"SPECTRE VFO : un raccourci ouvre le Spectre sur ±800 kHz autour de la fréquence du VFO, au pas de 25 kHz. Le zoom (touche 4) se centre sur le VFO tant qu'il n'y a pas eu de réception.",
+"SPECTRE VFO: сокращение открывает Спектр на ±800 кГц вокруг частоты VFO с шагом 25 кГц. Зум (клавиша 4) центрируется на VFO, пока не было приёма."
+],
+"da1a8ce16b5e": [
+"<b>À ne pas confondre avec le Selcall CCIR</b> (fiche 34) : le Selcall envoie les tons un par un, le DTMF deux à la fois.",
+"<b>Не путать с Selcall CCIR</b> (лист 34): Selcall отправляет тоны по одному, DTMF — по два одновременно."
+],
+"da1b0258f242": [
+"* : police",
+"*: шрифт"
+],
+"da1b898e5a90": [
+"Espacement J",
+"Промежуток J"
+],
+"da21be086045": [
+"AFSK 1200 bd",
+"AFSK 1200 bd"
+],
+"da25ca0fa323": [
+"* : vitesse",
+"*: скорость"
+],
+"da2daac71452": [
+"!AIVDM,1,1,,B",
+"!AIVDM,1,1,,B"
+],
+"da2e641c38a2": [
+"Capacité (F)",
+"Ёмкость (Ф)"
+],
+"da3254e568b3": [
+"<a href=\"#k16\" color=\"#1A5FB4\"><u>K16</u></a>",
+"<a href=\"#k16\" color=\"#1A5FB4\"><u>K16</u></a>"
+],
+"da38a28c0060": [
+"GOGUFW",
+"GOGUFW"
+],
+"da3a20458163": [
+"Menu : CLEAR HISTORY, CLEAR BLACKLIST, CLEAR NON BLACKLIST, SAVE HISTORY, SAVE HIST TO CH (lancer avec MENU ou 1).",
+"Меню: CLEAR HISTORY, CLEAR BLACKLIST, CLEAR NON BLACKLIST, SAVE HISTORY, SAVE HIST TO CH (запуск через MENU или 1)."
+],
+"da4450569725": [
+"Gain en dB",
+"Усиление в дБ"
+],
+"da483a0ae2ab": [
+"En mode CW, appuie sur * pour ouvrir l'écran de réglage. Si RIT et XIT sont coupés à l'ouverture, le RIT s'active. L'écran montre le signal reçu (en unités S ou S9+dB, et en dBm) pour caler le décalage sur une station, le décalage en kHz, RIT et XIT (en surbrillance quand ils sont actifs), la fréquence obtenue et une légende des touches.",
+"В режиме CW нажми *, чтобы открыть экран настройки. Если RIT и XIT выключены при открытии, включается RIT. Экран показывает принятый сигнал (в единицах S или S9+дБ и в дБм), чтобы подстроить сдвиг под станцию, сдвиг в кГц, RIT и XIT (выделены, когда активны), полученную частоту и легенду клавиш."
+],
+"da4902147810": [
+"Appel, sous-tons et messagerie",
+"Вызов, субтоны и сообщения"
+],
+"da495c653291": [
+"« The Pip » : bips sans fin",
+"«The Pip»: бесконечные бипы"
+],
+"da49d47b00b9": [
+"Pendant l'écoute FM, les actions qui modifieraient les réglages radio du VFO sont bloquées ; la lampe et les autres actions compatibles restent disponibles.",
+"Во время прослушивания FM действия, которые меняли бы радионастройки VFO, заблокированы; фонарик и другие совместимые действия остаются доступными."
+],
+"da4b9237bacc": [
+"2",
+"2"
+],
+"da4e6f77cd1f": [
+"Variante de Sonic qui balaie jusqu'à 20 canaux d'une liste nommée POCSAG et décode dès qu'une porteuse apparaît (fiche K12). L'application des utilisateurs <b>FLEX RX</b> lit le protocole FLEX (fiche K16).",
+"Вариант Sonic, сканирующий до 20 каналов из списка с названием POCSAG и декодирующий, как только появляется несущая (лист K12). Пользовательское приложение <b>FLEX RX</b> читает протокол FLEX (лист K16)."
+],
+"da5738ef7a38": [
+"Parabole de 1 à 3 m ou cornet, préampli faible bruit (LNA) avec filtre 1420 MHz, clé SDR, logiciel de moyenne (projets PICTOR, « H-line »)",
+"Парабола 1 - 3 м или рупор, малошумящий предусилитель (LNA) с фильтром 1420 МГц, SDR-донгл, программа усреднения (проекты PICTOR, «H-line»)"
+],
+"da591d6d1563": [
+"2 × 100 kΩ, 10 µF",
+"2 × 100 kΩ, 10 µF"
+],
+"da5f3a70aa11": [
+"Masse châssis",
+"Масса шасси"
+],
+"da5fa8ef2bca": [
+"——",
+"——"
+],
+"da67e7da8f35": [
+"450.00000 – 461.99900",
+"450.00000 – 461.99900"
+],
+"da6a90d29f7e": [
+"SSB : 2,4 à 3 kHz. AM aviation : 8 à 10 kHz. FM étroite : 12,5 kHz ; FM large (radio FM) : environ 180 à 200 kHz. CW : 300 à 500 Hz. Plus étroite = moins de bruit, mais le signal peut être coupé.",
+"SSB: 2,4 - 3 кГц. Авиационная AM: 8 - 10 кГц. Узкая FM: 12,5 кГц; широкая FM (FM-радио): примерно 180 - 200 кГц. CW: 300 - 500 Гц. Уже = меньше шума, но сигнал может обрезаться."
+],
+"da73018adc36": [
+"F4HWN Si4732 (version chinoise ou anglaise), à flasher avant la modification : k1.iotcu.cn/#k1 ou UV Studio, armel.github.io/uvstudio/#flash.",
+"F4HWN Si4732 (китайская или английская версия), прошить перед модификацией: k1.iotcu.cn/#k1 или UV Studio, armel.github.io/uvstudio/#flash."
+],
+"da74c0e25489": [
+"Mesurer, pas à pas",
+"Измерять шаг за шагом"
+],
+"da7705f5f5b0": [
+"40 ms",
+"40 ms"
+],
+"da7d53c03ab5": [
+"5,98 m",
+"5,98 m"
+],
+"da7e04f71cde": [
+"Sommeil du processeur : entre deux tâches, le processeur s'endort au lieu de tourner à vide, pour une meilleure autonomie.",
+"Сон процессора: между двумя задачами процессор засыпает, а не работает вхолостую, для лучшей автономности."
+],
+"da8035bc6961": [
+"Radioamateur",
+"Радиолюбитель"
+],
+"da8795a31750": [
+"ats-mini PU2QTF (fernandofatech)",
+"ats-mini PU2QTF (fernandofatech)"
+],
+"da8afbb9180e": [
+"Juste au-dessus de la bande 40 m radioamateur (7000-7200) en région 1 ; partagée avec 7200-7300 en région 2",
+"Сразу над любительским диапазоном 40 м (7000-7200) в регионе 1; общий с 7200-7300 в регионе 2"
+],
+"da8e3f3ce356": [
+"L'application <b>Resistor</b> de Fusion fait la conversion sur la radio (fiche K16).",
+"Приложение <b>Resistor</b> в Fusion делает преобразование на рации (лист K16)."
+],
+"da8f8979b673": [
+"Partage du temps : TDMA",
+"Разделение времени: TDMA"
+],
+"da9311c621f6": [
+"Conseil",
+"Совет"
+],
+"da95e124a74d": [
+"BPSK 31,25 bd (QPSK31 avec FEC)",
+"BPSK 31,25 Бод (QPSK31 с FEC)"
+],
+"da987a129ca9": [
+"FN1",
+"FN1"
+],
+"daa1fde6aa09": [
+"Sur quelles fréquences appeler à l'aide pour être entendu ?",
+"На каких частотах звать на помощь, чтобы тебя услышали?"
+],
+"daa446c9925d": [
+"2247",
+"2247"
+],
+"daa600634bf1": [
+"29,600 (appel FM)",
+"29,600 (вызов FM)"
+],
+"daa6185e8f3a": [
+"50 293",
+"50 293"
+],
+"daa6d7707933": [
+"Le décalage du trajet est faible : environ 20 ms pour 6000 km, sans importance pour le FT8.",
+"Задержка пути мала: около 20 мс на 6000 км, для FT8 это неважно."
+],
+"daade1f3cdcc": [
+"Analyseur de spectre (F + 5)",
+"Анализатор спектра (F + 5)"
+],
+"daafe8ee92a9": [
+"Lampe de poche intégrée, au-dessus de l'écran.",
+"Встроенный фонарик над экраном."
+],
+"dab44881ac3e": [
+"<b>CHIRP après la modification</b> : la programmation série marche comme avant, à condition que la radio soit hors mode CW ou que l'entrée ne soit pas une entrée par le port. Le mode de flashage (allumage avec le PTT maintenu) n'est pas concerné.",
+"<b>CHIRP после модификации</b>: последовательное программирование работает, как и раньше, при условии, что рация не в режиме CW или вход не является входом через порт. Режима прошивки (включение с удерживаемым PTT) это не касается."
+],
+"dabb7a1497f2": [
+"18 100",
+"18 100"
+],
+"dac094a47e7f": [
+"AM, ou BLU / CW un peu à côté de la porteuse pour entendre le Morse en bip ; UV-K1 avec le Si4732 (fiche K05, ondes longues), clé SDR en échantillonnage direct (fiche 3), boucle ou fil long",
+"AM, или SSB / CW немного в стороне от несущей, чтобы слышать морзянку бипом; UV-K1 с Si4732 (лист K05, длинные волны), SDR-донгл в режиме прямой дискретизации (лист 3), рамка или длинный провод"
+],
+"dac36610f8ba": [
+"F4HWN v7 : installer, ressources, RESET ALL",
+"F4HWN v7: установка, ресурсы, RESET ALL"
+],
+"dacf7de64973": [
+"Pas de radiodiffusion en général",
+"Обычно без вещания"
+],
+"dada0e0b1511": [
+"numéro de décodeur le plus élevé",
+"наибольший номер декодера"
+],
+"dada72726946": [
+"F + MENU",
+"F + MENU"
+],
+"dae3e4dcb4fd": [
+"<b>Le signal.</b> À heure fixe, une petite mélodie d'appel, puis une voix (souvent synthétique) lit des groupes de cinq chiffres, en AM ou en BLU. <b>Waterfall.</b> La mélodie en notes isolées, puis des groupes de syllabes réguliers séparés par des silences (fiche 44).",
+"<b>Сигнал.</b> В определённое время — короткая мелодия вызова, затем голос (часто синтезированный) читает группы из пяти цифр, в AM или SSB. <b>Водопад.</b> Мелодия отдельными нотами, затем равномерные группы слогов, разделённые паузами (лист 44)."
+],
+"daf8478ba395": [
+"Soleil : sursauts radio de type III",
+"Солнце: радиовсплески типа III"
+],
+"dafb100d5d9d": [
+"<font size=\"6\">DC2</font> <font size=\"5.6\" color=\"#6B6B7B\">18</font>",
+"<font size=\"6\">DC2</font> <font size=\"5.6\" color=\"#6B6B7B\">18</font>"
+],
+"db00e4fdc8a6": [
+"654",
+"654"
+],
+"db0838a9fc68": [
+"472 - 479 kHz",
+"472 - 479 kHz"
+],
+"db0cac9cdf16": [
+"Deux canaux en DUAL : Long 2 change le canal d'émission sans regarder l'écran. Un flash rouge indique le VFO A, deux le VFO B.",
+"Два канала в DUAL: долгое 2 меняет канал передачи, не глядя на экран. Одна красная вспышка означает VFO A, две — VFO B."
+],
+"db0f33d837c2": [
+"5. Où regarder",
+"5. Куда смотреть"
+],
+"db116a6f0746": [
+"Résultat AUTO CHECK dans la barre d'état, liste HEARD avec un PONG, menu d'actions de HEARD.",
+"Результат AUTO CHECK в строке состояния, список HEARD с PONG, меню действий HEARD."
+],
+"db1424cdd0bb": [
+"190 mm",
+"190 mm"
+],
+"db1c7ecc46bf": [
+"Belgique",
+"Бельгия"
+],
+"db200edbed1b": [
+"Alimentation à découpage (chargeur, box, PC, écran)",
+"Импульсный блок питания (зарядное устройство, роутер, ПК, экран)"
+],
+"db213630c257": [
+"JS8Call",
+"JS8Call"
 ]
 }
