@@ -40038,5 +40038,445 @@
 "dd9fab4f28fb": [
 "0 : espace",
 "0: пробел"
+],
+"dd9fae911f05": [
+"Ottawa (Canada)",
+"Оттава (Канада)"
+],
+"dda1bf682d59": [
+"1. Retire la batterie, le bouton de volume et l'antenne.",
+"1. Сними батарею, ручку громкости и антенну."
+],
+"dda63f8e0da9": [
+"Notes personnelles (versions installées, contenu de la clé, date du dernier test)",
+"Личные заметки (установленные версии, содержимое флешки, дата последней проверки)"
+],
+"ddab9e538b9c": [
+"Très courte portée ; appareils agréés seulement (fiche 13)",
+"Очень малая дальность; только сертифицированные устройства (лист 13)"
+],
+"ddad6a1f8395": [
+"Lignes compactes, Keys Infos ; Long * scanne, MENU ouvre les actions, Long MENU crée un canal, 6 supprime, SK2 gère la liste noire. Le Close Call et les anciens raccourcis sont supprimés.",
+"Компактные строки, Keys Infos; долгое * сканирует, MENU открывает действия, долгое MENU создаёт канал, 6 удаляет, SK2 управляет чёрным списком. Close Call и старые сокращения убраны."
+],
+"ddaeb449e2b5": [
+"A = 101, B = 202",
+"A = 101, B = 202"
+],
+"ddaf7624a929": [
+"hjberndt.de/dvb/pocketSI4735DualCoreDecoder.html",
+"hjberndt.de/dvb/pocketSI4735DualCoreDecoder.html"
+],
+"ddb07621821c": [
+"<b>Interactions avec la CW : rythme de manipulation pendant la connexion.</b> Pendant que le Live Viewer reproduit l'écran, chaque mise à jour de l'écran met en pause la boucle principale de la radio, en général 10 à 20 ms. Si une pause tombe au milieu d'un élément, ce point ou ce trait dure d'autant plus. Aux essais, 1 à 2 % des éléments étaient touchés. On le remarque à peine aux vitesses habituelles, mais à grande vitesse, 20 ms font un point entier (à 60 mots par minute). Pour la manipulation la plus propre, débranche UV Studio pendant le trafic.",
+"<b>Взаимодействие с CW: ритм манипуляции во время соединения.</b> Пока Live Viewer воспроизводит экран, каждое обновление экрана приостанавливает главный цикл рации, обычно на 10 - 20 мс. Если пауза приходится на середину элемента, эта точка или тире длится дольше. В испытаниях это касалось 1 - 2 % элементов. На обычных скоростях это едва заметно, но на высокой скорости 20 мс составляют целую точку (на 60 словах в минуту). Для самой чистой манипуляции отключай UV Studio во время работы в эфире."
+],
+"ddb7e70c064b": [
+"53. PWR",
+"53. PWR"
+],
+"ddb869a5010b": [
+"90 s sans connexion",
+"90 с без соединения"
+],
+"ddbd5c37da36": [
+"Pas sur GitHub : page de téléchargement. Liste de stations, tracé du signal, RDS ; décodeurs RTTY et CW",
+"Не на GitHub: страница загрузки. Список станций, график сигнала, RDS; декодеры RTTY и CW"
+],
+"ddbe101cff1c": [
+"-52",
+"-52"
+],
+"ddcb3d9eb363": [
+"145,800 MHz",
+"145,800 MHz"
+],
+"ddcd2f2e783a": [
+"Violet",
+"Фиолетовый"
+],
+"ddcdcd668121": [
+"2,5 mm",
+"2,5 mm"
+],
+"ddd068101243": [
+"Air",
+"Air"
+],
+"ddd28375c99b": [
+"Logiciel de cartographie nautique qui affiche les cibles AIS",
+"Программа морской картографии, показывающая цели AIS"
+],
+"ddda72a259d0": [
+"Direct : AM/FM selon la bande, squelch bas, mémoires",
+"Напрямую: AM/FM в зависимости от диапазона, низкий squelch, памяти"
+],
+"ddda8ab5ecb5": [
+"Trop de gain sature (fausses raies, signaux fantômes) ; trop peu cache les signaux faibles. Atténuer près d'un émetteur fort. Un filtre passe-bande ou coupe-bande aide dans les zones chargées (FM, DAB).",
+"Слишком большое усиление перегружает (ложные линии, фантомные сигналы); слишком малое скрывает слабые сигналы. Ослабляй рядом с мощным передатчиком. Полосовой или режекторный фильтр помогает в загруженных зонах (FM, DAB)."
+],
+"ddf3514ff08b": [
+"Ils complètent les fiches K11 à K15 de l'annexe UV-K1 / UV-K5 V3, la fiche K05 (carte IOTCU), la fiche DIY10 du livre (antenne TarSat) et le livret des firmwares alternatifs (Karina) : la fiche résume, le manuel détaille.",
+"Они дополняют листы K11 - K15 приложения UV-K1 / UV-K5 V3, лист K05 (плата IOTCU), лист DIY10 книги (антенна TarSat) и брошюру альтернативных прошивок (Karina): лист подытоживает, руководство детализирует."
+],
+"ddf851eb948a": [
+"14. Save",
+"14. Save"
+],
+"ddfab51f871b": [
+"UP / DOWN",
+"UP / DOWN"
+],
+"ddff0f732fb5": [
+"Pourquoi on ne m'entend pas en CB ?",
+"Почему меня не слышат в CB?"
+],
+"ddff29d9c942": [
+"tige d'acier Ø 4 × 80 mm ;",
+"прут Ø 4 × 80 мм стальной;"
+],
+"ddff8b6d73a8": [
+"Écoute avec ce que tu as",
+"Слушай тем, что есть"
+],
+"de022fd5073b": [
+"<b>Courbe.</b> La fréquence monte et descend par marches de 6,25 Hz, 0,16 s par marche. <b>Waterfall.</b> Des bandes d'environ 50 Hz qui durent 12,6 s et reviennent toutes les 15 s, calées sur l'heure : plusieurs stations à la fois dans 3 kHz, par exemple sur 7,074 MHz (fiche 30).",
+"<b>Кривая.</b> Частота поднимается и опускается ступеньками по 6,25 Гц, 0,16 с на ступеньку. <b>Водопад.</b> Полосы около 50 Гц, длящиеся 12,6 с и возвращающиеся каждые 15 с, привязанные ко времени: несколько станций одновременно в 3 кГц, например на 7,074 МГц (лист 30)."
+],
+"de03c108b781": [
+"Moyen",
+"Средний"
+],
+"de091df830e3": [
+"<b><font name=\"DVM\">H</font></b> <font size=\"5.6\" color=\"#6B6B7B\">72</font>",
+"<b><font name=\"DVM\">H</font></b> <font size=\"5.6\" color=\"#6B6B7B\">72</font>"
+],
+"de0b41141ea5": [
+"version qui gère le port série Bluetooth (module Bluetooth V2.0B)",
+"версия, поддерживающая последовательный порт Bluetooth (модуль Bluetooth V2.0B)"
+],
+"de0b72010981": [
+"7,96 µH à 3,5 MHz : 175 Ω",
+"7,96 мкГн на 3,5 МГц: 175 Ом"
+],
+"de0cb32ed6ed": [
+"Long 3",
+"Long 3"
+],
+"de1847136bb5": [
+"<b><font name=\"DVM\">c</font></b> <font size=\"5.6\" color=\"#6B6B7B\">99</font>",
+"<b><font name=\"DVM\">c</font></b> <font size=\"5.6\" color=\"#6B6B7B\">99</font>"
+],
+"de1acf8a1b7e": [
+"2200 m",
+"2200 m"
+],
+"de2292b84b6e": [
+"<b>2.2. Plages de fréquences de travail (bandes)</b> : 1,00000 – 108,99990 MHz ; 109,00000 – 139,99990 MHz ; 140,00000 – 199,99990 MHz ; 200,00000 – 279,99990 MHz ; 280,00000 – 399,99990 MHz ; 400,00000 – 669,99990 MHz ; 700,00000 – 3200,99990 MHz. La précision de la fréquence dépend du pas réglé au point 2 (Step).",
+"<b>2.2. Рабочие диапазоны частот (полосы)</b>: 1,00000 – 108,99990 МГц; 109,00000 – 139,99990 МГц; 140,00000 – 199,99990 МГц; 200,00000 – 279,99990 МГц; 280,00000 – 399,99990 МГц; 400,00000 – 669,99990 МГц; 700,00000 – 3200,99990 МГц. Точность частоты зависит от шага, заданного в пункте 2 (Step)."
+],
+"de2b64e414d0": [
+"-51",
+"-51"
+],
+"de35a599c1d4": [
+"Porteuse AM ou BLU, ou Morse, à heure fixe",
+"Несущая AM или SSB, или морзянка, в определённое время"
+],
+"de403ec7f3df": [
+"SetMet · SetGUI",
+"SetMet · SetGUI"
+],
+"de42fabda245": [
+"Raie de l'hydrogène",
+"Линия водорода"
+],
+"de555b17d1ea": [
+"01110",
+"01110"
+],
+"de574a680f8c": [
+"<b>UV-K1</b> : le fouet d'origine est un compromis. Un quart d'onde accordé sur la bande écoutée (tableau ci-dessus) en SMA, ou une antenne extérieure, améliore nettement la réception.",
+"<b>UV-K1</b>: оригинальный штырь — компромисс. Четвертьволновая антенна, настроенная на диапазон прослушивания (таблица выше), на SMA, или внешняя антенна заметно улучшает приём."
+],
+"de5808e49e94": [
+"CW Mem (émission)",
+"CW Mem (передача)"
+],
+"de59c51d2d0c": [
+"Propagation dominante",
+"Преимущественное распространение"
+],
+"de6366e3d639": [
+"Royaume-Uni",
+"Великобритания"
+],
+"de64d9ba05c7": [
+"ARVA : détecteurs de victimes d'avalanche",
+"ARVA: детекторы жертв лавин"
+],
+"de73d18fdf08": [
+"Guidage latéral, axe de piste",
+"Боковое наведение, ось ВПП"
+],
+"de77148f2081": [
+"<b>Légalité.</b> Les règles de la fiche 24 s'appliquent aussi : 10 % de cycle d'émission, 500 mW e.r.p., pas de message chiffré sur les bandes radioamateur. L'écoute du trafic d'autres personnes ne se divulgue pas.",
+"<b>Законность.</b> Правила листа 24 также действуют: 10 % цикла передачи, 500 мВт э.и.м., никаких зашифрованных сообщений на любительских диапазонах. Прослушанный чужой трафик не разглашают."
+],
+"de788e4033ca": [
+"Bande instantanée d'environ 2 MHz ; la correction de dérive (ppm) compte, surtout vers 400 MHz",
+"Мгновенная полоса около 2 МГц; коррекция дрейфа (ppm) важна, особенно около 400 МГц"
+],
+"de7c1b2e3ec5": [
+"10-6",
+"10-6"
+],
+"de7c705a1355": [
+"Modes du manipulateur (CWkmod)",
+"Режимы манипулятора (CWkmod)"
+],
+"de7c780d32d9": [
+"AFC",
+"AFC"
+],
+"de819f15332c": [
+"<b>Pour entendre ces sons sans matériel</b> : la page VSISA du kit (fiche 9) en simule treize, du ping de sonar au chant de la baleine à bosse.",
+"<b>Чтобы услышать эти звуки без оборудования</b>: страница VSISA из набора (лист 9) моделирует тринадцать из них, от пинга сонара до песни горбатого кита."
+],
+"de8a64289fa3": [
+"Bandes et propagation dominante",
+"Диапазоны и преимущественное распространение"
+],
+"de8b361b67a8": [
+"0 à 9 : numéro de mémoire",
+"0 - 9: номер памяти"
+],
+"de8dacad5481": [
+"Calcul : énergie (Wh) = tension × capacité (Ah) ; autonomie (h) = énergie ÷ puissance consommée (fiche DIY16). Courant conseillé : environ 2 A par cellule pour des cellules de récupération, à adapter à la fiche technique si tu la connais. Les durées réelles sont plus courtes (pertes des convertisseurs, âge des cellules).",
+"Расчёт: энергия (Вт·ч) = напряжение × ёмкость (А·ч); автономность (ч) = энергия ÷ потребляемая мощность (лист DIY16). Рекомендуемый ток: примерно 2 А на элемент для восстановленных элементов, адаптируй к техническому описанию, если оно известно. Реальные длительности короче (потери преобразователей, возраст элементов)."
+],
+"de9b55a7ac83": [
+"10-8",
+"10-8"
+],
+"dea54a7f2dbe": [
+"Qui",
+"Кто"
+],
+"dea5a3e6c463": [
+"Ronflement, grésillement, sifflements",
+"Гудение, треск, свисты"
+],
+"dea93766fb01": [
+"Mic",
+"Mic"
+],
+"deb53c992bfd": [
+"Transformateur d'impédance (unun) 49:1",
+"Трансформатор импеданса (унун) 49:1"
+],
+"deb72300e8c0": [
+"Qui s'en charge",
+"Кто этим занимается"
+],
+"deb76cde06b9": [
+"970 / 972 / 974 + 6 chiffres",
+"970 / 972 / 974 + 6 цифр"
+],
+"deb8528abd81": [
+"Décodeur en ligne de commande, sortie NMEA",
+"Декодер командной строки, выход NMEA"
+],
+"deba0e27a476": [
+"Souder et outils",
+"Пайка и инструменты"
+],
+"dec03ac5c6db": [
+"Réseaux de secours radioamateurs IARU région 1 ; 18 160 et 21 360 kHz en USB",
+"Аварийные радиолюбительские сети IARU региона 1; 18 160 и 21 360 кГц в USB"
+],
+"dec2f30d74dc": [
+"Allemagne",
+"Германия"
+],
+"dec9aafaf19b": [
+"1978",
+"1978"
+],
+"decdd91cf625": [
+"136,7 - 136,975 MHz",
+"136,7 - 136,975 MHz"
+],
+"decf06bc73e0": [
+"toute radio à prise micro, sans application",
+"любая рация с гнездом микрофона, без приложения"
+],
+"ded80ebc1cbd": [
+"<b>OFDM</b> (multiplexage par répartition orthogonale de fréquence) : des dizaines à des milliers de sous-porteuses très serrées, chacune lente, émises en même temps. Un trajet qui efface une partie de la bande n'abîme que quelques sous-porteuses, que le code correcteur répare. Sur le waterfall : un rectangle plat aux bords nets, toujours présent. Exemples : <b>DRM</b> en ondes courtes (4,5 à 10 kHz de large), <b>DAB+</b> (1536 sous-porteuses, 1,5 MHz), TNT (8 MHz), Wi-Fi 802.11a/g/n/ac, 4G et 5G, VARA HF.",
+"<b>OFDM</b> (ортогональное частотное мультиплексирование): от десятков до тысяч очень плотных поднесущих, каждая медленная, передаваемых одновременно. Путь, стирающий часть полосы, портит лишь несколько поднесущих, которые чинит код исправления. В водопаде: плоский прямоугольник с чёткими краями, всегда присутствующий. Примеры: <b>DRM</b> на коротких волнах (ширина 4,5 - 10 кГц), <b>DAB+</b> (1536 поднесущих, 1,5 МГц), цифровое ТВ (8 МГц), Wi-Fi 802.11a/g/n/ac, 4G и 5G, VARA HF."
+],
+"dedd2f01dfbb": [
+"<b>Démarrage</b> : « à froid » (aucune donnée en mémoire) la première position prend de 30 secondes à quelques minutes ; « à chaud » quelques secondes.",
+"<b>Запуск</b>: «холодный» (никаких данных в памяти) — первая позиция занимает от 30 секунд до нескольких минут; «горячий» — несколько секунд."
+],
+"deddae945047": [
+"La radio s'arrête sur une fréquence quand sa barre dépasse le <b>seuil de déclenchement</b> (la ligne pointillée). Un appui court sur <b>M</b> passe d'un mode à l'autre ; l'indicateur en haut à gauche montre le mode actif.",
+"Рация останавливается на частоте, когда её столбец превышает <b>порог срабатывания</b> (пунктирная линия). Короткое нажатие <b>M</b> переключает режимы; индикатор вверху слева показывает активный режим."
+],
+"dee2e3a39404": [
+"T37-6",
+"T37-6"
+],
+"def2b5e8a963": [
+"Repères habituels",
+"Обычные ориентиры"
+],
+"def5a43ec5a1": [
+"<a href=\"#20\" color=\"#1A5FB4\"><u>20</u></a>",
+"<a href=\"#20\" color=\"#1A5FB4\"><u>20</u></a>"
+],
+"defc35f42d36": [
+"Ressort",
+"Пружина"
+],
+"df02bacedc01": [
+"-71",
+"-71"
+],
+"df0d5041292a": [
+"77,5 kHz",
+"77,5 kHz"
+],
+"df0eccb3ddb8": [
+"Rien d'audible mais des impulsions au SDR",
+"Ничего не слышно, но есть импульсы на SDR"
+],
+"df145cbbbfb8": [
+"Éruption solaire vue en VLF (SID)",
+"Солнечная вспышка, увиденная в VLF (SID)"
+],
+"df1a07652110": [
+"<b>F + 0</b> ouvre le dernier mode FM utilisé depuis l'écran normal de la radio.",
+"<b>F + 0</b> открывает последний использованный режим FM с обычного экрана рации."
+],
+"df2680a24fec": [
+"Entraînement simple au Morse : la lettre et son code s'affichent en grand. Annoncée pour « ReFleX v6.3.0 ».",
+"Простая тренировка морзянки: буква и её код показываются крупным шрифтом. Анонсировано для «ReFleX v6.3.0»."
+],
+"df2b6bfcf63f": [
+"0,5 %",
+"0,5 %"
+],
+"df2e24c5500f": [
+"Q = XL / R = (1 / R) × √(L / C)",
+"Q = XL / R = (1 / R) × √(L / C)"
+],
+"df2f406b3cd6": [
+"<font name=\"DVM\">4</font>",
+"<font name=\"DVM\">4</font>"
+],
+"df2fec38362c": [
+"Pile LiPo 3,7 V + module de charge TP4056 protégé (DW01)",
+"Батарея LiPo 3,7 В + защищённый модуль зарядки TP4056 (DW01)"
+],
+"df3169b8b824": [
+"CW 7000-7040 · numérique 7040-7060 · phonie 7060-7200",
+"CW 7000-7040 · цифровые 7040-7060 · телефония 7060-7200"
+],
+"df3183be383e": [
+"Rôles",
+"Роли"
+],
+"df3cadb8e3f2": [
+"250,3",
+"250,3"
+],
+"df3ecdff2909": [
+"5 NOAA",
+"5 NOAA"
+],
+"df3f374fb918": [
+"OFF, 15 s à 10 min · KEYS, + ACTIONS, + PTT",
+"OFF, 15 с - 10 мин · KEYS, + ACTIONS, + PTT"
+],
+"df40feb3edac": [
+"Stations de nombres",
+"Номерные станции"
+],
+"df4171adf2c4": [
+"Exécute le firmware : écran, clavier, mémoires, dialogue avec les puces radio, applications. C'est lui que l'on reflashe (UV Studio, CHIRP pour les réglages).",
+"Выполняет прошивку: экран, клавиатура, памяти, обмен с радиомикросхемами, приложения. Именно его перепрошивают (UV Studio, CHIRP для настроек)."
+],
+"df42f32a97ef": [
+"Unun 9:1 pour fil long (écoute)",
+"Унун 9:1 для длинного провода (прослушивание)"
+],
+"df4f02a22040": [
+"* (en CW)",
+"* (в CW)"
+],
+"df57aa0c2817": [
+"C4, R6",
+"C4, R6"
+],
+"df58248c414f": [
+"*",
+"*"
+],
+"df6ea60a0853": [
+"<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. Détails, versions et liens : livret des firmwares alternatifs (FrBookUVK1-K5V3-AltFw).",
+"<b>Не идут в multiboot</b>: Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK и Matoz. Они <b>заменяют всю прошивку</b>, включая multiboot: слоты остаются в памяти, но их больше нельзя выбрать, пока не перепрошить прошивку с multiboot. <b>Не проверено</b>: BD1AHN, deltafw, E25WOP. Подробности, версии и ссылки: брошюра альтернативных прошивок (RuBookUVK1-K5V3-AltFw)."
+],
+"df77cdaefc86": [
+"Robot 72",
+"Robot 72"
+],
+"df7fc234aaa4": [
+"14 074 (20 m)",
+"14 074 (20 m)"
+],
+"df8629fa9c08": [
+"DCS : le même principe en numérique",
+"DCS: тот же принцип в цифровом виде"
+],
+"df88f54bfc50": [
+"Pacifique Nord-Est",
+"Северо-восточная часть Тихого океана"
+],
+"df955a616ae3": [
+"75 MHz. De moins en moins utilisés",
+"75 МГц. Используются всё меньше"
+],
+"df983195babb": [
+"Plan de fréquences autorisées en émission (la saisie de fréquence en réception reste ouverte sur toute la plage 15,0 – 1349,9999 MHz) : FCC (144-148, 420-450) ; CE (144-146, 430-440) ; GB (144-148, 430-440) ; LPD PMR (433-435, 446-447), avec blocage de toutes les touches avant sauf ▲/▼ (après redémarrage) : en mode VFO, on change la fréquence en faisant défiler ▲ / ▼ (dans une même plage VFO), en mode MR, on ne choisit que des canaux déjà programmés avec ▲ / ▼ ; OFF (136-240, 280-500) : plage d'origine.",
+"План разрешённых частот передачи (ввод частоты на приём остаётся открытым во всём диапазоне 15,0 – 1349,9999 МГц): FCC (144-148, 420-450); CE (144-146, 430-440); GB (144-148, 430-440); LPD PMR (433-435, 446-447), с блокировкой всех передних клавиш, кроме ▲/▼ (после перезапуска): в режиме VFO частоту меняют прокруткой ▲ / ▼ (в пределах одного диапазона VFO), в режиме MR выбирают только уже запрограммированные каналы через ▲ / ▼; OFF (136-240, 280-500): оригинальный диапазон."
+],
+"dfaeefff128a": [
+"7 · 8 · 9",
+"7 · 8 · 9"
+],
+"dfb9df3b60d4": [
+"La puce radio BK4829 : schéma fonctionnel",
+"Радиомикросхема BK4829: функциональная схема"
+],
+"dfbaac364ca9": [
+"RTTY sur le waterfall : deux traits parallèles à 170 Hz d'écart (simulation, fiche 6).",
+"RTTY в водопаде: две параллельные черты с разносом 170 Гц (моделирование, лист 6)."
+],
+"dfbab91aab81": [
+"Durée d'émission",
+"Длительность передачи"
+],
+"dfc053767d92": [
+"UV-K1 et UV-K18 avec la carte IOTCU",
+"UV-K1 и UV-K18 с платой IOTCU"
+],
+"dfc9c0853207": [
+"La radio a-t-elle du chiffrement ?",
+"Есть ли у рации шифрование?"
+],
+"dfcdcf9f0a57": [
+"Composant",
+"Компонент"
 ]
 }
