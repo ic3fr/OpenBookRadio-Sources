@@ -29478,5 +29478,445 @@
 "a3ff59f79326": [
 "Aucun port proposé",
 "Не предложено ни одного порта"
+],
+"a4067e9939be": [
+"<b>Mode radio</b> : appuie sur <b>F + 0</b> pour entrer dans la fonction radio.",
+"<b>Режим радио</b>: нажми <b>F + 0</b>, чтобы войти в функцию радио."
+],
+"a40a4781bdf1": [
+"Mesure l'antenne à sa place, dégagée, loin de ton corps et des objets métalliques : elle se décale dès qu'on l'approche.",
+"Измеряй антенну на её месте, открытую, далеко от твоего тела и металлических предметов: она сдвигается, как только к ней приближаются."
+],
+"a40b682515ff": [
+"Dans la liste des canaux d'une liste (EDIT LST) : met le canal dans Monitor / l'ouvre pour le gérer.",
+"В списке каналов списка (EDIT LST): добавляет канал в Monitor / открывает его для управления."
+],
+"a41091f9a1d0": [
+"Selon le modèle, de quelques dizaines de kHz à 0,9, 1,5, 3 GHz ou plus ; au-dessus de 300 MHz, les modèles d'origine mesurent sur des harmoniques et la précision baisse",
+"В зависимости от модели — от нескольких десятков кГц до 0,9, 1,5, 3 ГГц или больше; выше 300 МГц оригинальные модели измеряют на гармониках, и точность падает"
+],
+"a41b5c8ae085": [
+"Les nœuds partagent leur position sur la carte du réseau si un module GNSS est présent.",
+"Узлы делятся своей позицией на карте сети, если есть модуль GNSS."
+],
+"a421b1d28f88": [
+"<b>Multiboot</b> : le firmware peut-il s'installer dans un emplacement du multiboot de F4HWN (MENU maintenu à l'allumage, fiche K02 du livre), à côté de Fusion ? Si c'est « non », il <b>remplace</b> tout le firmware de la radio, multiboot compris.",
+"<b>Multiboot</b>: может ли прошивка установиться в слот multiboot F4HWN (MENU удерживать при включении, лист K02 книги) рядом с Fusion? Если «нет», она <b>заменяет</b> всю прошивку рации, включая multiboot."
+],
+"a426c76d36bc": [
+"Amplificateur audio",
+"Аудиоусилитель"
+],
+"a42730ffad4d": [
+"2,0",
+"2,0"
+],
+"a42bfa1c1bbc": [
+"Sans connexion pendant 90 secondes (après l'allumage ou une déconnexion), le module s'éteint ; rallume la radio pour le réutiliser.",
+"Без соединения в течение 90 секунд (после включения или отключения) модуль выключается; перезапусти рацию, чтобы использовать его снова."
+],
+"a42c9512f599": [
+"MENU : réglages",
+"MENU: настройки"
+],
+"a42fd3e26f05": [
+"Détresse et appel MF",
+"Бедствие и вызов MF"
+],
+"a4309d54459b": [
+"Hop limit / puissance",
+"Hop limit / мощность"
+],
+"a43163a80bb9": [
+"<b><font name=\"DVM\">S</font></b> <font size=\"5.6\" color=\"#6B6B7B\">83</font>",
+"<b><font name=\"DVM\">S</font></b> <font size=\"5.6\" color=\"#6B6B7B\">83</font>"
+],
+"a436a8a3b349": [
+"<b>Limite</b> : il faut Internet, et le réseau d'un autre. En cas de panne générale, il ne reste que ta propre installation : c'est elle qu'il faut préparer.",
+"<b>Ограничение</b>: нужны Интернет и чужая сеть. В случае общей аварии остаётся только твоя собственная установка: именно её нужно подготовить."
+],
+"a438c8afda9e": [
+"époxy deux composants ou polyuréthane de coulée",
+"двухкомпонентная эпоксидка или заливочный полиуретан"
+],
+"a441e06921a4": [
+"Ordinateur : cartes APRS, via le port KISS",
+"Компьютер: карты APRS через порт KISS"
+],
+"a448c1ccf07d": [
+"Valeur et tension écrites en clair : 1000 µF 25 V",
+"Номинал и напряжение написаны открыто: 1000 мкФ 25 В"
+],
+"a455a3747609": [
+"fil relié à la masse de l'unun ; ou ferrites sur le coaxial",
+"провод, соединённый с массой унуна; или ферриты на коаксиале"
+],
+"a457b68a3164": [
+"Notice TarSat STE (Robin Couton)",
+"Инструкция TarSat STE (Robin Couton)"
+],
+"a457e3c68d8d": [
+"L'écran de la radio sur toute la largeur, avec une ligne d'état",
+"Экран рации на всю ширину, со строкой состояния"
+],
+"a45a90fe0dc0": [
+"-85",
+"-85"
+],
+"a4643f737974": [
+"<b>La soudure est la clé</b> : des soudures pleines, brillantes, sans court-circuit. Sous l'antenne Bluetooth de la carte, il faut <b>absolument surélever</b>.",
+"<b>Пайки — это ключ</b>: полные, блестящие пайки без коротких замыканий. Под Bluetooth-антенной платы её <b>обязательно нужно поднять</b>."
+],
+"a465f307afd6": [
+"Tonalité 1750 Hz : ouvrir un relais",
+"Тон 1750 Гц: открыть ретранслятор"
+],
+"a4688d497fef": [
+"-40",
+"-40"
+],
+"a47622824580": [
+"USB. Bande WARC",
+"USB. Диапазон WARC"
+],
+"a4772129f30f": [
+"Qté",
+"Кол-во"
+],
+"a477c821f860": [
+"Pour fabriquer une batterie 12 V avec des cellules 18650 (bornes de moto, USB, afficheur), voir la fiche DIY17.",
+"Как изготовить батарею 12 В из элементов 18650 (клеммы для мотоцикла, USB, индикатор), см. лист DIY17."
+],
+"a47d772ead49": [
+"366 mm",
+"366 mm"
+],
+"a47dbf3d9cf1": [
+"Poser l'antenne ondes courtes",
+"Установить коротковолновую антенну"
+],
+"a482167f2a1c": [
+"TH",
+"TH"
+],
+"a487f1fdd0b0": [
+"Clé RTL-SDR (ou autre SDR couvrant 162 MHz), fiche 3",
+"RTL-SDR-донгл (или другой SDR, покрывающий 162 МГц), лист 3"
+],
+"a4880c665395": [
+"10 dBm = 10 mW ; 27 dBm = 0,5 W ; 30 dBm = 1 W",
+"10 дБм = 10 мВт; 27 дБм = 0,5 Вт; 30 дБм = 1 Вт"
+],
+"a495190bcc2e": [
+"Portugal",
+"Portugal"
+],
+"a496a8244f71": [
+"Direwolf écoute sur le port 8001 par défaut ; le logiciel se connecte à l'adresse de l'ordinateur",
+"Direwolf по умолчанию слушает на порту 8001; программа подключается к адресу компьютера"
+],
+"a4a7e7cd85c7": [
+"Petits tores de ferrite, condensateurs film, diodes",
+"Маленькие ферритовые тороиды, плёночные конденсаторы, диоды"
+],
+"a4ae4990a045": [
+"<b>Le signal.</b> La station envoie des blocs de trois caractères (210 ms, 100 bauds, écart de 170 Hz) toutes les 450 ms ; entre deux blocs, l'autre station répond par un signal bref pour dire « reçu » ou « répète ». <b>Waterfall.</b> Des salves courtes et régulières, avec une petite réponse plus faible entre elles : un « tchip-tchip » de criquet. Devenu rare en ondes courtes (fiche 20).",
+"<b>Сигнал.</b> Станция отправляет блоки из трёх символов (210 мс, 100 Бод, разнос 170 Гц) каждые 450 мс; между двумя блоками другая станция отвечает коротким сигналом «принято» или «повтори». <b>Водопад.</b> Короткие равномерные пакеты с маленьким более слабым ответом между ними: «чип-чип» сверчка. Стал редким на коротких волнах (лист 20)."
+],
+"a4b2858787d4": [
+"<b>Avant de commencer.</b> C'est une modification de <b>soudure fine</b> : il faut un fer à souder, idéalement une station à air chaud, des pinces fines, une perceuse et de la patience. Une erreur peut abîmer la radio pour de bon. Retire la batterie, travaille sur une table propre et bien éclairée, et <b>flashe d'abord le firmware Si4732</b> (sans lui, impossible de tester). Les photos de chaque étape sont dans le tutoriel IOTCU (k1.iotcu.cn), traduit en entier avec ses photos dans la fiche M06 : garde-le ouvert à côté de cette fiche.",
+"<b>Прежде чем начать.</b> Это модификация с <b>тонкой пайкой</b>: нужны паяльник, в идеале термовоздушная станция, тонкий пинцет, дрель и терпение. Ошибка может окончательно испортить рацию. Вынь батарею, работай на чистом, хорошо освещённом столе и <b>сначала прошей прошивку Si4732</b> (без неё проверить невозможно). Фото каждого этапа есть в руководстве IOTCU (k1.iotcu.cn), полностью переведённом с фото на листе M06: держи его открытым рядом с этим листом."
+],
+"a4b341c40af9": [
+"Le plus courant sur les céramiques",
+"Самое распространённое на керамических"
+],
+"a4b574f66805": [
+"Montgolfière (en vol)",
+"Воздушный шар (в полёте)"
+],
+"a4bad53c1daf": [
+"<a href=\"#k12\" color=\"#1A5FB4\"><u>K12</u></a>",
+"<a href=\"#k12\" color=\"#1A5FB4\"><u>K12</u></a>"
+],
+"a4bad5d6389e": [
+"oui : c'est lui qui le fournit",
+"да: именно он её предоставляет"
+],
+"a4c1d0441ce7": [
+"CB",
+"CB"
+],
+"a4c3a745e17c": [
+"10 mW",
+"10 mW"
+],
+"a4cbd21f4a3d": [
+"Delta",
+"Delta"
+],
+"a4d1c532041a": [
+"Stocke l'énergie dans un champ électrique ; laisse mieux passer les fréquences hautes",
+"Накапливает энергию в электрическом поле; лучше пропускает высокие частоты"
+],
+"a4d43a9e2291": [
+"Groupe de navires",
+"Группа судов"
+],
+"a4d506253992": [
+"Filtres passe-bas HF : valeurs par bande",
+"HF-ФНЧ: значения по диапазонам"
+],
+"a4e9788388a8": [
+"Flashage interrompu ou mauvais fichier",
+"Прерванная прошивка или неправильный файл"
+],
+"a4ec20d82014": [
+"CW 7000-7040 · CW/numérique 7040-7050 · tous modes 7050-7300",
+"CW 7000-7040 · CW/цифровые 7040-7050 · все виды 7050-7300"
+],
+"a4ef911b2161": [
+"Mode fréquence : change de fréquence selon le pas choisi. Mode mémoire : parcourt les canaux liste par liste, puis les mémoires sans liste (NONE) et les copies Monitor (MONI) ; une mémoire sans liste reste aussi à sa place.",
+"Режим частоты: меняет частоту на выбранный шаг. Режим памяти: перебирает каналы список за списком, затем ячейки без списка (NONE) и копии Monitor (MONI); ячейка без списка также остаётся на своём месте."
+],
+"a4f1389a7255": [
+"Neige",
+"Снег"
+],
+"a4f3d3b5b298": [
+"Pour identifier le jeu : mesure la durée d'un ton et la fréquence du ton le plus aigu.",
+"Чтобы распознать набор: измерь длительность тона и частоту самого высокого тона."
+],
+"a4f40bc358fc": [
+"7.5 · 13 novembre 2026 (dans le pack)",
+"7.5 · 13 ноября 2026 (в пакете)"
+],
+"a4fd6ac33170": [
+"Quel type pour quel usage",
+"Какой тип для чего"
+],
+"a504dde837f9": [
+"Inductance d'une bobine",
+"Индуктивность катушки"
+],
+"a50c849d6141": [
+"Doppler",
+"Doppler"
+],
+"a51c30e8cd91": [
+"118,015 → 118,0167 ; 124,840 → 124,8417",
+"118,015 → 118,0167 ; 124,840 → 124,8417"
+],
+"a52a57dc1fa0": [
+"Met la fréquence reçue en liste noire et reprend le scan.",
+"Добавляет принятую частоту в чёрный список и возобновляет сканирование."
+],
+"a52c872685a0": [
+"Inmarsat AERO",
+"Inmarsat AERO"
+],
+"a53daedd9ad7": [
+"M17",
+"M17"
+],
+"a54a8e39c33b": [
+"Un symbole DSC est un mot de 10 bits : 7 bits d'information et 3 bits de contrôle (nombre de zéros dans les 7 bits). Une alerte de détresse est émise 5 fois de suite, puis répétée jusqu'à l'accusé de réception d'une station côtière ou d'un navire. La phonie suit sur le canal 16 ou sur 2182 kHz.",
+"Символ DSC — 10-битное слово: 7 информационных битов и 3 контрольных (количество нулей в 7 битах). Сигнал бедствия передаётся 5 раз подряд, затем повторяется до подтверждения приёма береговой станцией или судном. Телефония идёт дальше на канале 16 или на 2182 кГц."
+],
+"a54d31813d7f": [
+"<b>Sondeurs ionosphériques</b> : ils balaient toute la bande HF pour mesurer l'ionosphère (fiche 44).",
+"<b>Ионозонды</b>: они проходят весь диапазон HF, чтобы измерять ионосферу (лист 44)."
+],
+"a5573bc19152": [
+"<b>Play</b> : envoie le message une fois. <b>Repeat</b> : l'envoie en boucle, avec la pause CWmrpt entre deux envois.",
+"<b>Play</b>: отправляет сообщение один раз. <b>Repeat</b>: отправляет по кругу с паузой CWmrpt между отправками."
+],
+"a55bda62f4af": [
+"Curiosités et signaux militaires des ondes courtes",
+"Диковины и военные сигналы коротких волн"
+],
+"a56cf9323f29": [
+"198 mm",
+"198 mm"
+],
+"a56f7c9dd7ab": [
+"Pulsar PSR B0329+54",
+"Pulsar PSR B0329+54"
+],
+"a570e51f23bd": [
+"446,1 à 446,2 MHz : canaux numériques dPMR et DMR Tier 1 (fiche 13)",
+"446,1 - 446,2 МГц: цифровые каналы dPMR и DMR Tier 1 (лист 13)"
+],
+"a57212dedb5a": [
+"OFF pour tout entendre (fiche 10)",
+"OFF, чтобы слышать всё (лист 10)"
+],
+"a57a8f66272a": [
+"123,0",
+"123,0"
+],
+"a585201f6e87": [
+"Note sur papier, dans la zone ci-dessous, la version de chaque firmware installé sur chaque radio.",
+"Запиши на бумаге, в поле ниже, версию каждой прошивки, установленной на каждой рации."
+],
+"a589afc85b1c": [
+"MarineTraffic, VesselFinder, AISHub",
+"MarineTraffic, VesselFinder, AISHub"
+],
+"a58a9c454902": [
+"CBSkaner (application des utilisateurs)",
+"CBSkaner (пользовательское приложение)"
+],
+"a58b12bf7908": [
+"L2",
+"L2"
+],
+"a5952a1b6c1b": [
+"Sur les multimètres qui l'ont",
+"На мультиметрах, у которых она есть"
+],
+"a59ae13cfadb": [
+"DWD Pinneberg DDH3 / DDK3 / DDK6 (Allemagne)",
+"DWD Pinneberg DDH3 / DDK3 / DDK6 (Германия)"
+],
+"a59b0a148085": [
+"Entraînement au contact (QSO) en Morse avec ton manipulateur : écoute la station, puis réponds en suivant le texte affiché. Annoncée pour Brass (fiche K14).",
+"Тренировка связи (QSO) морзянкой с твоим ключом: слушай станцию, затем отвечай по показанному тексту. Анонсировано для Brass (лист K14)."
+],
+"a59dc56aea4e": [
+"NanoVNA",
+"NanoVNA"
+],
+"a5a10309513a": [
+"3,5 mm : bague micro · manchon PTT ; 2,5 mm : manchon masse",
+"3,5 мм: кольцо микрофона · гильза PTT; 2,5 мм: гильза массы"
+],
+"a5a185c5e421": [
+"Le capteur",
+"Датчик"
+],
+"a5a5877ebf19": [
+"Découpe à la scie à métaux, perçage en acier rapide, finition à la lime. Il n'y a ni ressort, ni roulement, ni axe : c'est l'élasticité du circuit imprimé qui fait le travail.",
+"Резка ножовкой по металлу, сверление свёрлами из быстрорежущей стали, доводка напильником. Нет ни пружины, ни подшипника, ни оси: всю работу делает упругость печатной платы."
+],
+"a5a5a7e60874": [
+"Rétroéclairage à l'émission ou à la réception",
+"Подсветка при передаче или приёме"
+],
+"a5a5fd3baeb8": [
+"Séquence (Hz)",
+"Последовательность (Гц)"
+],
+"a5b8befb33a5": [
+"<b>3. Dessouder le BK1080.</b> À l'air chaud (environ 350 °C), chauffe les pattes en tournant puis soulève la puce à la pince ; ou au fer, en noyant les deux rangées de pattes de soudure et en déplaçant vite la panne. Ne chauffe pas trop longtemps : les pastilles se décollent.",
+"<b>3. Выпаять BK1080.</b> Горячим воздухом (около 350 °C) прогревай выводы круговыми движениями, затем подними микросхему пинцетом; или паяльником, залив оба ряда выводов припоем и быстро двигая жалом. Не грей слишком долго: площадки отслаиваются."
+],
+"a5bad3a2b9a5": [
+"EPIRB, PLB, ELT, AIS-SART, SART radar : signaux, alerte et écoute",
+"EPIRB, PLB, ELT, AIS-SART, радарный SART: сигналы, тревога и прослушивание"
+],
+"a5bb10720b9c": [
+"vérifié en ligne",
+"проверено онлайн"
+],
+"a5c14d994d54": [
+"<b><font name=\"DVM\">}</font></b> <font size=\"5.6\" color=\"#6B6B7B\">125</font>",
+"<b><font name=\"DVM\">}</font></b> <font size=\"5.6\" color=\"#6B6B7B\">125</font>"
+],
+"a5c2968bc09b": [
+"T50-6",
+"T50-6"
+],
+"a5ca6e6cb866": [
+"Une fois la soudure finie, <b>fais d'abord cet essai</b>, et ne continue le montage qu'après avoir vérifié que tout marche.",
+"Закончив пайку, <b>сначала сделай эту проверку</b> и продолжай сборку, только убедившись, что всё работает."
+],
+"a5cdfc40c852": [
+"<b><font name=\"DVM\">i</font></b> <font size=\"5.6\" color=\"#6B6B7B\">105</font>",
+"<b><font name=\"DVM\">i</font></b> <font size=\"5.6\" color=\"#6B6B7B\">105</font>"
+],
+"a5cf19087173": [
+"Édition des registres",
+"Редактирование регистров"
+],
+"a5d32651b54f": [
+"<a href=\"#28\" color=\"#1A5FB4\"><u>28</u></a>, <a href=\"#29\" color=\"#1A5FB4\"><u>29</u></a>",
+"<a href=\"#28\" color=\"#1A5FB4\"><u>28</u></a>, <a href=\"#29\" color=\"#1A5FB4\"><u>29</u></a>"
+],
+"a5d933141f19": [
+"FM. Le décalage dépend du pays",
+"FM. Сдвиг зависит от страны"
+],
+"a5e4c26b317c": [
+"GPL-3.0 ou plus (Armel F4HWN), version 1.2.5 avec la v7.0.0",
+"GPL-3.0 или новее (Armel F4HWN), версия 1.2.5 с v7.0.0"
+],
+"a5e6cba79bfd": [
+"Audio sur FM ou BLU, avant ou après la phrase vocale",
+"Аудио в FM или SSB, до или после голосовой фразы"
+],
+"a5ea90bf4c0f": [
+"List K09 · manuel F4HWN + v7.0.0",
+"Лист K09 · руководство F4HWN + v7.0.0"
+],
+"a5eb7a189df6": [
+"C : Contingence",
+"C: Непредвиденный случай (Contingency)"
+],
+"a5eb8edab8ed": [
+"SSID",
+"SSID"
+],
+"a5efc6b73d8e": [
+"Fréquence de résonance",
+"Резонансная частота"
+],
+"a5f96a43ef5e": [
+"67,0",
+"67,0"
+],
+"a5fab34a53e9": [
+"<b><font name=\"DVM\">+</font></b> <font size=\"5.6\" color=\"#6B6B7B\">43</font>",
+"<b><font name=\"DVM\">+</font></b> <font size=\"5.6\" color=\"#6B6B7B\">43</font>"
+],
+"a602a9fa38e6": [
+"<b>Résultat de l'essai</b> : <b>tout est normal</b> → passe à l'étape suivante. <b>Un essai reste muet</b> → <b>arrête tout de suite</b> ! L'installation a un problème. Prends des <b>photos nettes, en haute définition, des soudures</b> et une <b>vidéo de l'essai</b>, et contacte la personne qui t'aide pour chercher la panne.",
+"<b>Результат проверки</b>: <b>всё нормально</b> → переходи к следующему этапу. <b>Одна проверка остаётся немой</b> → <b>сразу остановись</b>! Со сборкой проблема. Сделай <b>чёткие фото паек в высоком разрешении</b> и <b>видео проверки</b> и свяжись с человеком, который тебе помогает, чтобы искать неисправность."
+],
+"a60ff5e0371e": [
+"Condensateur variable d'accord, filtres, découplage (fiche 57)",
+"Переменный конденсатор настройки, фильтры, развязка (лист 57)"
+],
+"a61a9c050793": [
+"PSK31",
+"PSK31"
+],
+"a6244ad45c69": [
+"Aucun son",
+"Нет звука"
+],
+"a624db72be10": [
+"Sans menu : avec le PTT (toutes versions)",
+"Без меню: через PTT (все версии)"
+],
+"a62ae15f1093": [
+"VHF 118 - 137 MHz, AM, une fréquence par aérodrome",
+"VHF 118 - 137 МГц, AM, одна частота на аэродром"
+],
+"a62ec553a196": [
+"La base de firmware personnalisé qui a réuni les modifications OneOfEleven, le spectre de fagci et l'ensemble des fonctions radio étendues.",
+"Основа пользовательской прошивки, объединившая модификации OneOfEleven, спектр fagci и весь набор расширенных радиофункций."
+],
+"a630afc26906": [
+"<b>Liste des modifications</b> : publiée à part, dans le fichier EN-listofchange-OBRadio.pdf (en anglais), qui accompagne le livre. <b>Firmwares alternatifs</b> (hors famille F4HWN, compatibilités multiboot et applications) : livret à part, FrBookUVK1-K5V3-AltFw (même version que le livre).",
+"<b>Список изменений</b>: опубликован отдельно, в файле EN-listofchange-OBRadio.pdf (на английском), сопровождающем книгу. <b>Альтернативные прошивки</b> (вне семейства F4HWN, совместимость с multiboot и приложениями): отдельная брошюра, RuBookUVK1-K5V3-AltFw (та же версия, что и книга)."
+],
+"a6322dae6eb1": [
+"1,1",
+"1,1"
+],
+"a6391c35ad2c": [
+"128 Ko : c'est là qu'est écrit le firmware (F4HWN v7 en occupe environ 90 % des 118 Ko qui lui sont réservés). Flasher, c'est réécrire cette mémoire",
+"128 КБ: именно сюда записана прошивка (F4HWN v7 занимает примерно 90 % зарезервированных для неё 118 КБ). Прошивать — значит перезаписывать эту память"
 ]
 }
