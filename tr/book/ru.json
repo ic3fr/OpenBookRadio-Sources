@@ -11438,5 +11438,445 @@
 "3f598a3a49af": [
 "À l'oreille : un « tic-tic » grave et régulier, 2 lignes par seconde, avec des variations de ton selon les zones claires et sombres.",
 "На слух: низкое и равномерное «тик-тик», 2 строки в секунду, с изменением тона в зависимости от светлых и тёмных участков."
+],
+"3f5a5c832704": [
+"laiton M3",
+"латунь M3"
+],
+"3f5cae5b1750": [
+"••••—",
+"••••—"
+],
+"3f61ae20934e": [
+"Versions V4, V4a, V4b",
+"Версии V4, V4a, V4b"
+],
+"3f638aebdf16": [
+"<font name=\"DVM\">9</font>",
+"<font name=\"DVM\">9</font>"
+],
+"3f670c0c7d74": [
+"J'ai chargé mes fréquences sauvegardées (d'un autre firmware) ou le fichier de fréquences de quelqu'un d'autre, et la radio marche mal.",
+"Я загрузил сохранённые частоты (из другой прошивки) или чужой файл частот, и рация работает плохо."
+],
+"3f6a5fff0807": [
+"<b>Le signal.</b> L'hydrogène froid de la Voie lactée émet un souffle très faible sur 1420,405 MHz. Le mouvement des bras de la galaxie le décale par effet Doppler : on voit plusieurs petites bosses. <b>Waterfall.</b> Presque rien dans le waterfall d'une seconde à l'autre : il faut moyenner longtemps pour voir les bosses sortir du bruit. Ici, regarde le spectre moyen à l'arrêt. Une parabole ou un cornet, un préampli et une clé SDR suffisent (fiche 49).",
+"<b>Сигнал.</b> Холодный водород Млечного Пути излучает очень слабый шум на 1420,405 МГц. Движение рукавов Галактики сдвигает его из-за эффекта Доплера: видно несколько небольших горбов. <b>Водопад.</b> В водопаде от секунды к секунде почти ничего: нужно долго усреднять, чтобы увидеть, как горбы выходят из шума. Здесь смотри на усреднённый спектр в статике. Хватит параболы или рупора, предусилителя и SDR-донгла (лист 49)."
+],
+"3f6f18c81aa4": [
+"#F",
+"#F"
+],
+"3f72893a9278": [
+"Montants de pivot",
+"Шарнирные стойки"
+],
+"3f7427c02c2f": [
+"Position, trame paire : ICAO 40621D, altitude 38 000 ft, latitude CPR 93000, longitude CPR 51372",
+"Позиция, чётный кадр: ICAO 40621D, высота 38 000 ft, широта CPR 93000, долгота CPR 51372"
+],
+"3f788e8e1dd6": [
+"1 nF à quelques µF",
+"1 нФ - несколько мкФ"
+],
+"3f7ac97671fd": [
+"LNA",
+"LNA"
+],
+"3f7b8bad701a": [
+"Les quatre systèmes",
+"Четыре системы"
+],
+"3f7cc9ca4d46": [
+"Niveau audio, fréquence 144,800 MHz, squelch, vitesse série identique",
+"Уровень аудио, частота 144,800 МГц, squelch, одинаковая скорость последовательного порта"
+],
+"3f7e2307a1d8": [
+"De-Emphasis, De-Scrambling, Expander, DAC",
+"De-Emphasis, De-Scrambling, Expander, DAC"
+],
+"3f808a1c61bb": [
+"Tutoriel partagé librement par son auteur (IOTCU), qui accepte qu'on le reprenne ; photos du document d'origine.",
+"Туториал свободно распространяется автором (IOTCU), который соглашается на его использование; фото из оригинального документа."
+],
+"3f8c00a5139e": [
+"20 novembre 2026",
+"20 ноября 2026"
+],
+"3f8ec46bfa74": [
+"ATS_MINI (G8PTN)",
+"ATS_MINI (G8PTN)"
+],
+"3f932d9811a1": [
+"232 mm",
+"232 mm"
+],
+"3f985cf30351": [
+"SI / SIR",
+"SI / SIR"
+],
+"3fa2b74b311c": [
+"Finlande",
+"Финляндия"
+],
+"3fa560e417cc": [
+"Un nouvel appui sur la même touche latérale fait avancer le mode ou l'entrée, et ferme la fenêtre de vitesse. Une touche latérale avec une autre action ferme la fenêtre et lance cette action.",
+"Повторное нажатие той же боковой клавиши переключает режим или вход и закрывает окно скорости. Боковая клавиша с другим действием закрывает окно и запускает это действие."
+],
+"3fa7cf77ee7d": [
+"~3 dBi, 100 à 120 Ω",
+"~3 dBi, 100 - 120 Ом"
+],
+"3fb1f11b5b40": [
+"Le signal 406 MHz",
+"Сигнал 406 МГц"
+],
+"3fb8d00c3811": [
+"Ouverture du rayonnement (largeur du lobe principal)",
+"Апертура излучения (ширина ДН основного лепестка)"
+],
+"3fbb840b608c": [
+"choisis le VFO1 du haut comme actif ;",
+"выбери верхний VFO1 активным;"
+],
+"3fbe07cb2d05": [
+"Démonstration graphique : effet plasma animé",
+"Графическая демонстрация: анимированный эффект плазмы"
+],
+"3fc3217a1d42": [
+"Émet sur le VFO radio (jamais sur la station FM), puis l'écoute FM reprend.",
+"Передаёт на радио-VFO (никогда на FM-станции), затем прослушивание FM возобновляется."
+],
+"3fc6535660cb": [
+"PMR446 : les 16 canaux (FM étroite, pas de 12,5 kHz)",
+"PMR446: 16 каналов (узкая FM, шаг 12,5 кГц)"
+],
+"3fd81442cb33": [
+"SL · SA",
+"SL · SA"
+],
+"3fe1bb0b5607": [
+"<b><font name=\"DVM\">k</font></b> <font size=\"5.6\" color=\"#6B6B7B\">107</font>",
+"<b><font name=\"DVM\">k</font></b> <font size=\"5.6\" color=\"#6B6B7B\">107</font>"
+],
+"3fe92f23ebb2": [
+"TAK, TAK_TRACKER, LOST_AND_FOUND, CLIENT_HIDDEN",
+"TAK, TAK_TRACKER, LOST_AND_FOUND, CLIENT_HIDDEN"
+],
+"3fe95633e15c": [
+"Audio et Radio : le son et la réception",
+"Audio и Radio: звук и приём"
+],
+"3fea46beaa92": [
+"casque, oreillette",
+"наушники, гарнитура"
+],
+"3ff54b607a5e": [
+"La page consultée donnait la 2.8.0 en alpha et la 2.8.1 comme dernière publication, sans date : vérifie la version stable avant de flasher.",
+"Просмотренная страница приводила 2.8.0 как альфу и 2.8.1 как последний выпуск, без даты: проверь стабильную версию перед прошивкой."
+],
+"4001ac4b672e": [
+"<b>Beam</b> : envoie un seul canal ou le VFO à une radio compatible ; l'action se met sur une touche (menu des touches).",
+"<b>Beam</b>: отправляет один канал или VFO на совместимую рацию; действие назначают клавише (меню клавиш)."
+],
+"400515b706fd": [
+"10-10",
+"10-10"
+],
+"40055bf5d0bc": [
+"Ce que dit l'écran",
+"Что говорит экран"
+],
+"400621153e90": [
+"<b>En bref.</b> Un bon plan de communication tient sur une page et se prépare <b>avant</b> la crise. La méthode <b>PACE</b> (Principal, Alternatif, Contingence, Urgence) prévoit quatre moyens classés ; quand l'un ne répond plus, on passe au suivant. Le plan dit <b>qui</b>, <b>quoi</b> (le moyen), <b>quand</b> (l'heure de veille) et <b>où</b> (la fréquence ou le canal).",
+"<b>Кратко.</b> Хороший план связи умещается на одной странице и готовится <b>до</b> кризиса. Метод <b>PACE</b> (Primary — основной, Alternate — альтернативный, Contingency — запасной, Emergency — аварийный) предусматривает четыре упорядоченных средства; когда одно больше не отвечает, переходят к следующему. План говорит <b>кто</b>, <b>что</b> (средство), <b>когда</b> (час дежурства) и <b>где</b> (частота или канал)."
+],
+"4016879f81e9": [
+"Sur bande perforée, toutes les cases percées : le caractère est effacé",
+"На перфоленте пробиты все позиции: символ стёрт"
+],
+"402b42aa3f41": [
+"Le PTT utilise toujours le VFO sélectionné et ses réglages d'émission, jamais le canal reçu temporairement.",
+"PTT всегда использует выбранный VFO и его настройки передачи, никогда временно принятый канал."
+],
+"402b92ddcbb2": [
+"airframes.io",
+"airframes.io"
+],
+"4033a286f255": [
+"64,8°, 3 plans",
+"64,8°, 3 плоскости"
+],
+"40467a1042a9": [
+"Message à l'allumage, activé ou non.",
+"Сообщение при включении, включено или нет."
+],
+"405f45092d84": [
+"Modifications",
+"Модификации"
+],
+"406110f61a5c": [
+"Fin de bande",
+"Конец диапазона"
+],
+"406dadd2f407": [
+"<b>Ce qu'on retire</b> : l'identification permet de reconnaître la balise (les lettres figurent sur les cartes aéronautiques) et donc d'estimer ta distance à un aéroport ou à une route aérienne.",
+"<b>Что из этого получается</b>: опознавательный сигнал позволяет узнать маяк (буквы есть на аэронавигационных картах), а значит оценить твоё расстояние до аэропорта или воздушной трассы."
+],
+"408a0dc69b89": [
+"À l'oreille, en FM : un « grésillement » régulier et rapide de quelques secondes, qui commence par un ton plus pur (le préambule). Dans un waterfall, deux raies serrées qui alternent (fiche 5).",
+"На слух, в FM: равномерный и быстрый «треск» длительностью несколько секунд, начинающийся более чистым тоном (преамбулой). В водопаде — две тесные чередующиеся линии (лист 5)."
+],
+"408ad79b90ff": [
+"32,9 cm",
+"32,9 cm"
+],
+"408b5a82bc31": [
+"Comment ça marche",
+"Как это работает"
+],
+"408ca6591063": [
+"(MR et VFO) Change la largeur de bande.",
+"(MR и VFO) Меняет ширину полосы."
+],
+"409fd977aac4": [
+"Étalons OPEN, SHORT et LOAD (50 Ω) en SMA, deux câbles courts, un raccord SMA femelle-femelle (THRU)",
+"Эталоны OPEN, SHORT и LOAD (50 Ом) в SMA, два коротких кабеля, переходник SMA «мама»-«мама» (THRU)"
+],
+"40a256600d01": [
+"Bleue (en plus)",
+"Синий (дополнительно)"
+],
+"40a2b9ed690d": [
+"débit, modulation par position d'impulsion",
+"скорость, позиционно-импульсная модуляция"
+],
+"40a524a11fef": [
+"Quelques radios ajoutent des tons de la série étendue (par exemple 69,3 ; 159,8 ; 165,5 ; 171,3 ; 177,3 ; 183,5 ; 189,9 ; 196,6 ; 199,5 ; 206,5 ; 229,1 ; 254,1 Hz), qui ne sont pas reconnus par tous les modèles.",
+"Некоторые рации добавляют тоны расширенной серии (например, 69,3; 159,8; 165,5; 171,3; 177,3; 183,5; 189,9; 196,6; 199,5; 206,5; 229,1; 254,1 Гц), которые распознают не все модели."
+],
+"40aae2cf4296": [
+"<b>Courbe.</b> Le son démodulé (multiplex) contient la voie L+R, un pilote à 19 kHz, la voie L-R autour de 38 kHz et le RDS à 57 kHz. <b>Waterfall.</b> Vu sur 0 à 60 kHz après la démodulation : un bloc grave, un trait fin à 19 kHz, un bloc plus faible au milieu et le RDS tout en haut (fiche 12).",
+"<b>Кривая.</b> Демодулированный звук (мультиплекс) содержит канал L+R, пилот-тон 19 кГц, канал L-R вокруг 38 кГц и RDS на 57 кГц. <b>Водопад.</b> В полосе 0 - 60 кГц после демодуляции: низкий блок, тонкая линия на 19 кГц, более слабый блок посередине и RDS на самом верху (лист 12)."
+],
+"40aaecb478f4": [
+"Points forts",
+"Сильные стороны"
+],
+"40ae8703af4e": [
+"github.com/Robby69400/Sonic (fichiers dans le dossier .DOWNLOAD_HERE : f4hwn.sonic1k / sonic4k, pilotes CHIRP 1024 et 4096 canaux, manuel)",
+"github.com/Robby69400/Sonic (файлы в папке .DOWNLOAD_HERE: f4hwn.sonic1k / sonic4k, драйверы CHIRP на 1024 и 4096 каналов, руководство)"
+],
+"40b49c2ee419": [
+"Couper / rallumer l'écran",
+"Выключить / снова включить экран"
+],
+"40ba9014312d": [
+"volume du son envoyé",
+"громкость отправленного звука"
+],
+"40cc41bbf735": [
+"Décodeur générique de capteurs 433 et 868 MHz, focus 868 MHz",
+"Универсальный декодер датчиков 433 и 868 МГц, акцент на 868 МГц"
+],
+"40d6cd948f2f": [
+"10-5",
+"10-5"
+],
+"40d8b489faa7": [
+"Ce qu'on obtient",
+"Что получаем"
+],
+"40dbcd245ac2": [
+"21,5 cm",
+"21,5 cm"
+],
+"40ea8a9891eb": [
+"<a href=\"#16\" color=\"#1A5FB4\"><u>16</u></a>, <a href=\"#17\" color=\"#1A5FB4\"><u>17</u></a>",
+"<a href=\"#16\" color=\"#1A5FB4\"><u>16</u></a>, <a href=\"#17\" color=\"#1A5FB4\"><u>17</u></a>"
+],
+"40f1889fff58": [
+"14 080 (RTTY) · 14 230 (SSTV) · 14 300 (secours)",
+"14 080 (RTTY) · 14 230 (SSTV) · 14 300 (аварийный)"
+],
+"40f76d98791e": [
+"Remerciements particuliers de l'auteur à lohtse, mkalin22, Konstantin Leibovitch et Robby69, ainsi qu'aux membres de la communauté qui ont fourni des rapports reproductibles sur radio réelle, des retours de configuration de compilation et des tests de non-régression pour Messenger, Range Check, le spectre, la FM et la sécurité radio.",
+"Особая благодарность автора lohtse, mkalin22, Константину Лейбовичу и Robby69, а также членам сообщества, предоставившим воспроизводимые отчёты на реальных рациях, отзывы о конфигурациях сборки и регрессионные тесты для Messenger, Range Check, спектра, FM и радиобезопасности."
+],
+"41010fb0e413": [
+"Fais un nœud ou pose un serre-câble à l'intérieur du tube : c'est lui qui tiendra le poids, pas les soudures.",
+"Завяжи узел или поставь кабельную стяжку внутри трубы: именно она будет держать вес, а не пайка."
+],
+"41058706882a": [
+"MENU, valider",
+"MENU, подтвердить"
+],
+"41066e6ee4bb": [
+"Matériel spécialisé",
+"Специализированное оборудование"
+],
+"410832c34574": [
+"On se déplace vers la source",
+"Движутся к источнику"
+],
+"410fbcfcaa2a": [
+"5. Mesurer un câble coaxial",
+"5. Измерить коаксиальный кабель"
+],
+"411272d2fbcd": [
+"Types de messages (type code)",
+"Типы сообщений (type code)"
+],
+"4117a22f749b": [
+"LoRa module la fréquence en balayage rapide (« chirp ») : SF7 est rapide et courte portée, SF12 est lent et longue portée.",
+"LoRa модулирует частоту быстрой развёрткой («chirp»): SF7 быстрый и с малой дальностью, SF12 медленный и с большой дальностью."
+],
+"411ff9a79614": [
+"Écouter avions, marine, radioamateur, PMR",
+"Слушать самолёты, морскую связь, радиолюбителей, PMR"
+],
+"41225c2b8724": [
+"Allouis (France), 800 kW",
+"Аллуи (Франция), 800 кВт"
+],
+"412dfc51a827": [
+"<b>Le signal.</b> Seize tonalités de 605 à 2915 Hz émises ensemble, chacune modulée en phase 75 fois par seconde. <b>Waterfall.</b> Un peigne de quatorze raies régulières de 935 à 2365 Hz, plus deux raies à l'écart, à 605 et 2915 Hz ; à l'oreille, un ronflement musical (fiche 44).",
+"<b>Сигнал.</b> Шестнадцать тонов от 605 до 2915 Гц, передаваемых одновременно, каждый с фазовой модуляцией 75 раз в секунду. <b>Водопад.</b> Гребёнка из четырнадцати равномерных линий от 935 до 2365 Гц плюс две отдельные линии на 605 и 2915 Гц; на слух — музыкальное гудение (лист 44)."
+],
+"4130545f27e3": [
+"Les événements <b>OOOI</b> rythment un vol et sont envoyés automatiquement : OUT (départ de la porte), OFF (décollage), ON (atterrissage), IN (arrivée à la porte).",
+"События <b>OOOI</b> задают ритм полёта и отправляются автоматически: OUT (отход от гейта), OFF (взлёт), ON (посадка), IN (прибытие к гейту)."
+],
+"4136c3c60514": [
+"Une calibration d'une autre radio dégrade réception et émission",
+"Калибровка от другой рации ухудшает приём и передачу"
+],
+"413dd0dab3a5": [
+"Les bandes sont maintenant réaffectées.",
+"Теперь диапазоны переназначены."
+],
+"4141d160957f": [
+"Fusion : oui ; Service : non",
+"Fusion: да; Service: нет"
+],
+"41425926ed80": [
+"B = 2400 Hz, N = 100 : df = 24 Hz",
+"B = 2400 Hz, N = 100 : df = 24 Hz"
+],
+"4144eb736088": [
+"Du son entendu au service et à la fiche à consulter",
+"От услышанного звука к службе и нужному листу"
+],
+"4145524dacb6": [
+"Un point de frein-filet après réglage",
+"Капля фиксатора резьбы после настройки"
+],
+"414a24c08a29": [
+"Application de téléphone (nRF Connect, LightBlue), ou carte ESP32 qui scanne",
+"Приложение для телефона (nRF Connect, LightBlue) или плата ESP32, которая сканирует"
+],
+"414a2f3704d9": [
+"Dans Falcon",
+"В Falcon"
+],
+"414e802a6c81": [
+"<b>3.6.3, spectre</b> : le comportement d'Armel (une mesure par colonne) est gardé jusqu'à 128 échantillons ; 256, 512 et 1024 remplissent un tampon caché et n'affichent que des balayages complets de 128 colonnes, pour que des balayages partiels ou de vieux pics de bruit n'aplatissent pas le graphe. Choix VFO corrigés : <b>16 à 1024</b> échantillons ; un réglage 2048 enregistré est ramené à 1024. Même échelle et même tampon pour le spectre des mémoires.",
+"<b>3.6.3, спектр</b>: поведение Armel (одно измерение на столбец) сохранено до 128 отсчётов; 256, 512 и 1024 заполняют скрытый буфер и показывают только полные проходы по 128 столбцов, чтобы частичные проходы или старые пики шума не сплющивали график. Исправлен выбор VFO: <b>16 - 1024</b> отсчёта; сохранённая настройка 2048 сводится к 1024. Та же шкала и тот же буфер для спектра памяти."
+],
+"414ffaa91a35": [
+"× 10",
+"× 10"
+],
+"4150e49ce29b": [
+"<b>Message illisible</b> : choisis le bon type (-f numeric, -f alpha ou auto) ; un message numérique affiché en alpha donne des symboles.",
+"<b>Неразборчивое сообщение</b>: выбери правильный тип (-f numeric, -f alpha или auto); цифровое сообщение, показанное как alpha, даёт символы."
+],
+"415340198312": [
+"La courbe ne bouge plus quand on touche le câble",
+"Кривая больше не двигается, когда трогаешь кабель"
+],
+"4156c833e80b": [
+"<b>Pour écouter</b> : tu entends les stations de toutes les régions en HF. En VHF et UHF, les fréquences du pays où tu es suffisent ; ce sont les repères de ta région qui comptent.",
+"<b>Для прослушивания</b>: на HF слышны станции из всех регионов. На VHF и UHF достаточно частот страны, где ты находишься; важны ориентиры твоего региона."
+],
+"4156d78d9844": [
+"Satellites, micro-ondes",
+"Спутники, микроволны"
+],
+"4159b8692908": [
+"<b>Préparer la carte</b> : sous la <b>zone de l'antenne Bluetooth</b>, <b>surélève d'au moins 1 mm environ</b> avec un isolant. <b>But</b> : éviter que l'antenne Bluetooth soit trop proche du circuit du dessous.",
+"<b>Подготовить плату</b>: под <b>зоной антенны Bluetooth</b> <b>подними примерно как минимум на 1 мм</b> изолятором. <b>Цель</b>: чтобы антенна Bluetooth не была слишком близко к схеме под ней."
+],
+"4164f13329db": [
+"3 : mode fréquence / mode canal",
+"3: режим частоты / режим канала"
+],
+"4167fe330189": [
+"21 bits (le « RIC » du récepteur) : 18 bits dans le mot, 3 bits donnés par le numéro de la trame ; 2 bits de fonction (4 types d'alerte)",
+"21 бит («RIC» приёмника): 18 бит в слове, 3 бита задаёт номер кадра; 2 функциональных бита (4 типа тревоги)"
+],
+"4170ac2a2782": [
+"9999",
+"9999"
+],
+"4177066955c1": [
+", ou ;  ·  / ou .",
+", или ;  ·  / или ."
+],
+"4178e589075e": [
+"Position du récepteur et du point de mesure pour recouper une direction.",
+"Позиция приёмника и точки измерения, чтобы перекрёстно определить направление."
+],
+"4179baa6516a": [
+"profilés de seuil en aluminium pour le bâtiment, 41 mm de large, 4 pièces de 280 mm (vibrateurs) ;",
+"порожки алюминиевые, строительные, 41 мм ширина, 4 шт. по 280 мм (вибраторы);"
+],
+"419021644fac": [
+"Gain trop fort (saturation) : réduire. Éloigner la clé de l'ordinateur avec une rallonge USB",
+"Слишком большое усиление (перегрузка): уменьши. Отодвинь донгл от компьютера USB-удлинителем"
+],
+"419ff11dcbc7": [
+"Temp 433 (application des utilisateurs)",
+"Temp 433 (пользовательское приложение)"
+],
+"41a17aae659c": [
+"<b><font name=\"DVM\">{</font></b> <font size=\"5.6\" color=\"#6B6B7B\">123</font>",
+"<b><font name=\"DVM\">{</font></b> <font size=\"5.6\" color=\"#6B6B7B\">123</font>"
+],
+"41a91151cf8e": [
+"Jusqu'à plusieurs centaines de km (NVIS) ou le monde (DX)",
+"До нескольких сотен км (NVIS) или весь мир (DX)"
+],
+"41a9d60f774a": [
+"Quitte le CPO et revient à l'écran principal.",
+"Выходит из CPO и возвращает на главный экран."
+],
+"41aa86f5cdf9": [
+"OM",
+"OM"
+],
+"41b5fa184720": [
+"Images dans le spectre",
+"Изображение в спектре"
+],
+"41b747819f25": [
+"Secondaire, partagé avec l'ISM",
+"Второстепенный, общий с ISM"
+],
+"41c682193fe0": [
+"<b>Largeur de filtre</b> : étroite (environ 1 à 3 kHz) pour les stations encombrées, plus large pour mieux entendre la musique.",
+"<b>Ширина фильтра</b>: узкая (примерно 1 - 3 кГц) для перегруженных станций, шире, чтобы лучше слышать музыку."
+],
+"41ccb42f3775": [
+"<b>Le signal.</b> Quand le contrôle de Houston appuie sur le micro, un bip de 2525 Hz (250 ms) allume les émetteurs des stations au sol ; quand il relâche, un bip de 2475 Hz les éteint. <b>Waterfall.</b> Un bip aigu avant chaque phrase et un autre, un peu plus grave, après : le son célèbre des enregistrements des missions Apollo (fiche 42).",
+"<b>Сигнал.</b> Когда центр управления в Хьюстоне нажимает микрофон, сигнал 2525 Гц (250 мс) включает передатчики наземных станций; когда отпускает, сигнал 2475 Гц их выключает. <b>Водопад.</b> Высокий сигнал перед каждой фразой и ещё один, чуть ниже, после: знаменитый звук записей миссий «Аполлон» (лист 42)."
+],
+"41d96ab4cf6b": [
+"10 136",
+"10 136"
+],
+"41e80bdc79b5": [
+"ondes courtes",
+"короткие волны"
 ]
 }
