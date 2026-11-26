@@ -18,7 +18,9 @@ sys.path.insert(0, "tools")
 import tr_book as _TB
 BOOK = _TB.load(lang)  # traductions du livre (tr/book/<lang>.json), utilisées quand le livret n'a pas la phrase
 
+BOOK_FIRST = getattr(T, "BOOK_FIRST", False)   # livret retraduit : le livre d'abord, l'ancien livret ensuite
 def tr(s):
+    if BOOK_FIRST and _TB.key(s) in BOOK: return BOOK[_TB.key(s)][1]
     if s in MAP: return MAP[s]
     if _TB.key(s) in BOOK: return BOOK[_TB.key(s)][1]
     m = COMP.match(s)

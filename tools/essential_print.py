@@ -10,8 +10,8 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 SRC, OUT, VER = sys.argv[1:4]
 LG = sys.argv[4] if len(sys.argv) > 4 else "fr"   # fr, en ou pt
-EN = LG == "en"; PT = LG == "pt"; DE = LG == "de"; NL = LG == "nl"; CS = LG == "cs"; ES = LG == "es"
-W_ = "Sheet " if EN else "Ficha " if PT else "Blatt " if DE else "Blad " if NL else "List " if CS else "Ficha " if ES else "Fiche "
+EN = LG == "en"; PT = LG == "pt"; DE = LG == "de"; NL = LG == "nl"; CS = LG == "cs"; ES = LG == "es"; UK = LG == "uk"
+W_ = "Sheet " if EN else "Ficha " if PT else "Blatt " if DE else "Blad " if NL else "List " if CS else "Ficha " if ES else "Аркуш " if UK else "Fiche "
 
 
 NLT = {"Das Wichtigste zum Ausdrucken": "Het belangrijkste om te printen", "Hörfunk-Leitfaden · OpenBookRadio": "Radioluistergids · OpenBookRadio",
@@ -28,7 +28,13 @@ EST = {"Das Wichtigste zum Ausdrucken": "Lo esencial para imprimir", "Hörfunk-L
        "Kostenlos, nicht kommerziell, nicht verkaufen": "Gratuito, no comercial, no vender", "Seite": "página"}
 
 
+UKT = {"Das Wichtigste zum Ausdrucken": "Найважливіше для друку", "Hörfunk-Leitfaden · OpenBookRadio": "Посібник із прослуховування радіо · OpenBookRadio",
+       "Was drin ist und woher es kommt": "Що всередині і звідки це", "Version": "Версія", "November 2026": "листопад 2026",
+       "Kostenlos, nicht kommerziell, nicht verkaufen": "Безкоштовно, некомерційно, не продавати"}
+
+
 def T(fr, en, pt, de=None):
+    if UK: return UKT.get(de, de) if de and not de.endswith("Bildschirme mehr gibt.") else de.replace("Seiten zum Aufhängen über dem Schreibtisch, für den Tag, an dem es keine Bildschirme mehr gibt.", "сторінки, щоб повісити над столом, на той день, коли екранів більше не буде.") if de else UKT.get(pt, pt)
     if ES: return EST.get(de, de) if de and not de.endswith("Bildschirme mehr gibt.") else de.replace("Seiten zum Aufhängen über dem Schreibtisch, für den Tag, an dem es keine Bildschirme mehr gibt.", "páginas para colgar encima del escritorio, para el día en que ya no haya pantallas.") if de else EST.get(pt, pt)
     if CS: return CST.get(de, de) if de and not de.endswith("Bildschirme mehr gibt.") else de.replace("Seiten zum Aufhängen über dem Schreibtisch, für den Tag, an dem es keine Bildschirme mehr gibt.", "stran k pověšení nad stůl, pro den, kdy už nebudou obrazovky.")
     if NL: return NLT.get(de, de) if de and not de.endswith("Bildschirme mehr gibt.") else de.replace("Seiten zum Aufhängen über dem Schreibtisch, für den Tag, an dem es keine Bildschirme mehr gibt.", "pagina's om boven het bureau op te hangen, voor de dag dat er geen schermen meer zijn.")
@@ -110,6 +116,14 @@ if ES:
            ("Ficha 28 ", False, "Frecuencias de emergencia"),
            ("Ficha 29 ", False, "Balizas de socorro"),
            ("Ficha 51 ", False, "Morse, alfabeto, códigos Q y CB, prefijos")]
+if UK:
+    SEL = [("Аркуш 1 ", True, "Хвилі, поширення і антени (перша сторінка: спектр і карта)"),
+           ("Аркуш 6 ", False, "Візуалізувати сигнал: метод і 100 сигналів"),
+           ("Аркуш 11 ", False, "Аматорські діапазони"),
+           ("Аркуш 12 · Діапазони мовлення", False, "Діапазони мовлення, регіон 1 (Європа, Африка)"),
+           ("Аркуш 28 ", False, "Аварійні частоти"),
+           ("Аркуш 29 ", False, "Маяки лиха"),
+           ("Аркуш 51 ", False, "Морзянка, абетка, Q-коди і коди CB, префікси")]
 pages, rows = [], []
 for pre, fo, lab in SEL:
     k, pp = span(pre, fo); n = pre[len(W_):].split(" ·")[0].strip()
@@ -127,7 +141,7 @@ for n, lab, k in rows:
     c.setFillColor(colors.HexColor("#FF8A3D")); c.roundRect(20 * mm, y - 2.2 * mm, 21 * mm, 7 * mm, 1.5 * mm, stroke=0, fill=1)
     c.setFillColor(colors.white); c.setFont("DV-B", 9.5); c.drawCentredString(30.5 * mm, y, W_ + n)
     c.setFillColor(NAVY); c.setFont("DV", 10.5); c.drawString(45 * mm, y, lab)
-    c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 9); c.drawRightString(W - 20 * mm, y, f"{k} " + (("Seiten" if k > 1 else "Seite") if DE else ("pagina's" if k > 1 else "pagina") if NL else ("strana" if k == 1 else "strany" if k < 5 else "stran") if CS else ("páginas" if k > 1 else "página") if ES else T("page", "page", "página") + ("s" if k > 1 else "")))
+    c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 9); c.drawRightString(W - 20 * mm, y, f"{k} " + (("Seiten" if k > 1 else "Seite") if DE else ("pagina's" if k > 1 else "pagina") if NL else ("strana" if k == 1 else "strany" if k < 5 else "stran") if CS else ("páginas" if k > 1 else "página") if ES else ("сторінка" if k == 1 else "сторінки" if k < 5 else "сторінок") if UK else T("page", "page", "página") + ("s" if k > 1 else "")))
     y -= 11 * mm
 c.setFillColor(colors.HexColor("#2A213F")); c.setFont("DV", 9.5); y -= 4 * mm
 for line in (["Each page shows its sheet number at the bottom: find the rest, the explanations and the cross-references",
@@ -148,6 +162,9 @@ for line in (["Each page shows its sheet number at the bottom: find the rest, th
              ["Cada página lleva abajo el número de su ficha: encontrarás el resto, las explicaciones y las referencias",
               "en el libro completo (EsOpenBookRadioAIO o EsOpenBookRadioLiteT1, mismo número de ficha).",
               "Consejo: imprime en color si puedes, si no en escala de grises; las tablas siguen siendo legibles."] if ES else
+             ["Кожна сторінка має внизу номер свого аркуша: продовження, пояснення і посилання знайдеш",
+              "у повній книзі (UaOpenBookRadioAIO або UaOpenBookRadioLiteT1, той самий номер аркуша).",
+              "Порада: друкуй у кольорі, якщо можеш, інакше у відтінках сірого; таблиці залишаються читабельними."] if UK else
              ["Chaque page porte en bas le numéro de sa fiche : retrouve la suite, les explications et les renvois",
               "dans le livre complet (FrOpenBookRadioAIO ou FrOpenBookRadioLiteT1, même numéro de fiche).",
               "Conseil : imprime en couleur si possible, sinon en niveaux de gris ; les tableaux restent lisibles."]):

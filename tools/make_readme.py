@@ -244,30 +244,30 @@ T["Cz"] = dict(H="ČEŠTINA", what="Obsah knihy",
   n_langs="Kniha existuje ve francouzštině a angličtině; další jazyky se připravují. Brožury existují nejméně ve francouzštině, angličtině a španělštině.",
   n_radios="Radiostanice: pouze UV-K1 a UV-K5 V3, ne UV-K5 V1.")
 T["Ua"] = dict(H="УКРАЇНСЬКА", what="Склад книги",
-  intro="Та сама книга існує у двох формах. Оберіть ту, що вам зручніша:",
+  intro="Та сама книга існує у двох формах. Вибери ту, що тобі зручніша:",
   aio_t="1. Усе в одному: один файл, усі посилання клікабельні",
-  aio_pdf="уся книга в одному файлі (книга, додаток UV-K1 / UV-K5 V3, overlay-застосунки, посібники), зображення в повній якості, для друку або читання на комп'ютері чи планшеті",
+  aio_pdf="уся книга в одному файлі (книга, додаток UV-K1 / UV-K5 V3, застосунки overlay, посібники), зображення в повній якості, для друку або читання на комп'ютері чи планшеті",
   aio_epub="те саме, усе в одному, для електронних читалок",
   why_t="Навіщо один файл з усім?",
   why="Кожне посилання клікабельне. Дотик до «аркуш 36» або «K13» веде прямо на сторінку, навіть із книги до додатка чи посібника, а кнопка «назад» повертає. Не треба відкривати кілька файлів чи шукати номер сторінки. Це найпростіше читання для початківців, на планшеті чи телефоні, і для всіх, кому легше клікнути, ніж шукати.",
   vol_t="2. У чотирьох томах: легші файли, щоб заощадити місце",
   t1="T1, основна книга: вступ, розділи 1–10 (з DIY), розділ R Правила й передавання, подяки, нотатки для майбутнього ШІ. Читається окремо.",
-  t2="T2, додаток UV-K1 / UV-K5 V3: прошивки, мультизавантаження, Fusion, інструменти (аркуші K). Щодо основ відсилає до T1.",
-  t3="T3, overlay-застосунки: усі overlay-застосунки Fusion з екраном і клавішами (це також буклет overlay-застосунків).",
+  t2="T2, додаток UV-K1 / UV-K5 V3: прошивки, multiboot, Fusion, інструменти (аркуші K). Щодо основ відсилає до T1.",
+  t3="T3, застосунки overlay: усі застосунки overlay Fusion з екраном і клавішами (це також брошура застосунків overlay).",
   t4="T4, посібники та інструкції: оригінальні посібники до прошивок Sonic, GOGUFW, Brass, Falcon і Karina та дві інструкції (супутникова антена TarSat, плата IOTCU Si4732), французькою.",
-  vol_note="Кожен том є в PDF і EPUB, зі своєю обкладинкою та задньою обкладинкою. У томах немає ШІ-ілюстрацій, а зображення легші. Між томами посилання зберігають номер аркуша, але не клікабельні: щоб клікати всюди, беріть файл «усе в одному».",
+  vol_note="Кожен том є в PDF і EPUB, зі своєю обкладинкою та задньою обкладинкою. У томах немає ШІ-ілюстрацій, а зображення легші. Між томами посилання зберігають номер аркуша, але не клікабельні: щоб клікати всюди, бери файл «усе в одному».",
   split_t="Більше нічого не треба ділити",
-  split="Вам більше не треба самостійно розрізати PDF: чотири томи вже є. Беріть файл «усе в одному», щоб клікати всюди, або лише потрібні томи, щоб заощадити місце.",
+  split="Тобі більше не треба самому розрізати PDF: чотири томи вже є. Бери файл «усе в одному», щоб клікати всюди, або лише потрібні томи, щоб заощадити місце.",
   other_t="Інші файли",
-  ess="добірка сторінок для друку й розміщення над столом (хвилі, сигнали на водоспаді, діапазони, надзвичайні ситуації, маяки, Морзе й коди)",
-  poster="плакат A3 альбомний (хвилі, КХ-діапазони, мапа станцій)", altfw="буклет альтернативних прошивок з їхньою історією",
+  ess="добірка сторінок для друку й розміщення над столом (хвилі, сигнали у водоспаді, діапазони, надзвичайні ситуації, маяки, Морзе й коди)",
+  poster="плакат A3 альбомний (хвилі, КХ-діапазони, мапа станцій)", altfw="брошура альтернативних прошивок з їхньою історією",
   changes="список змін (англійською)", readme="цей файл",
   kit="тека Kit: UV Studio для роботи без інтернету, описані в книзі прошивки й драйвери CHIRP, частоти з книги у файлах CHIRP, програма радіо Si4732 (аркуш DIY13)",
   names_t="Назви файлів",
   n_lg="{Lg} = мова: Fr, En, Es, De, Pl, It, Pt, Nl, Cz, Ua, Ru, Cn, Jp (перша літера велика, друга мала).",
   n_aio="AIO = all in one (усе в одному): книга в повній якості з усім. Lite + T1–T4 = чотири полегшені томи.",
   n_ver="{V} = версія; вона відповідає прошивці Fusion від F4HWN (V7.0 для Fusion 7.0). Без дати в назві.",
-  n_langs="Книга є французькою та англійською; інші мови готуються. Буклети є щонайменше французькою, англійською та іспанською.",
+  n_langs="Книга є французькою та англійською; інші мови готуються. Брошури є щонайменше французькою, англійською та іспанською.",
   n_radios="Радіостанції: лише UV-K1 і UV-K5 V3, не UV-K5 V1.")
 T["Ru"] = dict(H="РУССКИЙ", what="Состав книги",
   intro="Одна и та же книга существует в двух видах. Выберите удобный:",
@@ -351,6 +351,7 @@ T["Jp"] = dict(H="日本語", what="本の構成",
 DE_LANGS = "Das Buch gibt es auf Französisch, Englisch, Portugiesisch, Deutsch und Niederländisch; weitere Sprachen sind in Arbeit. Die Hefte gibt es mindestens auf Französisch, Englisch, Spanisch, Portugiesisch, Deutsch und Niederländisch."
 CS_LANGS = "Kniha existuje ve francouzštině, angličtině, portugalštině, němčině, nizozemštině a češtině; další jazyky se připravují. Brožury existují nejméně ve francouzštině, angličtině, španělštině, portugalštině, němčině, nizozemštině a češtině."
 NL_LANGS = "Het boek bestaat in het Frans, Engels, Portugees, Duits en Nederlands; andere talen zijn in voorbereiding. De boekjes bestaan minstens in het Frans, Engels, Spaans, Portugees, Duits en Nederlands."
+UA_LANGS = "Книга існує французькою, англійською, португальською, німецькою, нідерландською, чеською, іспанською та українською; інші мови готуються. Брошури існують щонайменше французькою, англійською, іспанською, португальською, німецькою, нідерландською, чеською та українською."
 ES_LANGS = "El libro existe en francés, inglés, portugués, alemán, neerlandés, checo y español; otros idiomas están en preparación. Los cuadernillos existen al menos en francés, inglés, español, portugués, alemán, neerlandés y checo."
 PT_LANGS = "O livro existe em francês, em inglês e em português; outras línguas estão em preparação. Os livretos existem pelo menos em francês, inglês, espanhol e português."
 ORDER = ["En", "Fr", "Es", "De", "Pl", "It", "Pt", "Nl", "Cz", "Ua", "Ru", "Cn", "Jp"]
@@ -383,7 +384,7 @@ for lg in ORDER:
             f"- README-OBRadio.txt{c}{t['readme']}",
             *([] if NOKIT else [f"- Kit/{c}{kit}"]), "",
             t["names_t"],
-            "- " + t["n_lg"], "- " + t["n_aio"], "- " + t["n_ver"].replace("{V}", VER), "- " + (PT_LANGS if LG == "Pt" == lg else DE_LANGS if LG == "De" == lg else NL_LANGS if LG == "Nl" == lg else CS_LANGS if LG == "Cz" == lg else ES_LANGS if LG == "Es" == lg else t["n_langs"]), "- " + t["n_radios"], "", ""]
+            "- " + t["n_lg"], "- " + t["n_aio"], "- " + t["n_ver"].replace("{V}", VER), "- " + (PT_LANGS if LG == "Pt" == lg else DE_LANGS if LG == "De" == lg else NL_LANGS if LG == "Nl" == lg else CS_LANGS if LG == "Cz" == lg else ES_LANGS if LG == "Es" == lg else UA_LANGS if LG == "Ua" == lg else t["n_langs"]), "- " + t["n_radios"], "", ""]
 out += [SEP, "OpenBookRadio · ic3ric4 (ic3fr) · CC BY-NC-SA 4.0", "Gratuit, non commercial, ne pas vendre · Free, non-commercial, not for sale", "Bonne écoute, et 73 !", SEP, ""]
 open(OUT, "w", encoding="utf-8").write("\n".join(out))
 print("ok", OUT, len(out), "lignes")

@@ -31,6 +31,15 @@ open(os.path.join(fq, {"fr": "LISEZMOI.txt", "pt": "LEIA-ME.txt", "de": "LIESMIC
           "Nombre: 10 caracteres como máximo. Todos los canales están en Duplex «off»: la emisión está bloqueada (Guía de escucha de radio).\n"
           "Una línea en USB, LSB o CW solo funciona si la radio o su firmware conoce ese modo.\n"
           "Comprueba las normas de tu país: las bandas y los canales cambian según la región.\n",
+    "uk": "Частоти і діапазони Посібника із прослуховування радіо у форматі CSV (аркуші 7, 9 і наступні).\n\n"
+          "OBR_Frequencies_VHF-UHF_CHIRP.csv: канали від 18 до 1300 МГц, діапазон UV-K1 і UV-K5 V3.\n"
+          "OBR_Frequencies_HF_CHIRP.csv: канали нижче 18 МГц, для HF-приймача (UV-K1 із Si4732, ATS Mini, SDR).\n"
+          "OBR_Bands.csv: діапазони з початком і кінцем (МГц), модуляцією, кроком, використанням і аркушем книги.\n\n"
+          "У CHIRP: File > Open файл CSV, виділи потрібні рядки, скопіюй їх і встав в образ своєї радіостанції\n"
+          "(спершу прочитаний через Radio > Download from radio). Або File > Import, прямо у відкритий образ.\n"
+          "Назва: щонайбільше 10 символів. Усі канали мають Duplex «off»: передавання заблоковано (посібник із прослуховування).\n"
+          "Рядок в USB, LSB або CW працює, лише якщо радіостанція або її прошивка підтримує цей режим.\n"
+          "Перевір правила своєї країни: діапазони і канали різняться залежно від регіону.\n",
     "cs": "Kmitočty a pásma z Průvodce poslechem rádia, ve formátu CSV (listy 7, 9 a další).\n\n"
           "OBR_Frekvence_VHF-UHF_CHIRP.csv: kanály od 18 do 1300 MHz, rozsah UV-K1 a UV-K5 V3.\n"
           "OBR_Frekvence_HF_CHIRP.csv: kanály pod 18 MHz, pro KV přijímač (UV-K1 se Si4732, ATS Mini, SDR).\n"
@@ -98,7 +107,20 @@ shutil.rmtree(tmp, ignore_errors=True)
 ver = TAG.replace("uvstudio-v", "")
 assert os.path.exists(os.path.join(uvs, "LICENSE")) and os.path.exists(os.path.join(uvs, "NOTICE")), "LICENSE ou NOTICE manquant"
 
-TXT = {"es": ("LEEME.txt",
+TXT = {"uk": ("README.txt",
+              "Офлайн-набір Посібника із прослуховування радіо (OpenBookRadio) - аркуш 9 книги\n\n"
+              f"UVStudio/: UV Studio {ver} від F4HWN (Armel Fauveau), копія теки uvstudio\n"
+              "  з репозиторію github.com/armel/armel.github.io, під ліцензією Apache 2.0 (файли LICENSE і NOTICE).\n"
+              "  Прибрано з набору: теку assets/factory (заводські прошивки і логотип Quansheng, не вільні);\n"
+              "  тому функція Factory reset потребує онлайн-версії, armel.github.io/uvstudio.\n"
+              "  Щоб відкрити без Інтернету: подвійне клацання на UVStudio/index.html у Chrome, Edge, Brave, Opera або Chromium.\n"
+              "  Без мережі: живий екран, клавіатура, журнал RF, прошивання файла .bin, слоти multiboot,\n"
+              "  застосунки .app, калібрування, логотип. Онлайн-каталоги і Factory reset потребують Інтернету.\n"
+              "  Остання онлайн-версія: armel.github.io/uvstudio\n\n"
+              "VSISA/: ідентифікатор режимів із книги (HTML-сторінка, без Інтернету), з його LISEZMOI (французькою).\n"
+              "DIY13Pgm/: програма радіо Si4732 з аркуша DIY13 (Arduino IDE), з її LISEZMOI (французькою).\n"
+              "Ці дві програми написано для книги (ліцензія CC BY-NC-SA 4.0).\n"),
+       "es": ("LEEME.txt",
               "Kit sin conexión de la Guía de escucha de radio (OpenBookRadio) - ficha 9 del libro\n\n"
               f"UVStudio/: UV Studio {ver} de F4HWN (Armel Fauveau), copia de la carpeta uvstudio\n"
               "  del repositorio github.com/armel/armel.github.io, con licencia Apache 2.0 (archivos LICENSE y NOTICE).\n"

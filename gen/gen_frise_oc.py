@@ -9,7 +9,7 @@ import matplotlib.patheffects as pe
 
 OUT = sys.argv[1]; LANG = sys.argv[2] if len(sys.argv) > 2 else "fr"
 dec = "." if LANG == "en" else ","
-BC = [({"fr": "GO", "pt": "OL", "de": "LW", "nl": "LG", "cs": "DV", "es": "OL"}.get(LANG, "LW"), 148.5, 283.5), ({"fr": "PO", "pt": "OM", "de": "MW", "nl": "MG", "cs": "SV", "es": "OM"}.get(LANG, "MW"), 526.5, 1606.5), ("120 m", 2300, 2495), ("90 m", 3200, 3400),
+BC = [({"fr": "GO", "pt": "OL", "de": "LW", "nl": "LG", "cs": "DV", "es": "OL", "uk": "ДХ"}.get(LANG, "LW"), 148.5, 283.5), ({"fr": "PO", "pt": "OM", "de": "MW", "nl": "MG", "cs": "SV", "es": "OM", "uk": "СХ"}.get(LANG, "MW"), 526.5, 1606.5), ("120 m", 2300, 2495), ("90 m", 3200, 3400),
       ("75 m", 3900, 4000), ("60 m", 4750, 5060), ("49 m", 5900, 6200), ("41 m", 7200, 7450), ("31 m", 9400, 9900), ("25 m", 11600, 12100),
       ("22 m", 13570, 13870), ("19 m", 15100, 15800), ("16 m", 17480, 17900), ("15 m", 18900, 19020), ("13 m", 21450, 21850), ("11 m", 25670, 26100)]
 HAM = [("2200 m", 135.7, 137.8), ("630 m", 472, 479), ("160 m", 1810, 2000), ("80 m", 3500, 3800), ("60 m", 5351.5, 5366.5), ("40 m", 7000, 7200),
@@ -58,6 +58,6 @@ def lane(items, col, up):
 
 
 lane(BC, CB, True); lane(HAM, CH, False)
-ax.text(0, 2.4, {"fr": "Radiodiffusion (kHz)", "pt": "Radiodifusão (kHz)", "de": "Rundfunk (kHz)", "nl": "Omroep (kHz)", "cs": "Rozhlas (kHz)", "es": "Radiodifusión (kHz)"}.get(LANG, "Broadcasting (kHz)"), fontsize=5.2, color=CB, fontweight="bold", va="top")
-ax.text(0, -2.4, {"fr": "Radioamateur, région 1 (kHz)", "pt": "Radioamador, região 1 (kHz)", "de": "Amateurfunk, Region 1 (kHz)", "nl": "Zendamateurs, regio 1 (kHz)", "cs": "Radioamatéři, region 1 (kHz)", "es": "Radioaficionados, región 1 (kHz)"}.get(LANG, "Amateur radio, Region 1 (kHz)"), fontsize=5.2, color=CH, fontweight="bold", va="bottom")
+ax.text(0, 2.4, {"fr": "Radiodiffusion (kHz)", "pt": "Radiodifusão (kHz)", "de": "Rundfunk (kHz)", "nl": "Omroep (kHz)", "cs": "Rozhlas (kHz)", "es": "Radiodifusión (kHz)", "uk": "Мовлення (кГц)"}.get(LANG, "Broadcasting (kHz)"), fontsize=5.2, color=CB, fontweight="bold", va="top")
+ax.text(0, -2.4, {"fr": "Radioamateur, région 1 (kHz)", "pt": "Radioamador, região 1 (kHz)", "de": "Amateurfunk, Region 1 (kHz)", "nl": "Zendamateurs, regio 1 (kHz)", "cs": "Radioamatéři, region 1 (kHz)", "es": "Radioaficionados, región 1 (kHz)", "uk": "Радіоаматори, регіон 1 (кГц)"}.get(LANG, "Amateur radio, Region 1 (kHz)"), fontsize=5.2, color=CH, fontweight="bold", va="bottom")
 fig.savefig(OUT, facecolor="white"); print("ok", OUT)

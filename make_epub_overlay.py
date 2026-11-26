@@ -195,6 +195,14 @@ elif LANG == "es":
 <div class="note"><p><b>Recibir o emitir.</b> Cada aplicación lleva la indicación <b>«Solo recepción»</b> o <b>«EMITE: licencia necesaria»</b>. En un lector electrónico en color, el marco de la pantalla es verde (recepción) o rojo (emisión). Las aplicaciones que emiten exigen un indicativo de radioaficionado o un uso autorizado.</p></div>
 <p><b>Teclas.</b> {rl2x(TT(c15.CAP))}</p>
 <p class="small">Versión {VER} · Gratuito, no comercial, no vender · licencia Creative Commons BY-NC-SA 4.0. Autor de la guía: Aymeric (ic3ric4), documentación redactada con ayuda de una IA. Aplicaciones y logos: F4HWN y los autores citados.</p>"""
+elif LANG == "uk":
+    pres = f"""<h1>Брошура: застосунки overlay</h1>
+<p><b>OpenBookRadio · Посібник із прослуховування радіо</b></p>
+<p>UV-K1 · UV-K5 V3 — усі застосунки overlay F4HWN Fusion v7 і спільноти, з їхнім екраном, клавішами і роллю.</p>
+<p>Уривок із додатка UV-K1 / UV-K5 V3 «Посібника із прослуховування радіо» (OpenBookRadio): аркуш K16. Наведені номери аркушів відсилають до повної книги (PDF).</p>
+<div class="note"><p><b>Приймати чи передавати.</b> Кожен застосунок має позначку <b>«Лише прийом»</b> або <b>«ПЕРЕДАЄ: потрібна ліцензія»</b>. На кольоровому рідері рамка екрана зелена (прийом) або червона (передавання). Застосунки, що передають, вимагають аматорського позивного або дозволеного використання.</p></div>
+<p><b>Клавіші.</b> {rl2x(TT(c15.CAP))}</p>
+<p class="small">Версія {VER} · Безкоштовно, некомерційно, не продавати · ліцензія Creative Commons BY-NC-SA 4.0. Автор посібника: Aymeric (ic3ric4), документацію складено за допомогою ШІ. Застосунки і логотипи: F4HWN і згадані автори.</p>"""
 elif EN:
     pres = f"""<h1>Booklet: the overlay applications</h1>
 <p><b>OpenBookRadio · Radio Listening Guide</b></p>
