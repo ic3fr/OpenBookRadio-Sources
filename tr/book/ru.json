@@ -7478,5 +7478,445 @@
 "28d929aed700": [
 "rtl_433 -f 868.3M -S unknown",
 "rtl_433 -f 868.3M -S unknown"
+],
+"28e481fb80d0": [
+"flèche vers l'extérieur",
+"стрелка наружу"
+],
+"28ea5dcfde4a": [
+"M5Stack : des modules ESP32 prêts à l'emploi",
+"M5Stack: готовые модули ESP32"
+],
+"28f17c237027": [
+"Fil émaillé 0,3 à 0,5 mm sur un tube de Ø 4 cm",
+"Эмалированный провод 0,3 - 0,5 мм на трубке Ø 4 см"
+],
+"28ffdf513186": [
+"Parallèle",
+"Параллельно"
+],
+"29081af5bbc1": [
+"ChList",
+"ChList"
+],
+"29099f0ece03": [
+"<b><font name=\"DVM\">A</font></b> <font size=\"5.6\" color=\"#6B6B7B\">65</font>",
+"<b><font name=\"DVM\">A</font></b> <font size=\"5.6\" color=\"#6B6B7B\">65</font>"
+],
+"2911f534db4c": [
+"La découverte passive prend 2 à 5 minutes ; le bouton « radio » de l'appli force une annonce. Depuis la 1.16.0, l'intervalle d'annonce inondée par défaut est de 47 h (12 h avant), et flood.max.advert limite ces annonces à 8 sauts par défaut.",
+"Пассивное обнаружение длится 2 - 5 минут; кнопка «radio» в приложении принудительно отправляет объявление. С 1.16.0 интервал объявлений лавиной по умолчанию составляет 47 ч (раньше 12 ч), а flood.max.advert по умолчанию ограничивает эти объявления 8 прыжками."
+],
+"29128619db11": [
+"Norvège",
+"Норвегия"
+],
+"29162e3486de": [
+"Court : quitte, efface un chiffre. Long : efface la saisie, quitte DTMF, moniteur et ScnRng",
+"Коротко: выход, стирание цифры. Долго: стирает ввод, выходит из DTMF, монитора и ScnRng"
+],
+"2917646708af": [
+"Décodage",
+"Декодирование"
+],
+"2929075a8340": [
+"Commentaire libre",
+"Произвольный комментарий"
+],
+"292c35063ecb": [
+"Les zéros sont pointillés pour ne pas les confondre avec la lettre O.",
+"Нули перечёркнуты точками, чтобы не путать их с буквой O."
+],
+"2934342bc854": [
+"Principe et taille",
+"Принцип и размер"
+],
+"2934791bd5ee": [
+"8 rayons ; bague Ø int. 32, ext. 60 mm",
+"8 спиц; кольцо Ø внутр. 32, наруж. 60 мм"
+],
+"29350804a152": [
+"270",
+"270"
+],
+"293621511d45": [
+"Ton appareil personnel, appairé au téléphone en Bluetooth",
+"Твоё личное устройство, сопряжённое с телефоном по Bluetooth"
+],
+"293a2edea570": [
+"Une FM forte quand l'ISS est haute, qui dérive de ±3,5 kHz avec le Doppler ; contacts ARISS avec des écoles",
+"Сильная FM, когда МКС высоко, дрейфует на ±3,5 кГц из-за Доплера; сеансы ARISS со школами"
+],
+"293a6081d95b": [
+"Crédits",
+"Благодарности"
+],
+"2940c9da5c29": [
+"Sources courantes : bulletin du SWPC de la NOAA (SFI, K, rayons X et échelle R), sites de propagation radioamateur (affichage du SFI, de K et de la ligne grise). Les valeurs sont celles de la journée et changent en quelques heures.",
+"Обычные источники: бюллетень SWPC NOAA (SFI, K, рентгеновское излучение и шкала R), любительские сайты по распространению (показ SFI, K и линии терминатора). Значения относятся к текущему дню и меняются за несколько часов."
+],
+"2942a866e4ca": [
+"560 Ω parcourus par 18 mA : 0,018² × 560 = 0,18 W ; une résistance de 1/4 W suffit juste, 1/2 W est plus sûre",
+"560 Ом при 18 мА: 0,018² × 560 = 0,18 Вт; резистора на 1/4 Вт едва хватает, на 1/2 Вт надёжнее"
+],
+"2947590a65e4": [
+"3580,15",
+"3580,15"
+],
+"29561c7c09e3": [
+"réservation de 4 096 octets ; valeurs en cours et maximales affichées par SystemInfo.app",
+"резерв 4 096 байтов; текущие и максимальные значения показывает SystemInfo.app"
+],
+"2956926b7de3": [
+"Menu DISPLAY : PopTim règle la durée des popups du Spectre, de la Sentinelle et des scans VFO (de OFF à 10 s).",
+"Меню DISPLAY: PopTim задаёт длительность всплывающих окон Спектра, Часового и сканирований VFO (от OFF до 10 с)."
+],
+"2959d107b74d": [
+"Fréquence occupée",
+"Частота занята"
+],
+"295df4a5051a": [
+"386",
+"386"
+],
+"296aecfb8f08": [
+"—••",
+"—••"
+],
+"29757600be06": [
+"-102",
+"-102"
+],
+"297cdcce77d2": [
+"Indicatifs radioamateur",
+"Любительские позывные"
+],
+"297d920de7b6": [
+"Side Btn Iambic / Reversed",
+"Side Btn Iambic / Reversed"
+],
+"297f8e214c55": [
+"90 / 150 Hz",
+"90 / 150 Hz"
+],
+"2982126dba05": [
+"Menu des options. Navigation avec les flèches, valeurs modifiées avec les touches 1 et 3.",
+"Меню параметров. Навигация стрелками, значения меняют клавишами 1 и 3."
+],
+"298283ce315d": [
+"Scanner la liste du canal / toutes les mémoires (rapide)",
+"Сканировать список канала / всю память (быстро)"
+],
+"298e2c7c21db": [
+"Balises NCDXF / IARU : tester la propagation",
+"Маяки NCDXF / IARU: проверить распространение"
+],
+"298eb8158561": [
+"SigID (fiche 43), puis décodage sur smartphone",
+"SigID (лист 43), затем декодирование на смартфоне"
+],
+"2997dc23f84e": [
+"Hélice d'un navire",
+"Винт корабля"
+],
+"299c3ca438a0": [
+"Page POCSAG dans l'Historique : * fait défiler HISTORIQUE → MESSAGES → POCSAG.",
+"Страница POCSAG в Истории: * прокручивает ИСТОРИЯ → MESSAGES → POCSAG."
+],
+"29a4496a1842": [
+"Messages reçus (FMessage) et pages POCSAG",
+"Принятые сообщения (FMessage) и вызовы POCSAG"
+],
+"29a60f13cfc9": [
+"Voir le point 14 du manuel de Karina.",
+"См. пункт 14 руководства Karina."
+],
+"29ad77101229": [
+"Heure exacte sans Internet",
+"Точное время без Интернета"
+],
+"29b26af4fbf3": [
+"Schéma dessiné pour ce guide : découplage au plus près du Si4732, rappels I2C, audio par deux condensateurs de 1 µF. Les numéros de broches sont ceux du programme du kit ; ils se changent en tête du programme.",
+"Схема начерчена для этого руководства: развязывающие конденсаторы как можно ближе к Si4732, подтяжки I2C, аудио через два конденсатора по 1 мкФ. Номера выводов соответствуют программе из набора; их меняют в начале программы."
+],
+"29ba77388b00": [
+"Boucle VHF 705 × 324 mm (périmètre ≈ λ à 145 MHz), boucle UHF 238 × 108 mm (≈ λ à 435 MHz) : la fréquence est déduite des cotes. Plan daté du 31-10-2000.",
+"VHF-петля 705 × 324 мм (периметр ≈ λ на 145 МГц), UHF-петля 238 × 108 мм (≈ λ на 435 МГц): частота выведена из размеров. Чертёж датирован 31-10-2000."
+],
+"29bfa83a5cb6": [
+"À la <b>59e seconde</b>, pas de baisse : le silence marque la minute qui commence.",
+"На <b>59-й секунде</b> снижения нет: тишина обозначает начало минуты."
+],
+"29c02f1d78cc": [
+"430.00000 – 433.00000",
+"430.00000 – 433.00000"
+],
+"29c4a73a6447": [
+"192,8",
+"192,8"
+],
+"29c7c4df178c": [
+"<b>À quoi ça sert</b> : vérifier la propagation VLF, suivre les éruptions solaires (la force de la station saute pendant une éruption, fiche 49), ou simplement voir les stations du monde entier sur un écran de 0 à 30 kHz.",
+"<b>Для чего это</b>: проверить распространение VLF, следить за солнечными вспышками (сила станции скачет во время вспышки, лист 49) или просто видеть станции всего мира на экране от 0 до 30 кГц."
+],
+"29c83341b362": [
+"<b>Ligne d'état</b>. Symboles possibles : <b>S</b> économie d'énergie active (section 2, point 14) ; <b>L</b> clavier verrouillé (Lock, section 3, F long) ; <b>F</b> passage en mode fonction (section 3, F court) ; <b>DW</b> double écoute (section 2, point 17) ; <b>A</b> réglage automatique du sous-ton de la dernière réception (section 3, F + 0 très long) ; <b>D</b> volume dynamique (section 3, 9 long) ; <b>r</b> randomiseur de fréquence et de puissance (section 3, F + 8 très long) ; <b>RXTX</b> balise automatique (section 3, points 1, 2, 3) ; <b>x</b> capture de fréquence en arrière-plan (section 3, 1 long). Pendant la réception d'un signal avec sous-ton, la ligne d'état affiche le ton analogique CTCSS (en nombre) ou le code numérique DCS (du type D125).",
+"<b>Строка состояния</b>. Возможные символы: <b>S</b> экономия энергии активна (раздел 2, пункт 14); <b>L</b> клавиатура заблокирована (Lock, раздел 3, долгое F); <b>F</b> переход в режим функции (раздел 3, короткое F); <b>DW</b> двойное прослушивание (раздел 2, пункт 17); <b>A</b> автоматическая настройка субтона последнего приёма (раздел 3, очень долгое F + 0); <b>D</b> динамическая громкость (раздел 3, долгое 9); <b>r</b> рандомизатор частоты и мощности (раздел 3, очень долгое F + 8); <b>RXTX</b> автоматический маяк (раздел 3, пункты 1, 2, 3); <b>x</b> захват частоты в фоне (раздел 3, долгое 1). При приёме сигнала с субтоном строка состояния показывает аналоговый тон CTCSS (числом) или цифровой код DCS (типа D125)."
+],
+"29c8878bf977": [
+"Meshtastic",
+"Meshtastic"
+],
+"29cc1f86a42b": [
+"Début d'une transmission (entête VIS)",
+"Начало передачи (заголовок VIS)"
+],
+"29ccc316ff75": [
+"LU",
+"LU"
+],
+"29d24e03d518": [
+"UPCode · DWCode",
+"UPCode · DWCode"
+],
+"29db6e2c23cd": [
+"LX",
+"LX"
+],
+"29e03029f7bb": [
+"NAV : défile",
+"NAV: прокручивает"
+],
+"29e0c4522d17": [
+"<b>Falcon 4K v4.0.0</b> (19 novembre 2026 ; fichiers f4hwn.falcon-4k.v4.0.0.bin et f4hwn.falcon-1k.v4.0.0.bin, modules CHIRP falcon4k / falcon1k.chirp.v4.0.0.py). UV-K5 V3 et UV-K1. Dérivé de Sonic, compatible F4HWN v7 (API niveau 4) et UV Studio. Nouveautés 4.0.0 : <b>SKIP MEM</b> (touche 7 du spectre et de Sentinel, en BAND et RANGE : saute les fréquences déjà en mémoire, tolérance SKIPMEM TOL) ; raccourci <b>SPECTRE VFO</b> (±800 kHz autour du VFO) ; processeur en sommeil entre deux tâches (autonomie) ; page <b>POCSAG</b> dans l'historique ; 30 listes de scan ; menus NoiLvOf, MaxRX, RxHold, ScanPS (scans VFO) et PopTim ; SetRxA séparé en SetRxF (FM) et SetRxA (AM). <b>Attention</b> : la V4 change l'organisation de la mémoire externe : tous les Falcon d'un même multiboot passent en V4 ensemble, et POCSAG Scan, FCatch, FKeys et FMessage se mettent à jour avec elle.",
+"<b>Falcon 4K v4.0.0</b> (19 ноября 2026; файлы f4hwn.falcon-4k.v4.0.0.bin и f4hwn.falcon-1k.v4.0.0.bin, модули CHIRP falcon4k / falcon1k.chirp.v4.0.0.py). UV-K5 V3 и UV-K1. Производный от Sonic, совместим с F4HWN v7 (API уровня 4) и UV Studio. Новое в 4.0.0: <b>SKIP MEM</b> (клавиша 7 спектра и Sentinel, в BAND и RANGE: пропускает частоты, уже имеющиеся в памяти, допуск SKIPMEM TOL); сокращение <b>SPECTRE VFO</b> (±800 кГц вокруг VFO); процессор спит между двумя задачами (автономность); страница <b>POCSAG</b> в истории; 30 списков сканирования; меню NoiLvOf, MaxRX, RxHold, ScanPS (сканирование VFO) и PopTim; SetRxA разделено на SetRxF (FM) и SetRxA (AM). <b>Внимание</b>: V4 меняет организацию внешней памяти: все Falcon в одном multiboot переходят на V4 вместе, а POCSAG Scan, FCatch, FKeys и FMessage обновляются вместе с ней."
+],
+"29e20294f3dd": [
+"300, 600, 1200 ou 1800 bit/s selon la qualité de la liaison",
+"300, 600, 1200 или 1800 бит/с в зависимости от качества связи"
+],
+"29e4c6de8997": [
+"446,19375",
+"446,19375"
+],
+"29edf178b219": [
+"Navigation dans les menus. Les flèches gauche et droite servent de NAV dans les applications overlay. EXIT quitte.",
+"Навигация в меню. Стрелки влево и вправо служат как NAV в приложениях overlay. EXIT выходит."
+],
+"29f2564ad227": [
+"446,0 à 446,2 MHz, 16 canaux analogiques (32 en numérique)",
+"446,0 - 446,2 МГц, 16 аналоговых каналов (32 в цифровом режиме)"
+],
+"29f3cd95dc7b": [
+"SetTmr",
+"SetTmr"
+],
+"29f6ec21879d": [
+"fréquence VHF mondiale",
+"мировая частота VHF"
+],
+"29fb847ad7a0": [
+"USB, annonces en français et en anglais",
+"USB, объявления на французском и английском"
+],
+"2a00404e3a61": [
+"Les deux fiches doivent garder l'écart des prises de la radio : mesure-le sur ta radio",
+"Оба штекера должны сохранять расстояние между гнёздами рации: измерь его на своей рации"
+],
+"2a00fa74e075": [
+"Spectre à environ 300 canaux par seconde, ULTRA WATCH",
+"Спектр примерно 300 каналов в секунду, ULTRA WATCH"
+],
+"2a0594a59935": [
+"rien : laisse-les libres",
+"ничего: оставь их свободными"
+],
+"2a0a8e6a930d": [
+"F #",
+"F #"
+],
+"2a0b52137d69": [
+"<b>Vérification finale</b> : allume, refais l'<b>« essai en FM »</b> (pince sur l'âme de la prise UV d'origine) et l'<b>« essai en AM »</b> (pince sur l'âme de la prise SMA montée sur le boîtier). Si les deux essais donnent un net grésillement, toute la voie du signal, de l'antenne intérieure à l'antenne extérieure, fonctionne : <b>la modification est réussie</b>.",
+"<b>Окончательная проверка</b>: включи, повтори <b>«проверку в FM»</b> (пинцет на центральный контакт родного UV-гнезда) и <b>«проверку в AM»</b> (пинцет на центральный контакт гнезда SMA, установленного на корпус). Если обе проверки дают чёткий треск, весь путь сигнала, от внутренней антенны до внешней, работает: <b>модификация удалась</b>."
+],
+"2a11ed9cd968": [
+"<b>Limite de sauts (hop limit)</b> : 3 par défaut, 7 au maximum. Chaque relais retire un saut ; à zéro, le paquet est reçu mais n'est plus réémis. Monter la limite charge le réseau : garde 3 sauf besoin réel.",
+"<b>Ограничение прыжков (hop limit)</b>: по умолчанию 3, максимум 7. Каждый ретранслятор снимает один прыжок; на нуле пакет принимается, но больше не ретранслируется. Повышение лимита нагружает сеть: оставь 3, если нет реальной необходимости."
+],
+"2a180cefce07": [
+"réglage de la course et de la dureté",
+"регулировка хода и жёсткости"
+],
+"2a1d7ea1910f": [
+"readsb / dump1090 (via WSL), Virtual Radar Server",
+"readsb / dump1090 (через WSL), Virtual Radar Server"
+],
+"2a22a2f879b6": [
+"github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3 , auteur P-E-lab, licence Apache 2.0, sources complètes, attributions dans le fichier NOTICE. Dossiers firmware (fichiers .bin 1K et 4K), chirp (modules CHIRP) et docs (guide utilisateur en français, anglais, espagnol et russe).",
+"github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, автор P-E-lab, лицензия Apache 2.0, полные исходники, атрибуции в файле NOTICE. Папки firmware (файлы .bin 1K и 4K), chirp (модули CHIRP) и docs (руководство пользователя на французском, английском, испанском и русском)."
+],
+"2a2535bcba29": [
+"Si tu décodes une vraie détresse (format 112), note le MMSI, la position et l'heure, puis préviens le CROSS (196) ou le 112 si aucun accusé de réception n'est entendu (fiche 28).",
+"Если ты декодируешь настоящий сигнал бедствия (формат 112), запиши MMSI, позицию и время, затем сообщи в CROSS (196, во Франции) или 112, если не слышно подтверждения (лист 28)."
+],
+"2a2c373db5e2": [
+"MESSENGER 1.8",
+"MESSENGER 1.8"
+],
+"2a2f25bf69c8": [
+"<b>3. Chemin direct</b> : les messages suivants portent le chemin. Chaque répéteur vérifie si l'octet de tête est le sien : si oui, il le retire et transmet ; sinon il reste silencieux.",
+"<b>3. Прямой маршрут</b>: следующие сообщения несут маршрут. Каждый ретранслятор проверяет, его ли головной байт: если да, снимает его и передаёт дальше; если нет, молчит."
+],
+"2a320dd99b83": [
+"HEARD, Auto Check, Range Check, CALLTX (mélodies), RF Log Lite, Full Watch, mémoires FM nommées.",
+"HEARD, Auto Check, Range Check, CALLTX (мелодии), RF Log Lite, Full Watch, именованные FM-ячейки памяти."
+],
+"2a32cf368f63": [
+"Écouter avec une clé SDR",
+"Слушать с SDR-донглом"
+],
+"2a3ba554218b": [
+"10 - 10,5 GHz",
+"10 - 10,5 GHz"
+],
+"2a402311796e": [
+"607 mm",
+"607 mm"
+],
+"2a40f5696f03": [
+"Pression absente",
+"Давление отсутствует"
+],
+"2a41d9234678": [
+"Version · date",
+"Версия · дата"
+],
+"2a476be5d009": [
+"ALE (appel automatique HF)",
+"ALE (автоматический вызов HF)"
+],
+"2a49f3ebc2db": [
+"La position : le décodage CPR",
+"Позиция: декодирование CPR"
+],
+"2a4c997b07c9": [
+"LZ",
+"LZ"
+],
+"2a51e7a5ec8e": [
+"3,7 V par élément",
+"3,7 В на элемент"
+],
+"2a522c756eb0": [
+"Coaxial 50 Ω (RG58)",
+"Коаксиал 50 Ом (RG58)"
+],
+"2a5c6d998d91": [
+"Ricardo Caratti, PU2CLR",
+"Ricardo Caratti, PU2CLR"
+],
+"2a5d33ec9206": [
+"Appui court : canal ou fréquence suivants, au pas réglé. F + appui court : pas de 1 MHz.",
+"Короткое нажатие: следующий канал или частота с заданным шагом. F + короткое нажатие: шаг 1 МГц."
+],
+"2a65678916da": [
+"<b>Récepteur</b> en USB sur la fréquence du dial : SDR, récepteur ondes courtes, ou UV-K1 avec le Si4732 (fiche K05). Volume modéré, sans saturation.",
+"<b>Приёмник</b> в USB на частоте шкалы: SDR, коротковолновый приёмник или UV-K1 с Si4732 (лист K05). Умеренная громкость, без перегрузки."
+],
+"2a6adfb83d30": [
+"<b>FM</b> : accorde une station locale (5, la fréquence, M), puis touche la broche centrale de la prise d'antenne VHF/UHF avec une pince métallique : le grésillement doit changer.",
+"<b>FM</b>: настройся на местную станцию (5, частота, M), затем коснись металлическим пинцетом центрального контакта VHF/UHF-гнезда антенны: треск должен измениться."
+],
+"2a736a1a49b6": [
+"Changement",
+"Изменение"
+],
+"2a742482229e": [
+"Ouvre le réglage RIT / XIT. Dans les autres modes, * fonctionne comme avant.",
+"Открывает настройки RIT / XIT. В других режимах * работает как раньше."
+],
+"2a78f0e9eeb4": [
+"Pays",
+"Страна"
+],
+"2a7b6b054d75": [
+"Bande étroite",
+"Узкая полоса"
+],
+"2a7bc94a06f3": [
+"F0",
+"F0"
+],
+"2a804dcd2d1f": [
+"Auckland VOLMET (Nouvelle-Zélande)",
+"Auckland VOLMET (Новая Зеландия)"
+],
+"2a86d5b5de69": [
+"<b>À fabriquer</b> : 20 résistances de 1 kΩ à couche métallique (non bobinées) de 2 W en parallèle = 50 Ω, environ 40 W pendant quelques secondes. Pour une radio portative, 2 résistances de 100 Ω 3 W en parallèle (50 Ω, 6 W) suffisent.",
+"<b>Сделать самому</b>: 20 металлоплёночных (не проволочных) резисторов 1 кОм на 2 Вт параллельно = 50 Ом, около 40 Вт в течение нескольких секунд. Для портативной рации хватит 2 резисторов по 100 Ом 3 Вт параллельно (50 Ом, 6 Вт)."
+],
+"2a93663da096": [
+"ISS",
+"ISS"
+],
+"2a9741851b97": [
+"appui après la touche F",
+"нажатие после клавиши F"
+],
+"2a9afde2a113": [
+"signal valable, bien accordé",
+"пригодный сигнал, хорошо настроенный"
+],
+"2ab5ea836750": [
+"Allocations proches de la région 1 en HF, plus larges en VHF (2 m : 144 - 148 MHz).",
+"Распределение близко к региону 1 на HF, шире на VHF (2 м: 144 - 148 МГц)."
+],
+"2ad96cc16e62": [
+"1747",
+"1747"
+],
+"2ae7bdf9d737": [
+"24 canaux de 20 MHz (jusqu'à 320 MHz groupés)",
+"24 канала по 20 МГц (до 320 МГц при объединении)"
+],
+"2af0eaee96f6": [
+"Choke à ferrite",
+"Ферритовый дроссель"
+],
+"2af619736b4c": [
+"<b>Pas de confidentialité.</b> CTCSS, DCS et DTMF ne chiffrent rien. Les échanges privés que tu entends en les captant ne se divulguent pas, et un code DTMF capté ne se rejoue jamais.",
+"<b>Никакой конфиденциальности.</b> CTCSS, DCS и DTMF ничего не шифруют. Частные разговоры, которые ты слышишь, перехватывая их, не разглашают, а перехваченный код DTMF никогда не воспроизводят."
+],
+"2afca84d225c": [
+"Plaque lestée en POM de 16 mm (aluminium ou bois dur possibles)",
+"Утяжелённая плита из POM 16 мм (можно алюминий или твёрдое дерево)"
+],
+"2afd7b286bc7": [
+"240 à 270 MHz · difficile",
+"240 - 270 МГц · сложно"
+],
+"2b134b8c3ce2": [
+"Au-dessus de la pente",
+"Выше глиссады"
+],
+"2b13b353865e": [
+"G (dB) = 10 log (P2 / P1) ; dBi = dBd + 2,15",
+"G (дБ) = 10 log (P2 / P1); dBi = dBd + 2,15"
+],
+"2b16073937ac": [
+"Les parasites de la maison",
+"Бытовые помехи"
+],
+"2b20287b776e": [
+"L'appareil",
+"Устройство"
+],
+"2b237f46dc0b": [
+"L (m) = 71,25 / f (MHz)",
+"L (m) = 71,25 / f (MHz)"
+],
+"2b2716a4de5e": [
+"Menu SCAN, réglages des scans VFO, désormais indépendants du Spectre : NoiLvOf (niveau de bruit qui ferme la réception) ; MaxRX (durée maximale d'écoute d'une émission avant de reprendre le scan) ; RxHold (temps passé sur la fréquence après la fin du signal) ; ScanPS (sommeil du récepteur entre deux passages).",
+"Меню SCAN, настройки сканирований VFO, теперь независимые от Спектра: NoiLvOf (уровень шума, выключающий приём); MaxRX (максимальная длительность прослушивания передачи перед возвратом к сканированию); RxHold (время, проведённое на частоте после окончания сигнала); ScanPS (сон приёмника между двумя проходами)."
 ]
 }
