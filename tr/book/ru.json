@@ -3958,5 +3958,445 @@
 "167670bad97d": [
 "LNA, AGC, PGA",
 "LNA, AGC, PGA"
+],
+"16781413ed4d": [
+"Matériel utilisé comme entrée du manipulateur, avec ou sans logique iambique (détail ci-dessous).",
+"Оборудование, используемое как вход манипулятора, с ямбической логикой или без неё (подробно ниже)."
+],
+"167f8decd8d3": [
+"<b>Elle forme le tome 4</b> (FrOpenBookRadioLiteManT4), à part du livre (tome 1, FrOpenBookRadioLiteT1), avec sa propre numérotation de pages et sa propre version (en bas de page).",
+"<b>Он образует том 4</b> (RuOpenBookRadioLiteManT4), отдельно от книги (том 1, RuOpenBookRadioLiteT1), с собственной нумерацией страниц и собственной версией (внизу страницы)."
+],
+"16826a2a2978": [
+"Le firmware Fusion d'Armel (F4HWN) pour l'UV-K5 V3 et l'UV-K1 est la base : très complet et activement développé. L'auteur essaie de suivre ses changements et nouvelles fonctions. Chaque projet d'origine a sa propre documentation ; ce manuel ne décrit que les ajouts CW. Corrections et ajouts sont les bienvenus sur le dépôt de la documentation.",
+"Прошивка Fusion от Armel (F4HWN) для UV-K5 V3 и UV-K1 — основа: очень полная и активно развивается. Автор старается следить за её изменениями и новыми функциями. У каждого исходного проекта своя документация; это руководство описывает только дополнения CW. Исправления и дополнения приветствуются в репозитории документации."
+],
+"168289caca28": [
+"Ondes courtes : les bandes de radiodiffusion (kHz)",
+"Короткие волны: диапазоны вещания (кГц)"
+],
+"16838cc7b9c2": [
+"3. Touches latérales programmables et M Long",
+"3. Программируемые боковые клавиши и M Long"
+],
+"16838ece778e": [
+"<b>PMR446 et LPD433</b> : FM étroite, pas de 12,5 kHz (PMR) ou 25 kHz (LPD). Mets les canaux en mémoire et balaye.",
+"<b>PMR446 и LPD433</b>: узкополосная FM, шаг 12,5 кГц (PMR) или 25 кГц (LPD). Занеси каналы в память и сканируй."
+],
+"1687573230f1": [
+"XON / XOFF",
+"XON / XOFF"
+],
+"16875a26e386": [
+"Champ précédent / suivant.",
+"Предыдущее / следующее поле."
+],
+"168a2fdeaef2": [
+"Un câble Baofeng convient-il pour flasher et configurer ?",
+"Подходит ли кабель Baofeng для прошивки и настройки?"
+],
+"1696c1697bc0": [
+"145,175 / 144,640 MHz",
+"145,175 / 144,640 MHz"
+],
+"169cc2d63c0a": [
+"Elle affiche la fréquence reçue en grand, avec les valeurs de gain du récepteur en bas : <b>LNAs</b> et <b>LNA</b> (amplificateurs faible bruit), <b>PGA</b> (amplificateur à gain programmable).",
+"Она показывает принятую частоту крупными цифрами, а внизу значения усиления приёмника: <b>LNAs</b> и <b>LNA</b> (малошумящие усилители), <b>PGA</b> (усилитель с программируемым усилением)."
+],
+"16b1a3bec250": [
+"1 BAND",
+"1 BAND"
+],
+"16b4a65ee2c8": [
+"Un chant fait de gémissements et de cris, répété pendant des heures (les mâles, en hiver)",
+"Песня из стонов и криков, повторяющаяся часами (самцы, зимой)"
+],
+"16b54e63cba5": [
+"GQD",
+"GQD"
+],
+"16cfbf379cd5": [
+"<a href=\"#k03\" color=\"#1A5FB4\"><u>K03</u></a>",
+"<a href=\"#k03\" color=\"#1A5FB4\"><u>K03</u></a>"
+],
+"16d31a2ed454": [
+"Supports isolants parallèles",
+"Параллельные изолированные стойки"
+],
+"16d6daa41e94": [
+"<b>3. Écrire</b> : Radio → Envoyer vers la radio. Garde la radio allumée et le câble en place jusqu'à la fin.",
+"<b>3. Запись</b>: Radio → Upload to radio. Держи рацию включённой, а кабель на месте до конца."
+],
+"16db5d82b4b4": [
+"norme européenne IEC",
+"европейский стандарт IEC"
+],
+"16dfdf09c036": [
+"4-GFSK, 4 tons espacés de 20,83 Hz",
+"4-GFSK, 4 тона с разносом 20,83 Гц"
+],
+"16e671388a03": [
+"137 à 162 MHz",
+"137 - 162 МГц"
+],
+"16eaeeda8b0e": [
+"LSB. Nuit et régional",
+"LSB. Ночь и региональная связь"
+],
+"16f5d18c794b": [
+"À l'oreille et à l'écran",
+"На слух и на экране"
+],
+"16ff0473ef25": [
+"Thierry Leconte (F4ICR)",
+"Thierry Leconte (F4ICR)"
+],
+"1700407d5112": [
+"Urgence, consignes, capacités de l'équipement",
+"Срочность, инструкции, возможности оборудования"
+],
+"1708c363975e": [
+"Le couvercle de la tête existe en 2 variantes. Dans la variante 1, il est plat, et il n'y a rien de plus à faire. Dans la variante 2, il est pyramidal, et on imprime avec lui une pièce supplémentaire qui ressemble à un bouchon creux en T. Cette modification permet plus tard de rallonger le boom avec des directeurs supplémentaires, pour réduire l'ouverture du lobe principal (augmenter le gain) et travailler sûrement à faible puissance. Si l'on a choisi la variante 2, il faut insérer dans ce bouchon en T un morceau de tube aluminium de 8 mm, le couper au ras de la pièce, puis percer vers le milieu un trou perpendiculaire, au centre et dans l'axe, de 2,3 à 2,5 mm. Ensuite, on y insère un ressort de 6 mm de diamètre, de préférence ferme (dur), et en le comprimant on enfonce dans le trou une goupille transversale (encore une chute des rayons du réflecteur). On coupe à ras les parties de la goupille qui dépassent, et on colle la pièce obtenue à l'intérieur du couvercle.",
+"Крышка от головы бывает 2-х модификаций. В версии 1 она плоская, и с ней ничего дополнительно делать не нужно. В версии 2 она пирамидальная, и к ней распечатывается ещё одна деталь, напоминающая полую Т-образную пробку. Эта модификация предполагает в дальнейшем возможность наращивания бума дополнительными директорами для уменьшения апертуры основного лепестка (увеличения усиления) для уверенной работы малыми мощностями. Если выбрана 2-я версия, то в эту Т-образную пробку нужно вставить кусок алюминиевой трубы 8 мм, обрезать её по срезу детали, после этого примерно посередине просверлить перпендикулярное отверстие, по центру и оси, 2,3 - 2,5 мм. Далее вставить туда пружину диаметром 6 мм, желательно тугую (жёсткую), и, прижав её, вставить в отверстие поперечный штифт (опять из обрезков лучей рефлектора). Части штифта, что остались снаружи, срезать заподлицо, а саму полученную деталь вклеить изнутри в крышку."
+],
+"1709870d34f1": [
+"22 pF",
+"22 pF"
+],
+"170b904019e1": [
+"AM, annonces vocales",
+"AM, голосовые объявления"
+],
+"1715fd469c9f": [
+"<b>Lithium</b> : jamais de court-circuit, jamais chargé sans surveillance ni dans un sac ; utilise des cellules protégées ou un module de protection, et range-les à l'abri de la chaleur. Une cellule gonflée ou chaude est à retirer et à isoler.",
+"<b>Литий</b>: никогда не замыкай накоротко, никогда не заряжай без присмотра или в сумке; используй защищённые элементы или модуль защиты и храни их подальше от тепла. Вздувшийся или горячий элемент нужно извлечь и изолировать."
+],
+"171c21a8d661": [
+"Un souffle battu au rythme des pales, des raies fixes du moteur",
+"Шум, пульсирующий в ритме лопастей, неподвижные линии двигателя"
+],
+"17275970238d": [
+"Commandes",
+"Команды"
+],
+"1727c846ab22": [
+"Son (sonar, téléphone, modems)",
+"Звук (сонар, телефон, модемы)"
+],
+"172915f68006": [
+"D'après la notice « TarSat STE 260/300 » de Robin Couton (Bolo), modélisation 3D de sir Don Falcone, L. Kvatchev et I. Sobolev. Texte résumé ici ; la notice complète, traduite avec ses photos, est la fiche M05. Les fichiers STL restent ceux de l'auteur. Plan non construit ni essayé pour ce guide.",
+"По инструкции «TarSat STE 260/300» Робина Кутона (Bolo), 3D-моделирование sir Don Falcone, Л. Квачева и И. Соболева. Здесь текст сокращён; полная инструкция с фото — это лист M05. Файлы STL остаются авторскими. Конструкцию не изготавливали и не испытывали для этого руководства."
+],
+"172e6a0e494e": [
+"Une 1N4148 aux bornes du relais, cathode côté +",
+"1N4148 параллельно реле, катодом к +"
+],
+"17316a3b60f8": [
+"f = 1 / (2π √(L × C))",
+"f = 1 / (2π √(L × C))"
+],
+"17323a50766c": [
+"<b>Souder la carte</b> : retire la protection de l'adhésif, place la carte en face des pastilles. Il y a <b>12 soudures</b> à faire solidement : les <b>8 points</b> qui remplacent la BK1080 ; un <b>fil de détection des touches</b>, soudé aux deux points de la photo (<b>fil aussi court que possible, contre les parasites radio : voir la photo de droite</b>) ; un <b>point d'entrée audio</b>, soudé avec les pastilles de droite des deux résistances ; un <b>point de détection du squelch</b>, soudé avec le bas de la résistance du dessus.",
+"<b>Припаять плату</b>: сними защитную плёнку со скотча, расположи плату напротив контактных площадок. Нужно надёжно выполнить <b>12 паек</b>: <b>8 точек</b>, заменяющих BK1080; <b>провод обнаружения клавиш</b>, припаянный к двум точкам на фото (<b>провод как можно короче, из-за радиопомех: см. фото справа</b>); <b>точку аудиовхода</b>, припаянную к правым площадкам двух резисторов; <b>точку обнаружения squelch</b>, припаянную к нижнему краю верхнего резистора."
+],
+"1734ac94689b": [
+"Quatre mémoires de messages CW courts (indicatif, appel CQ, report…) : jusqu'à 46 caractères chacune, espaces non comptés.",
+"Четыре ячейки памяти для коротких сообщений CW (позывной, вызов CQ, рапорт…): до 46 символов каждая, пробелы не учитываются."
+],
+"1744a5d8f13e": [
+"Pas à pas",
+"Шаг за шагом"
+],
+"1747d9d89aa2": [
+"La flash externe garde une sauvegarde « Main » du premier firmware installé et <b>quatre emplacements</b> de firmware, chacun avec sa banque de configuration (menu SetCfg). Arrêt de la radio, MENU maintenu pendant l'allumage, relâche quand l'écran multiboot apparaît : UP / DOWN choisit, MENU restaure, EXIT quitte sans changer. En v7, chaque emplacement a aussi sa zone de 16 Ko pour les polices, les textes des menus et les QR codes (fiche K02). <b>Ne coupe jamais l'alimentation pendant une restauration.</b>",
+"Внешняя флеш-память хранит резервную копию «Main» первой установленной прошивки и <b>четыре слота</b> прошивок, каждый со своим банком конфигурации (меню SetCfg). Выключи рацию, удерживай MENU при включении, отпусти, когда появится экран multiboot: UP / DOWN выбирает, MENU восстанавливает, EXIT выходит без изменений. В v7 каждый слот также имеет свою зону 16 КБ для шрифтов, текстов меню и QR-кодов (лист K02). <b>Никогда не отключай питание во время восстановления.</b>"
+],
+"174ebf98508f": [
+"49,1 cm",
+"49,1 cm"
+],
+"17527e48c3e4": [
+"Facultatif, mais utile pour la fréquence et le mode",
+"Необязательно, но полезно для частоты и режима"
+],
+"175626e024aa": [
+"Vérifie l'identifiant, allonge la durée des tons, rapproche les radios",
+"Проверь идентификатор, удлини тоны, сблизь рации"
+],
+"175e72a3b5b0": [
+"<font size=\"6\">NAK</font> <font size=\"5.6\" color=\"#6B6B7B\">21</font>",
+"<font size=\"6\">NAK</font> <font size=\"5.6\" color=\"#6B6B7B\">21</font>"
+],
+"1761c285892c": [
+"<b>Courbe.</b> Deux tonalités audio, 1200 et 2200 Hz, envoyées dans un émetteur FM. <b>Waterfall.</b> Vu après le récepteur FM (son du haut-parleur) : une bande de 1200 à 2200 Hz, en salves courtes. À l'oreille, un « grrrt » d'une seconde (fiches 36 et 37).",
+"<b>Кривая.</b> Два звуковых тона, 1200 и 2200 Гц, поданные в FM-передатчик. <b>Водопад.</b> После FM-приёмника (звук динамика): полоса от 1200 до 2200 Гц короткими пакетами. На слух — односекундное «гррт» (листы 36 и 37)."
+],
+"1771f7518c35": [
+"Besoin",
+"Потребность"
+],
+"17783e5c729a": [
+"37 dBm = 5 W ; 40 dBm = 10 W ; -73 dBm = S9 en HF (fiche 2)",
+"37 дБм = 5 Вт; 40 дБм = 10 Вт; -73 дБм = S9 на HF (лист 2)"
+],
+"178427fbe097": [
+"schémas redessinés, à valider",
+"перерисованные схемы, нужно проверить"
+],
+"17863b7ee32f": [
+"——•—",
+"——•—"
+],
+"1787c1b4d1b1": [
+"Facultatif : spectre large avec SDR++ ou GQRX",
+"Необязательно: широкий спектр в SDR++ или GQRX"
+],
+"178f10d369b4": [
+"Correction de dérive (ppm)",
+"Коррекция дрейфа (ppm)"
+],
+"179430232a6c": [
+"3. Le seuil : AUTO ou MANUEL",
+"3. Порог: AUTO или MANUEL"
+],
+"17a147fc8868": [
+"LPD",
+"LPD"
+],
+"17a19f153b82": [
+"Clé SDR + PC",
+"SDR-донгл + ПК"
+],
+"17a71202420e": [
+"Touches 1 à 9 : choisit la mémoire correspondante.",
+"Клавиши 1 - 9: выбирают соответствующую ячейку памяти."
+],
+"17abae3d27ba": [
+"-90",
+"-90"
+],
+"17ae5ee9597b": [
+"SetRXA",
+"SetRXA"
+],
+"17ae8ebd1553": [
+"NAVTEX, avis aux navigateurs",
+"NAVTEX, сообщения мореплавателям"
+],
+"17b126554041": [
+"La TarSat STE est d'abord destinée aux conditions de campagne, y compris extrêmes, quand le poids et l'encombrement de l'équipement comptent vraiment, et que les autres moyens de communication disponibles ne peuvent pas émettre ni recevoir un signal « depuis le continent », ou que les conditions ne le permettent pas (par exemple, la liaison en ondes courtes dépend de la météo et de l'heure, et demande beaucoup de place pour les antennes des liaisons lointaines).",
+"Основное назначение антенн TarSat STE — применение в походных условиях, экстремальных в том числе, когда экипировка и её вес-габарит имеют существенное значение, а другие имеющиеся средства связи или неспособны передавать и принимать сигнал «с большой земли», или условия не позволяют это делать (например, КВ-связь работает в зависимости и от погоды, и от времени суток, а также требует значительного пространства антеннам для проведения дальних связей)."
+],
+"17b13bd19fd3": [
+"FSK / RTTY : deux fréquences",
+"FSK / RTTY: две частоты"
+],
+"17b696ff6a5f": [
+"<a href=\"#5\" color=\"#1A5FB4\"><u>5</u></a>, puis le chapitre du service",
+"<a href=\"#5\" color=\"#1A5FB4\"><u>5</u></a>, затем раздел службы"
+],
+"17b98504a818": [
+"Pour une trame DF 17, le champ de 24 bits en fin de trame est un CRC (polynôme générateur 0xFFF409) : en divisant les 112 bits, le reste doit être nul. Une trame abîmée est rejetée. DF 17 désigne l'ADS-B émis par un transpondeur, DF 18 celui des équipements sans transpondeur ou relayé par TIS-B.",
+"Для кадра DF 17 24-битное поле в конце кадра — это CRC (порождающий полином 0xFFF409): после деления 112 бит остаток должен быть равен нулю. Повреждённый кадр отбрасывается. DF 17 означает ADS-B от транспондера, DF 18 — от оборудования без транспондера или ретранслированный через TIS-B."
+],
+"17ba0791499d": [
+"11",
+"11"
+],
+"17c595f0b446": [
+"70 cm / LPD433",
+"70 cm / LPD433"
+],
+"17d9c8d08731": [
+"recherche AM : toute la gamme (ALL) ou dans la bande (BAND)",
+"поиск AM: весь диапазон (ALL) или в пределах полосы (BAND)"
+],
+"17db0c0645a0": [
+"433,075 - 434,775 MHz (69 canaux)",
+"433,075 - 434,775 МГц (69 каналов)"
+],
+"17e04e55aa90": [
+"5. Envoie l'image terminée dans la radio.",
+"5. Отправь готовый образ в рацию."
+],
+"17e5ff521f3f": [
+"USB, audio envoyé vers un décodeur sur PC ou smartphone",
+"USB, аудио отправляется в декодер на ПК или смартфоне"
+],
+"17ea04710cd9": [
+"3 : moniteur on/off",
+"3: монитор вкл./выкл."
+],
+"17f4f4099f91": [
+"Sources : manuel F4HWN en français (page « Menu », armel.github.io/manual) et liste des menus de l'étiquette v7.0.0 du dépôt github.com/armel/uv-k1-k5v3-firmware-custom (18 novembre 2026). Certains réglages n'existent que dans certaines éditions ou versions : s'il manque sur ta radio, c'est normal.",
+"Источники: французское руководство F4HWN (страница «Menu», armel.github.io/manual) и список меню метки v7.0.0 репозитория github.com/armel/uv-k1-k5v3-firmware-custom (18 ноября 2026). Некоторые настройки есть только в отдельных редакциях или версиях: если на твоей рации её нет, это нормально."
+],
+"17fd915583a1": [
+"Enroulement côté 50 Ω : X ≥ 4 × 50 = 200 Ω à la fréquence la plus basse",
+"Обмотка на стороне 50 Ом: X ≥ 4 × 50 = 200 Ом на самой низкой частоте"
+],
+"180407973c5d": [
+"Baisse le seuil de squelch (accepte des signaux plus faibles).",
+"Снижает порог squelch (принимает более слабые сигналы)."
+],
+"18097ebc52e1": [
+"34,6 cm",
+"34,6 cm"
+],
+"180f487ae252": [
+"<b>Deux corrections par rapport au schéma d'origine.</b> L'audio ne passe <b>pas</b> par le convertisseur de l'ESP32 : le Si4732 produit lui-même du son analogique sur ses sorties LOUT et ROUT, qui vont à l'amplificateur par deux condensateurs de 1 µF. Il faut aussi relier la broche <b>RST</b> du module à un GPIO de l'ESP32 : sans elle, la puce ne démarre pas de façon fiable.",
+"<b>Два исправления по сравнению с оригинальной схемой.</b> Аудио <b>не</b> проходит через преобразователь ESP32: Si4732 сам выдаёт аналоговый звук на выходах LOUT и ROUT, которые идут на усилитель через два конденсатора по 1 мкФ. Также нужно соединить вывод <b>RST</b> модуля с GPIO ESP32: без этого микросхема не запускается надёжно."
+],
+"1814836f501e": [
+"Box, routeur, télécommandes",
+"Роутер, маршрутизатор, пульты"
+],
+"181a6ca5e1ca": [
+"PTT : envoyer (long : rappel)",
+"PTT: отправить (долго: повтор)"
+],
+"181be6bf8bd7": [
+"Où trouver chaque application",
+"Где найти каждое приложение"
+],
+"181cc54a0417": [
+"Carte électronique refaite (alimentation filtrée, analogique séparé du numérique), meilleur ampli casque, câble du casque utilisable comme antenne FM ; décodage CW et RTTY intégré selon le firmware",
+"Переработанная плата (фильтрованное питание, аналоговая часть отделена от цифровой), лучший усилитель для наушников, кабель наушников можно использовать как FM-антенну; встроенное декодирование CW и RTTY в зависимости от прошивки"
+],
+"182113142e42": [
+"<b>Essai dans un seau</b> : frotte deux cailloux sous l'eau, fais tinter une cuillère sur le bord : tu vois les clics sur le spectrogramme (Audacity, Spectrum Lab).",
+"<b>Опыт в ведре</b>: потри два камешка под водой, позвени ложкой о край: увидишь щелчки на спектрограмме (Audacity, Spectrum Lab)."
+],
+"1821f83bba03": [
+"SHF (3 - 30 GHz) : rien d'écoutable avec un récepteur courant",
+"SHF (3 - 30 ГГц): ничего, что можно послушать обычным приёмником"
+],
+"182587442179": [
+"valeur · 1600, 2200, 3500 mAh K5 ; 1400, 2500 mAh K1",
+"значение · 1600, 2200, 3500 мА·ч K5; 1400, 2500 мА·ч K1"
+],
+"182cdf37600f": [
+"Récupérable dans les vieux postes",
+"Можно взять из старых приёмников"
+],
+"182e786717a1": [
+"Bande passante",
+"Полоса пропускания"
+],
+"1832b78b3920": [
+"Geste",
+"Действие"
+],
+"183454bcc029": [
+"Aucun : texte tracé en pixels",
+"Никакого: текст нарисован пикселями"
+],
+"18374c130219": [
+"Perte de retour (S11)",
+"Обратные потери (S11)"
+],
+"183a13b9e154": [
+"Advert Zero Hop",
+"Advert Zero Hop"
+],
+"183cc0784fbe": [
+"Long 7",
+"Long 7"
+],
+"18437359798f": [
+"Appel radioamateur VHF, réseaux de secours",
+"Любительский вызов в VHF, аварийные сети"
+],
+"184460b9477a": [
+"OH",
+"OH"
+],
+"1844f7cbc231": [
+"2064 Ω",
+"2064 Ω"
+],
+"1848b68ae99a": [
+"SKIP MEM on / off (BAND, RANGE) : saute les fréquences enregistrées en mémoire ; SM s'affiche tant qu'il est actif.",
+"SKIP MEM вкл. / выкл. (BAND, RANGE): пропускает частоты, сохранённые в памяти; пока активно, показывается SM."
+],
+"184b4c54a96a": [
+"Manchester, 112 ou 144 bits, BCH",
+"Манчестер, 112 или 144 бита, BCH"
+],
+"185f0c04fe88": [
+"169 pF",
+"169 pF"
+],
+"1861a4c94b6f": [
+"Saint-Pierre-et-Miquelon",
+"Сен-Пьер и Микелон"
+],
+"186a372e6306": [
+"Fréquences fixes entre 3 et 17 MHz (par exemple 4558, 5154, 7039, 10 872, 13 528 et 16 332 kHz), en CW",
+"Фиксированные частоты между 3 и 17 МГц (например, 4558, 5154, 7039, 10 872, 13 528 и 16 332 кГц), в CW"
+],
+"1870b13d1607": [
+"OU inversé",
+"Инвертированное ИЛИ"
+],
+"1870c9578b9f": [
+"Sonic (Robby69400)<br/>fiche K12",
+"Sonic (Robby69400)<br/>лист K12"
+],
+"1877a84e5f9a": [
+"Usages : un SOS lumineux la nuit, un signal sur un canal quand on ne peut pas parler, l'entraînement au Morse, de courts signaux convenus (OK, STOP, NO).",
+"Применение: световой SOS ночью, сигнал на канале, когда нельзя говорить, тренировка морзянки, короткие условные сигналы (OK, STOP, NO)."
+],
+"187cbb663ab9": [
+"7 bits du code VIS (poids faible d'abord)",
+"7 бит кода VIS (младший бит первым)"
+],
+"18807ddc310d": [
+"<b>À savoir.</b> Recevoir est en général permis, mais les données des capteurs de tes voisins (compteurs, alarmes, thermostats) restent privées : ne les publie pas et ne les exploite pas. N'émets jamais pour rejouer une commande (volet, porte, alarme) : c'est une intrusion. Pour aller plus loin : dépôt merbanan/rtl_433, Home Assistant, Node-RED, InfluxDB et Grafana.",
+"<b>Полезно знать.</b> Принимать обычно разрешено, но данные датчиков твоих соседей (счётчики, сигнализации, термостаты) остаются частными: не публикуй и не используй их. Никогда не передавай, чтобы повторить команду (жалюзи, ворота, сигнализация): это вторжение. Чтобы пойти дальше: репозиторий merbanan/rtl_433, Home Assistant, Node-RED, InfluxDB и Grafana."
+],
+"188536cde119": [
+"joaquimorg et Kamil / NUNU",
+"joaquimorg и Kamil / NUNU"
+],
+"188bebd3d2d3": [
+"Service, puis DFU",
+"Service, затем DFU"
+],
+"188e28ab6a2f": [
+"<b>ADRASEC</b> (Association départementale de radioamateurs au service de la sécurité civile) : un réseau de bénévoles radioamateurs, réuni au sein de la FNRASEC, qui assure des liaisons radio de secours quand les autres réseaux sont coupés, appuie la préfecture lors des crises et des exercices, et participe, à la demande des autorités, à la recherche de balises de détresse (121,5 et 406 MHz). Il faut être radioamateur pour y servir ; contacte l'association de ton département pour savoir comment la rejoindre.",
+"<b>ADRASEC</b> (департаментская ассоциация радиолюбителей на службе гражданской защиты, во Франции): сеть радиолюбителей-волонтёров, объединённая в FNRASEC, которая обеспечивает аварийную радиосвязь, когда другие сети не работают, поддерживает префектуру во время кризисов и учений и по просьбе властей участвует в поиске аварийных маяков (121,5 и 406 МГц). Чтобы там служить, нужно быть радиолюбителем; обратись в ассоциацию своего департамента, чтобы узнать, как присоединиться."
+],
+"1898b75cbff9": [
+"Roger / AUROG",
+"Roger / AUROG"
+],
+"189a7b1630dc": [
+"Tailles à utiliser (valeurs théoriques)",
+"Размеры для использования (теоретические значения)"
+],
+"18a1837af250": [
+"2,40 m",
+"2,40 m"
+],
+"18a6a412cadf": [
+"<b>Avec Internet</b>, les écoutes partent sur wsprnet.org et dessinent une carte mondiale. <b>Sans Internet</b>, WSJT-X garde ses décodages dans un journal (ALL_WSPR.TXT) : indicatif, locator, rapport signal/bruit, de quoi tracer sa propre carte.",
+"<b>С Интернетом</b> результаты прослушивания уходят на wsprnet.org и рисуют мировую карту. <b>Без Интернета</b> WSJT-X сохраняет декодирования в журнале (ALL_WSPR.TXT): позывной, локатор, отношение сигнал/шум — достаточно, чтобы начертить собственную карту."
+],
+"18a7f7d37f60": [
+"Ouvre la page MESSAGES ; * à nouveau ouvre la page POCSAG, puis revient à l'Historique. Le scan et le récepteur sont en pause sur ces pages.",
+"Открывает страницу MESSAGES; * ещё раз открывает страницу POCSAG, затем возвращает к Истории. Сканирование и приёмник на этих страницах приостановлены."
+],
+"18a7fcc8c928": [
+"Efface le chiffre en attente ; sinon quitte sans enregistrer.",
+"Стирает введённую цифру; иначе выходит без сохранения."
+],
+"18ab909ae16f": [
+"-76",
+"-76"
+],
+"18b3d3573e10": [
+"Comme ci-dessus, point et trait inversés.",
+"Как выше, точка и тире поменяны местами."
 ]
 }
