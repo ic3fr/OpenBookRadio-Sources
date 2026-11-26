@@ -41798,5 +41798,445 @@
 "e779bd49a105": [
 "Régler la réception",
 "Настроить приём"
+],
+"e77a763321d6": [
+"565",
+"565"
+],
+"e77f045f7fc8": [
+"silencieux doux actif",
+"мягкий squelch активен"
+],
+"e789e36086ee": [
+"<b><font name=\"DVM\">Z</font></b> <font size=\"5.6\" color=\"#6B6B7B\">90</font>",
+"<b><font name=\"DVM\">Z</font></b> <font size=\"5.6\" color=\"#6B6B7B\">90</font>"
+],
+"e78d3b7a4c81": [
+"<b>Send Callsigns</b> : un indicatif au hasard s'affiche. Une erreur compte, affiche MISS et redonne le même indicatif. Un indicatif entièrement juste donne OK, puis un nouveau une seconde plus tard. Environ deux tiers sont au format américain (1x2, 1x3, 2x1, 2x2, 2x3 avec les préfixes K, N, W et AA à AL), le reste utilise 28 préfixes DX courants, jusqu'à six caractères.",
+"<b>Send Callsigns</b>: показывается случайный позывной. Ошибка засчитывается, показывает MISS и даёт тот же позывной снова. Полностью правильный позывной даёт OK, затем новый через секунду. Примерно две трети — в американском формате (1x2, 1x3, 2x1, 2x2, 2x3 с префиксами K, N, W и AA - AL), остальные используют 28 распространённых DX-префиксов, до шести символов."
+],
+"e793920ff639": [
+"CW 14 000-14 070 · CW/numérique 14 070-14 099 · balises IBP 14 099-14 101 · tous modes 14 101-14 350",
+"CW 14 000-14 070 · CW/цифровые 14 070-14 099 · маяки IBP 14 099-14 101 · все виды 14 101-14 350"
+],
+"e794a80eb109": [
+"131",
+"131"
+],
+"e79beecda1ce": [
+"DP (USB D+)",
+"DP (USB D+)"
+],
+"e79f96115a0a": [
+"<b>Le principe</b> : des radioamateurs laissent un récepteur SDR branché sur Internet. Depuis un navigateur, tu choisis la fréquence, le mode (AM, BLU, CW, FM) et la largeur de filtre, et tu vois le waterfall : c'est leur antenne, pas la tienne.",
+"<b>Принцип</b>: радиолюбители оставляют SDR-приёмник подключённым к Интернету. Из браузера ты выбираешь частоту, режим (AM, SSB, CW, FM) и ширину фильтра и видишь водопад: это их антенна, а не твоя."
+],
+"e7a13f620d22": [
+"Données continues, signal étroit, sans silence",
+"Непрерывные данные, узкий сигнал, без пауз"
+],
+"e7a7a13dc4ef": [
+"V1.2B : fil de détection des touches, détection du squelch, entrée audio.",
+"V1.2B: провод обнаружения клавиш, обнаружение squelch, аудиовход."
+],
+"e7a8fab18762": [
+"muzkr",
+"muzkr"
+],
+"e7b5448933b7": [
+"aussi ≥1 OU, =1 XOR, 1 NON",
+"также ≥1 ИЛИ, =1 XOR, 1 НЕ"
+],
+"e7bbba4d9fe4": [
+"La radio en chiffres",
+"Рация в цифрах"
+],
+"e7bf8cf2bfa6": [
+"T37-2 : 17 spires",
+"T37-2: 17 витков"
+],
+"e7d568720b93": [
+"Tous les nœuds du réseau doivent avoir exactement la même fréquence, la même largeur de bande, le même SF et le même CR.",
+"Все узлы сети должны иметь точно ту же частоту, ту же ширину полосы, тот же SF и тот же CR."
+],
+"e7dbd758ebc2": [
+"Beacon",
+"Beacon"
+],
+"e7def806e19d": [
+"<b><font name=\"DVM\">'</font></b> <font size=\"5.6\" color=\"#6B6B7B\">39</font>",
+"<b><font name=\"DVM\">'</font></b> <font size=\"5.6\" color=\"#6B6B7B\">39</font>"
+],
+"e7eb9a3bf856": [
+"Applications de Fusion : F4HWN (Armel)",
+"Приложения Fusion: F4HWN (Armel)"
+],
+"e7ee3efaf774": [
+"632",
+"632"
+],
+"e7efc166b10c": [
+"21 140",
+"21 140"
+],
+"e7f112beb4e8": [
+"Devenir radioamateur",
+"Стать радиолюбителем"
+],
+"e7f33d0bf335": [
+"<b>CTCSS et DCS</b> : menus <b>RxCTCS</b> et <b>TxCTCS</b> pour le CTCSS, <b>RxDCS</b> et <b>TxDCS</b> pour le DCS (R_CTCS, T_CTCS... dans le firmware d'origine). Réception et émission se règlent séparément : pour un échange à deux sens, mets le même ton aux deux.",
+"<b>CTCSS и DCS</b>: меню <b>RxCTCS</b> и <b>TxCTCS</b> для CTCSS, <b>RxDCS</b> и <b>TxDCS</b> для DCS (R_CTCS, T_CTCS... в оригинальной прошивке). Приём и передача настраиваются отдельно: для двустороннего обмена поставь один и тот же тон в обоих."
+],
+"e7f49d8e0c5e": [
+"Embase SO-239",
+"Гнездо SO-239"
+],
+"e7f80335d06d": [
+"Très régulière : sert aussi aux moniteurs SID (fiche 49)",
+"Очень равномерная: служит также мониторам SID (лист 49)"
+],
+"e80d6a1cb363": [
+"Autonomie avec 1 W",
+"Автономность при 1 Вт"
+],
+"e81f66556f56": [
+"Liste de scan attribuée (premier ou second symbole) ; un symbole pour « le canal est dans les deux listes », un autre pour « dans aucune ».",
+"Назначенный список сканирования (первый или второй символ); один символ для «канал есть в обоих списках», другой — для «ни в одном»."
+],
+"e829ed44994c": [
+"Meteosat (MSG)",
+"Meteosat (MSG)"
+],
+"e830783eb823": [
+"Convertisseur USB",
+"USB-преобразователь"
+],
+"e8314ff90b3a": [
+"NOISE FIND (application des utilisateurs)",
+"NOISE FIND (пользовательское приложение)"
+],
+"e836946daeab": [
+"Voix ; messages ACARS avec l'application ACARS RX (fiche K16)",
+"Голос; сообщения ACARS с приложением ACARS RX (лист K16)"
+],
+"e836a96866ba": [
+"<b>Secteur</b> : un bloc 12,6 V (CC/CV) avec limitation de courant ; ne charge pas à plus de 0,5 C (environ 6 A pour un pack de 12 Ah), 2 à 4 A sont plus doux pour les cellules.",
+"<b>Сеть</b>: блок 12,6 В (CC/CV) с ограничением тока; не заряжай током более 0,5 C (примерно 6 А для батареи на 12 А·ч), 2 - 4 А мягче для элементов."
+],
+"e83cc11535ad": [
+"Quelques centaines de m à quelques km",
+"От нескольких сотен м до нескольких км"
+],
+"e84cc4c39e32": [
+"<b>Le signal.</b> La nuit, le claquement d'un éclair lointain rebondit entre le sol et l'ionosphère ; les fréquences proches de la coupure (vers 1,7 kHz) arrivent en dernier. <b>Waterfall.</b> Un petit « ping » qui descend et s'arrête vers 1,7 kHz, avec parfois un écho au double ; des craquements partout. Sous 10 kHz, la nuit (fiche 49).",
+"<b>Сигнал.</b> Ночью треск далёкой молнии отражается между грунтом и ионосферой; частоты вблизи среза (около 1,7 кГц) приходят последними. <b>Водопад.</b> Маленький «пинг», спускающийся и останавливающийся около 1,7 кГц, иногда с эхом на удвоенной частоте; повсюду треск. Ниже 10 кГц, ночью (лист 49)."
+],
+"e857cd28623a": [
+"2 × 23,44 cm",
+"2 × 23,44 cm"
+],
+"e85e333cb2a6": [
+"50.00000 – 52.00000",
+"50.00000 – 52.00000"
+],
+"e86521747d5a": [
+"Chiffre",
+"Цифра"
+],
+"e8664625e296": [
+"Scramb",
+"Scramb"
+],
+"e86733961765": [
+"calculs à partir des données AL, à mesurer",
+"расчёты по данным AL, измерить"
+],
+"e86ef4d5ee8c": [
+"Menu principal",
+"Главное меню"
+],
+"e86f410caa96": [
+"SDR large bande : HackRF One, PlutoSDR, bladeRF (environ 6 GHz). Une clé RTL-SDR classique s'arrête vers 1,7 GHz et exige un convertisseur",
+"Широкополосный SDR: HackRF One, PlutoSDR, bladeRF (примерно 6 ГГц). Классический RTL-SDR-донгл заканчивается около 1,7 ГГц и требует конвертера"
+],
+"e872feebb0f4": [
+"EEA",
+"EEA"
+],
+"e8764ebeee01": [
+"Fin de ligne sous Linux et macOS ; en RTTY, CR CR LF",
+"Конец строки в Linux и macOS; в RTTY — CR CR LF"
+],
+"e87774bad4e6": [
+"pas attribuée en général",
+"обычно не назначено"
+],
+"e8786b96ca73": [
+"<b>Avec la v7</b> (depuis le 18 novembre 2026) : UV Studio gère <b>64 emplacements d'applications</b> (48 avant), installe les ressources du firmware (polices, textes des menus) après l'image, et contrôle le <b>niveau d'API</b> de chaque application (niveau 4 pour la V7 : <a href=\"#k10\" color=\"#1A5FB4\"><u>fiche K10</u></a>). Une application trop récente pour le firmware est refusée avec un message.",
+"<b>С v7</b> (с 18 ноября 2026): UV Studio управляет <b>64 слотами приложений</b> (раньше 48), устанавливает ресурсы прошивки (шрифты, тексты меню) после образа и контролирует <b>уровень API</b> каждого приложения (уровень 4 для V7: <a href=\"#k10\" color=\"#1A5FB4\"><u>лист K10</u></a>). Приложение, слишком новое для прошивки, отклоняется с сообщением."
+],
+"e87bd37c4ad2": [
+"3,3 V",
+"3,3 V"
+],
+"e883f0ae7711": [
+"-70",
+"-70"
+],
+"e88acc3454bd": [
+"<b>Espacement automatique</b> : touche 0 en copie (A sur la ligne du bas). Cinq indicatifs de suite copiés du premier coup réduisent l'espacement d'un cran ; un indicatif manqué trois fois l'élargit d'un cran (et l'active s'il était coupé).",
+"<b>Автоматические промежутки</b>: клавиша 0 в режиме приёма (A в нижней строке). Пять позывных подряд, принятых с первого раза, уменьшают промежуток на одну ступень; позывной, пропущенный трижды, увеличивает его на ступень (и включает, если он был выключен)."
+],
+"e88e6f9f8295": [
+"<a href=\"#16\" color=\"#1A5FB4\"><u>16</u></a>",
+"<a href=\"#16\" color=\"#1A5FB4\"><u>16</u></a>"
+],
+"e8987e3e110b": [
+"AIS-catcher",
+"AIS-catcher"
+],
+"e8a17965d0ea": [
+"Plan de communication, PACE, veille, réseau de secours",
+"План связи, PACE, дежурство, аварийная сеть"
+],
+"e8b08d2bf2ae": [
+"Retour guidé au firmware Quansheng d'origine pour l'UV-K1 ou l'UV-K5 V3.",
+"Управляемый возврат к оригинальной прошивке Quansheng для UV-K1 или UV-K5 V3."
+],
+"e8c18a4516c3": [
+"Parabole + SDR ; aussi EUMETCast (Ku)",
+"Парабола + SDR; также EUMETCast (Ku)"
+],
+"e8c1db08c970": [
+"L8 · L9",
+"L8 · L9"
+],
+"e8c8b417a15e": [
+"fil ou tube de cuivre",
+"медный провод или трубка"
+],
+"e8ce30fdecd2": [
+"<b>Limites.</b> Cette radio a une sensibilité et une sélectivité modestes, et le VFO dérive avec la température : une radio à circuit intégré fait mieux, la fiche DIY13 en est l'exemple. Elle sert surtout à comprendre, à s'entraîner et à dépanner.",
+"<b>Ограничения.</b> У этого приёмника скромные чувствительность и избирательность, а VFO дрейфует с температурой: приёмник на микросхеме делает лучше, пример — лист DIY13. Он служит прежде всего, чтобы понять, тренироваться и ремонтировать."
+],
+"e8de22f06cd0": [
+"AIS-catcher ou rtl_ais, OpenCPN",
+"AIS-catcher или rtl_ais, OpenCPN"
+],
+"e8ea5cb30b98": [
+"F + 4 / F + * ; demande Search.app",
+"F + 4 / F + *; требует Search.app"
+],
+"e8ebe5b1a818": [
+"A:STRG",
+"A:STRG"
+],
+"e8ef799ec693": [
+"Tension continue (V=)",
+"Постоянное напряжение (V=)"
+],
+"e8f69ffeb0eb": [
+"Les renvois <font color='#1A5FB4'><u>soulignés en bleu</u></font> sont des liens, y compris vers les autres parties. Si tu as découpé l'annexe, ceux qui pointent hors de l'annexe ne marchent plus, mais le numéro de fiche reste écrit : ouvre le livre à ce numéro.",
+"Ссылки, <font color='#1A5FB4'><u>подчёркнутые синим</u></font>, кликабельны, в том числе к другим частям. Если ты отделил приложение, те, что ведут за его пределы, больше не работают, но номер листа остаётся написанным: открой книгу на этом номере."
+],
+"e8f882731020": [
+"Aucune",
+"Никакого"
+],
+"e8f93dabe8f8": [
+"Satellites UHF militaires (écoute seulement)",
+"Военные UHF-спутники (только прослушивание)"
+],
+"e90003f2736b": [
+"Un livre pour tous, pensé pour les UV-K",
+"Книга для всех, задуманная для UV-K"
+],
+"e90354a0ffba": [
+"39. Tx All",
+"39. Tx All"
+],
+"e9049867cfdc": [
+"Applications overlay : fiche K16",
+"Приложения overlay: лист K16"
+],
+"e90c7e3c7695": [
+"Langues",
+"Языки"
+],
+"e914eff7b4db": [
+"Valeurs usuelles de mémoire : auto_rx détecte et identifie seul le type de sonde, tu n'as rien à régler. Elles servent à comprendre pourquoi une sonde est plus facile à décoder qu'une autre.",
+"Обычные значения по памяти: auto_rx сам обнаруживает и определяет тип зонда, настраивать тебе ничего не нужно. Они помогают понять, почему один зонд легче декодировать, чем другой."
+],
+"e915ac491fca": [
+"Température de la panne",
+"Температура жала"
+],
+"e9233845e8d2": [
+"« SÉCURITÉ, SÉCURITÉ, SÉCURITÉ. À tous… »",
+"«SÉCURITÉ, SÉCURITÉ, SÉCURITÉ. Всем…»"
+],
+"e92412686a62": [
+"FM, décalage -600 kHz. ISS : 145,800 (voix) et 145,825 (APRS)",
+"FM, сдвиг -600 кГц. МКС: 145,800 (голос) и 145,825 (APRS)"
+],
+"e92a6b4fa7e2": [
+"Quart d'onde VHF (taille : fiche 1, ligne ACARS)",
+"Четвертьволновая VHF (размер: лист 1, строка ACARS)"
+],
+"e92c1f8ed3b8": [
+"SysInf",
+"SysInf"
+],
+"e93679942839": [
+"M court · M long",
+"короткое M · долгое M"
+],
+"e94381e4db82": [
+"AUTO CHECK propose <b>OFF, 30 secondes, 1, 5 et 10 minutes</b> et peut répéter le contrôle sur tous les écrans normaux. Un PONG reçu met HEARD à jour sans bruit ; un cycle sans réponse donne tout de suite une double tonalité descendante discrète (450 puis 320 Hz). Une émission ou une réception vocale en cours et le balayage reportent le contrôle jusqu'à ce que la voie radio soit libre.",
+"AUTO CHECK предлагает <b>OFF, 30 секунд, 1, 5 и 10 минут</b> и может повторять проверку на всех обычных экранах. Принятый PONG бесшумно обновляет HEARD; цикл без ответа сразу даёт незаметный двойной тон, понижающийся (450, затем 320 Гц). Текущая голосовая передача или приём и развёртка откладывают проверку, пока радиоканал не освободится."
+],
+"e94b5d78dc42": [
+"2 canaux",
+"2 канала"
+],
+"e94e2dbab0bf": [
+"<b><font name=\"DVM\">5</font></b> <font size=\"5.6\" color=\"#6B6B7B\">53</font>",
+"<b><font name=\"DVM\">5</font></b> <font size=\"5.6\" color=\"#6B6B7B\">53</font>"
+],
+"e958ceda065c": [
+"<b>Sauvegarde</b> : avant de flasher, sauvegarde le firmware d'origine pour pouvoir revenir en arrière (pages « backup » et « recovery » de la documentation). Un flash raté peut bloquer la carte : les boutons BOOT et RESET servent à la récupérer.",
+"<b>Резервная копия</b>: перед прошивкой сохрани оригинальную прошивку, чтобы иметь возможность вернуться (страницы «backup» и «recovery» документации). Неудачная прошивка может заблокировать плату: кнопки BOOT и RESET служат для её восстановления."
+],
+"e9623e11a807": [
+"Une œuvre collective",
+"Коллективный труд"
+],
+"e963c7759f5e": [
+"<b>2</b>",
+"<b>2</b>"
+],
+"e9690f850f15": [
+"Ne se visse pas sur un SMA standard sans adaptateur",
+"Не накручивается на стандартный SMA без переходника"
+],
+"e96b0da8b763": [
+"Uniform",
+"Uniform"
+],
+"e96b88e78325": [
+"Si le firmware est installé par-dessus le firmware d'origine, ou avec ton propre fichier de configuration, les valeurs par défaut de [FN1] et [FN2] peuvent différer, car ces attributions sont gardées dans le fichier de configuration.",
+"Если прошивка установлена поверх оригинальной или с собственным файлом конфигурации, значения [FN1] и [FN2] по умолчанию могут отличаться, потому что эти назначения хранятся в файле конфигурации."
+],
+"e96c0396bc24": [
+"23,4 kHz",
+"23,4 kHz"
+],
+"e96c6496367b": [
+"Un « ffuit » bref qui passe",
+"Короткое пролетающее «ффьють»"
+],
+"e96d72680816": [
+"220 - 225 MHz",
+"220 - 225 MHz"
+],
+"e97682d07acc": [
+"Exemple (Essex Ham)",
+"Пример (Essex Ham)"
+],
+"e97e8b1e6d36": [
+"Fiche TRS du paddle",
+"Штекер TRS для paddle"
+],
+"e988877e606a": [
+"Contrôle",
+"Контроль"
+],
+"e99682d22a50": [
+"PTT = trait, touche latérale 1 = point. Manipulateur iambique actif.",
+"PTT = тире, боковая клавиша 1 = точка. Ямбический манипулятор активен."
+],
+"e996d37400ee": [
+"F2Shrt",
+"F2Shrt"
+],
+"e99cfec13d38": [
+"———",
+"———"
+],
+"e9bea4f318b5": [
+"sortie vers le coaxial 50 Ω",
+"выход к коаксиалу 50 Ом"
+],
+"e9c48dad60e5": [
+"Corée du Sud",
+"Южная Корея"
+],
+"e9c535583dbe": [
+"991",
+"991"
+],
+"e9cc1be974f5": [
+"Qualité de la tonalité",
+"Качество тона"
+],
+"e9d04fe32dda": [
+"La première plage est donnée sans nom et telle quelle (28.89000 – 24.97000) dans le manuel d'origine.",
+"Первый диапазон приведён без названия и как есть (28.89000 – 24.97000) в оригинальном руководстве."
+],
+"e9dc516856a7": [
+"MSK144 : le numérique des météores",
+"MSK144: цифровой режим метеоров"
+],
+"e9e0356f956d": [
+"-35",
+"-35"
+],
+"e9e56191fff1": [
+"Sur les fleuves et canaux européens, un autre système d'identification coexiste avec l'AIS : l'ATIS (Automatic Transmitter Identification System). Au lieu d'émettre en continu comme l'AIS, le bateau envoie une courte rafale numérique à chaque relâchement du bouton d'émission (PTT) d'une communication vocale VHF, sur le même canal. Elle permet d'identifier qui vient de parler. Ne pas confondre avec l'ATIS aéronautique, le message vocal d'information des aéroports (fiche 14).",
+"На европейских реках и каналах наряду с AIS существует другая система идентификации: ATIS (Automatic Transmitter Identification System). Вместо непрерывной передачи, как в AIS, судно отправляет короткий цифровой пакет каждый раз, когда отпускает кнопку передачи (PTT) во время голосовой VHF-связи, на том же канале. Она позволяет определить, кто только что говорил. Не путать с авиационным ATIS, голосовым информационным сообщением аэропортов (лист 14)."
+],
+"e9f22f85cb61": [
+"Entrée avec F + 0 ou une touche latérale réglée sur FM RADIO. Neuf favoris, séparés des canaux radio, recherche auto ou pas de 0,1 MHz, nom de la station et mesures de réception. La réception VFO peut rester active en arrière-plan (touche 0).",
+"Вход через F + 0 или боковую клавишу, настроенную на FM RADIO. Девять избранных, отдельно от радиоканалов, автоматический поиск или шаг 0,1 МГц, название станции и измерение приёма. Приём VFO может оставаться активным в фоне (клавиша 0)."
+],
+"e9fb72975010": [
+"Adaptation d'une antenne (ROS, impédance)",
+"Согласование антенны (КСВ, импеданс)"
+],
+"e9fe5857d74d": [
+"Balun 1:1 : le choke de coaxial",
+"Балун 1:1: коаксиальный дроссель"
+],
+"ea0420379113": [
+"Tores de ferrite sur les câbles (fiche 58), l'éloigner, la remplacer",
+"Ферритовые тороиды на кабелях (лист 58), отодвинуть, заменить"
+],
+"ea057c4e35f7": [
+"Le ciel en ondes courtes et en VHF",
+"Небо на коротких волнах и VHF"
+],
+"ea074f006c55": [
+"Pièces",
+"Детали"
+],
+"ea08b6545277": [
+"Ajouter une ligne en haut de la liste des modifications, et retraduire dans les livrets tout ce qui a changé.",
+"Добавить строку вверху списка изменений и заново перевести в брошюрах всё, что изменилось."
+],
+"ea175e7cb0b4": [
+"3 - 30 GHz",
+"3 - 30 GHz"
+],
+"ea190ed65993": [
+"Fil long / aléatoire",
+"Длинный / случайный провод"
+],
+"ea1b37da89c9": [
+"1981",
+"1981"
+],
+"ea200453e7bf": [
+"Zulu",
+"Zulu"
 ]
 }
