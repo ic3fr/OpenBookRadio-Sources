@@ -12758,5 +12758,445 @@
 "46daddf21f8b": [
 "Puissance",
 "Мощность"
+],
+"46debb5b9f46": [
+"<b>v2.0.</b> Le firmware CW mod de NR7Y s'appelle maintenant <b>Brass</b> ! La v2.0 passe le firmware sur le code v6.x d'Armel F4HWN, jusqu'à F4HWN v6.3.0 (la v1.4 était au niveau de Fusion v5.9.0). Depuis la v2.0, l'édition s'appelle Brass, et les fichiers s'appellent brass.k1-k5v3.v2.0.bin, brass.k1-k5v3.v2.0.uf2 et brass.k1-k5v3.chirp.v2.0.py.",
+"<b>v2.0.</b> Прошивка CW mod от NR7Y теперь называется <b>Brass</b>! v2.0 переносит прошивку на код v6.x от Armel F4HWN, вплоть до F4HWN v6.3.0 (v1.4 была на уровне Fusion v5.9.0). С v2.0 редакция называется Brass, а файлы — brass.k1-k5v3.v2.0.bin, brass.k1-k5v3.v2.0.uf2 и brass.k1-k5v3.chirp.v2.0.py."
+],
+"46df307e1b67": [
+"115.00000 – 140.00000",
+"115.00000 – 140.00000"
+],
+"46e01c60a347": [
+"0 FM",
+"0 FM"
+],
+"46e031971fcc": [
+"Désactivés par défaut",
+"По умолчанию выключено"
+],
+"46e2e51eed0c": [
+"Décode les appels sélectifs CCIR à 5 tons (3 à 10 chiffres, ton de répétition E) et garde un petit historique ; l'audio reçu passe en FM étroite. Écrite pour Labs 6.0.0 à 6.3.0 (API 1), pas encore republiée pour la v7. Apache 2.0.",
+"Декодирует 5-тональные избирательные вызовы CCIR (3 - 10 цифр, тон повтора E) и хранит небольшую историю; принятое аудио идёт в узкой FM. Написано для Labs 6.0.0 - 6.3.0 (API 1), ещё не переиздано для v7. Apache 2.0."
+],
+"46e4b2730208": [
+"Récepteur CB expérimental de 40 canaux en AM, FM et BLU, avec balayage et squelch ; émission bloquée.",
+"Экспериментальный 40-канальный CB-приёмник в AM, FM и SSB, со сканированием и squelch; передача заблокирована."
+],
+"46efad0fce06": [
+"Les mélanges et les tores courants",
+"Распространённые смеси и тороиды"
+],
+"46f707a97471": [
+"À lire avant de commencer",
+"Прочитай перед началом"
+],
+"46f71a5d4437": [
+"Choisis un modèle avec protection de surcharge, de décharge profonde, de surintensité et de court-circuit",
+"Выбери модель с защитой от перезаряда, глубокого разряда, перегрузки по току и короткого замыкания"
+],
+"46f8f55957e3": [
+"cotes reprises du plan, non recalculées : contrôle la phase",
+"размеры взяты с чертежа, не пересчитаны: проверь фазу"
+],
+"46faac068c75": [
+"3S2P",
+"3S2P"
+],
+"4703985668bc": [
+"documentation v2.0, traduite",
+"документация v2.0, переведённая"
+],
+"47064a66a372": [
+"<b>5.</b> Si le flash échoue encore : change de câble, de port USB, de navigateur ou d'ordinateur. Restaure ensuite la calibration sauvegardée (si elle a été perdue) et le fichier de canaux CHIRP.",
+"<b>5.</b> Если прошивка снова не удаётся: смени кабель, порт USB, браузер или компьютер. Затем восстанови сохранённую калибровку (если она потеряна) и файл каналов CHIRP."
+],
+"470972ff3c4b": [
+"<b>GOGUFW-v3.6.3.bin</b> : image du firmware ;",
+"<b>GOGUFW-v3.6.3.bin</b>: образ прошивки;"
+],
+"470a01b39705": [
+"TxOffs",
+"TxOffs"
+],
+"470d3107b6d9": [
+"Travaux antérieurs de messagerie radio à radio sur UV-K5, qui ont établi la fonction et servi de comparaison ; le spectre manuel de NUNU a servi de référence. GOGUFW utilise son propre format de paquet, son stockage, son interface, sa logique de réveil / ACK et son Range Check multi-radios.",
+"Предыдущие работы по обмену сообщениями между рациями на UV-K5, которые заложили эту функцию и служили для сравнения; ручной спектр NUNU был эталоном. GOGUFW использует собственный формат пакетов, хранение, интерфейс, логику пробуждения / ACK и собственный Range Check для нескольких раций."
+],
+"470f2fea3d64": [
+"principe et calculs",
+"принцип и расчёты"
+],
+"4718a6760078": [
+"CW BREAK-IN",
+"CW BREAK-IN"
+],
+"471b98371299": [
+"Zone couverte",
+"Охваченная зона"
+],
+"471d028341a3": [
+"90 Hz",
+"90 Hz"
+],
+"471d0cdac200": [
+"A : Alternatif",
+"A: Альтернативный (Alternate)"
+],
+"471e1c6039b9": [
+"Tension",
+"Напряжение"
+],
+"472007ca4c2e": [
+"Ampèremètre",
+"Амперметр"
+],
+"472487bc6e6e": [
+"oui avec les fichiers « MB »",
+"да, с файлами «MB»"
+],
+"47263c646307": [
+"Cascade",
+"Водопад"
+],
+"472b07b9fcf2": [
+"21",
+"21"
+],
+"47306ebe8387": [
+"Navires soumis à SOLAS : passagers, cargos de 300 GT et plus en international, 500 GT et plus sinon",
+"Суда, на которые распространяется SOLAS: пассажирские, грузовые от 300 GT в международных рейсах, от 500 GT в остальных"
+],
+"4731261c3cea": [
+"UV Studio (flash, calibration, Live Viewer), pilote CHIRP livré avec chaque version.",
+"UV Studio (прошивка, калибровка, Live Viewer), драйвер CHIRP поставляется с каждой версией."
+],
+"47334054c066": [
+"Source : manuel F4HWN (armel.github.io/manual, page UV Studio) et UV Studio 2.7.0, vérifiés le 19 novembre 2026 (wiki F4HWN, page UV Studio, et notes de version 7.0.0). Les outils évoluent avec chaque version : le panneau Help de l'application donne les raccourcis à jour.",
+"Источник: руководство F4HWN (armel.github.io/manual, страница UV Studio) и UV Studio 2.7.0, проверено 19 ноября 2026 (вики F4HWN, страница UV Studio, и примечания к версии 7.0.0). Инструменты меняются с каждой версией: панель Help приложения даёт актуальные сокращения."
+],
+"4734510f616d": [
+"Modulation FM, AM, USB, CW (le squelch s'ouvre en USB et CW) ; F puis long 0 : application radio FM (si installée)",
+"Модуляция FM, AM, USB, CW (squelch открывается в USB и CW); F, затем долгое 0: приложение FM-радио (если установлено)"
+],
+"473cec9dd577": [
+"NOISE FIND",
+"NOISE FIND"
+],
+"473f87fd7b08": [
+"Émet la salve sur 406 MHz",
+"Передаёт пакет на 406 МГц"
+],
+"47441f021515": [
+"Soleil : sursauts de type II",
+"Солнце: всплески II типа"
+],
+"474567513acd": [
+"Défaut",
+"По умолчанию"
+],
+"4754dd90a824": [
+"Amplificateur à faible bruit (mieux vaut le couper en cas de fortes perturbations). Coupé, le spectre est « plat » ; en marche, il « s'anime ». Voir aussi la valeur MAN dans les registres de l'analyseur de spectre.",
+"Малошумящий усилитель (лучше выключить при сильных помехах). Выключенный — спектр «плоский»; включённый — «оживает». См. также значения MAN в регистрах анализатора спектра."
+],
+"47560c29e156": [
+"446,05625",
+"446,05625"
+],
+"47577c591755": [
+"Télécharger et flasher",
+"Скачать и прошить"
+],
+"475c0c45daff": [
+"1. Compile l'image avec le script build-local.sh du dossier tools/m5stack du dépôt (étiquette v7.0.0) : il installe seul ses outils au premier lancement (Internet nécessaire) et écrit un fichier .bin prêt à flasher (Tab5 : dist/tab5-k1viewer-esp32p4-rev1.bin).",
+"1. Скомпилируй образ скриптом build-local.sh из папки tools/m5stack репозитория (метка v7.0.0): при первом запуске он сам устанавливает свои инструменты (нужен Интернет) и записывает файл .bin, готовый к прошивке (Tab5: dist/tab5-k1viewer-esp32p4-rev1.bin)."
+],
+"476063cecff5": [
+"Triac",
+"Симистор"
+],
+"47652e403792": [
+"Retire le ton à la réception, ou scanne les tons (* SCAN dans RxCTCS / RxDCS)",
+"Убери тон на приём или сканируй тоны (* SCAN в RxCTCS / RxDCS)"
+],
+"47766d7c8d69": [
+"APRS DIGI",
+"APRS DIGI"
+],
+"477fb3d276f0": [
+"LA",
+"LA"
+],
+"478443411674": [
+"Commande",
+"Команда"
+],
+"478625bef5d6": [
+"Fonction de la touche latérale F1, appui court / appui long.",
+"Функция боковой клавиши F1, короткое / долгое нажатие."
+],
+"479095022a2d": [
+"<b>Sécurité</b> : rien d'autre que la pile de 9 V, et l'électronique reste au sec. Attention aux bords de quai, aux bateaux et aux hélices ; rince le capteur à l'eau douce après la mer.",
+"<b>Безопасность</b>: ничего, кроме батареи 9 В, а электроника остаётся сухой. Осторожно на краю причала, у лодок и винтов; после моря промой датчик пресной водой."
+],
+"47a2a710ef3f": [
+"ON pour couper le souffle entre deux messages",
+"ON, чтобы убрать шум между сообщениями"
+],
+"47a30b283f8b": [
+"3,580 - 3,600 MHz (80 m)",
+"3,580 - 3,600 MHz (80 m)"
+],
+"47a522cf68d6": [
+"Pérou",
+"Перу"
+],
+"47a57cc2fa7e": [
+"Selon le plan de bandes local (en général en UHF)",
+"По местному плану диапазонов (обычно в UHF)"
+],
+"47a813be9567": [
+"145 MHz : 71,25 / 145 = 49 cm",
+"145 МГц: 71,25 / 145 = 49 см"
+],
+"47c0d7c10177": [
+"144,800 MHz",
+"144,800 MHz"
+],
+"47c4e5a797b4": [
+"accusés de réception, état des nouvelles tentatives et jusqu'à trois indicatifs ayant répondu ;",
+"подтверждение приёма, состояние повторных попыток и до трёх ответивших позывных;"
+],
+"47c5e8c96064": [
+"Inversion des couleurs de l'écran.",
+"Инверсия цветов экрана."
+],
+"47ccb7e0b93d": [
+"<b>Règle simple.</b> Après un flashage, les canaux d'un autre firmware peuvent être incompatibles : <b>écris-les avec le pilote CHIRP du firmware installé</b>, pas avec celui d'un autre. Une image .img n'a de sens qu'avec le pilote qui l'a produite.",
+"<b>Простое правило.</b> После прошивки каналы другой прошивки могут быть несовместимы: <b>записывай их драйвером CHIRP установленной прошивки</b>, а не другой. Образ .img имеет смысл только с драйвером, который его создал."
+],
+"47d5c9c207cc": [
+"627",
+"627"
+],
+"47df3f33ed76": [
+"Un VFO en mode fréquence n'apporte aucune liste ; l'autre peut quand même être scanné. Sans aucune liste, la radio revient en Dual.",
+"VFO в режиме частоты не даёт никакого списка; другой всё равно можно сканировать. Без единого списка рация возвращается в Dual."
+],
+"47e203a9c559": [
+"BKN",
+"BKN"
+],
+"47e2a7126fbb": [
+"<b><font name=\"DVM\">^</font></b> <font size=\"5.6\" color=\"#6B6B7B\">94</font>",
+"<b><font name=\"DVM\">^</font></b> <font size=\"5.6\" color=\"#6B6B7B\">94</font>"
+],
+"47e2e3232a55": [
+"QRO",
+"QRO"
+],
+"47e901c0d76b": [
+"Intensité : « - » faible, « + » fort (ex. +RA = forte pluie). TAF : prévision sur 9 à 30 h, avec BECMG (évolution), TEMPO (temporaire), PROB30 / PROB40 (probabilité). Codes Q aéronautiques : QNH, QFE, QFU, QDM, QDR (fiche 51).",
+"Интенсивность: «-» слабая, «+» сильная (напр. +RA = сильный дождь). TAF: прогноз на 9 - 30 ч, с BECMG (изменение), TEMPO (временно), PROB30 / PROB40 (вероятность). Авиационные Q-коды: QNH, QFE, QFU, QDM, QDR (лист 51)."
+],
+"47ea0acf437b": [
+"<b>Messenger</b> : AUTO CHECK bloqué traité comme un SEND PING bloqué, alerte « dit, diit » à 650 Hz jouée tout de suite, nouvelles petites icônes (Zz pour l'économie d'énergie, enveloppe, maillon AUTO CHECK, No FSK, No Roger).",
+"<b>Messenger</b>: заблокированный AUTO CHECK обрабатывается как заблокированный SEND PING, сигнал тревоги «дит, дииит» на 650 Гц звучит сразу, новые маленькие значки (Zz для экономии энергии, конверт, звено AUTO CHECK, No FSK, No Roger)."
+],
+"47f8b9cacccd": [
+"190 à 535 kHz en général (en Europe surtout 255 à 526,5 kHz) ; quelques-unes au-dessus de 1600 kHz près des côtes",
+"Обычно 190 - 535 кГц (в Европе в основном 255 - 526,5 кГц); несколько выше 1600 кГц вблизи побережья"
+],
+"480f55ae14fa": [
+"Environ 0,1 W",
+"Примерно 0,1 Вт"
+],
+"48126d6dacc2": [
+"50 Hz",
+"50 Hz"
+],
+"4813d6dacf0a": [
+"Notes à la future IA",
+"Заметки для будущего ИИ"
+],
+"48148fa48c00": [
+"Squelch",
+"Squelch"
+],
+"48230afb4a87": [
+"Fréquence / bande",
+"Частота / диапазон"
+],
+"48233a253622": [
+"Source alternative",
+"Переменный источник"
+],
+"482517f85893": [
+"GUIDE D'ÉCOUTE RADIO · PARTIE 2",
+"РУКОВОДСТВО ПО РАДИОПРИЁМУ · ТОМ 2"
+],
+"48329a582778": [
+"USB ; FM au-dessus de 29,1 MHz",
+"USB; FM выше 29,1 МГц"
+],
+"483472d59543": [
+"Liaison satellite",
+"Спутниковая связь"
+],
+"48382e6e9935": [
+"170 Hz (radioamateur) ; 425 / 450 Hz ; 850 Hz (commercial, militaire)",
+"170 Гц (радиолюбители); 425 / 450 Гц; 850 Гц (коммерческие, военные)"
+],
+"483bd8f8d482": [
+"Valeurs de la famille PY32F07x de Puya et des notes de version de F4HWN v7.0.0. La fréquence d'horloge n'est pas reprise : les sources publiées ne s'accordent pas.",
+"Значения для семейства PY32F07x от Puya и из примечаний к версии F4HWN v7.0.0. Тактовая частота не приводится: опубликованные источники не совпадают."
+],
+"48444d02a4fa": [
+"Sans Internet ni GPS, l'heure UTC à la seconde arrive par les ondes longues et courtes",
+"Без Интернета и GPS время UTC до секунды приходит на длинных и коротких волнах"
+],
+"484830e00280": [
+"DX, VHF/UHF FM, CB, antenne de voiture",
+"DX, VHF/UHF FM, CB, автомобильная антенна"
+],
+"484b0dc3230d": [
+"Radar transhorizon (simulation, fiche 6) : un bloc large et strié, qui revient des dizaines de fois par seconde.",
+"Загоризонтный радар (моделирование, лист 6): широкий полосатый блок, возвращающийся десятки раз в секунду."
+],
+"484feb4620b4": [
+"Organisation de la mémoire en v7 : la flash externe garde Main et 4 emplacements, chacun avec sa zone de ressources de 16 Ko et sa banque de configuration ; calibration, logo, journal et applications sont partagés. Le choix recopie une image dans la flash interne.",
+"Организация памяти в v7: внешняя флеш-память хранит Main и 4 слота, каждый со своей 16-КБ зоной ресурсов и банком конфигурации; калибровка, логотип, журнал и приложения общие. Выбор копирует образ во внутреннюю флеш-память."
+],
+"4863aea879ad": [
+"f0 = 300 Hz, k = 50 : 1500 Hz",
+"f0 = 300 Hz, k = 50 : 1500 Hz"
+],
+"486af5da11b1": [
+"Notion",
+"Понятие"
+],
+"486ec1302390": [
+"Calibrer, régler une antenne, mesurer un câble, un filtre, un choke ou une bobine, et lire l'abaque de Smith",
+"Откалибровать, настроить антенну, измерить кабель, фильтр, дроссель или катушку, и читать диаграмму Смита"
+],
+"4877bfd74708": [
+"100 Ω + 100 Ω = 200 Ω",
+"100 Ω + 100 Ω = 200 Ω"
+],
+"488130d7c70e": [
+"VFO, filtres 2 à 30 MHz",
+"VFO, фильтры 2 - 30 МГц"
+],
+"48a070616bae": [
+"Crédits et licence",
+"Благодарности и лицензия"
+],
+"48a9bac950e2": [
+"AFC range : largeur de la correction automatique (stable 1 à 5 / optimal = 6).",
+"AFC range: ширина автоматической коррекции (стабильно 1 - 5 / оптимально = 6)."
+],
+"48aef701097d": [
+"<font name=\"DVM\">2</font>",
+"<font name=\"DVM\">2</font>"
+],
+"48b2359d8353": [
+"Sol de jour, ciel la nuit",
+"Земля днём, небо ночью"
+],
+"48bfd69de30c": [
+"menus vérifiés sur F4HWN 6.3.0",
+"меню проверено на F4HWN 6.3.0"
+],
+"48c5e345ae88": [
+"<b>Sauvegarde la calibration</b> avec UV Studio dès le premier branchement, puis tes canaux avec CHIRP : ce sont les deux sauvegardes indispensables.",
+"<b>Сохрани калибровку</b> через UV Studio с первого же подключения, затем свои каналы через CHIRP: это две обязательные резервные копии."
+],
+"48c981c2d806": [
+"Active ou désactive une bande.",
+"Включает или выключает диапазон."
+],
+"48d44437df54": [
+"45,45 bd, écart 170 Hz (radioamateur) ; 50 bd, 425 ou 450 Hz (commercial, météo)",
+"45,45 Бод, разнос 170 Гц (радиолюбители); 50 Бод, 425 или 450 Гц (коммерческие, метео)"
+],
+"48d50ed5773b": [
+"Si l'écran affiche une tension absurde, trop basse (~0,25 V) ou trop haute (600 V), c'est le premier signe que les calibrations sont faussées : recharge celles d'origine, et seulement ensuite celles de Karina. Si cela ne suffit pas, fais un effacement selon le manuel du firmware, puis réinstalle le firmware et les calibrations.",
+"Если экран показывает абсурдное напряжение, слишком низкое (~0,25 В) или слишком высокое (600 В), это первый признак того, что калибровка сбита: перезагрузи оригинальные, и только потом калибровку Karina. Если этого не хватает, сделай стирание по руководству прошивки, затем переустанови прошивку и калибровку."
+],
+"48d5bcbfc5e0": [
+"<b>1. Démonter.</b> Retire le bouton de volume (un petit tournevis plat aide), les vis du dos, puis ouvre le boîtier par l'arrière avec un outil de levier. Sors le châssis doucement : <b>la nappe du clavier est fragile</b>, soulève d'abord le verrou de son connecteur, puis tire-la sans forcer. Garde le cache plastique de la prise casque.",
+"<b>1. Разобрать.</b> Сними ручку громкости (поможет маленькая плоская отвёртка), винты на задней стороне, затем открой корпус сзади инструментом-рычагом. Осторожно вытащи шасси: <b>шлейф клавиатуры хрупкий</b>, сначала подними фиксатор его разъёма, затем тяни без усилия. Сохрани пластиковую заглушку гнезда наушников."
+],
+"48dc234163ff": [
+"Téléphone GSM près d'un haut-parleur",
+"GSM-телефон рядом с громкоговорителем"
+],
+"48e44f267332": [
+"PD180",
+"PD180"
+],
+"48e65a42a67d": [
+"Ouvre le menu principal. Pendant une saisie : valide la fréquence.",
+"Открывает главное меню. При вводе: подтверждает частоту."
+],
+"48e97e7fedde": [
+"MID + 6 chiffres",
+"MID + 6 цифр"
+],
+"48eb4405e5fe": [
+"0, 16",
+"0, 16"
+],
+"48eb61de11bb": [
+"5 manuels de firmwares (Sonic, GOGUFW, Brass, Falcon, Karina) et 2 tutoriels (antenne TarSat, carte IOTCU Si4732), traduits en français, pour compléter le <b>Guide d'écoute radio</b> (FrOpenBookRadio).",
+"5 руководств прошивок (Sonic, GOGUFW, Brass, Falcon, Karina) и 2 туториала (антенна TarSat, плата IOTCU Si4732), на русском языке, в дополнение к <b>Руководству по радиоприёму</b> (RuOpenBookRadio)."
+],
+"48f2679180bc": [
+"CW QSO Auto",
+"CW QSO Auto"
+],
+"48f94291ae36": [
+"<b>API overlay</b> : passage à l'API 4 officielle de F4HWN, qui ne fait qu'ajouter des services ; sélection d'une mémoire appliquée sans risque à la fermeture de l'application ; position GPS « indisponible » tant qu'aucune position réelle n'est fournie, pour que les applications prennent leur position enregistrée.",
+"<b>API overlay</b>: переход на официальный API 4 от F4HWN, который только добавляет сервисы; выбор ячейки памяти безопасно применяется при закрытии приложения; GPS-позиция «недоступна», пока не предоставлена настоящая позиция, чтобы приложения брали свою сохранённую позицию."
+],
+"48fb326dcf5e": [
+"Canal 3",
+"Канал 3"
+],
+"4901e4244a21": [
+"<b>Un bon ROS ne dit pas tout</b> : il ne dit rien du gain ni du rayonnement. Une charge fictive de 50 Ω donne un ROS parfait et ne rayonne rien.",
+"<b>Хороший КСВ говорит не всё</b>: он ничего не говорит об усилении или излучении. Эквивалент нагрузки 50 Ом даёт идеальный КСВ и ничего не излучает."
+],
+"490b4bcf4abc": [
+"10. Radio FM",
+"10. FM-радио"
+],
+"490e626f8fe0": [
+"1200 baud",
+"1200 Бод"
+],
+"491000749e03": [
+"Mât, plaque ou toit métallique",
+"Мачта, металлическая плита или крыша"
+],
+"49163e2951e0": [
+"Les familles de balises",
+"Семейства маяков"
+],
+"492edfc3057a": [
+"PVC ou bois, pour tenir les quatre plaques",
+"ПВХ или дерево, чтобы держать четыре пластины"
+],
+"49320e576363": [
+"82,5",
+"82,5"
+],
+"493223b40fce": [
+"<b>Charge surveillée</b> : première charge et premiers cycles sous surveillance, jamais dans un sac ni sur un tissu.",
+"<b>Зарядка под присмотром</b>: первая зарядка и первые циклы под присмотром, никогда в сумке или на ткани."
+],
+"493585e9a219": [
+"<b>Pour aller plus loin.</b> Ajouter d'autres modes (SelCall fiche 34, DTMF, SSTV, AIS, ATIS), afficher le niveau, la durée et le débit mesuré, tester sur des références connues (NAVTEX 518 kHz, balises). Cette fiche donne le principe, pas le code : les valeurs de N, les seuils et les touches sont à adapter à ta version.",
+"<b>Чтобы пойти дальше.</b> Добавить другие режимы (SelCall лист 34, DTMF, SSTV, AIS, ATIS), показывать уровень, длительность и измеренную скорость, проверять на известных эталонах (NAVTEX 518 кГц, маяки). Этот лист даёт принцип, а не код: значения N, пороги и клавиши нужно подстроить под свою версию."
 ]
 }
