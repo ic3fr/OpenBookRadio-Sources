@@ -65,7 +65,13 @@ T = {"fr": dict(t="Les ondes, les fréquences et les stations du monde", s="Guid
                 src="Частоти: центри активності плану HF-діапазонів IARU регіону 1 (2020) для CW QRP, SSB QRP, SSTV і аварійного зв'язку (14 300 і 21 360 кГц: світові центри); "
                     "стандартні частоти WSJT-X, однакові в усьому світі, для FT8, FT4 і WSPR; маяки проєкту IBP (ncdxf.org). Частоти шкали в USB: центри активності, а не зарезервовані канали. "
                     "Діапазони: мовлення за Регламентом радіозв'язку МСЕ, радіоаматори за IARU регіону 1; вони різняться залежно від регіону, перевір план своєї країни.",
-                lic="Безкоштовно, некомерційно, не продавати · CC BY-NC-SA 4.0 · ic3ric4 (ic3fr)")}[LG]
+                lic="Безкоштовно, некомерційно, не продавати · CC BY-NC-SA 4.0 · ic3ric4 (ic3fr)"),
+     "ru": dict(t="Волны, частоты и станции мира", s="Руководство по прослушиванию радио · OpenBookRadio · чтобы повесить рядом с рацией",
+                a="От звука к свету (лист 1)", b="Любительские диапазоны HF: признанные частоты (листы 11, 30 и 31)", c="Эталонные станции в мире (лист 1)", d="Диапазоны вещания и радиолюбителей, начало и конец (листы 11 и 12)",
+                src="Частоты: центры активности плана HF-диапазонов IARU региона 1 (2020) для CW QRP, SSB QRP, SSTV и аварийной связи (14 300 и 21 360 кГц: мировые центры); "
+                    "стандартные частоты WSJT-X, одинаковые во всём мире, для FT8, FT4 и WSPR; маяки проекта IBP (ncdxf.org). Частоты шкалы в USB: центры активности, а не зарезервированные каналы. "
+                    "Диапазоны: вещание по Регламенту радиосвязи МСЭ, радиолюбители по IARU региона 1; они различаются в зависимости от региона, проверь план своей страны.",
+                lic="Бесплатно, некоммерчески, не продавать · CC BY-NC-SA 4.0 · ic3ric4 (ic3fr)")}[LG]
 W, H = landscape(A3); c = canvas.Canvas(OUT, pagesize=(W, H)); NAVY = colors.HexColor("#0B2A4A")
 c.setFillColor(NAVY); c.rect(0, H - 18 * mm, W, 18 * mm, stroke=0, fill=1)
 c.setFillColor(colors.white); c.setFont("DV-B", 20); c.drawString(12 * mm, H - 12 * mm, T["t"])
@@ -90,6 +96,6 @@ st = ParagraphStyle("s", fontName="DV", fontSize=8.2, leading=11, textColor=colo
 p = Paragraph(T["src"], st); w_, h_ = p.wrap(tw, 200 * mm); p.drawOn(c, tx, y2 - 3 * mm - oh - 4 * mm - h_)
 c.setStrokeColor(colors.HexColor("#C9D6E4")); c.line(12 * mm, 11 * mm, W - 12 * mm, 11 * mm)
 c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 7.5)
-c.drawString(12 * mm, 6.5 * mm, {"pt": "Versão ", "nl": "Versie ", "cs": "Verze ", "es": "Versión ", "uk": "Версія "}.get(LG, "Version ") + VER + {"fr": " · novembre 2026", "pt": " · novembro de 2026", "de": " · November 2026", "nl": " · november 2026", "cs": " · listopad 2026", "es": " · noviembre de 2026", "uk": " · листопад 2026"}.get(LG, " · November 2026"))
+c.drawString(12 * mm, 6.5 * mm, {"pt": "Versão ", "nl": "Versie ", "cs": "Verze ", "es": "Versión ", "uk": "Версія ", "ru": "Версия "}.get(LG, "Version ") + VER + {"fr": " · novembre 2026", "pt": " · novembro de 2026", "de": " · November 2026", "nl": " · november 2026", "cs": " · listopad 2026", "es": " · noviembre de 2026", "uk": " · листопад 2026", "ru": " · ноябрь 2026"}.get(LG, " · November 2026"))
 c.drawRightString(W - 12 * mm, 6.5 * mm, T["lic"])
 c.showPage(); c.save(); print("ok", OUT)

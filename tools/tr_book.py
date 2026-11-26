@@ -254,6 +254,10 @@ def install(lib, lg, miss):
         lib.MAN_T = {"ANNEX": "ДОДАТОК", "T1": "ПОСІБНИКИ", "T2": "ПРОШИВКИ", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
                      "SUB2": "ІНСТРУКЦІЇ: АНТЕНА TARSAT · ПЛАТА IOTCU SI4732", "TAG": "Оригінальні посібники та інструкції, українською",
                      "LIC2": "для використання з книгою Посібник із прослуховування радіо · Безкоштовно, некомерційно, не продавати · CC BY-NC-SA 4.0"}
+    if lg == "ru":
+        lib.MAN_T = {"ANNEX": "ПРИЛОЖЕНИЕ", "T1": "РУКОВОДСТВА", "T2": "ПРОШИВКИ", "SUB": "SONIC · GOGUFW · BRASS · FALCON · KARINA",
+                     "SUB2": "ИНСТРУКЦИИ: АНТЕННА TARSAT · ПЛАТА IOTCU SI4732", "TAG": "Оригинальные руководства и инструкции, на русском",
+                     "LIC2": "для использования с книгой Руководство по прослушиванию радио · Бесплатно, некоммерчески, не продавать · CC BY-NC-SA 4.0"}
     DIRECT.append(_hook_direct(d, lg, code, miss))
     return tr
 
@@ -269,13 +273,15 @@ IDXAPP = {"en": {"application overlay": "overlay app", "application des utilisat
           "nl": {"application overlay": "overlay-app", "application des utilisateurs": "gebruikersapp", "application": "app"},
           "cs": {"application overlay": "aplikace overlay", "application des utilisateurs": "uživatelská aplikace", "application": "aplikace"},
           "es": {"application overlay": "aplicación overlay", "application des utilisateurs": "aplicación de usuarios", "application": "aplicación"},
-          "uk": {"application overlay": "застосунок overlay", "application des utilisateurs": "застосунок користувачів", "application": "застосунок"}}
+          "uk": {"application overlay": "застосунок overlay", "application des utilisateurs": "застосунок користувачів", "application": "застосунок"},
+          "ru": {"application overlay": "приложение overlay", "application des utilisateurs": "пользовательское приложение", "application": "приложение"}}
 SHEETW = {"en": ("Sheet", "sheet", "sheets", "and", "to"), "pt": ("Ficha", "ficha", "fichas", "e", "a"),
           "de": ("Blatt", "Blatt", "Blätter", "und", "bis"),
           "nl": ("Blad", "blad", "bladen", "en", "tot"),
           "cs": ("List", "list", "listy", "a", "až"),
           "es": ("Ficha", "ficha", "fichas", "y", "a"),
-          "uk": ("Аркуш", "аркуш", "аркуші", "і", "-")}
+          "uk": ("Аркуш", "аркуш", "аркуші", "і", "-"),
+          "ru": ("Лист", "лист", "листы", "и", "-")}
 
 
 def _hook_direct(d, lg, code, miss):
