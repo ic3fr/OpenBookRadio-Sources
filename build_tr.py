@@ -53,6 +53,12 @@ src = inspect.getsource(lib.draw_page)
 src = src.replace("f\"Fiche {STATE['num']}", "f\"" + X["Fiche"] + " {STATE['num']}")
 src = src.replace("f\"Guide d'écoute radio · Fiche {STATE['num']}", "f\"" + X["Guide"] + " · " + X["Fiche"] + " {STATE['num']}")
 src = src.replace("\"Guide d'écoute radio\"", json.dumps(X["Guide"]))
+_U = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tr", "book", "ui.json"), encoding="utf-8")).get(lang)
+if _U:   # niveau des fiches (« Niveau débutant ») dans la langue du livret
+    import levels as _lv
+    _lv.NAMES.update({int(k): v for k, v in _U["levels"].items()})
+    for _a, _b in _U["page"]:
+        if _a.startswith(("\"Niveau", "f\"Page")): src = src.replace(_a, _b)
 assert "Fiche" not in src.replace("fiche", "") or True
 exec(src, lib.__dict__)
 _mdraw = lib.Marker.draw
