@@ -21118,5 +21118,445 @@
 "7494e6451e1e": [
 "1 W e.i.r.p.",
 "1 W e.i.r.p."
+],
+"749605a46b1d": [
+"Affiche l'écran de la radio (128 × 64) sur l'ordinateur, avec un clavier virtuel UV-K1 ou UV-K5 V3 ; capture d'écran. Il ne peut pas faire émettre la radio.",
+"Показывает экран рации (128 × 64) на компьютере, с виртуальной клавиатурой UV-K1 или UV-K5 V3; снимок экрана. Он не может заставить рацию передавать."
+],
+"74a729baf4dd": [
+"Fin du nom (mod 25 kHz)",
+"Конец названия (mod 25 кГц)"
+],
+"74a9be4c3ea7": [
+"Ondulation",
+"Пульсации"
+],
+"74aa591e61a4": [
+"Huit stations en mémoire vive, la dernière reçue passe en tête. La liste disparaît à la sortie de l'application",
+"Восемь станций в оперативной памяти, последняя принятая становится первой. Список исчезает после выхода из приложения"
+],
+"74b89c216197": [
+"Imprimante, scanner",
+"Принтер, сканер"
+],
+"74bd75b11490": [
+"CW USB",
+"CW USB"
+],
+"74c1620ff600": [
+"Cote ou référence",
+"Размер или обозначение"
+],
+"74c421329bf5": [
+"6 GHz (5945 - 6425)",
+"6 GHz (5945 - 6425)"
+],
+"74cb01f62182": [
+"<b>Courbe.</b> Une demi-seconde d'émission : 160 ms de porteuse pure, puis la phase bascule de ±1,1 radian à 400 bit/s. <b>Waterfall.</b> Un petit trait court qui revient toutes les 50 s, entre 406,0 et 406,1 MHz ; rien à entendre d'utile, il faut un décodeur (EPIRB 406, fiche 29).",
+"<b>Кривая.</b> Полсекунды передачи: 160 мс чистой несущей, затем фаза переключается на ±1,1 радиана со скоростью 400 бит/с. <b>Водопад.</b> Маленькая короткая чёрточка, возвращающаяся каждые 50 с, между 406,0 и 406,1 МГц; ничего полезного на слух, нужен декодер (EPIRB 406, лист 29)."
+],
+"74cbd2c215c2": [
+"165",
+"165"
+],
+"74ceaeb887d8": [
+"version 1.6.0 (19 février 2026), GPLv3, github.com/qshosfw/deltafw-k1-k5v3, de l'organisation OpenTaiko (« firmwares libres pour radios Quansheng » ; groupe Telegram des développeurs, en anglais : t.me/quansheng_uvk5_en_dev) : correctif AM, spectre (F + 5), interface modernisée, touches configurables, AirCopy (copie des réglages par radio), application Mémoires avec saisie T9 ; selon l'édition compilée : mot de passe à l'allumage, mémoires chiffrées, décodage Morse. Éditions Fusion (radios à mémoire étendue) et Custom ; flashage avec UVTools2. Les sources prévoient aussi des éditions toutes prêtes : Default ; Pro (sans jeux ni bips, communications discrètes) ; Ham (spectre, manipulateur CW, DTMF, 1750 Hz, météo NOAA) ; Survive (urgence et survie : lampe, alarme, fonctions de secours, sans spectre ni radio FM) ; Explorer (spectre avec cascade, balayage rapide, réception large) ; Barebones (le minimum, pour la stabilité). En préparation dans le dépôt, pas encore publiée : version 1.8.7, avec la messagerie maillée Hermes (paquets AFSK 1200) dans les éditions Ham et Dev. Selon le pack de Dim0s (20 novembre 2026), deltafw n'évoluera plus : l'auteur prépare un nouveau firmware, écrit en Rust",
+"версия 1.6.0 (19 февраля 2026), GPLv3, github.com/qshosfw/deltafw-k1-k5v3, от организации OpenTaiko («свободные прошивки для раций Quansheng»; Telegram-группа разработчиков, на английском: t.me/quansheng_uvk5_en_dev): исправления AM, спектр (F + 5), осовремененный интерфейс, настраиваемые клавиши, AirCopy (копирование настроек по радио), приложение Память с вводом T9; в зависимости от скомпилированной редакции: пароль при включении, зашифрованная память, декодирование морзянки. Редакции Fusion (рации с расширенной памятью) и Custom; прошивка через UVTools2. Исходники предусматривают также готовые редакции: Default; Pro (без игр и сигналов, незаметная связь); Ham (спектр, CW-манипулятор, DTMF, 1750 Гц, погода NOAA); Survive (чрезвычайные ситуации и выживание: фонарик, сигнализация, спасательные функции, без спектра и FM-радио); Explorer (спектр с водопадом, быстрое сканирование, широкий приём); Barebones (минимум, для стабильности). Готовится в репозитории, ещё не опубликовано: версия 1.8.7, с mesh-обменом сообщениями Hermes (пакеты AFSK 1200) в редакциях Ham и Dev. По сведениям пакета Dim0s (20 ноября 2026), deltafw больше не будет развиваться: автор готовит новую прошивку, написанную на Rust"
+],
+"74e0b9c80dca": [
+"Attention",
+"Внимание"
+],
+"74e1b75886ed": [
+"Microcontrôleur interne, interface série, GPIO",
+"Внутренний микроконтроллер, последовательный интерфейс, GPIO"
+],
+"74e611f385a1": [
+"446,08125",
+"446,08125"
+],
+"74e893bd1004": [
+"Notes personnelles (indicatif, classe de licence, date d'examen)",
+"Личные заметки (позывной, категория лицензии, дата экзамена)"
+],
+"74f19285073a": [
+"Série",
+"Последовательно"
+],
+"74f72229a2a6": [
+"Hong Kong VOLMET",
+"Hong Kong VOLMET"
+],
+"750316c4d36e": [
+"Rôles d'un nœud (réglage Device Role)",
+"Роли узла (настройка Device Role)"
+],
+"75033c03979a": [
+"45,45 bd, 170 Hz, LSB",
+"45,45 bd, 170 Hz, LSB"
+],
+"75070d3ef7dd": [
+"Conception et construction : Robin Couton [Bolo, Berkout]. Modélisation 3D : sir Don Falcone, Leonid Kvatchev, Ilia Sobolev. Mise en page : Robin Couton. « Antenne développée pour les besoins de communication de terrain du clan Na'vi. »",
+"Автор конструкции и концепции: Robin Couton [Bolo, Беркут]. 3D-моделирование: sir Don Falcone, Леонид Квачев, Илья Соболев. Оформление: Robin Couton [Bolo, Беркут]. «Антенна разработана для полевых нужд связи клана Na'vi.»"
+],
+"750eda56f97c": [
+"Sources : wiki F4HWN (Button functions, AirCopy) et notes de version 7.0.0 (18 novembre 2026).",
+"Источники: вики F4HWN (Button functions, AirCopy) и примечания к версии 7.0.0 (18 ноября 2026)."
+],
+"751270189e30": [
+"Spectre, cascade et zoom, SKIP MEM, Sentinel, Full Watch, veille multiliste, messages et POCSAG, radio FM",
+"Спектр, водопад и масштабирование, SKIP MEM, Sentinel, Full Watch, дежурство по нескольким спискам, сообщения и POCSAG, FM-радио"
+],
+"7516f1744253": [
+"VHF et UHF en AM et FM selon la plage du firmware ; HF avec le Si4732 (UV-K1 modifié) en AM et BLU. La FM ne s'écoute que sur la partie VHF/UHF. Les sons de données passent par câble audio ou micro vers un décodeur (fiche 3).",
+"VHF и UHF в AM и FM в зависимости от диапазона прошивки; HF с Si4732 (модифицированная UV-K1) в AM и SSB. FM слушают только в VHF/UHF-части. Звуки данных идут аудиокабелем или через микрофон в декодер (лист 3)."
+],
+"75198ab8f24c": [
+"Le Spectre applique un seuil en dBm en plus de la détection relative ; la Sentinelle n'utilise que la détection relative. Chaque mode garde ses propres réglages et ses propres sélections. Les réglages sont enregistrés automatiquement.",
+"Спектр применяет порог в дБм в дополнение к относительному обнаружению; Часовой использует только относительное обнаружение. Каждый режим хранит собственные настройки и собственный выбор. Настройки сохраняются автоматически."
+],
+"751e9bb9eddf": [
+"CW 50,000-50,100 (balises 50,020-50,080) · CW/SSB/numérique 50,100-50,500 · tous modes 50,5-54,0",
+"CW 50,000-50,100 (маяки 50,020-50,080) · CW/SSB/цифровые 50,100-50,500 · все виды 50,5-54,0"
+],
+"7523991fad47": [
+"Long EXIT",
+"Long EXIT"
+],
+"752675fb22aa": [
+"Réglage fin de l'amplificateur LNA. Si l'on change LNA et LNAs dans les registres puis qu'on enregistre, le point 29 LNA_hi passe en réglage manuel (MAN). Pour revenir au réglage automatique : dans le menu, sur le point 29 LNA_hi, appuie deux fois sur M (LNA_hi passe à ON), puis enregistre dans le menu des préréglages en choisissant SAVE: ON – ▲.",
+"Точная настройка усилителя LNA. Если изменить LNA и LNAs в регистрах и сохранить, пункт 29 LNA_hi переходит в ручную настройку (MAN). Чтобы вернуться к автоматической: в меню на пункте 29 LNA_hi дважды нажми M (LNA_hi становится ON), затем сохрани в меню пресетов, выбрав SAVE: ON – ▲."
+],
+"7534b63e819e": [
+"9 V",
+"9 V"
+],
+"753516bfdc64": [
+"EXIT : arrête. Indicatif de 1 à 6 caractères dans CHIRP (Message Line 1), squelch non nul",
+"EXIT: останавливает. Позывной от 1 до 6 символов в CHIRP (Message Line 1), ненулевой squelch"
+],
+"753841641cc3": [
+"Environ 31",
+"Примерно 31"
+],
+"753fc00ff923": [
+"Bagues fraisées et leurs rayons.",
+"Фрезерованные кольца и их спицы."
+],
+"754164850f38": [
+"Configuration",
+"Конфигурация"
+],
+"75464c3463ae": [
+"Les firmwares du guide : choisir, flasher, sauvegarder",
+"Прошивки руководства: выбрать, прошить, сохранить"
+],
+"7548976c87cc": [
+"<b>Charger le pilote.</b> Dans CHIRP, activez Help > Developer Mode, redémarrez CHIRP, puis File > Load Module et choisissez le fichier du pilote. Ensuite Radio > Download From Radio : marque Quansheng, modèle UV-K1 / UV-K5 V3 Falcon 4K v4.0.0 (ou Falcon 1K). Le module est à recharger à chaque lancement de CHIRP.",
+"<b>Загрузить драйвер.</b> В CHIRP включите Help > Developer Mode, перезапустите CHIRP, затем File > Load Module и выберите файл драйвера. Затем Radio > Download From Radio: марка Quansheng, модель UV-K1 / UV-K5 V3 Falcon 4K v4.0.0 (или Falcon 1K). Модуль нужно загружать снова при каждом запуске CHIRP."
+],
+"7548ab52c3d1": [
+"Power",
+"Power"
+],
+"754cb0b2dd04": [
+"Nombre de pas de scan : 2 / 8.",
+"Количество шагов сканирования: 2 / 8."
+],
+"754e6095ecce": [
+"N°",
+"N°"
+],
+"754e7d4a93e4": [
+"Indicateur de la dernière réception, écart de fréquence de la dernière réception (× 10 Hz).",
+"Индикатор последнего приёма, отклонение частоты последнего приёма (× 10 Гц)."
+],
+"754eb05299a0": [
+"129 - 132 MHz",
+"129 - 132 MHz"
+],
+"754fcc0d9dd2": [
+"119 pF",
+"119 pF"
+],
+"755a043e970f": [
+"<b>À savoir.</b> Valeurs par défaut, ports et vitesses de mémoire d'après la spécification KISS : à confirmer avec la documentation de ton TNC ou de Direwolf. Les positions APRS sont publiques, mais ne diffuse pas celles de personnes qui ne l'ont pas voulu.",
+"<b>Полезно знать.</b> Стандартные значения, порты и скорости по памяти по спецификации KISS: проверь по документации своего TNC или Direwolf. Позиции APRS публичные, но не распространяй позиции людей, которые этого не хотели."
+],
+"755e4d223e9a": [
+"Matériel et source d'origine",
+"Оборудование и оригинальный источник"
+],
+"756bfc8e52d5": [
+"<b>Courbe.</b> L'amplitude reste fixe ; ce sont les oscillations qui se serrent ou s'écartent avec le son. <b>Waterfall.</b> Le signal danse autour de sa fréquence, plus large quand le son est fort : 12,5 kHz par canal en FM étroite (talkies, relais), 200 kHz en radio FM (fiches 2 et 13).",
+"<b>Кривая.</b> Амплитуда остаётся неизменной; колебания сжимаются или растягиваются со звуком. <b>Водопад.</b> Сигнал «танцует» вокруг своей частоты, шире, когда звук громкий: 12,5 кГц на канал в узкой FM (рации, ретрансляторы), 200 кГц в FM-радио (листы 2 и 13)."
+],
+"756ebbb1fb07": [
+"0 bit de bourrage, somme de contrôle (XOR) 5C",
+"0 бит битстаффинга, контрольная сумма (XOR) 5C"
+],
+"7571ca123f69": [
+"FSK 1300 / 2100 Hz, 1200 bauds, environ 285 ms",
+"FSK 1300 / 2100 Гц, 1200 Бод, примерно 285 мс"
+],
+"7578d1ecea38": [
+"<b>Téléverser</b> : carte « ESP32 Dev Module », port USB de la carte, puis Téléverser. Interrupteur de la batterie coupé pendant ce temps.",
+"<b>Загрузить</b>: плата «ESP32 Dev Module», USB-порт платы, затем Upload. Выключатель батареи на это время выключен."
+],
+"757d6db90987": [
+"longueur d'une trame ADS-B",
+"длина кадра ADS-B"
+],
+"75826824f03a": [
+"<b>Fournitures</b> : coaxial 50 Ω (RG58 ou mieux RG213 au-delà de 10 m), embase SMA / BNC / SO-239, fil de cuivre de 2 mm, gaine thermo, colliers inox, ferrites, tube PVC pour le mât.",
+"<b>Расходные материалы</b>: коаксиал 50 Ом (RG58 или лучше RG213 больше 10 м), разъём SMA / BNC / SO-239, медный провод 2 мм, термоусадка, хомуты из нержавейки, ферриты, труба ПВХ для мачты."
+],
+"759488500b64": [
+"Détresse voix HF maritime (4125 aussi SAR)",
+"Голосовое морское бедствие на HF (4125 также SAR)"
+],
+"7597f56b381d": [
+"Graw",
+"Graw"
+],
+"759860efb566": [
+"224 mm",
+"224 mm"
+],
+"75990a2bbb01": [
+"UV Studio Live Viewer",
+"UV Studio Live Viewer"
+],
+"759bd5d6bc2f": [
+"La radio ne décode pas l'APRS : audio vers Direwolf, APRSdroid ou Xastir par câble ou micro (liaison TNC : fiche 37). Pour voir les stations reçues par d'autres : aprs.fi.",
+"Рация не декодирует APRS: аудио в Direwolf, APRSdroid или Xastir кабелем или через микрофон (соединение с TNC: лист 37). Чтобы увидеть станции, принятые другими: aprs.fi."
+],
+"75a2dc9db8f9": [
+"<b>Réception</b> FM, AM et BLU (menu Modulat), CAG pour l'AM (menu AM_fix), volume dynamique (9 long).",
+"<b>Приём</b> FM, AM и SSB (меню Modulat), AGC для AM (меню AM_fix), динамическая громкость (долгое 9)."
+],
+"75a3a0477039": [
+"Le bit stuffing insère un 0 après cinq 1 consécutifs, pour que le fanion de trame (01111110, soit 7E en hexadécimal) n'apparaisse jamais par hasard dans les données.",
+"Битстаффинг вставляет 0 после пяти последовательных 1, чтобы флаг кадра (01111110, то есть 7E в шестнадцатеричном виде) никогда случайно не появился в данных."
+],
+"75a96f723f55": [
+"-106",
+"-106"
+],
+"75ad7ac7c91e": [
+"Un coefficient 2cos(2πk/N) par ton, puis s = x + c·s1 - s2 à chaque échantillon : possible en entiers",
+"Коэффициент 2cos(2πk/N) на тон, затем s = x + c·s1 - s2 на каждом отсчёте: возможно в целых числах"
+],
+"75b23e4c86f5": [
+"Diode Zener",
+"Стабилитрон"
+],
+"75b471e0cd1c": [
+"Taux de compression de l'audio à l'émission (réduit la dynamique).",
+"Степень сжатия аудио при передаче (уменьшает динамику)."
+],
+"75b5a82aeff2": [
+"Utiliser n'importe quel câble de paddle TRS du commerce",
+"Использовать любой кабель paddle TRS из магазина"
+],
+"75b6c778aefb": [
+"UW en listes de scan",
+"UW в списках сканирования"
+],
+"75cfc001bf60": [
+"Balaie large (par exemple 100 à 200 MHz pour une antenne 2 m), repère le creux de S11, puis resserre la plage autour.",
+"Сканируй широко (например, 100 - 200 МГц для антенны на 2 м), найди провал S11, затем сузь диапазон вокруг него."
+],
+"75d8f18964a9": [
+"2. Retirer <b>R70</b> déconnecte la pointe (tip) de la prise TRS du +3,3 V : sans cela, l'entrée point ne se lirait pas correctement. Conséquence : plus de +3,3 V pour un micro externe.",
+"2. Снятие <b>R70</b> отсоединяет кончик (tip) гнезда TRS от +3,3 В: без этого вход точек не читался бы правильно. Последствие: больше нет +3,3 В для внешнего микрофона."
+],
+"75de4ffd009d": [
+"Logiciels : Argo ou Spectrum Lab (Windows), ou n'importe quel waterfall réglable (fldigi, SDR++). Des « grabbers » publient sur Internet leurs captures toutes les dix minutes.",
+"Программы: Argo или Spectrum Lab (Windows) или любой водопад с настройками (fldigi, SDR++). «Грабберы» публикуют в Интернете свои снимки каждые десять минут."
+],
+"75ed3af3055a": [
+"27,185 MHz",
+"27,185 MHz"
+],
+"75f33a7be8c3": [
+"<b>Long</b> : puissance d'émission HIGH / MID / LOW.",
+"<b>Долго</b>: мощность передачи HIGH / MID / LOW."
+],
+"75ffbed5a46a": [
+"<b>5 anneaux</b> (résistances à 1 %) : trois chiffres puis le multiplicateur. Marron, noir, noir, rouge, marron = 100 × 100 = <b>10 kΩ</b> à 1 %.",
+"<b>5 колец</b> (резисторы 1 %): три цифры, затем множитель. Коричневый, чёрный, чёрный, красный, коричневый = 100 × 100 = <b>10 кОм</b> с 1 %."
+],
+"7602c29e6aaa": [
+"La liste des stations programmées : fréquence, nom, mode, tons, puissance, réglages",
+"Список запрограммированных станций: частота, название, режим, тоны, мощность, настройки"
+],
+"760579d762cf": [
+"Liste des listes ou bandes balayées. En mode plage : saisie des fréquences START et STOP.",
+"Список сканируемых списков или диапазонов. В режиме промежутка: ввод частот START и STOP."
+],
+"760878a8fac9": [
+"5 cm",
+"5 cm"
+],
+"760a10da7ad2": [
+"UVB-76, « The Buzzer »",
+"UVB-76, «The Buzzer»"
+],
+"760ee5048871": [
+"Les services sans licence",
+"Службы без лицензии"
+],
+"761cbf2b4892": [
+"recherche d'un appareil audio",
+"поиск аудиоустройства"
+],
+"7621501f3603": [
+"Inverse le sens des touches UP et DOWN.",
+"Инвертирует направление клавиш UP и DOWN."
+],
+"7628cb000315": [
+"Des « ping » brefs qui finissent en petite note vers 1,8 kHz",
+"Короткие «пинги», заканчивающиеся маленькой нотой около 1,8 кГц"
+],
+"762cf7076b06": [
+"CR",
+"CR"
+],
+"7631df66dc03": [
+"Les lignes MSG, ACK, PNG et PON restent visibles pendant le contrôle. Chaque station qui répond remonte en tête avec sa tension et son RSSI.",
+"Строки MSG, ACK, PNG и PON остаются видимыми во время проверки. Каждая отвечающая станция поднимается вверх со своим напряжением и RSSI."
+],
+"76352ee2cae8": [
+"Annonces à longs intervalles, peu de diffusions automatiques",
+"Объявления с длинными интервалами, мало автоматических трансляций"
+],
+"763569c57cd0": [
+"<b>Le signal.</b> Une porteuse fixe en grandes ondes, avec un indicatif Morse de deux ou trois lettres envoyé sur une tonalité (souvent 1020 Hz). <b>Waterfall.</b> Un trait fixe au centre et, pendant l'indicatif, deux petits traits de chaque côté. Entre 190 et 535 kHz environ, en BLU ou CW (fiche 18).",
+"<b>Сигнал.</b> Неподвижная несущая на длинных волнах с позывным морзянкой из двух или трёх букв, переданным тоном (часто 1020 Гц). <b>Водопад.</b> Неподвижная линия в центре и, во время позывного, две маленькие чёрточки с каждой стороны. Примерно между 190 и 535 кГц, в SSB или CW (лист 18)."
+],
+"763c29c2c343": [
+"HF (NVIS, avec un émetteur-récepteur HF : l'UV-K1 ne fait que recevoir en HF) ; balise de détresse 406 MHz si vie en danger",
+"HF (NVIS, с HF-трансивером: UV-K1 на HF только принимает); аварийный маяк 406 МГц, если жизнь в опасности"
+],
+"76471dfc3648": [
+"Oui, avec le module ajouté (fiche K05) et un firmware qui le gère",
+"Да, с добавленным модулем (лист K05) и прошивкой, которая его поддерживает"
+],
+"765319914e4c": [
+"<a href=\"#15\" color=\"#1A5FB4\"><u>15</u></a>, <a href=\"#19\" color=\"#1A5FB4\"><u>19</u></a>, <a href=\"#22\" color=\"#1A5FB4\"><u>22</u></a>, <a href=\"#23\" color=\"#1A5FB4\"><u>23</u></a>",
+"<a href=\"#15\" color=\"#1A5FB4\"><u>15</u></a>, <a href=\"#19\" color=\"#1A5FB4\"><u>19</u></a>, <a href=\"#22\" color=\"#1A5FB4\"><u>22</u></a>, <a href=\"#23\" color=\"#1A5FB4\"><u>23</u></a>"
+],
+"7669c9103fb1": [
+"<font size=\"6\">FF</font> <font size=\"5.6\" color=\"#6B6B7B\">12</font>",
+"<font size=\"6\">FF</font> <font size=\"5.6\" color=\"#6B6B7B\">12</font>"
+],
+"76838fbce9b5": [
+"28,074 (FT8) · 29,600 (appel FM)",
+"28,074 (FT8) · 29,600 (вызов FM)"
+],
+"7684a732451d": [
+"<b>Applications Fusion</b> : peut-il lancer les applications overlay installées avec UV Studio (fiche K10 du livre) ? Si c'est « non », elles restent dans la mémoire mais ne servent pas tant que ce firmware tourne.",
+"<b>Приложения Fusion</b>: может ли она запускать приложения overlay, установленные через UV Studio (лист K10 книги)? Если «нет», они остаются в памяти, но не работают, пока работает эта прошивка."
+],
+"76884e2ea8b9": [
+"SART radar",
+"Радарный SART"
+],
+"768a0a173944": [
+"<b>Mode de téléchargement</b> : chaque appareil a sa méthode (bouton à maintenir en branchant, ou appui long sur Reset) ; elle est donnée dans la notice du programme à flasher.",
+"<b>Режим загрузки</b>: у каждого устройства свой способ (кнопка, которую удерживают при подключении, или долгое нажатие Reset); он указан в инструкции к программе для прошивки."
+],
+"768e1a1e59bb": [
+"1. L'esprit",
+"1. Дух"
+],
+"7693820b2a3a": [
+"100 Ω sur 50 Ω : Γ = 1/3",
+"100 Ом на 50 Ом: Γ = 1/3"
+],
+"7696edfcd94d": [
+"Le rôle est fixé par le firmware : pour en changer, il faut reflasher la carte. Commence par un companion ; ajoute l'infrastructure ensuite.",
+"Роль задаёт прошивка: чтобы её сменить, нужно перепрошить плату. Начни с companion; инфраструктуру добавляй потом."
+],
+"76982028ec2b": [
+"Adresse et catégorie",
+"Адрес и категория"
+],
+"76b43d31236b": [
+"7 novembre 2026",
+"7 ноября 2026"
+],
+"76bbb840718a": [
+"Restaurer l'image sauvegardée avec le bon pilote",
+"Восстановить сохранённый образ правильным драйвером"
+],
+"76c2d01b63e0": [
+"SSB/CW 432,000-432,100 · balises 432,400-432,500 · FM 433,400-433,575 · relais et numérique 430-431,9 et 438-440 · satellites 435-438",
+"SSB/CW 432,000-432,100 · маяки 432,400-432,500 · FM 433,400-433,575 · ретрансляторы и цифровые 430-431,9 и 438-440 · спутники 435-438"
+],
+"76c61484cc71": [
+"1. Câblage de l'adaptateur USB-C vers jack 3,5 mm",
+"1. Распайка переходника USB-C на jack 3,5 мм"
+],
+"76c62a62a367": [
+"<b>Emplacements des bandes.</b> Les mémoires 4067 à 4096 sur Falcon 4K, 995 à 1024 sur Falcon 1K, ne sont pas des canaux : elles contiennent les 30 bandes utilisées par Spectre, Sentinelle et BAND SCAN. Dans CHIRP, la fréquence est le début de la bande (FSTART), Extra > Band stop (MHz) en est la fin (FSTOP), le nom est celui de la bande, et le pas, le mode et la largeur de bande sont ceux du scan de la bande. Leur Scanlists ne peut pas être modifié. N'utilisez pas ces emplacements pour des canaux.",
+"<b>Слоты диапазонов.</b> Ячейки 4067 - 4096 в Falcon 4K, 995 - 1024 в Falcon 1K, — не каналы: они содержат 30 диапазонов, которые используют Спектр, Часовой и BAND SCAN. В CHIRP частота — это начало диапазона (FSTART), Extra > Band stop (MHz) — его конец (FSTOP), название — название диапазона, а шаг, режим и полоса — параметры сканирования диапазона. Их Scanlists изменить нельзя. Не используйте эти слоты для каналов."
+],
+"76c67e89e66c": [
+"Messages à transmettre",
+"Сообщение для передачи"
+],
+"76c74bd071dd": [
+"Applications",
+"Приложения"
+],
+"76cc82cdcfaf": [
+"Contenu décodé",
+"Декодированное содержимое"
+],
+"76d36b5a4268": [
+"125 bauds (8 ms par tonalité), environ 375 bit/s",
+"125 Бод (8 мс на тон), примерно 375 бит/с"
+],
+"76d394a29311": [
+"<b>Remarque.</b> Ces fonctions sont dans le firmware UV-K5 V3 / UV-K1 depuis la v2.0 (nommé Brass depuis la v2.0). Le firmware de l'UV-K5 (V1) ne les a pas. Voir les notes de la v2.0 pour le reste des changements et pour reprendre tes réglages de la v1.x.",
+"<b>Примечание.</b> Эти функции есть в прошивке UV-K5 V3 / UV-K1 с v2.0 (с v2.0 она называется Brass). Прошивка UV-K5 (V1) их не имеет. См. примечания к v2.0 об остальных изменениях и переносе настроек с v1.x."
+],
+"76d4bad172e7": [
+"<b>Pour émettre</b> : seule l'attribution de ton pays et de ta licence compte (fiche R01). Le plan de bandes IARU est une recommandation d'usage, pas une loi.",
+"<b>Для передачи</b>: важно только распределение частот твоей страны и твоя лицензия (лист R01). План диапазонов IARU — рекомендация по использованию, а не закон."
+],
+"76e40c6e10a2": [
+"2,4, 5 et 6 GHz",
+"2,4, 5 и 6 ГГц"
+],
+"76e500710f88": [
+"<b>Variante plus simple</b> : un seul transistor à effet de champ (J201 ou 2N3819) en source suiveuse, 10 MΩ de grille à la masse et 2,2 kΩ de source : gain de 1 seulement, à réserver aux sons forts (fiche 59).",
+"<b>Более простой вариант</b>: один полевой транзистор (J201 или 2N3819) как истоковый повторитель, 10 МОм от затвора к массе и 2,2 кОм в истоке: усиление только 1, только для громких звуков (лист 59)."
+],
+"76e8daf43b51": [
+"SM",
+"SM"
+],
+"76eba0dd3f31": [
+"Un firmware de ce guide sur une V1 ou une V2 peut rendre la radio inutilisable",
+"Прошивка из этого руководства на V1 или V2 может сделать рацию непригодной"
+],
+"76ec289ffedd": [
+"<b>En bref.</b> <b>CHIRP</b> est un logiciel libre et gratuit qui écrit dans la radio ses <b>canaux</b> (fréquences, noms, tons) et ses <b>réglages</b>. Il ne remplace <b>pas</b> le firmware : changer le programme de la radio, c'est un <b>flashage</b>, qui se fait avec un autre outil (UV Studio, fiche K03). Un fichier de canaux est une liste, un firmware est le programme qui la lit.",
+"<b>Кратко.</b> <b>CHIRP</b> — свободная и бесплатная программа, которая записывает в рацию её <b>каналы</b> (частоты, названия, тоны) и <b>настройки</b>. Она <b>не</b> заменяет прошивку: изменить программу рации — это <b>прошивка</b>, которую делают другим инструментом (UV Studio, лист K03). Файл каналов — это список, прошивка — программа, которая его читает."
+],
+"76f7aa86a4d9": [
+"<b>Installer</b> : dans l'Arduino IDE, ajoute les cartes ESP32 (gestionnaire de cartes, « esp32 » d'Espressif), puis les bibliothèques <b>PU2CLR SI4735</b> (Ricardo Caratti, licence MIT, avec le correctif BLU), <b>Adafruit SSD1306</b> et <b>Adafruit GFX</b>. Sans Internet : garde ces fichiers dans le kit hors ligne (fiche 9).",
+"<b>Установить</b>: в Arduino IDE добавь платы ESP32 (менеджер плат, «esp32» от Espressif), затем библиотеки <b>PU2CLR SI4735</b> (Ricardo Caratti, лицензия MIT, с исправлением SSB), <b>Adafruit SSD1306</b> и <b>Adafruit GFX</b>. Без Интернета: храни эти файлы в офлайн-наборе (лист 9)."
+],
+"76f994eecb4e": [
+"<b>F + 0</b> depuis l'écran normal : mode radio Si4732. <b>EXIT</b> court : retour à la radio VHF/UHF.",
+"<b>F + 0</b> с обычного экрана: режим радио Si4732. Короткое <b>EXIT</b>: возврат к VHF/UHF-радио."
+],
+"76fac77ce828": [
+"Applications de Fusion : F4HWN (Armel) et contributeurs",
+"Приложения Fusion: F4HWN (Armel) и участники"
 ]
 }
