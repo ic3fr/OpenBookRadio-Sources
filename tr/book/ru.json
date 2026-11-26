@@ -35198,5 +35198,445 @@
 "c2c5747ad02f": [
 "Générique",
 "Общий"
+],
+"c2d278ce22ac": [
+"Corriger vers la droite",
+"Исправлять вправо"
+],
+"c2dd852d57e4": [
+"1694,1 MHz",
+"1694,1 MHz"
+],
+"c2e2f30173cf": [
+"V / V0 (Γ)",
+"V / V0 (Γ)"
+],
+"c2e4995dc1f8": [
+"Bandes",
+"Диапазоны"
+],
+"c2e911394812": [
+"Tantale",
+"Танталовый"
+],
+"c2f35c47cec6": [
+"<b><font name=\"DVM\">[</font></b> <font size=\"5.6\" color=\"#6B6B7B\">91</font>",
+"<b><font name=\"DVM\">[</font></b> <font size=\"5.6\" color=\"#6B6B7B\">91</font>"
+],
+"c2f9a94ed868": [
+"CQ",
+"CQ"
+],
+"c2fee84dd61e": [
+"Le bouton de volume de la radio ne règle que son haut-parleur : coupe-le pour écouter en toute discrétion au casque.",
+"Регулятор громкости рации регулирует только её громкоговоритель: выключи его, чтобы слушать в наушниках совсем незаметно."
+],
+"c2fee8617a6a": [
+"Parasites, brouillages, CPL, radars transhorizon",
+"Помехи, глушение, PLC, загоризонтные радары"
+],
+"c300a076cb42": [
+"Long *",
+"Long *"
+],
+"c300e76a796e": [
+"rtl_fm -f 439.9875M -M fm -s 22050 -g 40 - | multimon-ng -t raw -a POCSAG1200 -f alpha /dev/stdin",
+"rtl_fm -f 439.9875M -M fm -s 22050 -g 40 - | multimon-ng -t raw -a POCSAG1200 -f alpha /dev/stdin"
+],
+"c3097216b4aa": [
+"Condensateurs",
+"Конденсаторы"
+],
+"c3097587bfac": [
+"Décodage : décodeur de tons séquentiels sur PC ou smartphone ; une détection de Goertzel sur les 15 fréquences, fenêtre de 100 ms, suffit. Format de sortie simple : « 11234 ».",
+"Декодирование: декодер последовательных тонов на ПК или смартфоне; хватит обнаружения Гёрцеля на 15 частотах с окном 100 мс. Простой формат вывода: «11234»."
+],
+"c312fae2b8f5": [
+"NAV : plage 80 / 60 / 40 dB",
+"NAV: диапазон 80 / 60 / 40 дБ"
+],
+"c3156e00d3c2": [
+"Q",
+"Q"
+],
+"c316927222e4": [
+"Lestage",
+"Балласт"
+],
+"c31758809003": [
+"<a href=\"#20\" color=\"#1A5FB4\"><u>20</u></a>, <a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a>, <a href=\"#33\" color=\"#1A5FB4\"><u>33</u></a>, <a href=\"#51\" color=\"#1A5FB4\"><u>51</u></a>",
+"<a href=\"#20\" color=\"#1A5FB4\"><u>20</u></a>, <a href=\"#30\" color=\"#1A5FB4\"><u>30</u></a>, <a href=\"#33\" color=\"#1A5FB4\"><u>33</u></a>, <a href=\"#51\" color=\"#1A5FB4\"><u>51</u></a>"
+],
+"c3186b66af0e": [
+"<b>Règle de trois</b> : nouvelle longueur = longueur actuelle × fréquence mesurée / fréquence voulue. Exemple : brins de 51 cm qui résonnent à 140 MHz, pour 145 MHz : 51 × 140 / 145 = 49,2 cm.",
+"<b>Пропорция</b>: новая длина = текущая длина × измеренная частота / нужная частота. Пример: плечи 51 см, резонирующие на 140 МГц, для 145 МГц: 51 × 140 / 145 = 49,2 см."
+],
+"c3197bdf958c": [
+"Temp 433",
+"Temp 433"
+],
+"c31a3e096224": [
+"FT4 : le FT8 des concours",
+"FT4: FT8 для соревнований"
+],
+"c31c4481983b": [
+"<b>3. Chez toi</b> : remets les disjoncteurs un par un, puis débranche les appareils un par un sur le circuit coupable.",
+"<b>3. У тебя дома</b>: включай автоматы по одному, затем отключай устройства по одному на виновной цепи."
+],
+"c31e11b6d56d": [
+"Chaque <b>bit</b> dure 1 microseconde : un 1 est une impulsion dans la première demi-microseconde, un 0 dans la seconde (modulation par position d'impulsion).",
+"Каждый <b>бит</b> длится 1 микросекунду: 1 — это импульс в первой половине микросекунды, 0 — во второй (импульсно-позиционная модуляция)."
+],
+"c320c0d5b0b4": [
+"145 MHz : 300 / 145 = 2,07 m",
+"145 МГц: 300 / 145 = 2,07 м"
+],
+"c323ec20dba1": [
+"CHIRP : noms des listes de scan (à gauche) et noms des stations FM (à droite).",
+"CHIRP: названия списков сканирования (слева) и названия FM-станций (справа)."
+],
+"c32fe09c2f4b": [
+"github.com/armel/uv-k1-k5v3-firmware-custom (même dépôt que Fusion)",
+"github.com/armel/uv-k1-k5v3-firmware-custom (тот же репозиторий, что и Fusion)"
+],
+"c3371c7d85f3": [
+"S5",
+"S5"
+],
+"c3378fe95285": [
+"Ce qu'on reçoit",
+"Что принимаем"
+],
+"c349f1cb04cd": [
+"Modes courants",
+"Распространённые режимы"
+],
+"c34be4ab777b": [
+"Pourquoi j'ai lancé un scan de fréquences et je n'entends personne ?",
+"Почему я запустил сканирование частот и никого не слышу?"
+],
+"c34e40d646b6": [
+"Une note qui descend en une à quelques secondes, parfois en écho",
+"Нота, спускающаяся за одну - несколько секунд, иногда с эхом"
+],
+"c34fc1721f5a": [
+"Noir",
+"Чёрный"
+],
+"c36766678199": [
+"<b>Câblage</b> : sur une plaque à bandes ou un petit circuit imprimé, dans un boîtier métallique relié à la masse (il protège des parasites). Le câble du capteur arrive sur une prise ou directement au bornier.",
+"<b>Монтаж</b>: на макетной плате с полосками или маленькой печатной плате, в металлическом корпусе, соединённом с массой (он защищает от помех). Кабель датчика приходит на гнездо или прямо на клеммную колодку."
+],
+"c36aa759fe87": [
+"9 chiffres",
+"9 цифр"
+],
+"c372b400bfe1": [
+"<b>C'est quoi ?</b> Le <b>POCSAG</b> (Post Office Code Standardisation Advisory Group, norme UIT-R M.584) est le protocole des <b>messageurs</b> ou « bipeurs » : un émetteur puissant envoie de courts messages vers de petits récepteurs de poche, sans voie de retour. Il sert encore aux pompiers, aux hôpitaux, à des alarmes techniques, et au réseau radioamateur <b>DAPNET</b>.",
+"<b>Что это?</b> <b>POCSAG</b> (Post Office Code Standardisation Advisory Group, стандарт МСЭ-R M.584) — протокол <b>пейджеров</b>: мощный передатчик отправляет короткие сообщения на маленькие карманные приёмники, без обратного канала. Он до сих пор служит пожарным, больницам, техническим сигнализациям и радиолюбительской сети <b>DAPNET</b>."
+],
+"c37befb66d22": [
+"Accident de la route",
+"Дорожно-транспортное происшествие"
+],
+"c3822e0dff70": [
+"Saute la réception en cours (temporaire, rien n'est supprimé).",
+"Пропускает текущий приём (временно, ничего не удаляется)."
+],
+"c38b5fa7b83b": [
+"Radiateur 0,47 λ ; réflecteur 0,49 λ ; directeurs 0,43 à 0,45 λ",
+"Вибратор 0,47 λ; рефлектор 0,49 λ; директоры 0,43 - 0,45 λ"
+],
+"c391c3b6c953": [
+"NAVTEX (avis aux navigateurs)",
+"NAVTEX (сообщения мореплавателям)"
+],
+"c39e887b1dbb": [
+"Matériel",
+"Оборудование"
+],
+"c3a12e148f54": [
+"Calibration de chaque radio (.dat, nommée avec le numéro de série) ; fichier de canaux CHIRP (.img et export .csv) ; tes logos",
+"Калибровка каждой рации (.dat, с названием по серийному номеру); файл каналов CHIRP (.img и экспорт .csv); твои логотипы"
+],
+"c3a70c92204e": [
+"<b>Sur quelle fréquence ?</b> La bande donne déjà le service : 118 - 137 MHz aviation, 156 - 162 MHz marine, 144 MHz radioamateur...",
+"<b>На какой частоте?</b> Диапазон уже указывает службу: 118 - 137 МГц авиация, 156 - 162 МГц море, 144 МГц радиолюбители..."
+],
+"c3a8a4552a87": [
+"<b>CllTon</b> choisit la mélodie et permet de l'écouter ; <b>CllVol</b> choisit un niveau de générateur de tonalité faible ou fort.",
+"<b>CllTon</b> выбирает мелодию и позволяет её послушать; <b>CllVol</b> выбирает слабый или сильный уровень генератора тона."
+],
+"c3ac29217129": [
+"Identifier un émetteur : le MMSI",
+"Идентифицировать передатчик: MMSI"
+],
+"c3b414887e43": [
+"Bluetooth",
+"Bluetooth"
+],
+"c3b62fe7b553": [
+"Grésillement qui suit le soleil",
+"Треск, следующий за солнцем"
+],
+"c3c26f98ac68": [
+"Modèle A : paddle en circuit imprimé",
+"Модель A: paddle из печатной платы"
+],
+"c3d1c1565612": [
+"Flash Map",
+"Flash Map"
+],
+"c3dddf28da8c": [
+"225,7",
+"225,7"
+],
+"c3dff886b576": [
+"44, 42",
+"44, 42"
+],
+"c3f079e9cd1a": [
+"Satellites radioamateur FM, à la main",
+"Любительские FM-спутники, с рук"
+],
+"c3f4265672a5": [
+"Gain et atténuation",
+"Усиление и ослабление"
+],
+"c3fa93ff212d": [
+"630 m",
+"630 m"
+],
+"c3fbf9f45a83": [
+"<b>Avant de mettre à jour.</b> La v2.0 range les réglages autrement : les réglages CW et les messages changent de place, et les affectations de touches sont numérotées autrement. <b>Le firmware ne convertit pas tes anciens réglages ; le module CHIRP v2.0, si.</b> Sans ces étapes, tes canaux restent, mais les réglages CW, les messages et les affectations de touches reviennent aux valeurs par défaut.",
+"<b>Перед обновлением.</b> v2.0 хранит настройки по-другому: настройки CW и сообщения меняют место, а назначения клавиш нумеруются иначе. <b>Прошивка не конвертирует твои старые настройки; модуль CHIRP v2.0 — да.</b> Без этих шагов твои каналы остаются, но настройки CW, сообщения и назначения клавиш возвращаются к значениям по умолчанию."
+],
+"c3fe158a439e": [
+"<b>MUF</b> (fréquence maximale utilisable) : au-dessus, l'onde traverse l'ionosphère. Elle monte avec l'activité solaire (cycle d'environ 11 ans) et de jour. Les bandes hautes (15, 12, 10 m) ne s'ouvrent que si elle est élevée ; les basses (80, 160 m) fonctionnent surtout la nuit.",
+"<b>MUF</b> (максимальная применимая частота): выше неё волна проходит сквозь ионосферу. Она растёт с солнечной активностью (цикл около 11 лет) и днём. Высокие диапазоны (15, 12, 10 м) открываются, только когда она высока; низкие (80, 160 м) работают в основном ночью."
+],
+"c40167fc71b6": [
+"Batterie lithium, charge par une puce TP4056, régulateur ME6217, mesure de la batterie sur la broche IO4",
+"Литиевая батарея, зарядка микросхемой TP4056, стабилизатор ME6217, измерение батареи на выводе IO4"
+],
+"c4079fe13648": [
+"<b>1.</b> Recharge la batterie (plus de la moitié), utilise un câble USB qui transmet les données et branche-le directement sur l'ordinateur, sans hub.",
+"<b>1.</b> Заряди батарею (больше половины), используй USB-кабель, передающий данные, и подключи его прямо к компьютеру, без хаба."
+],
+"c41516b6a50c": [
+"Kevin Hester",
+"Kevin Hester"
+],
+"c41c6102f1bd": [
+"Répétition du 5, puis 0, 2, 1",
+"Повтор 5, затем 0, 2, 1"
+],
+"c42649d0598a": [
+"CW 24 890-24 915 · CW/numérique 24 915-24 929 · IBP 24 929-24 931 · tous modes 24 931-24 990",
+"CW 24 890-24 915 · CW/цифровые 24 915-24 929 · IBP 24 929-24 931 · все виды 24 931-24 990"
+],
+"c42b02732d89": [
+"non polarisé",
+"неполярный"
+],
+"c42e298e7a1c": [
+"Remplace 869,0 MHz",
+"Заменяет 869,0 МГц"
+],
+"c43187abc888": [
+"<b><font name=\"DVM\">m</font></b> <font size=\"5.6\" color=\"#6B6B7B\">109</font>",
+"<b><font name=\"DVM\">m</font></b> <font size=\"5.6\" color=\"#6B6B7B\">109</font>"
+],
+"c432939dc1bd": [
+"<b>Écouter les données brèves</b> (capteurs 433 MHz, télécommandes) : réduis la fenêtre et le nombre de barres, ou utilise plutôt une clé SDR et rtl_433 (fiche 23).",
+"<b>Слушать короткие данные</b> (датчики 433 МГц, пульты): уменьши окно и количество столбцов или лучше используй SDR-донгл и rtl_433 (лист 23)."
+],
+"c4461f2068fb": [
+"<b>Avec une clé SDR</b> (échantillonnage direct ou convertisseur HF, fiche 3) : <b>dumphfdl</b> (Linux) décode plusieurs fréquences à la fois et affiche les positions.",
+"<b>С SDR-донглом</b> (прямая дискретизация или HF-конвертер, лист 3): <b>dumphfdl</b> (Linux) декодирует несколько частот одновременно и показывает позиции."
+],
+"c44abd8865c4": [
+"Schéma simplifié, d'après le projet de Iacopo Giangrandi. Les cotes de la plaque et des palettes ne sont données que sur ses dessins : consulte la page d'origine avant de découper.",
+"Упрощённая схема по проекту Iacopo Giangrandi. Размеры пластины и рычагов приведены только на его чертежах: посмотри оригинальную страницу, прежде чем резать."
+],
+"c44ffb88fd34": [
+"Les réglages qui font la différence",
+"Настройки, которые имеют значение"
+],
+"c453607baa96": [
+"AUTO, normal (par défaut)",
+"AUTO, нормальный (по умолчанию)"
+],
+"c4557827b066": [
+"17 m",
+"17 m"
+],
+"c459054e16d8": [
+"Si ça ne marche pas",
+"Если не работает"
+],
+"c4697b137ea2": [
+"fil de cuivre Ø 2 mm ou tige d'aluminium, écartés de 120°",
+"медный провод Ø 2 мм или алюминиевый стержень, разведённые на 120°"
+],
+"c46eba65a4d9": [
+"Décodeur",
+"Декодер"
+],
+"c471bc05e93b": [
+"Remplacer une clé SDR, qui voit toute une bande en continu (fiche 3)",
+"Заменить SDR-донгл, который непрерывно видит весь диапазон (лист 3)"
+],
+"c478420a68e3": [
+"4 × 25 × 6 mm, 0,3 à 0,4 mm",
+"4 × 25 × 6 мм, 0,3 - 0,4 мм"
+],
+"c48c496c776b": [
+"formules classiques",
+"классические формулы"
+],
+"c496caea30d9": [
+"Le vol d'une radiosonde",
+"Полёт радиозонда"
+],
+"c496f21413a8": [
+"Composants nécessaires",
+"Нужные компоненты"
+],
+"c49796dddae7": [
+"10 kΩ, potentiomètre",
+"10 кОм, потенциометр"
+],
+"c497da725498": [
+"<b>Avant de commencer.</b> Les longueurs viennent de la formule de la fiche 1 (λ = 299,79 / f en m, avec f en MHz) et du coefficient 0,95 pour un conducteur dans l'air. Elles sont <b>théoriques</b> : coupe 3 à 5 % trop long, puis raccourcis par petites étapes en regardant le ROS à l'analyseur (type nanoVNA) ou, sans appareil, en écoutant une balise ou un signal connu. Ces antennes servent à <b>écouter</b> ; pour émettre, il faut être radioamateur sur sa bande et avoir l'autorisation correspondante.",
+"<b>Прежде чем начать.</b> Длины взяты из формулы листа 1 (λ = 299,79 / f в м, где f в МГц) и коэффициента 0,95 для проводника в воздухе. Они <b>теоретические</b>: отрежь на 3 - 5 % длиннее, затем укорачивай маленькими шагами, следя за КСВ на анализаторе (типа nanoVNA) или, без прибора, слушая маяк или известный сигнал. Эти антенны служат для <b>прослушивания</b>; чтобы передавать, нужно быть радиолюбителем на своём диапазоне и иметь соответствующее разрешение."
+],
+"c49a1fe5f271": [
+"Emplacement et NAME",
+"Слот и NAME"
+],
+"c4a26b071d1f": [
+"4 OpenStreetMap",
+"4 OpenStreetMap"
+],
+"c4a9cc38ff3a": [
+"Spectre radio en direct sous forme de paysage 3D défilant",
+"Радиоспектр в реальном времени в виде прокручиваемого 3D-ландшафта"
+],
+"c4bc4ef81eed": [
+"<b>4. Câbler le BMS</b> : fils d'équilibrage sur le − du pack (B−), entre les groupes (B1, B2) et sur le + (B+), <b>dans l'ordre de la notice</b> ; la sortie du BMS (P− et le + du pack) forme le bus. Suis le schéma de ton modèle.",
+"<b>4. Соединить BMS</b>: балансировочные провода на − батареи (B−), между группами (B1, B2) и на + (B+), <b>в порядке из инструкции</b>; выход BMS (P− и + батареи) образует шину. Следуй схеме своей модели."
+],
+"c4bfdea8d85b": [
+"1477 Hz",
+"1477 Hz"
+],
+"c4c65ffd5a25": [
+"HEARD / Range Check",
+"HEARD / Range Check"
+],
+"c4ca2bc9a390": [
+"<b>Le signal.</b> Le radiotélescope Big Ear (Ohio) a capté pendant 72 secondes un signal étroit et très fort près de la raie de l'hydrogène, vers 1420,456 MHz. L'astronome Jerry Ehman a écrit « Wow! » sur le listing. On ne l'a jamais revu et son origine reste discutée. <b>Waterfall.</b> Un trait fin qui sort du bruit, monte puis redescend : la forme du passage d'une source fixe dans le faisceau de l'antenne. C'est une reconstitution : il n'existe aucun enregistrement sonore (fiche 49).",
+"<b>Сигнал.</b> Радиотелескоп Big Ear (Огайо) в течение 72 секунд улавливал узкий и очень сильный сигнал вблизи линии водорода, около 1420,456 МГц. Астроном Jerry Ehman написал «Wow!» на распечатке. Его больше никогда не видели, а его происхождение до сих пор обсуждают. <b>Водопад.</b> Тонкая чёрточка, выходящая из шума, поднимающаяся, а затем спадающая: форма прохождения неподвижного источника сквозь луч антенны. Это реконструкция: никакой звуковой записи нет (лист 49)."
+],
+"c4ccba7f9c89": [
+"Un son très grave qui monte, entendu à des milliers de km : un iceberg qui se fissure",
+"Очень низкий поднимающийся звук, слышимый за тысячи км: раскалывается айсберг"
+],
+"c4e3dc08aed2": [
+"F + MENU (ou une touche latérale affectée à MESSENGER)",
+"F + MENU (или боковая клавиша, назначенная MESSENGER)"
+],
+"c4ec4e7752e2": [
+"7. T_CTCS",
+"7. T_CTCS"
+],
+"c4f55d57c73e": [
+"APRS, packet 1200 bauds",
+"APRS, пакет 1200 Бод"
+],
+"c5036290a94e": [
+"Messages de données (rapports, applications ATC selon le contexte)",
+"Сообщения данных (отчёты, приложения УВД в зависимости от контекста)"
+],
+"c506be31ee1a": [
+"<b>Une batterie « 12 V » en 3S.</b> Une 3S Li-ion varie de 9 V (vide) à 12,6 V (pleine) : la plupart des appareils 12 V l'acceptent, mais pas tous. Pour une vraie plage 12 V stable, on utilise 4 cellules LiFePO4 en série (4S, 12,8 V nominal, 14,6 V pleine) avec un BMS et un chargeur LiFePO4 ; le montage reste le même, seuls la tension de charge et le BMS changent.",
+"<b>Батарея «12 В» в 3S.</b> Li-ion 3S меняется от 9 В (пустая) до 12,6 В (полная): большинство устройств на 12 В её принимают, но не все. Для настоящего стабильного диапазона 12 В используют 4 элемента LiFePO4 последовательно (4S, номинал 12,8 В, 14,6 В полная) с BMS и зарядным устройством LiFePO4; схема остаётся той же, меняются только напряжение зарядки и BMS."
+],
+"c507527cd223": [
+"Destination APRS, SSID 0 : chaque lettre est décalée d'un bit vers la gauche (0x41 << 1 = 0x82)",
+"Назначение APRS, SSID 0: каждая буква сдвинута на один бит влево (0x41 << 1 = 0x82)"
+],
+"c50a69f9699a": [
+"réseau libre de messages radioamateur (Allemagne, Pays-Bas, Belgique, Suisse, et relais locaux) ; à l'écouter sans souci",
+"свободная сеть радиолюбительских сообщений (Германия, Нидерланды, Бельгия, Швейцария и местные ретрансляторы); слушать её можно без проблем"
+],
+"c50aa4b20779": [
+"4,7 nF · 470 pF · 1 µF",
+"4,7 nF · 470 pF · 1 µF"
+],
+"c50ec0b7e87e": [
+"5 : retour au VFO",
+"5: возврат к VFO"
+],
+"c513967cea56": [
+"Fiches",
+"Листы"
+],
+"c522c9c5dce9": [
+"<b>Écouter seulement.</b> Toute cette fiche est de l'écoute : aucune émission n'est nécessaire ni permise sur ces fréquences. La bande de 1400 à 1427 MHz est même protégée pour la radioastronomie : personne n'a le droit d'y émettre.",
+"<b>Только слушать.</b> Весь этот лист — о прослушивании: передача на этих частотах не нужна и не разрешена. Диапазон 1400 - 1427 МГц даже защищён для радиоастрономии: никто не имеет права там передавать."
+],
+"c5328ffcd6b4": [
+"github.com/briand/uv-k1-k5v3-firmware-custom (doc. : briand.github.io/cw-firmware-docs, traduite dans la fiche M03)",
+"github.com/briand/uv-k1-k5v3-firmware-custom (док.: briand.github.io/cw-firmware-docs, переведено на листе M03)"
+],
+"c532a234d37b": [
+"Mode DFU",
+"Режим DFU"
+],
+"c533356faf62": [
+"E1 1575,42 ; E5a 1176,45 ; E5b 1207,14 ; E6 1278,75 MHz",
+"E1 1575,42; E5a 1176,45; E5b 1207,14; E6 1278,75 МГц"
+],
+"c539c5df5b27": [
+"Ampli PAM8403 + haut-parleur 8 Ω",
+"Усилитель PAM8403 + громкоговоритель 8 Ом"
+],
+"c53dbf1c1f9d": [
+"Puissance de l'émetteur : High / Middle / Low.",
+"Мощность передатчика: High / Middle / Low."
+],
+"c53fff22babf": [
+"36 MHz",
+"36 MHz"
+],
+"c5437f0939a6": [
+"A:NORM",
+"A:NORM"
+],
+"c54675dcda99": [
+"Plages étendues, analyseur de spectre, modes de scan plus fins",
+"Расширенные диапазоны, анализатор спектра, более тонкие режимы сканирования"
+],
+"c54ea639ebb7": [
+"FO",
+"FO"
+],
+"c556f7a0c40c": [
+"Les fréquences de la ligne « Contingence » et « Urgence » viennent des réseaux de secours radioamateurs (fiche 28) : elles supposent un indicatif. Sans indicatif, reste sur les niveaux P et A, et sur les moyens libres du niveau C (Meshtastic).",
+"Частоты строк «Непредвиденный случай» и «Аварийный» взяты из аварийных радиолюбительских сетей (лист 28): они предполагают позывной. Без позывного оставайся на уровнях P и A и на свободных средствах уровня C (Meshtastic)."
+],
+"c557c58c137b": [
+"Préparer le plan",
+"Подготовить план"
+],
+"c559f9527610": [
+"Ordre de grandeur : une bobine de 100 tours sur un tube de Ø 4 cm et 5 cm de long donne environ 230 µH. Avec C1 de 10 à 365 pF, plus environ 30 pF de capacité parasite, le circuit couvre à peu près 530 à 1650 kHz : f = 1 / (2π√(L·C)). Si la bande basse manque, ajoute quelques tours ; si la haute manque, enlève-en.",
+"Порядок величин: катушка из 100 витков на трубке Ø 4 см и длиной 5 см даёт примерно 230 мкГн. С C1 от 10 до 365 пФ плюс около 30 пФ паразитной ёмкости контур покрывает примерно 530 - 1650 кГц: f = 1 / (2π√(L·C)). Если не хватает нижней части диапазона, добавь несколько витков; если верхней — отмотай."
+],
+"c55bea64b9f3": [
+"Le signal du premier suffit pour que tu l'entendes, celui du second est trop faible : ton antenne n'est peut-être pas très efficace, l'un des deux est plus près de toi, ou le signal du second est trop faible. L'inverse est possible aussi : le signal d'un correspondant est si fort qu'il sature ton récepteur, qui « s'étouffe » et se tait.",
+"Сигнала первого достаточно, чтобы ты его слышал, сигнал второго слишком слабый: возможно, твоя антенна не очень эффективна, один из двух ближе к тебе или сигнал второго слишком слаб. Возможно и обратное: сигнал корреспондента настолько сильный, что перегружает твой приёмник, который «захлёбывается» и замолкает."
 ]
 }
