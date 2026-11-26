@@ -29918,5 +29918,445 @@
 "a6391c35ad2c": [
 "128 Ko : c'est là qu'est écrit le firmware (F4HWN v7 en occupe environ 90 % des 118 Ko qui lui sont réservés). Flasher, c'est réécrire cette mémoire",
 "128 КБ: именно сюда записана прошивка (F4HWN v7 занимает примерно 90 % зарезервированных для неё 118 КБ). Прошивать — значит перезаписывать эту память"
+],
+"a63a3b73d4b8": [
+"FM d'une sous-porteuse audio, transmise en USB",
+"FM аудиоподнесущей, переданная в USB"
+],
+"a64166831bab": [
+"Les images de firmware que tu y mets avec la vue Firmware Slots d'UV Studio.",
+"Образы прошивок, которые ты кладёшь туда через вид Firmware Slots в UV Studio."
+],
+"a6447c9d11ab": [
+"KISS",
+"KISS"
+],
+"a657e8b92f1b": [
+"selon la couleur",
+"в зависимости от цвета"
+],
+"a663281379a4": [
+"<b>C'est quoi ?</b> Le selcall appelle une station précise par une suite de tons audio : un chiffre = une fréquence. Le récepteur ne sonne que s'il reconnaît son numéro (4 ou 5 chiffres). Le jeu CCIR à 5 tons sert surtout en VHF et UHF : réseaux commerciaux, ONG, services médicaux isolés, flottes. En HF, les réseaux (Codan, Barrett) utilisent un autre selcall, en FSK (CCIR 493-4). À ne pas confondre avec le DTMF (deux tons simultanés, fiche 10) : ici un seul ton à la fois, plusieurs à la suite. Le signal passe par la voie audio, en FM (VHF/UHF) ou en BLU (HF) ; la fréquence dépend du réseau.",
+"<b>Что это?</b> Selcall вызывает определённую станцию последовательностью аудиотонов: одна цифра = одна частота. Приёмник звонит, только если узнаёт свой номер (4 или 5 цифр). Набор CCIR из 5 тонов служит в основном на VHF и UHF: коммерческие сети, НКО, изолированные медицинские службы, автопарки. На HF сети (Codan, Barrett) используют другой selcall, в FSK (CCIR 493-4). Не путать с DTMF (два одновременных тона, лист 10): здесь только один тон за раз, несколько подряд. Сигнал идёт аудиотрактом, в FM (VHF/UHF) или SSB (HF); частота зависит от сети."
+],
+"a6684d2b3ce3": [
+"Océans et zones polaires, hors portée VHF",
+"Океаны и полярные зоны, вне досягаемости VHF"
+],
+"a66e632fe475": [
+"Incendie",
+"Пожар"
+],
+"a67493b328b2": [
+"<font name=\"DVM\">1</font>",
+"<font name=\"DVM\">1</font>"
+],
+"a679186fc63d": [
+"Sur un canal mémoire : scanne sa liste à vitesse normale, avec les fréquences Monitor. A et B en mode fréquence (DUAL) : scanne la plage entre A et B.",
+"На канале памяти: сканирует его список с обычной скоростью, вместе с частотами Monitor. A и B в режиме частоты (DUAL): сканирует промежуток между A и B."
+],
+"a67b66d6bbff": [
+"Adapter une antenne au coaxial : symétrique, asymétrique, rapport d'impédance",
+"Согласовать антенну с коаксиалом: симметричная, несимметричная, коэффициент трансформации импеданса"
+],
+"a67e82555b42": [
+"Pont de mesure du ROS (return-loss bridge)",
+"Мост измерения КСВ (return-loss bridge)"
+],
+"a68039603ab6": [
+"Marine VHF (application des utilisateurs)",
+"Marine VHF (пользовательское приложение)"
+],
+"a6814f34c24d": [
+"211, 218",
+"211, 218"
+],
+"a6880c727b98": [
+"âme et blindage",
+"жила и оплётка"
+],
+"a68a2f8d7db5": [
+"<b>Dipôle demi-onde</b> : deux brins de λ/4, alimentés au centre. Impédance d'environ 73 Ω en espace libre (proche de 50 Ω en « V inversé »).",
+"<b>Полуволновый диполь</b>: два плеча по λ/4 с питанием в центре. Импеданс около 73 Ом в свободном пространстве (около 50 Ом в виде «перевёрнутого V»)."
+],
+"a68bdd85aece": [
+"point (dit) ; en mode STRAIGHT, le manipulateur droit",
+"точка (dit); в режиме STRAIGHT — прямой ключ"
+],
+"a69eb9092ce1": [
+"Asie, Pacifique Nord",
+"Азия, север Тихого океана"
+],
+"a6ad815aedb7": [
+"APRS RX",
+"APRS RX"
+],
+"a6b20b3d394d": [
+"Guidage final",
+"Конечное наведение"
+],
+"a6b3133463ce": [
+"<b>2. Coupe le disjoncteur général</b> en écoutant toujours sur piles. Si le bruit disparaît, il vient de chez toi ; s'il reste, il vient du voisinage.",
+"<b>2. Выключи главный автомат</b>, продолжая слушать на батарейках. Если шум исчезает, он идёт из твоего дома; если остаётся — от соседей."
+],
+"a6b719ab06d4": [
+"Sans module : une carte Arduino Uno",
+"Без модуля: плата Arduino Uno"
+],
+"a6b74403821b": [
+"Interface web pour visualiser et archiver les messages reçus",
+"Веб-интерфейс для просмотра и архивирования принятых сообщений"
+],
+"a6b99062bee6": [
+"Réglages et conseils UV-K1 / UV-K5 V3",
+"Настройки и советы UV-K1 / UV-K5 V3"
+],
+"a6c238f1942d": [
+"Circuits RLC : la résonance",
+"Цепи RLC: резонанс"
+],
+"a6ca17b3772d": [
+"b4",
+"b4"
+],
+"a6d2a90d41a6": [
+"Peu de tons surveillés, pas de gros tableaux, calculs en entiers",
+"Мало тонов для слежения, без больших таблиц, вычисления в целых числах"
+],
+"a6daf7cd64f2": [
+"CW 21 000-21 070 · bande étroite 21 070-21 150 · CW/phonie 21 150-21 450",
+"CW 21 000-21 070 · узкая полоса 21 070-21 150 · CW/телефония 21 150-21 450"
+],
+"a6db4e72211c": [
+"<b>2.7.0</b> (18 novembre 2026, pour la v7) : l'édition <b>Service</b> entre dans le catalogue de Flash Firmware ; dans Apps, une application déplacée d'un emplacement à l'autre garde ses réglages (avec Fusion 7.0.0) ; ChannelBook est rangée dans Tools.",
+"<b>2.7.0</b> (18 ноября 2026, для v7): редакция <b>Service</b> входит в каталог Flash Firmware; в Apps приложение, перенесённое из одного слота в другой, сохраняет свои настройки (с Fusion 7.0.0); ChannelBook перенесён в Tools."
+],
+"a6e0ace1b338": [
+"F + 0 ; neuf favoris, appui long 1 à 9 pour enregistrer",
+"F + 0; девять избранных, долгое нажатие 1 - 9, чтобы сохранить"
+],
+"a6e283040a7b": [
+"Au lever et au coucher du Soleil, l'absorption de la couche D est faible alors que la F réfléchit encore : les liaisons longue distance sur 160 à 40 m sont à leur meilleur le long de cette ligne. Cartes en ligne de la ligne grise sur de nombreux sites radioamateur",
+"На рассвете и закате поглощение слоя D слабое, а F ещё отражает: дальние связи на 160 - 40 м лучше всего вдоль этой линии. Онлайн-карты серой линии есть на многих радиолюбительских сайтах"
+],
+"a6ede9c22348": [
+"Faire marcher la radio et ses accessoires quand le réseau électrique s'arrête",
+"Заставить рацию и её аксессуары работать, когда электросеть останавливается"
+],
+"a6f4dadbd9b0": [
+"Sonde M10, M20, RS41",
+"Sonde M10, M20, RS41"
+],
+"a6fa65921efe": [
+"taille maximale",
+"максимальный размер"
+],
+"a71b091bb22d": [
+"<b>Diodes, ponts, transistors</b> : multimètre en mode diode (fiche 61) ; note la référence et cherche la fiche technique.",
+"<b>Диоды, мосты, транзисторы</b>: мультиметр в режиме диода (лист 61); запиши обозначение и найди техническое описание."
+],
+"a72199390141": [
+"Non",
+"Нет"
+],
+"a73217d96141": [
+"Firmwares (Fusion, Service, Brass, Falcon, Sonic, GOGUFW)",
+"Прошивки (Fusion, Service, Brass, Falcon, Sonic, GOGUFW)"
+],
+"a736f532b0ff": [
+"Environ 45 à 50",
+"Примерно 45 - 50"
+],
+"a738f25078da": [
+"446,10625",
+"446,10625"
+],
+"a739464f9337": [
+"193 mm",
+"193 mm"
+],
+"a744f6e1307e": [
+"<b>Une correction par rapport au schéma d'origine.</b> Le schéma d'origine annonçait une radio « sans alimentation externe » avec un transistor : un transistor a besoin d'une pile pour amplifier. Sans pile, le montage s'arrête à la <b>radio à cristal</b> (antenne, L1, C1, D1 et un écouteur piézo ou à haute impédance) : plus faible, mais elle fonctionne avec le seul signal capté. Un casque de 8 à 32 Ω ne convient pas sur ce circuit : il faut un écouteur haute impédance, ou un petit transformateur d'adaptation.",
+"<b>Исправление по сравнению с оригинальной схемой.</b> Оригинальная схема объявляла радио «без внешнего питания» с транзистором: транзистору для усиления нужна батарейка. Без батарейки схема сводится к <b>детекторному приёмнику</b> (антенна, L1, C1, D1 и пьезо- или высокоомный наушник): слабее, но он работает только от пойманного сигнала. Наушники на 8 - 32 Ом к этой схеме не подходят: нужен высокоомный наушник или маленький согласующий трансформатор."
+],
+"a74502169408": [
+"<b>Long</b> : radio FM en marche / arrêt (sortie possible par EXIT). La réception FM s'arrête quand un signal arrive, et reprend 5 s après sa disparition ; PTT l'interrompt aussi. Commandes en radio FM : ▲/▼ canal ou fréquence ; F + 1 VFO / MR ; F + 3 recherche des stations (pause sur une émission, sans enregistrement ; ▲/▼ reprennent la recherche) ; M efface le canal (en MR), enregistre le canal (en VFO) ; F + 6 CAG (commande automatique de gain) en marche / arrêt. <b>F + très long</b> : réglage automatique du sous-ton de la dernière réception (A s'affiche).",
+"<b>Долго</b>: FM-радио вкл. / выкл. (выход возможен через EXIT). Приём FM останавливается, когда приходит сигнал, и возобновляется через 5 с после его исчезновения; PTT также его прерывает. Управление в FM-радио: ▲/▼ канал или частота; F + 1 VFO / MR; F + 3 поиск станций (пауза на передаче, без сохранения; ▲/▼ возобновляют поиск); M стирает канал (в MR), сохраняет канал (в VFO); F + 6 АРУ (автоматическая регулировка усиления) вкл. / выкл. <b>F + очень долго</b>: автоматическая настройка субтона последнего приёма (появляется A)."
+],
+"a74f34bf39bc": [
+"D'après le plan de bandes IARU région 2 (2020). Les segments sont des recommandations ; les règles nationales (FCC aux États-Unis, ISED au Canada...) prévalent.",
+"По плану диапазонов IARU региона 2 (2020). Сегменты являются рекомендациями; национальные правила (FCC в США, ISED в Канаде...) имеют приоритет."
+],
+"a751650deefe": [
+"-38",
+"-38"
+],
+"a75a7bb38b2a": [
+"Quel mode choisir",
+"Какой режим выбрать"
+],
+"a760641c6481": [
+"Environ 1 à 1,5 W (USB 5 V)",
+"Примерно 1 - 1,5 Вт (USB 5 В)"
+],
+"a7706c26fccc": [
+"Deux voies séparées : les canaux passent par CHIRP, le programme de la radio par UV Studio. La calibration reste propre à chaque radio.",
+"Два отдельных пути: каналы идут через CHIRP, программа рации — через UV Studio. Калибровка остаётся своей для каждой рации."
+],
+"a777602bd6d3": [
+"Remet tous les paramètres du spectre aux réglages d'usine.",
+"Возвращает все параметры спектра к заводским настройкам."
+],
+"a77835c029c3": [
+"Signe",
+"Знак"
+],
+"a778795bb625": [
+"POCSAG, messageurs, DAPNET",
+"POCSAG, пейджеры, DAPNET"
+],
+"a77cccf5d4bd": [
+"Messages METAR (observations) et parfois TAF (prévisions) d'une liste d'aéroports, lus en continu.",
+"Сообщения METAR (наблюдения) и иногда TAF (прогнозы) из списка аэропортов, читаемые непрерывно."
+],
+"a78255b17625": [
+"Voix et données militaires",
+"Военный голос и данные"
+],
+"a785b48d284d": [
+"Bandes marines HF (4, 6, 8, 12, 16, 22 MHz), autour des canaux NBDP ; devenu rare depuis les liaisons par satellite (Inmarsat-C, fiche 42)",
+"Морские HF-диапазоны (4, 6, 8, 12, 16, 22 МГц), вокруг каналов NBDP; стал редким с появлением спутниковой связи (Inmarsat-C, лист 42)"
+],
+"a785bdbf3c99": [
+"423",
+"423"
+],
+"a7866fe7dcac": [
+"518 · 490 · 4209,5 kHz",
+"518 · 490 · 4209,5 kHz"
+],
+"a78aa35b1855": [
+"Pose le disque au fond du tube, face laiton vers l'extérieur ; remplis de résine en plusieurs fois, sans bulles (une bulle d'air renvoie le son). Laisse durcir 24 h.",
+"Положи диск на дно трубы латунной стороной наружу; залей смолой в несколько приёмов, без пузырей (пузырь воздуха отражает звук). Дай затвердеть 24 ч."
+],
+"a797759bc478": [
+"Ondes courtes",
+"Короткие волны"
+],
+"a7a0693d4e0d": [
+"Image météo polaire : historique, NOAA 15, 18 et 19 ont été arrêtés en 2025 (plus d'APT à 137 MHz)",
+"Полярное метеоизображение: исторически, NOAA 15, 18 и 19 остановлены в 2025 (APT на 137 МГц больше нет)"
+],
+"a7aa383c4152": [
+"Appui court : entrée dans le menu ; appui court : sortie du point de menu avec confirmation ; appui long : mode modem (FONCTION D'ESSAI).",
+"Короткое нажатие: вход в меню; короткое нажатие: выход из пункта меню с подтверждением; долгое нажатие: режим модема (ТЕСТОВАЯ ФУНКЦИЯ)."
+],
+"a7b93d2128e8": [
+"Mode",
+"Mode"
+],
+"a7c39e00f9a1": [
+"<b>Message « Si4732 absent ! »</b> : vérifie l'alimentation 3,3 V, SDA, SCL et RST, puis les rappels I2C.",
+"<b>Сообщение «Si4732 absent !»</b>: проверь питание 3,3 В, SDA, SCL и RST, затем подтягивающие резисторы I2C."
+],
+"a7c4633d992e": [
+"10 kΩ",
+"10 kΩ"
+],
+"a7c7eb0dfe0f": [
+"2<super>16</super>",
+"2<super>16</super>"
+],
+"a7d2c653eb06": [
+"Environ 250 bits, avec plus d'informations (identifiant, position GNSS)",
+"Примерно 250 бит, с большей информацией (идентификатор, позиция GNSS)"
+],
+"a7de41ae65d7": [
+"Aiguille",
+"Стрелка"
+],
+"a7dfdb7e9230": [
+"Entre bateaux ; coordination SAR",
+"Между судами; координация SAR"
+],
+"a7e126a9540e": [
+"2,73 m",
+"2,73 m"
+],
+"a7e946e90e6a": [
+"2-Sauvegardes",
+"2-Резервные копии"
+],
+"a7ebb1abab8b": [
+"POCSAG et FLEX : bipeurs",
+"POCSAG и FLEX: пейджеры"
+],
+"a7ec7c47c6e7": [
+"<b>FKeys</b> : réattribue les touches longues et F+ de l'écran VFO",
+"<b>FKeys</b>: переназначает долгие клавиши и F+ экрана VFO"
+],
+"a7ee38bb7be4": [
+"K",
+"K"
+],
+"a7ee46915bfb": [
+"NAV : région (F : première ou dernière)",
+"NAV: регион (F: первый или последний)"
+],
+"a7fce3a4e25a": [
+"Norme",
+"Стандарт"
+],
+"a8052e69331a": [
+"50 318",
+"50 318"
+],
+"a8071f358fbd": [
+"États-Unis",
+"США"
+],
+"a808b80429f7": [
+"SetFnt (v7)",
+"SetFnt (v7)"
+],
+"a818d96a7dc2": [
+"Replié, sans l'antenne, les écrous et les vis, l'ensemble se présente ainsi :",
+"В сложенном виде без антенны, гаек и винтов конструкция будет такая:"
+],
+"a8193161b8e1": [
+"Chaleur du régulateur",
+"Нагрев стабилизатора"
+],
+"a8230d670233": [
+"40 kHz et 60 kHz",
+"40 кГц и 60 кГц"
+],
+"a82579bad338": [
+"Firmware d'origine (Quansheng)",
+"Оригинальная прошивка (Quansheng)"
+],
+"a8259cc5bec1": [
+"La fréquence en grand ; les codes DCS et CTCSS émis ou reçus en petit. RX indique le dernier canal reçu, RX> pendant une réception. En mode PTT Channel, TX montre le canal choisi, à changer avec les flèches dans les listes de scan sélectionnées. En mode PTT LastRx, TX montre le dernier canal reçu, prêt pour l'émission. TX+ ou TX− quand un décalage est utilisé ; TX> pendant l'émission avec le PTT.",
+"Частота крупным шрифтом; переданные или принятые коды DCS и CTCSS — мелким. RX показывает последний принятый канал, RX> — во время приёма. В режиме PTT Channel TX показывает выбранный канал, который меняют стрелками в выбранных списках сканирования. В режиме PTT LastRx TX показывает последний принятый канал, готовый к передаче. TX+ или TX−, когда используется сдвиг; TX> во время передачи с PTT."
+],
+"a825e279e804": [
+"SIDE1 / SIDE2 ou USB-C : manipulateur",
+"SIDE1 / SIDE2 или USB-C: ключ"
+],
+"a82b11fefe04": [
+"7000 - 7200 kHz",
+"7000 - 7200 kHz"
+],
+"a8328a38e012": [
+"Fait du canal mémoire affiché le canal prioritaire PRICH1 à PRICH4 (« CH PRI n »), ou le retire s'il l'est déjà.",
+"Делает показанный канал памяти приоритетным каналом PRICH1 - PRICH4 («CH PRI n») или убирает его, если он уже такой."
+],
+"a837a2ffca70": [
+"0 à 9 : saisir la fréquence ou le canal",
+"0 - 9: ввести частоту или канал"
+],
+"a84d7dbf30ef": [
+"Rappelle un favori (sans effet s'il est vide).",
+"Вызывает избранное (не действует, если оно пустое)."
+],
+"a84f56f2e6a7": [
+"Kenya",
+"Кения"
+],
+"a852b6ca8fc9": [
+"Notes personnelles (bandes ouvertes, heures, balises entendues)",
+"Личные заметки (открытые диапазоны, время, услышанные маяки)"
+],
+"a853336a77b8": [
+"Un firmware <b>v7</b> ne peut s'installer dans un emplacement multiboot que si le firmware principal est déjà en 7.0 ou plus : UV Studio le bloque et le signale.",
+"Прошивку <b>v7</b> можно установить в слот multiboot, только если главная прошивка уже 7.0 или новее: UV Studio блокирует это и сообщает."
+],
+"a85ae6afd9e9": [
+"37,5 kHz",
+"37,5 kHz"
+],
+"a85d36feedb3": [
+"Option : atténuateur de 6 dB en Π à l'entrée : 150 Ω vers la masse, 39 Ω en série, 150 Ω vers la masse",
+"Опционально: П-образный аттенюатор 6 дБ на входе: 150 Ом на массу, 39 Ом последовательно, 150 Ом на массу"
+],
+"a85df3bc07e5": [
+"6. T_DCS",
+"6. T_DCS"
+],
+"a85f2d02e23c": [
+"712",
+"712"
+],
+"a85ff01ebb86": [
+"4625 kHz, jour et nuit",
+"4625 кГц, днём и ночью"
+],
+"a86071ebbd6b": [
+"~2 dBi, ~2500 Ω au point d'alimentation",
+"~2 dBi, ~2500 Ом в точке питания"
+],
+"a87bd3a538ce": [
+"Cachalot",
+"Кашалот"
+],
+"a8887d4f4cdf": [
+"NOISE FIND 1.7",
+"NOISE FIND 1.7"
+],
+"a88ce032b782": [
+"Le firmware et le module gèrent les 1024 canaux mémoire de la radio. N'utilise pas un ancien module GOGUFW avec cette version : il pourrait ne pas comprendre les nouveaux champs d'actions de touches ou de canal et les écraser.",
+"Прошивка и модуль управляют 1024 каналами памяти рации. Не используй старый модуль GOGUFW с этой версией: он может не понять новых полей действий клавиш или канала и перезаписать их."
+],
+"a8979961ac05": [
+"Localizer (LOC)",
+"Localizer (LOC)"
+],
+"a89b3379ea23": [
+"CHU (Canada)",
+"CHU (Канада)"
+],
+"a89ed161e39a": [
+"23,1 cm",
+"23,1 cm"
+],
+"a89f562d49fa": [
+"F puis ◄ / ►",
+"F, затем ◄ / ►"
+],
+"a8a465513e85": [
+"Historique : elles commandaient l'émetteur à distance ; on les entend dans les archives et les films",
+"Исторически: они управляли передатчиком дистанционно; их слышно в архивах и фильмах"
+],
+"a8a99f863f8f": [
+"Verrouillage du clavier (SetLck : touches seules, ou touches + PTT).",
+"Блокировка клавиатуры (SetLck: только клавиши или клавиши + PTT)."
+],
+"a8b1b4b4bf93": [
+"Il exige un ton d'accès à l'émission",
+"Он требует тона доступа для передачи"
+],
+"a8b322ed6aa7": [
+"———•••  /  •—••—•  /  •————•  /  •——•—•",
+"———•••  /  •—••—•  /  •————•  /  •——•—•"
+],
+"a8b43ca43589": [
+"C0",
+"C0"
+],
+"a8bcbd782e05": [
+"ALE sur le waterfall (simulation, fiche 6) : huit tonalités de 750 à 2500 Hz, en rafales d'une à deux secondes.",
+"ALE в водопаде (моделирование, лист 6): восемь тонов от 750 до 2500 Гц, пакетами по одной - две секунды."
+],
+"a8c0f6a58288": [
+"GFSK",
+"GFSK"
+],
+"a8c58e3cbf14": [
+"Alimentation de PC, chargeurs",
+"Блоки питания ПК, зарядные устройства"
+],
+"a8cf51cfc172": [
+"L, bobine",
+"L, катушка"
 ]
 }
