@@ -34758,5 +34758,445 @@
 "c022204b0869": [
 "Grandes ondes (GO / LW)",
 "Длинные волны (ДВ / LW)"
+],
+"c028f0a571d8": [
+"Les deux parties de la « Iolka ».",
+"Две части «Ёлки»."
+],
+"c032adc1ff62": [
+"X",
+"X"
+],
+"c036f683ac5a": [
+"MMSI, 9 chiffres",
+"MMSI, 9 цифр"
+],
+"c03a0da35376": [
+"<font name=\"DVM\">0101</font>",
+"<font name=\"DVM\">0101</font>"
+],
+"c03dda2378a3": [
+"Condensateurs 1 µF, 100 µF, 10 nF",
+"Конденсаторы 1 мкФ, 100 мкФ, 10 нФ"
+],
+"c0454eac3f98": [
+"21,2",
+"21,2"
+],
+"c04cdc1cca2f": [
+"Autre projet utile : « wrc-morse-key-adapter » (GPL-3.0), adaptateur USB à Arduino pour manipulateur droit ou paddle.",
+"Ещё один полезный проект: «wrc-morse-key-adapter» (GPL-3.0), USB-переходник на Arduino для прямого ключа или paddle."
+],
+"c0521d9cfe96": [
+"AM : tops, heure annoncée en français et en anglais, code numérique en FSK",
+"AM: метки, время объявляется на французском и английском, цифровой код в FSK"
+],
+"c055ba4108b7": [
+"en BLU : USB / LSB",
+"в SSB: USB / LSB"
+],
+"c072cf72e103": [
+"<b>Couper un quart d'onde ou une ligne d'adaptation</b> : longueur = 75 × facteur / fréquence (MHz). Coupe un peu long, mesure, raccourcis.",
+"<b>Отрезать четверть волны или согласующую линию</b>: длина = 75 × коэффициент / частота (МГц). Отрежь чуть длиннее, измерь, укороти."
+],
+"c07e530bea1c": [
+"Un éclair émet surtout des ondes très basses, de l'ordre du kHz : c'est du son, mais sous forme d'onde radio. Une partie remonte le long des lignes du champ magnétique terrestre jusqu'à l'autre hémisphère ; d'autres sons naissent dans la magnétosphère elle-même. Il suffit de transformer l'onde en son : l'antenne va directement à l'entrée d'une carte son.",
+"Молния излучает в основном очень низкие волны, порядка кГц: это звук, но в виде радиоволны. Часть поднимается вдоль линий магнитного поля Земли к другому полушарию; другие звуки рождаются в самой магнитосфере. Достаточно превратить волну в звук: антенна идёт прямо на вход звуковой карты."
+],
+"c082fa447326": [
+"Monde (commune)",
+"Мир (общий)"
+],
+"c094d212e146": [
+"<a href=\"#8\" color=\"#1A5FB4\"><u>8</u></a>, <a href=\"#k03\" color=\"#1A5FB4\"><u>K03</u></a>",
+"<a href=\"#8\" color=\"#1A5FB4\"><u>8</u></a>, <a href=\"#k03\" color=\"#1A5FB4\"><u>K03</u></a>"
+],
+"c0976407cfdb": [
+"Calcul",
+"Расчёт"
+],
+"c09ba4b50bfb": [
+"16,0 cm ; 16 cm",
+"16,0 cm ; 16 cm"
+],
+"c0a6cd1eb17d": [
+"Lire les capteurs sans fil",
+"Читать беспроводные датчики"
+],
+"c0ad17d38f7e": [
+"EXIT : quitter",
+"EXIT: выйти"
+],
+"c0ad54504728": [
+"82 Hz",
+"82 Hz"
+],
+"c0ade3d83f81": [
+"spectre, Ultra Watch, 4000 canaux (fiche K12) ; V77 SPOC : balayage et décodage POCSAG",
+"спектр, Ultra Watch, 4000 каналов (лист K12); V77 SPOC: сканирование и декодирование POCSAG"
+],
+"c0bdb352e40c": [
+"* : effacer",
+"*: стереть"
+],
+"c0be0201afe7": [
+"Passe du mode MR au mode VFO et inversement.",
+"Переключает из режима MR в режим VFO и обратно."
+],
+"c0c05bca1894": [
+"<b>3.1. Combinaisons de service.</b> Mise en marche en tenant les touches :",
+"<b>3.1. Сервисные комбинации.</b> Включение с удержанием клавиш:"
+],
+"c0c30ba6d523": [
+"Mesure le niveau reçu en points S. Norme IARU : S9 = -73 dBm (50 µV sur 50 Ω) en HF, -93 dBm en VHF/UHF ; un point S = 6 dB ; au-dessus de S9, on compte en dB (S9 + 20 dB). Le S-mètre d'un portatif est souvent approximatif.",
+"Измеряет уровень приёма в баллах S. Стандарт IARU: S9 = -73 дБм (50 мкВ на 50 Ом) на HF, -93 дБм на VHF/UHF; один балл S = 6 дБ; выше S9 считают в дБ (S9 + 20 дБ). S-метр портативной рации часто приблизительный."
+],
+"c0d1e388af8e": [
+"CW 144,000-144,150 · SSB 144,150-144,400 · balises 144,400-144,491 · FM 145,200-145,5875 · relais 145,600-145,7875 · satellites 145,800-146,000",
+"CW 144,000-144,150 · SSB 144,150-144,400 · маяки 144,400-144,491 · FM 145,200-145,5875 · ретрансляторы 145,600-145,7875 · спутники 145,800-146,000"
+],
+"c0f471b2b2e5": [
+"Baudot (ITA2) : 5 bits, deux jeux de caractères (lettres LTRS et chiffres FIGS)",
+"Бодо (ITA2): 5 битов, два набора символов (буквы LTRS и цифры FIGS)"
+],
+"c0f8144a8903": [
+"0 = semi-duplex, autre valeur = duplex intégral",
+"0 = полудуплекс, другое значение = полный дуплекс"
+],
+"c0f8718633df": [
+"Protège le transistor de la surtension à la coupure",
+"Защищает транзистор от перенапряжения при выключении"
+],
+"c0f8e67b1cfc": [
+"Réglages de service des fonctions d'essai du firmware.",
+"Сервисные настройки тестовых функций прошивки."
+],
+"c1080eb78c32": [
+"chiffres",
+"цифры"
+],
+"c1083b1d98d2": [
+"Un signal très faible qui revient environ 2,5 s après l'émission, déformé par le Doppler et la libration",
+"Очень слабый сигнал, возвращающийся примерно через 2,5 с после передачи, искажённый Доплером и либрацией"
+],
+"c1145185bb22": [
+"SIDE2",
+"SIDE2"
+],
+"c114d3cafd51": [
+"CW USB (émission)",
+"CW USB (передача)"
+],
+"c115e1b4f4c6": [
+"<b>Micro après la modification</b> : le micro interne marche quand le paddle est débranché, mais le PTT d'un micro externe ne fonctionne plus, et les accessoires branchés sur la prise casque ne reçoivent plus le +5 V. Les modes vocaux (comme la FM) demandent que le paddle soit <b>débranché</b> de la prise, sinon le micro interne est déconnecté : débranche-le en phonie et rebranche-le pour la CW.",
+"<b>Микрофон после модификации</b>: внутренний микрофон работает, когда paddle отсоединён, но PTT внешнего микрофона больше не работает, а аксессуары, подключённые к гнезду наушников, больше не получают +5 В. Голосовые режимы (как FM) требуют, чтобы paddle был <b>отсоединён</b> от гнезда, иначе внутренний микрофон отключён: отсоединяй его для телефонии и подключай снова для CW."
+],
+"c11a17db0666": [
+"Exemple",
+"Пример"
+],
+"c11c424a6fcb": [
+"AM ou FM",
+"AM или FM"
+],
+"c11f067d7d48": [
+"<b>2.</b> Construis le VFO et écoute-le sur un récepteur de contrôle (ou mesure-le au fréquencemètre) : règle la plage avec C5 et le nombre de tours de L1.",
+"<b>2.</b> Собери VFO и послушай его на контрольном приёмнике (или измерь частотомером): настрой диапазон через C5 и количество витков L1."
+],
+"c12f8c9103b0": [
+"<b>Isolation</b> : papier isolant entre les cellules et le boîtier, cosses couvertes, aucun fil nu près des bornes.",
+"<b>Изоляция</b>: изоляционная бумага между элементами и корпусом, закрытые наконечники, никакого голого провода у клемм."
+],
+"c13168aedcdb": [
+"<a href=\"#diy16\" color=\"#1A5FB4\"><u>DIY16</u></a>, <a href=\"#diy17\" color=\"#1A5FB4\"><u>DIY17</u></a>",
+"<a href=\"#diy16\" color=\"#1A5FB4\"><u>DIY16</u></a>, <a href=\"#diy17\" color=\"#1A5FB4\"><u>DIY17</u></a>"
+],
+"c13841b39c7b": [
+"* · #",
+"* · #"
+],
+"c13c9aa653a8": [
+"Bluetooth : classique et basse consommation",
+"Bluetooth: классический и с низким энергопотреблением"
+],
+"c14b7d1ceb84": [
+"<b><font name=\"DVM\">&gt;</font></b> <font size=\"5.6\" color=\"#6B6B7B\">62</font>",
+"<b><font name=\"DVM\">&gt;</font></b> <font size=\"5.6\" color=\"#6B6B7B\">62</font>"
+],
+"c14b8bdcf82b": [
+"<font name=\"DVM\">S = /(A · B), /(A + B)</font>",
+"<font name=\"DVM\">S = /(A · B), /(A + B)</font>"
+],
+"c14ed0aec8d8": [
+"Probablement la plus simple",
+"Вероятно, самая простая"
+],
+"c14f1190c182": [
+"F + * ; demande la Search.app de la version",
+"F + *; требует Search.app соответствующей версии"
+],
+"c150a36f50ef": [
+"Pas de balayage.",
+"Без развёртки."
+],
+"c153ce4689d9": [
+"Détection des sous-tons, de la signalisation à touches (DTMF), de l'appel sélectif et des données FSK : c'est la base de l'écoute sélective et de plusieurs applications.",
+"Обнаружение субтонов, клавишной сигнализации (DTMF), избирательного вызова и данных FSK: это основа избирательного прослушивания и нескольких приложений."
+],
+"c157fc4f4800": [
+"Quel est le meilleur firmware ?",
+"Какая прошивка лучшая?"
+],
+"c15f1d559c8b": [
+"Si ça ne marche pas, essaie la polarité inversée (I)",
+"Если не работает, попробуй обратную полярность (I)"
+],
+"c15f7dbdd8e2": [
+"Onde de sol de jour, onde de ciel la nuit.",
+"Днём земная волна, ночью пространственная волна."
+],
+"c160c5231d87": [
+"Durée et luminosité du rétroéclairage",
+"Длительность и яркость подсветки"
+],
+"c1611494c058": [
+"Alertes DSC HF, portée mondiale (fiche 20)",
+"Тревоги DSC на HF, мировая дальность (лист 20)"
+],
+"c1677b917ca8": [
+"Ancien modèle, de moins en moins lancé",
+"Старая модель, её запускают всё реже"
+],
+"c167c20e950f": [
+"Configuration, calibration, logo, journaux et applications overlay (voir l'application Flash Map, fiche K16).",
+"Конфигурация, калибровка, логотип, журналы и приложения overlay (см. приложение Flash Map, лист K16)."
+],
+"c1765b873bf2": [
+"Tour / approche",
+"Вышка / подход"
+],
+"c18932b6f70a": [
+"Détecteurs",
+"Детекторы"
+],
+"c18babeb243d": [
+"2<super>20</super>",
+"2<super>20</super>"
+],
+"c18e62c42283": [
+"<b>Entrer</b> : F puis appui long sur 5, ou l'action CODE PRACTICE d'une touche latérale. Cela marche depuis n'importe quelle modulation : la radio passe en CW pour la séance et remet le mode du VFO en sortant.",
+"<b>Войти</b>: F, затем долгое нажатие 5, или действие CODE PRACTICE боковой клавиши. Это работает из любой модуляции: рация переходит в CW на время сеанса и возвращает режим VFO при выходе."
+],
+"c19168759234": [
+"Fréquences d'urgence",
+"Аварийные частоты"
+],
+"c191856b3d56": [
+"Durée maximale d'émission · alerte de fin",
+"Максимальная длительность передачи · сигнал завершения"
+],
+"c19b663d6496": [
+"Sous-ton numérique codé en émission : s'il est activé, la radio émet ce ton (en FM seulement).",
+"Цифровой кодированный субтон на передачу: если он включён, рация передаёт этот тон (только в FM)."
+],
+"c19e484334c2": [
+"Environ 10 m (classe 2)",
+"Примерно 10 м (класс 2)"
+],
+"c1a38b8a671f": [
+"226",
+"226"
+],
+"c1a50e529827": [
+"Les deux côtés du lien",
+"Две стороны связи"
+],
+"c1a93d7e529b": [
+"Radioralliement d'une balise de détresse",
+"Приводной сигнал аварийного маяка"
+],
+"c1aa04bf421e": [
+"172",
+"172"
+],
+"c1acae619841": [
+"déphaseur 90°",
+"фазовращатель 90°"
+],
+"c1b13a89757f": [
+"24. SList",
+"24. SList"
+],
+"c1ba0be75b83": [
+"Mémoire flash interne",
+"Внутренняя флеш-память"
+],
+"c1bc8f529c4b": [
+"Aviation civile : tours, approches, centres, ATIS",
+"Гражданская авиация: вышки, подходы, центры, ATIS"
+],
+"c1c1356b4f4e": [
+"QRS",
+"QRS"
+],
+"c1c989683ad4": [
+"Lame de mètre ruban ou ressort plat",
+"Рулеточное полотно или плоская пружина"
+],
+"c1d4b7a521c8": [
+"<b>Puissance</b> : un FT140 chauffe plus vite qu'un FT240. Pour l'écoute, tout convient ; en émission, fais un essai à faible puissance et touche le tore (fiche DIY02).",
+"<b>Мощность</b>: FT140 греется быстрее, чем FT240. Для прослушивания подходит любой; на передачу сделай пробу на малой мощности и потрогай тороид (лист DIY02)."
+],
+"c1dfd96eea8c": [
+"6",
+"6"
+],
+"c1e292880517": [
+"N = √(L (nH) / AL)",
+"N = √(L (nH) / AL)"
+],
+"c1e42131314e": [
+"compare avec un multimètre",
+"сравни с мультиметром"
+],
+"c1e65da7787c": [
+"QSP",
+"QSP"
+],
+"c1eac77ce399": [
+"<b>Le signal.</b> En AM, un signal à 30 Hz qui dépend de la direction, une sous-porteuse à 9960 Hz modulée en fréquence à 30 Hz (la référence), et l'indicatif Morse sur 1020 Hz. <b>Waterfall.</b> Dans le son démodulé : un ronflement grave à 30 Hz, un trait large vers 10 kHz qui ondule, et l'indicatif de temps en temps (fiche 18).",
+"<b>Сигнал.</b> В AM — сигнал 30 Гц, зависящий от направления, поднесущая 9960 Гц, частотно модулированная на 30 Гц (опорная), и позывной морзянкой на 1020 Гц. <b>Водопад.</b> В демодулированном звуке: низкое гудение на 30 Гц, широкая волнистая чёрточка около 10 кГц и время от времени позывной (лист 18)."
+],
+"c1f9b466b5af": [
+"Touches latérales, programmables.",
+"Боковые клавиши, программируемые."
+],
+"c2067e37444a": [
+"121,5",
+"121,5"
+],
+"c220ccf8f3f9": [
+"manipulateur droit (STRAIGHT)",
+"прямой ключ (STRAIGHT)"
+],
+"c224f509750e": [
+"À 1 A, le pont dissipe 1,4 W",
+"При 1 А мост рассеивает 1,4 Вт"
+],
+"c225719b1c20": [
+"2,47 m",
+"2,47 m"
+],
+"c228b8b46df8": [
+"243,000 MHz",
+"243,000 MHz"
+],
+"c22b9b82f1c9": [
+"<b>Courbe.</b> La porteuse est allumée et éteinte : des traits et des points. <b>Waterfall.</b> Un trait très fin qui s'interrompt au rythme du Morse ; un bip à l'oreille. Ici « CQ » (fiche 51).",
+"<b>Кривая.</b> Несущая включается и выключается: тире и точки. <b>Водопад.</b> Очень тонкая чёрточка, прерывающаяся в ритме морзянки; на слух — бип. Здесь «CQ» (лист 51)."
+],
+"c23e01227277": [
+"Depuis une version 5.x, la mise à jour <b>efface les canaux de la radio Si4732</b> : ils sont rangés ailleurs en mémoire. Note-les avant.",
+"Если обновляться с версии 5.x, обновление <b>стирает каналы радио Si4732</b>: они хранятся в другом месте памяти. Запиши их заранее."
+],
+"c2437b0d7fe1": [
+"octogone soudé au bout des rayons, légèrement tendu",
+"восьмиугольник, припаянный к концам спиц, слегка натянутый"
+],
+"c24b5a49cfc3": [
+"Selon le modèle et la charge",
+"В зависимости от модели и нагрузки"
+],
+"c24f0536bf8d": [
+"Deux émetteurs : Fukushima (40 kHz) et Kyushu (60 kHz).",
+"Два передатчика: Фукусима (40 кГц) и Кюсю (60 кГц)."
+],
+"c251b6367971": [
+"Modulation (FM, AM, NFM), pas, saut au balayage, puissance",
+"Модуляция (FM, AM, NFM), шаг, пропуск при сканировании, мощность"
+],
+"c25564263f45": [
+"une fenêtre claire « émission bloquée » qui indique la cause : No FSK, fréquence, modulation, configuration ou batterie.",
+"чёткое окно «передача заблокирована», указывающее причину: No FSK, частота, модуляция, конфигурация или батарея."
+],
+"c259b88f3914": [
+"Où l'entendre (USB)",
+"Где слушать (USB)"
+],
+"c25c51be0e78": [
+"≈ 3λ/4 au total",
+"≈ 3λ/4 всего"
+],
+"c25d26e1f194": [
+"OFDM, DSSS (étalement de spectre)",
+"OFDM, DSSS (расширение спектра)"
+],
+"c25e85433ba7": [
+"-88",
+"-88"
+],
+"c261957fcdc2": [
+"DX",
+"DX"
+],
+"c269a0da2dc2": [
+"Bandes radioamateur, HF utilitaire (fiche 33)",
+"Любительские диапазоны, служебный HF (лист 33)"
+],
+"c26f96d192a0": [
+"Verticale : brin ; radiaux",
+"Вертикальная: штырь; радиалы"
+],
+"c274887b6730": [
+"Capteurs de pression des pneus Vauxhall, Opel, Saab, et BMW / Mini à capteur Schrader, sur 433,92 MHz. Réception seule.",
+"Датчики давления шин Vauxhall, Opel, Saab и BMW / Mini с датчиком Schrader на 433,92 МГц. Только приём."
+],
+"c2760ee848bb": [
+"1446",
+"1446"
+],
+"c27c3a4c212d": [
+"Une seule entrée ; le petit rond sur un symbole veut dire « inversé »",
+"Один вход; маленький кружок на символе означает «инвертированный»"
+],
+"c27eac911b7d": [
+"0 / FM long",
+"0 / долгое FM"
+],
+"c28097ad29ab": [
+"331",
+"331"
+],
+"c28dc1fe18f7": [
+"1358",
+"1358"
+],
+"c2a89133078a": [
+"Pont tout fait 4 A, ou 4 × 1N5408",
+"Готовый мост на 4 А или 4 × 1N5408"
+],
+"c2b26ef8d5e0": [
+"Pertes du pont",
+"Потери моста"
+],
+"c2b295c9d5fa": [
+"<b>Conseils.</b> Avant d'essayer un nouveau firmware, copie celui qui te convient dans l'un des emplacements 1 à 4 : tu pourras toujours y revenir. Sauvegarde les données de calibration de la radio avant de commencer (voir « Télécharger et flasher »).",
+"<b>Советы.</b> Прежде чем пробовать новую прошивку, скопируй ту, что тебе подходит, в один из слотов 1 - 4: к ней всегда можно будет вернуться. Сохрани данные калибровки рации перед началом (см. «Скачать и прошить»)."
+],
+"c2b3e9ee75b8": [
+"Bosses larges en HF et VHF",
+"Широкие горбы на HF и VHF"
+],
+"c2b6b521a777": [
+"POWER",
+"POWER"
+],
+"c2c53d669482": [
+"T",
+"T"
+],
+"c2c5747ad02f": [
+"Générique",
+"Общий"
 ]
 }
