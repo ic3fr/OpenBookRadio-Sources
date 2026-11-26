@@ -1758,5 +1758,445 @@
 "09dc433aee00": [
 "433,775 MHz",
 "433,775 MHz"
+],
+"09e871c98fef": [
+"Images",
+"Изображение"
+],
+"09e8c25cfcc1": [
+"RxMode",
+"RxMode"
+],
+"09edeea167a1": [
+"10 kΩ et 100 µF : τ = 1 s",
+"10 кОм и 100 мкФ: τ = 1 с"
+],
+"09ee57d537a4": [
+"Suppression du bruit en fin d'émission : au relâchement du PTT, une courte tonalité de 55 Hz demande aux autres radios de couper le son.",
+"Подавление шума в конце передачи: когда отпускаешь PTT, короткий тон 55 Гц просит другие рации выключить звук."
+],
+"09f86069e1e6": [
+"300 kHz - 3 MHz",
+"300 kHz - 3 MHz"
+],
+"09fa97c573f4": [
+"3 spires et 21 spires (rapport 1:7). Primaire : 7,96 µH, X = 350 Ω à 7 MHz",
+"3 витка и 21 виток (соотношение 1:7). Первичная обмотка: 7,96 мкГн, X = 350 Ом на 7 МГц"
+],
+"09fb6aaba794": [
+"Orange",
+"Orange"
+],
+"09ffce442c51": [
+"R3",
+"R3"
+],
+"0a0654c461c9": [
+"La radio n'a pas de TNC intégré (hors applications KISS TNC et APRS de Fusion). Pour l'APRS, branche sa sortie audio sur un TNC : un boîtier, ou Direwolf sur un ordinateur (fiche 3).",
+"В рации нет встроенного TNC (кроме приложений KISS TNC и APRS в Fusion). Для APRS подключи её аудиовыход к TNC: отдельному блоку или Direwolf на компьютере (лист 3)."
+],
+"0a09d018aef3": [
+"Potentiomètres",
+"Потенциометры"
+],
+"0a0ad7ceeb0a": [
+"NAV : défile (maintenu : répète)",
+"NAV: прокручивает (удержание: повторяет)"
+],
+"0a0c18473107": [
+"CW, numérique et phonie sur la plage étroite",
+"CW, цифровые режимы и телефония на узком диапазоне"
+],
+"0a13be0c1d6c": [
+"Search Tone",
+"Search Tone"
+],
+"0a14d9e3d453": [
+"<b>Réflecteur</b> : perce ou fraise la bague (8 fentes pour les rayons, qui pivotent de 90° pour se replier le long du boom). Lime une petite gorge à 1 ou 2 mm du bout de chaque rayon, étame-la à l'acide phosphorique, puis soude le fil en octogone, côtés égaux et un peu tendus (côté = 0,383 × DR). <b>Rince le flux</b> et vernis les soudures : sinon la corrosion ronge le fil en quelques sorties.",
+"<b>Рефлектор</b>: просверли или отфрезеруй кольцо (8 прорезей для спиц, которые поворачиваются на 90°, чтобы сложиться вдоль бума). Пропили небольшую канавку в 1 - 2 мм от конца каждой спицы, залуди её с ортофосфорной кислотой, затем припаяй провод восьмиугольником, с равными сторонами и слегка натянутый (сторона = 0,383 × DR). <b>Смой флюс</b> и покрой пайку лаком: иначе коррозия разъест провод за несколько выездов."
+],
+"0a25135c2641": [
+"Transformateur 12 V : 12 × 1,41 - 1,4 = 15,6 V ; 15 V : 19,8 V",
+"Трансформатор 12 В: 12 × 1,41 - 1,4 = 15,6 В; 15 В: 19,8 В"
+],
+"0a2635aa437e": [
+"Long 9",
+"Long 9"
+],
+"0a2836ae3d29": [
+"Une antenne émet et reçoit de la même manière (<b>réciprocité</b>) : une bonne antenne d'émission est aussi une bonne antenne d'écoute.",
+"Антенна передаёт и принимает одинаково (<b>взаимность</b>): хорошая передающая антенна — это и хорошая антенна для прослушивания."
+],
+"0a2888da0be8": [
+"Auteurs",
+"Авторы"
+],
+"0a2f2bac13df": [
+"commande automatique de gain",
+"автоматическая регулировка усиления"
+],
+"0a34257853a5": [
+"Traduction française réalisée pour ce guide, fidèle au texte d'origine. Les noms de touches, de menus et les messages de l'écran restent en anglais, comme sur la radio. En cas de doute, le texte d'origine fait foi.",
+"Русский перевод, выполненный для этого руководства, верный оригинальному тексту. Названия клавиш, меню и сообщения на экране остаются на английском, как на рации. В случае сомнений приоритет имеет оригинальный текст."
+],
+"0a3d455f293e": [
+"<font size=\"6\">GS</font> <font size=\"5.6\" color=\"#6B6B7B\">29</font>",
+"<font size=\"6\">GS</font> <font size=\"5.6\" color=\"#6B6B7B\">29</font>"
+],
+"0a3fc8f3ff9a": [
+"Exemple illustratif, valeurs inventées : altitude en mètres, vitesse verticale en m/s, température en °C.",
+"Иллюстративный пример, вымышленные значения: высота в метрах, вертикальная скорость в м/с, температура в °C."
+],
+"0a487e842030": [
+"Clairances de départ (PDC) et messages liés au contrôle aérien",
+"Разрешения на вылет (PDC) и сообщения, связанные с управлением воздушным движением"
+],
+"0a49a5ac0769": [
+"28 074",
+"28 074"
+],
+"0a4f5130c6ab": [
+"GSMd",
+"GSMd"
+],
+"0a52402b1179": [
+"Appréciation",
+"Оценка"
+],
+"0a53e5a7f3be": [
+"Manipulateur iambic, entraînement, RIT / XIT",
+"Ямбический манипулятор, тренировка, RIT / XIT"
+],
+"0a57cb53ba59": [
+"28",
+"28"
+],
+"0a62eb45eb2b": [
+"Quand le VFO d'émission est en CW, la barre d'état en haut de l'écran affiche l'entrée du manipulateur en cours (CWkin), en deux ou trois lettres. Elle est à la place où F4HWN affiche le mode PTT, qui ne sert pas en CW. La première lettre est l'entrée, la deuxième <b>H</b> pour manipulateur droit (handkey) ou <b>I</b> pour iambique, et une troisième lettre <b>R</b> indique un paddle inversé.",
+"Когда VFO передачи в CW, строка состояния вверху экрана показывает текущий вход манипулятора (CWkin) двумя или тремя буквами. Он стоит там, где F4HWN показывает режим PTT, который в CW не нужен. Первая буква — вход, вторая <b>H</b> для прямого ключа (handkey) или <b>I</b> для ямбического, а третья буква <b>R</b> указывает на инвертированный paddle."
+],
+"0a68cde88ab3": [
+"Câblage du câble USB-C vers TRS (schéma du manuel d'origine). Voir aussi la fiche DIY18.",
+"Распайка кабеля USB-C – TRS (схема из оригинального руководства). См. также лист DIY18."
+],
+"0a6c68d07fb0": [
+"Quel est ce symbole S qui s'allume de temps en temps en haut à gauche ?",
+"Что это за символ S, который время от времени загорается вверху слева?"
+],
+"0a6f84979fd1": [
+"github.com/fagci/k1-fw ; pack de Dim0s (HAWK)",
+"github.com/fagci/k1-fw; пакет Dim0s (HAWK)"
+],
+"0a707c080b22": [
+"<b>⚠ Installation de la V2.0B ⚠</b>",
+"<b>⚠ Установка V2.0B ⚠</b>"
+],
+"0a7c6173dd8b": [
+"69,3 cm",
+"69,3 cm"
+],
+"0a82c050c180": [
+"FOLLOW et SWEEP",
+"FOLLOW и SWEEP"
+],
+"0a855c615d16": [
+"L'aiguille indique où se trouve la trajectoire à suivre : elle « va vers l'axe ». Voler vers l'aiguille ramène l'avion sur le faisceau.",
+"Стрелка показывает, где лежит траектория, которой надо держаться: она «указывает на ось». Полёт в сторону стрелки возвращает самолёт на луч."
+],
+"0a884148725c": [
+"Publie sur MQTT (Home Assistant, Node-RED)",
+"Публикует в MQTT (Home Assistant, Node-RED)"
+],
+"0a937da9f659": [
+"1.7.0 · dans le pack depuis le 31 octobre 2026",
+"1.7.0 · в пакете с 31 октября 2026"
+],
+"0a93c23647da": [
+"manuel 21.08.2026, traduit",
+"руководство от 21.08.2026, переведённое"
+],
+"0a994d954874": [
+"-75",
+"-75"
+],
+"0a9f55aba9a9": [
+"24 906",
+"24 906"
+],
+"0a9f8683d95a": [
+"2 : efface (AM, fréquence ACARS locale)",
+"2: стирает (AM, местная частота ACARS)"
+],
+"0aa0d7f7c8e7": [
+"plan à régler",
+"план для настройки"
+],
+"0aac951d6c93": [
+"Asie du Sud-Est",
+"Юго-Восточная Азия"
+],
+"0ab63db851ea": [
+"Fréquence décalée",
+"Сдвинутая частота"
+],
+"0ab8318acaf6": [
+"!",
+"!"
+],
+"0ab9f4adfe51": [
+"RWM",
+"RWM"
+],
+"0ac1346473ed": [
+"<font name=\"DVM\">S = A + B, A | B</font>",
+"<font name=\"DVM\">S = A + B, A | B</font>"
+],
+"0ac2f135ff41": [
+"Ignore la dernière information",
+"Игнорировать последнюю информацию"
+],
+"0ac3f7f1e3cd": [
+"<b>HF</b> : USB ou LSB, tons à 1615 et 1785 Hz (centre vers 1700 Hz). La fréquence exacte du dial se règle 1700 Hz sous la porteuse indiquée, en USB.",
+"<b>HF</b>: USB или LSB, тоны 1615 и 1785 Гц (центр около 1700 Гц). Точную частоту шкалы устанавливают на 1700 Гц ниже указанной несущей, в USB."
+],
+"0acd9a231404": [
+"Manuels et tutoriels : M01 à M07",
+"Руководства и туториалы: M01 - M07"
+],
+"0ada3a647c44": [
+"Appuie de nouveau sur <b>PTT</b> pour ouvrir le canal MR enregistré ou transférer un pic VFO dans le VFO actif ; cela n'émet pas.",
+"Нажми <b>PTT</b> ещё раз, чтобы открыть сохранённый канал MR или перенести пик VFO в активный VFO; это не включает передачу."
+],
+"0addac634502": [
+"2 / 8 : inclinaison",
+"2 / 8: наклон"
+],
+"0ade7c2cf97f": [
+"9",
+"9"
+],
+"0ae302fdaee2": [
+"github.com/pu2clr/SI4735",
+"github.com/pu2clr/SI4735"
+],
+"0ae34b84a56c": [
+"La colonne « Pour l'écoute » donne un point de départ, pas une règle. Les réglages notés <b>v7</b> sont apparus avec la version 7.0.0 (18 novembre 2026).",
+"Столбец «Для прослушивания» даёт отправную точку, а не правило. Настройки с пометкой <b>v7</b> появились в версии 7.0.0 (18 ноября 2026)."
+],
+"0ae7af01bb68": [
+"<b>Slot multiboot</b> : démarrer sur F4HWN (ou un firmware multiboot compatible UV Studio), supprimer l'ancien slot Falcon s'il y en a un, installer Falcon sur un slot libre (ou le même), éteindre, démarrer sur Falcon et attendre la fin de l'installation automatique.",
+"<b>Слот multiboot</b>: загрузиться в F4HWN (или совместимую с UV Studio прошивку multiboot), удалить старый слот Falcon, если он есть, установить Falcon в свободный слот (или тот же), выключить, загрузиться в Falcon и дождаться завершения автоматической установки."
+],
+"0aeca667a829": [
+"Sortie sans continu vers l'entrée micro ou ligne de l'enregistreur",
+"Выход без постоянной составляющей на микрофонный или линейный вход рекордера"
+],
+"0af2c31129ff": [
+"Choisir son récepteur",
+"Выбор приёмника"
+],
+"0af684a572c7": [
+"Deux autres voies : l'ADRASEC et la VHF marine",
+"Ещё два пути: ADRASEC (во Франции) и морской VHF"
+],
+"0af7af1af980": [
+"dBm",
+"dBm"
+],
+"0b0d0b2c34b8": [
+"(MR et VFO) Change le pas.",
+"(MR и VFO) Меняет шаг."
+],
+"0b142e661bdd": [
+"Longueur du trait du PROPER ROGER, en points ; la radio l'affiche « Dah » et un nombre. 3 envoie un R simple.",
+"Длина тире PROPER ROGER, в точках; рация показывает «Dah» и число. 3 отправляет простое R."
+],
+"0b18b40689ce": [
+"18/12",
+"18/12"
+],
+"0b1a67a26d26": [
+"•———",
+"•———"
+],
+"0b1b7ab9e885": [
+"<b>Énergie par jour</b> ≈ puissance du panneau × heures équivalentes de plein soleil × 0,6 (pertes). En hiver sous nos latitudes, compte quelques heures équivalentes seulement, et moins par temps couvert.",
+"<b>Энергия за день</b> ≈ мощность панели × эквивалентные часы полного солнца × 0,6 (потери). Зимой в наших широтах рассчитывай лишь на несколько эквивалентных часов, а в пасмурную погоду ещё меньше."
+],
+"0b2cc8be8ba6": [
+"Surveiller une fréquence (groupe Monitor)",
+"Следить за частотой (группа Monitor)"
+],
+"0b31f0983427": [
+"Condensateurs : céramique NP0 / C0G, valeur normalisée la plus proche (ou deux en parallèle). Fil de 0,5 mm ; écarter ou serrer les spires règle L de quelques pourcents.",
+"Конденсаторы: керамические NP0 / C0G, ближайший стандартный номинал (или два параллельно). Провод 0,5 мм; раздвигая или сжимая витки, меняют L на несколько процентов."
+],
+"0b32998e1da2": [
+"14,08 m",
+"14,08 m"
+],
+"0b37666a27e0": [
+"CW et modes lents (WSPR, QRSS)",
+"CW и медленные режимы (WSPR, QRSS)"
+],
+"0b40353217e0": [
+"Venezuela (arrêtée)",
+"Венесуэла (прекращено)"
+],
+"0b4129630120": [
+"Un mauvais fichier peut bloquer la radio ; elle se récupère en général en mode DFU (fiche K03)",
+"Неправильный файл может заблокировать рацию; обычно её восстанавливают в режиме DFU (лист K03)"
+],
+"0b431c3c3e84": [
+"Si tu entends une vraie détresse",
+"Если ты слышишь настоящий сигнал бедствия"
+],
+"0b52553084a0": [
+"Puissance : dB = 10 log (P2 / P1)",
+"Мощность: дБ = 10 log (P2 / P1)"
+],
+"0b71ba76df24": [
+"100 bd, 170 Hz (SITOR-B)",
+"100 bd, 170 Hz (SITOR-B)"
+],
+"0b81115cbb55": [
+"Boîtier Bluetooth, sur la sortie audio d'une radio portative",
+"Bluetooth-модуль на аудиовыходе портативной рации"
+],
+"0b8232dd45d7": [
+"Ronronnement doux, trace très fine dans la cascade ; variantes PSK63, PSK125, PSKxxxR (avec FEC)",
+"Мягкое мурлыканье, очень тонкий след в водопаде; варианты PSK63, PSK125, PSKxxxR (с FEC)"
+],
+"0b8cfefe26b1": [
+"Celui qui répond le mieux à tes besoins.",
+"Тот, который лучше всего отвечает твоим потребностям."
+],
+"0b902f503aa6": [
+"La pièce de l'antenne la plus « difficile » à préparer et à réaliser est, aussi étrange que cela paraisse, le réflecteur avec son ensemble de pliage. Les opérations qui le concernent doivent donc être décrites en détail, en deux variantes (avec et sans fraisage), ainsi que l'opération assez laborieuse qui consiste à retirer les nervures de fixation des profilés de seuil, les futurs vibrateurs. Pendant ce temps, on peut commander sur Internet les consommables nécessaires (liens plus haut) et imprimer en 3D les pièces nécessaires (liste et lien vers le paquet de fichiers STL ci-dessous).",
+"Самой «сложной» в подготовке и изготовлении деталью антенны, как ни странно это звучит, является рефлектор с узлом складывания. Поэтому операции с ним нужно описать подробно, в двух вариантах (с фрезеровкой и без), а также довольно трудоёмкую операцию срезания крепёжных рёбер пороговых профилей, будущих вибраторов. Тем временем можно заказать в Интернете нужные расходные материалы (ссылки выше) и напечатать на 3D-принтере нужные детали (список и ссылка на пакет STL-файлов ниже)."
+],
+"0b92db7c3727": [
+"le canal à ne pas manquer",
+"канал, который нельзя пропустить"
+],
+"0b92f3fa873c": [
+"Dessiner une image dans le spectre : principe, calculs, réception",
+"Нарисовать изображение в спектре: принцип, расчёты, приём"
+],
+"0b93d2dcb59f": [
+"Où sont les signaux",
+"Где искать сигналы"
+],
+"0b95a11a4c11": [
+"Le microcontrôleur PY32F071 : le cerveau de la radio",
+"Микроконтроллер PY32F071: мозг рации"
+],
+"0bb18642b70b": [
+"Usage",
+"Использование"
+],
+"0bbfb4ee9ae2": [
+"Montre l'audio démodulé en spectre ou en sonagramme (fiche 43)",
+"Показывает демодулированный звук в виде спектра или сонограммы (лист 43)"
+],
+"0bd068cd49d0": [
+"Brass (ex-NR7Y CW)<br/>fiche K14",
+"Brass (бывший NR7Y CW)<br/>лист K14"
+],
+"0bd78deb6544": [
+"auteur russe OURO (igimalek, chaîne YouTube IMOUROBOROS) ; jugés dépassés par l'auteur, KA50 et KA52 sont passés dans les archives de Dim0s (github.com/Dim0s/Archive) le 13 novembre 2026 ; KA52 : sources publiques sur github.com/igimalek/FW-KA52-K1-K5V3 (en-têtes Apache 2.0 de Dual Tachyon, OneOfEleven, F4HWN, muzkr ; pas de fichier LICENSE à la racine), dernière mise à jour en avril 2026 ; spectre rapide sur plages, listes et plusieurs bandes, bandes nommées, module CHIRP",
+"русский автор OURO (igimalek, YouTube-канал IMOUROBOROS); автор считает их устаревшими, KA50 и KA52 перенесены в архив Dim0s (github.com/Dim0s/Archive) 13 ноября 2026; KA52: публичные исходники на github.com/igimalek/FW-KA52-K1-K5V3 (заголовки Apache 2.0 от Dual Tachyon, OneOfEleven, F4HWN, muzkr; файла LICENSE в корне нет), последнее обновление в апреле 2026; быстрый спектр на диапазонах, списках и нескольких полосах, именованные диапазоны, модуль CHIRP"
+],
+"0bd7bbb1db0a": [
+"Livre et annexes",
+"Книга и приложения"
+],
+"0bd8930387f5": [
+"Équipement",
+"Оборудование"
+],
+"0bd9d088f547": [
+"•————",
+"•————"
+],
+"0be1bb97af64": [
+"relais DMR, D-STAR et Fusion, souvent reliés à Internet ; listes des relais sur les sites des associations (REF en France)",
+"ретрансляторы DMR, D-STAR и Fusion, часто связанные с Интернетом; списки ретрансляторов на сайтах ассоциаций (REF во Франции)"
+],
+"0be39d49955f": [
+"au goût ; un aperçu s'affiche",
+"по вкусу; показывается предпросмотр"
+],
+"0be59a830d8e": [
+"Brins en laiton Ø 2 mm",
+"Латунные стержни Ø 2 мм"
+],
+"0bfae31d5f2c": [
+"La modulation : MSK sur sous-porteuse",
+"Модуляция: MSK на поднесущей"
+],
+"0bfc5065b042": [
+"<b>Le signal.</b> Une station militaire russe qui émet depuis des décennies un bourdonnement rauque d'environ 1,2 s, répété environ 25 fois par minute (un toutes les 2,2 à 2,5 s), parfois interrompu par un message vocal. Derrière, on entend parfois la salle : le micro est ouvert. <b>Waterfall.</b> À chaque bourdonnement, un bloc de raies verticales très serrées (harmoniques espacées d'environ 32 Hz) qui montent bien au-delà de 3 kHz, avec une hauteur qui monte un peu ; entre deux, seulement du souffle et du fading. Un faible signal Morse, vers 3,1 kHz, transparaît souvent. Sur 4625 kHz en USB (fiche 44).",
+"<b>Сигнал.</b> Российская военная станция, которая десятилетиями передаёт хриплое гудение длительностью около 1,2 с, повторяющееся примерно 25 раз в минуту (раз в 2,2 - 2,5 с), иногда прерываемое голосовым сообщением. Позади иногда слышно помещение: микрофон открыт. <b>Водопад.</b> На каждом гудении — блок очень плотных вертикальных линий (гармоники с шагом около 32 Гц), которые поднимаются далеко за 3 кГц, с высотой тона, слегка растущей; между ними лишь шум и замирания. Часто проступает слабый сигнал Морзе, около 3,1 кГц. На 4625 кГц в USB (лист 44)."
+],
+"0bff65dcd14e": [
+"6,25 kHz",
+"6,25 kHz"
+],
+"0c05d2d0ee93": [
+"La clé numérise la bande et envoie le signal brut (IQ) à rtl_433, qui détecte les impulsions, démodule, découpe les trames et les confronte à chaque décodeur. La plupart vérifient une somme de contrôle avant de publier. Antenne quart d'onde : tailles dans la fiche 1.",
+"Донгл оцифровывает полосу и отправляет сырой сигнал (IQ) в rtl_433, который обнаруживает импульсы, демодулирует, разрезает кадры и проверяет их каждым декодером. Большинство проверяют контрольную сумму перед публикацией. Четвертьволновая антенна: размеры на листе 1."
+],
+"0c0aa3506819": [
+"600 mm",
+"600 mm"
+],
+"0c0c1ea88b05": [
+"Porteuse coupée chaque seconde, code proche de DCF77",
+"Несущая выключается каждую секунду, код близок к DCF77"
+],
+"0c0f59a206ba": [
+"Avec le saut de fréquence, les trames de l'autre bande passent inaperçues : une clé par bande est plus fiable.",
+"При скачках частоты кадры другого диапазона проходят незамеченными: отдельный донгл на каждый диапазон надёжнее."
+],
+"0c1415bb6a56": [
+"il tourne en boucle selon la SList choisie ;",
+"он работает по кругу в соответствии с выбранным SList;"
+],
+"0c166bed38b6": [
+"QRSS (Morse très lent)",
+"QRSS (очень медленная морзянка)"
+],
+"0c1caea323be": [
+"bande ISM : 2400 - 2483,5 MHz",
+"диапазон ISM: 2400 - 2483,5 МГц"
+],
+"0c2241744078": [
+"Règle la vitesse (10 à 45 mots par minute) ; enregistrée comme CWwpm à la sortie si elle a changé.",
+"Задаёт скорость (10 - 45 слов в минуту); сохраняется как CWwpm при выходе, если изменилась."
+],
+"0c3070a82739": [
+"Dans le schéma 1, C est réglée sur 123,0 Hz : elle ne s'ouvre jamais sur A. Dans le schéma 2, A tape 2 0 2 # : seule B se reconnaît et répond ; C, qui porte l'identifiant 303, ne réagit pas.",
+"На схеме 1 C настроена на 123,0 Гц: она никогда не открывается на A. На схеме 2 A набирает 2 0 2 #: только B узнаёт себя и отвечает; C с идентификатором 303 не реагирует."
+],
+"0c3d7a19ac7c": [
+"SQ",
+"SQ"
+],
+"0c452ec163ae": [
+"<b>Recevoir</b> : flmsg ouvre le formulaire et dit s'il est complet (somme de contrôle). Un message incomplet se redemande.",
+"<b>Приём</b>: flmsg открывает форму и сообщает, полная ли она (контрольная сумма). Неполное сообщение запрашивают повторно."
+],
+"0c4c7730b47a": [
+"d (km) = 4,12 × (√h1 + √h2), h en mètres",
+"d (км) = 4,12 × (√h1 + √h2), h в метрах"
+],
+"0c506311325b": [
+"CAT IIIA",
+"CAT IIIA"
+],
+"0c54e3141d04": [
+"Coupe la désaccentuation à la réception.",
+"Отключает коррекцию предыскажений на приёме."
 ]
 }
