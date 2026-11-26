@@ -20678,5 +20678,445 @@
 "725d2fdac917": [
 "Détresse",
 "Бедствие"
+],
+"72614e8d5392": [
+"13. Remets les deux vis.",
+"13. Поставь оба винта на место."
+],
+"7261c4a27eea": [
+"OACI",
+"OACI"
+],
+"726ecd2b9ebf": [
+"FT37-43 ou équivalent",
+"FT37-43 или аналог"
+],
+"72750030688c": [
+"15 : les 8 du BK1080, un fil de détection du PTT, un fil de sortie de données, l'entrée audio, la détection du squelch, une masse",
+"15: 8 от BK1080, провод обнаружения PTT, провод выхода данных, аудиовход, обнаружение squelch, масса"
+],
+"727be0007c88": [
+"<b>En bref.</b> Un circuit numérique ne connaît que deux états : <b>0</b> (tension basse, faux) et <b>1</b> (tension haute, vrai). Les portes logiques (symboles fiche 54) combinent ces 0 et 1 ; les nombres s'écrivent en <b>binaire</b> (base 2), plus lisible en <b>hexadécimal</b> (base 16, un chiffre pour 4 bits) ; le texte se code en <b>ASCII</b>, un nombre par caractère. On les retrouve dans les firmwares, les réglages en mémoire (EEPROM) des radios, les décodeurs (fiche 50) et les trames APRS et KISS (fiches 36 et 37).",
+"<b>Кратко.</b> Цифровая схема знает только два состояния: <b>0</b> (низкое напряжение, ложь) и <b>1</b> (высокое напряжение, истина). Логические вентили (символы на листе 54) комбинируют эти 0 и 1; числа записывают в <b>двоичной</b> системе (основание 2), удобнее читать в <b>шестнадцатеричной</b> (основание 16, одна цифра на 4 бита); текст кодируют в <b>ASCII</b>, одно число на символ. Их можно встретить в прошивках, настройках в памяти (EEPROM) раций, декодерах (лист 50) и кадрах APRS и KISS (листы 36 и 37)."
+],
+"727cfffa3a6a": [
+"Bob Strijk",
+"Bob Strijk"
+],
+"7280e3124338": [
+"LSB. Bande de nuit, bruit atmosphérique",
+"LSB. Ночной диапазон, атмосферный шум"
+],
+"72884bffac7b": [
+"Dimensions de l'ensemble : 50 × 125 × 40 mm, 188 g. Jeu entre contacts : 0,5 à 0,7 mm, réglable avec les vis coniques.",
+"Размеры узла: 50 × 125 × 40 мм, 188 г. Зазор между контактами: 0,5 - 0,7 мм, регулируется коническими винтами."
+],
+"72932278a93d": [
+"2 / 3 / 4 / 6 : vitesse, tonalité, délai, quartz (F puis : baisse)",
+"2 / 3 / 4 / 6: скорость, тон, задержка, кварц (F, затем: уменьшение)"
+],
+"729a707de3b1": [
+"À retenir pour ce guide",
+"Что запомнить для этого руководства"
+],
+"729b4817387b": [
+"-29",
+"-29"
+],
+"729dceb87a1a": [
+"30. rx_filt",
+"30. rx_filt"
+],
+"72a047c5cf8f": [
+"LPI 200 mW (intérieur) ; VLP 25 mW (portable)",
+"LPI 200 мВт (в помещении); VLP 25 мВт (портативные)"
+],
+"72a9d1465716": [
+"Suppression du bruit de fin d'émission (direct · relais)",
+"Подавление шума в конце передачи (напрямую · ретранслятор)"
+],
+"72aa09599fa4": [
+"Manuel Brass (ex-NR7Y CW)",
+"Руководство Brass (бывший NR7Y CW)"
+],
+"72aa53bc5a7d": [
+"Le firmware alternatif d'origine, dont le précédent est issu",
+"Оригинальная альтернативная прошивка, из которой происходит предыдущая"
+],
+"72abfb524972": [
+"Lithium rechargeable de 800 mAh, charge par USB-C",
+"Литиевый аккумулятор 800 мА·ч, зарядка через USB-C"
+],
+"72bd27eb0ae0": [
+"APRS : Bob Bruninga (WB4APR)",
+"APRS: Bob Bruninga (WB4APR)"
+],
+"72bf1e026d58": [
+"10 à 2000 ms par pas de 10 ms (300 ms)",
+"10 - 2000 мс с шагом 10 мс (300 мс)"
+],
+"72c1975b93f0": [
+"306",
+"306"
+],
+"72c24aa17562": [
+"Doc. en ligne",
+"Онлайн-документация"
+],
+"72c4b36cc10e": [
+"Format d'un message",
+"Формат сообщения"
+],
+"72c7347152b4": [
+"Un bourdonnement grave d'environ 1 s, environ 25 fois par minute ; de temps en temps une voix lit un message en russe",
+"Низкое гудение примерно по 1 с, около 25 раз в минуту; время от времени голос читает сообщение по-русски"
+],
+"72cca26f2542": [
+"* (scan)",
+"* (сканирование)"
+],
+"72cdeef40281": [
+"le rond marque l'inversion",
+"кружок обозначает инверсию"
+],
+"72d1b7f3d6c4": [
+"1 / 3",
+"1 / 3"
+],
+"72e03efe4da6": [
+"Mets à jour le kit à chaque nouvelle version de Fusion, mais <b>garde l'ancienne version</b> qui marche, dans un dossier daté.",
+"Обновляй набор с каждой новой версией Fusion, но <b>сохраняй старую рабочую версию</b> в датированной папке."
+],
+"72f0a8368f09": [
+"réception",
+"приём"
+],
+"72f61e0caa71": [
+"Support isolant en croix",
+"Крестообразная изолированная опора"
+],
+"72f99b794d8a": [
+"CW 18 068-18 095 · numérique 18 095-18 109 · phonie 18 111-18 168",
+"CW 18 068-18 095 · цифровые 18 095-18 109 · телефония 18 111-18 168"
+],
+"72fe51420d1a": [
+"<b>Courbe.</b> Une porteuse allumée et éteinte, avec des points de 3 à 10 s, souvent sur deux fréquences voisines (DFCW). <b>Waterfall.</b> Des traits de quelques Hz de large qu'on lit sur un écran de dix minutes ; inaudible à l'oreille (fiche 31).",
+"<b>Кривая.</b> Несущая, включающаяся и выключающаяся, с точками по 3 - 10 с, часто на двух соседних частотах (DFCW). <b>Водопад.</b> Чёрточки шириной несколько Гц, которые читают на десятиминутном экране; на слух не слышно (лист 31)."
+],
+"73003b4e8838": [
+"OFF, SOUND, VISUAL, ALL",
+"OFF, SOUND, VISUAL, ALL"
+],
+"730608da4d37": [
+"ZEVS",
+"ZEVS"
+],
+"731d3295dafa": [
+"<b>Unun 49:1</b> : divise l'impédance par 49 (≈ 2500 vers 50 Ω) pour un fil alimenté par le bout. Le rapport d'impédance est le carré du rapport de spires : 14 spires contre 2, ou 21 contre 3, donnent 7, soit 7² = 49.",
+"<b>Унун 49:1</b>: делит импеданс на 49 (≈ 2500 к 50 Ом) для провода с питанием с конца. Отношение импедансов — квадрат отношения витков: 14 витков против 2 или 21 против 3 дают 7, то есть 7² = 49."
+],
+"731ec57f72f8": [
+"BLTxRx",
+"BLTxRx"
+],
+"732db3c1b239": [
+"β ≈ 100 : IB = 50 / 100 × 3 = 1,5 mA",
+"β ≈ 100 : IB = 50 / 100 × 3 = 1,5 mA"
+],
+"733ce6ffb80d": [
+"Flash Firmware",
+"Flash Firmware"
+],
+"733f9328dcf6": [
+"20. Scan",
+"20. Scan"
+],
+"7347066e6fa9": [
+"Je passe sur le canal ...",
+"Перехожу на канал ..."
+],
+"735057958de7": [
+"un mot de synchronisation de 32 bits (0x7CD215D8), puis 8 trames de 2 mots de 32 bits : 544 bits",
+"32-битное слово синхронизации (0x7CD215D8), затем 8 кадров по 2 32-битных слова: 544 бита"
+],
+"735522b7cf38": [
+"Beam (émission)",
+"Beam (передача)"
+],
+"735cc8c71c7f": [
+"SK1 / SK2",
+"SK1 / SK2"
+],
+"735cf1665d0f": [
+"LIST",
+"LIST"
+],
+"735d943380e7": [
+"WSJT-X, JTDX ; Android : FT8CN",
+"WSJT-X, JTDX; Android: FT8CN"
+],
+"736535a260d3": [
+"Ajouter un peu d'étain frais (ou de flux) aide à faire fondre une vieille soudure.",
+"Немного свежего припоя (или флюса) помогает расплавить старую пайку."
+],
+"7367c83380bb": [
+"Les deux types coexistent, les balises classiques restent en service. Les deux sont sur 406 MHz ; vérifie le calendrier Cospas-Sarsat avant d'acheter une balise neuve.",
+"Оба типа сосуществуют, классические маяки остаются в работе. Оба на 406 МГц; проверь график Cospas-Sarsat, прежде чем покупать новый маяк."
+],
+"7369145b8675": [
+"Jacklight",
+"Jacklight"
+],
+"7372e7fbda98": [
+"Repère temporel",
+"Временная метка"
+],
+"737abbf99cb1": [
+"HFDL (avions en ondes courtes)",
+"HFDL (самолёты на коротких волнах)"
+],
+"737f9ad92af5": [
+"<b>4.6. Rôle des touches dans les modes de l'analyseur de spectre.</b>",
+"<b>4.6. Роль клавиш в режимах анализатора спектра.</b>"
+],
+"73886c1cca36": [
+"Un pack 3S4P avec protection, bornes de moto, sorties USB-A et USB-C, régulateur de charge et afficheur",
+"Сборка 3S4P с защитой, мотоциклетные клеммы, выходы USB-A и USB-C, контроллер заряда и индикатор"
+],
+"738eae9786c6": [
+"1 octet",
+"1 байт"
+],
+"7393e955e335": [
+"Radio VLF (15 à 30 kHz)",
+"VLF-радио (15 - 30 кГц)"
+],
+"7395f209d73f": [
+"Les applications overlay ne sont pas disponibles dans Sonic.",
+"Приложения overlay в Sonic недоступны."
+],
+"7396f226ad05": [
+"Mode Falcon (discret, rétroéclairage éteint)",
+"Режим Falcon (незаметный, подсветка выключена)"
+],
+"739a5c44bc72": [
+"passe dans le sens de la flèche",
+"пропускает в направлении стрелки"
+],
+"739a9d24bc71": [
+"Radars côtiers qui mesurent les courants de surface ; ils couvrent souvent plusieurs dizaines de kHz",
+"Береговые радары, измеряющие поверхностные течения; они часто занимают несколько десятков кГц"
+],
+"73a0bf0d10c6": [
+"périmètre de la boucle ≈ 678 mm",
+"периметр петли ≈ 678 мм"
+],
+"73a0c76fb06f": [
+"5650 - 5850 MHz",
+"5650 - 5850 MHz"
+],
+"73a3afd842ed": [
+"Entrer, sortir, double veille",
+"Вход, выход, двойное дежурство"
+],
+"73a684dae5ce": [
+"6W",
+"6W"
+],
+"73c0162373de": [
+"État de l'avion, consigne et état de la cible, état opérationnel",
+"Состояние самолёта, задание и состояние цели, эксплуатационное состояние"
+],
+"73c2c0e815b4": [
+"Hors service, je quitte l'écoute",
+"Не в работе, прекращаю прослушивание"
+],
+"73c343919c60": [
+"Bips Quindar (Apollo)",
+"Сигналы Quindar («Аполлон»)"
+],
+"73d812112752": [
+"<b>1</b>",
+"<b>1</b>"
+],
+"73da55569bdd": [
+"Écouter",
+"Слушать"
+],
+"73e6c6c3013e": [
+"OZ",
+"OZ"
+],
+"73edab816bf4": [
+"<b>Vie privée.</b> L'identifiant d'un capteur ne change jamais : il permettrait de suivre une voiture. Écouter pour comprendre est sans risque ; ne garde ni ne publie les identifiants des voitures des autres.",
+"<b>Приватность.</b> Идентификатор датчика никогда не меняется: по нему можно следить за машиной. Слушать, чтобы понять, безопасно; не храни и не публикуй идентификаторы чужих машин."
+],
+"73f22c465a97": [
+"Détresse : vie ou navire en danger grave et immédiat",
+"Бедствие: жизни или судну угрожает серьёзная и непосредственная опасность"
+],
+"73f31b204cd5": [
+"Matériel et sécurité",
+"Оборудование и безопасность"
+],
+"73f9f39c1dba": [
+"SDR++, GNU Radio, Audacity",
+"SDR++, GNU Radio, Audacity"
+],
+"73fffd5ed3a0": [
+"Fils reliés",
+"Соединённые провода"
+],
+"7401b4e36030": [
+"Quelle sauvegarde pour quoi ?",
+"Какая резервная копия для чего?"
+],
+"74075360534f": [
+"Station / antenne",
+"Станция / антенна"
+],
+"74080499f1ff": [
+"ADS-B : urgence (squawk 7700, fiche 15)",
+"ADS-B: бедствие (squawk 7700, лист 15)"
+],
+"740a7ddfb3d5": [
+"Réglage grossier de l'amplificateur à faible bruit LNA (origine = 3).",
+"Грубая настройка малошумящего усилителя LNA (начальное = 3)."
+],
+"740f5849a5ca": [
+"-5",
+"-5"
+],
+"741262106cc2": [
+"CWfreq couvre 400 à 900 Hz par pas de 50 Hz (au lieu de 450 à 800 Hz).",
+"CWfreq охватывает 400 - 900 Гц с шагом 50 Гц (вместо 450 - 800 Гц)."
+],
+"74133e52ed10": [
+"60 / 56",
+"60 / 56"
+],
+"741cdb1c683c": [
+"<b>Installer des applications</b> : depuis un ordinateur, avec la vue <b>Apps</b> d'UV Studio, à partir de son catalogue ou d'un fichier .app local (voir « Apps » sur la page UV Studio du wiki d'Armel).",
+"<b>Устанавливать приложения</b>: с компьютера, в виде <b>Apps</b> в UV Studio, из его каталога или из локального файла .app (см. «Apps» на странице UV Studio в вики Armel)."
+],
+"741de7945eed": [
+"Voix analogique",
+"Аналоговый голос"
+],
+"74243441ff82": [
+"-78",
+"-78"
+],
+"742769c89497": [
+"Monte la partie « à cristal » de la radio AM de la fiche DIY11 : antenne, bobine, condensateur variable, diode et écouteur. Tourne lentement le condensateur : chaque station n'apparaît que sur une petite plage, c'est la courbe de résonance. Avec un NanoVNA (fiche 64), on voit aussi le creux ou le pic de résonance d'un circuit LC et sa largeur.",
+"Собери «детекторную» часть AM-приёмника с листа DIY11: антенна, катушка, переменный конденсатор, диод и наушник. Медленно вращай конденсатор: каждая станция появляется только в небольшом диапазоне, это кривая резонанса. С NanoVNA (лист 64) видно также провал или пик резонанса LC-контура и его ширину."
+],
+"74287a08adfa": [
+"Riv1",
+"Riv1"
+],
+"742ad7977725": [
+"Deux versions de la 1re variante d'ensemble de fixation et d'élévation.",
+"Две версии 1-го варианта узла крепления и элевации."
+],
+"742b78bf812e": [
+"La lettre marque la virgule",
+"Буква обозначает запятую"
+],
+"742fbe7716cc": [
+"C6",
+"C6"
+],
+"74341e3c271d": [
+"Label",
+"Label"
+],
+"743da6f466cc": [
+"-95",
+"-95"
+],
+"743f9d2bf2c3": [
+"433,92 MHz",
+"433,92 MHz"
+],
+"7442d0e67b06": [
+"-43",
+"-43"
+],
+"7443f3e9aa49": [
+"-69",
+"-69"
+],
+"74455d0cde33": [
+"Finition",
+"Отделка"
+],
+"744d62aee68a": [
+"Impulsions",
+"Импульсы"
+],
+"7454a1ed55f9": [
+"Modulations (AM, BLU, FM, FSK, PSK, OFDM…) en images",
+"Модуляции (AM, SSB, FM, FSK, PSK, OFDM…) в изображениях"
+],
+"7455c51b74b9": [
+"Signaux fantômes",
+"Сигналы-призраки"
+],
+"745740e01940": [
+"Le troisième chiffre est le nombre de zéros, en picofarads",
+"Третья цифра — количество нулей, в пикофарадах"
+],
+"74584d683a85": [
+"Stéréo : pilote 19 kHz ; RDS : sous-porteuse 57 kHz ; préaccentuation 50 μs.",
+"Стерео: пилот-тон 19 кГц; RDS: поднесущая 57 кГц; предыскажения 50 мкс."
+],
+"7458cec5e588": [
+"Action par défaut",
+"Действие по умолчанию"
+],
+"745acc5d20d0": [
+"MOSFET canal P",
+"MOSFET с каналом P"
+],
+"7464d43f6186": [
+"Segments numériques HF (ex. 14 070 - 14 112 kHz) ; peu utilisé, mais robuste au fading",
+"Цифровые сегменты HF (напр. 14 070 - 14 112 кГц); мало используется, но устойчив к замираниям"
+],
+"746fa2d33ee2": [
+"manipulateur iambique automatique, modes A, B, Ultimatic et Bug ;",
+"автоматический ямбический манипулятор, режимы A, B, Ultimatic и Bug;"
+],
+"7473110fe09b": [
+"<b>Contrôle visuel</b> : vérifie toutes les soudures : <b>pas de soudure sèche, pas de pont d'étain, pas de court-circuit</b>.",
+"<b>Визуальная проверка</b>: проверь все пайки: <b>никакой холодной пайки, никаких перемычек припоя, никаких коротких замыканий</b>."
+],
+"747608d8642e": [
+"âmes et tresses réunies sur le connecteur",
+"центральные жилы и оплётки соединены на разъёме"
+],
+"7476f2a9f3a0": [
+"Scanner entre deux fréquences libres (VFO A et B)",
+"Сканировать между двумя свободными частотами (VFO A и B)"
+],
+"74782afbbc69": [
+"Toute la flash externe : configurations, emplacements, applications, journaux, logo",
+"Вся внешняя флеш-память: конфигурации, слоты, приложения, журналы, логотип"
+],
+"747bdfe6ec8f": [
+"C'est la plus complexe du chapitre : colliers de cuivre, câble RG223 et duplexeur. Prévoir une demi-journée.",
+"Самая сложная в разделе: медные хомуты, кабель RG223 и дуплексер. Рассчитывай на полдня."
+],
+"747e58e3862a": [
+"corps (commun, masse)",
+"корпус (общий, масса)"
+],
+"74846fabc3e9": [
+"<b>Le signal.</b> En télégraphie sur 4996, 9996 et 14 996 kHz : une impulsion de 100 ms chaque seconde, puis, à d'autres minutes, dix impulsions par seconde. L'indicatif RWM est envoyé en Morse deux fois par heure. <b>Waterfall.</b> L'indicatif, puis un trait découpé en « tic » réguliers, puis en pointillé rapide. À écouter en CW ou en BLU (fiche 40).",
+"<b>Сигнал.</b> Телеграфией на 4996, 9996 и 14 996 кГц: импульс 100 мс каждую секунду, затем, в другие минуты, десять импульсов в секунду. Позывной RWM передаётся морзянкой дважды в час. <b>Водопад.</b> Позывной, затем линия, порезанная на равномерные «тики», затем быстрый пунктир. Слушать в CW или SSB (лист 40)."
+],
+"7494e6451e1e": [
+"1 W e.i.r.p.",
+"1 W e.i.r.p."
 ]
 }
