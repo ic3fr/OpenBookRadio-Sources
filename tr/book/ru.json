@@ -16278,5 +16278,445 @@
 "5a0365d7ff29": [
 "Ouvre le choix des bandes de fréquences.",
 "Открывает выбор частотных диапазонов."
+],
+"5a05d3259106": [
+"<b>Pourquoi ici, avec les radios à fabriquer ?</b> C'est la même puce que la fiche DIY13, mais déjà montée, blindée et alimentée : un bon point de départ pour écouter les ondes courtes et la BLU, et pour comprendre ce qu'un module Si4732 sait faire avant de modifier une UV-K1 (fiche K05). Pour la BLU et les ondes courtes, une bonne antenne compte davantage que le firmware (fiche 1).",
+"<b>Почему здесь, вместе с самодельными приёмниками?</b> Это та же микросхема, что и на листе DIY13, но уже смонтированная, экранированная и с питанием: хорошая отправная точка, чтобы слушать короткие волны и SSB и понять, что умеет модуль Si4732, прежде чем модифицировать UV-K1 (лист K05). Для SSB и коротких волн хорошая антенна важнее прошивки (лист 1)."
+],
+"5a06e13ad2fa": [
+"Branchements",
+"Подключение"
+],
+"5a0cddd62b16": [
+"2 : audio (silence, bips, son)",
+"2: аудио (тишина, сигналы, звук)"
+],
+"5a0e8f20b0f3": [
+"<b>Sécurité.</b> Pas d'antenne près de lignes électriques. Pendant un orage, déconnecte l'antenne et la terre. La terre se prend sur un piquet ou une conduite d'eau métallique, jamais sur le secteur ni sur une conduite de gaz.",
+"<b>Безопасность.</b> Никаких антенн вблизи линий электропередачи. Во время грозы отсоединяй антенну и заземление. Заземление берут от кола или металлической водопроводной трубы, никогда от сети и никогда от газовой трубы."
+],
+"5a0fe8e59391": [
+"Haut-parleur",
+"Громкоговоритель"
+],
+"5a145491ea40": [
+"16 m",
+"16 m"
+],
+"5a14f830e878": [
+"+3 dB = × 2 ; +10 dB = × 10 ; -3 dB = moitié",
+"+3 дБ = × 2; +10 дБ = × 10; -3 дБ = половина"
+],
+"5a1bd01e7242": [
+"Petite boucle accordée, ou capteur court + amplificateur",
+"Небольшая настроенная рамка или короткий датчик + усилитель"
+],
+"5a1f1d2b07ac": [
+"pkg install rtl-433",
+"pkg install rtl-433"
+],
+"5a216b7a5ff3": [
+"14 095,6",
+"14 095,6"
+],
+"5a25fb32c903": [
+"SlotTime",
+"SlotTime"
+],
+"5a2a14283f77": [
+"Deux brins de λ/4 × 0,95, écartés de 120°, à l'horizontale, vue dégagée vers le ciel. Le point d'alimentation est au centre, sur un support isolant.",
+"Два плеча λ/4 × 0,95, разведённые на 120°, горизонтально, с открытым видом на небо. Точка питания в центре, на изолированной опоре."
+],
+"5a2a8fef6c1f": [
+"Falcon 4K v4.0.0 (19 novembre 2026) pour Quansheng UV-K5 (V3) et UV-K1, dérivé de Sonic et compatible avec F4HWN v7 et UV Studio. Fiche du guide : K11.",
+"Falcon 4K v4.0.0 (19 ноября 2026) для Quansheng UV-K5 (V3) и UV-K1, производный от Sonic и совместимый с F4HWN v7 и UV Studio. Лист руководства: K11."
+],
+"5a2e55f3f2a8": [
+"LNAs",
+"LNAs"
+],
+"5a32049f8f7e": [
+"si le scan « colle » sur un canal (parasite), mets l'atténuateur (ATT1 ou ATT2) sur ce canal avec * ;",
+"если сканирование «залипает» на канале (помеха), включи аттенюатор (ATT1 или ATT2) на этом канале через *;"
+],
+"5a34323ffdf6": [
+"Ajustement du micro.",
+"Настройка микрофона."
+],
+"5a3978240c0b": [
+"<b>Deux sorties</b> : deux LM317 sur le même pont et le même condensateur de lissage, chacun avec ses résistances (par exemple 13,8 V pour la radio et 5 V pour un module). Chacun a son propre radiateur.",
+"<b>Два выхода</b>: два LM317 на том же мосту и том же сглаживающем конденсаторе, каждый со своими резисторами (например, 13,8 В для рации и 5 В для модуля). Каждый имеет собственный радиатор."
+],
+"5a3e4d6a3953": [
+"Stocke l'énergie dans un champ magnétique ; s'oppose davantage aux fréquences hautes",
+"Накапливает энергию в магнитном поле; сильнее сопротивляется высоким частотам"
+],
+"5a405496b8bc": [
+"GOGUFW<br/>fiche K13",
+"GOGUFW<br/>лист K13"
+],
+"5a47f34dbe65": [
+"<b>Rappel.</b> N'émets jamais sur une fréquence de détresse sans nécessité réelle : les fausses alertes sont sanctionnées et mobilisent les secours.",
+"<b>Напоминание.</b> Никогда не передавай на частоте бедствия без реальной необходимости: ложные тревоги наказываются и отвлекают спасателей."
+],
+"5a492b2539e6": [
+"0,5 W",
+"0,5 W"
+],
+"5a4ba46dd3d8": [
+"Vers 1686,8 MHz (liaison brute) ; diffusion HRIT remplacée par EUMETCast (à vérifier)",
+"Около 1686,8 МГц (сырой канал); трансляция HRIT заменена на EUMETCast (проверь)"
+],
+"5a4f797a68d9": [
+"Firmware Apache 2.0 ; documentation CC BY-NC-SA 4.0.",
+"Прошивка Apache 2.0; документация CC BY-NC-SA 4.0."
+],
+"5a5019b6901e": [
+"MODE",
+"MODE"
+],
+"5a5194d57473": [
+"1836,6 (WSPR) · 1840 (FT8)",
+"1836,6 (WSPR) · 1840 (FT8)"
+],
+"5a555235c908": [
+"Roumanie",
+"Румыния"
+],
+"5a5d8ceb477e": [
+"Overlay : toutes les applications",
+"Overlay: все приложения"
+],
+"5a638a0a46ed": [
+"Europe, nuit et régional",
+"Европа, ночь и региональная связь"
+],
+"5a679c6523e7": [
+"Pourquoi, en réception, la diode verte s'allume mais le haut-parleur reste muet ?",
+"Почему при приёме зелёный диод горит, а громкоговоритель молчит?"
+],
+"5a6c94b705a1": [
+"<b>CW KEY STUCK</b> : à chaque choix d'une entrée par le port, et à chaque allumage avec une telle entrée réglée, le firmware vérifie que les contacts ne sont pas fermés. S'ils le sont, il affiche CW KEY STUCK et désactive l'entrée jusqu'au prochain allumage. Éteins, règle le problème, rallume. Le message apparaît aussi si tu choisis une entrée par le port sans avoir fait la modification, ou si les résistances n'ont pas été bien retirées. Il survient souvent après une programmation en mode bootloader : la radio redémarre seule avec le câble encore branché. Débranche le câble, éteins et rallume : l'entrée reste réglée et le message disparaît.",
+"<b>CW KEY STUCK</b>: каждый раз, когда выбирают вход через порт, и при каждом включении с таким настроенным входом прошивка проверяет, что контакты не замкнуты. Если замкнуты, она показывает CW KEY STUCK и отключает вход до следующего включения. Выключи, устрани проблему, включи снова. Сообщение появляется также, если выбрать вход через порт, не сделав модификации, или если резисторы сняты неправильно. Оно часто возникает после программирования в режиме bootloader: рация сама перезапускается с ещё подключённым кабелем. Отсоедини кабель, выключи и снова включи: вход остаётся настроенным, а сообщение исчезает."
+],
+"5a730b4659ab": [
+"L'émission en Morse demande un indicatif radioamateur : vérifie la fréquence, la puissance, l'antenne et la réglementation de ton pays avant d'armer.",
+"Передача морзянкой требует любительского позывного: проверь частоту, мощность, антенну и правила своей страны, прежде чем включать готовность."
+],
+"5a73b747ec74": [
+"462",
+"462"
+],
+"5a77c4385aa8": [
+"-104",
+"-104"
+],
+"5a7f4c8667ab": [
+"Close Call",
+"Close Call"
+],
+"5a86ec2eb5d9": [
+"<b><font name=\"DVM\">x</font></b> <font size=\"5.6\" color=\"#6B6B7B\">120</font>",
+"<b><font name=\"DVM\">x</font></b> <font size=\"5.6\" color=\"#6B6B7B\">120</font>"
+],
+"5a8c716b3067": [
+"Sont enregistrés : mode, audio, atténuation, atténuation auto, vitesse de décroissance, rétroéclairage.",
+"Сохраняются: режим, аудио, ослабление, автоослабление, скорость спада, подсветка."
+],
+"5a8e3de337ac": [
+"NOAA APT",
+"NOAA APT"
+],
+"5a91efbce6d5": [
+"Des claquements secs et des crépitements ; sur le waterfall, des traits horizontaux fins sur toute la largeur",
+"Сухие щелчки и треск; в водопаде тонкие горизонтальные чёрточки на всю ширину"
+],
+"5a9295d8fa43": [
+"446",
+"446"
+],
+"5a9352098f03": [
+"Deux traits parallèles",
+"Две параллельные линии"
+],
+"5a97dbbd2173": [
+"PC-ALE, MARS-ALE, MultiPSK",
+"PC-ALE, MARS-ALE, MultiPSK"
+],
+"5aa50ac86546": [
+"Directive : DX, satellites, VHF/UHF",
+"Направленная: DX, спутники, VHF/UHF"
+],
+"5aacbd413d63": [
+"R1, R2, R3",
+"R1, R2, R3"
+],
+"5aaccce064ec": [
+"-64",
+"-64"
+],
+"5aaf3479f894": [
+"PIRE / PAR",
+"PIRE / PAR"
+],
+"5ab0221c4604": [
+"6 (jaune)",
+"6 (жёлтый)"
+],
+"5ab57b0a1831": [
+"PSK31 : modulation de phase",
+"PSK31: фазовая модуляция"
+],
+"5ab742d70d7e": [
+"$GNGGA,092750.000,4807.038,N,01131.000,E,1,10,0.9,545.4,M,46.9,M,,*4A",
+"$GNGGA,092750.000,4807.038,N,01131.000,E,1,10,0.9,545.4,M,46.9,M,,*4A"
+],
+"5ab7b2774e0f": [
+"Texte libre entre l'équipage et la compagnie",
+"Произвольный текст между экипажем и авиакомпанией"
+],
+"5ac437fae27d": [
+"Le matériel",
+"Оборудование"
+],
+"5ac88ac5b0e1": [
+"Enchaîne LIST → BAND → RANGE dans la vue en cours.",
+"Переключает LIST → BAND → RANGE в текущем виде."
+],
+"5ad7a33b4199": [
+"Affichage des minuteries RX / TX à l'écran.",
+"Показ таймеров RX / TX на экране."
+],
+"5add4a92e142": [
+"Radar bande X",
+"Радар диапазона X"
+],
+"5adffbefb89e": [
+"L'analyseur de spectre utilise un silencieux hybride : quand on baisse le seuil, il ne s'ouvre que sur des signaux qui ressemblent plus à des canaux, de largeur et de fréquence normales.",
+"Анализатор спектра использует гибридный шумоподавитель: когда порог снижают, он открывается только на сигналах, больше похожих на каналы, обычной ширины и частоты."
+],
+"5ae988c89409": [
+"Listes ou bandes scannées · menu d'options (valeurs avec 1 et 3) · change de mode listes / bandes / plage",
+"Сканируемые списки или диапазоны · меню параметров (значения через 1 и 3) · меняет режим списки / диапазоны / промежуток"
+],
+"5ae98abebeb9": [
+"Très encombrée. Les canaux 1, 6 et 11 se chevauchent le moins",
+"Очень загружен. Каналы 1, 6 и 11 перекрываются меньше всего"
+],
+"5aee57339ac2": [
+"<b>Pont à l'entrée</b> : le montage marche dans les deux sens de branchement ; il perd 1,4 V. Pratique avec des fils de récupération sans couleur.",
+"<b>Мост на входе</b>: схема работает при любой полярности подключения; он теряет 1,4 В. Удобно с вторичными проводами без цветовой маркировки."
+],
+"5aee615e86a5": [
+"144,800 MHz, FM",
+"144,800 MHz, FM"
+],
+"5aee7aa7977c": [
+"Spectre BAND / RANGE : zoom autour de la dernière réception de la session (sinon NO SIGNAL YET), de ±800 à ±50 kHz en boucle. EXIT sort du zoom. SPECTRE VFO : autour de la fréquence du VFO jusqu'à la première réception.",
+"Спектр BAND / RANGE: масштабирование вокруг последнего приёма сеанса (иначе NO SIGNAL YET), от ±800 до ±50 кГц по кругу. EXIT выходит из масштабирования. SPECTRE VFO: вокруг частоты VFO до первого приёма."
+],
+"5aef8ffafa9f": [
+"<b>Le signal.</b> Une modulation de phase π/4-DQPSK à 18 000 symboles par seconde, quatre voies partagées dans le temps, sur des canaux de 25 kHz. <b>Waterfall.</b> Un bloc plein aux flancs arrondis, présent en permanence près d'un relais ; un souffle rauque. Chiffré : on ne peut pas l'écouter (fiche 47).",
+"<b>Сигнал.</b> Фазовая модуляция π/4-DQPSK на 18 000 символов в секунду, четыре канала с временным разделением, на каналах по 25 кГц. <b>Водопад.</b> Сплошной блок с закруглёнными краями, постоянно присутствующий вблизи ретранслятора; хриплый шум. Зашифровано: его не послушать (лист 47)."
+],
+"5af08210549e": [
+"5351,5 - 5366,5 kHz",
+"5351,5 - 5366,5 kHz"
+],
+"5af661a71fd9": [
+"BatTyp",
+"BatTyp"
+],
+"5af7db560acf": [
+"À l'oreille : deux notes qui alternent sans arrêt, environ 6 caractères par seconde à 45,45 bd, sans pause entre les paquets (contrairement à l'APRS).",
+"На слух: две ноты, безостановочно чередующиеся, примерно 6 символов в секунду на 45,45 Бод, без пауз между пакетами (в отличие от APRS)."
+],
+"5af8ad8d1b62": [
+"2 spires et 14 spires : 7² = 49 (unun 49:1)",
+"2 витка и 14 витков: 7² = 49 (унун 49:1)"
+],
+"5b014d6cb75c": [
+"Chaque caractère est vérifié dès qu'il est décodé ; le score repart à zéro au changement d'exercice. Une manipulation non décodée (code inconnu, plus de neuf éléments) s'affiche * et compte comme une erreur. Les exercices attendent une pause d'un espace de mot avant de jouer quoi que ce soit ou de réagir à une erreur ; le reste du mot après une erreur ne compte pas en plus.",
+"Каждый символ проверяется, как только он декодирован; счёт обнуляется при смене упражнения. Недекодированная манипуляция (неизвестный код, больше девяти элементов) показывается как * и считается ошибкой. Упражнения ждут паузы длительностью в междусловный промежуток, прежде чем что-то воспроизвести или отреагировать на ошибку; остаток слова после ошибки дополнительно не считается."
+],
+"5b0b3c63a766": [
+"M : envoie le canal ou attend un paquet",
+"M: отправляет канал или ждёт пакета"
+],
+"5b22dcb9ef21": [
+"L'émetteur ajoute à la voix un ton très grave, entre 67 et 254 Hz, à faible niveau. Le récepteur écoute ce ton : s'il reconnaît le sien, il ouvre le squelch et laisse passer le son ; sinon il reste silencieux, même si un signal est bien présent. Toutes les radios d'un groupe sont réglées sur le même ton, sur la même fréquence.",
+"Передатчик добавляет к голосу очень низкий тон, от 67 до 254 Гц, малого уровня. Приёмник слушает этот тон: если узнаёт свой, открывает squelch и пропускает звук; иначе молчит, даже если сигнал действительно есть. Все рации группы настроены на один и тот же тон на одной и той же частоте."
+],
+"5b25d06a3b55": [
+"Long : copie le canal affiché en mode fréquence, avec ses réglages. F + : canal prioritaire PRICH1 (ou le retire)",
+"Долго: копирует показанный канал в режим частоты с его настройками. F + : приоритетный канал PRICH1 (или убирает его)"
+],
+"5b31b13f7c39": [
+"RF TX DEVIATION",
+"RF TX DEVIATION"
+],
+"5b32301ead42": [
+"9,44 à 13,6 kHz",
+"9,44 - 13,6 кГц"
+],
+"5b39c24c3587": [
+"AFSK 1200",
+"AFSK 1200"
+],
+"5b3b47cda3dc": [
+"Android, iOS, web, CLI Python, ATAK, MQTT, Home Assistant",
+"Android, iOS, веб, CLI на Python, ATAK, MQTT, Home Assistant"
+],
+"5b3b601502b8": [
+"F (#)",
+"F (#)"
+],
+"5b3e3191fd76": [
+"BK",
+"BK"
+],
+"5b3ff77531c3": [
+"Je suis prêt",
+"Я готов"
+],
+"5b426db64872": [
+"github.com/qshosfw/deltafw-k1-k5v3 ; pack de Dim0s (Delta)",
+"github.com/qshosfw/deltafw-k1-k5v3; пакет Dim0s (Delta)"
+],
+"5b45da381161": [
+"<b>SOTDMA</b> (classe A) : chaque station choisit un créneau libre et annonce ses créneaux futurs dans le champ d'état radio. Les stations sont synchronisées sur l'heure UTC, en général via le GPS.",
+"<b>SOTDMA</b> (класс A): каждая станция выбирает свободный слот и объявляет свои будущие слоты в поле состояния радио. Станции синхронизированы по времени UTC, обычно через GPS."
+],
+"5b4c49a7a620": [
+"Phonie ; balises ELT : sirène 1600 → 300 Hz",
+"Телефония; маяки ELT: сирена 1600 → 300 Гц"
+],
+"5b5df9dfb8dc": [
+"<b>Sous-tons</b> : le CTCSS ou DCS reçu s'affiche, et F + 0 très long reprend celui de la dernière réception.",
+"<b>Субтоны</b>: принятый CTCSS или DCS показывается, а очень долгое F + 0 берёт субтон последнего приёма."
+],
+"5b6757a84b2c": [
+"Programmer les canaux de la radio",
+"Программировать каналы рации"
+],
+"5b6825d3c67a": [
+"Site",
+"Объект"
+],
+"5b68ad23453d": [
+"2618,5 · 4610 · 8040 · 11 086,5",
+"2618,5 · 4610 · 8040 · 11 086,5"
+],
+"5b6b9ec93b4c": [
+"Réglage suivant : fréquence, volume, bande, mode (AM, LSB, USB), pas, filtre. Retour seul à la fréquence après 6 s",
+"Следующая настройка: частота, громкость, диапазон, режим (AM, LSB, USB), шаг, фильтр. Автоматический возврат к частоте через 6 с"
+],
+"5b6bd278b02a": [
+"<b>Le signal.</b> Le contrôle appelle un avion précis par deux impulsions d'environ une seconde, chacune faite de deux tonalités parmi seize (de 312,6 à 1479,1 Hz). Dans l'avion, un voyant et un carillon se déclenchent : l'équipage n'a pas besoin d'écouter en permanence. <b>Waterfall.</b> Deux accords successifs, « bing-bong », entre les messages vocaux des fréquences aéronautiques en BLU, par exemple 5616 ou 8864 kHz (fiche 17).",
+"<b>Сигнал.</b> Диспетчер вызывает конкретный самолёт двумя импульсами примерно по секунде, каждый из двух тонов из шестнадцати (от 312,6 до 1479,1 Гц). В самолёте срабатывают лампа и звонок: экипажу не нужно постоянно слушать. <b>Водопад.</b> Два последовательных аккорда, «бинг-бонг», между голосовыми сообщениями на авиационных частотах в SSB, например 5616 или 8864 кГц (лист 17)."
+],
+"5b6d3d3acd03": [
+"<b>DRM, DAB et TNT</b> sont numériques : l'UV-K1 n'en tire que du bruit, il faut un SDR ou un récepteur dédié.",
+"<b>DRM, DAB и DVB-T</b> — цифровые: UV-K1 получает от них только шум, нужен SDR или специальный приёмник."
+],
+"5b74b650bb0b": [
+"5 dB au-dessus du bruit de fond",
+"5 дБ над фоновым шумом"
+],
+"5b7903c79260": [
+"M : SCOPE, TUNE, AF Spectro",
+"M: SCOPE, TUNE, AF Spectro"
+],
+"5b7d26c4d99b": [
+"238",
+"238"
+],
+"5b8c211fa573": [
+"CAG AM pour mieux recevoir l'AM (quand elle est active, en mode « capture de fréquence » du spectre, les registres ne se règlent pas si la modulation est l'AM).",
+"AGC AM для лучшего приёма AM (когда она активна, в режиме «захвата частоты» спектра регистры не настраиваются, если модуляция AM)."
+],
+"5b8d28588511": [
+"ats-mini-pro (sirruf)",
+"ats-mini-pro (sirruf)"
+],
+"5ba18a6f7881": [
+"SetRxA séparé en SetRxF (audio FM) et SetRxA (audio AM) ; SetRxG, la porte de bruit, ne change pas.",
+"SetRxA разделено на SetRxF (аудио FM) и SetRxA (аудио AM); SetRxG, шумовой порог, не меняется."
+],
+"5ba2caeadfea": [
+"La radio émet-elle sur la bande CB ? Peut-on parler avec les routiers ?",
+"Передаёт ли рация в диапазоне CB? Можно ли говорить с дальнобойщиками?"
+],
+"5bab61eb5317": [
+"?",
+"?"
+],
+"5bae67d85174": [
+"XIT actif / coupé",
+"XIT вкл. / выкл."
+],
+"5bb428e25cd8": [
+"Notes personnelles (stations reçues, réglages, variantes)",
+"Личные заметки (принятые станции, настройки, варианты)"
+],
+"5bb42c9911c4": [
+"<b>C'est quoi ?</b> Transmission de texte en FSK : deux tonalités alternent, l'une pour le bit 1 (mark), l'autre pour le bit 0 (space). C'est le plus ancien mode numérique encore actif, utilisé en radioamateur (surtout en concours), pour la météo et par des stations commerciales ou militaires.",
+"<b>Что это?</b> Передача текста в FSK: чередуются два тона, один для бита 1 (mark), другой для бита 0 (space). Это самый старый цифровой режим, который до сих пор работает; его используют радиолюбители (особенно в соревнованиях), метеослужбы, коммерческие и военные станции."
+],
+"5bb5a330fee8": [
+"Fork de F4HWN avec du code de NTOIVOLA, egzumer et Dual Tachyon. Versions Sonic 1K et 4K. UV-K1 (USB-C) et versions RS232. Version V76 (15 novembre 2026), et V77 SPOC : variante dont le spectre est remplacé par un balayage POCSAG avec décodeur (18 novembre 2026). Dépôt : github.com/Robby69400/Sonic.",
+"Форк F4HWN с кодом NTOIVOLA, egzumer и Dual Tachyon. Версии Sonic 1K и 4K. UV-K1 (USB-C) и версии RS232. Версия V76 (15 ноября 2026) и V77 SPOC: вариант, в котором спектр заменён сканированием POCSAG с декодером (18 ноября 2026). Репозиторий: github.com/Robby69400/Sonic."
+],
+"5bbf3d3cf06c": [
+"Pas de radiodiffusion (balises NDB aviation 190 - 535 kHz)",
+"Без вещания (авиационные маяки NDB 190 - 535 кГц)"
+],
+"5bc2bed28b7b": [
+"R1, R2",
+"R1, R2"
+],
+"5bc4e454c693": [
+"VR2B",
+"VR2B"
+],
+"5bce00e5b514": [
+"Rétroéclairage de l'écran, réglé en 2 étapes, durée puis luminosité. <b>Durée</b> : OFF occultation totale (même les diodes RX/TX restent éteintes) ; KEY comme OFF, mais les touches avant allument 5 s ; 2, 5, 10, 20 s, 2 min : durée d'éclairage, qui ne s'éteint qu'à la fin de la réception ; ON éclairage permanent. <b>Luminosité</b> : bri 0 à 7. Pour régler, choisis la durée, puis reviens dans Light pour la luminosité.",
+"Подсветка экрана, настраивается в 2 шага: длительность, затем яркость. <b>Длительность</b>: OFF полное затемнение (даже диоды RX/TX не горят); KEY как OFF, но передние клавиши включают на 5 с; 2, 5, 10, 20 с, 2 мин: длительность свечения, которое гаснет только после окончания приёма; ON постоянное свечение. <b>Яркость</b>: bri 0 - 7. Чтобы настроить, выбери длительность, затем вернись в Light для яркости."
+],
+"5bdae07d8bbb": [
+"USB ; FM au-dessus de 29 MHz",
+"USB; FM выше 29 МГц"
+],
+"5be2d4dac15f": [
+"Relais WIDE1-1",
+"Relais WIDE1-1"
+],
+"5be4572c16ab": [
+"Vérifier liens, touches et captures ; retirer les « à confirmer » devenus sûrs.",
+"Проверить ссылки, клавиши и снимки экрана; убрать «нужно подтвердить», ставшие определёнными."
+],
+"5beca76ac21e": [
+"POCSAG, FLEX",
+"POCSAG, FLEX"
+],
+"5bf4f475f48d": [
+"BW 125 kHz",
+"BW 125 kHz"
+],
+"5bf64849b259": [
+"InvAudio (application des utilisateurs)",
+"InvAudio (пользовательское приложение)"
+],
+"5bf8debb0554": [
+"Niveau de la CAG AM (réduit le bruit dans certains cas).",
+"Уровень AGC AM (в некоторых случаях уменьшает шум)."
+],
+"5bfc514b86d6": [
+"Clé RTL-SDR",
+"Донгл RTL-SDR"
+],
+"5bfdb4681290": [
+"D-STAR",
+"D-STAR"
 ]
 }
