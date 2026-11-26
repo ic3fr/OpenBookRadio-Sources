@@ -45758,5 +45758,445 @@
 "fd6fcc8877f2": [
 "<b>Dynamo à manivelle, groupe électrogène</b> : des solutions de dernier recours, bruyantes ou peu efficaces.",
 "<b>Динамо с рукояткой, генератор</b>: решения на крайний случай, шумные или малоэффективные."
+],
+"fd739f4bf1c7": [
+"Chaque sous-bande impose un rapport cyclique maximal : à 1 %, un émetteur n'occupe pas le canal plus de 36 s par heure. Les capteurs envoient donc des messages très courts, souvent toutes les 30 à 60 s ou plus : de la patience.",
+"Каждый поддиапазон устанавливает максимальный коэффициент заполнения: при 1 % передатчик занимает канал не более 36 с в час. Поэтому датчики отправляют очень короткие сообщения, часто каждые 30 - 60 с или реже: нужно терпение."
+],
+"fd78bd96037b": [
+"principes",
+"принципы"
+],
+"fd791cb5decd": [
+"<b>FM</b> : FM VFO et FM Memory passent en 3.6.0-gogu (barre d'état continue, verrouillage du clavier) ; à réinstaller ensemble.",
+"<b>FM</b>: FM VFO и FM Memory переходят на 3.6.0-gogu (непрерывная строка состояния, блокировка клавиатуры); переустанавливать вместе."
+],
+"fd7a8dff7ed2": [
+"Ce que j'entends",
+"Что я слышу"
+],
+"fd8773b284dd": [
+"Règle le jeu des contacts au plus petit qui reste franc (0,5 à 0,7 mm pour le modèle A).",
+"Установи зазор контактов как можно меньше, чтобы он оставался чётким (0,5 - 0,7 мм для модели A)."
+],
+"fd8805359fce": [
+"3 él. : 7 dBi ; 5 él. : 10 dBi ; 10 él. : 13 dBi",
+"3 эл.: 7 dBi; 5 эл.: 10 dBi; 10 эл.: 13 dBi"
+],
+"fd8a8e20ee12": [
+"Nations unies (New York)",
+"ООН (Нью-Йорк)"
+],
+"fd9268a8fba9": [
+"Appui long sur * quand A et B sont libres",
+"Долгое нажатие *, когда A и B свободны"
+],
+"fd94aed12dd4": [
+"Connecteur N",
+"Разъём N"
+],
+"fd9c6e3fb1bd": [
+"<b><font name=\"DVM\">P</font></b> <font size=\"5.6\" color=\"#6B6B7B\">80</font>",
+"<b><font name=\"DVM\">P</font></b> <font size=\"5.6\" color=\"#6B6B7B\">80</font>"
+],
+"fd9c71bbf7dd": [
+"3. Ouvre le châssis en le faisant pivoter ; repère les fils du haut-parleur et ne tire pas dessus en posant la moitié haute.",
+"3. Открой шасси, поворачивая его; найди провода громкоговорителя и не тяни за них, откладывая верхнюю половину."
+],
+"fda3959a0b90": [
+"Mesurer une puissance exacte : les dBm sont indicatifs",
+"Измерить точную мощность: дБм ориентировочные"
+],
+"fda8544dee80": [
+"6 : quartz",
+"6: кварц"
+],
+"fda87b74865c": [
+"Les pieds sont à faible angle du sol : on peut y poser n'importe quoi, des pierres à une partie du paquetage, sans masquer la zone utile de l'antenne.",
+"Они находятся под малым углом к поверхности, и на них можно что-то привалить, от камней до любой части экипировки, которая там поместится, не затеняя рабочую область антенны."
+],
+"fdacf918e378": [
+"Courant continu conseillé",
+"Рекомендуемый постоянный ток"
+],
+"fdade535e1da": [
+"<b>Le signal.</b> Un éclair crée un claquement radio ; une partie suit les lignes du champ magnétique terrestre jusqu'à l'autre hémisphère et revient, les aigus en premier. <b>Waterfall.</b> Un « tiouuu » qui descend de l'aigu au grave en une ou deux secondes, juste après un claquement ; des craquements (sferics) partout. Sous 10 kHz, avec un récepteur VLF loin des lignes électriques (fiche 49).",
+"<b>Сигнал.</b> Молния создаёт радиотреск; часть идёт вдоль линий магнитного поля Земли к другому полушарию и возвращается, высокие первыми. <b>Водопад.</b> «Тиууу», спускающееся от высокого к низкому за одну - две секунды, сразу после треска; повсюду потрескивание (sferics). Ниже 10 кГц, с VLF-приёмником, вдали от линий электропередачи (лист 49)."
+],
+"fdbc9c3cfbcc": [
+"Usage des VFO du haut et du bas",
+"Использование верхнего и нижнего VFO"
+],
+"fdbf39f1c10c": [
+"Reçu",
+"Принято"
+],
+"fdc5d91bcf37": [
+"4. Les touches",
+"4. Клавиши"
+],
+"fdc7ff189d52": [
+"Balun 4:1 (Guanella)",
+"Balun 4:1 (Guanella)"
+],
+"fdd79a082dd0": [
+"Où ?",
+"Где?"
+],
+"fde525a828a8": [
+"Tone, rToneFreq, cToneFreq, DtcsCode",
+"Tone, rToneFreq, cToneFreq, DtcsCode"
+],
+"fde6e24477f9": [
+"Mesurer",
+"Измерить"
+],
+"fdf6e9724066": [
+"Trait fin, allumé et éteint",
+"Тонкая черта, которая включается и выключается"
+],
+"fdf6f117ce3a": [
+"Mesure la hauteur et la densité de l'ionosphère ; les ionogrammes publiés aident à prévoir la propagation",
+"Измеряет высоту и плотность ионосферы; опубликованные ионограммы помогают прогнозировать распространение"
+],
+"fdf943dd853f": [
+"UR",
+"UR"
+],
+"fdf981bb1a57": [
+"M : fige",
+"M: замораживает"
+],
+"fdfe79c8aef2": [
+"Mode développeur, puis Load Module, à refaire au démarrage",
+"Режим разработчика, затем Load Module, повторять при запуске"
+],
+"fe07f11d2962": [
+"RIT / XIT et d'autres actions CW rapides pour les touches latérales.",
+"RIT / XIT и другие быстрые CW-действия для боковых клавиш."
+],
+"fe0896edd542": [
+"le 0 V commun",
+"общий 0 В"
+],
+"fe0bd13f7966": [
+"Prochaine heure d'écoute et moyen de repli",
+"Следующее время прослушивания и запасное средство"
+],
+"fe1aa15daaa2": [
+"<font name=\"DVM\">5</font>",
+"<font name=\"DVM\">5</font>"
+],
+"fe1df6a46aac": [
+"Au plus près du régulateur",
+"Как можно ближе к стабилизатору"
+],
+"fe1ea580eb6b": [
+"PTT 2",
+"PTT 2"
+],
+"fe21f5b3a897": [
+"EXIT arrête le scan.",
+"EXIT останавливает сканирование."
+],
+"fe220c52b55a": [
+"<b>Réception seule</b>",
+"<b>Только приём</b>"
+],
+"fe2526f8a284": [
+"Type code",
+"Type code"
+],
+"fe2a1ed61753": [
+"Affirmatif, négatif",
+"Да, нет"
+],
+"fe2d8a9ec489": [
+"<font size=\"6\">VT</font> <font size=\"5.6\" color=\"#6B6B7B\">11</font>",
+"<font size=\"6\">VT</font> <font size=\"5.6\" color=\"#6B6B7B\">11</font>"
+],
+"fe2f07bb417c": [
+"CubeSat, ISS, Doppler, Spoutnik",
+"CubeSat, МКС, Доплер, Спутник"
+],
+"fe4346dd278c": [
+"MHz, radioralliement",
+"МГц, приводной сигнал"
+],
+"fe4bc7ad07cf": [
+"Passif seulement ; voir la légalité plus bas",
+"Только пассивно; см. законность ниже"
+],
+"fe4e51489e4b": [
+"Messagerie texte à très faible signal ; très utilisée en secours quand tout le reste est coupé",
+"Текстовые сообщения при очень слабом сигнале; очень распространены в чрезвычайных ситуациях, когда всё остальное отключено"
+],
+"fe4eb593fb53": [
+"<b>Courbe.</b> Chaque ligne d'une image devient un groupe de tonalités : le son ressemble à du bruit. <b>Waterfall.</b> Le texte ou le dessin apparaît directement sur l'écran du SDR (fiche 41).",
+"<b>Кривая.</b> Каждая строка изображения становится группой тонов: звук похож на шум. <b>Водопад.</b> Текст или рисунок появляется прямо на экране SDR (лист 41)."
+],
+"fe5cad2fbe18": [
+"<b><font name=\"DVM\">p</font></b> <font size=\"5.6\" color=\"#6B6B7B\">112</font>",
+"<b><font name=\"DVM\">p</font></b> <font size=\"5.6\" color=\"#6B6B7B\">112</font>"
+],
+"fe5dbbcea5ce": [
+"8",
+"8"
+],
+"fe636d7e5345": [
+"<b>Programmer soi-même</b> : Arduino IDE ou PlatformIO avec les bibliothèques M5Stack ; ou UIFlow, programmation par blocs, pour débuter.",
+"<b>Программировать самому</b>: Arduino IDE или PlatformIO с библиотеками M5Stack; или UIFlow, блочное программирование, для начала."
+],
+"fe63cbb26b2b": [
+"B, ancienne : K1-V8.0 et avant",
+"B, старая: K1-V8.0 и более ранние"
+],
+"fe6fd194cb0d": [
+"Schéma dessiné pour ce guide. R1 et R3 forment un diviseur par deux ; R2 et l'antenne aussi. Tant que l'antenne fait 50 Ω, B et C sont à la même tension.",
+"Схема нарисована для этого руководства. R1 и R3 образуют делитель на два; R2 и антенна — тоже. Пока у антенны 50 Ом, у B и C одинаковое напряжение."
+],
+"fe7144580830": [
+"Canal 16",
+"Канал 16"
+],
+"fe72dea15b3a": [
+"Paddle câblé par le connecteur USB-C. Manipulateur iambique actif.",
+"Paddle подключён через разъём USB-C. Ямбический манипулятор активен."
+],
+"fe773a0a2032": [
+"Une fois un résultat trouvé, appuie sur <b>MENU / SAVE</b>, choisis une mémoire de destination avec UP / DOWN ou les touches numériques, puis appuie sur <b>MENU</b> et confirme SAVE?. Les mémoires vides sont marquées CH-xxxx ; les occupées montrent le numéro et le nom du canal, raccourci avec « .. » si besoin. Un résultat enregistré s'ouvre directement en mode MR, sans ouvrir aussi le menu principal.",
+"Найдя результат, нажми <b>MENU / SAVE</b>, выбери память назначения через UP / DOWN или цифровые клавиши, затем нажми <b>MENU</b> и подтверди SAVE?. Пустые памяти помечены CH-xxxx; занятые показывают номер и название канала, сокращённое через «..», если нужно. Сохранённый результат открывается сразу в режиме MR, не открывая ещё и главное меню."
+],
+"fe7a933a645a": [
+"Freine le courant de la même façon à toutes les fréquences ; transforme l'énergie en chaleur",
+"Тормозит ток одинаково на всех частотах; превращает энергию в тепло"
+],
+"fe7d220409c9": [
+"Adresses des stations (appelant, appelé), qualité de la liaison, courts messages texte (AMD)",
+"Адреса станций (вызывающей и вызываемой), качество связи, короткие текстовые сообщения (AMD)"
+],
+"fe7f8ec6902d": [
+"RF Log Lite",
+"RF Log Lite"
+],
+"fe82da445226": [
+"<b>Depuis le navigateur</b> : <b>ESP Launchpad</b> (espressif.github.io/esp-launchpad), dans Chrome ou Edge (API Web Serial, comme UV Studio, fiche 8). On choisit le port, l'adresse et le fichier .bin, puis on programme.",
+"<b>Из браузера</b>: <b>ESP Launchpad</b> (espressif.github.io/esp-launchpad), в Chrome или Edge (API Web Serial, как UV Studio, лист 8). Выбирают порт, адрес и файл .bin, затем программируют."
+],
+"fe850615746a": [
+"64,8 cm",
+"64,8 cm"
+],
+"fe85ee050978": [
+"Puissance d'émission",
+"Мощность передачи"
+],
+"fe86df2cba40": [
+"3. État et besoin",
+"3. Состояние и потребность"
+],
+"fe88a7bef376": [
+"G = 10 log (η (π D / λ)<super>2</super>), η ≈ 0,55",
+"G = 10 log (η (π D / λ)<super>2</super>), η ≈ 0,55"
+],
+"fe9a342a4cd0": [
+"<b>Retirer la puce radio d'origine (BK1080)</b>. <b>Méthode A (air chaud, conseillée)</b> : chauffe uniformément les pattes de la puce à l'air chaud (vers 350 °C) ; quand l'étain fond, retire doucement la puce à la pince (vidéo de référence : bilibili.com/video/BV1qX4y177SS).",
+"<b>Снять оригинальную радиомикросхему (BK1080)</b>. <b>Метод A (горячий воздух, рекомендуется)</b>: равномерно прогрей выводы микросхемы горячим воздухом (около 350 °C); когда припой расплавится, осторожно сними микросхему пинцетом (эталонное видео: bilibili.com/video/BV1qX4y177SS)."
+],
+"fe9aa251e4e1": [
+"JFET canal P",
+"JFET с каналом P"
+],
+"fea28779aa93": [
+"Solution, réponse",
+"Решение, ответ"
+],
+"fea58cc2388c": [
+"Puissance d'émission, enregistrée dans les calibrations (à l'entrée, 0 s'affiche ; fais défiler ▲/▼ ou EXIT pour voir la valeur). Pour l'enregistrer : choisis la fréquence ou la bande et le niveau de puissance à ajuster (HIGH / MID / LOW), entre dans PWR, change la valeur et appuie sur M. La valeur PWR diffère au début, au milieu et à la fin de chaque bande, et pour chaque niveau de puissance !!!",
+"Мощность передачи, сохранённая в калибровках (при входе показывается 0; прокручивай ▲/▼ или EXIT, чтобы увидеть значение). Чтобы сохранить: выбери частоту или диапазон и уровень мощности, который нужно подстроить (HIGH / MID / LOW), войди в PWR, измени значение и нажми M. Значение PWR различается в начале, середине и конце каждого диапазона и для каждого уровня мощности!!!"
+],
+"febf33c4aa2b": [
+"Module 12 V vers USB-A et USB-C (PD), 3 A ou plus",
+"Модуль 12 В - USB-A и USB-C (PD), 3 А или больше"
+],
+"fecbe05d0d26": [
+"Emplacement",
+"Расположение"
+],
+"feccf55174c5": [
+"Le RIT décale ta fréquence de réception et le XIT ta fréquence d'émission de la même valeur, jusqu'à ±9,99 kHz par pas de 10 Hz, sans bouger le réglage de fréquence. On peut activer l'un, l'autre ou les deux. Le décalage et les interrupteurs ne sont gardés qu'en mémoire vive : la radio s'allume toujours avec les deux coupés et un décalage nul.",
+"RIT сдвигает твою частоту приёма, а XIT — частоту передачи на одно и то же значение, до ±9,99 кГц с шагом 10 Гц, не меняя настройку частоты. Можно включить один, другой или оба. Сдвиг и переключатели хранятся только в оперативной памяти: рация всегда включается с обоими выключенными и нулевым сдвигом."
+],
+"feccfc1d1aaf": [
+"Change le mode PTT : maintenir pour parler, ou un appui pour émettre et un autre pour arrêter.",
+"Меняет режим PTT: удерживать, чтобы говорить, или одно нажатие, чтобы передавать, и ещё одно, чтобы остановить."
+],
+"fecd130c1b46": [
+"Modification de l'UV-K1",
+"Модификация UV-K1"
+],
+"fed3b90728ea": [
+"-37",
+"-37"
+],
+"feda287b63fc": [
+"La jonction avec le déphaseur doit aussi être bien isolée et renforcée mécaniquement par de la gaine thermo, de préférence avec une couche de colle à l'intérieur.",
+"Так же соединение с фазовращателем тоже нужно хорошо заизолировать и механически укрепить термоусадкой, желательно с клеевым слоем внутри."
+],
+"fedd04ab96a1": [
+"atakusi",
+"atakusi"
+],
+"fee17c2acbf1": [
+"Tension fixe en inverse",
+"Фиксированное обратное напряжение"
+],
+"fee547f60dfe": [
+"POPUPS",
+"POPUPS"
+],
+"feea3cb046e1": [
+"28, 29, 31",
+"28, 29, 31"
+],
+"feee53b18a5e": [
+"Parcourt les entrées (les entrées sélectionnées sont affichées en premier).",
+"Перебирает записи (выбранные записи показываются первыми)."
+],
+"fef6689a7e8a": [
+"Patience ; le Morse et les modes numériques avec correction d'erreurs résistent mieux que la voix",
+"Терпение; морзянка и цифровые режимы с исправлением ошибок устойчивее голоса"
+],
+"fef8e889dc3b": [
+"Licence",
+"Лицензия"
+],
+"ff136deb7014": [
+"Coefficient de réflexion",
+"Коэффициент отражения"
+],
+"ff13c9e7f861": [
+"LED",
+"LED"
+],
+"ff13cbcabdd1": [
+"Appuie sur <b>MENU</b> dans HEARD pour ouvrir <b>SEND PING</b> et <b>AUTO CHECK</b>. SEND PING lance le Range Check normal de 12 secondes.",
+"Нажми <b>MENU</b> в HEARD, чтобы открыть <b>SEND PING</b> и <b>AUTO CHECK</b>. SEND PING запускает обычный 12-секундный Range Check."
+],
+"ff1a06241571": [
+"Le firmware (sources et fichiers compilés) n'est pas le même selon le modèle de radio ; l'UV-K5 V3 et l'UV-K1 utilisent le même. Il faut charger le firmware de son modèle : le mauvais ne fonctionnera pas et demandera un nouveau flashage ; dans les pires cas signalés, il a fallu des méthodes lourdes pour remettre la radio en état. La modification pour le paddle est semblable d'un modèle à l'autre, mais la carte, les points de soudure et les illustrations diffèrent.",
+"Прошивка (исходный код и скомпилированные файлы) различается для разных моделей раций; UV-K5 V3 и UV-K1 используют одну и ту же. Нужно скачать прошивку своей модели: неправильная не будет работать и потребует новой прошивки; в худших известных случаях, чтобы вернуть рацию в строй, понадобились сложные методы. Модификация для paddle похожа для разных моделей, но плата, точки пайки и иллюстрации различаются."
+],
+"ff1a572a5dcd": [
+"Tout sélectionner / tout désélectionner.",
+"Выбрать всё / снять выбор со всего."
+],
+"ff1af00b4b73": [
+"fldigi, MultiPSK",
+"fldigi, MultiPSK"
+],
+"ff22b8a37bdf": [
+"<b>Sécurité.</b> Lunettes de protection, fumées aspirées ou pièce aérée, fer toujours reposé sur son support. Avec l'étain au plomb, lave-toi les mains après et ne mange pas à l'établi.",
+"<b>Безопасность.</b> Защитные очки, вытяжка дыма или проветриваемое помещение, паяльник всегда на подставке. Со свинцовым припоем мой руки после работы и не ешь за рабочим столом."
+],
+"ff22d5dc3b50": [
+"Appartenance à une liste (ou destination BAND / MONITOR quand elle est proposée) et nom du canal (7 caractères ; listes : 6, bandes : 8).",
+"Принадлежность к списку (или назначение BAND / MONITOR, когда оно предлагается) и название канала (7 символов; списки: 6, диапазоны: 8)."
+],
+"ff33a8f10515": [
+"1124",
+"1124"
+],
+"ff3686365226": [
+"Quelques appareils utiles pour la radio",
+"Несколько полезных для радио устройств"
+],
+"ff420810dcd0": [
+"github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3 : firmwares, modules CHIRP, guides, sources des applications Falcon.",
+"github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3: прошивки, модули CHIRP, руководства, исходный код приложений Falcon."
+],
+"ff4d7a5794fa": [
+"1 seulement si A et B valent 1",
+"1, только если A и B равны 1"
+],
+"ff4e68009233": [
+"Mini-ordinateur de la taille d'une carte bancaire, avec écran et vrai clavier (ESP32-S3). Cardputer d'origine ou V1.1",
+"Мини-компьютер размером с банковскую карту, с экраном и настоящей клавиатурой (ESP32-S3). Оригинальный Cardputer или V1.1"
+],
+"ff5c16c1961b": [
+"Schéma de principe dessiné pour ce guide, avec des valeurs calculées mais non essayées sur banc : à valider sur une charge fictive. Les blocs montrent le sens du signal ; la masse est commune à tout le montage.",
+"Принципиальная схема нарисована для этого руководства, со значениями, рассчитанными, но не проверенными на стенде: проверь на эквиваленте нагрузки. Блоки показывают направление сигнала; масса общая для всей схемы."
+],
+"ff5dd8c762fc": [
+"M : remet PK, MN et tendance à zéro",
+"M: сбрасывает PK, MN и тенденцию"
+],
+"ff5ea6648ef9": [
+"Menus F1Shrt, F1Long, F2Shrt, F2Long (appui bref / long sur SK1 et SK2) et M Long (appui long sur MENU). Actions disponibles :",
+"Меню F1Shrt, F1Long, F2Shrt, F2Long (короткое / долгое нажатие SK1 и SK2) и M Long (долгое нажатие MENU). Доступные действия:"
+],
+"ff60117a8339": [
+"27. AM_fix",
+"27. AM_fix"
+],
+"ff6956d4a709": [
+"00 226 1234 (France)",
+"00 226 1234 (Франция)"
+],
+"ff76025fd8a5": [
+"<b><font name=\"DVM\">b</font></b> <font size=\"5.6\" color=\"#6B6B7B\">98</font>",
+"<b><font name=\"DVM\">b</font></b> <font size=\"5.6\" color=\"#6B6B7B\">98</font>"
+],
+"ff79cfffd5e8": [
+"df = B / N (B bande audio, N colonnes)",
+"df = B / N (B аудиополоса, N столбцов)"
+],
+"ff8e8822acc3": [
+"1,8 m",
+"1,8 m"
+],
+"ff8f841190a6": [
+"≈ 36 Ω avec radiaux horizontaux, ≈ 50 Ω avec radiaux inclinés à 45° ; J-pole ≈ 50 Ω au point de prise ; asymétrique",
+"≈ 36 Ом с горизонтальными радиалами, ≈ 50 Ом с радиалами, наклонёнными на 45°; J-pole ≈ 50 Ом в точке отвода; несимметричная"
+],
+"ff95daadc558": [
+"10 spires, mesure de L au NanoVNA : AL = L (nH) / 100",
+"10 витков, измерение L на NanoVNA: AL = L (нГн) / 100"
+],
+"ff97b446811a": [
+"Pause après la détection d'un signal (en ms) ; 0 = reprise immédiate du balayage.",
+"Пауза после обнаружения сигнала (в мс); 0 = немедленное возобновление развёртки."
+],
+"ff9a20ed8539": [
+"Messages météo donnés aux équipages (vent, QNH).",
+"Метеосообщения для экипажей (ветер, QNH)."
+],
+"ff9b82d83ed1": [
+"Région 2 (Amériques)",
+"Регион 2 (Америка)"
+],
+"ffa103927940": [
+"FLEX RX",
+"FLEX RX"
+],
+"ffa23a96bb6d": [
+"45. n.Close",
+"45. n.Close"
+],
+"ffab859ad014": [
+"Ancienne détresse, abandonnée en 1999",
+"Старая частота бедствия, отменённая в 1999 году"
+],
+"ffb79b3fdb5a": [
+"Bande indiquée : 240 à 290 MHz (satellites militaires UHF). Cotes reprises du plan ; elles ne sont pas recalculées, donc contrôle la différence de phase avant de t'y fier.",
+"Указанный диапазон: 240 - 290 МГц (военные UHF-спутники). Размеры взяты с чертежа; они не пересчитаны, поэтому проверь разность фаз, прежде чем на них полагаться."
+],
+"ffc2924ddd25": [
+"3 chiffres : 103 = 10 × 10³ = 10 kΩ ; 472 = 4,7 kΩ. 4 chiffres : 1002 = 10 kΩ. « R » marque la virgule : 4R7 = 4,7 Ω",
+"3 цифры: 103 = 10 × 10³ = 10 кОм; 472 = 4,7 кОм. 4 цифры: 1002 = 10 кОм. «R» обозначает запятую: 4R7 = 4,7 Ом"
+],
+"ffc6d9653d6e": [
+"131,725",
+"131,725"
 ]
 }
