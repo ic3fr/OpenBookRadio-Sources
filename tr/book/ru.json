@@ -14078,5 +14078,445 @@
 "4da01aef70df": [
 "204 mm",
 "204 mm"
+],
+"4da23f71f765": [
+"Coupure",
+"Разрыв"
+],
+"4da88b49fca3": [
+"La <b>modulation</b> (OOK, FSK) dit ce qui varie sur la porteuse ; le <b>codage</b> (NRZ, Manchester, PWM, PPM) dit comment les bits sont représentés.",
+"<b>Модуляция</b> (OOK, FSK) говорит, что меняется на несущей; <b>кодирование</b> (NRZ, Manchester, PWM, PPM) говорит, как представлены биты."
+],
+"4da9392ffb16": [
+"En mode fréquence : crée un canal à partir des réglages en cours. Sur un canal mémoire : EDIT / NEW / DEL CH. Sur un emplacement de bande (4067–4096) : actions de bande (BND).",
+"В режиме частоты: создаёт канал из текущих настроек. На канале памяти: EDIT / NEW / DEL CH. На слоте диапазона (4067–4096): действия с диапазоном (BND)."
+],
+"4daee27c5db8": [
+"3 appuis rapides sur PTT (3 s après l'allumage)",
+"3 быстрых нажатия PTT (через 3 с после включения)"
+],
+"4db95b89a8a6": [
+"<b>LC en série</b> : à la résonance, son impédance devient très petite. Il laisse passer une seule fréquence, ou, placé vers la masse, la supprime : c'est un « piège » contre une station gênante.",
+"<b>Последовательный LC</b>: на резонансе его импеданс становится очень малым. Он пропускает только одну частоту или, включённый на массу, подавляет её: это «ловушка» против мешающей станции."
+],
+"4dbc63a28717": [
+"Ondes, propagation et antennes",
+"Волны, распространение и антенны"
+],
+"4dc7487a2c3a": [
+"Rayons gainés de noir.",
+"Спицы в чёрной термоусадке."
+],
+"4dc79948ba6b": [
+"Aiguille de cap à droite",
+"Стрелка курса справа"
+],
+"4dca5ec5d949": [
+"40 m",
+"40 m"
+],
+"4dcde654771a": [
+"1296,200 MHz (appel SSB)",
+"1296,200 МГц (вызов SSB)"
+],
+"4dcf5e270a7e": [
+"Phénomène",
+"Явление"
+],
+"4dd69deac995": [
+"rosace de protection de serrure (si l'on ne peut pas fraiser l'ensemble de pliage du réflecteur) ;",
+"защитная чашка замочной личинки (если нет возможности фрезеровать узел складывания рефлектора);"
+],
+"4de1da60bb2e": [
+"<b>Ce que ça ouvre</b> : le VHF/UHF (2 m et 70 cm) en FM avec relais et APRS (fiche 36), la HF en phonie, en CW (fiche 51) et en modes numériques (fiche 30), les satellites. Puissance et sous-bandes dépendent de la classe de licence.",
+"<b>Что это открывает</b>: VHF/UHF (2 м и 70 см) в FM с ретрансляторами и APRS (лист 36), HF в телефонии, CW (лист 51) и цифровых режимах (лист 30), спутники. Мощность и поддиапазоны зависят от категории лицензии."
+],
+"4de54c653c06": [
+"-87",
+"-87"
+],
+"4de95099b683": [
+"STE · RP STE",
+"STE · RP STE"
+],
+"4df0621fb2f9": [
+"20,005 et 40,002 MHz ; il s'est tu au bout de 21 jours",
+"20,005 и 40,002 МГц; замолчал через 21 день"
+],
+"4df4aef10ad8": [
+"puissance max. (500 mW)",
+"макс. мощность (500 мВт)"
+],
+"4df8380a883d": [
+"Canal 11",
+"Канал 11"
+],
+"4e09a8ff5b2f": [
+"<b>Zener</b> : R = (Ue - UZ) / I. Une Zener 5V1 alimentée en 12 V avec 10 mA : R = 690 Ω, prends 680 Ω (P = 0,07 W).",
+"<b>Стабилитрон</b>: R = (Uвх - UZ) / I. Стабилитрон 5V1 от 12 В при 10 мА: R = 690 Ом, бери 680 Ом (P = 0,07 Вт)."
+],
+"4e15a0064744": [
+"vérifier la version et l'emplacement",
+"проверить версию и слот"
+],
+"4e21cf6cf8ee": [
+"CRR, VHF marine, MMSI",
+"CRR, морской VHF, MMSI"
+],
+"4e4593400c80": [
+"inox M3 × 14 mm, pointe conique (DIN 914)",
+"нержавейка M3 × 14 мм, конический конец (DIN 914)"
+],
+"4e4651655030": [
+"Quatre signatures à reconnaître",
+"Четыре сигнатуры, которые нужно узнавать"
+],
+"4e46d7c6ed58": [
+"décapeur thermique pour la gaine thermorétractable ;",
+"фен для обработки термоусадки;"
+],
+"4e4afb61db90": [
+"OpenCPN",
+"OpenCPN"
+],
+"4e583aacc6d5": [
+"SDR, gr-iridium, iridium-toolkit",
+"SDR, gr-iridium, iridium-toolkit"
+],
+"4e5973dfa2ff": [
+"CP2102, CH340 ou FT232RL, avec une sortie <b>3,3 V</b>",
+"CP2102, CH340 или FT232RL, с выходом <b>3,3 В</b>"
+],
+"4e5cfe84d025": [
+"2N3904, 2N2222 (NPN)",
+"2N3904, 2N2222 (NPN)"
+],
+"4e63d5b19361": [
+"Cadence de la classe A : environ 3 min à l'ancre ou à quai, 10 s jusqu'à 14 nœuds, 6 s de 14 à 23 nœuds, 2 s au-delà, et plus rapide encore en cours de changement de cap.",
+"Темп класса A: примерно 3 мин на якоре или у причала, 10 с до 14 узлов, 6 с от 14 до 23 узлов, 2 с выше, и ещё чаще при смене курса."
+],
+"4e66c862a2d2": [
+"La V3 a un tuner R820T2 et passe par le mode « direct sampling » pour la HF, avec de moins bons résultats. Utilise les pilotes du fabricant pour la V4 : les anciens logiciels peuvent mal la gérer",
+"V3 имеет тюнер R820T2 и для HF использует режим «direct sampling», с худшими результатами. Для V4 используй драйверы производителя: старые программы могут плохо с ней работать"
+],
+"4e68f0b00f13": [
+"radiosonde_auto_rx, SondeHub",
+"radiosonde_auto_rx, SondeHub"
+],
+"4e6c16fea533": [
+"Les commandes",
+"Команды"
+],
+"4e6f29ed86d7": [
+"Très robuste, supporte le couplage acoustique ; fréquence audio fixée à 1500 Hz, difficile à dérégler",
+"Очень надёжный, выдерживает акустическое соединение; звуковая частота фиксирована на 1500 Гц, её трудно сбить"
+],
+"4e7015ec8430": [
+"1. Installe une version récente de CHIRP-next si tu n'en as pas.",
+"1. Установи свежую версию CHIRP-next, если её нет."
+],
+"4e715825ce66": [
+"coupe-aigus FM (multitrajets)",
+"срезание высоких частот FM (многолучёвость)"
+],
+"4e779158827d": [
+"Énergie (Wh) = U × capacité (Ah)",
+"Энергия (Вт·ч) = U × ёмкость (А·ч)"
+],
+"4e7bbeef879f": [
+"SetNFM",
+"SetNFM"
+],
+"4e7ca07b2e78": [
+"<b>Choisir le récepteur</b> : loin de toi pour une station lointaine, près de toi pour une station proche bien propre.",
+"<b>Выбрать приёмник</b>: далеко от себя для дальней станции, рядом для чистой близкой станции."
+],
+"4e7e54e19191": [
+"La compatibilité du Cardputer Adv n'est pas annoncée par l'auteur tant qu'elle n'a pas été vérifiée sur un vrai appareil.",
+"Автор не заявляет совместимости с Cardputer Adv, пока её не проверили на настоящем устройстве."
+],
+"4e7fe9d89dee": [
+"Radar transhorizon (« woodpecker »)",
+"Загоризонтный радар («дятел»)"
+],
+"4e829eccdd38": [
+"Édition de tous les jours du projet d'Armel (F4HWN) et muzkr pour UV-K1 et UV-K5 V3. Version 7.0.0 (18 novembre 2026) : elle contient maintenant les applications overlay (64 emplacements, API 4).",
+"Повседневная редакция проекта Armel (F4HWN) и muzkr для UV-K1 и UV-K5 V3. Версия 7.0.0 (18 ноября 2026): теперь она содержит приложения overlay (64 слота, API 4)."
+],
+"4e8a8f3f47dc": [
+"Table ASCII (codes 0 à 127)",
+"Таблица ASCII (коды 0 - 127)"
+],
+"4e8c9e9c66b9": [
+"WSPR, balises de propagation, NCDXF",
+"WSPR, маяки распространения, NCDXF"
+],
+"4e90fe1ccfcd": [
+"Mode identifié",
+"Режим определён"
+],
+"4e91274e482b": [
+"Si4732",
+"Si4732"
+],
+"4e9314b41596": [
+"VARA, ARDOP",
+"VARA, ARDOP"
+],
+"4e981f392481": [
+"F8",
+"F8"
+],
+"4ea2eb4d9cad": [
+"<b>2. Soude</b> trois fils : TXD vers le manchon 3,5 mm, RXD vers la bague 2,5 mm, GND vers le manchon 2,5 mm. Rien d'autre. Gaine chaque soudure.",
+"<b>2. Припаяй</b> три провода: TXD к гильзе 3,5 мм, RXD к кольцу 2,5 мм, GND к гильзе 2,5 мм. Больше ничего. Изолируй каждую пайку термоусадкой."
+],
+"4ea8e1f3aa9c": [
+"50 bd, 450 Hz, LSB",
+"50 bd, 450 Hz, LSB"
+],
+"4eb1132034cb": [
+"Spectre en plage (RANGE) · en listes · en bandes",
+"Спектр в диапазоне (RANGE) · в списках · в полосах"
+],
+"4ec78878e6a0": [
+"Dix-huit balises réparties sur la planète émettent à tour de rôle sur <b>cinq fréquences</b> : 14,100 · 18,110 · 21,150 · 24,930 · 28,200 MHz. Chaque balise parle <b>10 secondes</b> toutes les <b>3 minutes</b> : son indicatif en Morse à 22 mots par minute, puis <b>quatre traits</b> d'une seconde à 100 W, 10 W, 1 W et 0,1 W. Le nombre de traits entendus mesure la qualité de la propagation : les quatre, la bande est grande ouverte. D'une fréquence à la suivante, la même balise passe 10 secondes plus tard.",
+"Восемнадцать маяков, размещённых по планете, передают по очереди на <b>пяти частотах</b>: 14,100 · 18,110 · 21,150 · 24,930 · 28,200 МГц. Каждый маяк говорит <b>10 секунд</b> каждые <b>3 минуты</b>: свой позывной морзянкой со скоростью 22 слова в минуту, затем <b>четыре тире</b> по секунде на 100 Вт, 10 Вт, 1 Вт и 0,1 Вт. Количество услышанных тире измеряет качество распространения: все четыре — диапазон широко открыт. С одной частоты на следующую тот же маяк переходит на 10 секунд позже."
+],
+"4ee1cf6d09d5": [
+"Règle le ton d'émission sur celui du relais",
+"Настраивает тон передачи на тон ретранслятора"
+],
+"4ee3c63189d8": [
+"Karina (autumn rain) v3 pour Quansheng UV-K5 (V3), UV-K1 et UV-K1(8), basé sur le firmware de fagci. Version du firmware au moment de la traduction : 2026.11.02. Livret AltFw du guide (« Karina en détail »).",
+"Karina (autumn rain) v3 для Quansheng UV-K5 (V3), UV-K1 и UV-K1(8), на основе прошивки fagci. Версия прошивки на момент перевода: 2026.11.02. Брошюра AltFw руководства («Karina подробно»)."
+],
+"4eeb0c7c3e55": [
+"RxDCS / RxCTCS",
+"RxDCS / RxCTCS"
+],
+"4ef007c2ea58": [
+"Notes de version (UV-K5 V3 / UV-K1)",
+"Примечания к версиям (UV-K5 V3 / UV-K1)"
+],
+"4ef620bbc8d8": [
+"<b>Vue directe</b> (VHF, UHF et au-dessus) : l'onde ne suit pas la Terre. La portée est limitée à l'<b>horizon radio</b>, un peu au-delà de l'horizon optique à cause de la réfraction.",
+"<b>Прямая видимость</b> (VHF, UHF и выше): волна не следует кривизне Земли. Дальность ограничена <b>радиогоризонтом</b>, немного дальше оптического горизонта из-за рефракции."
+],
+"4ef86c73020b": [
+"Pour émettre, le TNC doit commander le PTT : câble adapté ou VOX, et un indicatif radioamateur. Écouter seulement : un téléphone avec APRSdroid et un Mobilinkd sur la sortie casque suffit.",
+"Чтобы передавать, TNC должен управлять PTT: подходящий кабель или VOX, и любительский позывной. Только слушать: хватит телефона с APRSdroid и Mobilinkd на выходе наушников."
+],
+"4efea5100ae3": [
+"<b>Urgences aviation</b> : fréquences 121,500 et 243,000 MHz, recherche et sauvetage : fiche 28. Les codes transpondeur <b>7700</b> (urgence), <b>7600</b> (panne radio) et <b>7500</b> (détournement) sont visibles en ADS-B (fiche 15).",
+"<b>Авиационные чрезвычайные ситуации</b>: частоты 121,500 и 243,000 МГц, поиск и спасание: лист 28. Коды транспондера <b>7700</b> (бедствие), <b>7600</b> (отказ радио) и <b>7500</b> (захват) видны в ADS-B (лист 15)."
+],
+"4f00f455d7d0": [
+"<b>Appui court</b> : appuyer et relâcher (normal). <b>Appui long</b> : au moins 1 seconde (pour la plupart des touches, équivaut à « F + appui court »). <b>F + appui très long</b> : 5 secondes (jusqu'au clignotement de la diode rouge).",
+"<b>Короткое нажатие</b>: нажать и отпустить (обычно). <b>Долгое нажатие</b>: не менее 1 секунды (для большинства клавиш равнозначно «F + короткое нажатие»). <b>F + очень долгое нажатие</b>: 5 секунд (пока не замигает красный диод)."
+],
+"4f0b20866e2e": [
+"162,400 - 162,550 MHz",
+"162,400 - 162,550 MHz"
+],
+"4f118154e04d": [
+"« Sonic Firmware manual V72 » (fichier Sonic Manual V72.docx du dossier DOWNLOAD_HERE). Firmware disponible au moment de la traduction : V73.",
+"«Sonic Firmware manual V72» (файл Sonic Manual V72.docx из папки DOWNLOAD_HERE). Прошивка, доступная на момент перевода: V73."
+],
+"4f159d968dfa": [
+"MID courants",
+"Распространённые MID"
+],
+"4f1c40ed94f8": [
+"Alimentations, ponts (fiche 60), protection",
+"Питание, мосты (лист 60), защита"
+],
+"4f23b2d6636b": [
+"FM, 1200 bd : la principale à surveiller",
+"FM, 1200 Бод: главная, за которой стоит следить"
+],
+"4f2496f719fa": [
+"<b>Attention.</b> Le pont absorbe environ les trois quarts de la puissance : il chauffe vite avec un émetteur. Reste à 1 W au plus, quelques secondes, et retire le pont pour émettre. Avec des résistances à fils, il marche bien jusqu'à 30 MHz environ ; au-delà, il faut des composants CMS et un câblage très court. Le pont ne te dispense pas de la licence : avec un émetteur, tu émets aussi par l'antenne pendant la mesure.",
+"<b>Внимание.</b> Мост поглощает примерно три четверти мощности: с передатчиком он быстро греется. Не больше 1 Вт, несколько секунд, и снимай мост, чтобы передавать. С выводными резисторами он хорошо работает примерно до 30 МГц; выше нужны SMD-компоненты и очень короткий монтаж. Мост не освобождает от лицензии: с передатчиком ты во время измерения также передаёшь через антенну."
+],
+"4f25f5fc119e": [
+"Couverture 530 à 1650 kHz avec C1",
+"Охват 530 - 1650 кГц с C1"
+],
+"4f27aac0b9cd": [
+"<b>Mâle</b> : une broche au centre, écrou à filetage intérieur. <b>Femelle</b> : un trou au centre, filetage extérieur. La clé RTL-SDR et la plupart des antennes de réception sont en SMA femelle",
+"<b>«Папа»</b>: штырь в центре, гайка с внутренней резьбой. <b>«Мама»</b>: отверстие в центре, наружная резьба. Донгл RTL-SDR и большинство приёмных антенн имеют SMA «мама»"
+],
+"4f2bdb22579e": [
+"Long 6",
+"Long 6"
+],
+"4f381705142f": [
+"RA / DZ",
+"RA / DZ"
+],
+"4f3b1b7c6aeb": [
+"ET ou OU suivi d'un NON",
+"И или ИЛИ с последующим НЕ"
+],
+"4f441e09eec1": [
+"TETRAPOL / TETRA",
+"TETRAPOL / TETRA"
+],
+"4f46f18e29e7": [
+"Écran, batterie et connecteur Grove : monter un petit appareil radio sans souder",
+"Экран, батарея и разъём Grove: собрать небольшое радиоустройство без пайки"
+],
+"4f5822f8d270": [
+"Bluetooth : sauts de fréquence (FHSS)",
+"Bluetooth: скачки частоты (FHSS)"
+],
+"4f5dd7a0e393": [
+"Décodeur VDL Mode 2",
+"Декодер VDL Mode 2"
+],
+"4f608b1856c3": [
+"4. Régler une antenne",
+"4. Настроить антенну"
+],
+"4f60a18dc469": [
+"144,100 (appel DX) · 144,800 (APRS) · 145,825 (APRS satellite)",
+"144,100 (вызов DX) · 144,800 (APRS) · 145,825 (спутниковый APRS)"
+],
+"4f6e6c87d717": [
+"243 - 270 MHz",
+"243 - 270 MHz"
+],
+"4f77100208d6": [
+"<b>En bref.</b> Sig Finder est une application overlay de Fusion (F4HWN v7, fiche K10) qui aide à trouver la direction d'une porteuse : balise d'une chasse au renard, brouilleur, ou radioralliement à 121,5 / 243 MHz d'une balise de détresse. Son indication principale n'est pas le niveau absolu mais le nombre de dB sous le niveau le plus fort récent. Elle reconnaît aussi la tonalité balayée vers le bas d'un radioralliement et affiche ELT. Réception seule.",
+"<b>Кратко.</b> Sig Finder — приложение overlay от Fusion (F4HWN v7, лист K10), которое помогает найти направление на несущую: маяк охоты на лис, глушитель или радионаведение аварийного маяка на 121,5 / 243 МГц. Его главный показатель — не абсолютный уровень, а количество дБ ниже самого сильного недавнего уровня. Оно также распознаёт тон радионаведения, спускающийся развёрткой, и показывает ELT. Только приём."
+],
+"4f82424350e4": [
+"Bonus : l'ATIS des voies navigables",
+"Бонус: ATIS на внутренних водных путях"
+],
+"4f845ab8ed36": [
+"le spectre le plus rapide (plages ou plusieurs bandes) ; module CHIRP à lui ; UV-K5 V3, UV-K1 et UV-K1(8) ; version 2026.11.02 ; manuel et guide d'installation en anglais et en russe ; Apache 2.0",
+"самый быстрый спектр (диапазоны или несколько полос); собственный модуль CHIRP; UV-K5 V3, UV-K1 и UV-K1(8); версия 2026.11.02; руководство и инструкция по установке на английском и русском; Apache 2.0"
+],
+"4f84f011adea": [
+"CW Tx Rx",
+"CW Tx Rx"
+],
+"4f929d73d80a": [
+"Tout de suite, avant le premier flash ; à garder précieusement",
+"Сразу, до первой прошивки; хранить бережно"
+],
+"4f937f11fd7e": [
+"Commandes extérieures de l'UV-K1",
+"Внешние органы управления UV-K1"
+],
+"4f9617fdedd0": [
+"Les autres messages Mode S",
+"Другие сообщения Mode S"
+],
+"4f98908ce2d6": [
+"Il ressort sous la prise casque.",
+"Он выходит под гнездом наушников."
+],
+"4fa0d97ad6cd": [
+"PLL, quartz 26 MHz",
+"PLL, кварц 26 МГц"
+],
+"4fa76eb24762": [
+"Espacement 0,15 à 0,25 λ",
+"Разнос 0,15 - 0,25 λ"
+],
+"4fa997136595": [
+"Wi-Fi 7",
+"Wi-Fi 7"
+],
+"4faa2d1aed6a": [
+"OH2B",
+"OH2B"
+],
+"4fb1d0861623": [
+"Largeur d'une colonne",
+"Ширина столбца"
+],
+"4fb3d6d4deb1": [
+"Écoutables de 1 kHz à 20 GHz : fréquence, modulation, codage, écoute avec l'UV-K1 ou l'UV-K5 V3",
+"Можно слушать от 1 кГц до 20 ГГц: частота, модуляция, кодирование, прослушивание с UV-K1 или UV-K5 V3"
+],
+"4fb6db7b2e97": [
+"SetCtr / SetVol / SetMet",
+"SetCtr / SetVol / SetMet"
+],
+"4fb7b6546ab7": [
+"60 kHz",
+"60 kHz"
+],
+"4fbfd726482a": [
+"Ouvre la liste des bandes, puis scanne la bande choisie sur le VFO actif (guide détaillé, section 5).",
+"Открывает список диапазонов, затем сканирует выбранный диапазон на активном VFO (подробное руководство, раздел 5)."
+],
+"4fc6e7f740ab": [
+"Native",
+"Родная"
+],
+"4fc7b4f9b33b": [
+"paire + impaire",
+"чётный + нечётный"
+],
+"4fc958fd3c18": [
+"F + 0 / EXIT",
+"F + 0 / EXIT"
+],
+"4fd0ac5eaa67": [
+"1,17 m",
+"1,17 m"
+],
+"4fda754b5c65": [
+"Largueurs et transpondeurs",
+"Сбрасыватели и транспондеры"
+],
+"4fe18f4c5a99": [
+"2 / 8",
+"2 / 8"
+],
+"4fe75a7fdd90": [
+"données envoyées par la radio",
+"данные, отправленные рацией"
+],
+"4feaa2a7050e": [
+"1. Lance CHIRP et choisis <b>File → Load Module</b>.",
+"1. Запусти CHIRP и выбери <b>File → Load Module</b>."
+],
+"4ff252e89e8b": [
+"« Falcon 4K v4.0.0 — Guide FR, référence des touches + guide détaillé », 14 pages, en français dans le dépôt (versions anglaise, espagnole et russe aussi). Repris tel quel ; seule la mise en page change, et le jeu FSnake n'est pas repris (le livre ne parle pas des jeux).",
+"«Falcon 4K v4.0.0 — Guide FR, référence des touches + guide détaillé», 14 страниц, на французском в репозитории (есть также английская, испанская и русская версии). Переведено верно; изменена только вёрстка, а игра FSnake не приводится (в книге нет игр)."
+],
+"5005b06a5220": [
+"Analyseur d'antenne (nanoVNA)",
+"Антенный анализатор (nanoVNA)"
+],
+"500aa932fccf": [
+"pas + / pas − (en FM, 7 change la désaccentuation 50 / 75 µs)",
+"шаг + / шаг − (в FM 7 меняет коррекцию предыскажений 50 / 75 мкс)"
+],
+"5026dacb8a61": [
+"Crevettes-pistolets",
+"Креветки-щелкуны"
+],
+"502e7d805afc": [
+"Une spire compte à chaque passage du fil dans le trou. Couleurs des cœurs en poudre de fer et plage de fréquence usuelle de chaque mélange.",
+"Виток считается за каждый проход провода через отверстие. Цвета сердечников из железного порошка и обычный диапазон частот каждой смеси."
+],
+"502eec03cab4": [
+"Famille ESP32-S3 : écran, commandes, Wi-Fi, mise à jour du firmware",
+"Семейство ESP32-S3: экран, органы управления, Wi-Fi, обновление прошивки"
+],
+"50315c7ef0b9": [
+"Image CHIRP",
+"Образ CHIRP"
+],
+"50336bc687eb": [
+"145",
+"145"
 ]
 }
