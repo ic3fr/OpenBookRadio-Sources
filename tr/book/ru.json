@@ -44438,5 +44438,445 @@
 "f5ecb5951991": [
 "35,4 cm",
 "35,4 cm"
+],
+"f5ed075f00ed": [
+"Calibration",
+"Калибровка"
+],
+"f5eda1b11afa": [
+"Cycle",
+"Цикл"
+],
+"f5ef55b9b989": [
+"Marqueur",
+"Маркер"
+],
+"f5f525b006bc": [
+"Problème ou question",
+"Проблема или вопрос"
+],
+"f5f5e55b5c42": [
+"NAV : appel plus récent ou plus ancien (6 gardés)",
+"NAV: более новый или более старый вызов (хранится 6)"
+],
+"f5f89731d6db": [
+"ICV",
+"ICV"
+],
+"f600891a6396": [
+"Pas entre les barres (1 / 7), nombre de barres (4), largeur d'écoute (6), mode AUTO ou MANUEL, profil AUTO, seuil en MANUEL",
+"Шаг между столбцами (1 / 7), число столбцов (4), ширина прослушивания (6), режим AUTO или MANUEL, профиль AUTO, порог в MANUEL"
+],
+"f60428e1cf95": [
+"98,3 cm",
+"98,3 cm"
+],
+"f61259eab753": [
+"<b>5.</b> Prévois des pièces de rechange : transistors et diodes sont fragiles à la chaleur du fer.",
+"<b>5.</b> Предусмотри запасные детали: транзисторы и диоды чувствительны к теплу паяльника."
+],
+"f6256048fafd": [
+"0,8 cm",
+"0,8 cm"
+],
+"f631d5c0d253": [
+"La « Iolka » se compose de deux parties qui s'assemblent, avec respectivement 2 et 3 niveaux de directeurs.",
+"«Ёлка» состоит из двух соединяющихся частей, по 2 и 3 уровня директоров соответственно."
+],
+"f63b20098a2f": [
+"Tube PVC Ø 25 mm",
+"ПВХ-труба Ø 25 мм"
+],
+"f642e75ade0f": [
+"<font name=\"DVM\">0110</font>",
+"<font name=\"DVM\">0110</font>"
+],
+"f649d389a91e": [
+"Ultra Watch",
+"Ultra Watch"
+],
+"f64bd12afb21": [
+"28.89000 – 24.97000",
+"28.89000 – 24.97000"
+],
+"f64ca160fac8": [
+"Unun 49:1",
+"Unun 49:1"
+],
+"f64e90d08db4": [
+"1545 - 1555 MHz",
+"1545 - 1555 MHz"
+],
+"f65141a41802": [
+"14 080",
+"14 080"
+],
+"f655d9748e2f": [
+"58 pF",
+"58 pF"
+],
+"f65c67f81aa7": [
+"La plus active, chargée en concours",
+"Самая активная, загруженная во время соревнований"
+],
+"f65fa1454278": [
+"1. Retire la batterie, le bouton de volume et l'antenne. Inutile de dévisser les écrous du connecteur d'antenne et du bouton de volume.",
+"1. Сними батарею, ручку громкости и антенну. Откручивать гайки антенного разъёма и регулятора громкости не нужно."
+],
+"f66014e40915": [
+"<b>En bref.</b> <b>F + 5</b> ouvre l'analyseur de spectre : la radio balaye une fenêtre de fréquences autour de celle du VFO et dessine une barre par fréquence. Une barre qui monte au-dessus du seuil, c'est un émetteur actif : la radio s'arrête dessus et le fait entendre. Cette fonction existe depuis les premiers firmwares libres de l'UV-K5 : elle a été écrite par <b>fagci</b> (Mikhail), reprise par egzumer, puis largement retravaillée par F4HWN dans Fusion. Elle est donc présente dans Fusion et dans les firmwares qui en dérivent (GOGUFW, Brass). Sonic et Falcon ont leurs propres spectres (fiches K11 et K12).",
+"<b>Кратко.</b> <b>F + 5</b> открывает анализатор спектра: рация проходит окно частот вокруг частоты VFO и рисует по столбцу на частоту. Столбец, поднимающийся выше порога, — активный передатчик: рация останавливается на нём и даёт его услышать. Эта функция существует с первых свободных прошивок UV-K5: её написал <b>fagci</b> (Михаил), перенял egzumer, а затем значительно переработал F4HWN в Fusion. Поэтому она есть в Fusion и производных от неё прошивках (GOGUFW, Brass). У Sonic и Falcon собственные спектры (листы K11 и K12)."
+],
+"f667760b3882": [
+"1 si A et B sont différents",
+"1, если A и B разные"
+],
+"f6695c0d5f87": [
+"échantillonnage par défaut",
+"типичная дискретизация"
+],
+"f669a081f21f": [
+"14 076 et 7 076 kHz (rare en HF depuis le FT8) ; EME en VHF-UHF (fiche 1)",
+"14 076 и 7 076 кГц (редок на HF после появления FT8); EME в VHF-UHF (лист 1)"
+],
+"f66e8cfb0981": [
+"<b>Conseil</b> : si tu n'as jamais sauvegardé les données de calibration de ta radio, c'est le moment. Démarre en mode normal et utilise l'outil web ci-dessous pour copier la calibration. Range-la en lieu sûr, par exemple sous le numéro de série de la radio. Les outils et firmwares font tout pour ne pas l'abîmer, mais une sauvegarde est un bon filet de sécurité.",
+"<b>Совет</b>: если ты никогда не сохранял данные калибровки своей рации, самое время. Запусти в обычном режиме и воспользуйся веб-инструментом ниже, чтобы скопировать калибровку. Сохрани её в надёжном месте, например под серийным номером рации. Инструменты и прошивки делают всё, чтобы её не повредить, но резервная копия — хорошая страховка."
+],
+"f66f0000bb79": [
+"Les 59 bits donnent les minutes, les heures, le jour, le jour de la semaine, le mois et l'année, avec des bits de parité, en <b>heure légale allemande</b>, la même que la France (heure d'hiver ou d'été, signalée par un bit).",
+"59 бит дают минуты, часы, день, день недели, месяц и год с битами чётности, в <b>законном времени Германии</b>, таком же, как во Франции (зимнее или летнее время обозначается битом)."
+],
+"f66f204443c7": [
+"Où (USB ou AM)",
+"Где (USB или AM)"
+],
+"f67b0e6ec663": [
+"<font size=\"6\">BEL</font> <font size=\"5.6\" color=\"#6B6B7B\">7</font>",
+"<font size=\"6\">BEL</font> <font size=\"5.6\" color=\"#6B6B7B\">7</font>"
+],
+"f6804252ed21": [
+"Multiboot",
+"Multiboot"
+],
+"f6818f7650c6": [
+"L0 · L1 · L2",
+"L0 · L1 · L2"
+],
+"f68ee9b1f9e9": [
+"Keys : touches et verrouillage",
+"Keys: клавиши и блокировка"
+],
+"f69b40746963": [
+"Le récepteur ondes courtes, PO, GO et FM de la carte de modification Si4732, dans F4HWN",
+"Приёмник коротких, средних, длинных волн и FM платы модификации Si4732 в F4HWN"
+],
+"f6a45ed3a718": [
+"320 à 350 °C",
+"320 - 350 °C"
+],
+"f6a904a29e46": [
+"La DDM en fonction de l'écart",
+"DDM в зависимости от отклонения"
+],
+"f6aa31554050": [
+"33 ms",
+"33 ms"
+],
+"f6ae5527a487": [
+"<b>Émission</b> : correction de fréquence par AFC pour le décalage Doppler (satellites), tonalité 1750 Hz, VOX, durée maximale (TxTime), blocage sur canal occupé (BusyCL).",
+"<b>Передача</b>: коррекция частоты через АПЧ для доплеровского сдвига (спутники), тон 1750 Гц, VOX, максимальная длительность (TxTime), блокировка на занятом канале (BusyCL)."
+],
+"f6b325b29a3b": [
+"Vue directe ; tropo",
+"Прямая видимость; тропо"
+],
+"f6b4350cc91d": [
+"Canal 7",
+"Канал 7"
+],
+"f6b9b6ccd044": [
+"315",
+"315"
+],
+"f6c9de408613": [
+"Trop de routeurs dégradent un réseau : un seul bon point haut vaut mieux que dix routeurs au sol.",
+"Слишком много маршрутизаторов ухудшает сеть: одна хорошая высокая точка лучше десяти маршрутизаторов на земле."
+],
+"f6cd1de34e03": [
+"À quoi il sert",
+"Для чего он"
+],
+"f6d786b8fc2e": [
+"62,5 kHz par défaut",
+"62,5 кГц по умолчанию"
+],
+"f6da185ad0f9": [
+"<b>Signal très faible</b> : à la réception, le signal est plus faible que le bruit (de l'ordre de −130 dBm). Il est étalé en fréquence par un code (CDMA pour le GPS et Galileo) puis retrouvé par corrélation, ce qui explique les antennes actives.",
+"<b>Очень слабый сигнал</b>: на приёме сигнал слабее шума (порядка −130 дБм). Он расширен по частоте кодом (CDMA для GPS и Galileo), а затем находится корреляцией, что объясняет активные антенны."
+],
+"f6dc58f5e803": [
+"HISTORY",
+"HISTORY"
+],
+"f6e1126cedeb": [
+"25",
+"25"
+],
+"f6e78f12b92d": [
+"Émission",
+"Передача"
+],
+"f6ef29cadc31": [
+"La bande 2,4 GHz et le 5 / 6 GHz : canaux, puissances, ce qu'on peut observer",
+"Диапазон 2,4 ГГц и 5 / 6 ГГц: каналы, мощности, что можно наблюдать"
+],
+"f70513eacff8": [
+"<b><font name=\"DVM\">|</font></b> <font size=\"5.6\" color=\"#6B6B7B\">124</font>",
+"<b><font name=\"DVM\">|</font></b> <font size=\"5.6\" color=\"#6B6B7B\">124</font>"
+],
+"f715de9c27ca": [
+"Étalement de spectre (DSSS) : GPS, Wi-Fi 802.11b",
+"Расширение спектра (DSSS): GPS, Wi-Fi 802.11b"
+],
+"f72185a36fa4": [
+"UV-K1 modifié avec module Si4732 (HF)",
+"Модифицированная UV-K1 с модулем Si4732 (HF)"
+],
+"f7218d69829b": [
+"<a href=\"#diy01\" color=\"#1A5FB4\"><u>DIY01</u></a> à <a href=\"#diy21\" color=\"#1A5FB4\"><u>DIY21</u></a>",
+"<a href=\"#diy01\" color=\"#1A5FB4\"><u>DIY01</u></a> - <a href=\"#diy21\" color=\"#1A5FB4\"><u>DIY21</u></a>"
+],
+"f726e406506d": [
+"Pense d'abord à",
+"Сначала подумай о"
+],
+"f72c6b57c823": [
+"Mesure batterie",
+"Измерение батареи"
+],
+"f72e2e472d98": [
+"MODULATION",
+"MODULATION"
+],
+"f73181b7eba8": [
+"Réglage manuel du seuil d'OUVERTURE du silencieux par le RSSI.",
+"Ручная настройка порога ОТКРЫТИЯ squelch по RSSI."
+],
+"f73a64278b3a": [
+"Aucune trame reçue",
+"Ни одного кадра не принято"
+],
+"f740930de4bc": [
+"À fabriquer sur un tore FT140-43 avec deux conducteurs bobinés ensemble. Le nombre de spires dépend de la bande : plus la bande est basse, plus il faut de spires.",
+"Изготовить на тороиде FT140-43 с двумя проводниками, намотанными вместе. Число витков зависит от диапазона: чем ниже диапазон, тем больше витков."
+],
+"f745beeeaace": [
+"Réglages radio en Europe",
+"Настройки радио в Европе"
+],
+"f7520b770bf8": [
+"1240.00000 – 1300.0000",
+"1240.00000 – 1300.0000"
+],
+"f753590d56e6": [
+"Voix, SMS, ACARS, signalisation",
+"Голос, SMS, ACARS, сигнализация"
+],
+"f75589e3e7e0": [
+"Outils à main",
+"Ручной инструмент"
+],
+"f75e63d5e115": [
+"Commence une nouvelle saisie de fréquence (efface la saisie en cours).",
+"Начинает новый ввод частоты (стирает текущий ввод)."
+],
+"f764c6ed9238": [
+"JA",
+"JA"
+],
+"f7695a5d9cd4": [
+"Guide d'écoute radio",
+"Руководство по прослушиванию радио"
+],
+"f76c3b792be8": [
+"F + 7 / F + 8 / F + 9 ; Sentinel : F + 6",
+"F + 7 / F + 8 / F + 9; Sentinel: F + 6"
+],
+"f76f39e692f3": [
+"246 mm",
+"246 mm"
+],
+"f7718dd761cd": [
+"<b>Important.</b> En mode CW avec une entrée par le port, le port série ne fonctionne pas correctement tant que le firmware principal tourne : la programmation CHIRP échoue. Quitte le mode CW ou l'entrée par le port avant d'utiliser un programmateur. Le port fonctionne normalement quand la radio démarre en mode de flashage (bootloader).",
+"<b>Важно.</b> В режиме CW с входом через порт последовательный порт не работает правильно, пока работает главная прошивка: программирование через CHIRP не удаётся. Выйди из режима CW или входа через порт, прежде чем пользоваться программатором. Порт работает нормально, когда рация запускается в режиме прошивки (bootloader)."
+],
+"f77c56c4ba39": [
+"8. Turnstiles I6IBE et TarSat",
+"8. Турникеты I6IBE и TarSat"
+],
+"f78184a8806c": [
+"Style d'affichage des canaux : NAME nom, CHAN canal, FREQ fréquence, NAME+F nom + fréquence.",
+"Стиль показа каналов: NAME название, CHAN канал, FREQ частота, NAME+F название + частота."
+],
+"f7824931bd62": [
+"Change le nombre de barres (canaux) du graphique",
+"Меняет число столбцов (каналов) графика"
+],
+"f782e9a039fe": [
+"Modes HF et curiosités",
+"Режимы HF и диковинки"
+],
+"f789d290c2bc": [
+"Alphabet phonétique, Morse",
+"Фонетический алфавит, морзянка"
+],
+"f7912bf38430": [
+"<b><font name=\"DVM\">Y</font></b> <font size=\"5.6\" color=\"#6B6B7B\">89</font>",
+"<b><font name=\"DVM\">Y</font></b> <font size=\"5.6\" color=\"#6B6B7B\">89</font>"
+],
+"f7925ecb11f2": [
+"Sensibilité",
+"Чувствительность"
+],
+"f793ac87e08c": [
+"373 mm",
+"373 mm"
+],
+"f79a28423ed1": [
+"Point",
+"Точка"
+],
+"f7a22093f768": [
+"Modèle B : Jim Nestor, WK8G/2, projet de paddle, njqrp.org (page « mbrproj/paddles »).",
+"Модель B: Jim Nestor, WK8G/2, проект paddle, njqrp.org (страница «mbrproj/paddles»)."
+],
+"f7aefd039ee6": [
+"Écoute alternée, changement toutes les 30 s (défaut 600 s)",
+"Поочерёдное прослушивание, смена каждые 30 с (по умолчанию 600 с)"
+],
+"f7af890fdd8e": [
+"Médian (MM)",
+"Средний (MM)"
+],
+"f7b18a4672c1": [
+"<b>En bref.</b> Le <b>Si4732</b> est un récepteur radio presque complet dans une puce : FM, ondes longues, moyennes et courtes, avec RDS. Un <b>ESP32</b> (ou un Arduino) le commande par le bus I2C et pilote un écran et un encodeur. C'est la voie la plus simple pour une radio FM / AM / OC fiable, et c'est la même puce que le module ajouté à l'UV-K1 (fiche K05). Elle ne reçoit pas les signaux VHF aviation ni le numérique : pour cela, voir les fiches 3 et 14.",
+"<b>Кратко.</b> <b>Si4732</b> — почти полный радиоприёмник в одной микросхеме: FM, длинные, средние и короткие волны, с RDS. <b>ESP32</b> (или Arduino) управляет им по шине I2C и управляет экраном и энкодером. Это самый простой путь к надёжному FM / AM / КВ-приёмнику, и это та же микросхема, что и модуль, добавленный в UV-K1 (лист K05). Он не принимает авиационные сигналы VHF и цифровые: для них см. листы 3 и 14."
+],
+"f7b7d96b8971": [
+"df = 24 Hz : T ≥ 42 ms, soit ~80 ms",
+"df = 24 Гц: T ≥ 42 мс, то есть ~80 мс"
+],
+"f7b8e06c357c": [
+"<b><font name=\"DVM\">n</font></b> <font size=\"5.6\" color=\"#6B6B7B\">110</font>",
+"<b><font name=\"DVM\">n</font></b> <font size=\"5.6\" color=\"#6B6B7B\">110</font>"
+],
+"f7caf173b8c7": [
+"Touche Menu : affiche le nom ou la mémoire.",
+"Клавиша Menu: показывает название или память."
+],
+"f7cb86f45c1a": [
+"BPSK / QPSK 600 à 1200 bit/s",
+"BPSK / QPSK 600 - 1200 бит/с"
+],
+"f7d078c43be3": [
+"dans les deux sens",
+"в обоих направлениях"
+],
+"f7d97a910756": [
+"Prise à 4 fils, avec détrompeur : <b>masse</b>, <b>5 V</b>, et deux fils de signal (bus <b>I²C</b> SDA / SCL, ou liaison série, ou entrées et sorties simples selon le port).",
+"4-проводный разъём с ключом: <b>масса</b>, <b>5 В</b> и два сигнальных провода (шина <b>I²C</b> SDA / SCL, или последовательный канал, или простые входы и выходы в зависимости от порта)."
+],
+"f7dd4bd49464": [
+"—————",
+"—————"
+],
+"f7e1e8dce540": [
+"La profondeur de modulation de chaque ton varie avec la position de l'avion dans le faisceau.",
+"Глубина модуляции каждого тона меняется с положением самолёта в луче."
+],
+"f7e84b8672e6": [
+"À savoir",
+"Стоит знать"
+],
+"f7ea99ac1fb2": [
+"Début de bande",
+"Начало диапазона"
+],
+"f7fccc158782": [
+"Quelle antenne choisir",
+"Какую антенну выбрать"
+],
+"f80d86e4a7f0": [
+"Deux bornes à vis M6 (rouge et noire), ou plaques à œillets",
+"Две винтовые клеммы M6 (красная и чёрная) или пластины с ушками"
+],
+"f813b12f4737": [
+"UV-K1 et UV-K5 V3 (un fichier pour chacune)",
+"UV-K1 и UV-K5 V3 (по файлу для каждой)"
+],
+"f8160364be45": [
+"Stations météo",
+"Метеостанции"
+],
+"f8167268362d": [
+"<b>Essai en FM (vidéo de référence)</b> : passe en <b>mode FM</b>. Règle une fréquence de radio locale (touche <b>5</b> pour taper la fréquence, * pour la virgule, M pour valider). Touche avec une pince métallique <b>l'âme de la prise d'antenne UV d'origine</b>. <b>✓ Normal</b> : on entend nettement le grésillement changer dans le haut-parleur : la voie FM marche.",
+"<b>Проверка в FM (эталонное видео)</b>: перейди в <b>режим FM</b>. Настрой частоту местной радиостанции (клавиша <b>5</b>, чтобы ввести частоту, * для запятой, M для подтверждения). Коснись металлическим пинцетом <b>центральной жилы оригинального антенного гнезда UV</b>. <b>✓ Нормально</b>: отчётливо слышно, как меняется треск в громкоговорителе: тракт FM работает."
+],
+"f82aeb0dbd80": [
+"NAV : station plus récente ou plus ancienne (8 gardées)",
+"NAV: более новая или более старая станция (хранится 8)"
+],
+"f82ede747d07": [
+"fil généralement blanc",
+"провод обычно белый"
+],
+"f831ea7c2209": [
+"Très courant en Amérique",
+"Очень распространён в Америке"
+],
+"f8324d8aa4f5": [
+"43. r.Close",
+"43. r.Close"
+],
+"f8356046fc05": [
+"Couverture mondiale ; messagerie courte intégrée, propre au BeiDou",
+"Мировое покрытие; встроенный обмен короткими сообщениями, свой для BeiDou"
+],
+"f835bd5f7edc": [
+"Pour le paddle, le câble et un tournevis",
+"Для paddle — кабель и отвёртка"
+],
+"f83686437d90": [
+"<b>Écoute seulement.</b> La notice d'origine prévoit aussi l'émission (290 à 315 MHz, jusqu'à 60 W). Ces satellites sont militaires : émettre dessus est interdit et repérable. Dans ce guide, on ne s'en sert que pour <b>écouter</b> la voie descendante, entre 240 et 270 MHz (fiche 42). Coupe-la donc pour le milieu de ce qui t'intéresse, vers 255 MHz.",
+"<b>Только прослушивание.</b> Оригинальная инструкция предусматривает также передачу (290 - 315 МГц, до 60 Вт). Эти спутники военные: передавать через них запрещено, и это обнаруживают. В этом руководстве антенна служит только для <b>прослушивания</b> нисходящего канала, между 240 и 270 МГц (лист 42). Поэтому настраивай её на середину того, что тебя интересует, около 255 МГц."
+],
+"f83cbceb4590": [
+"Avec un hydrophone, dans l'eau (fiche 48)",
+"Гидрофоном, в воде (лист 48)"
+],
+"f841896fda67": [
+"2. Full Watch et Multilist Watch",
+"2. Full Watch и Multilist Watch"
+],
+"f8462ee2f0b7": [
+"Traits ou blocs dans une bande radioamateur",
+"Черты или блоки в любительском диапазоне"
+],
+"f849a8677282": [
+"77,03 m",
+"77,03 m"
+],
+"f84fcd0ce781": [
+"Un texte dessiné dans le waterfall : chaque ligne de l'image devient un groupe de tonalités (simulation, fiche 6).",
+"Текст, нарисованный в водопаде: каждая строка изображения становится группой тонов (моделирование, лист 6)."
+],
+"f85793966c11": [
+"Change la modulation pour la session de scan (canaux et bandes ne sont pas modifiés).",
+"Меняет модуляцию на сеанс сканирования (каналы и диапазоны не меняются)."
+],
+"f85cba37effe": [
+"Claviers, terminaux",
+"Клавиатуры, терминалы"
 ]
 }
