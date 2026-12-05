@@ -320,3 +320,10 @@
 - Couvertures : `python3 tools/covers_all.py Ru V7.0 cov.pdf`, page 1 → cover_img_ru.png (124 dpi), page 5 → covers/cover_epub_overlay_ru.png (150 dpi), avant la génération ; images rangées hors du dépôt ensuite (non suivies, comme les autres langues).
 - Fiche R01 : titre raccourci (« Передача: лицензии, свободные диапазоны и процедуры »), l'ancien débordait sur le numéro de page du pied.
 - Liens : AIO 1517 vérifiés, 0 faux, 0 cassé ; T1 952 ; T2 34 ; T4 14. RuOpenBookRadio-V7.0.zip : 165 Mo, Kit 28,4 Mo. Généré tel quel (état du 20/11, choix de l'auteur).
+
+## 05/12/2026 — Relevé des nouveautés (rien d'intégré)
+- UV Studio 3.0.0 (30/11 ; 2.8 et 2.9 entre-temps) : page « Third-party projects » (Sonic, GOGUFW, Brass, ApeX, Dondji, UV Studio Mobile, uvk1-app-bench) et catalogue de firmwares F4HWN stables. Nouveaux projets tiers, tous Apache 2.0 : Dondji (EthanYan6, firmware UV-K1 / K5·K6 V3), UV Studio Mobile (Claudiu Panga, client Android natif par USB-C OTG), uvk1-app-bench (dobrishinov, émulateur d'applis overlay dans le navigateur).
+- F4HWN : pas de nouvelle version (v7.0.0) ; POCSAG RX v0.9 (Nosen92, modem BK4829, alpha automatique en fonction 0) sur main, CONTRIBUTING.md.
+- fusion-community, nouvelles : Ch Spectrum 1.0 (PixelOrange), FC Scan 1.0 (SP5WP), KChat 3.4, KLink 2.3, KRelay 1.4 et Thermo 1.1 (dobrishinov), Sat FM 1.0 (F4ALT), SimpliHam 1.8 et SimpliShip 0.4 (Darkbulb), TPMS EU3 et TPMS NA2 1.3.2 ; mises à jour : HF Receiver 1.3.2, TPMS EU / EU2 / NA 1.3.2.
+- Sonic V83 (V81 à V83 du 27 au 29/11, travail POCSAG en cours) ; livre V77, kit V80. Karina v2026.11.22. IOTCU : F4HWN 7.0.0 b02 (livre b00). Pack Dim0s : KA50 4.2.2 et KA52 5.2.U (archives), anciennes versions UV Studio, UV AIR (non libre). Falcon 4.0.0, GOGUFW 3.6.3, Brass 2.0, deltafw 1.6.0 : inchangés.
+
