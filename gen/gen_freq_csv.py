@@ -140,6 +140,44 @@ for k in (18160, 21360): add(f"URG {k}", k / 1000, "USB", 1, "Centre d'activité
 add("FT8 6M", 50.313, "USB", 1, "FT8 6 m (dial USB)", "6 m FT8 (USB dial)", "12")
 add("ALE 28146", 28.146, "USB", 1, "ALE radioamateur (HFLink, région 2)", "Amateur ALE (HFLink, Region 2)", "35")
 
+# --- Canaux de l'auteur (fichier CHIRP FUSIONV7Falcon_4K, v2), sans relais ni balises radioamateur français, sans aérodromes
+#     français, sans la liste locale du 49 ni les plages de scan : gen/data/canaux_falcon4k.csv. Un canal déjà présent plus haut
+#     (même fréquence) n'est pas repris. Commentaires traduits segment par segment (séparateur « ; », chiffres
+#     conservés) avec tr/book/kit_seg_<langue>.json ; les segments sans traduction restent en français et sont listés.
+import re as _re, json as _json2
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_SEG = {}
+if not FR:
+    _sp = os.path.join(_ROOT, "tr", "book", f"kit_seg_{LG}.json")
+    if os.path.exists(_sp): _SEG = _json2.load(open(_sp, encoding="utf-8"))
+_SEG_MISS = set()
+def _seg_tr(c):
+    out = []
+    for sg in c.split(" ; "):
+        tag = _re.match(r"^(\[[A-Z]+\] )?(.*)$", sg); pre, body = tag.group(1) or "", tag.group(2)
+        nums = _re.findall(r"\d+(?:[.,]\d+)?", body); key = _re.sub(r"\d+(?:[.,]\d+)?", "#", body)
+        t = _SEG.get(key)
+        if t is None:
+            if _re.search(r"[A-Za-zÀ-ÿ]", key) and not _re.fullmatch(r"[A-Z0-9 #./-]+", key): _SEG_MISS.add(key)
+            t = key
+        for n in nums: t = t.replace("#", n, 1)
+        out.append(pre + t)
+    return " ; ".join(out)
+_SEEN = {round(r[1], 4) for r in CH}
+_MODE = {"FM": "NFM", "NFM": "NFM", "WFM": "WFM", "AM": "AM", "USB": "USB", "LSB": "LSB", "CW": "CW", "DIG": "DIG"}
+for _r in csv.DictReader(open(os.path.join(_ROOT, "gen", "data", "canaux_falcon4k.csv"), encoding="utf-8")):
+    _f = float(_r["Frequency"]); _m = _MODE.get(_r["Mode"], _r["Mode"])
+    if round(_f, 4) in _SEEN: continue
+    _SEEN.add(round(_f, 4))
+    _c = _r["Comment"].strip()
+    _cl = _c if FR else _seg_tr(_c)
+    try: _st = float(_r["TStep"] or 12.5)
+    except ValueError: _st = 12.5
+    CH.append((_r["Name"].strip()[:10], _f, _m, _st, _c, _cl, ""))
+if _SEG_MISS:
+    open(os.path.join(OUT, f"_kit_seg_manquants_{LG}.txt"), "w", encoding="utf-8").write("\n".join(sorted(_SEG_MISS)) + "\n")
+    print(len(_SEG_MISS), "segments de commentaires sans traduction (", LG, ")")
+
 HDR = ["Location", "Name", "Frequency", "Duplex", "Offset", "Tone", "rToneFreq", "cToneFreq", "DtcsCode", "DtcsPolarity", "RxDtcsCode",
        "CrossMode", "Mode", "TStep", "Skip", "Power", "Comment", "URCALL", "RPT1CALL", "RPT2CALL", "DVCODE"]
 
@@ -156,7 +194,8 @@ def write_chirp(path, rows):
             name = strip(n).upper()
             assert len(name) <= 10, name
             pl = ("fiches" if FR else "Blätter" if DE else "bladen" if NL else "listy" if CS else "fichas" if ES else "аркуші" if UK else "листы" if RU else "fichas" if PT else "sheets") if ("," in fi) else F
-            com = (cfr if FR else _pt(cfr, cen) if PT else cen) + f" · {pl} {fi} · {E}"
+            com = (cfr if FR else _pt(cfr, cen) if PT else cen) + (f" · {pl} {fi}" if fi else "") + f" · {E}"
+            com = com.lstrip(" ·")
             w.writerow([i, name, f"{f:.6f}", "off", "0.000000", "", "88.5", "88.5", "023", "NN", "023", "Tone->Tone", m, f"{st:g}", "", "1.0W", com, "", "", "", ""])
     return len(rows)
 
