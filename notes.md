@@ -338,3 +338,11 @@
 - guide/c7.py : à la fin de la fiche 42, principe (seule compte la vitesse de rapprochement), schéma vectoriel DopplerSchema (passage d'un satellite vu du sol + courbe en S de l'ISS sur 145,800 MHz, ±3,5 kHz, modèle : distance minimale 420 km, 7,66 km/s, ±5 min), formule Δf = f × v / c, tableau d'ordres de grandeur (ISS 2 m ±3,5 kHz, 70 cm ±10 kHz, QO-100 presque rien, avion 250 m/s : ±0,9 kHz à 1090 MHz et ±0,1 kHz à 125 MHz, voiture 130 km/h : ±17 Hz), conséquences (FM 2 m, FM 70 cm par pas de 5 kHz, BLU/CW/numérique, montée et descente, autres usages : fiches 29, 18, 48, 49).
 - Textes nouveaux (dont ceux du schéma, traduits par le crochet drawString) : à traduire dans toutes les langues à la prochaine génération.
 
+## 07/12/2026 — Recherche de nouveaux firmwares alternatifs (à ajouter au livret AltFw, sans générer)
+- Look4Sat L4S (Iu-yang1, github.com/Iu-yang1/uv-k1-k5v3-firmware-custom-look4sat, Apache 2.0) : firmware satellite/CW sur F4HWN 6.3.0 + NR7Y CW + moteurs L4S de Be-Galaxy ; Doppler RX/TX séparé, CAT USB (Android OTG), PTT téléphone, 56 profils de satellites, multiboot, son propre installateur web (L4S UV Studio). Étiquettes l4s-v2.0.1 (2/12) et l4s-v2.0.2, commits le 6/12. À relier à l'encadré Doppler (fiche 42).
+- TechnikWeber (github.com/TechnikWeber/uv-k1-k5v3-firmware-custom, Apache 2.0) : Fusion + messagerie APRS en tâche de fond (boîte aux lettres en flash, bip, réponses T9), v0.4.0-beta.2 du 24/11, alpha non testée sur radio.
+- Dondji (EthanYan6, Apache 2.0) : firmware UV-K1 / UV-K5·K6 V3, v5.3.1, dernier commit le 25/10 ; cité par UV Studio 3.0.0.
+- CECHWN (voir plus haut).
+- deltafw : dépôt archivé (lecture seule) par son auteur le 17/11/2026 ; le livret et le kit gardent 1.6.0, à signaler.
+- Écartés : D10S (dob963, analyseur de spectre, « pas encore flashable ») ; simples copies de F4HWN sans changement notable (Sarijen, booqoffsky, F4HWD, ON7MHZ, bg7nzl, David-AI666, Lucasmoidel = copie de Brass).
+
