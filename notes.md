@@ -346,3 +346,12 @@
 - deltafw : dépôt archivé (lecture seule) par son auteur le 17/11/2026 ; le livret et le kit gardent 1.6.0, à signaler.
 - Écartés : D10S (dob963, analyseur de spectre, « pas encore flashable ») ; simples copies de F4HWN sans changement notable (Sarijen, booqoffsky, F4HWD, ON7MHZ, bg7nzl, David-AI666, Lucasmoidel = copie de Brass).
 
+## 07/12/2026 — Consignes de l'auteur pour la prochaine génération
+- Livret AltFw et fiches : indiquer pour CHAQUE firmware s'il est compatible multiboot ou non.
+- Kit : intégrer les nouveaux firmwares, rangés dans Kit/Firmwares/ en deux dossiers, Multiboot/ et Non-multiboot/ (tools/kit_firmwares.py et les README du kit à adapter, toutes langues).
+- Relevé multiboot du 7/12 (dans les sources) :
+  - multiboot : CECHWN (preset hérité de Fusion), Look4Sat L4S (README : « Multiboot, Multiconfig… remain available »), TechnikWeber (App/ui/multiboot.c) ;
+  - non multiboot : Dondji (rien dans les presets ni les sources), deltafw (aucune trace de multiboot dans les sources ni la config ; le livret le disait « non vérifié »).
+  - À revérifier le jour J : F4HWN, Sonic, Falcon, N7SIX ApeXLabs (multiboot attendus), GOGUFW, Brass.
+- Règles kit inchangées : dernière version seulement, pas de versions de dev → TechnikWeber (bêta, alpha non testée) cité dans le livret mais pas mis dans le kit ; L4S version publiée (l4s-v2.x) ; CECHWN : .bin et applis à demander à l'auteur si introuvables.
+
