@@ -175,7 +175,7 @@ for _r in csv.DictReader(open(os.path.join(_ROOT, "gen", "data", "canaux_falcon4
     except ValueError: _st = 12.5
     CH.append((_r["Name"].strip()[:10], _f, _m, _st, _c, _cl, ""))
 if _SEG_MISS:
-    open(os.path.join(OUT, f"_kit_seg_manquants_{LG}.txt"), "w", encoding="utf-8").write("\n".join(sorted(_SEG_MISS)) + "\n")
+    open(os.path.join(__import__("tempfile").gettempdir(), f"kit_seg_manquants_{LG}.txt"), "w", encoding="utf-8").write("\n".join(sorted(_SEG_MISS)) + "\n")
     print(len(_SEG_MISS), "segments de commentaires sans traduction (", LG, ")")
 
 HDR = ["Location", "Name", "Frequency", "Duplex", "Offset", "Tone", "rToneFreq", "cToneFreq", "DtcsCode", "DtcsPolarity", "RxDtcsCode",
