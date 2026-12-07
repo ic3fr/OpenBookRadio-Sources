@@ -365,4 +365,4 @@
 ## 07/12/2026 — Annexe « Canaux » (demande de l'auteur, sans générer)
 - tools/channels_annex.py SORTIE.pdf VERSION LG : tableaux en petits caractères des canaux de l'auteur, groupes PMR, CB, LPD, FreeNET, mer, données, satellites ; groupes sans remarque en trois blocs côte à côte. Version française : en français, depuis frcan.csv (1049 canaux, 11 pages A4). Toutes les autres versions : **en anglais seulement** (choix de l'auteur), depuis intcan.csv, commentaires traduits par tr/book/kit_seg_en.json.
 - À brancher dans tools/build_release_v7.sh le jour de la génération : PDF à part, nom proposé {Lg}OpenBookRadioChannels-V7.0.PDF (à valider avec l'auteur), dans le ZIP et le README.
-
+- 07/12 : dans intcan.csv (donc versions étrangères et annexe anglaise), « Mer » → « Sea » dans les noms de canaux (39 noms : Sea 01, Sea67Cro, SEA20 PO…), demande de l'auteur ; frcan.csv garde « Mer ».
