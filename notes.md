@@ -334,3 +334,7 @@
 - L'auteur a le .bin CECHWN et les applis : les lui demander le jour de la génération si introuvables en ligne.
 - Où l'intégrer : livret AltFw (nouvelle ligne), fiche K15 / K05 (récepteur Si473x) et K06 ; à rapprocher de HF Receiver (Kosta). Au moment de générer : revérifier version, fichiers publiés et cible K1 / K5 V3.
 
+## 07/12/2026 — Encadré « L'effet Doppler en radio » (fiche 42, choix de l'auteur : encadré, pas de nouvelle fiche)
+- guide/c7.py : à la fin de la fiche 42, principe (seule compte la vitesse de rapprochement), schéma vectoriel DopplerSchema (passage d'un satellite vu du sol + courbe en S de l'ISS sur 145,800 MHz, ±3,5 kHz, modèle : distance minimale 420 km, 7,66 km/s, ±5 min), formule Δf = f × v / c, tableau d'ordres de grandeur (ISS 2 m ±3,5 kHz, 70 cm ±10 kHz, QO-100 presque rien, avion 250 m/s : ±0,9 kHz à 1090 MHz et ±0,1 kHz à 125 MHz, voiture 130 km/h : ±17 Hz), conséquences (FM 2 m, FM 70 cm par pas de 5 kHz, BLU/CW/numérique, montée et descente, autres usages : fiches 29, 18, 48, 49).
+- Textes nouveaux (dont ceux du schéma, traduits par le crochet drawString) : à traduire dans toutes les langues à la prochaine génération.
+

@@ -5,6 +5,81 @@ from reportlab.platypus import CondPageBreak
 V = "de mémoire, à vérifier"
 
 
+class DopplerSchema(Flowable):
+    """Effet Doppler d'un satellite en orbite basse : passage vu du sol (gauche) et courbe en S de la fréquence reçue (droite)."""
+    def __init__(self, w=None, h=70 * mm):
+        Flowable.__init__(self)
+        self.w = w or FW; self.h = h
+
+    def wrap(self, aw, ah):
+        return self.w, self.h
+
+    def draw(self):
+        import math
+        c = self.canv; col = cc(); w, h = self.w, self.h
+        # ---- gauche : le passage
+        L = w * 0.47
+        cx, gy = L / 2, 9 * mm
+        c.setFillColor(tint(col, 0.10)); c.setStrokeColor(GREY); c.setLineWidth(0.6)
+        c.rect(0, 0, L, gy, stroke=0, fill=1)
+        c.line(0, gy, L, gy)
+        # station
+        c.setFillColor(INK); c.setStrokeColor(INK)
+        p = c.beginPath(); p.moveTo(cx - 2.6 * mm, gy); p.lineTo(cx + 2.6 * mm, gy); p.lineTo(cx, gy + 4.2 * mm); p.close(); c.drawPath(p, stroke=0, fill=1)
+        c.setFont("DV", 6.2); c.drawCentredString(cx, gy - 4 * mm, "Toi (récepteur)")
+        # trajectoire
+        R = L * 0.46; ccy = gy + 2 * mm
+        c.setStrokeColor(GREY); c.setDash(2, 2); c.setLineWidth(0.6)
+        c.arc(cx - R, ccy - R, cx + R, ccy + R, 12, 156); c.setDash()
+        pos = [(150, "Approche", "f + Δf", "plus haute"), (90, "Au plus près", "f", "juste"), (30, "Éloignement", "f − Δf", "plus basse")]
+        for ang, nom, fr_, mot in pos:
+            a = math.radians(ang); x = cx + R * math.cos(a); y = ccy + R * math.sin(a)
+            # ligne de visée
+            c.setStrokeColor(tint(col, 0.55)); c.setLineWidth(0.5); c.setDash(1, 1.6); c.line(cx, gy + 4.2 * mm, x, y); c.setDash()
+            # vitesse (tangente, sens gauche -> droite)
+            tx, ty = math.sin(a), -math.cos(a)
+            ax, ay = x + tx * 7 * mm, y + ty * 7 * mm
+            c.setStrokeColor(col); c.setFillColor(col); c.setLineWidth(1.1); c.line(x, y, ax, ay)
+            hx, hy = ax - tx * 2.2 * mm, ay - ty * 2.2 * mm
+            p = c.beginPath(); p.moveTo(ax, ay); p.lineTo(hx - ty * 1.1 * mm, hy + tx * 1.1 * mm); p.lineTo(hx + ty * 1.1 * mm, hy - tx * 1.1 * mm); p.close(); c.drawPath(p, stroke=0, fill=1)
+            # satellite
+            c.setFillColor(INK); c.rect(x - 1.6 * mm, y - 1.1 * mm, 3.2 * mm, 2.2 * mm, stroke=0, fill=1)
+            c.setFillColor(GREY); c.rect(x - 4.4 * mm, y - 0.5 * mm, 2.4 * mm, 1.0 * mm, stroke=0, fill=1); c.rect(x + 2.0 * mm, y - 0.5 * mm, 2.4 * mm, 1.0 * mm, stroke=0, fill=1)
+            ly = y + 5.4 * mm if ang == 90 else y - 8.4 * mm
+            if ang != 90: x = x + (7 * mm if ang > 90 else -10 * mm)
+            c.setFillColor(INK); c.setFont("DV-B", 6.6); c.drawCentredString(x, ly + 3.4 * mm, nom)
+            c.setFillColor(col); c.setFont("DVM-B", 7.2); c.drawCentredString(x, ly, fr_)
+            c.setFillColor(GREY); c.setFont("DV", 5.8); c.drawCentredString(x, ly - 2.9 * mm, mot)
+        # ---- droite : la courbe en S
+        X0 = L + 13 * mm; X1 = w - 3 * mm; Y0 = 11 * mm; Y1 = h - 7 * mm; YM = (Y0 + Y1) / 2
+        c.setStrokeColor(GREY); c.setLineWidth(0.6)
+        c.line(X0, Y0, X0, Y1); c.line(X0, YM, X1, YM)
+        c.setFillColor(INK); c.setFont("DV-B", 6.6); c.drawString(X0, Y1 + 2.5 * mm, "Fréquence reçue, ISS sur 145,800 MHz")
+        c.setFont("DVM", 6.0); c.setFillColor(GREY)
+        A = 3.5
+        for v, lab in ((A, "+3,5 kHz"), (0, "145,800"), (-A, "−3,5 kHz")):
+            yy = YM + v / A * (YM - Y0) * 0.86
+            c.drawRightString(X0 - 1.2 * mm, yy - 2, lab)
+            c.setStrokeColor(tint(GREY, 0.35)); c.setDash(1, 1.5); c.line(X0, yy, X1, yy); c.setDash()
+        # courbe : distance minimale 420 km, vitesse 7,66 km/s, ±5 min
+        d, v = 420.0, 7.66; pts = []
+        for i in range(101):
+            t = -300 + 6 * i; xk = v * t
+            df = -3.72 * xk / math.sqrt(d * d + xk * xk)
+            pts.append((X0 + (X1 - X0) * i / 100, YM + df / A * (YM - Y0) * 0.86))
+        c.setStrokeColor(col); c.setLineWidth(1.5)
+        p = c.beginPath(); p.moveTo(*pts[0])
+        for q in pts[1:]: p.lineTo(*q)
+        c.drawPath(p, stroke=1, fill=0)
+        c.setFillColor(GREY); c.setFont("DV", 5.8)
+        for fx, lab in ((0.0, "lever"), (0.5, "au plus près"), (1.0, "coucher")):
+            xx = X0 + (X1 - X0) * fx
+            (c.drawString if fx == 0 else c.drawRightString if fx == 1 else c.drawCentredString)(xx, Y0 - 3.4 * mm, lab)
+        c.drawCentredString((X0 + X1) / 2, Y0 - 6.6 * mm, "temps (environ 10 minutes)")
+        c.setFillColor(col); c.setFont("DV", 5.8)
+        c.drawString(X0 + (X1 - X0) * 0.53, YM + 2 * mm, "pente la plus forte")
+
+
 def story():
     s = []
     # ------------------------------------------------------------- FICHE 30
@@ -424,4 +499,24 @@ def story():
         ["Spoutnik 1 (1957)", "20,005 et 40,002 MHz ; il s'est tu au bout de 21 jours", "Des bips d'environ 0,3 s, en alternance sur les deux fréquences", "Historique : on l'entend aujourd'hui en enregistrement, ou par les répliques radioamateur lancées pour les anniversaires"],
         ["Bips Quindar (Apollo)", "Dans la voix des liaisons NASA des années 1960 et 1970", "Une tonalité de 2525 Hz (250 ms) au début de chaque phrase du contrôle au sol, 2475 Hz à la fin", "Historique : elles commandaient l'émetteur à distance ; on les entend dans les archives et les films"],
     ], [1.3, 2.3, 2.3, 2.1])]
+    s += [CondPageBreak(150 * mm), H("Encadré · L'effet Doppler en radio"),
+          P("Quand l'émetteur et toi vous rapprochez, chaque onde part un peu plus près de toi que la précédente : elles arrivent plus serrées, la fréquence reçue est <b>plus haute</b> que la fréquence émise. Quand vous vous éloignez, elle est <b>plus basse</b>. Seule compte la vitesse de rapprochement (dans l'axe qui vous relie), pas la vitesse totale : un satellite qui passe juste au-dessus de toi est reçu à la bonne fréquence au moment où il est au plus près."),
+          Sp(2), DopplerSchema(), Cap("Un satellite en orbite basse vu du sol : la fréquence reçue part au-dessus, passe par la bonne valeur au point le plus proche, puis finit en dessous. Sur le waterfall, cela dessine une courbe en « S »."), Sp(2),
+          Note("Le calcul.", "Décalage Δf = f × v / c, avec f la fréquence, v la vitesse de rapprochement et c = 300 000 km/s. Le décalage est proportionnel à la fréquence : à vitesse égale, il est trois fois plus grand en 70 cm qu'en 2 m, et huit fois plus grand à 1090 MHz qu'à 137 MHz."), Sp(3)]
+    s += [Tab([
+        ["Situation", "Vitesse de rapprochement", "Fréquence", "Décalage maximal"],
+        ["ISS, satellite en orbite basse", "jusqu'à environ 7 km/s", "145,8 MHz", "environ ±3,5 kHz"],
+        ["Le même, en 70 cm", "jusqu'à environ 7 km/s", "437 MHz", "environ ±10 kHz"],
+        ["Satellite géostationnaire (QO-100)", "presque nulle", "10 489 MHz", "presque rien, dérive lente"],
+        ["Avion de ligne (900 km/h)", "250 m/s", "1090 MHz · 125 MHz", "environ ±0,9 kHz · ±0,1 kHz"],
+        ["Voiture sur autoroute (130 km/h)", "36 m/s", "145 MHz", "environ ±17 Hz, négligeable"],
+    ], [2.3, 1.9, 1.6, 2.2]), Sp(3)]
+    s += [H("Ce que cela change à l'écoute")]
+    s += Bul([
+        "<b>FM étroite (2 m)</b> : ±3,5 kHz tiennent à peu près dans un canal de 12,5 kHz ; la voix de l'ISS se déforme surtout en début et fin de passage.",
+        "<b>FM en 70 cm</b> : ±10 kHz sortent du filtre. Corrige à la main par pas de 5 kHz : 5 kHz au-dessus au lever (437,805 pour 437,800), la fréquence nominale au plus près, 5 kHz en dessous au coucher.",
+        "<b>BLU, CW et modes numériques étroits</b> : le décalage s'entend comme une tonalité qui glisse sans arrêt. Il faut corriger en continu : logiciel de poursuite (Gpredict) qui pilote le récepteur, ou application de l'UV-K1 qui recentre l'accord toute seule (Doppler, Sat FM : fiche K16).",
+        "<b>Montée et descente</b> : pour émettre vers un satellite (indicatif obligatoire), on corrige en sens inverse, plus bas à l'approche, pour qu'il reçoive la bonne fréquence. Règle courante : corriger la fréquence la plus haute et garder l'autre fixe.",
+        "<b>Le Doppler sert aussi</b> : localisation des balises 406 MHz par les satellites en orbite basse (fiche 29), VOR Doppler (fiche 18), vitesse en sonar (fiche 48), rotation de la Voie lactée par la raie à 21 cm (fiche 49). En HF, l'ionosphère qui bouge décale aussi légèrement les signaux (quelques hertz).",
+    ])
     return s
