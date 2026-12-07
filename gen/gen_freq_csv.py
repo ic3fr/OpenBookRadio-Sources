@@ -140,10 +140,12 @@ for k in (18160, 21360): add(f"URG {k}", k / 1000, "USB", 1, "Centre d'activité
 add("FT8 6M", 50.313, "USB", 1, "FT8 6 m (dial USB)", "6 m FT8 (USB dial)", "12")
 add("ALE 28146", 28.146, "USB", 1, "ALE radioamateur (HFLink, région 2)", "Amateur ALE (HFLink, Region 2)", "35")
 
-# --- Canaux de l'auteur : fichier CHIRP FUSIONV7Falcon_4K (v2), sans relais ni balises radioamateur français, sans aérodromes
-#     français, sans la liste locale du 49 ni les plages de scan (gen/data/canaux_falcon4k.csv). Écrit à part, tel quel (ordre et
-#     emplacements de l'auteur), sous le nom intcan.csv dans toutes les langues ; émission bloquée (Duplex = off) comme le reste du kit.
-#     Commentaires traduits segment par segment (séparateur « ; », chiffres conservés) avec tr/book/kit_seg_<langue>.json ;
+# --- Canaux de l'auteur (fichier CHIRP FUSIONV7Falcon_4K, v2), tels quels (ordre et emplacements de l'auteur), émission bloquée
+#     sur tous les canaux (Duplex = off, décalage nul) :
+#     - version française : frcan.csv = l'original sans la liste locale du 49 (gen/data/frcan.csv) ;
+#     - versions traduites : intcan.csv = sans aucune donnée française (relais, balises, ADRASEC/FNRASEC, aérodromes, centres de
+#       contrôle, usages français du PMR et de l'aviation) ni la liste du 49 (gen/data/intcan.csv).
+#     Commentaires de intcan.csv traduits segment par segment (séparateur « ; », chiffres conservés) avec tr/book/kit_seg_<langue>.json ;
 #     les segments sans traduction restent en français et sont listés dans le dossier temporaire.
 import re as _re, json as _json2, tempfile as _tf
 _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -166,8 +168,8 @@ def _seg_tr(c):
     return " ; ".join(out)
 
 
-def write_intcan(path):
-    rows = list(csv.DictReader(open(os.path.join(_ROOT, "gen", "data", "canaux_falcon4k.csv"), encoding="utf-8")))
+def write_author(path):
+    rows = list(csv.DictReader(open(os.path.join(_ROOT, "gen", "data", "frcan.csv" if FR else "intcan.csv"), encoding="utf-8")))
     with open(path, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys())); w.writeheader()
         for r in rows:
@@ -205,7 +207,8 @@ VU = [r for r in CH if r[1] >= 18]; HFR = HF + [r for r in CH if r[1] < 18]
 _FQ = "OBR_Frequences" if FR else "OBR_Frequenzen" if DE else "OBR_Frequenties" if NL else "OBR_Frekvence" if CS else "OBR_Frecuencias" if ES else "OBR_Frequencies" if UK or RU else "OBR_Frequencias" if PT else "OBR_Frequencies"
 n1 = write_chirp(os.path.join(OUT, _FQ + "_VHF-UHF_CHIRP.csv"), VU)
 n2 = write_chirp(os.path.join(OUT, _FQ + "_HF_CHIRP.csv"), HFR)
-n3 = write_intcan(os.path.join(OUT, "intcan.csv"))
+_AUTH = "frcan.csv" if FR else "intcan.csv"
+n3 = write_author(os.path.join(OUT, _AUTH))
 
 # --- Bandes (début et fin)
 # (nom FR, nom EN, début MHz, fin MHz, modulation, pas kHz, usage FR, usage EN, fiche)
@@ -252,4 +255,4 @@ with open(os.path.join(OUT, "OBR_Bandes.csv" if FR else "OBR_Baender.csv" if DE 
     w.writerow(["Nom", "Debut_MHz", "Fin_MHz", "Modulation", "Pas_kHz", "Usage", "Fiche"] if FR else ["Name", "Anfang_MHz", "Ende_MHz", "Modulation", "Raster_kHz", "Nutzung", "Blatt"] if DE else ["Naam", "Begin_MHz", "Einde_MHz", "Modulatie", "Stap_kHz", "Gebruik", "Blad"] if NL else ["Nazev", "Zacatek_MHz", "Konec_MHz", "Modulace", "Krok_kHz", "Pouziti", "List"] if CS else ["Nombre", "Inicio_MHz", "Fin_MHz", "Modulacion", "Paso_kHz", "Uso", "Ficha"] if ES else ["Назва", "Початок_МГц", "Кінець_МГц", "Модуляція", "Крок_кГц", "Використання", "Аркуш"] if UK else ["Название", "Начало_МГц", "Конец_МГц", "Модуляция", "Шаг_кГц", "Использование", "Лист"] if RU else ["Nome", "Inicio_MHz", "Fim_MHz", "Modulacao", "Passo_kHz", "Uso", "Ficha"] if PT else ["Name", "Start_MHz", "End_MHz", "Modulation", "Step_kHz", "Use", "Sheet"])
     for nf, ne, d, f, m, st, uf, ue, fi in sorted(B, key=lambda r: r[2]):
         w.writerow([nf if FR else _pt(nf, ne) if PT else ne, f"{d:.6f}", f"{f:.6f}", m, f"{st:g}", uf if FR else _pt(uf, ue) if PT else ue, fi])
-print("ok", OUT, n1, "canaux VHF-UHF,", n2, "canaux HF,", n3, "canaux dans intcan.csv,", len(B), "bandes")
+print("ok", OUT, n1, "canaux VHF-UHF,", n2, "canaux HF,", n3, "canaux dans", _AUTH + ",", len(B), "bandes")
