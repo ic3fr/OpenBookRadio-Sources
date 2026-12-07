@@ -363,6 +363,6 @@
 - Commentaires de intcan.csv traduits segment par segment avec tr/book/kit_seg_<langue>.json (à créer le jour de la génération ; liste des segments manquants dans /tmp/kit_seg_manquants_<lg>.txt). README du kit à compléter : fichiers de l'auteur pour Falcon 4K (4096 canaux), au-delà des 200 canaux des firmwares classiques ; avec un autre firmware, sélectionner les lignes voulues dans CHIRP.
 
 ## 07/12/2026 — Annexe « Canaux » (demande de l'auteur, sans générer)
-- tools/channels_annex.py SORTIE.pdf VERSION LG : tableaux en petits caractères des canaux de l'auteur, groupes PMR, CB, LPD, FreeNET, mer, données, satellites ; groupes sans remarque en trois blocs côte à côte. Français : frcan.csv (1049 canaux, 11 pages A4) ; autres langues : intcan.csv (commentaires traduits par kit_seg_<lg>.json, textes fixes TXT[lg] à ajouter pour chaque langue, anglais par défaut).
+- tools/channels_annex.py SORTIE.pdf VERSION LG : tableaux en petits caractères des canaux de l'auteur, groupes PMR, CB, LPD, FreeNET, mer, données, satellites ; groupes sans remarque en trois blocs côte à côte. Version française : en français, depuis frcan.csv (1049 canaux, 11 pages A4). Toutes les autres versions : **en anglais seulement** (choix de l'auteur), depuis intcan.csv, commentaires traduits par tr/book/kit_seg_en.json.
 - À brancher dans tools/build_release_v7.sh le jour de la génération : PDF à part, nom proposé {Lg}OpenBookRadioChannels-V7.0.PDF (à valider avec l'auteur), dans le ZIP et le README.
 

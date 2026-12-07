@@ -5,8 +5,8 @@ Version française : gen/data/frcan.csv (original sans la liste du 49) ; autres 
 Groupes : PMR, CB, LPD, FreeNET, mer, données, satellites (dans cet ordre). Les autres canaux (aviation, radioamateur,
 relais…) restent dans les fichiers CSV du kit.
 Usage : python3 tools/channels_annex.py SORTIE.pdf VERSION [fr|en|…]
-Textes fixes traduits par TXT[langue] (à compléter pour chaque langue le jour de la génération) ; commentaires traduits
-segment par segment avec tr/book/kit_seg_<langue>.json, comme intcan.csv."""
+Langues : français pour la version française, anglais pour toutes les autres versions (demande de l'auteur) ;
+commentaires anglais traduits segment par segment avec tr/book/kit_seg_en.json."""
 import csv, os, re, sys, json
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
@@ -44,12 +44,13 @@ TXT = {
                foot="Radio listening guide · OpenBookRadio · Channels annex", ver="Version", free="Free, non-commercial, not for sale · CC BY-NC-SA 4.0",
                page="Page"),
 }
-T = TXT.get(LG, TXT["en"])
-if LG not in TXT: print("channels_annex : textes fixes à traduire pour", LG, "(anglais en attendant)")
+# Demande de l'auteur (7/12/2026) : l'annexe existe seulement en français (version française) et en anglais (toutes les autres versions).
+TL = "fr" if FR else "en"
+T = TXT[TL]
 
 SEG = {}
 if not FR:
-    p = os.path.join(ROOT, "tr", "book", f"kit_seg_{LG}.json")
+    p = os.path.join(ROOT, "tr", "book", "kit_seg_en.json")
     if os.path.exists(p): SEG = json.load(open(p, encoding="utf-8"))
 
 
