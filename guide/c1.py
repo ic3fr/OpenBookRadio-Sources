@@ -142,6 +142,21 @@ def story():
     s += [Sp(2), Note("Mesurer son antenne : le NanoVNA.", "Le <b>NanoVNA</b>, petit analyseur de réseau portable et peu cher, trace en quelques secondes la courbe d'adaptation d'une antenne : "
                "fréquence de résonance, ROS et impédance. On coupe, on mesure, on corrige. Calibrage, réglage d'une antenne, mesure d'un câble, d'un filtre ou d'un choke, "
                "abaque de Smith et précautions : <b>fiche 64</b>.")]
+    s += [Sp(3), H("Encadré · Prévoir la propagation sans Internet"),
+          P("Sans site de prévisions, quelques règles suffisent à choisir la bande. La couche F2 de l'ionosphère monte en fréquence avec le soleil : le jour, en été pour les distances moyennes, et en période de cycle solaire fort, les bandes hautes s'ouvrent ; la nuit et en hiver, seules les bandes basses passent. Le cycle 25 a culminé vers 2024 - 2025 : les bandes 10 et 12 m vont s'ouvrir de moins en moins souvent dans les années qui viennent.")]
+    s += [Tab([
+        ["Moment", "Moins de 500 km", "500 - 3000 km", "Plus de 3000 km"],
+        ["Jour", "5 - 7 MHz (60 et 40 m)", "10 - 14 MHz (30 et 20 m)", "14 - 28 MHz (20 à 10 m), selon le cycle"],
+        ["Nuit", "3 - 5 MHz (80 et 60 m)", "7 MHz (40 m)", "7 - 10 MHz (40 et 30 m)"],
+        ["Lever et coucher du soleil", "comme la nuit", "7 - 10 MHz", "1,8 - 7 MHz le long de la ligne grise"],
+    ], [1.7, 2.1, 2.1, 2.6]), Sp(2)]
+    s += Bul([
+        "<b>Écoute des témoins</b> : si tu entends des stations de radiodiffusion lointaines sur 15 ou 17 MHz, la bande des 20 m est probablement ouverte vers la même région ; si 6 et 7 MHz sont pleins de stations à 2000 km, c'est l'heure des bandes basses.",
+        "<b>Balises</b> : les balises du projet IBP (fiche 31) passent sur 14,100 · 18,110 · 21,150 · 24,930 · 28,200 MHz, chacune 10 secondes toutes les 3 minutes : celles que tu entends disent où la bande va.",
+        "<b>Indices par radio</b> : WWV (2,5 · 5 · 10 · 15 · 20 MHz) annonce chaque heure, à la 18e minute, le flux solaire et l'indice K (fiche 40). Un indice K de 5 ou plus annonce des bandes perturbées.",
+        "<b>Courte distance (NVIS)</b> : une antenne basse et horizontale, à 0,1 - 0,25 longueur d'onde du sol, renvoie le signal presque à la verticale : 5 - 7 MHz le jour, 3 - 4 MHz la nuit, pour couvrir 0 - 400 km sans zone de silence.",
+        "<b>Note tes écoutes</b> (heure, bande, région entendue) dans les notes de la fiche : au bout de quelques semaines, tu as ta propre prévision.",
+    ])
     s += [P("Pour approfondir : la résonance d'un circuit et d'une antenne (fiche 53), les décibels et la puissance (fiche 52).", st_cap)]
     s += Fiche("2", 0, "2", "Réglages d'écoute", "Modes, bande passante, squelch, gain et branchement audio", "valeurs de mémoire")
     s += [H("Les réglages qui font la différence"), Tab([
@@ -223,6 +238,19 @@ def story():
         ["RP-SMA", "Connecteur « inversé » (Wi-Fi) : en apparence identique mais le centre est à l'envers", "Ne se visse pas sur un SMA standard sans adaptateur"],
         ["Émettre dans une clé SDR", "Ne branche jamais une radio qui émet sur l'entrée de la clé SDR", "Quelques milliwatts suffisent à griller le tuner"],
     ], [1.6, 3.8, 2.6]), Sp(2)]
+    s += [Sp(3), H("Encadré · Comment marche un récepteur, et d'où viennent les signaux fantômes"),
+          P("Presque tous les récepteurs sont des <b>superhétérodynes</b> : un oscillateur local mélange le signal reçu pour le ramener sur une <b>fréquence intermédiaire</b> (FI) fixe, où il est filtré et amplifié avant la démodulation. Les clés SDR et les puces comme le BK4829 de l'UV-K1 ou le Si4732 utilisent une FI très basse, voire nulle, et font le reste en calcul. Ce mélange a des effets secondaires qui créent des signaux qui n'existent pas.")]
+    s += [Tab([
+        ["Fantôme", "D'où il vient", "Comment le reconnaître"],
+        ["Fréquence image", "Une autre fréquence, à deux fois la FI de la vraie, tombe aussi sur la FI. Exemple : un poste FM à FI de 10,7 MHz réglé sur 100 MHz entend aussi ce qui se passe sur 121,4 MHz.", "Le signal bouge à l'envers quand tu changes l'accord, ou réapparaît à une distance fixe d'une station forte."],
+        ["Intermodulation", "Deux signaux forts f1 et f2 se mélangent dans le récepteur saturé et créent 2 × f1 − f2 et 2 × f2 − f1. Classique près d'un émetteur FM ou d'un relais.", "Ajoute 10 dB d'atténuation : un vrai signal baisse de 10 dB, un produit d'intermodulation baisse d'environ 30 dB ou disparaît."],
+        ["Raie interne (« birdie »)", "Les horloges du récepteur et de l'ordinateur et leurs harmoniques (par exemple les multiples de 28,8 MHz dans une clé RTL-SDR).", "Débranche l'antenne : le signal reste."],
+        ["Surcharge", "Un signal très fort aveugle tout l'étage d'entrée : bruit et signaux partout.", "Baisse le gain ou mets l'atténuateur : tout redevient propre."],
+    ], [1.6, 3.6, 2.8]), Sp(2)]
+    s += Bul([
+        "<b>Remèdes</b> : baisser le gain (LNA) avant tout, puis un atténuateur, un filtre coupe-bande FM 88 - 108 MHz devant la clé SDR, un filtre passe-bande pour la bande écoutée, et éloigner l'antenne des émetteurs puissants.",
+        "<b>Réflexe</b> : un signal inattendu se vérifie toujours par ces trois tests (atténuation, accord, antenne débranchée) avant de le noter.",
+    ])
     import importlib, cfw
     importlib.reload(cfw)
     s += cfw.story()

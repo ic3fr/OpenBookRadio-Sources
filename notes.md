@@ -377,3 +377,13 @@
 - **fusion-community, nouvelles** : CSS Finder 0.1 (TA6YCE, détection CTCSS/DCS, réception seule), APRS Link 0.1 + Link Ed + Link TX (TA6YCE, APRS RX qui émet des balises), SpectrumLink 0.2 (鸽子TechLife, balayages RSSI vers un tableau de bord web par USB), CPR110 2.2 (Onyx93, métronome de massage cardiaque), CW TX 1.0 (CD4OGN), APRS MAP 2.5.1 puis 2.5.6 (zengdingguang, carte de stations APRS sans GPS) ; BAD APPLE 1 (démo vidéo, à exclure comme les jeux).
 - Inchangés : F4HWN 7.0.0, UV Studio 3.0.0, Falcon 4.0.0, Karina v2026.11.22, Dondji 5.3.1, TechnikWeber, ApeX 7.6.13. Pack Dim0s : fichiers ajoutés le 5/12, anciennes versions UV AIR DROID supprimées.
 
+## 08/12/2026 — Sept encadrés ajoutés (choix de l'auteur : encadrés dans les fiches existantes, pas de nouvelles fiches ; sujet « carnet d'écoute » écarté)
+- Fiche 1 (guide/c1.py) : « Prévoir la propagation sans Internet » (tableau bande × distance × moment, témoins de radiodiffusion, balises IBP, indices WWV à la 18e minute, NVIS).
+- Fiche 3 (guide/c1.py) : « Comment marche un récepteur, et d'où viennent les signaux fantômes » (superhétérodyne, fréquence image, intermodulation, raies internes, surcharge, trois tests, remèdes).
+- Fiche 9 (guide/ckit.py) : « Protéger le matériel : foudre, surtensions, impulsions » (orage, mise à la terre, parafoudre, boîte métallique et son test, contenu).
+- Fiche 11 (guide/c2.py) : « Les relais radioamateurs » (sorties et décalages région 1 : 10 m −100 kHz, 6 m −600 kHz, 2 m −600 kHz, 70 cm −7,6 MHz et France +9,4 MHz ; écoute de la sortie et de l'entrée, CTCSS / 1750 Hz, EchoLink).
+- Fiche 31 (guide/cdata2.py) : « Calculer son locator (Maidenhead) » (méthode en 4 étapes, exemple Paris JN18eu).
+- Fiche 42 (guide/c7.py) : « QO-100 » après l'encadré Doppler (plan AMSAT-DL : montée 2400,000 - 2400,500, descente 10 489,500 - 10 490,000 MHz ; balises 10 489,550 CW et 10 489,800 BPSK ; urgence 10 489,860 / 2400,360 ; large bande 10 491 - 10 499 ; visée France azimut ≈ 150°, élévation 30 - 36° ; parabole 60 - 80 cm + LNB 9750 MHz + clé SDR, FI ≈ 739,5 MHz).
+- Fiche 51 (guide/c9.py) : « Apprendre la morse : méthode Koch et espacement Farnsworth » (ordre LCWO, 10 - 15 min/jour, outils hors ligne).
+- Textes nouveaux à traduire dans toutes les langues à la prochaine génération.
+

@@ -48,6 +48,16 @@ def story():
     ])
     s += [Note("La loi ne change pas hors ligne.",
                "Un kit complet ne donne aucun droit nouveau : sans licence, on écoute ; on n'émet que sur les bandes libres avec une radio conforme, ou en cas de détresse (fiches R01 et 28).")]
+    s += [Sp(3), H("Encadré · Protéger le matériel : foudre, surtensions, impulsions"),
+          P("Un kit ne sert à rien s'il a grillé. Les menaces réelles sont, dans l'ordre : la foudre qui tombe près de l'antenne, les surtensions du réseau électrique, puis, beaucoup plus rares, les fortes perturbations électromagnétiques. Une tempête solaire menace surtout les longues lignes (réseau électrique, câbles) ; une radio portative débranchée et rangée ne craint presque rien.")]
+    s += Bul([
+        "<b>Orage</b> : débranche le câble d'antenne de la radio et de la clé SDR, pose la fiche loin du matériel ou relie-la à la terre, et ne touche pas l'antenne ni le mât pendant l'orage.",
+        "<b>Antenne fixe</b> : mât et blindage du coaxial reliés à la terre par le chemin le plus court (fil de cuivre d'au moins 16 mm²), parafoudre coaxial à éclateur à gaz à l'entrée de la maison. Il protège des surtensions induites, pas d'un coup direct.",
+        "<b>Secteur</b> : parasurtenseur sur la multiprise, et pendant les orages, alimentation sur batterie, débranchée du réseau (fiche DIY16).",
+        "<b>Ranger le kit</b> : boîte en métal fermée (boîte à biscuits, caisse à munitions, poubelle galvanisée à couvercle) dont le couvercle touche bien le corps (gratte la peinture ou pose du ruban aluminium sur le bord). À l'intérieur, emballe chaque objet dans un sac ou du carton pour qu'il ne touche pas le métal.",
+        "<b>Tester la boîte</b> : enferme un téléphone ou une radio FM allumés. Si l'appel arrive encore ou si la station s'entend, la boîte fuit. Le test est indicatif, mais une boîte qui le réussit protège bien des décharges proches.",
+        "<b>Dans la boîte</b> : une copie de la clé USB du kit, une radio, une clé SDR, les câbles, les piles hors des appareils, les batteries lithium chargées à 40 - 60 % et rechargées tous les six mois.",
+    ])
     s += [Sp(2), P("Source : README et code de UV Studio (dépôt github.com/armel/armel.github.io, dossier uvstudio, consulté le 4 novembre 2026) : « Open index.html directly in a compatible browser. A local web server is not required. »", st_cap)]
     s += [Sp(3)] + NotesBox(4, "Notes personnelles (versions installées, contenu de la clé, date du dernier test)")
     return s

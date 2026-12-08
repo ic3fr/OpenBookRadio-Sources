@@ -123,5 +123,14 @@ def story():
     for i in range(n):
         rows.append([pays[i][0], pays[i][1], pays[n + i][0], pays[n + i][1], pays[2 * n + i][0], pays[2 * n + i][1]])
     s += [Sp(3), Tab(rows, [1.6, 0.9, 1.6, 0.9, 1.6, 0.9], bold_first=False)]
+    s += [Sp(4), H("Encadré · Apprendre la morse : méthode Koch et espacement Farnsworth"),
+          P("La morse s'apprend à l'oreille, pas avec un tableau : on reconnaît le rythme d'une lettre entière, comme un mot, sans compter les points et les traits. Le tableau ci-dessus sert à vérifier, pas à apprendre.")]
+    s += Bul([
+        "<b>Méthode Koch</b> : commencer avec deux caractères seulement, à vitesse réelle (18 - 20 mots par minute), et en ajouter un nouveau dès que tu en recopies 90 % sans erreur. Ordre courant (LCWO) : K M U R E S N A P T L W I . J Z = F O Y , V G 5 / Q 9 2 H 3 8 B ? 4 7 C 1 D 6 0 X.",
+        "<b>Espacement Farnsworth</b> : les caractères gardent leur vitesse rapide, mais les blancs entre caractères et entre mots sont allongés, pour une vitesse moyenne de 5 à 10 mots par minute au début. On réduit les blancs au fil des semaines, jamais la vitesse des lettres.",
+        "<b>Rythme</b> : 10 à 15 minutes par jour valent mieux qu'une heure le dimanche. Compte environ deux mois, à ce rythme, pour l'alphabet et les chiffres.",
+        "<b>Sans Internet</b> : le mode Code Practice et les exercices d'indicatifs du firmware Brass (fiche K14), les applications CW et Morse de l'UV-K1 (fiche K16), fldigi sur ordinateur (fiche 50).",
+        "<b>Ensuite</b> : écoute du vrai trafic vers 7,030 et 14,060 MHz (fiche 11), puis apprends à recopier de tête les mots courants (CQ, DE, RST, 73, TNX).",
+    ])
     s += [Sp(6), Note("Petit défi.", "Décode ce message (lettres séparées par un espace, mots par /) : <b>.. -.-. ...-- .-. .. -.-. ....- / .. -.-. . .-. .. -.-. -.-</b>. Indice : la suite est sur GitHub, chez <b>ic3fr</b>.")]
     return s

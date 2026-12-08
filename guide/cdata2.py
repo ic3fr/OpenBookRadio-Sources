@@ -70,6 +70,17 @@ def wspr():
         "Où : sur 30 m, la fenêtre QRSS est juste sous les balises WSPR, vers 10,140 000 - 10,140 100 MHz ; d'autres fenêtres existent sur 40 et 20 m.",
         "Logiciels : Argo ou Spectrum Lab (Windows), ou n'importe quel waterfall réglable (fldigi, SDR++). Des « grabbers » publient sur Internet leurs captures toutes les dix minutes.",
     ])
+    s += [Sp(3), H("Encadré · Calculer son locator (Maidenhead)"),
+          P("Le locator résume une position en quelques caractères : WSPR, FT8, APRS et les concours l'utilisent. Il se découpe en <b>champ</b> (2 lettres A - R : 20° de longitude sur 10° de latitude), <b>carré</b> (2 chiffres : 2° sur 1°) et <b>sous-carré</b> (2 lettres a - x : 5 minutes sur 2,5 minutes, environ 6 × 4,6 km en France). Sans Internet, il se calcule à la main avec les coordonnées GPS (fiche 27).")]
+    s += [Tab([
+        ["Étape", "Longitude (première lettre de chaque paire)", "Latitude (seconde lettre de chaque paire)"],
+        ["1. Décaler", "longitude + 180 (est positif, ouest négatif)", "latitude + 90 (nord positif, sud négatif)"],
+        ["2. Champ", "diviser par 20 : partie entière = lettre (0 = A, 1 = B…)", "diviser par 10 : partie entière = lettre"],
+        ["3. Carré", "reste ÷ 2 : partie entière = chiffre", "reste ÷ 1 : partie entière = chiffre"],
+        ["4. Sous-carré", "nouveau reste × 12 : partie entière = lettre (0 = a)", "nouveau reste × 24 : partie entière = lettre"],
+    ], [1.3, 3.4, 3.3]), Sp(2),
+        Note("Exemple : Paris, 48,85° N et 2,35° E.", "Longitude 2,35 + 180 = 182,35 : 182,35 ÷ 20 = 9 (J), reste 2,35 ; 2,35 ÷ 2 = 1, reste 0,35 ; 0,35 × 12 = 4,2 (e). Latitude 48,85 + 90 = 138,85 : 138,85 ÷ 10 = 13 (N), reste 8,85 ; chiffre 8, reste 0,85 ; 0,85 × 24 = 20,4 (u). Locator : <b>JN18eu</b>. Les lettres et chiffres se lisent par paires : JN, 18, eu."), Sp(2),
+        P("Repère : la France métropolitaine tient dans les champs IN, JN et un peu de JO ; la Corse est en JN41 et JN42. WSPR transmet 4 caractères (JN18), APRS et FT8 en utilisent 4 ou 6.", st_cap)]
     s += [Sp(2), P("Sources : wsprnet.org et WSJT-X (mode WSPR, fréquences par défaut) ; ncdxf.org (« Beacon schedule », projet IBP NCDXF / IARU), consultés le 6 novembre 2026.", st_cap)]
     s += [Sp(3)] + NotesBox(4, "Notes personnelles (bandes ouvertes, heures, balises entendues)")
     return s

@@ -519,4 +519,21 @@ def story():
         "<b>Montée et descente</b> : pour émettre vers un satellite (indicatif obligatoire), on corrige en sens inverse, plus bas à l'approche, pour qu'il reçoive la bonne fréquence. Règle courante : corriger la fréquence la plus haute et garder l'autre fixe.",
         "<b>Le Doppler sert aussi</b> : localisation des balises 406 MHz par les satellites en orbite basse (fiche 29), VOR Doppler (fiche 18), vitesse en sonar (fiche 48), rotation de la Voie lactée par la raie à 21 cm (fiche 49). En HF, l'ionosphère qui bouge décale aussi légèrement les signaux (quelques hertz).",
     ])
+    s += [CondPageBreak(60 * mm), H("Encadré · QO-100, le satellite radioamateur qui ne bouge pas"),
+          P("<b>QO-100</b> (Es'hail-2) est le premier transpondeur radioamateur sur un satellite <b>géostationnaire</b>, à 25,9° Est, en service depuis 2019. Il couvre en permanence l'Europe, l'Afrique, le Moyen-Orient, l'Inde et l'est du Brésil. Toujours au même endroit dans le ciel, il s'écoute 24 h sur 24 avec une antenne fixe, et son effet Doppler est presque nul.")]
+    s += [Tab([
+        ["Élément", "Valeur"],
+        ["Transpondeur bande étroite (BLU, CW, numérique)", "montée 2400,000 - 2400,500 MHz · descente 10 489,500 - 10 490,000 MHz"],
+        ["Balises de repère", "CW 10 489,550 MHz (balise basse) · BPSK 400 bit/s 10 489,800 MHz (balise haute)"],
+        ["Fréquence d'urgence internationale", "descente 10 489,860 MHz (montée 2400,360 MHz), canal BLU de 2,7 kHz"],
+        ["Transpondeur large bande (télévision numérique amateur)", "descente 10 491 - 10 499 MHz"],
+        ["Visée depuis la France", "azimut vers 150° (sud-sud-est), élévation de 30° (nord) à 36° (sud)"],
+    ], [3.0, 5.0]), Sp(2)]
+    s += Bul([
+        "<b>Matériel pour écouter</b> : une parabole de 60 à 80 cm, une tête de réception TV satellite ordinaire (LNB, oscillateur 9750 MHz), une clé SDR. La tête ramène la descente vers 739,5 - 740 MHz, que la clé reçoit directement.",
+        "<b>Alimenter la tête</b> : 12 à 18 V envoyés dans le câble coaxial (té de polarisation, ou fonction « bias-T » de certaines clés SDR). La clé seule ne suffit pas toujours.",
+        "<b>Dérive</b> : l'oscillateur d'une tête ordinaire dérive de plusieurs dizaines de kHz avec la température. Accorde-toi sur la balise CW et corrige, ou utilise une tête modifiée avec oscillateur stabilisé.",
+        "<b>Ce qu'on entend</b> : des stations en BLU et en CW de tout le continent, sans propagation à attendre, de jour comme de nuit.",
+        "<b>Émettre</b> vers QO-100 demande un indicatif et un émetteur 2,4 GHz. Source : AMSAT-DL (plan de bande QO-100) et IARU région 1 (fréquence d'urgence).",
+    ])
     return s

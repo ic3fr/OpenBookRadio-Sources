@@ -86,6 +86,22 @@ def story():
         "<b>Puissance</b> : selon la classe de licence et la bande, avec des limites plus basses en secondaire (2200 m, 630 m, 60 m). À vérifier dans la décision ARCEP.",
         "<b>Émission</b> : elle exige un indicatif (examen ANFR). Pour écouter, l'UV-K1 couvre le VHF/UHF en FM et la HF avec son Si4732 (fiche K05).",
     ])
+    s += [Sp(3), H("Encadré · Les relais radioamateurs"),
+          P("Un relais est une station automatique placée sur un point haut. Il reçoit sur une fréquence d'<b>entrée</b> et réémet en même temps sur une fréquence de <b>sortie</b> : deux portatifs qui ne s'entendent pas, séparés par une colline, se parlent à travers lui sur 50 km ou plus. L'écart entre les deux fréquences s'appelle le <b>décalage</b> (shift).")]
+    s += [Tab([
+        ["Bande", "Sorties (région 1)", "Entrée"],
+        ["10 m", "29,620 - 29,680 MHz", "100 kHz plus bas"],
+        ["6 m", "51,810 - 51,990 MHz", "600 kHz plus bas"],
+        ["2 m", "145,600 - 145,7875 MHz", "600 kHz plus bas (145,000 - 145,1875)"],
+        ["70 cm", "438,650 - 439,425 MHz ; en France 430,000 - 430,375 MHz", "7,6 MHz plus bas ; en France 9,4 MHz plus haut"],
+    ], [1.0, 3.6, 3.4]), Sp(2)]
+    s += Bul([
+        "<b>Écouter</b> : règle simplement la radio sur la <b>sortie</b>, en FM étroite : tu entends tout le monde, puisque le relais réémet chaque station. L'écoute ne demande aucun réglage de décalage.",
+        "<b>Écouter l'entrée</b> (fonction « reverse » de la radio) : tu n'entends que les stations assez proches pour être reçues en direct. C'est le moyen de savoir si un correspondant est à portée sans le relais.",
+        "<b>Ce que tu entends</b> : un indicatif en morse ou en voix toutes les dix minutes environ, un petit bip de fin de passage (courtoisie), et une coupure si quelqu'un parle trop longtemps (minuterie).",
+        "<b>Ouverture</b> : beaucoup de relais ne réémettent que si l'entrée porte un sous-ton CTCSS (fiche 10) ou, sur les anciens, un ton de 1750 Hz. Certains sont reliés entre eux ou à Internet (EchoLink) ; les relais numériques (DMR, C4FM, D-STAR) sont à la fiche 47.",
+        "<b>Émettre</b> sur un relais exige un indicatif : décalage et sous-ton se programment alors dans CHIRP (fiche 7). Les listes de relais sont publiées par les associations nationales (en France, le REF).",
+    ])
 
     # ------------------------------------------------------------------ FICHE 12
     s += Fiche("12", 1, "12", "Bandes broadcast", "Radio et télévision : fréquences, modulation et écoute (région 1 / Europe)", "valeurs de mémoire")
