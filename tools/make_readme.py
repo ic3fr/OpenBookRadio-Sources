@@ -381,6 +381,7 @@ for lg in ORDER:
             f"- {F('EssentialPrint')}{c}{t['ess']}",
             f"- {F('PosterA3')}{c}{t['poster']}",
             f"- {LG}BookUVK1-K5V3-AltFw-{VER}.PDF{c}{t['altfw']}",
+            f"- {LG}OpenBookRadioChannels-{VER}.PDF{c}" + ("les canaux de l'auteur en tableaux (PMR, CB, mer, LPD, FreeNET, données, satellites), émission bloquée ; même liste que Kit/Frequences/frcan.csv." if LG == "Fr" else "the author's channels in tables (PMR, CB, sea, LPD, FreeNET, data, satellites), TX blocked; same list as intcan.csv in the Kit frequencies folder (in English)."),
             f"- EN-listofchange-OBRadio.pdf{c}{t['changes']}",
             f"- README-OBRadio.txt{c}{t['readme']}",
             *([] if NOKIT else [f"- Kit/{c}{kit}"]), "",

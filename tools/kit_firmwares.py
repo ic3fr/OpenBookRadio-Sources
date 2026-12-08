@@ -118,9 +118,9 @@ n = copy(os.path.join(tmp, "chirp"), d, lambda r: r in keep_c); SRC.append(("CHI
 d = os.path.join(AP, "Falcon"); lic(tmp, d); n = copy(os.path.join(tmp, "Apps", "Falcon apps"), d, lambda r: r.endswith(".app") and no_game(r)); SRC.append(("Apps/Falcon", "P-E-lab/Falcon-firmware-UV-K1-K5v3 (Apps/Falcon apps, sans FSnake)", rev, n)); shutil.rmtree(tmp)
 
 # 4. GOGUFW (Gogu-Qs) : modules CHIRP du dépôt (le .bin est dans les Releases)
-tmp, rev = fetch("Gogu-Qs/GOGUFW-UV-K1-Messenger", ["/LICENSE", "/NOTICE", "/Gogufw_*_chirp_module.py"])
+tmp, rev = fetch("Gogu-Qs/GOGUFW-UV-K1-Messenger", ["/LICENSE", "/NOTICE", "/Gogufw_*_chirp_module.py", "/GOGUFW_*_chirp_module.py"])
 d = os.path.join(CH, "GOGUFW"); lic(tmp, d)
-keep_c = latest_only([f for f in os.listdir(tmp) if f.endswith(".py")], r"(?P<fam>Gogufw)_(?P<v>[\d.]+)_chirp_module\.py$")
+keep_c = latest_only([f for f in os.listdir(tmp) if f.endswith(".py")], r"(?i)(?P<fam>Gogufw)_(?P<v>[\d.]+)_chirp_module\.py$")
 n = copy(tmp, d, lambda r: r in keep_c); SRC.append(("CHIRP/GOGUFW", "Gogu-Qs/GOGUFW-UV-K1-Messenger", rev, n)); shutil.rmtree(tmp)
 
 # 5. Brass / NR7Y (briand) : module CHIRP du dépôt (le .bin est dans les Releases)
@@ -166,12 +166,49 @@ if vers:
     else:
         print("deltafw v" + vd + " : aucun .bin dans " + rd + " (à télécharger depuis la page Releases) ; dossier non créé")
 
+# 5 quater. Firmwares publiés seulement en Releases, déposés à la main (08/12/2026) : $OBR_KIT_RELEASES/<dossier>/
+#    tels que téléchargés (.bin, .app, module CHIRP) ; LICENSE et NOTICE repris du dépôt. Dernière version publiée seulement,
+#    jamais de bêta (TechnikWeber reste hors du kit).
+for dn, repo, what in [("GOGUFW", "Gogu-Qs/GOGUFW-UV-K1-Messenger", "release"),
+                       ("CECHWN", "fastenaught-byte/UVK5-K1V3-FIRMWARE-CUSTOM-CEC-F4HWN", "fichiers fournis par l'auteur du livre"),
+                       ("Look4Sat-L4S", "Iu-yang1/uv-k1-k5v3-firmware-custom-look4sat", "release"),
+                       ("Brass-NR7Y", "briand/uv-k1-k5v3-firmware-custom", "release"),
+                       ("Karina", "autumn1rain/karina-v3-k1", "release")]:
+    rd = os.path.join(REL, dn.lower())
+    fs = [f for f in (os.listdir(rd) if os.path.isdir(rd) else []) if f.endswith((".bin", ".app"))]
+    if not fs:
+        print(dn + " : aucun fichier dans " + rd + " ; dossier non créé"); continue
+    tmp, rev = fetch(repo, ["/LICENSE", "/NOTICE"])
+    d = os.path.join(FW, dn); lic(tmp, d); shutil.rmtree(tmp)
+    for f in fs:
+        sd = os.path.join(d, "Apps") if f.endswith(".app") else d
+        os.makedirs(sd, exist_ok=True); shutil.copy2(os.path.join(rd, f), os.path.join(sd, f))
+    SRC.append(("Firmwares/" + dn, repo + " (" + what + ")", rev, len(fs)))
+
 # 6. quansheng_toolkit (knoinok) : l'outil Python (canaux, calibration, flash DFU), sans son dossier de firmwares
 #    (il contient des firmwares Quansheng protégés et des firmwares UV-K5 V1 / K6, hors du livre)
 tmp, rev = fetch("knoinok/quansheng_toolkit", ["/*", "!/firmwares/*.bin", "!/tests/", "!/.github/"])
 d = os.path.join(OU, "quansheng_toolkit")
 n = copy(tmp, d, lambda r: not r.startswith(("firmwares" + os.sep, "tests" + os.sep, ".github" + os.sep)) or r == os.path.join("firmwares", "README.md"))
 SRC.append(("Outils/quansheng_toolkit", "knoinok/quansheng_toolkit (sans le dossier firmwares ni les tests)", rev, n)); shutil.rmtree(tmp)
+
+# Rangement des firmwares en deux dossiers (demande de l'auteur, 07/12/2026) : Multiboot/ et Non-multiboot/
+#   multiboot vérifié dans les sources : F4HWN, Falcon, N7SIX ApeXLabs, GOGUFW, Brass, CECHWN, Look4Sat L4S, Sonic 1K / 4K / SPOC ;
+#   non multiboot : Sonic 10K (en conflit avec le multiboot), deltafw, Karina (remplace tout le firmware).
+NON_MB = {"deltafw", "Karina"}
+MBD = os.path.join(FW, "Multiboot"); NMD = os.path.join(FW, "Non-multiboot")
+for dn in sorted(os.listdir(FW)) if os.path.isdir(FW) else []:
+    src = os.path.join(FW, dn)
+    if dn in ("Multiboot", "Non-multiboot") or not os.path.isdir(src): continue
+    if dn == "Sonic":
+        for f in os.listdir(src):
+            if re.search(r"(?i)sonic10k", f):
+                os.makedirs(os.path.join(NMD, dn), exist_ok=True); shutil.move(os.path.join(src, f), os.path.join(NMD, dn, f))
+                for l in ("LICENSE", "NOTICE"):
+                    if os.path.exists(os.path.join(src, l)): shutil.copy2(os.path.join(src, l), os.path.join(NMD, dn, l))
+    os.makedirs(NMD if dn in NON_MB else MBD, exist_ok=True)
+    shutil.move(src, os.path.join(NMD if dn in NON_MB else MBD, dn))
+SRC = [(k.replace("Firmwares/", "Firmwares/" + ("Non-multiboot/" if k.split("/")[-1] in NON_MB else "Multiboot/")) if k.startswith("Firmwares/") else k, r, v, n) for k, r, v, n in SRC]
 
 # empreintes
 lines = []
@@ -186,10 +223,13 @@ FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Intern
       "Seulement la version décrite par le livre, la dernière publiée à sa date de génération : les anciennes versions restent sur les dépôts des auteurs.",
       "Copiés tels que publiés par leurs auteurs, sous licence Apache 2.0 (fichiers LICENSE et NOTICE dans chaque dossier), ou sous GPL avec le texte de la licence (deltafw avec les sources du tag, pilote CHIRP de F4HWN). Le .bin de deltafw vient du pack de Dim0s.",
       "Empreintes SHA-256 : SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt sous Linux).",
-      "Non inclus : firmwares et logo d'usine de Quansheng (protégés), firmwares UV-K5 V1 / K6, versions de développement, jeux.",
-      "Publiés seulement dans les Releases GitHub, à télécharger quand Internet marche et à ranger ici :",
-      "  GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Brass NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",
-      "  Karina (github.com/autumn1rain/karina-v3-k1). Leurs modules CHIRP présents dans les dépôts sont dans CHIRP/.",
+      "Firmwares/Multiboot/ : firmwares qui gèrent le multiboot de F4HWN (MENU maintenu à l'allumage, fiche K02) ; ils peuvent aller dans un emplacement.",
+      "Firmwares/Non-multiboot/ : firmwares qui remplacent tout, multiboot compris (Sonic 10K, en conflit avec le multiboot ; deltafw). Après eux, reflashe un firmware à multiboot pour retrouver les emplacements.",
+      "Non inclus : firmwares et logo d'usine de Quansheng (protégés), firmwares UV-K5 V1 / K6, versions de développement et bêta (TechnikWeber), jeux.",
+      "Publiés seulement dans les Releases GitHub (quand ils ne sont pas dans Firmwares/), à télécharger quand Internet marche et à ranger ici :",
+      "  multiboot : GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Brass NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",
+      "  CECHWN (github.com/fastenaught-byte/UVK5-K1V3-FIRMWARE-CUSTOM-CEC-F4HWN), Look4Sat L4S (github.com/Iu-yang1/uv-k1-k5v3-firmware-custom-look4sat) ;",
+      "  non multiboot : Karina (github.com/autumn1rain/karina-v3-k1), Dondji (github.com/EthanYan6/Dondji). Leurs modules CHIRP présents dans les dépôts sont dans CHIRP/.",
       "Applications des contributeurs (fusion-community) : pas de licence, donc pas redistribuées ; elles s'installent en ligne depuis UV Studio.",
       "Avant de flasher : sauvegarde la calibration (UV Studio, Calibration) et lis la fiche du firmware.", "", "Origine des fichiers :"]
 EN = ["Firmwares, applications, CHIRP modules and tools to flash without Internet (sheets 8, 9, K03 and K08 to K16 of the book).",

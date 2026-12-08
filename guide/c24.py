@@ -36,9 +36,10 @@ def story():
         ["Falcon 4.0.0", "oui : tous les Falcon d'une même radio passent en V4 ensemble ; à mettre dans un emplacement libre avec UV Studio, puis l'installation se termine seule au démarrage", "ses applications Falcon (F + 5)", "K11, M04"],
         ["N7SIX ApeXLabs 7.6.13", "oui", "oui (F + 7)", "livret AltFw"],
         ["F4HWN 8K (busybin)", "oui", "en partie (API 3 ou moins)", "livret AltFw"],
+        ["CECHWN 7.1.8, Look4Sat L4S 2.0.2, TechnikWeber (bêta)", "oui (vérifié dans leurs sources)", "oui ; CECHWN : API 5 (CW Decode)", "K15, livret AltFw"],
     ], [2.2, 3.0, 1.6, 1.2]), Sp(1),
-        P("<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK et Matoz. Ils <b>remplacent tout le firmware</b>, multiboot compris : "
-          "les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, deltafw, E25WOP. "
+        P("<b>Ne vont pas dans le multiboot</b> : Karina, KA50, KA52, KA52M, PrepperRadio, Calypso, HAWK, Matoz, deltafw et Dondji. Ils <b>remplacent tout le firmware</b>, multiboot compris : "
+          "les emplacements restent dans la mémoire, mais on ne peut plus les choisir tant qu'on n'a pas reflashé un firmware à multiboot. <b>Non vérifié</b> : BD1AHN, E25WOP. "
           "Détails, versions et liens : livret des firmwares alternatifs (FrBookUVK1-K5V3-AltFw)."),
         Note("Attention.", "Ni UV Studio ni la radio ne vérifient qu'un firmware mis dans un emplacement sait gérer le multiboot. Si tu bascules sur un firmware sans multiboot, "
              "MENU à l'allumage ne fait plus rien : reflashe un firmware à multiboot (Fusion, par exemple) avec un outil de flashage ; il se recopie dans Main et les emplacements 1 à 4 réapparaissent, intacts."), Sp(3)]

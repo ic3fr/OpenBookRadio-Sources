@@ -92,6 +92,9 @@ open(os.path.join(fq, {"fr": "LISEZMOI.txt", "pt": "LEIA-ME.txt", "de": "LIESMIC
           "Dans CHIRP : Fichier > Ouvrir le fichier CSV, sélectionne les lignes voulues, copie-les, puis colle-les dans l'image de ta radio\n"
           "(lue d'abord avec Radio > Télécharger depuis la radio). Ou Fichier > Importer, directement dans l'image ouverte.\n"
           "Nom : 10 caractères au plus. Tous les canaux sont en Duplex « off » : l'émission est bloquée (guide d'écoute).\n"
+          "frcan.csv : les canaux de l'auteur du livre (2864 canaux, émission bloquée), rangés pour Falcon 4K (4096 mémoires) :\n"
+          "au-delà des 200 canaux des firmwares classiques ; avec un autre firmware, ne copie dans CHIRP que les lignes voulues.\n"
+          "Les mêmes canaux, en tableaux imprimables : FrOpenBookRadioChannels (PDF à côté du livre).\n"
           "Une ligne en USB, LSB ou CW n'est lue que si la radio ou son firmware sait faire ce mode.\n"
           "Vérifie les règles de ton pays : les bandes et les canaux changent selon la région.\n",
     "en": "Frequencies and bands of the Radio Listening Guide, as CSV (sheets 7, 9 and others).\n\n"

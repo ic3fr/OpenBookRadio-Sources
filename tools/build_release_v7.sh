@@ -80,6 +80,7 @@ echo "6/9 Poster A3 et livret AltFw"
 python3 tools/poster_a3.py "$OUT/${L}OpenBookRadioPosterA3-$VER.PDF" "$LG" "$VER" >/dev/null
 if [ "$LG" != fr ]; then python3 build_tr.py "$LG" alt "$OUT/${L}BookUVK1-K5V3-AltFw-$VER.PDF" "$VER" | sed -n 1p
 else python3 build_alt.py "$OUT/${L}BookUVK1-K5V3-AltFw-$VER.PDF" "Version $VER" >/dev/null; fi
+python3 tools/channels_annex.py "$OUT/${L}OpenBookRadioChannels-$VER.PDF" "$VER" "$LG" >/dev/null
 
 echo "7/9 Liste des modifications et README"
 python3 gen_changes_en.py >/dev/null && mv EN-listofchange-OBRadio.pdf "$OUT/"
