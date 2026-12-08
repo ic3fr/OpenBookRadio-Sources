@@ -188,7 +188,7 @@ for line in (["Each page shows its sheet number at the bottom: find the rest, th
     c.drawString(20 * mm, y, line); y -= 5.5 * mm
 c.setStrokeColor(colors.HexColor("#C9D6E4")); c.line(20 * mm, 18 * mm, W - 20 * mm, 18 * mm)
 c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 7.5)
-c.drawString(20 * mm, 12 * mm, T("Version", "Version", "Versão", "Version") + f" {VER} · " + T("novembre 2026", "November 2026", "novembro de 2026", "November 2026") + " · ic3ric4 (ic3fr)")
+c.drawString(20 * mm, 12 * mm, T("Version", "Version", "Versão", "Version") + f" {VER} · " + T("décembre 2026", "December 2026", "dezembro de 2026", "Dezember 2026") + " · ic3ric4 (ic3fr)")
 c.drawRightString(W - 20 * mm, 12 * mm, T("Gratuit, non commercial, ne pas vendre", "Free, non-commercial, not for sale", "Gratuito, não comercial, não vender", "Kostenlos, nicht kommerziell, nicht verkaufen") + " · CC BY-NC-SA 4.0")
 c.showPage(); c.save()
 w = pypdf.PdfWriter(); w.add_page(pypdf.PdfReader(io.BytesIO(b.getvalue())).pages[0])

@@ -14,7 +14,7 @@ S=ParagraphStyle("s",fontName="DV",fontSize=12,leading=17,textColor=colors.HexCo
 def cover():
     return [Spacer(1,60*mm),Paragraph("OpenBookRadio",S),Spacer(1,4*mm),Paragraph("Livret : les firmwares alternatifs",T),Spacer(1,6*mm),
             Paragraph("UV-K1 · UV-K1(8) · UV-K5 V3 — ce que fait chaque firmware, et s'il va avec le multiboot et les applications de Fusion.",S),Spacer(1,8*mm),
-            Paragraph("Complément du « Guide d'écoute radio » (OpenBookRadio). Gratuit, non commercial, ne pas vendre · licence Creative Commons BY-NC-SA 4.0. Relevé du 14 novembre 2026.",S),PageBreak()]
+            Paragraph("Complément du « Guide d'écoute radio » (OpenBookRadio). Gratuit, non commercial, ne pas vendre · licence Creative Commons BY-NC-SA 4.0. Relevé du 8 décembre 2026.",S),PageBreak()]
 def build(out):
     STATE.update(ch=None,num="",title="",sub="",badge="",_outch=None)
     doc=BaseDocTemplate(out,pagesize=A4,title="OpenBookRadio - Livret firmwares alternatifs",author="ic3ric4 (ic3fr)",leftMargin=MX,rightMargin=MX,topMargin=34*mm,bottomMargin=17*mm)
@@ -23,5 +23,5 @@ def build(out):
     st=calt.story()[1:]
     doc.build(cover()+st); return doc.page
 out=sys.argv[1]
-lib.VERSION=(sys.argv[2] if len(sys.argv)>2 else "Version V7.0")+" · novembre 2026"
+lib.VERSION=(sys.argv[2] if len(sys.argv)>2 else "Version V7.0")+" · décembre 2026"
 n=build(out); STATE["total"]=n; n=build(out); print("pages",n)

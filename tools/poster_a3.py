@@ -96,6 +96,6 @@ st = ParagraphStyle("s", fontName="DV", fontSize=8.2, leading=11, textColor=colo
 p = Paragraph(T["src"], st); w_, h_ = p.wrap(tw, 200 * mm); p.drawOn(c, tx, y2 - 3 * mm - oh - 4 * mm - h_)
 c.setStrokeColor(colors.HexColor("#C9D6E4")); c.line(12 * mm, 11 * mm, W - 12 * mm, 11 * mm)
 c.setFillColor(colors.HexColor("#6B6B7B")); c.setFont("DV", 7.5)
-c.drawString(12 * mm, 6.5 * mm, {"pt": "Versão ", "nl": "Versie ", "cs": "Verze ", "es": "Versión ", "uk": "Версія ", "ru": "Версия "}.get(LG, "Version ") + VER + {"fr": " · novembre 2026", "pt": " · novembro de 2026", "de": " · November 2026", "nl": " · november 2026", "cs": " · listopad 2026", "es": " · noviembre de 2026", "uk": " · листопад 2026", "ru": " · ноябрь 2026"}.get(LG, " · November 2026"))
+c.drawString(12 * mm, 6.5 * mm, {"pt": "Versão ", "nl": "Versie ", "cs": "Verze ", "es": "Versión ", "uk": "Версія ", "ru": "Версия "}.get(LG, "Version ") + VER + {"fr": " · décembre 2026", "pt": " · dezembro de 2026", "de": " · Dezember 2026", "nl": " · december 2026", "cs": " · prosinec 2026", "es": " · diciembre de 2026", "uk": " · грудень 2026", "ru": " · декабрь 2026"}.get(LG, " · December 2026"))
 c.drawRightString(W - 12 * mm, 6.5 * mm, T["lic"])
 c.showPage(); c.save(); print("ok", OUT)

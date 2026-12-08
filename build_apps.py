@@ -29,5 +29,5 @@ def build(out):
     doc.build(cover()+st+[NextPageTemplate("back"),PageBreak(),Spacer(1,1)]); return doc.page
 out=sys.argv[1]
 VER=sys.argv[2] if len(sys.argv)>2 else "Version V7.0"
-lib.VERSION=VER+" · novembre 2026"
+lib.VERSION=VER+" · décembre 2026"
 n=build(out); STATE["total"]=n; n=build(out); print("pages",n)

@@ -60,7 +60,7 @@ CREDITS = {
     "M03": "Manuel Brass : NR7Y et contributeurs (CC BY-NC-SA 4.0)", "M04": "Guide Falcon 4K v4.0.0 : P-E-lab (Apache 2.0)",
 }
 PART_VER = {"book": "Livre V7.1", "uvk": "Annexe UV-K1 / UV-K5 V3 V7.1", "man": "Annexe Manuels V7.1", "pro": "Annexe UV-K10 Pro V1.0"}  # une version par partie
-VERSION = (PART_VER.get(DOC, "Version V6.0") if DOC != "all" else PART_VER["book"]) + (" · édition avec manuels" if MAN and DOC != "all" else "") + " · novembre 2026"
+VERSION = (PART_VER.get(DOC, "Version V6.0") if DOC != "all" else PART_VER["book"]) + (" · édition avec manuels" if MAN and DOC != "all" else "") + " · décembre 2026"
 PARTS = {"book", "uvk", "man", "pro"}  # parties présentes dans le fichier construit (build.py le règle d'après les « @partie »)
 PART_NAME = {"book": "Livre", "uvk": "Annexe UV-K1 / UV-K5 V3", "man": "Annexe Manuels", "pro": "Annexe UV-K10 Pro"}
 
@@ -597,7 +597,7 @@ def draw_page(c, doc):
     c.drawRightString(W - MX, 9.5 * mm, _pre + f"Page {pno}" + (f" / {tot}" if tot else ""))
     c.setFont("DV", 6.2)
     c.setFillColor(GREY)
-    _ver = (PART_VER[_pt] + " · novembre 2026") if DOC == "all" else VERSION
+    _ver = (PART_VER[_pt] + " · décembre 2026") if DOC == "all" else VERSION
     c.drawCentredString(W / 2, 5.2 * mm, _ver)
     cred = CREDITS.get(str(STATE.get("num")))
     if cred and ch is not None:
