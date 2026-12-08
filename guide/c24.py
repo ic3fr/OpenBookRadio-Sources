@@ -29,10 +29,10 @@ def story():
     s += [H("Les firmwares qui vont dans le multiboot"), Tab([
         ["Firmware", "Multiboot", "Applications overlay", "Fiche"],
         ["Fusion et Service (F4HWN v7)", "oui : c'est lui qui le fournit", "Fusion : oui (F + 7) ; Service : non", "K08, K10"],
-        ["GOGUFW 3.6.3", "oui : une seule image, pour le flashage direct et pour un emplacement", "oui (F + 7)", "K13"],
+        ["GOGUFW 5.0.2", "oui : un seul .bin (exécutable et ressources), pour le flashage direct et pour un emplacement", "oui (F + 7)", "K13"],
         ["Brass v2.0 (ex-NR7Y CW)", "oui depuis v2.0 ; changer de banque (SetCfg) redémarre la radio", "oui (F + 7)", "K14, M03"],
         ["F4HWN Si4732 (IOTCU)", "oui avec les fichiers « MB »", "non vérifié", "K15"],
-        ["Sonic V76 (et V77 SPOC)", "oui", "non", "K12"],
+        ["Sonic V76 (et SPOC V83)", "oui (Sonic 10K : en conflit)", "non", "K12"],
         ["Falcon 4.0.0", "oui : tous les Falcon d'une même radio passent en V4 ensemble ; à mettre dans un emplacement libre avec UV Studio, puis l'installation se termine seule au démarrage", "ses applications Falcon (F + 5)", "K11, M04"],
         ["N7SIX ApeXLabs 7.6.13", "oui", "oui (F + 7)", "livret AltFw"],
         ["F4HWN 8K (busybin)", "oui", "en partie (API 3 ou moins)", "livret AltFw"],
@@ -49,11 +49,11 @@ def story():
          "Se flashe uniquement avec UV Studio à jour (firmware puis ressources), pilote CHIRP livré avec chaque version, spectre, APRS, RescueOps. Applications lancées par F + 7 : liste complète en K16 (ATIS RX, Sig Finder, APRS, SSTV, sondes...). Menu caché 76/77 SetNav : régler UP/DOWN ou LEFT/RIGHT selon le modèle.", "En ligne"],
         ["Service (F4HWN)<br/>fiche K08", "Deuxième édition de la v7 : maintenance et copie (remplace Transfer).",
          "AirCopy (copie des canaux et réglages d'une radio à l'autre, par radio ou par câble ; PTT + touche latérale 2 à l'allumage), Beam (envoi d'un canal), sauvegarde et restauration de la flash externe, retour au firmware d'usine avec UV Studio. Pas d'applications. Utile pour un club.", "En ligne"],
-        ["GOGUFW<br/>fiche K13", "Fork de F4HWN 6.3.0 (avec une partie de F4HWN 7.0), version stable 3.6.3. UV-K1 et UV-K5 V3 seulement.",
+        ["GOGUFW<br/>fiche K13", "Fork de F4HWN 7.0.0 Fusion depuis la 5.0.0, version stable 5.0.2. UV-K1 et UV-K5 V3 seulement.",
          "Messenger : messages texte en FSK entre radios GOGUFW. Aussi HEARD, Range Check, CALLTX et spectre jusqu'à 1024 échantillons, ACARS RX et APRS en applications. 48 emplacements d'applications, API 4. Module CHIRP dédié, image « multiboot ».", "En ligne"],
         ["Brass (ex-NR7Y CW)<br/>fiche K14", "Firmware CW (Morse) de NR7Y, nommé Brass depuis la v2.0, basé sur le code v6.x de F4HWN : multiboot et applications overlay. UV-K1 et UV-K5 V3, version 2.0.",
          "Manipulateur iambic automatique (modes A, B, Ultimatic, Bug), paddle sur PTT / Side1 ou externe, macros enregistrées, mode Code Practice, RIT / XIT, décodage CW affiché. Long 0 : FM, AM, USB, CW ; long 5 : oscillateur d'entraînement ; long 7 : break-in.", "Doc. en ligne"],
-        ["Sonic (Robby69400)<br/>fiche K12", "Fork de F4HWN avec du code de NTOIVOLA, egzumer et Dual Tachyon. Versions Sonic 1K et 4K. UV-K1 (USB-C) et versions RS232. Version V76 (15 novembre 2026), et V77 SPOC : variante dont le spectre est remplacé par un balayage POCSAG avec décodeur (18 novembre 2026). Dépôt : github.com/Robby69400/Sonic.",
+        ["Sonic (Robby69400)<br/>fiche K12", "Fork de F4HWN avec du code de NTOIVOLA, egzumer et Dual Tachyon. Versions Sonic 1K, 4K et 10K. UV-K1 (USB-C) et versions RS232. Version V76 (15 novembre 2026), et SPOC V83 : récepteur POCSAG autonome qui balaie jusqu'à 30 canaux (29 novembre 2026). Dépôt : github.com/Robby69400/Sonic.",
          "Spectre à ~300 canaux/s avec 50 listes de scan et 50 bandes personnalisées (CHIRP), ULTRA WATCH ~600 canaux/s, historique de 200 détections, close call, pas de menu caché. Pas d'applications ; logo et calibration à gérer avec F4HWN.", "Manuel"],
         ["Falcon<br/>fiche K11", "Falcon 4K v4.0.0 (19 novembre 2026, dérivé de Sonic, compatible F4HWN v7 et UV Studio). UV-K5 V3 et UV-K1. Dépôt github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3, Apache 2.0.",
          "Spectre et Sentinel (LIST, BAND, RANGE), cascade, zoom et SKIP MEM, historique de 200 détections, pages MESSAGES et POCSAG, veille Full Watch (4 canaux prioritaires) ou multiliste, mode Falcon discret, VOX, radio FM. Installation automatique en un fichier.", "Guide FR 4.0.0"],
@@ -62,7 +62,7 @@ def story():
     ], [1.3, 2.4, 4, 0.8])]
     s += [H("Flasher et sauvegarder")]
     s += Bul([
-        "<b>UV Studio</b> (armel.github.io/uvstudio, version 2.7.0, à jour pour la v7, fiche 8), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
+        "<b>UV Studio</b> (armel.github.io/uvstudio, version 3.0.0, à jour pour la v7, fiche 8), dans Chrome, Edge, Brave, Opera ou Firefox 151 et plus, sur ordinateur : flash en mode DFU, sauvegarde de la calibration, Live Viewer (écran de la radio sur l'ordinateur), page Apps pour les applications.",
         "<b>Sauvegarde de la calibration tout de suite après le premier flash.</b> Elle est propre à ta radio et se restaure avant de revenir au firmware d'origine.",
         "<b>CHIRP</b> (fiche 7) : utilise le pilote livré avec la version flashée (pilote GOGUFW pour GOGUFW). Un pilote d'une autre version lit mal les réglages.",
         "<b>quansheng_toolkit</b> (libre, Apache 2.0) : lecture et écriture des canaux, calibration et flash DFU avec liste de firmwares compatibles.",

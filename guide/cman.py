@@ -285,31 +285,32 @@ def m01():
 def m02():
     s = Fiche("m02", CH, "M02", "Manuel GOGUFW (Gogu-Qs)",
               "Manuel d'origine du firmware GOGUFW, traduit : Messenger, HEARD, Range Check, RF Log Lite, CALLTX, FM, multiboot",
-              "README 3.6.3, traduit")
+              "README 5.0.2, traduit")
     s += head([
-        ["Firmware", "GOGUFW 3.6.3, de Gogu-Qs, pour Quansheng UV-K1 / UV-K5 V3, basé sur F4HWN 6.3.0 avec une partie des services et corrections de F4HWN 7.0. Fiche du guide : K13."],
-        ["Manuel", "README du dépôt (version 3.6.3 du 9 novembre 2026, consulté le 12 novembre 2026) et notes de version du CHANGELOG. Les compteurs du dépôt (vues, téléchargements, étoiles) ne sont pas repris."],
+        ["Firmware", "GOGUFW 5.0.2, de Gogu-Qs, pour Quansheng UV-K1 / UV-K5 V3, basé sur F4HWN 7.0.0 Fusion. Fiche du guide : K13."],
+        ["Manuel", "README du dépôt (version 5.0.2 du 7 décembre 2026, consulté le 8 décembre 2026) et notes de version du CHANGELOG. Les compteurs du dépôt (vues, téléchargements, étoiles) ne sont pas repris."],
         ["Dépôt", "github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger · historique complet : CHANGELOG.md"],
         ["Licence", "Apache 2.0 pour le firmware ; les composants tiers gardent leur licence (Arm CMSIS et CherryUSB : Apache 2.0 ; printf de mpaland : MIT)."],
     ])
-    s += [P("GOGUFW est un firmware personnalisé pour les Quansheng UV-K1 / UV-K5 V3, basé sur <b>F4HWN 6.3.0</b>, avec une partie des services et corrections de F4HWN 7.0. Il garde les fonctions radio de F4HWN et ajoute une messagerie intégrée de radio à radio (Messenger), "
+    s += [P("GOGUFW est un firmware personnalisé pour les Quansheng UV-K1 / UV-K5 V3, basé sur <b>F4HWN 7.0.0 Fusion</b>. Il garde les fonctions radio de F4HWN et ajoute une messagerie intégrée de radio à radio (Messenger), "
             "une liste HEARD, un contrôle de portée entre plusieurs radios (Range Check), des mélodies CALLTX, RF Log Lite, des mémoires FM nommées et un environnement multiboot.")]
     s += [H("Le firmware en bref"), Tab([
         ["Point", "État du projet"],
-        ["Version stable", "GOGUFW 3.6.3"],
-        ["Base", "F4HWN 6.3.0 + une partie de F4HWN 7.0"],
+        ["Version stable", "GOGUFW 5.0.2"],
+        ["Base", "F4HWN 7.0.0 Fusion"],
         ["Radios", "Quansheng UV-K1 / UV-K5 V3"],
         ["Matériel", "microcontrôleur PY32F071 · puce radio BK4829"],
         ["Préréglage de compilation", "Fusion · Release · ARM GNU Embedded"],
         ["Image du firmware", "120 604 / 120 832 octets · 99,81 % · 228 octets libres, image de chargement multiboot de 920 octets comprise"],
         ["Pile", "réservation de 4 096 octets ; valeurs en cours et maximales affichées par SystemInfo.app"],
         ["Outils GOGUFW", "Messenger · HEARD · Auto Check · Range Check · CALLTX · RF Log Lite · Full Watch · noms et RSSI FM"],
-        ["CHIRP", "module 3.6.3 correspondant : 1024 mémoires, réglages Messenger, noms FM et toutes les règles de canal"],
+        ["CHIRP", "module 5.0.2 correspondant : 1024 mémoires, réglages Messenger, noms FM et toutes les règles de canal"],
     ], [2.4, 5.6])]
 
     s += [CondPageBreak(60 * mm), H("Compatibilité et téléchargements")]
     s += [P("GOGUFW est prévu uniquement pour les Quansheng <b>UV-K1 / UV-K5 V3</b> construites autour du <b>microcontrôleur PY32F071 et de la puce radio BK4829</b>. "
-            "Ne l'installe pas sur d'autres radios à puce BK4819. La version actuelle contient :")]
+            "Ne l'installe pas sur d'autres radios à puce BK4819. Les fichiers de GOGUFW 5.0.2 comprennent <b>GOGUFW-5.0.2.bin</b>, avec ses ressources (assets) assorties intégrées, et le module CHIRP <b>GOGUFW_5.0.2_chirp_module.py</b>.")]
+    s += [P("La version 3.6.3 contient :")]
     s += Bul([
         "<b>GOGUFW-v3.6.3.bin</b> : image du firmware ;",
         "<b>Gogufw_3.6.3_chirp_module.py</b> : le module CHIRP personnalisé correspondant ;",
@@ -321,9 +322,20 @@ def m02():
                "GOGUFW 3.3.1 a remplacé les anciens niveaux d'API expérimentaux 4 à 9 de GOGUFW par la disposition officielle ABI 1 / API 3 de F4HWN. "
                "<b>Les anciennes applications GOGUFW compilées pour ces API expérimentales 4 à 9 ne fonctionnent pas et sont volontairement refusées.</b> "
                "GOGUFW 3.6.0 ajoute maintenant les services de l'API 4 officielle de F4HWN ; les applications API 3 compilées pour GOGUFW 3.3.1 et suivantes restent compatibles. Les services propres à GOGU utilisent une extension de capacités versionnée à part.")]
-    s += [P("<b>La radio FM n'est pas un écran résident. Installe les FMVFO.app et FMMemory.app correspondantes après avoir flashé la 3.6.3 ; n'en installer qu'une laisse le changement de mode incomplet. "
+    s += [P("<b>La radio FM n'est pas un écran résident. Installe les FMVFO.app et FMMemory.app correspondantes après avoir flashé la 5.0.2 ; n'en installer qu'une laisse le changement de mode incomplet. "
             "Installe la Search.app de cette version pour F + 4 et F + *.</b>")]
     s += [P("FMVFO.app et FMMemory.app ont changé avec la 3.6.0 : réinstalle-les toutes les deux. Search.app est identique à celle de la 3.3.5 : si elle est déjà installée, inutile de la réinstaller.")]
+    s += [H("Nouveautés de la 5.0.0 et de la 5.0.2 (d'après le CHANGELOG)")]
+    s += Bul([
+        "<b>5.0.0 (6 décembre 2026), base F4HWN 7.0.0</b> : Messenger, HEARD et Range Check, CALLTX, RF Log Lite, spectre des mémoires, Scrambler et mémoires FM nommées passent sur l'arbre du firmware v7 et son préréglage de compilation GOGUFW. Menus par catégories de la v7, multiboot et banques de configuration, 64 emplacements d'applications ; chaque firmware principal ou emplacement multiboot a sa propre zone de ressources.",
+        "<b>5.0.0, un seul .bin</b> : l'exécutable et son paquet de ressources assorti sont réunis dans un fichier. UV Studio écrit l'exécutable en mode DFU, puis installe les ressources en mode normal après le redémarrage. La version fournit aussi les ressources seules, pour une récupération à la main.",
+        "<b>5.0.0, Messenger</b> : jusqu'à 32 messages reçus, 16 envoyés et 8 brouillons dans le coffre de messages de la flash externe, gardés à travers les mises à jour compatibles et les extinctions ; état lu, état de remise et sources des accusés conservés ; un message en attente lors d'une coupure d'alimentation est marqué en échec dans Envoyés au démarrage suivant.",
+        "<b>5.0.0, applications</b> : table de l'API overlay en flash interne, avec la compatibilité des anciennes applications GOGUFW prises en charge ; mode de réception et veille restaurés à la sortie d'une application. Search 1.6 revient à la radio en un seul EXIT ; APRS Edit 1.3, APRS RX 1.2 et APRS TX 1.9 partagent le profil APRS TX de GOGUFW (fréquence et puissance).",
+        "<b>5.0.0, CHIRP 5.0.0-r2</b> : réglages des touches programmables alignés sur les numéros d'action du firmware ; seuls les réglages et brouillons Messenger modifiés sont écrits.",
+        "<b>5.0.2 (7 décembre 2026), verrouillage et spectre</b> : F long verrouille et déverrouille de nouveau Messenger, HEARD, Range Check et les deux applications FM ; les actions des touches latérales sont bloquées pendant le verrouillage ; <b>SetLck</b> choisit si le PTT est verrouillé aussi. Sur le graphe du spectre, MENU court bascule entre VFO et mémoires (MENU long : remise à zéro).",
+        "<b>5.0.2, Messenger</b> : les messages chargés après un redémarrage sont marqués <b>OLD</b> dans la Boîte de réception et les Envoyés ; l'Action Picker est retiré de l'édition GOGUFW pour tenir en flash interne (les touches F1, F2 et MENU long restent programmables dans le menu).",
+        "<b>5.0.2, applications</b> : APRS Map 2.5.1 et 2.5.6 peuvent mettre à jour la position du profil APRS TX partagé ; FM VFO et FM Memory de GOGUFW rétablies (F + 0 ouvre le dernier mode utilisé) ; ACARS RX GOGU et son accord temporaire sur 131,725 MHz AM rétablis. Les essais sur une vraie radio restent à faire, selon l'auteur.",
+    ])
     s += [H("Nouveautés de la 3.6.2 et de la 3.6.3 (d'après le CHANGELOG)")]
     s += Bul([
         "<b>3.6.3, spectre</b> : le comportement d'Armel (une mesure par colonne) est gardé jusqu'à 128 échantillons ; 256, 512 et 1024 remplissent un tampon caché et n'affichent que des balayages complets de 128 colonnes, pour que des balayages partiels ou de vieux pics de bruit n'aplatissent pas le graphe. Choix VFO corrigés : <b>16 à 1024</b> échantillons ; un réglage 2048 enregistré est ramené à 1024. Même échelle et même tampon pour le spectre des mémoires.",
@@ -478,10 +490,10 @@ def m02():
         ["Multiboot", "MENU maintenu à l'allumage"],
     ], [2.8, 5.2])]
     s += [Sp(3), H("CHIRP")]
-    s += [P("Utilise le module qui correspond à la version du firmware. Pour GOGUFW 3.6.3 :")]
+    s += [P("Utilise le module qui correspond à la version du firmware. Pour GOGUFW 5.0.2 :")]
     s += Bul([
         "1. Lance CHIRP et choisis <b>File → Load Module</b>.",
-        "2. Choisis Gogufw_3.6.3_chirp_module.py.",
+        "2. Choisis GOGUFW_5.0.2_chirp_module.py.",
         "3. Lis la radio avec <b>Quansheng → UV-K1 / UV-K5 V3 GOGUFW Messenger</b>.",
         "4. Modifie selon tes besoins les canaux, les actions des touches latérales, les réglages Messenger / Call, les noms FM, No FSK TX, No Roger, Scrambler et Compander.",
         "5. Envoie l'image terminée dans la radio.",

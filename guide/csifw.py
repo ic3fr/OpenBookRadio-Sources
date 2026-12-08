@@ -25,12 +25,17 @@ def fw():
         ["SPP", "version qui gère le port série Bluetooth (module Bluetooth V2.0B)"],
     ], [1.6, 6.4])]
     s += Bul([
-        "Fondé sur F4HWN : la page de téléchargement de k1.iotcu.cn propose maintenant la <b>7.0.0 b00</b> (relevée le 19 novembre 2026), qui suit Fusion v7 ; la liste des fichiers ci-dessus est celle de la 6.3.0 b02 (14 novembre 2026) : vérifie les noms sur la page. Il existe une version normale et une version multiboot. UV Studio sert à l'installer, ressources comprises en v7 (fiches 8 et K08).",
+        "Fondé sur F4HWN : la page de téléchargement de k1.iotcu.cn propose maintenant la <b>7.0.0 b02</b> (relevée le 5 décembre 2026 ; b00 le 19 novembre), qui suit Fusion v7 ; la liste des fichiers ci-dessus est celle de la 6.3.0 b02 (14 novembre 2026) : vérifie les noms sur la page. Il existe une version normale et une version multiboot. UV Studio sert à l'installer, ressources comprises en v7 (fiches 8 et K08).",
         "<b>Première installation</b> : allume la radio en maintenant <b>PTT + touche latérale 1</b> (menu caché), fais une remise à zéro complète et choisis le <b>bon modèle de radio (K1 ou K6)</b>. Sans cela, le Si4732 ne fonctionne pas.",
         "Depuis une version 5.x, la mise à jour <b>efface les canaux de la radio Si4732</b> : ils sont rangés ailleurs en mémoire. Note-les avant.",
         "Si la radio affiche que le Si4732 ou le Bluetooth n'a pas pu se charger, éteins-la et rallume-la : le module se charge à l'allumage et rate parfois.",
-        "<b>Application overlay pour le Si4732</b> : <b>HF Receiver</b> (Kosta, version 1.2.4, application des utilisateurs, fiche K16) reprend l'application radio FM de F4HWN pour piloter le Si4732 d'une radio modifiée : AM et ondes courtes depuis Fusion, sans le firmware d'IOTCU. Sur une radio non modifiée, elle affiche un code d'erreur. Elle a été publiée pour F4HWN v6.3.0 : vérifie dans UV Studio qu'elle est proposée pour ta version.",
+        "<b>Application overlay pour le Si4732</b> : <b>HF Receiver</b> (Kosta, version 1.3.2, application des utilisateurs, fiche K16) reprend l'application radio FM de F4HWN pour piloter le Si4732 d'une radio modifiée : AM et ondes courtes depuis Fusion, sans le firmware d'IOTCU. Sur une radio non modifiée, elle affiche un code d'erreur. Elle a été publiée pour F4HWN v6.3.0 : vérifie dans UV Studio qu'elle est proposée pour ta version.",
     ])
+    s += [Note("Autre firmware pour une radio modifiée Si473x : CECHWN.",
+               "<b>CECHWN</b> (fastenaught-byte, version 7.1.8 du 8 décembre 2026, Apache 2.0, prévu pour l'UV-K5 V3) part de <b>F4HWN 7.0.0 Fusion</b> et y ajoute le récepteur HF Si4735 du firmware CEC. "
+               "Depuis le VFO, <b>0</b> ouvre l'écran HF ; <b>MENU</b> choisit le champ (bande, pas, gain, largeur, BFO), <b>SIDE1 / SIDE2</b> le règlent ; <b>F</b> passe de FM à AM ou de LSB à USB puis CW ; "
+               "<b>4</b> lance l'application CW Decode ; en BLU, la fréquence se tape au 100 Hz près ; le S-mètre est en dBµV ; le PTT lance un balayage HF par pas de 15 kHz. <b>F + 5</b> garde l'analyseur de spectre de F4HWN. "
+               "Il est multiboot. Pour tenir en flash, il n'a ni journal RX/TX ni Full Watch. Vérifie la cible avant de flasher. Livret des firmwares alternatifs pour le détail.")]
     s += [Note("Attention à l'antenne.",
                "Le Si4732 a <b>sa propre antenne</b> pour les ondes courtes, moyennes et longues ; la FM utilise l'antenne VHF/UHF de la radio. "
                "<b>Avant d'émettre</b>, retire ou replie l'antenne ondes courtes loin de l'antenne VHF/UHF : collée à elle, elle dérègle le ROS et la puissance réfléchie peut griller l'étage d'émission.")]

@@ -131,7 +131,8 @@ def story():
     s += ident([
         ["Origine", "Fork de F4HWN avec du code de NTOIVOLA, egzumer et Dual Tachyon. Versions Sonic 1K et 4K. UV-K1 (USB-C) et versions RS232."],
         ["Dépôt", "github.com/Robby69400/Sonic (fichiers dans le dossier .DOWNLOAD_HERE : f4hwn.sonic1k / sonic4k, pilotes CHIRP 1024 et 4096 canaux, manuel)"],
-        ["Version", "<b>V76</b> (15 novembre 2026), manuel V72. Variante <b>V77 SPOC</b> (18 novembre 2026, fichier f4hwn.spoc1k.v77.bin) : le spectre est remplacé par un <b>balayage POCSAG</b>. Crée une liste de balayage nommée POCSAG avec jusqu'à 20 canaux : la radio les balaie et décode le POCSAG dès qu'une porteuse apparaît (fiche 46). Décodeur FLEX en préparation. Multiboot compatible Fusion : 5 emplacements, chacun avec son profil de réglages."],
+        ["Version", "<b>V76</b> (15 novembre 2026), en trois tailles : Sonic 1K, 4K et 10K (canaux). Sonic 1K garde ses réglages dans son emplacement multiboot (ou celui choisi par SetCfg) ; plusieurs Sonic 4K partagent la même zone de canaux ; Sonic 10K entre en conflit avec les autres firmwares du multiboot : à n'utiliser que si nécessaire. Variante <b>SPOC V83</b> (29 novembre 2026, fichier f4hwn.spoc1k.v83.bin, mises au point jusqu'au 8 décembre) : récepteur <b>POCSAG</b> autonome, voir ci-dessous."],
+        ["SPOC (POCSAG)", "Après le flash, remise à zéro complète (PTT + FN2 à l'allumage, 4 secondes). Dans CHIRP (pilote Sonic 1K), crée la liste de balayage 1 avec jusqu'à 30 canaux : la radio les balaie au démarrage et décode le POCSAG à 512 bauds (canal en AM) ou 1200 bauds (canal en FM). Les 200 derniers messages restent en flash externe (254 caractères au plus). 4 : filtre (messages courts, purement numériques, doublons) · * : nom ou fréquence, petite ou grande police · 2 : efface les messages · EXIT : VFO, retour au balayage par F + 7. LED : clignotement lent en balayage, jaune fixe pendant la réception, rapide quand un message n'est pas lu (fiche 46)."],
         ["Points forts", "Spectre à ~300 canaux/s avec 50 listes de scan et 50 bandes personnalisées (CHIRP), ULTRA WATCH ~600 canaux/s, historique de 200 détections, close call, pas de menu caché."],
         ["Limites", "Pas d'applications ; logo et calibration à gérer avec F4HWN."],
         ["Réinitialisation", "Allumer avec PTT + SK2 maintenus (écran d'avertissement, tenir 4 secondes)."],
@@ -140,21 +141,21 @@ def story():
     s += [H("Écran principal"), Tab(SONIC1, [2.6, 5.4])]
     s += [H("Dans le spectre / ULTRA WATCH"), Tab(SONIC2, [2.6, 5.4]), Sp(3)]
     s += notes(4)
-    s += [P("Source : manuel Sonic V72 et README du dépôt (firmware V76 et V77 SPOC, vérifié le 19 novembre 2026).", st_cap)]
+    s += [P("Source : manuels Sonic et Sonic POCSAG (SPOC) et README du dépôt (firmware V76 et SPOC V83, vérifié le 8 décembre 2026).", st_cap)]
 
     # ---------------------------------------------------------------- 32 GOGUFW
-    s += Fiche("k13", 9, "K13", "Firmware GOGUFW", "Messenger FSK entre radios, HEARD, Range Check", "vérifié en ligne (README 3.6.3)")
+    s += Fiche("k13", 9, "K13", "Firmware GOGUFW", "Messenger FSK entre radios, HEARD, Range Check", "vérifié en ligne (README 5.0.2)")
     s += ident([
-        ["Origine", "Fork de F4HWN 6.3.0, avec une partie des services et corrections de F4HWN 7.0, pour UV-K1 et UV-K5 V3 (PY32F071 et BK4829 seulement). Version stable : <b>3.6.3</b> (9 novembre 2026)."],
-        ["Dépôt", "github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger (release v3.6.3) ; manuel traduit : fiche M02"],
+        ["Origine", "Fork de F4HWN pour UV-K1 et UV-K5 V3 (PY32F071 et BK4829 seulement). Depuis la <b>5.0.0</b> (6 décembre 2026), il repose sur <b>F4HWN 7.0.0 Fusion</b> (avant : 6.3.0 avec une partie de la 7.0). Version stable : <b>5.0.2</b> (7 décembre 2026)."],
+        ["Dépôt", "github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger (release v5.0.2) ; manuel traduit : fiche M02"],
         ["Messenger", "Messages texte en FSK entre radios GOGUFW."],
         ["Autres fonctions", "HEARD, Auto Check, Range Check, CALLTX (mélodies), RF Log Lite, Full Watch, mémoires FM nommées."],
-        ["Fichiers 3.6.3", "GOGUFW-v3.6.3.bin (une seule image pour le flashage direct et le multiboot), module CHIRP Gogufw_3.6.3_chirp_module.py (1024 mémoires), Apps.zip (FMVFO.app et FMMemory.app pour la radio FM, à installer toutes les deux, et Search.app pour la recherche de fréquence et de ton, F + 4 / F + *), ACARS-APRS-Apps.zip (ACARS RX GOGU 0.2, APRS Edit 1.2, APRS RX 1.0, APRS TX 1.7, APRS Digi 0.2)."],
-        ["Mise à jour", "Flashe la 3.6.3 ; les applications FM et Search de la 3.6.0 restent valables. Les très anciennes applications GOGUFW (API expérimentales 4 à 9, avant la 3.3.1) sont refusées. Image de 120 604 / 120 832 octets. Sauvegarde avec CHIRP avant la mise à jour."],
-        ["Applications", "48 emplacements d'applications en mémoire flash externe, installées depuis la page Apps d'UV Studio ; multiboot au format officiel F4HWN. Depuis la 3.6.0, <b>API 4 officielle de F4HWN</b> (celle de Fusion v7) : accès aux mémoires, puissance d'émission par application, emplacement de position GPS (encore sans position réelle : les applications prennent leur position enregistrée)."],
-        ["Nouveautés 3.6.0 à 3.6.3", "Spectre VFO de 16 à <b>1024 échantillons</b> (bande observée plus large, n'affiche que des balayages complets) ; <b>ACARS RX</b> s'ouvre directement sur 131,725 MHz en AM sans toucher au canal ; profils APRS corrigés ; réglage <b>SetRxG</b> (porte audio de réception du BK4829, venu de F4HWN 7.0) ; Scrambler par canal rétabli (à ne pas utiliser sur les bandes amateurs, L02) ; plus de mise en veille au retour d'une application ; Messenger : un AUTO CHECK qui ne peut pas émettre s'arrête et l'affiche."],
+        ["Fichiers 5.0.2", "GOGUFW-5.0.2.bin, qui réunit l'exécutable et ses ressources assorties (UV Studio écrit l'exécutable en DFU, puis installe les ressources au redémarrage), et module CHIRP GOGUFW_5.0.2_chirp_module.py (1024 mémoires). Les applications FM VFO, FM Memory, Search, ACARS RX GOGU et APRS (Edit 1.3, RX 1.2, TX 1.9) sont à réinstaller depuis UV Studio."],
+        ["Mise à jour", "Sauvegarde avec CHIRP avant la mise à jour et garde une image de récupération DFU. Utilise le module CHIRP de la même version : un ancien module peut écraser des réglages qu'il ne connaît pas. Messenger garde désormais 32 messages reçus, 16 envoyés et 8 brouillons en flash externe, conservés à l'extinction."],
+        ["Applications", "64 emplacements d'applications (disposition de la v7), installées depuis la page Apps d'UV Studio ; multiboot et banques de configuration de la v7. API 4 officielle de F4HWN plus l'extension GOGU ; les anciennes applications GOGUFW prises en charge restent compatibles."],
+        ["Nouveautés 5.0.0 à 5.0.2", "Passage sur F4HWN 7.0.0 (menus par catégories) ; F long verrouille aussi Messenger, HEARD, Range Check et la FM, réglage <b>SetLck</b> pour verrouiller ou non le PTT ; MENU sur le spectre bascule entre VFO et mémoires ; messages d'avant le redémarrage marqués OLD ; Action Picker retiré pour tenir en flash ; APRS Map peut mettre à jour la position du profil APRS TX. Spectre jusqu'à 1024 échantillons et ACARS RX sur 131,725 MHz AM gardés."],
     ])
-    s += [H("Raccourcis (README 3.6.3)"), Tab([
+    s += [H("Raccourcis (README 5.0.2)"), Tab([
         ["Fonction", "Raccourci"],
         ["Messenger", "F + MENU (ou une touche latérale affectée à MESSENGER)"],
         ["HEARD / Range Check", "F + 7"],

@@ -387,3 +387,9 @@
 - Fiche 51 (guide/c9.py) : « Apprendre la morse : méthode Koch et espacement Farnsworth » (ordre LCWO, 10 - 15 min/jour, outils hors ligne).
 - Textes nouveaux à traduire dans toutes les langues à la prochaine génération.
 
+
+## 08/12/2026 — Intégration des nouveautés pour la V7.1 française (demande de l'auteur : générer la 7.1 FR)
+- Relevé du jour J (8/12 après-midi) : CECHWN passe en **7.1.8** (balayage HF au PTT par pas de 15 kHz ; README « for UV-K5 V3 ») ; inchangés : F4HWN 7.0.0, UV Studio 3.0.0, GOGUFW 5.0.2, Sonic V83 (commits pocsag.c sans étiquette), Falcon 4.0.0, Karina 2026.11.22, L4S 2.0.2, TechnikWeber bêta 2, Dondji 5.3.1, UV Studio Mobile 1.2.1 ; fusion-community : toutes les applis publiées sont dans K16 (BAD APPLE exclue).
+- Livret AltFw (calt.py) : GOGUFW 5.0.2 (base F4HWN v7, API 4 + GOGU), lignes CECHWN, Look4Sat L4S, TechnikWeber (bêta), Dondji avec colonne multiboot ; deltafw archivé (multiboot non) ; tableau des versions et journal « 8 décembre 2026 ».
+- K13 et manuel M02 : README 5.0.2 traduit (nouveautés 5.0.0 et 5.0.2 d'après le CHANGELOG) ; tableau multiboot (c24) à jour.
+- K15 (csifw.py) : IOTCU 7.0.0 b02 ; encadré CECHWN (écran HF, CW Decode API 5, multiboot) ; HF Receiver 1.3.2.
