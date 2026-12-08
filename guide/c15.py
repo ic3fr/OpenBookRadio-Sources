@@ -205,7 +205,7 @@ def story():
                              "Logos : catalogue d'applications d'UV Studio (F4HWN).", st_cap)]
     s += [PageBreak(), H("Applications des utilisateurs"),
           Note("À lire avant d'installer.", "Ces applications viennent du dépôt « fusion-community » (onglet Community de UV Studio). Elles sont proposées par leurs auteurs et <b>ne sont pas vérifiées par F4HWN</b> : une application overlay exécute du code natif avec un accès complet à la radio, émetteur compris. "
-               "N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 19 novembre 2026) ; la plupart ont été publiées pour la v6.3.0 : vérifie dans UV Studio qu'elles sont proposées pour ta version ; leurs pavés sont à la fin de cette fiche."),
+               "N'installe que celles d'un auteur de confiance et n'émets que là où ta licence le permet. La liste évolue vite (état au 8 décembre 2026) ; la plupart ont été publiées pour la v6.3.0 : vérifie dans UV Studio qu'elles sont proposées pour ta version ; leurs pavés sont à la fin de cette fiche."),
           Sp(2), Tab([["Application", "Auteur", "Fonction"]] + [[c[1] + " " + c[3], c[2], c[4]] for c in COMMUNITY], [1.9, 1.3, 5.3])]
     # pavés, à la suite dans la même fiche (anciennes fiches K17 à K22 fusionnées dans K16 le 15/11/2026)
     CW = (FW - 2 * 3 * mm) / 3
