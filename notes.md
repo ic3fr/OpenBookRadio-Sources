@@ -367,3 +367,13 @@
 - À brancher dans tools/build_release_v7.sh le jour de la génération : PDF à part, nom proposé {Lg}OpenBookRadioChannels-V7.0.PDF (à valider avec l'auteur), dans le ZIP et le README.
 - 07/12 : dans intcan.csv (donc versions étrangères et annexe anglaise), « Mer » → « Sea » dans les noms de canaux (39 noms : Sea 01, Sea67Cro, SEA20 PO…), demande de l'auteur ; frcan.csv garde « Mer ».
 - 07/12 : tr/book/kit_seg_en.json créé (commentaires anglais de intcan.csv et de l'annexe anglaise, 274 segments) ; aperçu anglais validé : plus aucun mot français dans channels_en.pdf ni intcan.csv (les noms de canaux de l'auteur, ex. « M 03 CRO », restent tels quels).
+
+## 08/12/2026 — Relevé des nouveautés depuis le 5/12 (rien d'intégré)
+- **GOGUFW 5.0.0 (6/12) puis 5.0.2 (7/12)** : passe de la base F4HWN 6.3 à **F4HWN 7.0.0 Fusion** (menus par catégories v7, multiboot et banques de configuration, 64 emplacements d'applis, ressources en flash externe) ; garde Messenger, HEARD/Range Check, RF Log Lite, mémoires FM nommées, Scrambler par canal, ACARS RX GOGU ; 5.0.2 : verrouillage clavier (F long) rétabli pour Messenger, HEARD, Range Check et les applis FM, SetLck pour le PTT, MENU court du spectre VFO ↔ mémoires, messages après redémarrage marqués OLD, Action Picker retiré pour tenir en flash, compatibilité APRS Map 2.5.x. Livre et kit : 3.6.3 → à refaire (fiche K13 / manuel M02, multiboot oui).
+- **Brass** (NR7Y CW) : portage en cours vers les ressources en flash externe (polices, textes de menu ; donc vers F4HWN v7), onglet DTMF masqué dans CHIRP ; pas de nouvelle version (2.0).
+- **Sonic** : « Spoc mk5 » (6/12) et pocsag.c (8/12), décodage même son coupé, comportement LED et son revu, moins de RAM ; pas de nouvelle étiquette (V83).
+- **CECHWN** : 7.1.5 puis 7.1.6 (5-6/12) : refonte complète de l'interface, correctifs de stabilité.
+- **Look4Sat L4S** : profils CW et de référence enregistrés, messages CW natifs modifiables, sessions USB plus solides (6/12) ; étiquette l4s-v6.2.0-dev2 (dev).
+- **fusion-community, nouvelles** : CSS Finder 0.1 (TA6YCE, détection CTCSS/DCS, réception seule), APRS Link 0.1 + Link Ed + Link TX (TA6YCE, APRS RX qui émet des balises), SpectrumLink 0.2 (鸽子TechLife, balayages RSSI vers un tableau de bord web par USB), CPR110 2.2 (Onyx93, métronome de massage cardiaque), CW TX 1.0 (CD4OGN), APRS MAP 2.5.1 puis 2.5.6 (zengdingguang, carte de stations APRS sans GPS) ; BAD APPLE 1 (démo vidéo, à exclure comme les jeux).
+- Inchangés : F4HWN 7.0.0, UV Studio 3.0.0, Falcon 4.0.0, Karina v2026.11.22, Dondji 5.3.1, TechnikWeber, ApeX 7.6.13. Pack Dim0s : fichiers ajoutés le 5/12, anciennes versions UV AIR DROID supprimées.
+
