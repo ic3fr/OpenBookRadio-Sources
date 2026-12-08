@@ -393,3 +393,9 @@
 - Livret AltFw (calt.py) : GOGUFW 5.0.2 (base F4HWN v7, API 4 + GOGU), lignes CECHWN, Look4Sat L4S, TechnikWeber (bêta), Dondji avec colonne multiboot ; deltafw archivé (multiboot non) ; tableau des versions et journal « 8 décembre 2026 ».
 - K13 et manuel M02 : README 5.0.2 traduit (nouveautés 5.0.0 et 5.0.2 d'après le CHANGELOG) ; tableau multiboot (c24) à jour.
 - K15 (csifw.py) : IOTCU 7.0.0 b02 ; encadré CECHWN (écran HF, CW Decode API 5, multiboot) ; HF Receiver 1.3.2.
+
+## 08/12/2026 — Génération de la V7.1 française
+- `bash tools/build_release_v7.sh V7.1 OUT --lg fr` + kit_build + kit_firmwares → FrOpenBookRadio-V7.1.zip (168 Mo, 273 fichiers). AIO 366 pages, liens : 0 faux, 0 cassés.
+- Nouveau dans le ZIP : FrOpenBookRadioChannels-V7.1.PDF (annexe Canaux, branchée dans build_release_v7.sh et README) ; Kit/Firmwares/Multiboot/ (F4HWN, Falcon, N7SIX ApeXLabs, Sonic 1K/4K/SPOC) et Kit/Firmwares/Non-multiboot/ (Sonic 10K, deltafw) ; Kit/Frequences/frcan.csv ; module CHIRP GOGUFW_5.0.2.
+- Pas dans le kit (Releases seulement, rien déposé dans kit_releases/) : GOGUFW 5.0.2, CECHWN 7.1.8 (fichiers demandés à l'auteur), Look4Sat L4S 2.0.2, Brass 2.0, Karina. kit_firmwares.py les range tout seul s'ils sont déposés dans kit_releases/<gogufw|cechwn|look4sat-l4s|brass-nr7y|karina>/.
+- Pieds de page, livrets, poster, EssentialPrint : « décembre 2026 ». Pour les autres langues à la prochaine génération : traduire « Livre V7.1 · décembre 2026 » et le mois (poster et EssentialPrint déjà faits, dictionnaires NLT/CST d'EssentialPrint à vérifier), les nouveaux textes (encadrés, K13, M02, K15, AltFw) et le LISEZMOI-firmwares (dossiers Multiboot).
