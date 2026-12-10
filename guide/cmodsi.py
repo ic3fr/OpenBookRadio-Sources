@@ -13,7 +13,7 @@ def k05():
                "Le Si4732-A10 (Silicon Labs) <b>n'est pas dans l'UV-K1 d'origine</b>. Une carte de modification, comme celle d'IOTCU (site K1WEB), le pose <b>à la place de la puce FM BK1080</b> (fiche K04) : "
                "la radio reçoit alors les ondes longues, moyennes et courtes de 0,15 à 30 MHz en AM et en BLU, et la FM de 65 à 108 MHz, avec une <b>antenne séparée</b> pour les ondes courtes. "
                "La carte ajoute un préamplificateur (sensibilité annoncée meilleure que 0,16 µV, soit −123 dBm), un amplificateur audio, trois filtres, un quartz compensé en température, des protections et, selon la version, un module Bluetooth (fiche K18). "
-               "Il faut le firmware F4HWN Si4732 d'IOTCU (fiche K15), ou Fusion avec l'application des utilisateurs HF Receiver (fiches K15 et K16). Le futur <b>UV-K10 Pro</b> doit avoir un Si4732 sans modification.")]
+               "Il faut le firmware F4HWN Si4732 d'IOTCU (fiche K15). L'application HF Receiver et le firmware CECHWN (fiches K15 et K16) ne sortent pas le son du Si4732 avec cette carte (essai du 10 décembre 2026). Le futur <b>UV-K10 Pro</b> doit avoir un Si4732 sans modification.")]
     s += [Note("Avant de commencer.",
                "C'est une modification de <b>soudure fine</b> : il faut un fer à souder, idéalement une station à air chaud, des pinces fines, une perceuse et de la patience. Une erreur peut abîmer la radio pour de bon. "
                "Retire la batterie, travaille sur une table propre et bien éclairée, et <b>flashe d'abord le firmware Si4732</b> (sans lui, impossible de tester). "

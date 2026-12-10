@@ -399,3 +399,9 @@
 - Nouveau dans le ZIP : FrOpenBookRadioChannels-V7.1.PDF (annexe Canaux, branchée dans build_release_v7.sh et README) ; Kit/Firmwares/Multiboot/ (F4HWN, Falcon, N7SIX ApeXLabs, Sonic 1K/4K/SPOC) et Kit/Firmwares/Non-multiboot/ (Sonic 10K, deltafw) ; Kit/Frequences/frcan.csv ; module CHIRP GOGUFW_5.0.2.
 - Pas dans le kit (Releases seulement, rien déposé dans kit_releases/) : GOGUFW 5.0.2, CECHWN 7.1.8 (fichiers demandés à l'auteur), Look4Sat L4S 2.0.2, Brass 2.0, Karina. kit_firmwares.py les range tout seul s'ils sont déposés dans kit_releases/<gogufw|cechwn|look4sat-l4s|brass-nr7y|karina>/.
 - Pieds de page, livrets, poster, EssentialPrint : « décembre 2026 ». Pour les autres langues à la prochaine génération : traduire « Livre V7.1 · décembre 2026 » et le mois (poster et EssentialPrint déjà faits, dictionnaires NLT/CST d'EssentialPrint à vérifier), les nouveaux textes (encadrés, K13, M02, K15, AltFw) et le LISEZMOI-firmwares (dossiers Multiboot).
+
+## 10/12/2026 — CECHWN et HF Receiver muets sur carte IOTCU
+- Essai de l'auteur : UV-K1 + carte IOTCU, CECHWN 7.1.8 puis HF Receiver 1.3.2 : le Si4732 reçoit (diode verte = RSSI Si ≥ 34 dBµV dans cec_radio.c) mais aucun son, en FM comme en HF ; VHF/UHF normales.
+- Lecture du code : même bus I²C que le BK1080 (PF5/PF6), adresse 0x11, AUDIO_AudioPathOn appelé ; aucune commande GPIO_CTL/GPIO_SET au Si ni broche propre à IOTCU. Hypothèse : la carte IOTCU (ampli audio propre, fils squelch et touches) attend une commande que seul le firmware IOTCU (fermé) envoie.
+- Livre : mise en garde ajoutée dans K05 (cmodsi), K15 (csifw : puce HF Receiver + encadré CECHWN), K16 (c15) et livret AltFw (calt). Pas de régénération demandée.
+- Pistes proposées : demander à IOTCU la commande ; analyser le .bin IOTCU (interopérabilité) ; signaler à fastenaught-byte.
