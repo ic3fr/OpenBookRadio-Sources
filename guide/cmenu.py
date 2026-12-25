@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Fiche K09 : menu de la radio (Fusion F4HWN), tous les réglages par catégorie.
-D'après le manuel F4HWN (page Menu, v6) et la liste des menus de la v7.0.0 (ui/menu_list.def, ui/menu.c)."""
+D'après le manuel F4HWN (page Menu, v6) et la liste des menus de la v8.0.0 (ui/menu_list.def, ui/menu.c)."""
 from lib import *
 from reportlab.platypus import CondPageBreak
 
@@ -14,14 +14,14 @@ def cat(title, rows):
 def story():
     s = []
     s += Fiche("k09", 9, "K09", "Menu de la radio : tous les réglages",
-               "Fusion (F4HWN) et ses éditions : chaque réglage, ses valeurs et le réglage conseillé pour l'écoute",
-               "manuel F4HWN + v7.0.0")
+               "Fusion (F4HWN) : chaque réglage, ses valeurs et le réglage conseillé pour l'écoute",
+               "manuel F4HWN + v8.0.0")
     s += [Note("Ouvrir et parcourir le menu.",
                "<b>M</b> ouvre le menu sur la liste des <b>catégories</b> (Channels, Scan, Keys, Power, Display, Timers, Audio, Radio, DTMF, puis All). "
                "UP / DOWN choisit (LEFT / RIGHT sur UV-K1 selon SetNav), <b>M</b> ouvre la catégorie puis le réglage, <b>M</b> valide, <b>EXIT</b> remonte. "
                "La catégorie <b>All</b> garde l'ordre numéroté d'origine : sur l'écran des catégories, taper le numéro d'un réglage y mène directement. "
-               "L'édition Service, GOGUFW et Brass reprennent ce menu et y ajoutent leurs propres réglages (fiches K08, K13 et K14). Sonic et Falcon ont un menu à eux (fiches K12 et K11).")]
-    s += [P("La colonne « Pour l'écoute » donne un point de départ, pas une règle. Les réglages notés <b>v7</b> sont apparus avec la version 7.0.0 (18 novembre 2026).", st_cap)]
+               "GOGUFW et Brass reprennent ce menu et y ajoutent leurs propres réglages (fiches K08, K13 et K14). Sonic et Falcon ont un menu à eux (fiches K12 et K11).")]
+    s += [P("La colonne « Pour l'écoute » donne un point de départ, pas une règle. Les réglages notés <b>v7</b> sont apparus avec la version 7.0.0 (18 novembre 2026), les <b>v8</b> avec la 8.0.0 (22 décembre 2026).", st_cap)]
 
     s += cat("Channels : le canal ou le VFO en cours", [
         ["Step", "Pas de fréquence (UP / DOWN avancent de ce pas)", "0,01 à 500 kHz", "12,5 (PMR, marine) · 25 ou 8,33 (aviation) · 9 ou 10 (PO)"],
@@ -83,6 +83,11 @@ def story():
         ["Roger", "Bip de fin d'émission", "OFF, ROGER, MDC", "—"],
         ["VOX", "Émission à la voix", "OFF, niveaux", "OFF"],
         ["RxMode", "Usage des VFO du haut et du bas", "MAIN ONLY, DUAL RX RESPOND, CROSS BAND, MAIN TX DUAL RX, FULL RX RESPOND, MAIN TX FULL RX", "DUAL pour surveiller deux fréquences"],
+        ["MyCall (v8)", "Ton indicatif, commun à APRS, Beacon, CW Mem et KISS TNC", "10 caractères au plus (A à Z, 0 à 9, /) ; APRS : 1 à 6 lettres ou chiffres, sans /", "à laisser vide sans licence"],
+        ["AprsRx (v8)", "Reçoit et garde les trames APRS en arrière-plan, application fermée ; empêche l'économie de batterie", "OFF / ON", "ON sur 144,800 MHz (fiche 36)"],
+        ["AprsAk (v8)", "<b>Fait émettre la radio toute seule</b> : accuse réception des messages APRS qui te sont adressés", "OFF / ON", "OFF sans indicatif"],
+        ["AprsBn (v8)", "<b>Fait émettre la radio toute seule</b> : envoie ta balise APRS à l'intervalle réglé dans l'application (VFO en FM, squelch différent de 0)", "OFF / ON", "OFF sans indicatif"],
+        ["RfLog (v8)", "Enregistre les réceptions et émissions ; l'application RF Log les montre", "OFF / ON (OFF par défaut)", "ON pendant une veille"],
     ])
     s += cat("DTMF : codes à touches", [
         ["UPCode · DWCode", "Code DTMF de début · de fin d'émission", "jusqu'à 16 caractères", "—"],
@@ -101,6 +106,6 @@ def story():
                ["BatCal · BatTyp", "Étalonnage de la tension · type de batterie (calcul du %)", "valeur · 1600, 2200, 3500 mAh K5 ; 1400, 2500 mAh K1", "compare avec un multimètre"],
                ["SetNav", "Sens de navigation", "LEFT / RIGHT (UV-K1) ou UP / DOWN (UV-K5)", "selon ta radio"],
                ["Reset", "Remise à zéro", "VFO (canaux seulement) ou ALL (tout)", "sauvegarde d'abord"]], W4)]
-    s += [Sp(2), P("Sources : manuel F4HWN en français (page « Menu », armel.github.io/manual) et liste des menus de l'étiquette v7.0.0 du dépôt github.com/armel/uv-k1-k5v3-firmware-custom (18 novembre 2026). "
-                   "Certains réglages n'existent que dans certaines éditions ou versions : s'il manque sur ta radio, c'est normal.", st_cap)]
+    s += [Sp(2), P("Sources : manuel F4HWN en français (page « Menu », armel.github.io/manual) et liste des menus de l'étiquette v8.0.0 du dépôt github.com/armel/uv-k1-k5v3-firmware-custom (22 décembre 2026). "
+                   "Certains réglages n'existent que dans certaines versions : s'il manque sur ta radio, c'est normal.", st_cap)]
     return s

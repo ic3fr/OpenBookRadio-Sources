@@ -7,7 +7,7 @@ def story():
     s += Fiche("32", 7, "32", "Applications overlay : touches", "Pense-bête des touches de chaque application, d'après le wiki F4HWN", "vérifié en ligne")
     s += [Note("Lecture.",
                "Lancer une application : <b>F + 7</b>, après avoir réglé le VFO de réception (modulation et fréquence). <b>NAV</b> = UP / DOWN sur UV-K5 V3, LEFT / RIGHT sur UV-K1. <b>F puis X</b> = appuyer sur F puis sur la touche : en général l'action inverse. "
-               "<b>EXIT</b> quitte toutes les applications. Elles demandent Fusion v7 et la version d'application publiée avec elle, installée avec UV Studio. Seules les touches documentées sont listées : les autres n'ont pas d'action connue."),
+               "<b>EXIT</b> quitte toutes les applications. Elles demandent Fusion v8 et la version d'application publiée avec elle, installée avec UV Studio. Seules les touches documentées sont listées : les autres n'ont pas d'action connue."),
           Sp(3)]
 
     def T(title, rows):
@@ -20,23 +20,22 @@ def story():
         ["Beam (émission)", "NAV : émission ou réception · M : envoie le canal ou attend un paquet · EXIT : arrête ou quitte. Un seul canal reçu par lancement"],
         ["EPIRB 406", "NAV : message précédent ou suivant · 4 / 6 : -5 / +5 kHz (±50 kHz) · 5 : retour au VFO · 1 : haut-parleur · * : vue compacte · M : efface · 7 puis M : QR Map"],
         ["QR Map", "1 Google · 2 Apple · 3 geo: · 4 OpenStreetMap · 5 texte · NAV : format suivant · EXIT : retour à l'application · EXIT maintenu : écran normal"],
+        ["PMR446 (émission)", "NAV : canal · 1 à 9 (puis 0 à 6) : numéro de canal · * : balayage · M : canal, code RX, code TX, puissance · # : reprend le code reçu · SIDE1 : moniteur · SIDE2 : canal d'urgence 7, code 7, à pleine puissance dès le PTT"],
+        ["AirCopy (émission)", "1 : recevoir ou envoyer (RX / TX) · 2 : radio ou câble (AIR / LINK) · NAV : quoi copier · M : démarre, d'abord sur la radio qui reçoit · EXIT : annule, puis quitte. Même version sur les deux radios"],
     ])
     s += T("Avions, bateaux, messages", [
         ["ACARS RX", "NAV : défile, puis message plus récent ou plus ancien · * : vue compacte · 1 : audio · F : message décodé ou brut · 2 : efface (AM, fréquence ACARS locale)"],
         ["AIS RX", "NAV : défile, puis navire suivant (8 gardés) · * : vue compacte · 1 : audio brut · M : fige la liste · 2 : efface (FM, 161,975 ou 162,025 MHz)"],
         ["ATIS RX", "NAV : station plus récente ou plus ancienne (8 gardées) · 1 : haut-parleur · 2 : efface"],
-        ["ATIS DSC RX", "NAV : appel plus récent ou plus ancien (6 gardés) · 1 : audio · 2 : efface. Détresse et urgence : écran inversé, LED verte, bip (canal 70, 156,525 MHz)"],
+        ["DSC RX", "NAV : appel plus récent ou plus ancien (6 gardés) · 1 : audio · 2 : efface. Détresse et urgence : écran inversé, LED verte, bip (canal 70, 156,525 MHz)"],
         ["POCSAG RX", "NAV : défile, puis page suivante · * : vue compacte · 1 : audio brut · 2 : efface · 3 : détails ou statistiques · 4 : conserve les pages à tonalité seule (FM large, 10 pages)"],
     ])
     s += T("Radiosondes", [
-        ["Sonde M10, M20, RS41", "1 : haut-parleur · 2 (F puis 2) : +5 / -5 kHz, ±50 kHz · 3 (F puis 3) : atténuation suivante / précédente · 4 : retour à la fréquence du VFO · 5 : bip de décodage · 7 : position en QR code (QR Map, depuis la v7) · EXIT : restaure le VFO. M10 : trames standard 0x9F seulement ; RS41 : ni température, ni humidité, ni pression, et signal propre nécessaire (pas de correction d'erreurs) ; la version 0.8 décode aussi les RS41 à carte RSM415 (firmware 20701), lancées par exemple à Sofia depuis avril 2026"],
-        ["GeoNav", "M dans une application de sonde (M10, M20 ou RS41) ouvre GeoNav ; EXIT revient à la sonde. Position « maison » prise dans APRS Edit. La réception est en pause pendant GeoNav"],
+        ["Sonde", "0 (F puis 0) ou NAV : M10, M20, MRZ, RS41, Auto · 1 : haut-parleur · 2 (F puis 2) : +5 / -5 kHz, ±50 kHz · 3 (F puis 3) : atténuation · 4 : retour à la fréquence du VFO · 5 : bip de décodage · 7 : QR Map · M : GeoNav · EXIT : quitte. VFO en FM large ; M10 : trames standard seulement ; RS41 : signal propre nécessaire"],
+        ["GeoNav", "M dans Sonde ou dans APRS RX ouvre GeoNav ; EXIT y revient. Ta position : GPS d'un K1Viewer, sinon celle saisie dans l'écran EDIT d'APRS. La réception est en pause pendant GeoNav"],
     ])
     s += T("APRS et KISS", [
-        ["APRS RX", "NAV : défile, puis trame suivante (5 gardées) · * : vue compacte · 1 : haut-parleur · 2 : efface"],
-        ["APRS TX (émission)", "PTT ou M : envoie une trame · 1 (F puis 1) : niveau de tonalité · 2 (F puis 2) : twist 2200 Hz · 3 : intervalle de balise 1 / 5 / 15 / 30 / 60 min (F puis 3 : arrêt) · 0 : APRS Edit · * : vue · NAV : défile"],
-        ["APRS Edit", "NAV : champ · M : ouvre l'éditeur, valide · EXIT : annule le champ, ou enregistre et revient à APRS TX · chiffres : saisie · * : mode de texte, hémisphère · F : efface · PTT : messages prédéfinis (commentaire)"],
-        ["APRS DIGI (émission)", "1 : W1 ou W12 · EXIT : arrête. Indicatif de 1 à 6 caractères dans CHIRP (Message Line 1), squelch non nul"],
+        ["APRS (émission)", "SIDE1 : RX, TX, puis MSG · SIDE2 court : EDIT (indicatif, SSID, position, chemin, symbole, commentaire) · SIDE2 long : DIGI · RX : UP / DOWN défile, puis trame suivante ; 1 haut-parleur ; 2 efface le journal ; M : GeoNav ; * : vue compacte · TX : M envoie la balise ; 1 / 2 (F puis : baisse) niveau et twist ; 3 : intervalle OFF, 1 à 60 min (F puis 3 : arrêt) · MSG : To, Text, Send ; M ouvre ou envoie (3 essais, 30 s d'écart) · DIGI : EXIT arrête · PTT : sans effet"],
         ["KISS TNC", "1 : audio · 2 : trame d'essai vers l'hôte, sans radio · 3 : mode réception seule · EXIT : arrête (fiche 37)"],
     ])
     s += T("Tons, Morse, images", [
@@ -47,6 +46,8 @@ def story():
         ["SSTV (émission)", "M : envoie le logo · PTT : ignoré · 1 (F puis 1) : mode d'émission · 2 : 1 bit / tramé · 3 : haut-parleur · 4 : image / informations · EXIT : interrompt. VFO en FM"],
     ])
     s += T("Mesure et inspection", [
+        ["Spectrum", "F + 5 : l'ouvre directement · touches et réglages : fiche K07"],
+        ["RF Log", "NAV : défile (F puis NAV : première ou dernière ligne) · * : durée, niveau ou puissance, batterie · M : tout, RX ou TX · M long deux fois : efface le journal"],
         ["AF Scope", "M : SCOPE, TUNE, AF Spectro · NAV : base de temps · * maintenu : fige · 1 : STD / RAW · 2 : haut-parleur · 3 : gain · 4 : front · 5 : persistance · 0 : efface"],
         ["AF Spectro", "M : SPECTRO, SONO, AF Scope · NAV : plage 80 / 60 / 40 dB · * maintenu : fige · 1 : STD / RAW · 2 : haut-parleur · 3 : échantillonnage 9,6 / 19,2 / 38,4 kHz · 0 : efface"],
         ["Spectrum3D", "NAV : centre · 1 / 3 (F puis : sens inverse) : ±6,25 kHz, plage · 4 / 6 : rotation · 2 / 8 : inclinaison · 5 : remet · 0 : écoute du pic · * : vitesse · M : fige"],

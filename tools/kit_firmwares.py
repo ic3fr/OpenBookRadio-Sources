@@ -15,7 +15,7 @@ import os, sys, shutil, subprocess, tempfile, hashlib, fnmatch
 
 OUT = sys.argv[1]; LG = sys.argv[2] if len(sys.argv) > 2 else "fr"
 KIT = os.path.join(OUT, "Kit"); os.makedirs(KIT, exist_ok=True)
-JEUX = ["Breakout", "HellMaze", "Minesweeper", "RapidRoll", "Snake", "Sokoban", "SpaceImpact", "Tetris", "FSnake"]
+JEUX = ["BadApple", "Breakout", "HellMaze", "Minesweeper", "RapidRoll", "Snake", "Sokoban", "SpaceImpact", "Tetris", "FSnake"]
 
 
 def fetch(repo, pats):
@@ -69,7 +69,7 @@ SRC = []   # (dossier du kit, dépôt, révision, nombre de fichiers)
 REL = os.environ.get("OBR_KIT_RELEASES", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "..", "kit_releases"))
 FW = os.path.join(KIT, "Firmwares"); AP = os.path.join(KIT, "Apps"); CH = os.path.join(KIT, "CHIRP"); OU = os.path.join(KIT, "Outils")
 
-# 1. F4HWN : éditions de la dernière version (v7 : Fusion et Service ; v6 : Fusion, Labs, FieldOps, Transfer) ; applications de cette version
+# 1. F4HWN : éditions de la dernière version (v8 : Fusion seule ; v7 : Fusion et Service ; v6 : Fusion, Labs, FieldOps, Transfer) ; applications de cette version
 tmp, rev = fetch("armel/uv-k1-k5v3-firmware-custom", ["/LICENSE", "/NOTICE", "/archive/*.bin", "/archive/*.png", "/archive/apps/"])
 d = os.path.join(FW, "F4HWN"); lic(tmp, d)
 arch = [f for f in os.listdir(os.path.join(tmp, "archive")) if f.endswith(".bin") and "quansheng" not in f and "development" not in f]
@@ -82,7 +82,8 @@ n = copy(os.path.join(tmp, "archive", "apps", "v" + vmax), d, lambda r: r.endswi
 SRC.append(("Apps/F4HWN", "armel/uv-k1-k5v3-firmware-custom (archive/apps/v" + vmax + ", sans les jeux)", rev, n)); shutil.rmtree(tmp)
 
 # 1 bis. pilote CHIRP de F4HWN (GPLv2 ou plus, publié seulement en Release) : kit_releases/f4hwn/f4hwn.chirp.v<version>.py (19/11/2026)
-rf = os.path.join(REL, "f4hwn"); pf = "f4hwn.chirp.v" + vmax + ".py"
+rf = os.path.join(REL, "f4hwn"); pf = "f4hwn.chirp.k1-k5v3.v" + vmax + ".py"   # nom depuis la v8 ; avant : f4hwn.chirp.v<version>.py
+if not os.path.exists(os.path.join(rf, pf)): pf = "f4hwn.chirp.v" + vmax + ".py"
 if os.path.exists(os.path.join(rf, pf)):
     d = os.path.join(CH, "F4HWN"); os.makedirs(d, exist_ok=True)
     for f in (pf, "COPYING-GPL3.txt"):
@@ -138,6 +139,12 @@ keep_p = {os.path.basename(x) for x in latest_only(pys, r"(?P<fam>n7six\.ApeXLab
 d = os.path.join(FW, "N7SIX-ApeXLabs"); lic(tmp, d); n = copy(os.path.join(tmp, "archive"), d, lambda r: r in keep_b)
 SRC.append(("Firmwares/N7SIX-ApeXLabs", "N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 (archive)", rev, n))
 d = os.path.join(CH, "N7SIX-ApeXLabs"); lic(tmp, d); n = 0
+# le pilote doit être celui de la version du .bin : sinon, prendre kit_releases/n7six/ (repris du pack de Dim0s, 25/12/2026)
+for b in keep_b:
+    want = b[:-4] + ".py"; alt = os.path.join(REL, "n7six", want)
+    if want not in keep_p and os.path.exists(alt):
+        shutil.copy2(alt, os.path.join(d, want)); n += 1; keep_p = set()
+    elif want not in keep_p: print("N7SIX : pas de pilote CHIRP pour " + b)
 for x in pys:
     if os.path.basename(x) in keep_p:
         shutil.copy2(os.path.join(tmp, "Chirp", x), os.path.join(d, os.path.basename(x))); n += 1
@@ -169,10 +176,10 @@ if vers:
 # 5 quater. Firmwares publiés seulement en Releases, déposés à la main (08/12/2026) : $OBR_KIT_RELEASES/<dossier>/
 #    tels que téléchargés (.bin, .app, module CHIRP) ; LICENSE et NOTICE repris du dépôt. Dernière version publiée seulement,
 #    jamais de bêta (TechnikWeber reste hors du kit).
-for dn, repo, what in [("GOGUFW", "Gogu-Qs/GOGUFW-UV-K1-Messenger", "release"),
+for dn, repo, what in [("GOGUFW", "Gogu-Qs/GOGUFW-UV-K1-Messenger", "release, .bin repris du pack de Dim0s"),
                        ("CECHWN", "fastenaught-byte/UVK5-K1V3-FIRMWARE-CUSTOM-CEC-F4HWN", "fichiers fournis par l'auteur du livre"),
                        ("Look4Sat-L4S", "Iu-yang1/uv-k1-k5v3-firmware-custom-look4sat", "release"),
-                       ("Brass-NR7Y", "briand/uv-k1-k5v3-firmware-custom", "release"),
+                       ("Brass-NR7Y", "briand/uv-k1-k5v3-firmware-custom", "release, .bin repris du pack de Dim0s"),
                        ("Karina", "autumn1rain/karina-v3-k1", "release")]:
     rd = os.path.join(REL, dn.lower())
     fs = [f for f in (os.listdir(rd) if os.path.isdir(rd) else []) if f.endswith((".bin", ".app"))]
@@ -194,7 +201,7 @@ SRC.append(("Outils/quansheng_toolkit", "knoinok/quansheng_toolkit (sans le doss
 
 # Rangement des firmwares en deux dossiers (demande de l'auteur, 07/12/2026) : Multiboot/ et Non-multiboot/
 #   multiboot vérifié dans les sources : F4HWN, Falcon, N7SIX ApeXLabs, GOGUFW, Brass, CECHWN, Look4Sat L4S, Sonic 1K / 4K / SPOC ;
-#   non multiboot : Sonic 10K (en conflit avec le multiboot), deltafw, Karina (remplace tout le firmware).
+#   non multiboot : Sonic 10K (retiré du dépôt en décembre 2026), deltafw, Karina (remplace tout le firmware).
 NON_MB = {"deltafw", "Karina"}
 MBD = os.path.join(FW, "Multiboot"); NMD = os.path.join(FW, "Non-multiboot")
 for dn in sorted(os.listdir(FW)) if os.path.isdir(FW) else []:
@@ -221,10 +228,11 @@ open(os.path.join(KIT, "SHA256SUMS.txt"), "w", encoding="utf-8").write("\n".join
 
 FR = ["Firmwares, applications, modules CHIRP et outils pour flasher sans Internet (fiches 8, 9, K03 et K08 à K16 du livre).",
       "Seulement la version décrite par le livre, la dernière publiée à sa date de génération : les anciennes versions restent sur les dépôts des auteurs.",
-      "Copiés tels que publiés par leurs auteurs, sous licence Apache 2.0 (fichiers LICENSE et NOTICE dans chaque dossier), ou sous GPL avec le texte de la licence (deltafw avec les sources du tag, pilote CHIRP de F4HWN). Le .bin de deltafw vient du pack de Dim0s.",
+      "Copiés tels que publiés par leurs auteurs, sous licence Apache 2.0 (fichiers LICENSE et NOTICE dans chaque dossier), ou sous GPL avec le texte de la licence (deltafw avec les sources du tag, pilote CHIRP de F4HWN). Les .bin de deltafw, GOGUFW et Brass viennent du pack de Dim0s (publiés seulement en Releases).",
       "Empreintes SHA-256 : SHA256SUMS.txt (sha256sum -c SHA256SUMS.txt sous Linux).",
       "Firmwares/Multiboot/ : firmwares qui gèrent le multiboot de F4HWN (MENU maintenu à l'allumage, fiche K02) ; ils peuvent aller dans un emplacement.",
-      "Firmwares/Non-multiboot/ : firmwares qui remplacent tout, multiboot compris (Sonic 10K, en conflit avec le multiboot ; deltafw). Après eux, reflashe un firmware à multiboot pour retrouver les emplacements.",
+      "ATTENTION : ne mélange pas Falcon 4.1.0 et Fusion v8 dans le même multiboot (zones de mémoire en conflit, fiche K11). GOGUFW, Brass et Falcon utilisent les applications de F4HWN v7, pas celles de la v8 (dossier Apps/F4HWN).",
+      "Firmwares/Non-multiboot/ : firmwares qui remplacent tout, multiboot compris (deltafw). Après eux, reflashe un firmware à multiboot pour retrouver les emplacements.",
       "Non inclus : firmwares et logo d'usine de Quansheng (protégés), firmwares UV-K5 V1 / K6, versions de développement et bêta (TechnikWeber), jeux.",
       "Publiés seulement dans les Releases GitHub (quand ils ne sont pas dans Firmwares/), à télécharger quand Internet marche et à ranger ici :",
       "  multiboot : GOGUFW (github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger), Brass NR7Y (github.com/briand/uv-k1-k5v3-firmware-custom),",

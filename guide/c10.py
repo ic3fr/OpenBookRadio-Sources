@@ -38,7 +38,7 @@ def body():
         ["1 / SK2", "Saute la réception en cours / met la fréquence en liste noire"],
         ["2 · 3", "Rétroéclairage · vitesse normale / rapide"],
         ["4 · 8", "Spectre BAND / RANGE : zoom autour de la dernière réception (±800 à ±50 kHz) · cascade on/off"],
-        ["5 · 6 · 7", "Écran détaillé de la fréquence · LIST / BAND / RANGE · SKIP MEM (saute les fréquences en mémoire, v4.0.0)"],
+        ["5 · 6 · 7", "Écran détaillé de la fréquence · LIST / BAND / RANGE · SKIP MEM (saute les fréquences en mémoire)"],
         ["9 · 0", "Historique (200 détections) · modulation de la session"],
         ["* / F", "Spectre : seuil de squelch en dBm plus ou moins ; Sentinel : squelch relatif"],
         ["SK1", "NORMAL, FREQ LOCK, MONITOR"],

@@ -48,7 +48,7 @@ def story():
         ["Usage", "Rôle du GNSS", "Fiche"],
         ["Radiosondes", "La sonde se repère par GPS et envoie sa position : c'est ce qui permet de la suivre et de la retrouver.", "22"],
         ["Meshtastic, MeshCore", "Les nœuds partagent leur position sur la carte du réseau si un module GNSS est présent.", "24, 25"],
-        ["APRS", "Une balise envoie sa position issue d'un GPS ; avec l'application APRS Edit de l'UV-K1, on y saisit la position à la main.", "36"],
+        ["APRS", "Une balise envoie sa position issue d'un GPS ; dans l'écran EDIT de l'application APRS de l'UV-K1, on saisit la position à la main.", "36"],
         ["Balises de détresse", "Les balises 406 MHz modernes joignent leur position GNSS au message ; Galileo en renvoie l'accusé.", "29"],
         ["Chasse à l'émetteur", "Position du récepteur et du point de mesure pour recouper une direction.", "45"],
         ["Radiosonde et GeoNav", "L'application GeoNav calcule azimut et distance à partir de ta position « maison ».", "K16"],

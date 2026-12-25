@@ -10,10 +10,10 @@ def font(w, s): return ImageFont.truetype(F % w, s)
 TX = {
  "fr": dict(intl="Flash interne", ext="Flash externe (puce de 2 Mo)", run="Firmware\nen cours\n(celui qui démarre)", arrow="MENU + allumage\n→ restaure",
             main="MAIN\nsauvegarde\nautomatique", slot="Emplace-\nment %d", res="ressources\n16 Ko (polices,\nmenus, QR)", cfg="banque de\nconfig.",
-            sh="Partagé par tous : calibration, logo, journal RF, applications overlay (64 emplacements)", row1="firmware", row2="v7", row3="réglages"),
+            sh="Partagé par tous : calibration, logo, journal RF, applications overlay (réserve de 768 Ko en v8)", row1="firmware", row2="v7", row3="réglages"),
  "en": dict(intl="Internal flash", ext="External flash (2 MB chip)", run="Running\nfirmware\n(the one that boots)", arrow="MENU + power on\n→ restores",
             main="MAIN\nautomatic\nbackup", slot="Slot %d", res="resources\n16 KB (fonts,\nmenus, QR)", cfg="config.\nbank",
-            sh="Shared by all: calibration, logo, RF log, overlay applications (64 slots)", row1="firmware", row2="v7", row3="settings"),
+            sh="Shared by all: calibration, logo, RF log, overlay applications (768 KB pool in v8)", row1="firmware", row2="v7", row3="settings"),
 }[LG]
 W, H = 1212, 520
 im = Image.new("RGB", (W, H), "white"); d = ImageDraw.Draw(im)

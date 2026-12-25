@@ -12,7 +12,7 @@ OUI, NON, NSP = "oui", "non", "?"
 def l01():
     s = Fiche("l01", CH, "L01", "Quel firmware pour quoi ? Les compatibilités",
               "Tous les firmwares connus pour UV-K1 et UV-K5 V3, ce qu'ils font, et s'ils vont avec le multiboot et les applications de Fusion",
-              "relevé le 8 décembre 2026")
+              "relevé le 25 décembre 2026")
     s += [Note("Pourquoi ce livret.",
                "Le livre principal ne détaille que les firmwares de la famille <b>F4HWN</b> et ceux qui s'installent dans son <b>multiboot</b>. Il en existe beaucoup d'autres. "
                "Ce livret les recense pour <b>éviter les bêtises</b> : flasher un firmware qui efface ton multiboot, perdre tes applications, ou mettre sur ta radio un firmware fait pour une autre version de carte. "
@@ -25,12 +25,12 @@ def l01():
     s += [CondPageBreak(60 * mm), H("Dans le livre principal")]
     s += [Tab([
         ["Firmware", "Ce qu'il fait", "Multiboot", "Applications Fusion"],
-        ["Fusion et Service (F4HWN v7)", "la référence : spectre, Full Watch, APRS, applications overlay (fiches K08 et K10) ; Service pour copier une radio (AirCopy) et entretenir la flash", "oui (c'est lui qui le fournit)", "Fusion : oui ; Service : non"],
-        ["GOGUFW (Gogu-Qs)", "Messenger, HEARD, Range Check, RF Log Lite ; depuis la version 5, sur la base F4HWN v7 (fiche K13)", "oui", "oui (API 4 de la v7 + extension GOGU)"],
-        ["Brass (NR7Y)", "CW complète, manipulateur iambique, paddle (fiche K14)", "oui (depuis v2.0)", "oui (F + 7, depuis v2.0)"],
+        ["Fusion (F4HWN v8)", "la référence, en une seule édition depuis la v8 : spectre, Full Watch, APRS en arrière-plan, applications overlay (fiches K08 et K10), copie d'une radio avec AirCopy", "oui (c'est lui qui le fournit)", "oui (API 5)"],
+        ["GOGUFW (Gogu-Qs)", "Messenger, HEARD, Range Check, RF Log Lite ; depuis la version 5, sur la base F4HWN v7 (fiche K13)", "oui", "oui, celles de la v7 (API 4 + extension GOGU)"],
+        ["Brass (NR7Y)", "CW complète, manipulateur iambique, paddle, menus lus en Morse (fiche K14) ; <b>calibration sauvegardée sous la v2.0 ou avant : à refaire</b>", "oui (depuis v2.0)", "oui, celles de la v7 (F + 7)"],
         ["F4HWN Si4732 (IOTCU)", "récepteur Si4732 de la carte IOTCU (fiche K15)", "oui (version MB)", NSP],
-        ["Sonic (Robby69400)", "spectre, Ultra Watch, 1000 à 10 000 canaux (fiche K12) ; SPOC V83 : récepteur POCSAG", "oui (Sonic 10K : en conflit avec les autres)", "non (pas d'applications overlay)"],
-        ["Falcon 4K", "Sentinel, Full Watch, cascade et zoom du spectre (fiche K11)", "oui", "oui (jusqu'à 64 applications)"],
+        ["Sonic (Robby69400)", "spectre, Ultra Watch, 1000 ou 4000 canaux (fiche K12) ; SPOC SP8 : récepteur POCSAG", "oui", "non (pas d'applications overlay)"],
+        ["Falcon 4K", "Sentinel, Full Watch, cascade et zoom du spectre, décodeur POCSAG intégré (fiche K11)", "oui avec F4HWN v7 ; <b>pas avec la v8</b> : zones mémoire en conflit (fiche K11)", "celles de la v7 (64 emplacements)"],
     ], [2.3, 2.9, 1.3, 1.5])]
     s += [CondPageBreak(70 * mm), H("Les firmwares alternatifs")]
     s += [Tab([
@@ -42,15 +42,15 @@ def l01():
         ["E25WOP", "F4HWN 5.8.0", "décodage Morse sur la radio (application CW TX/RX, F + 7), manipulateur iambique par USB-C", NSP, NSP],
         ["Karina v3 (autumn1rain)", "mod de fagci v1.2.1", "le spectre le plus rapide (plages ou plusieurs bandes) ; module CHIRP à lui ; UV-K5 V3, UV-K1 et UV-K1(8) ; version 2026.11.22 ; manuel et guide d'installation en anglais et en russe ; Apache 2.0", "non", "non"],
         ["KA50 · KA52 (série « KA », OURO)", "lignée Robzyl (Robby69400 et Zylka, d'après ses remerciements), avec du code de F4HWN", "auteur russe OURO (igimalek, chaîne YouTube IMOUROBOROS) ; jugés dépassés par l'auteur, KA50 et KA52 sont passés dans les archives de Dim0s (github.com/Dim0s/Archive) le 13 novembre 2026 ; KA52 : sources publiques sur github.com/igimalek/FW-KA52-K1-K5V3 (en-têtes Apache 2.0 de Dual Tachyon, OneOfEleven, F4HWN, muzkr ; pas de fichier LICENSE à la racine), dernière mise à jour en avril 2026 ; spectre rapide sur plages, listes et plusieurs bandes, bandes nommées, module CHIRP", "non", "non"],
-        ["KA52M « Interceptor » (K-52)", "suite de KA50 et KA52", "version 7.5 (novembre 2026), seulement en fichiers .bin (pack de Dim0s). Deux familles : 2 VFO, ou 3 VFO en deux banques (A-B-C et D-E-F, soit 6 VFO). Éditions selon la place mémoire : sans lettre (lanceur d'applications F + 0 ou F + FN2 selon l'édition), H et D (deux affichages de la radio FM), W (écran déporté « KA viewer » par USB-C ou câble Kenwood, avec les programmes UV AIR et UV AIR DROID du même auteur). Spectre qui filtre le bruit, sur plages, listes ou plusieurs bandes réglables sur la radio ; historique des fréquences captées ; FM, AM, DSB, NFM, CW ; Morse : texte tapé envoyé en CW ou manipulation au PTT, décodage par application externe ; second PTT pour le VFO inactif ; répondeur automatique qui renvoie le niveau reçu en dBm ; brouilleur (Scrambler) dans certaines éditions : voir L02. Les 12 applications « OURO » sont de nouveau dans le pack : 9 jeux, un calcul d'antenne (OUROANT), une calculatrice et un minuteur, installés avec UV AIR", "non", "non (lanceur et applications propres)"],
+        ["KA52M « Interceptor » (K-52)", "suite de KA50 et KA52", "<b>attention</b> : d'après le pack de Dim0s, après le flashage par-dessus un autre firmware, le VOX se met parfois en marche tout seul et la radio émet à pleine puissance ; coupe-le par F + 5, et flashe avec l'antenne en place. Version 8.6 (décembre 2026), seulement en fichiers .bin (pack de Dim0s). Deux familles : 2 VFO, ou 3 VFO en deux banques (A-B-C et D-E-F, soit 6 VFO). Depuis la 8.3, deux fichiers seulement (2 VFO et 3 VFO), et l'outil UV AIR TOOL de l'auteur compose une version à la carte. Éditions de la 7.5 : sans lettre (lanceur d'applications F + 0 ou F + FN2 selon l'édition), H et D (deux affichages de la radio FM), W (écran déporté « KA viewer » par USB-C ou câble Kenwood, avec les programmes UV AIR et UV AIR DROID du même auteur). Spectre qui filtre le bruit, sur plages, listes ou plusieurs bandes réglables sur la radio ; historique des fréquences captées ; FM, AM, DSB, NFM, CW ; Morse : texte tapé envoyé en CW ou manipulation au PTT, décodage par application externe ; second PTT pour le VFO inactif ; répondeur automatique qui renvoie le niveau reçu en dBm ; brouilleur (Scrambler) dans certaines éditions : voir L02. Les 12 applications « OURO » sont de nouveau dans le pack : 9 jeux, un calcul d'antenne (OUROANT), une calculatrice et un minuteur, installés avec UV AIR", "non", "non (lanceur et applications propres)"],
         ["PrepperRadio", "?", "messagerie FSK (600, 1200, 2400 bauds, FFSK) avec accusé de réception, carnet de contacts, envoi depuis un clavier d'ordinateur ; chiffrement annoncé", "non", "non"],
         ["Calypso (OURO)", "F4HWN 4.3.2", "affichage d'un seul VFO possible, spectre simple et lent, icônes de mode, FM, AM, USB ; VOX, brouilleur (voir L02) et correctif AM remis, jeu retiré ; puissance Low1 à Low5, MID, HIGH ou OFF par canal", "non", "non"],
         ["HAWK (fagci)", "k1-fw de fagci", "version alpha centrée sur l'analyseur de spectre et le balayage (pré-filtre par AGC RSSI, menu de réglage des registres) ; pilote Si4732 visible dans les sources, pas encore fonctionnel selon le pack", "non", "non"],
         ["Matoz (spm81)", "ancien F4HWN", "spectre avec cascade simple et balayage de listes (lent), FM, AM, USB, CW, BYP, RAW, appel sélectif, calculatrice, jeux", "non", "non"],
-        ["CECHWN (fastenaught-byte)", "F4HWN 7.0.0 Fusion", "Fusion plus le récepteur HF Si4735 du firmware CEC (radio modifiée avec une puce Si473x) : écran HF par 0 depuis le VFO, MENU choisit le champ (bande, pas, gain, largeur, BFO), SIDE1 / SIDE2 le règlent, F : FM / AM ou LSB / USB / CW, 4 lance CW Decode, saisie directe au 100 Hz près en BLU, S-mètre en dBµV ; F + 5 garde l'analyseur de spectre F4HWN. Pour tenir en flash : sans journal RX/TX, sans Full Watch. Apache 2.0. <b>Ne fonctionne pas avec la carte IOTCU</b> sur UV-K1 : le Si4732 reçoit (diode verte) mais aucun son ne sort, en FM comme en HF (essai de l'auteur du livre, 10 décembre 2026) ; garder le firmware d'IOTCU", "oui", "oui (niveau d'API 5 : ses applications, comme CW Decode, ne tournent pas sous Fusion 7.0.0)"],
-        ["Look4Sat L4S (Iu-yang1)", "F4HWN 6.3.0 + Brass (NR7Y CW)", "firmware satellite et CW : correction Doppler séparée en réception et en émission (encadré Doppler, fiche 42 du livre), 56 profils de satellites, commande CAT par USB (téléphone Android en OTG), PTT depuis le téléphone, installateur web à lui ; Apache 2.0", "oui", NSP],
+        ["CECHWN (fastenaught-byte)", "F4HWN 8.0.0 Fusion", "Fusion plus le récepteur HF Si4735 du firmware CEC (radio modifiée avec une puce Si473x) : écran HF par F + 0 depuis le VFO, MENU choisit le champ (bande, pas, gain, largeur, BFO), SIDE1 / SIDE2 le règlent, F : FM / AM ou LSB / USB / CW, 4 lance CW Decode, saisie directe au 100 Hz près en BLU, S-mètre en dBµV ; F + 5 ouvre l'application Spectrum ; réglages SetCW, SetDemo et SetCLK ; APRS en arrière-plan désactivé. Apache 2.0. <b>Ne fonctionne pas avec la carte IOTCU</b> sur UV-K1 : le Si4732 reçoit (diode verte) mais aucun son ne sort, en FM comme en HF (essai de l'auteur du livre avec la 7.1.8, 10 décembre 2026) ; garder le firmware d'IOTCU", "oui", "oui, celles de la v8 (API 5)"],
+        ["Look4Sat L4S (Iu-yang1)", "F4HWN 6.3.0 + Brass (NR7Y CW)", "firmware satellite et CW : correction Doppler séparée en réception et en émission (encadré Doppler, fiche 42 du livre), 56 profils de satellites, spectre d'une bande satellite (application SatBand, depuis la 2.0.3), commande CAT par USB (téléphone Android en OTG), PTT depuis le téléphone, installateur web à lui ; Apache 2.0", "oui", NSP],
         ["TechnikWeber (APRS)", "F4HWN Fusion", "messagerie APRS en tâche de fond : boîte aux lettres en flash externe gardée à l'extinction, bip et enveloppe à chaque message, accusés de réception automatiques, réponses en T9 ; <b>version bêta, non testée sur radio par l'auteur</b> (pas dans le Kit) ; Apache 2.0", "oui", NSP],
-        ["Dondji (EthanYan6)", "F4HWN", "firmware pour UV-K1 et UV-K5 / K6 V3, cité par UV Studio 3.0.0 dans ses projets tiers ; Apache 2.0", "non (aucune trace dans les sources)", "non"],
+        ["Dondji (EthanYan6)", "F4HWN", "firmware pour UV-K1 et UV-K5 / K6 V3, cité par UV Studio dans ses projets tiers ; Apache 2.0", "non (aucune trace dans les sources)", "non"],
     ], [1.6, 1.0, 3.2, 1.0, 1.2])]
     s += [P("« non » pour le multiboot veut dire que le pack ne les range pas parmi les firmwares compatibles ; vérifie sur la page de chaque projet. IJV n'est pas listé : il n'est ni libre ni gratuit.", st_cap)]
     s += [CondPageBreak(80 * mm), H("Versions, dates, radios et liens")]
@@ -59,12 +59,12 @@ def l01():
             "sont pour l'UV-K5 V3, l'UV-K1 et les radios à chargeur d'amorçage (bootloader) 7.x ; jamais pour l'UV-K5 V1.")]
     s += [Tab([
         ["Firmware", "Version · date", "Radios", "Où le trouver"],
-        ["Fusion, Service (F4HWN)", "7.0.0 · 18 novembre 2026 (Labs, FieldOps et Transfer arrêtées)", "UV-K1, UV-K5 V3", "github.com/armel/uv-k1-k5v3-firmware-custom ; UV Studio : armel.github.io/uvstudio"],
-        ["GOGUFW", "5.0.2 · 7 décembre 2026 (5.0.0 du 6 décembre : passage sur F4HWN v7)", "UV-K1, UV-K5 V3", "github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger"],
-        ["Brass (NR7Y)", "v2.0 · 7 novembre 2026", "UV-K1, UV-K5 V3", "github.com/briand/uv-k1-k5v3-firmware-custom"],
-        ["F4HWN Si4732 (IOTCU)", "7.0.0 b02 · vue le 5 décembre 2026 (6.3.0 b02 du 14 novembre dans le pack)", "UV-K1 et UV-K18 avec la carte IOTCU", "k1.iotcu.cn ; pack de Dim0s (IOTCU)"],
-        ["Sonic", "V76 · 15 novembre 2026 ; SPOC V83 (POCSAG) · 29 novembre 2026", "UV-K1, UV-K5 V3", "github.com/Robby69400/Sonic"],
-        ["Falcon 4K", "4.0.0 · 19 novembre 2026", "UV-K1, UV-K5 V3", "github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3"],
+        ["Fusion (F4HWN)", "8.0.0 · 22 décembre 2026 (édition Service arrêtée)", "UV-K1, UV-K5 V3", "github.com/armel/uv-k1-k5v3-firmware-custom ; UV Studio : armel.github.io/uvstudio"],
+        ["GOGUFW", "5.1.0 · 13 décembre 2026 (base F4HWN v7)", "UV-K1, UV-K5 V3", "github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger"],
+        ["Brass (NR7Y)", "v3.1 · 22 décembre 2026 (base F4HWN v7)", "UV-K1, UV-K5 V3", "github.com/briand/uv-k1-k5v3-firmware-custom"],
+        ["F4HWN Si4732 (IOTCU)", "8.0.0 b01 · vue le 25 décembre 2026 (7.0.0 b05 dans le pack)", "UV-K1 et UV-K18 avec la carte IOTCU", "k1.iotcu.cn ; pack de Dim0s (IOTCU)"],
+        ["Sonic", "V76 · 15 novembre 2026 ; SPOC SP8 (POCSAG) · 13 décembre 2026", "UV-K1, UV-K5 V3", "github.com/Robby69400/Sonic"],
+        ["Falcon 4K", "4.1.0 · 10 décembre 2026", "UV-K1, UV-K5 V3", "github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3"],
         ["N7SIX (ApeX, ApeXLabs)", "7.6.13 · 14 novembre 2026", "UV-K1, UV-K5 V3", "github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 ; pack de Dim0s (N7SIX)"],
         ["F4HWN 8K (busybin)", "v6.3.0 · 22 octobre 2026", "UV-K1, UV-K5 V3 (version 8 Ko)", "github.com/busybin/uv-k1-k5v3-firmware-f4hwn-8k"],
         ["BD1AHN", "sur F4HWN 5.8.0 · dans le pack depuis le 1er novembre 2026", "UV-K1, UV-K5 V3", "pack de Dim0s (BD1AHN) ; deux fichiers : celui de l'auteur et une version « fast-RX » refaite par Dim0s"],
@@ -72,13 +72,13 @@ def l01():
         ["E25WOP", "sur F4HWN 5.8.0 · dans le pack depuis le 31 octobre 2026", "UV-K1, UV-K5 V3", "pack de Dim0s (E25WOP) : compilé par Dim0s depuis les sources, l'auteur ne publie pas de fichier"],
         ["Karina v3", "2026.11.22 · 22 novembre 2026", "UV-K1, UV-K1(8), UV-K5 V3", "github.com/autumn1rain/karina-v3-k1 (site autumn1rain.github.io/karina-v3-k1)"],
         ["KA50 · KA52", "avril 2026 · archivés le 13 novembre 2026", "UV-K1, UV-K5 V3", "github.com/igimalek/FW-KA52-K1-K5V3 ; github.com/Dim0s/Archive"],
-        ["KA52M « Interceptor »", "7.5 · 13 novembre 2026 (dans le pack)", "UV-K1, UV-K5 V3", "pack de Dim0s (KA52M), fichiers .bin seulement"],
-        ["PrepperRadio", "v2026-10-23 · 23 octobre 2026", "UV-K1, UV-K5 V3", "pack de Dim0s (PrepperRadio) ; s'installe avec le programme de l'auteur, PrepperDock"],
+        ["KA52M « Interceptor »", "8.6 · décembre 2026 (dans le pack)", "UV-K1, UV-K5 V3", "pack de Dim0s (KA52M), fichiers .bin seulement"],
+        ["PrepperRadio", "v2026-11-17 · 17 novembre 2026", "UV-K1, UV-K5 V3", "pack de Dim0s (PrepperRadio) ; s'installe avec le programme de l'auteur, PrepperDock"],
         ["Calypso (OURO)", "1.7.0 · dans le pack depuis le 31 octobre 2026", "UV-K1 et UV-K5 V3 (un fichier pour chacune)", "pack de Dim0s (Calypso) ; sur F4HWN 4.3.2"],
         ["HAWK (fagci)", "alpha du 19 juillet 2026", "UV-K1", "github.com/fagci/k1-fw ; pack de Dim0s (HAWK)"],
         ["Matoz", "V1.35.1D · dans le pack depuis le 31 octobre 2026", "UV-K1, UV-K5 V3", "github.com/spm81 (outil de l'auteur : spm81.github.io/Multi-UVTools) ; pack de Dim0s (Matoz)"],
-        ["CECHWN", "7.1.8 · 8 décembre 2026 (balayage HF au PTT par pas de 15 kHz)", "UV-K5 V3 modifiée avec une puce Si473x (le README vise l'UV-K5 V3 / PY32F071) ; pas de son avec la carte IOTCU", "github.com/fastenaught-byte/UVK5-K1V3-FIRMWARE-CUSTOM-CEC-F4HWN"],
-        ["Look4Sat L4S", "2.0.2 · 2 décembre 2026", "UV-K1, UV-K5 V3", "github.com/Iu-yang1/uv-k1-k5v3-firmware-custom-look4sat"],
+        ["CECHWN", "8.1 · 23 décembre 2026", "UV-K1 et UV-K5 V3 modifiées avec une puce Si473x ; pas de son avec la carte IOTCU", "github.com/fastenaught-byte/UVK5-K1V3-FIRMWARE-CUSTOM-CEC-F4HWN"],
+        ["Look4Sat L4S", "2.0.3 · 15 décembre 2026", "UV-K1, UV-K5 V3", "github.com/Iu-yang1/uv-k1-k5v3-firmware-custom-look4sat"],
         ["TechnikWeber (APRS)", "0.4.0 bêta 2 · 24 novembre 2026", "UV-K1, UV-K5 V3", "github.com/TechnikWeber/uv-k1-k5v3-firmware-custom"],
         ["Dondji", "5.3.1 · octobre 2026", "UV-K1, UV-K5 / K6 V3", "github.com/EthanYan6/Dondji"],
     ], [1.6, 2.0, 1.5, 3.1])]
@@ -109,6 +109,7 @@ def l01():
         ["19 novembre 2026", "<b>F4HWN v7.0.0</b> (18 novembre) : deux éditions seulement, Fusion (avec les applications overlay, 64 emplacements, 49 applications) et Service (AirCopy, Beam, sauvegarde de la flash, retour au firmware d'usine) ; Labs, FieldOps et Transfer arrêtées ; flash uniquement avec UV Studio à jour (2.7.0), ressources comprises. Sonic V76 et V77 SPOC (balayage POCSAG). IOTCU 7.0.0 b00. Pack de Dim0s : dossier F4HWN v7.0.0 avec les applications officielles et 22 applications des utilisateurs. Falcon 4.0.0 (19 novembre : SKIP MEM, POCSAG Scan, API niveau 4, nouvelle mémoire externe). Rien de neuf pour GOGUFW, Brass, N7SIX, F4HWN 8K, deltafw, Karina, HAWK"],
         ["20 novembre 2026", "fusion-community : SMS for fun 2.3 (messages texte entre radios) et Sonde DFM17 0.1 (radiosondes Graw DFM17 et DFM09). Falcon 4.0.0 republié : dans le menu des applications, le numéro choisit directement l'application. Pack de Dim0s : Falcon 4.0.0, SMS for fun et Sonde DFM17 ; deltafw, selon le pack, n'évoluera plus : l'auteur prépare un nouveau firmware, écrit en Rust. Rien de neuf pour UV Studio 2.7.0, F4HWN v7.0.0, Sonic, GOGUFW, Brass, Karina"],
         ["8 décembre 2026", "<b>GOGUFW 5.0.2</b> sur la base F4HWN v7 ; nouveaux firmwares CECHWN 7.1.8 (Fusion + récepteur HF Si4735), Look4Sat L4S (satellites et CW), TechnikWeber (messagerie APRS, bêta), Dondji ; deltafw archivé par son auteur (17 novembre) ; Sonic SPOC V83 (récepteur POCSAG) ; UV Studio 3.0.0 (page des projets tiers) ; IOTCU 7.0.0 b02 ; Karina 2026.11.22 ; colonne multiboot vérifiée dans les sources pour chaque nouveau firmware"],
+        ["25 décembre 2026", "<b>F4HWN v8.0.0</b> (22 décembre) : une seule édition, réserve de 768 Ko pour les applications (celles de la v7 sont à réinstaller), APRS en arrière-plan, AirCopy, Spectrum et RF Log en applications ; <b>UV Studio 4.0.0</b> (25 décembre). Brass v3.1 (base v7 ; calibration à refaire si elle vient de la v2.0 ou avant) ; Falcon 4.1.0 (décodeur POCSAG intégré ; à ne pas mélanger avec la v8) ; GOGUFW 5.1.0 (radiosondes) ; CECHWN 8.1 (base v8, UV-K1 comprise) ; Look4Sat L4S 2.0.3 ; Sonic SPOC SP8, Sonic 10K retiré ; IOTCU 8.0.0 b01 ; KA52M 8.6 dans le pack. Rien de neuf : N7SIX 7.6.13, Karina, F4HWN 8K, TechnikWeber, Dondji, HAWK"],
     ], [2.0, 6.0])]
     return s
 
@@ -149,7 +150,7 @@ def l02():
         ["F4HWN 8K", "github.com/busybin/uv-k1-k5v3-firmware-f4hwn-8k et son outil busybin.github.io/uvstudio-8k-flasher"],
         ["Discussion d'origine (en russe)", "forum 4PDA, sujet 1071343"],
     ], [3.2, 4.8])]
-    s += [Sp(2), P("Relevé du 8 décembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
+    s += [Sp(2), P("Relevé du 25 décembre 2026. Ces projets bougent vite : un firmware peut changer de nom, d'auteur ou de compatibilité. Les licences ne sont pas toutes indiquées : à vérifier avant de redistribuer.", st_cap)]
     s += [Sp(3)] + NotesBox(5)
     return s
 

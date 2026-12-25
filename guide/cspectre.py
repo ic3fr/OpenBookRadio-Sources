@@ -15,6 +15,9 @@ def story():
                "Cette fonction existe depuis les premiers firmwares libres de l'UV-K5 : elle a été écrite par <b>fagci</b> (Mikhail), reprise par egzumer, puis largement retravaillée par F4HWN dans Fusion. "
                "Elle est donc présente dans Fusion et dans les firmwares qui en dérivent (GOGUFW, Brass). Sonic et Falcon ont leurs propres spectres (fiches K11 et K12).")]
 
+    s += [Sp(2), Note("Depuis la v8 (22 décembre 2026) : une application à installer.",
+               "Dans Fusion v8, l'analyseur n'est plus dans le firmware : c'est l'application <b>Spectrum</b>. Installe-la avec UV Studio (fiche 8), sinon <b>F + 5</b> n'ouvre rien. Les écrans et les touches décrits ici ne changent pas, et elle reprend tes anciens réglages au premier lancement. "
+               "Dans Fusion v7, GOGUFW et les versions d'avant, il reste intégré ; dans Brass, c'est aussi une application.")]
     s += [Sp(3), H("1. Comment ça marche")]
     s += [P("La radio n'a <b>qu'un seul récepteur</b>. Pour dessiner le spectre, elle fait comme un analyseur de spectre « à balayage » de laboratoire : "
             "elle se règle sur une première fréquence, mesure la force du signal reçu (le <b>RSSI</b>), passe à la fréquence suivante, et ainsi de suite jusqu'au bout de la fenêtre, puis recommence. "

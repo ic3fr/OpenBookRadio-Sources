@@ -265,7 +265,9 @@ def story():
     s += [H("Écoute avec l'UV-K1 / UV-K5 V3")]
     s += Bul([
         "144,800 MHz, FM étroite, squelch ouvert ou bas : courtes rafales de « crissement » de 0,5 à 1 s.",
-        "La radio ne décode pas l'APRS : audio vers Direwolf, APRSdroid ou Xastir par câble ou micro (liaison TNC : fiche 37). Pour voir les stations reçues par d'autres : aprs.fi.",
+        "<b>Avec Fusion v8</b> (fiche K08) : installe l'application <b>APRS</b> (F + 7). Elle affiche les trames, l'indicatif, la position et le symbole ; SIDE1 passe de la réception à la balise puis aux messages (touches : fiche K16). Avec le menu <b>AprsRx</b> sur ON, la radio reçoit en arrière-plan et garde un journal de 40 à 80 trames ; le nombre de trames non lues s'affiche en haut de l'écran.",
+        "<b>Émettre demande un indicatif.</b> Sans licence, laisse <b>MyCall</b> vide et <b>AprsAk</b> et <b>AprsBn</b> sur OFF : ces deux menus font émettre la radio toute seule.",
+        "<b>Avec un autre firmware</b> : audio vers Direwolf, APRSdroid ou Xastir par câble ou micro (liaison TNC : fiche 37). Pour voir les stations reçues par d'autres : aprs.fi.",
     ])
 
     s += [FillNotes()]

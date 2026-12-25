@@ -66,7 +66,7 @@ INDEX = [
     ('MeshCore', ['25']),
     ('LoRa', ['24', '25', '13']),
     ("Touches de l'UV-K1 et de l'UV-K5 V3 par firmware", ['K08', 'K11', 'K12', 'K14']),
-    ('Applications overlay de Fusion (lanceur F + 7, liste, pavés)', ['K10', 'K16']), ('AirCopy, Beam : copier une radio (édition Service)', ['K08']), ('F4HWN v7 : installer, ressources, RESET ALL', ['K08', '8']),
+    ('Applications overlay de Fusion (lanceur F + 7, liste, pavés)', ['K10', 'K16']), ('AirCopy, Beam : copier une radio', ['K08']), ('F4HWN v8 : installer, ressources, RESET ALL', ['K08', '8']),
     ('KISS, TNC', ['37']),
     ('Antennes : tailles à utiliser', ['1']),
     ('Radio DIY, radio de survie, radio à fabriquer', ['DIY11', 'DIY12', 'DIY13', 'DIY15']),

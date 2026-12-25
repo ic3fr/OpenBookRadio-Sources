@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Annexe Manuels (partie 3 du livre intégré depuis le 5/11/2026, avec sa page de titre et sa numérotation) : manuels d'origine des firmwares, traduits en français.
-M01 Sonic (manuel V72), M02 GOGUFW (README 3.6.3), M03 Brass, ex-NR7Y CW (documentation v2.0), M04 Falcon (guide FR v3.2.0, cman_falcon.py),
+M01 Sonic (manuel V72), M02 GOGUFW (README 5.1.0), M03 Brass, ex-NR7Y CW (documentation v2.0), M04 Falcon (guide FR v4.1.0, cman_falcon.py),
 M05 notice de l antenne TarSat STE (cman_tarsat.py), M06 tutoriel de la carte IOTCU Si4732 + Bluetooth (cman_iotcu.py), M07 manuel Karina (cman_karina.py).
 Les firmwares de F4HWN (Fusion, Service) ne sont pas repris : fiches K08 et K10."""
 from lib import *
@@ -285,10 +285,10 @@ def m01():
 def m02():
     s = Fiche("m02", CH, "M02", "Manuel GOGUFW (Gogu-Qs)",
               "Manuel d'origine du firmware GOGUFW, traduit : Messenger, HEARD, Range Check, RF Log Lite, CALLTX, FM, multiboot",
-              "README 5.0.2, traduit")
+              "README 5.1.0, traduit")
     s += head([
-        ["Firmware", "GOGUFW 5.0.2, de Gogu-Qs, pour Quansheng UV-K1 / UV-K5 V3, basé sur F4HWN 7.0.0 Fusion. Fiche du guide : K13."],
-        ["Manuel", "README du dépôt (version 5.0.2 du 7 décembre 2026, consulté le 8 décembre 2026) et notes de version du CHANGELOG. Les compteurs du dépôt (vues, téléchargements, étoiles) ne sont pas repris."],
+        ["Firmware", "GOGUFW 5.1.0, de Gogu-Qs, pour Quansheng UV-K1 / UV-K5 V3, basé sur F4HWN 7.0.0 Fusion. Fiche du guide : K13."],
+        ["Manuel", "README du dépôt (version 5.1.0 du 13 décembre 2026, consulté le 25 décembre 2026) et notes de version du CHANGELOG. Les compteurs du dépôt (vues, téléchargements, étoiles) ne sont pas repris."],
         ["Dépôt", "github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger · historique complet : CHANGELOG.md"],
         ["Licence", "Apache 2.0 pour le firmware ; les composants tiers gardent leur licence (Arm CMSIS et CherryUSB : Apache 2.0 ; printf de mpaland : MIT)."],
     ])
@@ -296,7 +296,7 @@ def m02():
             "une liste HEARD, un contrôle de portée entre plusieurs radios (Range Check), des mélodies CALLTX, RF Log Lite, des mémoires FM nommées et un environnement multiboot.")]
     s += [H("Le firmware en bref"), Tab([
         ["Point", "État du projet"],
-        ["Version stable", "GOGUFW 5.0.2"],
+        ["Version stable", "GOGUFW 5.1.0"],
         ["Base", "F4HWN 7.0.0 Fusion"],
         ["Radios", "Quansheng UV-K1 / UV-K5 V3"],
         ["Matériel", "microcontrôleur PY32F071 · puce radio BK4829"],
@@ -304,12 +304,12 @@ def m02():
         ["Image du firmware", "120 604 / 120 832 octets · 99,81 % · 228 octets libres, image de chargement multiboot de 920 octets comprise"],
         ["Pile", "réservation de 4 096 octets ; valeurs en cours et maximales affichées par SystemInfo.app"],
         ["Outils GOGUFW", "Messenger · HEARD · Auto Check · Range Check · CALLTX · RF Log Lite · Full Watch · noms et RSSI FM"],
-        ["CHIRP", "module 5.0.2 correspondant : 1024 mémoires, réglages Messenger, noms FM et toutes les règles de canal"],
+        ["CHIRP", "module 5.1.0 correspondant : 1024 mémoires, réglages Messenger, noms FM et toutes les règles de canal"],
     ], [2.4, 5.6])]
 
     s += [CondPageBreak(60 * mm), H("Compatibilité et téléchargements")]
     s += [P("GOGUFW est prévu uniquement pour les Quansheng <b>UV-K1 / UV-K5 V3</b> construites autour du <b>microcontrôleur PY32F071 et de la puce radio BK4829</b>. "
-            "Ne l'installe pas sur d'autres radios à puce BK4819. Les fichiers de GOGUFW 5.0.2 comprennent <b>GOGUFW-5.0.2.bin</b>, avec ses ressources (assets) assorties intégrées, et le module CHIRP <b>GOGUFW_5.0.2_chirp_module.py</b>.")]
+            "Ne l'installe pas sur d'autres radios à puce BK4819. Les fichiers de GOGUFW 5.1.0 comprennent <b>GOGUFW-5.1.0.bin</b>, avec ses ressources (assets) assorties intégrées, et le module CHIRP <b>GOGUFW_5.1.0_chirp_module.py</b>.")]
     s += [P("La version 3.6.3 contient :")]
     s += Bul([
         "<b>GOGUFW-v3.6.3.bin</b> : image du firmware ;",
@@ -322,9 +322,23 @@ def m02():
                "GOGUFW 3.3.1 a remplacé les anciens niveaux d'API expérimentaux 4 à 9 de GOGUFW par la disposition officielle ABI 1 / API 3 de F4HWN. "
                "<b>Les anciennes applications GOGUFW compilées pour ces API expérimentales 4 à 9 ne fonctionnent pas et sont volontairement refusées.</b> "
                "GOGUFW 3.6.0 ajoute maintenant les services de l'API 4 officielle de F4HWN ; les applications API 3 compilées pour GOGUFW 3.3.1 et suivantes restent compatibles. Les services propres à GOGU utilisent une extension de capacités versionnée à part.")]
-    s += [P("<b>La radio FM n'est pas un écran résident. Installe les FMVFO.app et FMMemory.app correspondantes après avoir flashé la 5.0.2 ; n'en installer qu'une laisse le changement de mode incomplet. "
+    s += [P("<b>La radio FM n'est pas un écran résident. Installe les FMVFO.app et FMMemory.app correspondantes après avoir flashé la 5.1.0 ; n'en installer qu'une laisse le changement de mode incomplet. "
             "Installe la Search.app de cette version pour F + 4 et F + *.</b>")]
     s += [P("FMVFO.app et FMMemory.app ont changé avec la 3.6.0 : réinstalle-les toutes les deux. Search.app est identique à celle de la 3.3.5 : si elle est déjà installée, inutile de la réinstaller.")]
+    s += [H("Nouveautés de la 5.1.0 (13 décembre 2026, d'après le CHANGELOG)")]
+    s += Bul([
+        "<b>Full Watch et commandes radio</b> : <b>F + 2</b>, ou la touche affectée au changement de VFO, fait défiler A, B et les canaux prioritaires C / D configurés. Full Watch saute les mémoires prioritaires absentes ou en double. Une modification faite sur un VFO prioritaire en mode fréquence reste sur ce VFO virtuel.",
+        "Les listes d'affectation de F1, F2 et MENU long sautent les actions que le firmware ou les applications installées ne peuvent pas fournir. Les numéros d'action existants restent compatibles avec les réglages enregistrés et le module CHIRP de la même version.",
+        "Le PTT fonctionne de nouveau comme avant quand la modulation AM est choisie à 137 MHz ou au-dessus, sur les fréquences que le contrôle d'émission du firmware autorise.",
+        "Module CHIRP 5.1.0 mis à jour pour l'organisation à 1024 canaux et ses réglages.",
+        "<b>UV Studio et accord des applications</b> : la page Apps présente la radio comme « v7.0 GOGU 5.1.0 ». UV Studio choisit toujours le catalogue F4HWN 7.0.0 et la disposition à 64 emplacements. <b>Apply order</b> et <b>Renumber</b> fonctionnent ; un déplacement garde les réglages et les données de l'application.",
+        "APRS Map et KISS TNC partent de la fréquence enregistrée dans <b>APRS Edit</b>. La radio retrouve son VFO à la sortie de l'application.",
+        "<b>Radiosondes : Sonde Find 0.15-gogu</b> balaie par pas fixes de 5 kHz. Son spectre se met à jour pendant le balayage et garde l'ancienne trace devant le curseur. Les pics trouvés sont vérifiés puis classés par force ; les six places se remplissent à mesure que les signaux sont confirmés. Choisis un résultat avec les touches de navigation : <b>MENU</b> donne sa fréquence au VFO A ou B choisi, et la radio revient à l'écran principal avec un pas de 5 kHz.",
+        "<b>Sonde MTS01 1.17-gogu</b> part du VFO ou de la mémoire en cours et affiche les données décodées de la MTS01. <b>F</b> ouvre la saisie de fréquence ; <b>MENU</b> lance ou arrête le balayage automatique, hors saisie.",
+        "<b>Messagerie APRS, expérimentale : APRS MSG TX 0.6</b> garde les trois derniers destinataires, SSID compris, avec une ligne <b>NEW CALL</b>. Une émission terminée ouvre tout seul <b>APRS MSG RX 0.8</b>.",
+        "<b>APRS MSG RX 0.8</b> montre la boîte de réception de la session, avec aperçu des messages et paquets ACK / REJ correspondants. Elle peut répondre toute seule aux messages numérotés ; bip court à chaque nouveau message. <b>1</b> active ou coupe la surveillance du VFO d'arrière-plan.",
+        "Le ZIP expérimental contient ces deux applications et les APRS Edit, APRS TX et APRS RX assorties, qui partagent le profil réglé dans APRS Edit. Le modem et les accusés ont passé les essais logiciels ; <b>la réception complète par radio n'est pas vérifiée</b>, selon l'auteur.",
+    ])
     s += [H("Nouveautés de la 5.0.0 et de la 5.0.2 (d'après le CHANGELOG)")]
     s += Bul([
         "<b>5.0.0 (6 décembre 2026), base F4HWN 7.0.0</b> : Messenger, HEARD et Range Check, CALLTX, RF Log Lite, spectre des mémoires, Scrambler et mémoires FM nommées passent sur l'arbre du firmware v7 et son préréglage de compilation GOGUFW. Menus par catégories de la v7, multiboot et banques de configuration, 64 emplacements d'applications ; chaque firmware principal ou emplacement multiboot a sa propre zone de ressources.",
@@ -490,10 +504,10 @@ def m02():
         ["Multiboot", "MENU maintenu à l'allumage"],
     ], [2.8, 5.2])]
     s += [Sp(3), H("CHIRP")]
-    s += [P("Utilise le module qui correspond à la version du firmware. Pour GOGUFW 5.0.2 :")]
+    s += [P("Utilise le module qui correspond à la version du firmware. Pour GOGUFW 5.1.0 :")]
     s += Bul([
         "1. Lance CHIRP et choisis <b>File → Load Module</b>.",
-        "2. Choisis GOGUFW_5.0.2_chirp_module.py.",
+        "2. Choisis GOGUFW_5.1.0_chirp_module.py.",
         "3. Lis la radio avec <b>Quansheng → UV-K1 / UV-K5 V3 GOGUFW Messenger</b>.",
         "4. Modifie selon tes besoins les canaux, les actions des touches latérales, les réglages Messenger / Call, les noms FM, No FSK TX, No Roger, Scrambler et Compander.",
         "5. Envoie l'image terminée dans la radio.",
@@ -533,11 +547,17 @@ def m03():
               "Manuel d'origine du firmware CW Brass (ex-NR7Y), traduit : flasher, écran, menus CW, Code Practice, paddle, F4HWN",
               "documentation v2.0, traduite")
     s += head([
-        ["Firmware", "Firmware CW de NR7Y, nommé <b>Brass</b> depuis la v2.0 (« Apex » dans les éditions précédentes de ce guide), basé sur le code v6.x de F4HWN (jusqu'à F4HWN v6.3.0), pour UV-K5 V3 et UV-K1. Fiche du guide : K14."],
+        ["Firmware", "Firmware CW de NR7Y, nommé <b>Brass</b> depuis la v2.0 (« Apex » dans les éditions précédentes de ce guide), basé sur le code v6.x de F4HWN (jusqu'à F4HWN v6.3.0 pour la v2.0, puis F4HWN v7.0.0 depuis la v3.0), pour UV-K5 V3 et UV-K1. Dernière version : v3.1 (22 décembre 2026). Fiche du guide : K14."],
         ["Manuel", "« CW Firmware Docs », manuel compagnon (dépôt mis à jour le 11 novembre 2026), pour le firmware Brass v2.0. Seules les parties UV-K5 V3 et UV-K1 sont reprises ; les pages « F4HWN Functions » et « Release notes » sont traduites en fin de fiche. Les menus du manuel donnent encore 10 à 45 mots par minute et 450 à 800 Hz ; les notes de la v2.0 annoncent 60 mots par minute et 400 à 900 Hz."],
         ["Sources", "Documentation : briand.github.io/cw-firmware-docs (dépôt github.com/briand/cw-firmware-docs). Firmware : github.com/briand/uv-k1-k5v3-firmware-custom"],
         ["Licence", "Documentation : CC BY-NC-SA 4.0, © 2026 NR7Y et contributeurs (même licence que ce livre). Firmware : Apache 2.0. Schéma de modification d'origine : MentalDetector."],
     ])
+    s += [Note("Ce qui change avec la v3.0 et la v3.1 (d'après le README du dépôt).",
+               "Le manuel ci-dessous décrit la v2.0. Depuis la v3.0 : <b>1. Flashe avec UV Studio seulement</b>, et laisse la radio branchée jusqu'à la fin des trois étapes (firmware, redémarrage, ressources). Sinon l'écran reste vide ; rien n'est abîmé, il suffit de recommencer. "
+               "Il n'y a plus de fichier .uf2 ; si tu avais remplacé le bootloader par MOTO pour ces fichiers, remets celui d'origine avec ICHI. "
+               "<b>2. Calibration</b> : sous toutes les versions NR7Y / Brass jusqu'à la v2.0, UV Studio et UV Tools la lisaient et l'écrivaient à la mauvaise adresse. Une sauvegarde faite sous ces versions n'est pas ta calibration : jette-la. Une restauration écrivait sur les canaux 481 à 512 : vérifie-les. La vraie calibration n'a jamais été touchée. Depuis la v3.0, tout marche ; les sauvegardes faites sous Fusion ont toujours été bonnes. "
+               "<b>3. Applications</b> : prends celles de F4HWN v7.0.0. "
+               "<b>4. Lecture en Morse</b> : avec <b>CWenun</b> sur ON, la radio lit en CW les catégories, réglages et valeurs du menu, les changements de mode, l'entrée dans Code Practice et la vitesse ; l'action <b>CW READ ITEM</b> lit la position dans le menu, ou le nom, le numéro ou la fréquence du canal. Allumer en tenant la touche latérale 2 seule active CWenun et met CW READ ITEM (court) et CW SPEED (long) sur cette touche ; la radio envoie RRR quand elle est prête."), Sp(2)]
     s += [H("Pourquoi le mode CW ?")]
     s += [P("Ce mod s'appuie sur les firmwares open source existants des radios. Ils sont excellents, mais ne permettent pas d'émettre en CW (onde entretenue, code Morse). "
             "Le mod CW permet une émission Morse précise et apporte un riche ensemble de fonctions pour l'opérateur CW :")]
@@ -568,7 +588,7 @@ def m03():
     s += [Note("Danger.", "Assure-toi de connaître le modèle de ta radio et d'utiliser la bonne famille de firmware et le bon outil ou mode de flashage. "
                          "Il est très facile de flasher le mauvais firmware ou d'utiliser le mauvais mode, et très difficile de réparer ensuite.")]
     s += [P("Télécharge un fichier prêt à flasher sur la page Releases du dépôt : inutile de compiler quoi que ce soit (les sources permettent aussi de le faire). "
-            "Pour UV-K5 V3 / UV-K1 : <b>brass.k1-k5v3.v2.0.bin</b> et le module CHIRP <b>brass.k1-k5v3.chirp.v2.0.py</b> (un fichier <b>.uf2</b> est aussi publié). Ce qui change à chaque version : voir les notes de version, plus bas.")]
+            "Pour UV-K5 V3 / UV-K1 : <b>brass.k1-k5v3.v2.0.bin</b> et le module CHIRP <b>brass.k1-k5v3.chirp.v2.0.py</b> (un fichier <b>.uf2</b> existait aussi ; il n'est plus publié depuis la v3.0). Ce qui change à chaque version : voir les notes de version, plus bas.")]
     s += [Note("Mise à jour depuis la v1.x.", "La v2.0 change l'organisation des réglages. Enregistre une image CHIRP avec ton module v1.x <b>avant</b> de flasher, "
                "sinon tes réglages CW, tes messages et tes affectations de touches reviennent à leurs valeurs par défaut. Suis les étapes « Avant de mettre à jour » des notes de version."),
           Note("Multiboot.", "Depuis la v2.0, le firmware UV-K5 V3 / UV-K1 peut garder plusieurs images de firmware dans la radio et passer de l'une à l'autre à l'allumage. "
